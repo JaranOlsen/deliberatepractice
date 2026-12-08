@@ -1,6 +1,4 @@
-import {createHash} from 'node:crypto';
-import {CANONICAL_SKILL_ORDER} from '../src/data/contentMeta.js';
-import {V3_CORE_RUNTIME_DIGEST,V3_CORE_CASE_IDS} from '../src/data/contentCompatibility.js';
+import {FOCUSED_CONTENT_COMPATIBILITY} from '../src/data/contentCompatibility.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -48,12 +46,10 @@ test('mastery history weights practiced items, separates sources, shows partial 
  assert.equal(summarizeRatings(rows,SKILL_ORDER).overall.count,0);
 });
 
-test('the v3 room compatibility exception is valid only while every core item stays identical',()=>{
- const entries=[];
- for(const language of ['en','no'])for(const skill of CANONICAL_SKILL_ORDER)
-  for(const [caseId,rows] of Object.entries(read(`statements/${language}-${skill}.json`)))
-   if(V3_CORE_CASE_IDS.includes(caseId))
-   for(const {revision,...entry} of rows)entries.push({language,skill,caseId,...entry});
- assert.equal(createHash('sha256').update(JSON.stringify(entries)).digest('hex'),V3_CORE_RUNTIME_DIGEST,
-  'Core content changed: remove the v3 compatibility exception or retain the old bank for active rooms.');
+test('revised curriculum does not resume earlier rooms or mastery paths as equivalent content',()=>{
+ for(const revision of ['2026-10-04-v3','2026-10-04-v4','2026-12-07-v5','2026-12-08-v6']){
+  assert.equal(FOCUSED_CONTENT_COMPATIBILITY[revision],undefined);
+  assert.equal(read('manifest.json').FOCUSED_CONTENT_COMPATIBILITY[revision],undefined);
+  assert.equal(validateMasterySession({...saved,revision},catalog),false);
+ }
 });

@@ -3,12 +3,12 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "supportedLevels": [
     "easy"
   ],
   "title": "Sara · Mer rom i kvelden",
-  "orientation": "Tolv sammenhengende øvingsøyeblikk. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
+  "orientation": "Tolv manusfestede øvingsscener. Flere går tilbake til den samme avlysningen med ulik empatisk hensikt. Én mulig fortsettelse øver på å ta imot korrigering. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Scenene følger et manus og lages ikke ut fra dine ord.",
   "scenes": [
     {
       "id": "mastery_sara_evenings_01",
@@ -16,10 +16,10 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Vi begynner med en vanlig kveld.",
-      "prompt": "Speil hva det betyr for Sara å komme hjem.",
-      "text": "[Lavt] Jeg legger fra meg nøklene og griper etter mobilen før jeg engang har tatt av meg jakken. Det er ingen å fortelle om dagen min til lenger.",
-      "suggestion": "Å komme hjem betyr å kjenne det tomrommet igjen — det er ingen der å dele dagen din med."
+      "bridge": "Prøv forståelse i det felles øyeblikket med avlysningen.",
+      "prompt": "Formidle følelsen og dens personlige betydning.",
+      "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
+      "suggestion": "Du kjente at du ikke telte nok til at han satte av tid til deg, samtidig som du sa at det var greit."
     },
     {
       "id": "mastery_sara_evenings_02",
@@ -28,10 +28,10 @@
         "offer_rationale",
         "normalize_experiential_work"
       ],
-      "bridge": "Sara lurer på hensikten med emosjonsarbeidet.",
+      "bridge": "Sara spør hvorfor dere stopper ved avlysningen.",
       "prompt": "Knytt emosjonsarbeidet til ønsket hennes om mer håndterbare kvelder.",
-      "text": "[Undrende] Jeg vet at jeg savner ham. Hvordan hjelper det å snakke om det når jeg vil slutte å bruke hele kvelden på mobilen?",
-      "suggestion": "Du vil ha kveldene dine tilbake, ikke bare snakke mer om å savne ham. Å se på øyeblikket du griper etter mobilen, kan hjelpe oss å forstå hva du trenger da. Vi kan prøve en liten bit og se om det hjelper."
+      "text": "[Undrende] Han avlyste. Jeg vet allerede at det gjorde vondt. Hvordan hjelper det å bli ved det?",
+      "suggestion": "Du vil ha noe nyttig ut av dette. Å se nærmere på det øyeblikket kan hjelpe oss å forstå hva du trengte og hva som skjedde da du sa at det var greit. Vi kan prøve litt og se om det hjelper."
     },
     {
       "id": "mastery_sara_evenings_03",
@@ -39,10 +39,10 @@
       "criteriaTags": [
         "validate_context"
       ],
-      "bridge": "Samtalen går over til skammen etter bruddet.",
-      "prompt": "Gjør tristheten forståelig uten å argumentere den bort.",
-      "text": "[Ser ned] Folk går fra hverandre hele tiden. Jeg føler meg svak som fortsatt gråter over det.",
-      "suggestion": "Du mistet en du var vant til å vende deg til hver dag. Det er forståelig at det gjør vondt; tårene gjør deg ikke svak."
+      "bridge": "Gå tilbake til samme øyeblikk og øv på validering.",
+      "prompt": "Vis hvorfor det såre gir mening i denne situasjonen.",
+      "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
+      "suggestion": "Du hadde satt av tid til ham, og enda en avlysning gjorde at du kjente at du ikke telte. Det gir mening at det gjorde vondt."
     },
     {
       "id": "mastery_sara_evenings_04",
@@ -51,10 +51,10 @@
         "explore_body",
         "explore_meaning"
       ],
-      "bridge": "Sara merker en uklar følelse når hun tenker på døren hjemme.",
-      "prompt": "Still ett åpent spørsmål om hva hun merker nå.",
-      "text": "[Nøler] Når jeg ser for meg at jeg åpner døren, er det noe rett under ribbeina. Jeg klarer ikke helt å sette ord på det.",
-      "suggestion": "Når du ser for deg at du åpner døren, hva legger du merke til ved følelsen under ribbeina?"
+      "bridge": "Gå tilbake til samme øyeblikk og still et utforskende spørsmål.",
+      "prompt": "Spør om opplevelsen som allerede er beskrevet som liten.",
+      "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
+      "suggestion": "Når du sier at du kjente deg liten, hvordan er det for deg nå?"
     },
     {
       "id": "mastery_sara_evenings_05",
@@ -63,10 +63,10 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "I dette øyeblikket begynner tristheten å ta form.",
-      "prompt": "Bli ved tristheten som allerede er på vei frem.",
-      "text": "[Mykt] Det er tristhet, tror jeg. Døren klikker igjen, og ingen spør hvordan det gikk. Det lille klikket går så inn på meg.",
-      "suggestion": "Det er ved det lille klikket at tristheten kommer. Kan vi stoppe der og kjenne hvordan det er, hvis det kjennes greit?"
+      "bridge": "Gå tilbake til samme øyeblikk og øv på utforskning.",
+      "prompt": "Bruk en undrende speiling; et nytt spørsmål er valgfritt.",
+      "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
+      "suggestion": "Så liten ... noe ved å si at det var greit mens det gjorde så vondt."
     },
     {
       "id": "mastery_sara_evenings_06",
@@ -75,22 +75,22 @@
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "bridge": "Sara beskriver en melding hun ikke sendte.",
-      "prompt": "Tilby en liten, tentativ gjetning om det hun ikke har satt ord på.",
-      "text": "[Ser bort] Jeg skriver «Hvordan var dagen din?» og sletter det. Jeg vil ikke at han skal tenke at jeg er patetisk. Men jeg ser fortsatt etter om han er pålogget.",
-      "suggestion": "Jeg lurer på om en del av deg håper på et tegn på at du fortsatt betyr noe for ham. Passer det, eller er det noe annet?"
+      "bridge": "Gå tilbake til samme øyeblikk og prøv én forsiktig gjetning.",
+      "prompt": "Tilby en mulighet klienten kan korrigere.",
+      "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
+      "suggestion": "Jeg lurer på om det er en frykt for at han vil trekke seg mer unna hvis du ber om mer tid. Passer det, eller er det noe annet?"
     },
     {
       "id": "mastery_sara_evenings_07",
       "skillId": "empathic-evocations",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
-      "bridge": "Hun beskriver kvelden med en fjern, saklig stemme.",
-      "prompt": "Tilby ett bilde nær opplevelsen hennes; gi rom for å undersøke om det passer.",
-      "text": "[Flatt] Jeg kommer hjem med alle disse små tingene fra dagen. De blir ikke til noe. Jeg bare lager middag og legger meg.",
-      "suggestion": "Nesten som om du bærer dagen med deg hjem, og det ikke er noe sted å legge den fra deg sammen med noen. Er det sånn det kjennes?"
+      "bridge": "Gå tilbake til samme øyeblikk og øv på evokativ empati.",
+      "prompt": "Bevar følelsen i hennes egne ord; en ny metafor er valgfri.",
+      "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
+      "suggestion": "Så liten ... ikke engang verdt litt plass i dagen hans. De ordene gjør vondt."
     },
     {
       "id": "mastery_sara_evenings_08",
@@ -100,18 +100,18 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Et sårt øyeblikk viker for analyse av gamle meldinger.",
-      "prompt": "Undersøk skiftet og inviter tilbake uten å insistere.",
-      "text": "[Stemmen blir mykere, så raskere] Jeg ville at han skulle ha lyst til å høre om dagen min. Men hvis du ser på meldingene hans, svarte han alltid senere på tirsdager, og—",
-      "suggestion": "Du var nettopp inne på ønsket om å bli lyttet til. Vil du bli der et øyeblikk før vi ser på mønsteret i svarene hans?"
+      "bridge": "Et manusfestet mulig svar på gjetningen: Sara korrigerer og skifter så tema. Dette er ikke laget ut fra svaret ditt.",
+      "prompt": "Ta imot korrigeringen og undersøk om hun vil bli ved sinnet.",
+      "text": "[Bestemt, så ser hun bort] Nei, jeg var ikke redd. Jeg var sint for at jeg fortsatte å si at det var greit. Uansett, søsteren min har mye som skjer denne uken—",
+      "suggestion": "Takk for at du korrigerer meg. Du var sint for at du sa at det var greit. Vil du at vi blir ved det sinnet før vi går videre til søsteren din?"
     },
     {
       "id": "mastery_sara_evenings_09",
       "skillId": "staying-in-contact-intense-affect",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "I et senere øyeblikk er tristheten sterkere, men Sara er fortsatt til stede.",
       "prompt": "Tilby stødig nærvær og valgfrihet om tempoet.",
@@ -146,8 +146,8 @@
       "id": "mastery_sara_evenings_12",
       "skillId": "closing-after-emotional-work",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Det er noen minutter igjen av den tenkte timen.",

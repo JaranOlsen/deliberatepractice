@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -33,7 +33,7 @@
       "bridge": "Hun spør hva det kan gi å undersøke virkningen.",
       "prompt": "Gi en beskjeden begrunnelse uten å love endring på jobben.",
       "text": "[På vakt] Å snakke om følelsene mine endrer ikke det Ben sa.",
-      "suggestion": "Nei. Vi kan undersøke virkningen på deg, sammen med praktiske svar du vil vurdere."
+      "suggestion": "Nei. Det kan hjelpe oss å forstå hvordan ordene hans virket på deg, og hva du vil verne om eller be om. Vi kan også se på praktiske svar, uten å gjøre oppførselen hans til ditt ansvar."
     },
     {
       "id": "mastery_nora_easy_03",
@@ -91,11 +91,11 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-nora_easy_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Hun beskriver utestengingen på avstand.",
-      "prompt": "Bruk ett nært bilde og undersøk om det passer.",
+      "prompt": "Bruk levende, treffende ord og gi rom for korrigering.",
       "text": "[På avstand] De ville ha tegningene, bare ikke at jeg presenterte dem.",
       "suggestion": "Er det som om arbeidet ditt fikk komme inn i rommet mens du ble holdt ved døren?"
     },
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-nora_easy_01",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "Et senere tårefylt øyeblikk trenger selskap heller enn en løsning.",
       "prompt": "Bli nær uten å skynde deg å fikse det såre.",
@@ -158,13 +158,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-nora_easy_02",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Den tenkte timen er snart over.",
       "prompt": "Avslutt uten å hevde at problemet er løst.",
-      "text": "[Trist] Jeg er klar til å stoppe, men vil ikke kalle det løst.",
+      "text": "[Mot slutten av timen; Trist] Jeg er klar til å stoppe, men vil ikke kalle det løst.",
       "suggestion": "Vi kan avslutte timen uten å kalle det løst. Skal vi notere hvor du vil vende tilbake?"
     }
   ]

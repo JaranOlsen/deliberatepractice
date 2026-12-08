@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Carlos · Respect without threat",
   "orientation": "Moments about humiliation, fear and the wish for closeness. Understanding the hurt never excuses intimidation. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -97,7 +97,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-carlos_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-carlos_02",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "A later moment catches fear as his voice rises.",
@@ -167,14 +167,14 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-carlos_03",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "The hour is ending; he wants responsibility kept in view.",
       "prompt": "Close without turning understanding into an excuse.",
-      "text": "[Regretful] I don’t want to leave with an excuse for what I did.",
-      "suggestion": "We can keep both the responsibility and what you learned about the hurt. Which words fit?"
+      "text": "[Near session end; Regretful] I don’t want to leave with an excuse for what I did.",
+      "suggestion": "We can finish without excusing what you did. We can note what you want to take responsibility for, without opening the whole story again."
     }
   ]
 }

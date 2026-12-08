@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Nina · Et eget behov",
   "orientation": "Øyeblikk om utmattelse, bitterhet og å be om omsorg mens dårlig samvittighet er der. Et tydeligere ønske trenger ikke bli en umiddelbar livsendring. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -97,14 +97,14 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-nina_02",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "bridge": "Et øyeblikk av å føle seg brukt blir til grunner for takknemlighet.",
       "prompt": "Gjør følelsen som forsvant synlig uten å fordømme omsorg.",
       "text": "[Såret] Noen ganger føler jeg meg brukt, og så tenker jeg med en gang på alle grunnene til at jeg burde være mer takknemlig.",
-      "suggestion": "Såret kommer opp et øyeblikk, og så trekkes takknemligheten over det som et teppe før noen får se."
+      "suggestion": "Det såre kommer opp et øyeblikk, og så trekkes tanken om at du burde være takknemlig over det som et teppe."
     },
     {
       "id": "mastery_nina_08",
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-nina_01",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "Et senere tårefylt øyeblikk vekker skam over å trenge omsorg.",
@@ -167,13 +167,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-nina_12",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Timen slutter med et startpunkt hun vil beholde.",
       "prompt": "Gi plass til behovet hennes neste gang uten hjemmeoppgave.",
-      "text": "[Stødig] Neste gang vil jeg begynne med det jeg trenger, før alle andre.",
+      "text": "[Mot slutten av timen; Stødig] Neste gang vil jeg begynne med det jeg trenger, før alle andre.",
       "suggestion": "Vi noterer det startpunktet, så det ikke blir borte til neste gang."
     }
   ]

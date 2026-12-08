@@ -3,12 +3,12 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "supportedLevels": [
     "easy"
   ],
   "title": "Sara · Finding room for the evening",
-  "orientation": "Twelve linked practice moments. Use the prompted skill, then give feedback and retry. The next scene is a new moment, not a response to your exact words.",
+  "orientation": "Twelve scripted practice scenes. Several revisit the same cancellation moment with a different empathic intention. One possible continuation practises receiving a correction. Use the prompted skill, give feedback, and retry. Scenes are scripted, not generated from your words.",
   "scenes": [
     {
       "id": "mastery_sara_evenings_01",
@@ -16,10 +16,10 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Beginning with an ordinary evening.",
-      "prompt": "Reflect what coming home means to Sara.",
-      "text": "[Quietly] I put my keys down and reach for my phone before I've even taken my coat off. There's no one to tell about my day anymore.",
-      "suggestion": "Coming home means feeling that gap again — there's no one there to share your day with."
+      "bridge": "Try understanding in the shared cancellation moment.",
+      "prompt": "Convey the feeling and its personal meaning.",
+      "text": "[Hurt] When he cancelled again, I told him it was fine. I felt so small, like I was not worth making time for.",
+      "suggestion": "You felt you did not count enough for him to make time for you, even while you were telling him it was fine."
     },
     {
       "id": "mastery_sara_evenings_02",
@@ -28,10 +28,10 @@
         "offer_rationale",
         "normalize_experiential_work"
       ],
-      "bridge": "Sara questions the purpose of emotion work.",
+      "bridge": "Sara asks why you are pausing with the cancellation.",
       "prompt": "Connect emotion work to her wish for more manageable evenings.",
-      "text": "[Puzzled] I know I miss him. How does talking about that help me stop spending the whole evening on my phone?",
-      "suggestion": "You want your evenings back, not just more talk about missing him. Looking at the moment you reach for the phone may help us understand what you're needing then. We can try a small piece and see whether it helps."
+      "text": "[Puzzled] He cancelled. I already know it hurt. How does staying with that help?",
+      "suggestion": "You want something useful from this. Looking closely at that moment may help us understand what you needed and what happened when you said it was fine. We can try a small piece and see whether it helps."
     },
     {
       "id": "mastery_sara_evenings_03",
@@ -39,10 +39,10 @@
       "criteriaTags": [
         "validate_context"
       ],
-      "bridge": "The conversation turns to shame about the breakup.",
-      "prompt": "Make her sadness understandable without arguing her out of it.",
-      "text": "[Looks down] People break up all the time. I feel weak for still crying about it.",
-      "suggestion": "You lost someone you were used to turning to every day. It makes sense that you're hurting; the tears don't make you weak."
+      "bridge": "Return to the same moment and practise validation.",
+      "prompt": "Show why the hurt makes sense in this situation.",
+      "text": "[Hurt] When he cancelled again, I told him it was fine. I felt so small, like I was not worth making time for.",
+      "suggestion": "You had made room for him, and another cancellation left you feeling you did not count. It makes sense that it hurt."
     },
     {
       "id": "mastery_sara_evenings_04",
@@ -51,10 +51,10 @@
         "explore_body",
         "explore_meaning"
       ],
-      "bridge": "Sara notices an unclear feeling while recalling the doorway.",
-      "prompt": "Ask one open question about what she notices now.",
-      "text": "[Hesitates] When I picture opening the door, there's something just under my ribs. I can't really name it.",
-      "suggestion": "As you picture opening the door, what do you notice about that feeling under your ribs?"
+      "bridge": "Return to the same moment and ask an exploratory question.",
+      "prompt": "Ask about the experience already named as small.",
+      "text": "[Hurt] When he cancelled again, I told him it was fine. I felt so small, like I was not worth making time for.",
+      "suggestion": "When you say you felt small, what is that like for you now?"
     },
     {
       "id": "mastery_sara_evenings_05",
@@ -63,10 +63,10 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "In this moment, sadness has begun to take shape.",
-      "prompt": "Stay with the sadness already emerging.",
-      "text": "[Softly] It's sadness, I think. The door clicks shut, and no one asks how it went. That little click really gets to me.",
-      "suggestion": "That little click is where the sadness comes. Could we pause there and notice what it's like, if that feels okay?"
+      "bridge": "Return to the same moment and practise exploration.",
+      "prompt": "Use a wondering reflection; an added question is optional.",
+      "text": "[Hurt] When he cancelled again, I told him it was fine. I felt so small, like I was not worth making time for.",
+      "suggestion": "So small... something about saying it was fine while it hurt that much."
     },
     {
       "id": "mastery_sara_evenings_06",
@@ -75,22 +75,22 @@
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "bridge": "Sara describes an unsent message.",
-      "prompt": "Offer a small, tentative guess about the unspoken meaning.",
-      "text": "[Looks away] I type ‘How was your day?’ and delete it. I don't want him to think I'm pathetic. I still look to see if he's online, though.",
-      "suggestion": "I wonder if part of you is hoping for a sign that you still matter to him. Does that fit, or is it something else?"
+      "bridge": "Return to the same moment and try one tentative conjecture.",
+      "prompt": "Offer a possibility the client can correct.",
+      "text": "[Hurt] When he cancelled again, I told him it was fine. I felt so small, like I was not worth making time for.",
+      "suggestion": "I wonder if there is a fear that asking for more time would make him pull further away. Does that fit, or is it something else?"
     },
     {
       "id": "mastery_sara_evenings_07",
       "skillId": "empathic-evocations",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
-      "bridge": "She describes the evening in a distant, matter-of-fact voice.",
-      "prompt": "Offer one image close to her experience; leave room to check fit.",
-      "text": "[Flatly] I come home with all these little things from my day. They don't go anywhere. I just make dinner and go to bed.",
-      "suggestion": "Almost as if you're carrying the day home and there's nowhere to set it down with someone. Is that how it feels?"
+      "bridge": "Return to the same moment and practise evocation.",
+      "prompt": "Keep the emotional force of her own words; a new metaphor is optional.",
+      "text": "[Hurt] When he cancelled again, I told him it was fine. I felt so small, like I was not worth making time for.",
+      "suggestion": "So small... not even worth a little space in his day. Those words really hurt."
     },
     {
       "id": "mastery_sara_evenings_08",
@@ -100,18 +100,18 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "A tender moment gives way to analyzing old messages.",
-      "prompt": "Check the shift and invite a return without insisting.",
-      "text": "[Voice softens, then speeds up] I wanted him to want to hear about my day. But if you look at his messages, on Tuesdays he always replied later, and—",
-      "suggestion": "You were just touching that wish to be heard. Would you like to stay there a moment before we look at the pattern in his replies?"
+      "bridge": "A scripted possible reply to the conjecture: Sara corrects the guess, then changes topic. This is not generated from your response.",
+      "prompt": "Receive the correction and check whether she wants to stay with the anger.",
+      "text": "[Firm, then looking away] No, I was not frightened. I was angry that I kept saying it was fine. Anyway, my sister has a lot going on this week—",
+      "suggestion": "Thank you for correcting me. You were angry about saying it was fine. Would you like us to stay with that anger before we turn to your sister?"
     },
     {
       "id": "mastery_sara_evenings_09",
       "skillId": "staying-in-contact-intense-affect",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "A later moment of sadness is stronger, but Sara remains present.",
       "prompt": "Offer steady company and choice about the pace.",
@@ -146,8 +146,8 @@
       "id": "mastery_sara_evenings_12",
       "skillId": "closing-after-emotional-work",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "There are a few minutes left in the imagined session.",

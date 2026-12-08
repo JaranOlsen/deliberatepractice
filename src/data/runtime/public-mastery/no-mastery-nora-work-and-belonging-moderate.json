@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-nora_moderate_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Nora bruker en konkret beskrivelse av å forberede et møte.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-nora_moderate_02",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "Et senere emosjonelt øyeblikk rommer sinne og det såre sammen.",
       "prompt": "Lytt etter begge og følg tempoet hennes.",
@@ -151,20 +151,20 @@
       "bridge": "Nora merker plass til både å verdsette og protestere.",
       "prompt": "Undersøk forskjellen hun vil ta med seg.",
       "text": "[Ettertenksom] Jeg kan elske arbeidet og protestere mot hvordan jeg ble behandlet.",
-      "suggestion": "Hva hjalp deg å gi begge deler plass?"
+      "suggestion": "Gleden over arbeidet og protesten mot behandlingen kan stå sammen. Vi kan beholde begge når vi prøver å forstå hva du ønsker av å arbeide der."
     },
     {
       "id": "mastery_nora_moderate_12",
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-nora_moderate_03",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Tiden er snart ute, med det såre fortsatt til stede.",
       "prompt": "Avslutt timen uten å gjøre det å gå til det samme som å ha løst noe.",
-      "text": "[Trist, stødig] Jeg kan gå med det såre. Ikke si at det betyr at det er avklart.",
+      "text": "[Mot slutten av timen; Trist, stødig] Jeg kan gå med det såre. Ikke si at det betyr at det er avklart.",
       "suggestion": "Vi kaller det ikke avklart. Vi kan avslutte timen og notere hvor vi fortsetter."
     }
   ]

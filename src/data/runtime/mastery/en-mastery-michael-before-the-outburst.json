@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Michael · Before the outburst",
   "orientation": "Linked moments about correction, shame and taking responsibility without condemning yourself. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -97,7 +97,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-michael_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-michael_01",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "In another moment the anger rises in the therapy room.",
@@ -160,20 +160,20 @@
       "bridge": "Michael names responsibility and a wish to be heard together.",
       "prompt": "Help him put both into his own words.",
       "text": "[Steady] The shouting was mine. So was the wish to be listened to.",
-      "suggestion": "How would you put both into words without using one to excuse the other?"
+      "suggestion": "You are naming both your responsibility for shouting and your wish to be heard. Neither has to erase the other."
     },
     {
       "id": "mastery_michael_12",
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-michael_06",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "The imagined hour ends with work still unfinished.",
       "prompt": "End without claiming the problem is fixed.",
-      "text": "[Uneasy] Don’t send me out saying everything is fixed.",
+      "text": "[Near session end; Uneasy] Don’t send me out saying everything is fixed.",
       "suggestion": "We won’t call it fixed. We can finish this hour with the work still unfinished."
     }
   ]

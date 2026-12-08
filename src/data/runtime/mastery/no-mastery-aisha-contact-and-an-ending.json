@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-aisha_05",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "Et senere øyeblikk rommer behov for kontakt og skam over behovet.",
@@ -167,13 +167,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-aisha_01",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Den tenkte timen har noen minutter igjen.",
       "prompt": "Nevn tiden tydelig og bli enige om hvordan den brukes.",
-      "text": "[Opprørt, til stede] Vi er snart ferdige. Jeg må høre det tydelig, ikke merke at du pakker sammen.",
+      "text": "[Mot slutten av timen; Opprørt, til stede] Vi er snart ferdige. Jeg må høre det tydelig, ikke merke at du pakker sammen.",
       "suggestion": "Vi har noen minutter igjen. Jeg er her i dem; vi finner ut hvordan vi vil bruke dem til avslutningen."
     }
   ]

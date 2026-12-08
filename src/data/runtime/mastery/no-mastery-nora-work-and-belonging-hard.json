@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-nora_hard_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Et konkret uttrykk knytter tegnebordet til plassen hennes der.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-nora_hard_04",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "Et senere rystet øyeblikk trenger noe kontakt uten et nytt spørsmål.",
       "prompt": "Tilby noen få vanlige ord som gir selskap.",
@@ -158,13 +158,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-nora_hard_07",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Timen slutter med en korrigering hun vil ha husket.",
       "prompt": "Behold ordene hennes som utgangspunkt til en annen gang.",
-      "text": "[Ettertenksom] Husk korrigeringen min, ikke bare den første tolkningen.",
+      "text": "[Mot slutten av timen; Ettertenksom] Husk korrigeringen min, ikke bare den første tolkningen.",
       "suggestion": "Vi noterer korrigeringen med dine ord. Hvilken formulering skal vi beholde til neste gang?"
     }
   ]

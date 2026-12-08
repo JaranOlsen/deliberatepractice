@@ -35,8 +35,8 @@ export const GLOSSARY = {
         no: ["sekundærfølelse", "sekundærfølelser", "sekundære følelser", "sekundære reaksjoner"]
       },
       definition: {
-        en: "A feeling about a feeling – for example anger that covers hurt, or shame about fear. Secondary emotions often protect against more vulnerable primary emotions, but also obscure what really needs attention.",
-        no: "En følelse om en følelse – for eksempel sinne som dekker sårhet, eller skam over å være redd. Sekundærfølelser beskytter ofte mot mer sårbare primærfølelser, men gjør det også vanskelig å merke hva som egentlig trenger oppmerksomhet."
+        en: "An emotional response to another feeling or internal reaction, such as shame about fear or hopelessness after self-attack. It may mask or interrupt another response. Determine its role from the situation and sequence: anger can also be primary adaptive protection, and shame can be primary maladaptive pain.",
+        no: "En følelsesmessig reaksjon på en annen følelse eller indre reaksjon, som skam over frykt eller håpløshet etter selvangrep. Den kan dekke over eller avbryte en annen reaksjon. Vurder rollen ut fra situasjon og rekkefølge: Sinne kan også være primær adaptiv beskyttelse, og skam kan være primær maladaptiv smerte."
       }
     },
     {

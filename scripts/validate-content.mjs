@@ -12,6 +12,7 @@ import {
   CONTENT_REGISTRY_SUMMARY,
   EXPERIMENTAL_SKILL_IDS,
   QA_FLAG_TAXONOMY,
+  REVIEW_STATUSES,
   SKILL_ORDER,
   STATEMENT_TRANSLATIONS
 } from "../src/data/index.js";
@@ -117,6 +118,26 @@ assert(fs.existsSync(acceptanceChecklistPath), "Missing artifact file: contentAc
 
 if (spotCheckPacket) {
   assert(spotCheckPacket.revision === CONTENT_REVISION, "Spot-check packet revision mismatch");
+  const expectedPriority = new Map(Object.values(CONTENT_REGISTRY).flatMap(cases =>
+    Object.values(cases).flat()).filter(meta => meta.reviewFocus && meta.reviewStatus !== REVIEW_STATUSES.APPROVED)
+    .map(meta => [meta.id, meta]));
+  const priorityItems = spotCheckPacket.priorityItems ?? [];
+  assert(priorityItems.length === expectedPriority.size, "Spot-check packet priority review coverage mismatch");
+  assert(new Set(priorityItems.map(item => item.id)).size === priorityItems.length, "Duplicate priority review item");
+  for (const item of priorityItems) {
+    const meta = expectedPriority.get(item.id);
+    assert(Boolean(meta), `Unexpected priority review item: ${item.id}`);
+    if (!meta) continue;
+    for (const key of ['skillId', 'caseId', 'reviewStatus', 'reviewPass', 'reviewFocus']) {
+      assert(item[key] === meta[key], `Priority review ${key} mismatch for ${item.id}`);
+    }
+    const canonical = BASE_PRACTICE[meta.skillId]?.cases[meta.caseId]?.statements.find(row => row.id === item.id);
+    const translation = STATEMENT_TRANSLATIONS.no?.[item.id];
+    assert(item.en?.statement === canonical?.text && item.en?.response === canonical?.suggestion,
+      `Stale English priority review text for ${item.id}`);
+    assert(item.no?.statement === translation?.text && item.no?.response === translation?.suggestion,
+      `Stale Norwegian priority review text for ${item.id}`);
+  }
   assert(spotCheckPacket.skills?.length === CANONICAL_SKILL_ORDER.length, "Spot-check packet skill coverage mismatch");
   spotCheckPacket.skills?.forEach((skillPacket) => {
     const difficulties = new Set(skillPacket.cases?.map((entry) => entry.difficulty));

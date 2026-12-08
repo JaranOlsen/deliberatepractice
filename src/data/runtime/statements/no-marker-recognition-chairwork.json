@@ -3,7 +3,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -15,7 +15,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -27,7 +27,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -39,7 +39,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -51,7 +51,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -63,7 +63,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -75,7 +75,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -87,7 +87,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -99,19 +99,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Før en date ser jeg for meg at han legger merke til alt det trengende ved meg. Jeg hører: Ikke slapp av, ikke send melding for fort, ikke la ham se rotet. Hvis han ser det, går han også.",
-      "suggestion": "Den engstelige regelmakeren prøver å beskytte deg ved å skremme deg før daten i det hele tatt skjer. Kan vi sette opp to stoler for det? Fra denne stolen gir du henne reglene og spådommene; så flytter vi til den redde siden som hører dem."
+      "suggestion": "Reglene og spådommene skremmer deg før daten skjer. Vil du prøve to stoler for å høre hvordan det skjer? Hvis du vil, sitt her som stemmen som advarer, og se deg selv for deg i den andre stolen. Si den første regelen eller spådommen til henne; så kan vi høre hvordan den virker på henne."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -123,7 +123,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -135,7 +135,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -149,7 +149,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -161,7 +161,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -173,7 +173,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -185,7 +185,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -197,7 +197,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -209,7 +209,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -221,19 +221,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Før en presentasjon sjekker jeg lysbildene hele natten, fordi én feil ville bevise at jeg ikke burde ha ansvar.",
-      "suggestion": "Bekymringen holder deg våken ved å gjøre én mulig feil til bevis på at du ikke burde ha ansvar. Kan vi gi bekymringen denne stolen noen minutter? Fortell ham nøyaktig hva én feil ville bevise; så flytter vi til siden som står under presset."
+      "suggestion": "Bekymringen holder deg våken ved å gjøre én mulig feil til bevis på at du ikke burde ha ansvar. Vil du prøve to stoler for å høre presset og hvordan det virker på deg? Hvis du vil, sitt her som stemmen som bekymrer deg, og se deg selv for deg overfor. Fortell ham hva én feil ville bevise; så bytter vi og hører hvordan han tar det imot."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -245,19 +245,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Lav stemme] Jeg skulle ønske jeg kunne si til sønnen min at jeg er redd han lærer frykt av meg. Når han skvetter av stemmen min, vil jeg si: Jeg kjenner det blikket, og jeg hater at det nå henger sammen med meg.",
-      "suggestion": "Det er noe viktig du ikke har klart å si til sønnen din. Hvis du vil, setter vi ham i den tomme stolen og sier bare den første delen: «Jeg er redd du lærer frykt av meg.» Vi holder det sakte nok til å være med både skammen og omsorgen."
+      "suggestion": "Det er noe du ikke har fått sagt om å se sønnen din skvette til. Vil du undersøke det med ham i tankene i den tomme stolen? Her prøver vi å forstå følelsene dine; sønnen din skal ikke måtte bære dem. Hvis du vil prøve, se ham for deg der og begynn med «Når jeg ser at du skvetter av stemmen min …» Vi kan stoppe etter én setning."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -269,7 +269,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -281,7 +281,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -295,7 +295,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -307,7 +307,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -319,19 +319,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Når jeg vil bli med i en samtale, strammer halsen seg, og jeg sier til meg selv at jeg må vente på den perfekte åpningen. Så går åpningen forbi, og jeg kjenner meg lettet og ydmyket samtidig.",
-      "suggestion": "Strammingen og ventingen stopper ønsket om å bli med før det når rommet. Hvis du vil, lar vi den stoppende siden ta denne stolen først: få ham til å vente på den perfekte åpningen. Så flytter vi til siden som ville bli med."
+      "suggestion": "Strammingen og ventingen ser ut til å stoppe deg fra å bli med. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, sitt her som stemmen som ber deg vente, og se deg selv for deg i den andre stolen, der du ønsker å bli med. Be ham vente på den perfekte åpningen; så kan vi bytte og høre hva det gjør med ham."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -343,7 +343,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -355,31 +355,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Når noen gir meg et kompliment, trekker jeg på skuldrene og peker på det kleine før de rekker det. Det er som om jeg må komme dit først: Ja, men jeg hørtes rar ut på slutten, så ikke se for nøye.",
-      "suggestion": "Du kommer kritikken i forkjøpet så komplimentet ikke kan nå inn. Kan vi sette opp to stoler? Fra denne stolen viser du hvordan du trekker på skuldrene, avleder og peker på det kleine; så flytter vi til siden som kanskje vil ta imot."
+      "suggestion": "Du trekker på skuldrene og peker på det kleine før komplimentet kan nå inn. Vil du prøve to stoler for å undersøke det? Hvis du vil, bruk denne stolen til siden som avleder komplimentet, og se deg selv for deg overfor. Vis skuldertrekket og si hva du sier til ham for å avvise det; så kan vi høre hvordan han tar det imot."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Før et sosialt arrangement begynner hodet mitt å ramse opp alle måtene jeg kan ydmyke meg på. Det viser meg at jeg står alene, sier feil ting, ler for sent, at alle legger merke til det. Når jeg kommer dit, prøver jeg allerede å ikke bli sett.",
-      "suggestion": "Bekymringen oversvømmer deg med ydmykelsesscener før du i det hele tatt kommer dit. Vil du gi bekymringen en stol? La den liste de fryktede øyeblikkene direkte; så flytter vi til delen som må gå inn i rommet etter å ha hørt dem."
+      "suggestion": "Bekymringen viser deg scener der du blir ydmyket, før du kommer fram. Vil du prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, sitt her som stemmen som bekymrer deg, og se deg selv for deg overfor, på vei til arrangementet. Fortell ham om den første scenen; så kan vi bytte og høre hvordan den virker på ham."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -391,31 +391,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Jeg vil si til den gamle vennen min: «Du forsvant, og jeg fikk aldri vite hvorfor.» Jeg husker fortsatt at jeg sjekket meldinger og lot som jeg hadde det fint på skolen. En del av meg synes det er dumt å bry seg nå, men en annen del vil fortsatt ha et svar.",
-      "suggestion": "Den gamle forsvinningen har fortsatt ikke fått noe svar, og en yngre del av deg sjekker fortsatt etter et. Hvis du vil, kan vi plassere ham i den tomme stolen og begynne med: «Du forsvant, og jeg fikk aldri vite hvorfor.» Så stopper vi og ser hva den yngre delen fortsatt trenger å si."
+      "suggestion": "Det er fortsatt ord og spørsmål til den vennen. Vil du prøve å si dem med ham i tankene i den tomme stolen? Hvis du vil prøve, se ham for deg der og begynn med «Du forsvant, og jeg fikk aldri vite hvorfor». Så kan vi stoppe og se hva mer du vil si, uten å anta at vi kan vite svaret hans."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Når jeg vil stille et spørsmål i timen, stirrer jeg på notatene til sjansen går forbi. Jeg vet at spørsmålet sikkert er normalt, men jeg får meg selv til å se opptatt ut til læreren går videre.",
-      "suggestion": "Den travle tausheten stopper spørsmålet før det kommer inn i rommet. Kan vi bruke to stoler i en kort runde? Fra denne stolen viser du hvordan du holder blikket hans nede og lar ham tie; så flytter vi til siden som ville spørre."
+      "suggestion": "Å se opptatt ut stopper spørsmålet fra å bli stilt. Vil du prøve to stoler for å se hvordan du gjør det? Hvis du vil, bruk denne stolen til siden som holder deg taus, og se deg selv for deg i den andre, der du ønsker å spørre. Vis hvordan du holder blikket hans på notatene, eller be ham la være å se opp. Så kan vi bytte og høre hvordan det er for ham."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -427,7 +427,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -441,19 +441,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Flatt og på vakt] Da mannen min dro, tenkte jeg: selvfølgelig gjorde han det. Hvem blir hos en som er så ødelagt?",
-      "suggestion": "Skilsmissen høres ut som en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler, én for dommen og én for siden som må høre den? Vi trenger ikke gjøre det nå. Hvis du vil prøve, sett deg først i domsstolen og si: «Du er for ødelagt til at noen blir.» Så bytter vi til siden som må ta imot det."
+      "suggestion": "Skilsmissen blir til en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler for å høre dommen og hvordan den virker på deg? Vi trenger ikke gjøre dette nå. Hvis du vil prøve, bruk denne stolen til stemmen som dømmer, og se deg selv for deg i den andre. Si de første ordene til henne; så kan vi høre hvordan hun tar dem imot."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -465,19 +465,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og på gråten] Da eksmannen min flyttet ut, gråt jeg ikke. Jeg vasket kjøkkenet og kjente ingenting, som om jeg burde vært såret, men bare var helt blank.",
-      "suggestion": "Vaskingen og blankheten ser ut til å stanse det såre før det når fram. Vil du se på hvordan du stopper deg selv med to stoler, uten å presse deg forbi det? Hvis du vil prøve, får siden som stopper én stol og den sårede siden den andre. Fra den første stolen viser du hvordan du blir blank og fortsetter å vaske. Etterpå flytter vi til den sårede siden og gir den bare noen få ord."
+      "suggestion": "Du beskriver at du blir blank og holder deg opptatt. Kan vi først se om du merker noe du gjør for å holde følelser unna? Vi trenger ikke anta at det ligger noe sårt under. Hvis du kjenner igjen at du stopper deg selv og vil undersøke det, kan vi bruke én stol til det som stopper, og se deg selv for deg i den andre. Herfra viser du bare hvordan du vender tilbake til vaskingen; vi kan stoppe uten å få fram en bestemt følelse."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -489,7 +489,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -501,19 +501,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Langsomt og flatt] Når sinnet begynner, vasker jeg benken, sjekker låsene eller skjenker et glass til følelsen forsvinner. Jeg bestemmer meg ikke for å stoppe det; jeg bare blir travel og langt borte før det får ord.",
-      "suggestion": "Vaskingen, sjekkingen og glasset ser ut til å frakte sinnet bort før det får stemme. Vil du prøve to stoler for å se hvordan du fjerner deg fra sinnet? Hvis du vil, får den travle siden én stol og sinnet den andre. Fra den første stolen viser du hvordan den får sinnet til å forsvinne. Etterpå går vi over til sinnet og gir det noen få ord, uten press."
+      "suggestion": "Du merker sinne, og så blir du travel og fjern. Vil du prøve to stoler for å undersøke hvordan det skjer, uten å måtte kjenne mer? Hvis du vil, bruk denne stolen til siden som vender seg bort, og se deg selv for deg overfor. Beskriv eller vis, uten å drikke, hvordan du vender deg mot benken eller låsene i stedet for sinnet. Så kan vi se hva du legger merke til; vi kan stoppe der."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -525,7 +525,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -537,7 +537,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -549,7 +549,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -561,7 +561,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -573,7 +573,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -587,7 +587,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -599,19 +599,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Jeg vil fortsatt si til faren min at beltet ikke gjorde meg til mann. Det gjorde meg bare redd for ham.",
-      "suggestion": "Den linjen om beltet og frykten hører rett til faren din. Hvis du vil, setter vi ham i den tomme stolen og begynner direkte: «Beltet gjorde meg ikke til mann. Det gjorde meg redd for deg.» Vi holder oss til noen få sterke linjer om gangen."
+      "suggestion": "Det er ord til faren din om beltet og frykten. Vil du prøve å si dem med ham i tankene i den tomme stolen? Du velger avstanden og hvor mye du vil si. Hvis du vil prøve, se ham for deg der og begynn med «Beltet gjorde meg ikke til mann. Det gjorde meg redd for deg». Vi kan stoppe der."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -623,7 +623,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -635,7 +635,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -647,7 +647,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -659,19 +659,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Hvis jeg lar sønnen min snakke meg imot én gang, ser jeg for meg at jeg mister all respekt i huset. Først himler han med øynene, så ser kona mi at jeg ikke har autoritet, så hører ingen på meg og jeg er ingenting der.",
-      "suggestion": "Bekymringen gjør én himling med øynene til at hele huset mister respekt for deg. Vil du prøve to stoler, én for bekymringen og én for faren som må høre den? Hvis du vil, la bekymringen si hva den frykter: først blikket fra sønnen din, så kona di som ser at du ikke har autoritet. Etterpå bytter vi og hører faren under presset."
+      "suggestion": "Bekymringen gjør én himling med øynene til at du mister all respekt hjemme. Vil du prøve to stoler for å høre spådommen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til bekymringen, og se deg selv for deg overfor. Fortell ham hva du tror vil skje etter blikket fra sønnen din; så kan vi bytte og høre hvordan han tar imot presset."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -683,31 +683,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Lav stemme] Jeg skulle ønske jeg kunne si til kona mi at jeg blir redd når hun ser på meg som om hun er redd.",
-      "suggestion": "Kona di er personen som trenger å høre dette, der frykten mellom dere kan få et navn. Vil du prøve å si det med henne i tankene i den tomme stolen? Hvis du vil, se henne for deg der og begynn langsomt med: «Jeg blir redd når du ser redd ut for meg.» Vi presser ikke fram mer enn én eller to linjer."
+      "suggestion": "Du vil sette ord på det som skjer når du ser at kona di er redd. Vil du undersøke det med henne i tankene i den tomme stolen? Her prøver vi å forstå opplevelsen din; det gjør henne ikke ansvarlig for å roe deg. Hvis du vil prøve, se henne for deg der og begynn med «Når jeg ser at du er redd for meg …» Vi kan stoppe etter én setning."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Når tårene kommer, strammer jeg kjeven og gjør dem om til varme før noen kan se dem. Hvis sinnet er der, spør ingen hva som gjorde vondt. De rygger bare, og det kjennes tryggere.",
-      "suggestion": "Tårene blir gjort om til varme før noen når inn til det såre. Vil du prøve to stoler for å se hvordan tårene blir til sinne? Hvis du vil, får siden som stopper tårene én stol og den gråtende siden den andre. Fra den første stolen viser du hvordan du strammer kjeven, blir varm og får folk til å rygge; så flytter vi til den gråtende siden."
+      "suggestion": "Du strammer kjeven og vender deg fra tårene til sinne. Vil du bruke to stoler for å forstå hvordan du stopper deg selv? Vi kan undersøke det uten å rette sinne mot noen her. Hvis du vil, sitt her som siden som stopper tårene, og se deg selv for deg overfor. Beskriv hva du gjør, eller si til ham hvorfor han ikke må gråte; så kan vi høre hvordan det virker på ham."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -719,7 +719,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -733,7 +733,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -745,7 +745,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -757,7 +757,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -769,7 +769,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -781,31 +781,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Unnskyldende] Jeg vil si til moren min: «Jeg var barnet; du skulle ha lagt merke til meg.» Når hun nå snakker om hvor ensom hun er, vil jeg si: Jeg var også ensom, men så føler jeg meg slem.",
-      "suggestion": "Barnedelen i deg retter seg mot moren din. Hvis du vil, henter vi henne inn i den tomme stolen og begynner med: «Jeg var barnet; du skulle ha lagt merke til meg.» Bare noen få ord om gangen."
+      "suggestion": "Det er ord til moren din om å være barnet som trengte å bli sett. Vil du prøve å si dem med henne i tankene i den tomme stolen? Hvis du vil, se henne for deg der og begynn med «Jeg var barnet; du skulle ha lagt merke til meg». Så kan vi stoppe. Det forplikter deg ikke til å si det til henne utenfor dette rommet."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
-      "suggestion": "Omsorgsbevegelsen legger seg over sinnet før du nesten rekker å høre det. Vil du prøve to stoler for å se hvordan omsorgen stopper sinnet? Hvis du vil, får siden som tar vare på andre én stol og sinnet den andre. Fra den første stolen viser du hvordan du smiler, spør om middag og holder huset i gang. Så flytter vi til sinnet og lar det si én enkel setning."
+      "suggestion": "Du smiler og går over til middagen akkurat når sinnet kommer. Vil du prøve to stoler for å se hvordan det stopper sinnet? Hvis du vil, bruk denne stolen til siden som går over til alles behov, og se deg selv for deg overfor med sinnet. Vis smilet og spørsmålet om middag, eller be henne legge sinnet til side. Så kan vi høre hvordan hun tar det imot."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -817,19 +817,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Jeg vil fortsatt si til eksen min: «Du dro, og likevel er det jeg som fortsatt sier unnskyld.» Jeg håndterer skjemaene, guttene, meldingene, og jeg hører meg fortsatt forklare hvorfor jeg ikke gjør nok.",
-      "suggestion": "Unnskyldningen du fortsatt bærer, retter seg mot eksen din. Vil du prøve å si det med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg der og begynn med: «Du dro, og likevel er det jeg som fortsatt sier unnskyld.» Så stopper vi og merker hva den vekker."
+      "suggestion": "Du har fortsatt noe å si til eksen din om å bli sittende igjen med både ansvaret og unnskyldningene. Vil du prøve å si det med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg der og begynn med «Du dro, og likevel er det jeg som fortsatt sier unnskyld». Så kan vi stoppe og merke hva som kommer."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -841,19 +841,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Når jeg hviler, ramser hodet opp alle som kan falle sammen uten meg. Det begynner med at moren min trenger skyss, så at guttene glemmer noe, så at huset blir kaos, og plutselig føles det å sitte stille som forsømmelse.",
-      "suggestion": "Bekymringen får hvile til å kjennes som forsømmelse ved å vise alle som kan falle sammen. Vil du gi bekymringen én stol og den utslitte siden den andre? Hvis du vil, la bekymringen fortelle hva den frykter vil skje. Så flytter vi til den utslitte siden som prøver å hvile under presset."
+      "suggestion": "Bekymringen får hvile til å kjennes som forsømmelse ved å forutsi at andre faller sammen. Vil du prøve to stoler for å høre det presset? Hvis du vil, sitt her som stemmen som bekymrer deg, og se deg selv for deg i den andre stolen, der du prøver å hvile. Fortell henne det første du frykter vil skje; så kan vi bytte og høre hvordan det virker på henne."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -865,7 +865,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -879,7 +879,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -891,19 +891,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Rasende] Jeg ser fortsatt for meg eksen min i seng med en annen. Jeg hater ham, og så hater jeg meg selv for at jeg fortsatt vil ha ham.",
-      "suggestion": "Bildet, raseriet og lengselen er fortsatt her, som noe du trenger å få sagt til ham. Hvis du vil, setter vi ham i den tomme stolen, så ordene kan gå til ham i stedet for tilbake mot deg. Begynn med: «Jeg ser deg fortsatt med henne ...»"
+      "suggestion": "Bildet vekker raseri og lengsel rettet mot eksen din. Vil du prøve å si noe til ham med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg på en avstand du velger og begynn med «Når jeg ser deg for meg med en annen …» Så kan vi stoppe. Vi trenger ikke avgjøre om bildet forteller oss hva som faktisk skjedde."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -915,7 +915,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -927,7 +927,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -939,31 +939,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Panisk] Når jeg kjenner at jeg trenger noen, begynner jeg å anklage dem før de kan dra. Jeg hører meg selv si: Greit, dra da, du brydde deg aldri uansett, mens en annen del trygler dem om å bli.",
-      "suggestion": "Den anklagende delen kommer først, så behovet ikke blir stående synlig. Vil du prøve to stoler for å se hvordan den anklagende siden holder behovet skjult? Hvis du vil, får den anklagende siden én stol og siden som trenger nærhet den andre. Fra den første stolen sier du «greit, dra da, du brydde deg aldri» direkte til siden som trenger noen; så bytter vi og hører siden som tryglet dem om å bli."
+      "suggestion": "Du begynner å trenge nærhet, og så anklager du den andre og skyver dem unna. Vil du prøve to stoler for å forstå hvordan det stopper deg fra å vise behovet? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg overfor, der du ønsker nærhet. Si til henne hvorfor hun ikke må vise at hun vil at noen skal bli; så kan vi høre hva det gjør med henne."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Hvis du ikke svarer, viser hodet mitt ti scener der jeg blir byttet ut og alle vet det. Det går fra én stille telefon til at du bestemmer at jeg er for mye, og så er alle enige om at jeg alltid var for mye.",
-      "suggestion": "Bekymringen tar én stille telefon og lager en hel historie om å bli byttet ut, helt til du blir oversvømt. Hvis du vil, gir vi bekymringen én stol og den oversvømte siden den andre. Sitt her som bekymringen og vis scenene én om gangen; så bytter vi og hører hvordan det er å ta dem inn."
+      "suggestion": "Når jeg ikke svarer, viser bekymringen deg scener der du blir byttet ut. Vi kan også snakke om det som skjer mellom oss rundt svar. Vil du først prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til stemmen som bekymrer deg, og se deg selv for deg overfor. Si én spådom til henne; så kan vi bytte. Vi kan stoppe hvis det blir for mye."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -975,7 +975,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -987,19 +987,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Når sorgen begynner å synes, ler jeg for høyt og sier: «Glem det, dette er dumt.» Så lager jeg en spøk om at jeg er dramatisk, og den gråtende delen blir stille som om den fikk en ørefik.",
-      "suggestion": "Den hånlige stemmen stenger sorgen ned før den får vise seg. Vil du la den siden ta denne stolen først, bare kort? Si «glem det, dette er dumt» til den gråtende siden; så bytter vi og gir den sørgende siden noen få beskyttede ord."
+      "suggestion": "Du ler og gjør narr av deg selv akkurat når sorgen viser seg. Vil du prøve to stoler for å forstå hvordan det stopper gråten? Hvis du vil, bruk denne stolen til den hånlige stemmen, og se deg selv for deg overfor med sorgen. Si til henne «glem det, dette er dumt», eller vis latteren; så kan vi høre hvordan det virker på henne. Vi kan stoppe når som helst."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1011,7 +1011,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1025,7 +1025,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1037,7 +1037,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1049,19 +1049,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Såret, men skarp] Jeg hater hvordan faren min gjorde alt til en prestasjon, men med en gang jeg sier det, begynner jeg å forsvare ham: han presset meg jo fordi han trodde på meg.",
-      "suggestion": "En forsvarende side kommer inn straks sinnet mot faren din viser seg, så sinnet mister stemmen sin. Hvis du vil, gir vi den forsvareren denne stolen først: forklar ham og si til David hvorfor han ikke skal være sint. Så flytter vi til den sinte siden og lar den svare uten å debattere."
+      "suggestion": "Du begynner å kjenne sinne mot faren din, og så forsvarer du ham. Vil du prøve to stoler for å se hvordan det stopper sinnet? Hvis du vil, sitt her som siden som forsvarer ham, og se deg selv for deg overfor med sinnet. Si til den siden av deg selv hvorfor han ikke bør være sint; så kan vi bytte og høre hvordan han tar det imot."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1073,7 +1073,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1085,31 +1085,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Kontrollert] Når skammen stiger, begynner jeg å ramse opp prestasjoner til jeg ikke kjenner den. Jeg går gjennom omsetningstall, forfremmelser, ting folk misunner. Det virker et øyeblikk, men så sitter jeg alene med den samme hule følelsen og enda mer forakt for at jeg trengte listen.",
-      "suggestion": "Prestasjonslisten avbryter skammen før den kan kjennes, og så kommer skammen tilbake med forakt lagt oppå. Ville det være greit å bruke to stoler? Fra denne stolen ramser du opp prestasjonene og argumenterer for å blokkere skammen; så bytter vi og hører fra den skamfulle siden som står igjen når listen tar slutt."
+      "suggestion": "Prestasjonslisten tar deg bort fra skammen et øyeblikk. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, bruk denne stolen til siden som ramser opp prestasjoner, og se deg selv for deg overfor med skammen. Fortell ham om prestasjonene du bruker for å skyve den unna; så kan vi bytte og høre hvordan det virker, uten at du må kjenne mer skam."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Hvis jeg innrømmer én feil, ser jeg for meg at alle bestemmer seg for at jeg er en bløff. Det stopper ikke ved feilen; det blir til at styret mister tilliten, kona mi sier at hun visste det, og folk innser at hele bildet var falskt.",
-      "suggestion": "Bekymringen gjør én feil til total avsløring, som om hele bildet kan falle sammen på én gang. Vil du prøve to stoler, én for bekymringen og én for siden som må høre den? Hvis du vil, la bekymringen forutsi nøyaktig hva som skjer hvis du innrømmer én feil; så bytter vi til siden som lever under de scenene."
+      "suggestion": "Bekymringen gjør én feil til scener der alt blir avslørt. Vil du prøve to stoler for å høre hvordan det presser deg? Hvis du vil, sitt her som stemmen som bekymrer deg, og se deg selv for deg overfor. Fortell ham det første du tror vil skje hvis han innrømmer en feil; så kan vi bytte og høre hvordan det er for ham."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1121,7 +1121,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1133,19 +1133,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Avvisende] Når tristhet dukker opp, analyserer jeg alles tonefall til følelsen er borte. Jeg kan gjøre en samtale med kona mi til et referat i hodet, finne inkonsekvenser, bevise poenget mitt, og da er strammingen i halsen borte.",
-      "suggestion": "Analysen flytter deg inn i en rettssal før tristheten får snakke, så strammingen forsvinner uten å bli hørt. Vil du gjøre den avbrytelsen konkret? Fra denne stolen analyserer du tonefallet hennes og flytter ham bort fra strammingen; så flytter vi til tristheten og lar den si noen direkte ord."
+      "suggestion": "Å analysere samtalen tar deg bort fra tristheten og strammingen i halsen. Vil du prøve to stoler for å undersøke hvordan du avbryter deg selv? Hvis du vil, bruk denne stolen til siden som analyserer, og se deg selv for deg overfor med tristheten. Vis hvordan du vender oppmerksomheten hans mot tonefallet hennes, eller be ham analysere i stedet for å kjenne. Så kan vi bytte og høre hvordan det virker."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1157,7 +1157,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1183,7 +1183,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1195,19 +1195,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Rasende] Selv her inne låser kjeven seg når jeg forestiller meg å si til den fosterfaren at jeg hater ham. Jeg hører: «Ikke si det. Ikke gjør det verre.»",
-      "suggestion": "Kjeven låser sinnet før det kan nå fram til ham, som om det å uttrykke det kan gjøre faren levende igjen. Hvis du vil, lar vi den låsende siden ta denne stolen først: si «ikke si det, ikke gjør det verre» direkte til ham. Så flytter vi til sinnet og gir det noen kontrollerte ord."
+      "suggestion": "Kjeven strammer seg, og du ber deg selv la være å uttrykke sinnet. Vil du bruke to stoler for å forstå hvordan du stopper deg selv, uten at du må møte fosterfaren din i tankene? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», og se deg selv for deg i den andre stolen. Si advarselen til deg selv der; så kan vi stoppe og høre hvordan den virker."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1219,7 +1219,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1231,7 +1231,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1243,19 +1243,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Hvis jeg sover tungt, er jeg redd jeg våkner tilbake der og ikke vet hvor jeg er. Så jeg lar TV-en stå på og holder meg halvvåken, som om bekymringen står vakt.",
-      "suggestion": "Bekymringen står vakt ved å gjøre søvn farlig og holde deg halvvåken. Vil du sette den vakten i denne stolen en kort runde? La den advare deg mot søvn og hva som kan skje; så bytter vi og hører fra den utslitte siden."
+      "suggestion": "Du er redd for å våkne uten å vite hvor du er, og advarslene holder deg halvvåken. Vil du prøve to stoler for å undersøke advarslene? Vi trenger ikke anta at alle søvnvanskene kommer av bekymring. Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg overfor, der du prøver å sove. Fortell ham det første du frykter vil skje; så kan vi høre hvordan det virker og ta en pause."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1267,7 +1267,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1279,19 +1279,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent og på vakt] Når søsteren min spør om fortiden, hører jeg: «Steng det ned», og så bytter jeg tema.",
-      "suggestion": "«Steng det ned»-stemmen kutter kontakten med fortiden idet søsteren din spør, før noe sårbart får vist seg. Vil du prøve en kort runde med to stoler for å se hvordan du stopper deg selv? Hvis du vil, får stemmen som stopper én stol og siden som blir spurt den andre. Fra den første stolen sier du «steng det ned» og viser hvordan du bytter tema; så flytter vi til siden som ble spurt."
+      "text": "[Anspent og på vakt] Når søsteren min spør om fortiden, har jeg lyst til å fortelle henne noe. Så hører jeg «steng av», og bytter tema før jeg får sagt det.",
+      "suggestion": "Du vil fortelle henne, og så ber du deg selv stenge av. Vil du prøve to stoler for å forstå hvordan du stopper deg selv? Det betyr ikke at du skylder søsteren din å fortelle historien. Hvis du vil, bruk denne stolen til stemmen som sier «steng av», og se deg selv for deg overfor, der du vil snakke. Gi ham den beskjeden, eller vis hvordan du bytter tema; så kan vi høre hvordan det virker."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1303,7 +1303,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",

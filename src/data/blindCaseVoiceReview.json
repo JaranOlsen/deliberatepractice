@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-10-04T23:21:52.055Z",
-  "revision": "2026-10-04-v4",
+  "generatedAt": "2026-12-08T23:33:23.051Z",
+  "revision": "2026-12-08-v7",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -1116,11 +1116,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Torn] When anger rises, I smile and ask what everyone wants for dinner. It happens so fast that I barely notice the anger until later, when I am wiping the counter too hard and imagining what I wish I had said.",
-            "response": "The caretaking move covers the anger before you can even hear it. Could we give that covering-over side this chair? Show how you smile, ask about dinner, and keep the house running; then we will move to the anger for one plain sentence."
+            "response": "You smile and turn to dinner just as anger appears. Would you try two chairs to see how that stops the anger? If you want to, use this chair for the side turning to everyone's needs and picture yourself with the anger opposite. Show the smile and the dinner question, or tell her to put her anger aside. Then we can hear how she receives that."
           },
           "no": {
             "statement": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
-            "response": "Omsorgsbevegelsen legger seg over sinnet før du nesten rekker å høre det. Vil du prøve to stoler for å se hvordan omsorgen stopper sinnet? Hvis du vil, får siden som tar vare på andre én stol og sinnet den andre. Fra den første stolen viser du hvordan du smiler, spør om middag og holder huset i gang. Så flytter vi til sinnet og lar det si én enkel setning."
+            "response": "Du smiler og går over til middagen akkurat når sinnet kommer. Vil du prøve to stoler for å se hvordan det stopper sinnet? Hvis du vil, bruk denne stolen til siden som går over til alles behov, og se deg selv for deg overfor med sinnet. Vis smilet og spørsmålet om middag, eller be henne legge sinnet til side. Så kan vi høre hvordan hun tar det imot."
           }
         }
       ]
@@ -1175,11 +1175,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Flat and guarded] When my husband left, I thought, of course he did. Who would stay with someone this damaged?",
-            "response": "The divorce becomes a harsh verdict that says you are too damaged to stay with. If it feels safe enough, can we give that verdict one chair and the side carrying it the other? Start from the verdict chair and say, 'you are too damaged for anyone to stay.' Then we will move to the side carrying it."
+            "response": "The divorce becomes a harsh verdict that says you are too damaged for anyone to stay. Would you try two chairs to hear that verdict and its effect? We do not have to do this now. If you want to try, use this chair for the judging voice and picture yourself in the other. Say its first words to her; then we can hear how she receives them."
           },
           "no": {
             "statement": "[Flatt og på vakt] Da mannen min dro, tenkte jeg: selvfølgelig gjorde han det. Hvem blir hos en som er så ødelagt?",
-            "response": "Skilsmissen høres ut som en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler, én for dommen og én for siden som må høre den? Vi trenger ikke gjøre det nå. Hvis du vil prøve, sett deg først i domsstolen og si: «Du er for ødelagt til at noen blir.» Så bytter vi til siden som må ta imot det."
+            "response": "Skilsmissen blir til en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler for å høre dommen og hvordan den virker på deg? Vi trenger ikke gjøre dette nå. Hvis du vil prøve, bruk denne stolen til stemmen som dømmer, og se deg selv for deg i den andre. Si de første ordene til henne; så kan vi høre hvordan hun tar dem imot."
           }
         },
         {

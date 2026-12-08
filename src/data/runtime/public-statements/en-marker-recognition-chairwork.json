@@ -3,7 +3,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -15,7 +15,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -27,7 +27,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -39,7 +39,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -51,7 +51,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -63,7 +63,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -75,7 +75,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -87,7 +87,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -99,19 +99,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] Before a date, I picture him noticing every needy thing about me. I hear, Do not relax, do not text too soon, do not let him see the mess. If he sees it, he will leave too.",
-      "suggestion": "The anxious rule-maker is trying to protect you by frightening you before the date even happens. Could we set up two chairs for that? From this chair, give her the rules and predictions; then we will move to the frightened side hearing them."
+      "suggestion": "The rules and predictions frighten you before the date happens. Would you try two chairs to hear how that happens? If you want to, sit here as the voice giving the warnings and picture yourself in the other chair. Tell her the first rule or prediction; then we can hear how it affects her."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -123,7 +123,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -135,7 +135,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -149,7 +149,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -161,7 +161,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -173,7 +173,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -185,7 +185,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -197,7 +197,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -209,7 +209,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -221,19 +221,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Worried] Before a presentation, I check the deck all night because one mistake would prove I should not be in charge.",
-      "suggestion": "The worry keeps you awake by turning one possible mistake into proof that you should not be in charge. Could we give that worry this chair for a few minutes? Tell him exactly what one mistake would prove; then we will move to the pressured side."
+      "suggestion": "The worry keeps you awake by turning one possible mistake into proof that you should not be in charge. Would you try two chairs to hear that pressure and its effect? If you agree, sit here as the worrying voice and picture yourself opposite. Tell him what one mistake would prove; then we will switch and hear how he receives it."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -245,19 +245,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Low voice] I wish I could tell my son I am scared he is learning fear from me. When he flinches at my voice, I want to say, I know that look, and I hate that it is now connected to me.",
-      "suggestion": "There is something important you have not been able to say to your son. If you are willing, let's place him in the empty chair and say just the first part: 'I am scared you are learning fear from me.' We will keep it slow enough to stay with the shame and care."
+      "suggestion": "There is something you have not been able to say about seeing your son flinch. Would you explore it with him imagined in the empty chair? This is for understanding your feelings here; your son does not have to carry them. If you want to try, picture him there and begin with 'When I see you flinch at my voice…' We can pause after one sentence."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -269,7 +269,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -281,7 +281,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -295,7 +295,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -307,7 +307,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -319,19 +319,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] When I want to join a conversation, my throat tightens and I tell myself to wait for the perfect opening. Then the opening passes, and I feel relieved and humiliated at the same time.",
-      "suggestion": "The tightening and waiting stop your wish to join before it reaches the room. If you are willing, let the stopping side take this chair first: make him wait for the perfect opening. Then we will move to the side that wanted to join."
+      "suggestion": "The tightening and waiting seem to stop you from joining in. Would you try two chairs to explore how you do that? If you want to, sit here as the voice telling you to wait and picture yourself wanting to join in the other chair. Tell him to wait for the perfect opening; then we can switch and hear what that does to him."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -343,7 +343,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -355,31 +355,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] When someone compliments me, I shrug and point out the awkward part before they can. It is like I have to get there first: Yeah, but I sounded weird at the end, so please do not look too closely.",
-      "suggestion": "You get to the criticism first so the compliment cannot reach you. Could we set up two chairs? From this chair, show how you shrug, deflect, and point out the awkward part; then we will move to the side that might want to receive it."
+      "suggestion": "You shrug and point out the awkward part before the compliment can reach you. Would you try two chairs to explore that? If you want to, use this chair for the side deflecting the compliment and picture yourself opposite. Show the shrug and say what you tell him to turn it away; then we can hear how he receives that."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Worried] Before a group event, my mind starts listing every way I could humiliate myself. It shows me standing alone, saying the wrong thing, laughing too late, everyone noticing. By the time I get there, I am already trying not to be seen.",
-      "suggestion": "The worry floods you with humiliation scenes before you even arrive. Would you be willing to give that worry a chair? Let it list the feared moments directly; then we will move to the part that has to walk into the room after hearing them."
+      "suggestion": "The worry shows you humiliation scenes before you arrive. Would you try two chairs to hear the worry and its effect? If you agree, sit here as the worrying voice and picture yourself opposite, about to go to the event. Tell him the first feared scene; then we can switch and hear how it affects him."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -391,31 +391,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] I want to tell my old friend, You disappeared and I never knew why. I still remember checking messages and pretending I was fine at school. Part of me thinks it is stupid to care now, but another part still wants an answer.",
-      "suggestion": "The old disappearance still has no answer, and a younger part of you is still checking for one. If you are willing, let's place him in the empty chair and start with, 'you disappeared and I never knew why.' Then we will pause and see what the younger part still needs to say."
+      "suggestion": "There are still words and questions for that friend. Would you try saying them with him imagined in the empty chair? If you want to try, picture him there and begin with 'You disappeared and I never knew why.' Then we can pause and see what else you want to say, without assuming we can know his answer."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] When I want to ask a question in class, I stare at my notes until the chance passes. I know the question is probably normal, but I make myself look busy until the professor moves on.",
-      "suggestion": "That busy-looking silence stops the question before it enters the room. Could we use two chairs for a short round? From this chair, show how you keep him looking down and silent; then we will move to the side that wanted to ask."
+      "suggestion": "Looking busy stops the question from being asked. Would you try two chairs to see how you do that? If you want to, use this chair for the side keeping you silent and picture yourself wanting to ask in the other. Show how you keep his eyes on the notes, or tell him not to look up. Then we can switch and hear what that is like for him."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -427,7 +427,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",

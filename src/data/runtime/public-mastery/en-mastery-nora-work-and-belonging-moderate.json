@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Nora · Work and belonging",
   "orientation": "Twelve linked moments about exclusion, valued work and having a voice. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-nora_moderate_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Nora uses a concrete description of preparing for a meeting.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-nora_moderate_02",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "A later emotional moment holds anger and hurt together.",
       "prompt": "Listen for both and follow her pace.",
@@ -151,20 +151,20 @@
       "bridge": "Nora notices room for both valuing and objecting.",
       "prompt": "Explore the distinction she wants to carry forward.",
       "text": "[Thoughtful] I can love the work and object to how I was treated.",
-      "suggestion": "What helped those two things have room together?"
+      "suggestion": "Your love of the work and your objection to the treatment can stand together. We can keep both in how we understand what you want from working there."
     },
     {
       "id": "mastery_nora_moderate_12",
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-nora_moderate_03",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Time is nearly over, with the hurt still present.",
       "prompt": "End the hour without equating leaving with resolution.",
-      "text": "[Sad, steady] I can leave with the hurt. Don’t tell me that means it’s settled.",
+      "text": "[Near session end; Sad, steady] I can leave with the hurt. Don’t tell me that means it’s settled.",
       "suggestion": "We won’t call it settled. We can end this hour and mark where to continue."
     }
   ]

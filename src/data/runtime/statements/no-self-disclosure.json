@@ -3,7 +3,7 @@
     {
       "id": "dp_self-disclosure_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -15,31 +15,31 @@
     {
       "id": "dp_self-disclosure_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Du blir sikkert lei av å høre meg gråte over ham hver uke.",
-      "suggestion": "Tårene dine gjør meg ikke lei av deg. Jeg kjenner omsorg for hvor alene dette blir for deg, og jeg vil at den alenheten skal få selskap her. Slipp det inn bare så mye som kjennes trygt."
+      "suggestion": "Jeg er fortsatt interessert i det du går gjennom. Du trenger ikke slutte å gråte eller komme med en annen historie for å beholde oppmerksomheten min."
     },
     {
       "id": "dp_self-disclosure_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Når jeg gråter og du blir stille, blir jeg redd for at tårene mine får deg til å trekke deg unna.",
-      "suggestion": "Tårene dine får meg ikke til å trekke meg unna. Når du gråter, kjenner jeg meg nær og varsom, ikke fjern. La oss legge merke til delen av deg som ventet at jeg skulle gå."
+      "suggestion": "Det du forteller går inn på meg, også når jeg er stille. Jeg vil være her med deg, og jeg vil gjerne høre hvordan stillheten min kjennes for deg."
     },
     {
       "id": "dp_self-disclosure_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -51,7 +51,7 @@
     {
       "id": "dp_self-disclosure_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -63,7 +63,7 @@
     {
       "id": "dp_self-disclosure_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -75,7 +75,7 @@
     {
       "id": "dp_self-disclosure_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -87,31 +87,31 @@
     {
       "id": "dp_self-disclosure_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Er du i et forhold? Får det deg til å dømme meg?",
-      "suggestion": "Detaljer om min relasjon holder jeg private her, og jeg kan si tydelig at jeg ikke dømmer deg. Jeg er interessert i hva det betyr for deg å spørre meg om dette, og hva du er redd jeg kan se i deg."
+      "suggestion": "Jeg vil holde mitt eget kjærlighetsliv privat her. Jeg ser ikke ned på deg fordi du savner ham, og jeg vil gjerne forstå hva du er redd for at jeg tenker."
     },
     {
       "id": "dp_self-disclosure_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Jeg hater at jeg trenger noen, og å trenge deg gjør meg blottstilt.",
-      "suggestion": "Når jeg hører det, kjenner jeg ømhet for hvor risikabelt det er for deg å trenge noen. Jeg trekker meg ikke unna behovet; vi kan legge merke til delen av deg som forventer at det skal koste deg."
+      "text": "[Skamfull, ser ned] Jeg ba søsteren min bli. Hun sa ja. Jeg føler meg fortsatt som en byrde fordi jeg trenger henne.",
+      "suggestion": "Når jeg hører at du ba om selskap, blir jeg berørt av hvor mye mot det krevde å la noen få vite at du trengte dem. Jeg er glad for at du kan ta med det behovet hit også."
     },
     {
       "id": "dp_self-disclosure_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -123,7 +123,7 @@
     {
       "id": "dp_self-disclosure_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -135,21 +135,21 @@
     {
       "id": "dp_self-disclosure_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Ser på terapeuten] Du smilte da jeg sa at jeg gikk på kino alene. Ble du glad, eller var det bare for å oppmuntre meg?",
-      "suggestion": "Jeg ble glad for å høre at du hadde en kveld du likte. Smilet var ekte; du trenger ikke fortsette å gjøre fremskritt for å fortjene det. Hvordan var det å legge merke til det?"
+      "suggestion": "Jeg ble glad da du fortalte at du hadde gått på kino. Det er min reaksjon, ikke en vurdering av hvordan kvelden var for deg. Jeg vil gjerne høre hvordan du faktisk hadde det."
     }
   ],
   "case-michael": [
     {
       "id": "dp_self-disclosure_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -161,7 +161,7 @@
     {
       "id": "dp_self-disclosure_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -173,19 +173,19 @@
     {
       "id": "dp_self-disclosure_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent] Du tenker sikkert at det er jeg som er problemet hjemme, sånn som alle andre.",
-      "suggestion": "Jeg ser ikke på deg som problemet. Jeg kjenner hvor mye smerte som ligger under varmen, og jeg vil at vi holder oss nær det uten å gjøre deg til problemet."
+      "text": "[Lavt] Jeg sa til sønnen min at ropingen var mitt ansvar. Jeg ville at han skulle vite at han ikke hadde fått meg til å gjøre det.",
+      "suggestion": "Jeg blir berørt av å høre at du tar ansvar for ropingen uten å legge skylden på ham. Jeg vil at vi tar vare på både tryggheten hans og ønsket ditt om å reagere annerledes."
     },
     {
       "id": "dp_self-disclosure_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -197,7 +197,7 @@
     {
       "id": "dp_self-disclosure_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -209,7 +209,7 @@
     {
       "id": "dp_self-disclosure_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -221,43 +221,43 @@
     {
       "id": "dp_self-disclosure_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Fast] Du ser rolig ut mens jeg forteller om ropingen hjemme; går noe av dette egentlig inn på deg?",
-      "suggestion": "Ja, det går inn på meg. Jeg holder meg rolig med vilje, så vi kan fortsette å se på det uten at noen av oss trekker seg unna; roen min er stødighet, ikke avstand."
+      "suggestion": "Ja, det går inn på meg. Jeg prøver å være stødig mens vi ser på det sammen, men roen min kan oppleves annerledes for deg. Jeg vil gjerne høre hvordan den virker på deg."
     },
     {
       "id": "dp_self-disclosure_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Utfordrende] Respekterer du det å jobbe med en som blir så opphetet som meg?",
-      "suggestion": "Jeg respekterer å jobbe med deg. Jeg kjenner alvoret bak direkteheten din og prisen du prøver å se på, og jeg vil gi rom til hvor vanskelig respekt fra meg kan være å ta inn."
+      "text": "[Utfordrende] Respekterer du meg når jeg blir så opphetet?",
+      "suggestion": "Jeg respekterer deg. Jeg vil forstå sinnet ditt og hvordan det virker, uten å redusere deg til det. Jeg vil gjerne høre hvordan det er for deg å få det svaret fra meg."
     },
     {
       "id": "dp_self-disclosure_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nysgjerrig] Er du gift? Jeg lurer på om du tar med deg sinnet hjem.",
-      "suggestion": "Detaljer om min relasjon holder jeg private her, og jeg vet noe om arbeidet med å roe ned sinne før det renner over i relasjoner. Jeg ser ikke på ditt sinne fra avstand. La oss legge merke til hvorfor det er viktig for deg å vite."
+      "suggestion": "Jeg vil holde mitt eget kjærlighetsliv privat her. Jeg kjenner sinne fra mitt eget liv, og jeg har ansvar for hvordan jeg uttrykker det. Hva er det du håper å forstå om meg?"
     },
     {
       "id": "dp_self-disclosure_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -269,7 +269,7 @@
     {
       "id": "dp_self-disclosure_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -281,7 +281,7 @@
     {
       "id": "dp_self-disclosure_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -295,7 +295,7 @@
     {
       "id": "dp_self-disclosure_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -307,31 +307,31 @@
     {
       "id": "dp_self-disclosure_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Jeg spør om du noen gang føler deg utilpass fordi jeg føler meg som en fremmed her.",
-      "suggestion": "Jeg kjenner også til det å føle seg utilpass, og det gjør at jeg vil gå varsomt fram her sammen med deg. Kanskje gjør det dette litt mindre ensomt, eller kanskje ikke ennå."
+      "suggestion": "Jeg kjenner også til det å føle seg utilpass, og det gjør at jeg vil gå varsomt fram her sammen med deg. Kanskje gjør det dette litt mindre ensomt, eller kanskje ikke."
     },
     {
       "id": "dp_self-disclosure_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Lang pause] Når jeg pauser for lenge, ser jeg for meg at du tenker at jeg er kjedelig.",
-      "suggestion": "Jeg opplever deg ikke som kjedelig. Jeg kjenner meg nysgjerrig og sammen med deg, også i pausene; pausene får meg ikke til å forsvinne."
+      "suggestion": "Jeg opplever deg ikke som kjedelig. Jeg er nysgjerrig på det du forteller og er her med deg, også i pausene. Du trenger ikke fylle dem for min skyld."
     },
     {
       "id": "dp_self-disclosure_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -343,31 +343,31 @@
     {
       "id": "dp_self-disclosure_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Da jeg droppet festen, ble du skuffet over meg eller tenkte at jeg unngikk for mye igjen?",
-      "suggestion": "Nei. Jeg kjenner ikke skuffelse. Jeg merker hvor mye den festen krevde av hele systemet ditt, og jeg vil at svaret mitt møter delen som venter på karakter."
+      "suggestion": "Jeg kjenner ikke skuffelse over deg. Jeg vil forstå hva som skjedde da du bestemte deg for ikke å gå, fremfor å gi deg en karakter for det."
     },
     {
       "id": "dp_self-disclosure_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Nølende] Blir du utålmodig når jeg blir stille og ikke finner ord?",
-      "suggestion": "Jeg merker et ønske om å hjelpe deg å finne ordene, men jeg vil ikke at det ønsket blir til press. Jeg velger å gi pausen litt plass. Hvordan er det for deg?"
+      "text": "[Lavt] Jeg har en halv setning. Resten har jeg ikke ennå.",
+      "suggestion": "Jeg merker et ønske om å hjelpe deg å finne ordene, men jeg vil ikke at det ønsket blir til press. Jeg velger å gi pausen litt plass."
     },
     {
       "id": "dp_self-disclosure_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -379,7 +379,7 @@
     {
       "id": "dp_self-disclosure_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -391,7 +391,7 @@
     {
       "id": "dp_self-disclosure_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -403,7 +403,7 @@
     {
       "id": "dp_self-disclosure_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -415,7 +415,7 @@
     {
       "id": "dp_self-disclosure_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -427,7 +427,7 @@
     {
       "id": "dp_self-disclosure_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -441,7 +441,7 @@
     {
       "id": "dp_self-disclosure_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -453,7 +453,7 @@
     {
       "id": "dp_self-disclosure_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -465,7 +465,7 @@
     {
       "id": "dp_self-disclosure_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -477,31 +477,31 @@
     {
       "id": "dp_self-disclosure_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Langsomt og flatt] Har du jobbet med traumer som mine før, eller er jeg for avstengt for dette?",
-      "suggestion": "Ja, jeg har arbeidet med traumer før, og jeg ser ikke avstengningen din som en feil. Jeg vil også si fra hvis jeg tenker at vi trenger mer støtte. Avstengningen din gjør ikke dette umulig for meg."
+      "suggestion": "[Bruk opplysningene om erfaring og støtte bare hvis de stemmer for deg; ellers svarer du ut fra din faktiske bakgrunn.] Ja, jeg har arbeidet med traumer før, og jeg ser ikke avstengningen din som en feil. Jeg vil også si fra hvis jeg tenker at vi trenger mer støtte. Avstengningen din gjør ikke dette umulig for meg."
     },
     {
       "id": "dp_self-disclosure_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Fjern] Etter at du har hørt hva som skjedde, tenker du mindre om meg eller ser meg som ødelagt?",
-      "suggestion": "Jeg tenker ikke mindre om deg. Jeg kjenner sorg over det du har båret, og respekt for hvor varsomt du har overlevd."
+      "suggestion": "Jeg tenker ikke mindre om deg. Jeg blir trist når jeg hører hva du har vært gjennom, og jeg vil forstå deg uten å la det definere hele deg."
     },
     {
       "id": "dp_self-disclosure_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -513,7 +513,7 @@
     {
       "id": "dp_self-disclosure_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -525,31 +525,31 @@
     {
       "id": "dp_self-disclosure_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Tror du vennligheten din vil gjøre meg verre eller mer avhengig?",
-      "suggestion": "Jeg vil ikke at vennligheten min skal presse fram noe eller gjøre deg avhengig av meg. Jeg vil at omsorg her skal være noe de beskyttende delene dine kan teste, mens du beholder valget."
+      "suggestion": "Jeg ønsker at omsorgen her skal støtte deg, ikke ta valgene fra deg. Jeg vil ikke ta for gitt at den hjelper. Vi kan sammen legge merke til hvordan den virker på deg."
     },
     {
       "id": "dp_self-disclosure_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Langsomt og flatt] Når jeg blir blank, er du redd for at jeg holder på å bryte sammen?",
-      "suggestion": "Jeg er ikke redd for at du skal bryte sammen med meg. Jeg er klar til å senke farten med en gang du trenger det, og du trenger ikke holde deg samlet for min skyld."
+      "text": "[Mykt] Venninnen min satte suppe utenfor døren. Jeg lot den stå i stedet for å si at jeg hadde det fint. Det kjentes som å innrømme noe.",
+      "suggestion": "Jeg blir berørt av å høre hva den lille handlingen betydde for deg. Vi trenger ikke gjøre den større."
     },
     {
       "id": "dp_self-disclosure_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -561,7 +561,7 @@
     {
       "id": "dp_self-disclosure_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -573,7 +573,7 @@
     {
       "id": "dp_self-disclosure_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -587,7 +587,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -599,7 +599,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -611,7 +611,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -623,31 +623,31 @@
     {
       "id": "dp_self-disclosure_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Du ser sikkert på meg og ser bare enda en sint fyr.",
-      "suggestion": "Jeg ser ikke bare sinne. Jeg kjenner stoltheten, såretheten og lojaliteten som kommer så fort under det. For meg er du mer enn enda en sint fyr."
+      "suggestion": "Jeg ser ikke bare sinne når jeg ser på deg. Jeg er interessert i det som betyr noe for deg, og i hvordan disse øyeblikkene er for deg. Jeg vil ikke redusere deg til en merkelapp."
     },
     {
       "id": "dp_self-disclosure_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Er du tøff nok til å sitte med meg når jeg blir så sint?",
-      "suggestion": "Jeg kjenner meg stødig nok til å sitte med sinnet ditt. Jeg er ikke her for å overkjøre deg eller bli overkjørt av deg; dette trenger ikke bli en konkurranse. Vi kan bruke stødigheten min til å forstå hva sinnet beskytter."
+      "suggestion": "Jeg er villig til å høre på sinnet ditt, og jeg sier fra hvis vi trenger en pause eller må endre måten vi jobber på. Jeg vil ikke at dette skal være en test på hvem av oss som er tøffest."
     },
     {
       "id": "dp_self-disclosure_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -659,7 +659,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -671,19 +671,19 @@
     {
       "id": "dp_self-disclosure_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nysgjerrig] Er du gift, og mister du noen gang besinnelsen med folk du er glad i?",
-      "suggestion": "Detaljer om min relasjon holder jeg private her, og jeg kan si at sinne er menneskelig for meg. Jeg sitter ikke over ditt i fordømmelse. Vi kan legge merke til hva privatheten og ærligheten hver for seg vekker i deg."
+      "suggestion": "[Bruk personlige opplysninger bare hvis de er sanne og nyttige her; en kort, ærlig grense om privatlivet er også gyldig.] Jeg er gift. Jeg har noen ganger snakket for skarpt til noen jeg er glad i, og jeg har ansvar for hvordan det har påvirket dem. Jeg tar ikke for gitt at min erfaring er den samme som din. Hvordan er det for deg å høre dette?"
     },
     {
       "id": "dp_self-disclosure_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -695,7 +695,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -707,33 +707,33 @@
     {
       "id": "dp_self-disclosure_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
-      "text": "[Følger nøye med] Du ble stille da jeg sa at datteren min skvatt. Endret det hva du tenker om meg?",
-      "suggestion": "Jeg ble bekymret for hvordan det øyeblikket var for dere begge. Jeg vil ta frykten hennes på alvor og fortsette å snakke med deg om det. Du følger med på om jeg kan gjøre det uten å se deg bare gjennom det ene øyeblikket."
+      "text": "[Rystet] Datteren min skvatt da jeg hevet stemmen. Jeg så det og senket stemmen. Jeg får ikke glemt det blikket.",
+      "suggestion": "Jeg blir bekymret for hvordan det var for henne, og jeg vil fortsette å snakke med deg om det. Frykten hennes er viktig her, uten at vi gjør det ene øyeblikket til hele deg."
     },
     {
       "id": "dp_self-disclosure_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Usikker] Vil du egentlig høre om det som går bra også? Jeg fikset sykkelen hennes, og vi hadde en fin ettermiddag. Høres ikke akkurat ut som noe å ta opp i terapi.",
-      "suggestion": "Ja, det vil jeg høre om. Jeg er opptatt av de øyeblikkene du kjenner kontakt med henne, også dem som går bra. Jeg vil gjerne høre hvordan den ettermiddagen var for deg."
+      "suggestion": "Ja, det vil jeg høre om. Jeg er interessert i både øyeblikkene du kjenner kontakt med henne, og dem som er vanskelige. Jeg vil gjerne høre hvordan den ettermiddagen var for deg."
     }
   ],
   "case-nina": [
     {
       "id": "dp_self-disclosure_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -745,7 +745,7 @@
     {
       "id": "dp_self-disclosure_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -757,7 +757,7 @@
     {
       "id": "dp_self-disclosure_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -769,7 +769,7 @@
     {
       "id": "dp_self-disclosure_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -781,31 +781,31 @@
     {
       "id": "dp_self-disclosure_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Når jeg gråter sånn, blir du utilpass med meg?",
-      "suggestion": "Tårene dine gjør meg ikke utilpass med deg. Jeg kjenner meg nærmere deg når de kommer, fordi de lar meg møte noe av det du vanligvis bærer alene."
+      "suggestion": "Det er greit for meg å være her med deg mens du gråter. Jeg kjenner omsorg for deg. Du trenger ikke vise mer eller mindre følelse for min skyld."
     },
     {
       "id": "dp_self-disclosure_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Splittet] Når jeg ber om hjelp, blir jeg en belastning for deg også?",
-      "suggestion": "Du blir ikke en belastning for meg når du ber om hjelp. Jeg er bekymret for hvor alene du er med så mye ansvar. Den bekymringen er mitt ansvar. Du trenger ikke ta vare på den."
+      "text": "[Splittet] Jeg ba søsteren min ordne middagen denne gangen. Så brukte jeg ettermiddagen på å tenke på hvordan jeg kunne gjøre det godt igjen.",
+      "suggestion": "Når jeg hører at du gir plass til ditt eget behov, blir jeg glad for at det får være her. Jeg vil ikke at du skal måtte gjøre deg fortjent til den plassen ved å ta vare på meg."
     },
     {
       "id": "dp_self-disclosure_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -817,19 +817,19 @@
     {
       "id": "dp_self-disclosure_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Mistenksom] Blir du lei av at jeg beklager hver gang jeg trenger noe?",
-      "suggestion": "Du gjør meg ikke lei. Jeg kjenner varme for behovene du stadig beklager, og vi kan gå sakte med hvor vanskelig den varmen er å ta inn."
+      "suggestion": "Jeg blir ikke lei av deg. Jeg kjenner varme overfor deg og er opptatt av det du trenger. Jeg vil gjerne høre hvordan det er for deg å få det svaret."
     },
     {
       "id": "dp_self-disclosure_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -841,7 +841,7 @@
     {
       "id": "dp_self-disclosure_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -853,19 +853,19 @@
     {
       "id": "dp_self-disclosure_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Unnskyldende] Jeg la merke til at du trakk pusten da jeg sa ja til enda en tjeneste. Er du skuffet over meg?",
-      "suggestion": "Jeg er ikke skuffet over deg. Jeg la merke til hvor fort din egen slitenhet forsvant fra samtalen, og jeg ville senke tempoet sammen med deg. Det virker som det at jeg trakk pusten, gjorde deg redd for at du hadde skuffet meg også."
+      "suggestion": "Jeg var ikke skuffet over deg. Jeg trakk pusten for å senke mitt eget tempo før jeg svarte. Jeg er glad du spurte, fremfor å måtte gjette på hva det betydde."
     },
     {
       "id": "dp_self-disclosure_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -879,7 +879,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -891,7 +891,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -903,19 +903,19 @@
     {
       "id": "dp_self-disclosure_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Nølende] Skremte jeg deg da jeg sa jeg ville skade meg?",
-      "suggestion": "Du skremte meg ikke bort. Jeg ble bekymret fordi tryggheten din betyr noe, og jeg er fortsatt her sammen med deg. Bekymringen min betyr varsom nærhet, ikke avstand."
+      "text": "[Etter at sikkerheten er vurdert og støtte er avtalt; Nølende] Skremte jeg deg da jeg sa jeg ville skade meg?",
+      "suggestion": "Du skremte meg ikke bort. Jeg ble bekymret fordi tryggheten din betyr noe, og jeg er fortsatt her med deg. Jeg vil gjerne vite hvordan du opplevde bekymringen min."
     },
     {
       "id": "dp_self-disclosure_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -927,7 +927,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -939,19 +939,19 @@
     {
       "id": "dp_self-disclosure_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Når jeg blir så intens, synes du jeg er for mye?",
-      "suggestion": "Jeg tar smerten din på alvor og vil forstå den uten at du må skjule hvor sterk den er. Jeg vil også være tydelig på grensene mine. Hva hører du i det?"
+      "text": "[Skamfull, lavt] Jeg savner selskapet her mellom timene. Jeg hater hvor mye jeg vil ha det.",
+      "suggestion": "Jeg kjenner omsorg for deg når du sier hvor mye dette selskapet betyr. Jeg kan være her med det ønsket i timene våre; du trenger ikke gjøre det mindre for min skyld."
     },
     {
       "id": "dp_self-disclosure_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -963,31 +963,31 @@
     {
       "id": "dp_self-disclosure_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Er du skuffet over meg, eller sier du det bare ikke?",
-      "suggestion": "Skuffelse er ikke det jeg bærer på. Jeg kjenner takknemlighet for at du lar meg se hva som skjer, og vi kan legge merke til hvor raskt du ventet skuffelse fra meg."
+      "suggestion": "Jeg kjenner ikke skuffelse. Jeg setter pris på at du spør meg direkte. Jeg vil gjerne høre hvordan det er for deg å få det svaret."
     },
     {
       "id": "dp_self-disclosure_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Anklagende] Du var to minutter forsinket igjen. Merker du i det hele tatt hva det gjør med meg, eller betyr det bare ingenting for deg?",
-      "suggestion": "Jeg la merke til at jeg var forsinket, og jeg beklager. Det var ikke ingenting for meg. Jeg kan se for meg at det traff som om du ikke betydde noe; la oss være med det som skjedde i deg da jeg ikke var her presis."
+      "suggestion": "Jeg var forsinket igjen, og jeg beklager. Jeg er bekymret for virkningen det har på deg, og det er mitt ansvar å gjøre noe med det. Jeg vil gjerne høre hvordan det var for deg å vente."
     },
     {
       "id": "dp_self-disclosure_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -999,7 +999,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1011,7 +1011,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1025,7 +1025,7 @@
     {
       "id": "dp_self-disclosure_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1037,55 +1037,55 @@
     {
       "id": "dp_self-disclosure_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Utfordrende] Vil du faktisk jobbe med en som kan høres så arrogant ut som meg?",
-      "suggestion": "Ja, jeg er villig og engasjert i å jobbe med deg. Jeg blir interessert i det som står på spill under fasaden og arrogansen; legg merke til hva som lander først, interessen eller tvilen."
+      "suggestion": "Jeg ønsker å jobbe med deg. Jeg er interessert i det som betyr noe for deg, også hvordan det er å spørre om jeg vil ha deg her. Jeg vil ikke redusere deg til hvordan du kan høres ut."
     },
     {
       "id": "dp_self-disclosure_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Flau] En del av meg vil at du skal være imponert, og det er flaut å innrømme.",
-      "suggestion": "Det jeg kjenner sterkest er interesse for deg, ikke et behov for å bli imponert. Jeg setter også pris på at du sier den flaue delen direkte; ærligheten interesserer meg mer enn prestasjonen."
+      "suggestion": "Jeg er interessert i deg, og jeg setter pris på at du forteller om ønsket om å imponere meg. Du trenger ikke legge bort det ønsket eller prestere for å få oppmerksomheten min."
     },
     {
       "id": "dp_self-disclosure_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Utfordrende] Vær ærlig—tenker du at jeg er problemet i alle rom jeg går inn i?",
-      "suggestion": "Jeg holder ikke deg som problemet. Jeg kjenner hvor raskt skam og forsvar går på hos deg; det mønsteret kan vi legge merke til uten å gjøre deg til problemet."
+      "suggestion": "Jeg ser ikke på deg som et problem. Jeg vil forstå hva som skjer mellom deg og andre, også ditt eget bidrag, uten å redusere deg til en merkelapp."
     },
     {
       "id": "dp_self-disclosure_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Avvisende] Når du ser på meg sånn, lurer jeg på om du synes synd på meg. Gjør du det?",
-      "suggestion": "Jeg synes ikke synd på deg. Jeg kjenner bekymring og respekt for hvor vanskelig det er å la disse sidene bli sett. Hva skjer når jeg skiller bekymring fra medlidenhet?"
+      "suggestion": "Jeg synes ikke synd på deg. Jeg kjenner omsorg og respekt for hvor vanskelig det er å la disse sidene bli sett. Hva skjer når jeg skiller omsorg fra medlidenhet?"
     },
     {
       "id": "dp_self-disclosure_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1097,19 +1097,19 @@
     {
       "id": "dp_self-disclosure_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Såret, men skarp] Skammer du deg noen gang over å ta feil, eller er den svakheten bare min?",
-      "suggestion": "Jeg kjenner også skam rundt å ta feil i mitt eget liv, og det hjelper meg å respektere hvor hett det er for deg, ikke avfeie det som svakhet. Jeg står ikke over deg i den kampen."
+      "text": "[Såret, lavere] Jeg gjorde én feil i et møte og brukte ettermiddagen på å prøve å få den til å forsvinne. Jeg hater at jeg skammer meg så mye over én feil.",
+      "suggestion": "Jeg kjenner også skam over å ta feil i mitt eget liv. Det hjelper meg å ta på alvor hvor vondt det er for deg, uten å avfeie det som svakhet. Jeg står ikke over deg i den kampen."
     },
     {
       "id": "dp_self-disclosure_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1121,43 +1121,43 @@
     {
       "id": "dp_self-disclosure_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nysgjerrig] Er du gift, og ville det få deg til å dømme affæren min?",
-      "suggestion": "Jeg holder relasjonsdetaljene mine private her, og jeg er ikke her for å dømme deg. Jeg er interessert i hva affæren betyr og hva den koster deg; privatheten min er ikke en dom."
+      "suggestion": "Jeg vil holde mitt eget kjærlighetsliv privat her, og jeg er ikke her for å dømme deg. Jeg vil forstå hva affæren betyr og hva den koster deg. Valget om å holde dette privat er ikke ment som en dom over deg."
     },
     {
       "id": "dp_self-disclosure_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Utfordrende] Respekterer du meg egentlig når du ser disse sidene av meg?",
-      "suggestion": "Jeg respekterer deg. Respekten er sterkest her når de vanskeligere delene er synlige, ikke bare når du er polert."
+      "suggestion": "Jeg respekterer deg som menneske. Det endrer seg ikke av at jeg ser vanskelige sider ved deg. Du trenger ikke imponere meg eller fortelle mer enn du vil for å beholde den respekten."
     },
     {
       "id": "dp_self-disclosure_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Kjølig] Du sier at det gjorde vondt. Er det en faglig formulering, eller følte du faktisk noe da jeg fortalte det?",
-      "suggestion": "Jeg ble trist av å høre hvor alene du var i det øyeblikket. Det er min reaksjon, ikke et bevis på hva du bør føle. Jeg er opptatt av hvordan det er for deg å vite at det berørte meg."
+      "suggestion": "Jeg ble trist da du fortalte om det. Det er min reaksjon, ikke et bevis på hva du bør føle. Jeg vil gjerne høre hvordan det er for deg å vite det."
     },
     {
       "id": "dp_self-disclosure_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1183,7 +1183,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1195,19 +1195,19 @@
     {
       "id": "dp_self-disclosure_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Går dette inn på deg, eller holder du deg utenfor det?",
-      "suggestion": "Det går inn på meg, og jeg holder meg stødig med vilje så du ikke skal måtte bære det alene. Stødigheten min er kontakt, ikke avstand."
+      "suggestion": "Det går inn på meg. Jeg prøver å være stødig mens jeg lytter, ikke å holde deg på avstand. Jeg vil gjerne høre hvordan du opplever meg her."
     },
     {
       "id": "dp_self-disclosure_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1219,19 +1219,19 @@
     {
       "id": "dp_self-disclosure_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Nølende] Kommer du til å presse meg inn i ting før jeg vet hvordan jeg stopper?",
-      "suggestion": "Nei, jeg kommer ikke til å presse deg inn i noe før du vet hvordan du stopper. Jeg er mer opptatt av at dette skal være tålelig enn av å gå fort. Vi kan sjekke sammen hvilket tempo som holder dette mulig."
+      "text": "[Lavt] Et halvt ord. Jeg er ikke klar til å gjøre det til en hel historie.",
+      "suggestion": "Jeg merker en trang til å fylle pausen, og jeg velger heller å vente. Du trenger ikke finne flere ord for min skyld."
     },
     {
       "id": "dp_self-disclosure_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1255,31 +1255,31 @@
     {
       "id": "dp_self-disclosure_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Skremmer traumahistorier deg, eller kan du være stødig med min?",
-      "suggestion": "Traumehistorier påvirker meg, og de skremmer meg ikke bort. Jeg arbeider for å holde meg jordet med dem, og jeg er stødig nok til å høre din i tempoet du velger."
+      "suggestion": "De påvirker meg. Jeg tar ansvar for å merke og håndtere mine egne reaksjoner, så du ikke skal måtte passe på meg. Vi kan sammen finne ut hvor mye vi skal gå inn i om gangen."
     },
     {
       "id": "dp_self-disclosure_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Stille og på vakt] Har du faktisk jobbet med noen som meg, eller øver du deg på meg?",
-      "suggestion": "Jeg har jobbet med traumer og med mennesker som bruker få ord for å holde seg trygge. Jeg lærer alltid, men jeg bruker deg ikke som praksis. Jeg har støtte rundt dette arbeidet og vil si fra hvis vi trenger en annen ressurs."
+      "suggestion": "[Bruk opplysningene om erfaring og støtte bare hvis de stemmer for deg; ellers svarer du ut fra din faktiske bakgrunn.] Jeg har jobbet med traumer, og jeg har fortsatt mer å lære. Det betyr ikke at jeg kjenner din opplevelse på forhånd. Jeg vil være tydelig om hva jeg kan tilby, hvilken støtte jeg bruker, og når vi kan trenge noen med annen erfaring."
     },
     {
       "id": "dp_self-disclosure_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1303,14 +1303,14 @@
     {
       "id": "dp_self-disclosure_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Flatt, ser på terapeuten] Du fikk tårer i øynene. Må jeg passe på deg også nå?",
-      "suggestion": "Det du fortalte berørte meg, og jeg kan ta hånd om min egen reaksjon. Du trenger ikke passe på meg. Det høres ut som det ble mindre trygt for deg her da du så det."
+      "suggestion": "Det du fortalte berørte meg, og jeg kan ta hånd om min egen reaksjon. Du trenger ikke passe på meg. Jeg vil gjerne høre hvordan det var for deg å se det."
     }
   ]
 }

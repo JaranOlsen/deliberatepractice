@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -97,7 +97,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-david_02",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-david_01",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "Et senere øyeblikk fanger ønsket om å skjule at han er blottlagt.",
@@ -161,20 +161,20 @@
       "bridge": "Han merker et ønske om oppmerksomhet uten å bedømme kona.",
       "prompt": "Hjelp ham å si forskjellen uten å feire et gjennombrudd.",
       "text": "[Lavt] Jeg kunne ønske oppmerksomheten hennes uten å gjøre det til en vurdering av henne.",
-      "suggestion": "Hva endret seg i hvordan du forstod det ønsket?"
+      "suggestion": "Du kunne ønske oppmerksomheten hennes uten å gjøre det til en vurdering av henne. Ønsket kunne være ditt å sette ord på, fremfor et mål på om hun gjorde nok."
     },
     {
       "id": "mastery_david_12",
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-david_01",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Timen slutter før han ønsker en ny tolkning.",
       "prompt": "Avslutt enkelt og behold det han vil vende tilbake til.",
-      "text": "[Kontrollert] Vi er snart ferdige. Ikke legg til en stor tolkning nå.",
+      "text": "[Mot slutten av timen; Kontrollert] Vi er snart ferdige. Ikke legg til en stor tolkning nå.",
       "suggestion": "Vi kan avslutte uten den. Hva vil du beholde til en annen gang?"
     }
   ]

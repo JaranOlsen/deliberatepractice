@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "David · An ordinary evening",
   "orientation": "Linked moments about being valued without an exceptional performance. Corrections and a practical direction can be legitimate choices. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -97,7 +97,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-david_02",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-david_01",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "A later moment catches the wish to hide his exposure.",
@@ -161,20 +161,20 @@
       "bridge": "He notices a wish for attention without grading his wife.",
       "prompt": "Help him name that distinction without celebrating a breakthrough.",
       "text": "[Quietly] I could want her attention without making it her performance review.",
-      "suggestion": "What changed in how you understood that wish?"
+      "suggestion": "You could want her attention without giving her a performance review. The wish could be yours to name, rather than a measure of whether she was doing enough."
     },
     {
       "id": "mastery_david_12",
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-david_01",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "The hour ends before another interpretation is wanted.",
       "prompt": "End plainly and preserve what he wants to revisit.",
-      "text": "[Controlled] We’re nearly done. Don’t add a grand interpretation now.",
+      "text": "[Near session end; Controlled] We’re nearly done. Don’t add a grand interpretation now.",
       "suggestion": "We can end without one. What do you want kept for another time?"
     }
   ]

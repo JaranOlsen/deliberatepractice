@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -97,7 +97,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-michael_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-michael_01",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "I et annet øyeblikk stiger sinnet i terapirommet.",
@@ -160,20 +160,20 @@
       "bridge": "Michael nevner ansvar og et ønske om å bli hørt sammen.",
       "prompt": "Hjelp ham å si begge deler med egne ord.",
       "text": "[Stødig] Ropingen var mitt ansvar. Ønsket om å bli lyttet til var også mitt.",
-      "suggestion": "Hvordan ville du si begge deler uten å bruke det ene til å unnskylde det andre?"
+      "suggestion": "Du setter ord på både ansvaret for ropingen og ønsket om å bli hørt. Ingen av delene trenger å viske ut den andre."
     },
     {
       "id": "mastery_michael_12",
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-michael_06",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Den tenkte timen slutter med arbeidet fortsatt uferdig.",
       "prompt": "Avslutt uten å hevde at problemet er fikset.",
-      "text": "[Urolig] Ikke send meg ut med beskjed om at alt er fikset.",
+      "text": "[Mot slutten av timen; Urolig] Ikke send meg ut med beskjed om at alt er fikset.",
       "suggestion": "Vi kaller det ikke fikset. Vi kan avslutte timen med arbeidet fortsatt uferdig."
     }
   ]

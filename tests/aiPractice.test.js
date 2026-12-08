@@ -43,6 +43,7 @@ test('scripted previews never invent evidence or produce scores', () => {
     const result = scriptedFeedback(language, skill); assert.equal(result.score, null); assert.equal(result.assessable, false); assert.deepEqual(result.evidence, []);
   }
   assert.equal(spokenStatement('[Tearful] Hello Sara'), 'Hello Sara');
+  assert.equal(spokenStatement('[Quietly] Yes, we can do that. [Answers have become shorter.]'), 'Yes, we can do that.');
 });
 test('the server cannot make paid requests until explicitly enabled, even with a key', async () => {
   let calls = 0; const disabled = service({enabled: false, fetcher: () => {calls++; throw new Error('must not call');}});
@@ -130,6 +131,7 @@ test('transient failure can retry without a cached error or exposing provider de
 });
 test('provider setup errors are actionable without leaking provider messages or keys', async () => {
   for (const [status, code, expected] of [[401, 'invalid_api_key', 'provider_authentication'],
+    [401, 'expired_secret_key', 'provider_authentication'],
     [403, 'forbidden', 'provider_access'], [404, 'model_not_found', 'provider_model_unavailable'],
     [400, 'invalid_request', 'provider_request_invalid'], [429, 'credit_balance_exhausted', 'provider_billing'],
     [429, 'project_spend_limit_exceeded', 'provider_billing'], [429, 'rate_limit_exceeded', 'provider_limit']]) {

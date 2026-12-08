@@ -6,11 +6,11 @@ const CORE_SKILLS = [
   {
     id: "therapist-self-awareness",
     name: "Therapist Self-Awareness",
-    description: "Notice and name your own internal reactions while listening, protecting privacy and staying present rather than performing an intervention.",
+    description: "Stay present with yourself while listening to the client. Notice your feelings, bodily responses, thoughts, and urges without having to act on or disclose them.",
     summary:
       "Therapist self-awareness is an intrapersonal EFT practice: tracking your own body, emotions, thoughts, images, and action impulses while the client is speaking. In this exercise, the task is not to find the best clinical intervention. The trainee listens and notices what is happening inside. The reflection can stay private; sharing with the practice group is optional.\n\nThis builds the capacity to stay present when the client evokes warmth, urgency to rescue, anxiety, irritation, attraction, disgust, numbness, defensiveness, or pressure to perform. You learn to distinguish useful resonance from therapist-centered material that should stay private or be taken to supervision. The skill includes respecting your own boundaries: self-awareness does not require disclosing everything you notice.\n\nThe app keeps a suggested response for practice purposes, but it is a sample reflection rather than a model client-facing intervention. Your actual reaction may differ, including feeling little or nothing; matching the example is not the goal. A good response sounds like, \"I notice...\" or \"I feel a pull to...\" and shows that the therapist can monitor activation without acting it out or shifting the work away from the client.",
     marker:
-      "The client material is likely to activate the therapist: warmth, rescue, anxiety, irritation, attraction, disgust, fear, defensiveness, pressure to perform, or a pull to move too quickly. The client does not ask for self-awareness; the marker is the therapist's own internal reaction while listening.",
+      "Something the client expresses brings a reaction in you: warmth, care, anxiety, irritation, attraction, disgust, or a pull to rescue, solve, withdraw, or perform. The cue is your own response while listening; noticing little or nothing is also valid practice.",
     aim:
       "Increase the capacity to notice, symbolize, and own internal reactions while still listening to the client. Use that awareness to stay present and bounded, not to perform a polished intervention.",
     practiceFocus:
@@ -21,47 +21,47 @@ const CORE_SKILLS = [
   {
     id: "empathic-understanding",
     name: "Empathic Understanding",
-    description: "Mirror the client’s inner world with feeling-rich, accurate reflections so they feel deeply understood and invited to go further.",
+    description: "Offer precise, feeling-rich words for the client’s experience so they feel understood and can put more of it into words.",
     summary:
-      "Empathic understanding involves offering concise reflections that capture both what happened and how it feels for the client right now. You listen for the emotional meaning beneath the story and respond in language that resonates with the client’s felt experience, not just the facts. You keep your responses short, present-focused, and free of advice or interpretation so the client’s experience stays central. The primary intention here is to convey understanding rather than to actively deepen or change the client’s emotional state; if the client’s experience deepens, it is a natural consequence of feeling understood.\n\nBy mirroring their emotions with warmth and precision, you help them feel seen and less alone, which lowers defensive secondary emotions like shame or guardedness. This sense of being understood encourages clients to linger in and elaborate their primary emotions instead of avoiding or explaining them away.\n\nOver time, empathic understanding helps clients differentiate layers of feeling and recognize patterns in their emotional responses. It strengthens the therapeutic alliance and creates the safety needed to access core pain and unmet needs. Empathic reflections also gently organize the client’s experience, making implicit emotional meanings more explicit and workable. In emotion-focused, experiential work, this is a foundational way of supporting awareness, expression, and transformation of emotion.",
+      "Empathic understanding communicates that you are with the client and trying to understand their inner world. Reflect the feeling and what the situation means to them, matching the depth and intensity they convey. This is more than repeating facts or naming an emotion. Your words help the client recognize and articulate their own experience.\n\nThe main intention is to convey understanding. Feeling understood may naturally lead to more exploration, but there is no need to add a deepening question to every reflection. Keep the response close to what the client expresses, with room for correction. Avoid advice, causal explanations, or reassurance that displaces the experience.\n\nThis is a continuing therapeutic stance, useful with pain, uncertainty, relief, and positive feelings. If the client repeats a story, consider checking whether something important has not yet been understood. Repetition alone does not establish why it is happening. Follow the client’s response rather than assume the reflection has landed.",
     marker:
-      "Emotion is present in the client’s narrative, or their story feels unclear, searching, or fragmented and they seem to need help organizing it. The client appears hungry to feel heard, validated, and accurately seen in their emotional experience.",
+      "The client shares an experience and needs to feel heard and understood. A searching or repeated account can invite a check that you have grasped its emotional meaning, without assuming that repetition means a failure of understanding.",
     aim:
-      "Convey precise, compassionate understanding so the client feels safe and accepted in exactly where they are. Keep the focus on accurate mirroring rather than on actively deepening emotion, while allowing any spontaneous deepening of experience that may naturally arise from feeling understood.",
+      "Communicate accurate, compassionate understanding and help the client articulate what their experience means to them.",
     practiceFocus:
-      "Mirror the client’s felt meaning in concise, accurate language that stays close to their words.",
+      "Reflect the feeling and its personal meaning in words the client can recognize and correct.",
     commonMiss:
       "Adding explanation, reassurance, or deepening before the client fully feels understood."
   },
   {
     id: "empathic-affirmation-validation",
     name: "Empathic Affirmation and Validation",
-    description: "Contextualize and legitimize the client’s feelings so shame and self-attack soften and emotional safety to feel grows.",
+    description: "Show how the client’s feelings make sense in their situation, helping them accept and allow the experience.",
     summary:
-      "Empathic affirmation and validation explicitly state that the client’s emotions make sense in light of what they have lived through. You name the situational or developmental context that makes a given feeling understandable, countering internal messages like 'I’m overreacting' or 'I shouldn’t feel this way.' You respond to signs of shame and self-criticism by affirming both the legitimacy of the emotion and the courage it takes to share it.\n\nThis reduces secondary inhibitory feelings like shame, guilt, and contempt that often suppress primary emotion and block processing. Validation also serves as a corrective emotional experience for clients who historically had their feelings dismissed, mocked, or punished. When done well, it invites clients to stay with their sadness, anger, fear, or hurt long enough for the underlying core pain and unmet need to emerge.\n\nAffirmation does not mean endorsing all behaviors; it separates the validity of the emotion from the question of how to act on it. Over time, consistent validation helps clients internalize a more compassionate stance toward their own inner world, reducing chronic self-attack. This creates a safer inner space for primary maladaptive emotions, such as shame and worthlessness, to be accessed and transformed.",
+      "Empathic affirmation and validation communicate that the client’s experience is understandable in its particular context. Stay alongside them: given what happened and what mattered to them, it makes sense that they feel this way. The purpose is to help the feeling have a place, without arguing it away or requiring further exploration.\n\nThis is especially useful when a client apologizes, minimizes, or holds back a feeling, but shame is not required. Anger after a violation, fear in a threatening situation, grief, relief, and an emerging need can also call for affirmation. Keep the context specific instead of offering generic praise or saying everyone would react the same way.\n\nValidate the experience without endorsing harmful action or confirming a global self-judgment. A feeling of worthlessness deserves understanding; it does not establish that the person is worthless. An emotion’s role depends on its context and sequence: shame can be primary maladaptive or a secondary response, and anger can be adaptive self-protection. Do not assign its role from its name alone.",
     marker:
-      "The client shows shame, self-criticism, minimization, or apologizes for their feelings with phrases like 'I shouldn’t feel this way' or 'It’s stupid that I’m so upset.' They may look down, avert gaze, or quickly try to push feelings away after they arise.",
+      "The client needs acceptance and support for an emotional experience. They may feel ashamed of it, apologize, minimize, look away, or hold an emerging feeling back. Clear grief, fear, anger, or relief can also need contextual validation without a shame cue.",
     aim:
-      "Legitimize the client’s emotional responses in context so shame and self-attack loosen their grip and the client feels permission to feel. Strengthen emotional safety and self-compassion so primary emotions and core pain can be more fully accessed, explored, and transformed.",
+      "Help the client experience their feelings as understandable and permitted, while distinguishing emotional acceptance from endorsement of harmful behavior.",
     practiceFocus:
-      "Name why the feeling makes sense in context, especially where shame or self-attack appears.",
+      "Name what makes this feeling understandable here, and give it room without requiring it to change.",
     commonMiss:
       "Validating behavior instead of emotion, or sounding generic instead of linking the feeling to the client’s history or situation."
   },
   {
     id: "exploratory-questions",
     name: "Exploratory Questions",
-    description: "Ask open, experiential questions that turn clients inward and help vague or mixed feelings take clearer emotional form.",
+    description: "Ask an open, experience-near question that turns attention inward toward what feels emotionally important.",
     summary:
-      "Exploratory questions are simple, open-ended prompts that direct the client’s attention toward their immediate felt sense rather than toward analysis or explanation. You ask about what they notice in their body, what emotion seems to be there, or what feels most emotionally alive right now.\n\nThese questions help transform undifferentiated distress or cognitive description into more specific primary feelings that can be named and processed. You avoid 'why' questions that pull the client into intellectualization and instead ask 'how,' 'what,' or 'where' questions that invite them to sense and describe. This process moves clients up the levels of experiencing, from talking about events at a distance to inhabiting their emotional experience in the present moment. It also helps them distinguish between secondary reactions (e.g., irritability) and the more vulnerable primary emotions underneath (e.g., hurt, fear, shame).\n\nBy unfolding the leading edge of experience at a tolerable pace, exploratory questions support the CAMS sequence from global distress toward specific core emotions and eventually to unmet needs and new meanings. Over time, clients become more skilled at turning inward and tracking their own emotional shifts, which strengthens emotional literacy and self-awareness.",
+      "Exploratory questions invite the client to notice their experience rather than only explain events. Ask one open question about a feeling, bodily sense, impulse, need, or personal meaning, then allow time to sense an answer. Follow what the client discovers.\n\nThe experience need not be vague. A client may say “I was sad” without exploring what that sadness was like. A simple question about that moment can help them move from a label or explanation into contact with their experience. Questions about causes or reasons can pull attention away from sensing; attend to the function of the question rather than ban a particular question word.\n\nExploration can help distinguish emotional responses, but do not assume that the primary feeling must be more vulnerable. Protective anger, grief, fear, and shame can have different roles depending on the situation and sequence. Leave the answer open rather than supply the feeling the client is expected to find.",
     marker:
-      "The client describes their experience as fuzzy, mixed, confusing, or 'just a weird reaction,' or they seem stuck in story and analysis without clear access to what they feel. There is a sensed but not-yet-articulated emotional edge that wants help to take shape.",
+      "The client recounts events, analyzes a situation, or names a feeling without exploring what it is like. There may be an unclear experience, or a clearly named emotion whose bodily quality, meaning, or need remains unexplored.",
     aim:
-      "Guide attention inward so implicit, vague, or pre-verbal experience can crystallize into specific, nameable emotions. Facilitate deeper levels of experiencing and pave the way for accessing primary adaptive or maladaptive emotions that can be processed and transformed.",
+      "Invite direct exploration of the client’s experience so its feelings, meaning, and needs can become clearer in their own terms.",
     practiceFocus:
       "Ask one open, inward-turning question at a time about body, feeling, or meaning.",
     commonMiss:
-      "Stacking questions, asking 'why,' or pulling the client into analysis instead of experience."
+      "Stacking questions, supplying the answer, or asking for explanations when the moment calls for sensing."
   },
   {
     id: "providing-treatment-rationale",
@@ -81,92 +81,92 @@ const CORE_SKILLS = [
   {
     id: "empathic-explorations",
     name: "Empathic Explorations",
-    description: "Stay with and gently deepen the client’s leading edge of emotion so it can unfold into fuller primary experience and meaning.",
+    description: "Stay with what is beginning to emerge and help the client discover more of its feeling and meaning.",
     summary:
-      "Empathic exploration follows a feeling or meaning that is already beginning to emerge. Reflect what the client has shown, then offer one small invitation to notice more. You might pause with a word, a bodily sensation, or a moment in the story and ask what the client notices now.\n\nThe aim is to help the experience unfold at the client’s pace. Stay beside it rather than interpret it from a distance or decide what must be underneath. A tentative, collaborative invitation leaves room to continue, correct you, or stop. When the feeling is fragile, staying with the small amount already present can be more useful than asking for greater intensity.\n\nThis differs from a conjecture, which offers a possible feeling or meaning the client has not named, and from an evocation, which makes experience more vivid through imagery. Exploration helps the client discover more of their own experience without you supplying the answer.",
+      "Empathic exploration follows the emerging meaning in the client’s words, expression, or bodily sense. Some of it may be clear and some only faintly sensed. You search together for words that fit, without deciding in advance what must be underneath.\n\nA wondering reflection, a repeated poignant phrase, “something about…”, or “part of you…” can leave an open invitation to discover more. A reflection followed by receptive silence can be enough; exploration does not require another question. Use parts language only when it fits the client, without imposing a model of separate parts.\n\nSupport the client’s pace, including a correction, a pause, or a choice to stop. Exploration follows an unfolding experience; conjecture offers a particular guess about an unstated feeling or meaning. These response modes can overlap. The distinction is their main intention, not a rule that exploration is limited to what is already fully conscious.",
     marker:
-      "Emotion is clearly emerging but feels delicate, tentative, or only partially expressed, and the client seems willing but uncertain about going deeper. There is a 'live edge' where slight prompting and reflection leads to more feeling and meaning.",
+      "The client is in contact with an emotionally important experience, with more to discover in it. A word, pause, expression, or bodily sense suggests meaning that is emerging but not yet fully expressed.",
     aim:
-      "Sustain and deepen contact with emerging emotional material so primary adaptive or maladaptive emotions can fully surface and be worked with. Support a paced, safe unfolding of core pain and associated unmet needs, setting the stage for later transformation.",
+      "Help emerging experience unfold into fuller feeling and personally meaningful understanding, without supplying a predetermined answer.",
     practiceFocus:
-      "Stay one small step behind the client’s leading edge and invite a little more contact with what is already there.",
+      "Stay with what is emerging. Offer a wondering reflection or one small invitation, then leave room.",
     commonMiss:
-      "Jumping ahead with interpretation, intensity, or insight before the feeling has had room to unfold."
+      "Turning every exploration into a question, supplying an interpretation, or moving faster than the client can follow."
   },
   {
     id: "empathic-evocations",
     name: "Empathic Evocations",
-    description: "Use vivid, sensory-rich language or metaphor to help near-surface feelings come alive and be more fully contacted.",
+    description: "Use vivid, fitting language to bring emotional experience alive or deepen contact with a feeling already present.",
     summary:
-      "An empathic evocation uses a brief image, metaphor, or sensory phrase to make an emotionally charged experience more tangible. It can be useful when the client describes something painful in a flat or distant way. A fitting image helps the client recognize what the experience feels like, rather than merely explain it.\n\nOffer one image close to the client’s words and situation. An image can be new without adding a new fact: a pane of glass may convey distance, but an empty side of the bed should not be assumed if the client has not described it. Use tentative language for a bolder image and welcome correction; the client decides whether it fits.\n\nVividness is not the same as intensity. Avoid dramatic imagery that makes the experience more frightening or pulls attention toward the therapist’s cleverness. If the material raises a safety concern, address it directly; an image does not replace that work.",
+      "Evocative empathy makes the poignant part of an experience more alive. It can help when feeling is distant, and when the client is already feeling something important. Use imagery, a sensory phrase, vivid elaboration, or a resonant repetition of the client’s own words. A new metaphor is one option, not a requirement.\n\nLet the client’s experience guide the depth and force of the response. If they describe wanting to disappear, a quiet echo of those words may be more evocative than a new image. Generalizing or softening their words can lose emotional contact; adding drama they do not recognize can also miss. Expressive delivery may help, but its effect cannot be established from written words alone.\n\nThe aim is productive contact, not greater intensity as an end in itself. Primary pain or an emerging adaptive response may benefit from deepening. Secondary reactions may need validation and differentiation, and adaptive grief may mainly need company. Attend to what this client can use in this moment. Welcome correction, offer images tentatively where needed, and do not turn imagined details into facts. Immediate safety concerns require direct attention.",
     marker:
-      "The client describes painful or important events in a flat, detached, or overly cognitive way, with little affect or body awareness, yet there are signs that feelings are close (e.g., subtle cracks in tone or brief pauses). They may say they 'sort of' feel something but cannot quite access it.",
+      "An emotionally important moment could become more vivid through fitting words or expression. Feeling may be faint or distant, or already present and open to deeper contact; flat delivery is not required.",
     aim:
-      "Heighten emotional contact by offering vivid, resonant language that helps implicit feelings become explicit and embodied. Support a shift from distant narration to active experiencing so primary emotion and core pain can be more fully accessed and processed.",
+      "Bring experience alive at a usable depth and intensity, following the client’s meaning and response rather than seeking intensity for its own sake.",
     practiceFocus:
-      "Offer vivid, sensory language that helps near-surface feeling come alive in the body.",
+      "Use vivid words, a sensory phrase, or a resonant repetition that fits this client’s experience.",
     commonMiss:
-      "Using language that feels poetic, imported, or too dramatic for the client’s actual experience."
+      "Diluting vivid client language, imposing drama, or treating a new metaphor or stronger emotion as the goal."
   },
   {
     id: "empathic-conjectures",
     name: "Empathic Conjectures",
-    description: "Offer soft, tentative guesses about near-surface feelings so unspoken primary experience can take form and be owned.",
+    description: "Offer a tentative guess about an unstated feeling, need, or meaning close to the client’s present experience.",
     summary:
-      "Empathic conjectures are gentle hypotheses about what the client may be feeling just beneath what they are saying. You draw on tone, facial expression, body language, and context to tentatively name a possible hurt, fear, shame, or longing that the client has not yet put into words. You frame your guess with clear tentativeness, using phrases like 'I wonder if' or 'Could it be that,' so the client feels free to confirm, modify, or reject it.\n\nUnlike empathic exploration, which extends what is already clearly in awareness, empathic conjecture gently reaches underneath or behind current experience to give tentative words to what is not yet fully in focus. When accurate, a conjecture often brings a sense of relief and recognition as the client feels deeply seen and finally able to articulate their inner truth. It can help them move from secondary defenses (joking, irritation, vagueness) to more vulnerable primary emotions.\n\nEven if the conjecture is off, the client’s correction usually clarifies the true feeling and advances the process. This intervention is especially useful when clients skirt around core pain or when important emotions leak through in half-finished sentences or micro-expressions. Empathic conjectures can accelerate the CAMS sequence by helping the client contact specific maladaptive emotions and underlying unmet needs sooner.\n\nUsed sparingly and respectfully, they demonstrate the therapist’s active attunement without taking over the client’s meaning-making.",
+      "An empathic conjecture offers possible words for something the client has not yet said or focused on. Ground the guess in their present words, voice, expression, or context. Use a tentative stance and make it easy to correct you.\n\nYou may first acknowledge the expressed reaction, then wonder about another feeling or need. This can help move from a secondary reaction toward a primary emotion, but the discovery need not be more vulnerable: protective anger or a wish to assert a boundary may be important too. Neither a feeling’s name nor a joke establishes its role in the process.\n\nExploration follows an unfolding experience, which may itself be only partly in awareness; conjecture proposes a particular unstated possibility. Both can overlap. A conjecture is about current inner experience, not an authoritative explanation of childhood causes or hidden motives. If the client says no, withdraw or revise the guess and follow what they tell you. A correction is useful information, not proof the original guess was right.",
       marker:
-      "Hints of deeper emotion appear through tonal cracks, fleeting expressions, avoidance, or unfinished narratives, but the client does not explicitly name or dwell in those feelings. They may quickly move away when something tender starts to surface.",
+      "The client’s words, expression, tone, or unfinished account suggest a feeling, need, or meaning they have not yet articulated. There are enough present cues for a small guess, with room for a different answer. A correction of a prior guess calls for receiving it and withdrawing or revising the guess.",
     aim:
-      "Help near-surface, unspoken emotional experience take clearer shape so clients can own, explore, and work with it. Facilitate transitions from defensive or secondary reactions to more direct contact with primary emotions and core pain.",
+      "Help unstated experience take form while keeping the client the authority on what fits.",
     practiceFocus:
-      "Make a soft, tentative guess about the unspoken feeling or need just beneath the surface.",
+      "Acknowledge what is expressed, offer one grounded guess where useful, and accept correction.",
     commonMiss:
       "Sounding certain, mind-reading, or leaping too far beyond what the client has shown."
   },
   {
     id: "staying-in-contact-intense-affect",
     name: "Staying in Contact with Intense Affect",
-    description: "Stay emotionally present with powerful feelings, offering pacing, choice, and support when needed.",
+    description: "Remain present with the client when feelings are strong, noticing your own urge to retreat, rescue, or take over.",
     summary:
-      "This skill is about staying emotionally present when the client’s feelings are strong or difficult to hear. Grief, anger, panic, shame, or powerful relief can pull the therapist toward withdrawal, quick reassurance, or taking over. The task is to communicate steady contact while listening to what the client is actually experiencing.\n\nRespond to the situation rather than follow a fixed order. A client who can remain present with tears may mainly need company and time. If speech fades, the room feels distant, or attention to the feeling becomes too much, offer a pause or a small invitation to notice the room, your voice, or the support of the chair. Grounding is support when needed, not a way to shut every strong feeling down.\n\nKeep choice, boundaries, and safety in view. Do not require eye contact, more detail, or greater intensity. Address risk directly when it is present while maintaining warmth. These examples practice a moment of contact; they do not supply a complete risk assessment or crisis response.",
+      "This skill is about remaining emotionally available when strong feelings are hard for the therapist to stay with. Grief, anger, fear, shame, affection, desire, joy, or admiration may evoke a wish to withdraw, reassure, solve, or control. Notice that pull privately while staying attentive to the client.\n\nStrong emotion does not itself mean the client is overwhelmed. A client who is crying hard but remains present may need company, receptive silence, or a brief acknowledgment. Do not add grounding, a question, or a next step just to demonstrate that you are doing something. Communicate contact through words, voice, expression, and pacing, without requiring eye contact or more intensity.\n\nIf the client is losing contact, becoming overwhelmed, or asking to stop, offer appropriate support: slow down, pause, or orient to the room together. Address safety or boundaries directly when needed while maintaining warmth. Match the intervention to what the client shows. These practice moments do not replace a full risk assessment or crisis response.",
     marker:
-      "Affect suddenly escalates into sobbing, shaking, rage, panic, numbness, or shame collapse, and the client seems at risk of being overwhelmed, dissociating, or pleading to stop. Their breathing may become shallow, their speech disorganized, or their gaze distant.",
+      "The client expresses strong feeling, including painful or positive emotion or feeling directed toward you. You may notice your own urge to retreat, comfort quickly, solve, judge, or interrupt. Assess separately whether the client remains present or needs help with regulation.",
     aim:
-      "Stay in contact as emotion intensifies. Adjust the pace, allow the feeling without demanding more of it, and address safety or boundaries when needed.",
+      "Stay available to the client and your own reactions, accompanying strong emotion and offering regulation, safety, or boundary support when needed.",
     practiceFocus:
-      "Stay present with the feeling. Adjust the pace, offer room to pause, and help the client orient to the room when needed.",
+      "Notice your own urge, stay with the client, and offer only the support this moment needs.",
     commonMiss:
-      "Either letting affect flood the client or shutting it down before the emotional meaning can emerge."
+      "Treating every strong feeling as dysregulation, withdrawing into technique, or missing signs that contact or safety is being lost."
   },
   {
     id: "self-disclosure",
     name: "Self-Disclosure",
-    description: "Share brief, relevant pieces of your inner experience in a boundaried way that serves the client’s process, not your own.",
+    description: "Share a brief, genuine reaction or relevant personal experience when it serves the client, and attend to its impact.",
     summary:
-      "Self-disclosure offers brief, honest transparency when it serves the client. It may describe a genuine reaction, a professional commitment, or a limit on what you can offer. Answer the part the client needs to know, then return attention to their experience of hearing it.\n\nThe examples model possible disclosures, not feelings every trainee must have. Adapt them to your actual reaction, role, and experience. Do not invent comfort, certainty, personal history, qualifications, or availability. If you are unsure, a clear statement of your intention or limits may be more honest than reassuring the client with a feeling you do not have.\n\nKeep the purpose with the client. Do not seek reassurance, admiration, or care for your own reaction. A useful disclosure is short enough that the client has room to respond, disagree, or say that it did not help.",
+      "Therapeutic self-disclosure makes something of the therapist’s own experience available for the client’s benefit. In EFT this is most often a feeling or response in the room. A brief, relevant personal experience or honest transparency about the therapeutic process may also help.\n\nThe client may ask about you, or you may judge that a disclosure could meet shame, distance, an imbalance in the relationship, or difficulty receiving care. None of these automatically calls for disclosure. Consider why this client might benefit, what you will share, and how little is enough. Leave room to hear or notice its impact. A relevant disclosure can end with space for response; it does not always need an added question. Distinguish your reaction or intention from the client’s actual experience: feeling close or intending steadiness does not establish that they feel contact. Do not make greater disclosure a way to earn your respect.\n\nUse only what is true for you. Examples are possibilities, not feelings, biography, qualifications, or availability to copy as your own. Keep attention with the client and do not seek reassurance, admiration, or care for yourself. Personal experience can help without claiming that you know exactly how the client feels. If the disclosure misses, receive that response and adjust.",
     marker:
-      "The client directly or indirectly asks for therapist transparency: a personal or process question, concern about your interest or competence, a reaction to your behavior, or uncertainty about your care, boundaries, or impact. A brief, honest, well-boundaried response would likely clarify your stance, strengthen trust, or validate their importance before returning focus to the client.",
+      "A brief disclosure seems likely to help the client’s process or relationship with you. They may ask for transparency, worry how you see them, feel ashamed or distant, or struggle to receive care. The therapist may initiate a relevant disclosure; a personal question is not required.",
     aim:
-      "Use brief, carefully chosen transparency to strengthen the therapeutic bond, validate the client’s emotional reality, or repair misattunements. Model congruent emotional expression while keeping the client’s experience at the center of the work.",
+      "Use carefully chosen transparency to support trust, emotional acceptance, or new experience, while attending to the client’s response and maintaining boundaries.",
     practiceFocus:
-      "Offer brief, honest transparency that serves the client, then return focus. Adapt examples to your actual experience and role; do not invent feelings or credentials.",
+      "Share only what is genuine, brief, and useful here; leave room for the client’s response.",
     commonMiss:
-      "Slipping into biography, reassurance, or therapist-centered talk that makes the moment less about the client."
+      "Avoiding a useful disclosure, equating shared experience with complete understanding, or shifting the burden of care onto the client."
   },
   {
     id: "marker-recognition-chairwork",
     name: "Marker Recognition & Chair-Work Task Setup",
-    description: "Identify self-critical, self-interruptive, and unfinished-business markers, then collaboratively set up focused two-chair or empty-chair work.",
+    description: "Recognize self-criticism, worry, self-interruption, or unfinished business, and collaboratively begin the fitting chair task.",
     summary:
-      "Marker recognition in this exercise means hearing three specific task markers: a self-evaluative or self-critical split, a self-interruptive split, or unfinished business with a significant other. When one of these markers appears, you name it briefly and offer a short experiential rationale for why a two-chair dialogue (for critic or interrupter splits) or an empty-chair dialogue (for unfinished business) might help.\n\nYou then set the task up concretely: place the chairs, specify who or what each chair represents, and give simple first-turn instructions such as letting the critic speak in a few direct lines or imagining the other person in the chair and telling them what it cost. You monitor readiness, pacing, and arousal so the task stays collaborative rather than pushed.\n\nAt this stage, the goal is not to complete the whole task but to launch it clearly enough that the relevant emotional process becomes vivid and organized. A good setup helps clients take ownership of how they criticize or interrupt themselves, or begin to address unresolved pain with another person. After the first exchange, you keep the structure clear, the emotional focus specific, and the client grounded enough to continue.",
+      "Listen for how the emotional difficulty is happening. A self-critical split attacks or coerces the self. A worry or anxiety split frightens the self with predictions of what may go wrong. Self-interruption blocks feeling, need, or expression. Unfinished business involves enduring unresolved feeling toward a significant other, including someone still in the client’s life.\n\nFor self-criticism or worry, two-chair dialogue can make the attacking or frightening voice and its impact clear. For self-interruption, invite an enactment of how the client stops expression: tightening, swallowing words, or turning away. For unfinished business, an empty-chair encounter allows the client to address the imagined other. The feeling may be hurt, anger, fear, grief, guilt, or longing; it need not be a complaint.\n\nName what you notice in ordinary language, offer a brief experiential rationale, check willingness, and clarify who or what each chair represents. Give one concrete first invitation and allow the client to decline or adjust the pace. Self-interruption is shown through the client’s own expression; do not ask another person to restrain them. Numbness alone does not establish how a client interrupts emotion; confirm the process without insisting on a hidden feeling. An imagined encounter does not oblige real-life disclosure or establish what the other person actually thinks. This exercise trains recognizing and starting a task, not completing its whole resolution process.",
     marker:
-      "Markers include repetitive self-attack or worry that functions like an inner critic, clear signs of shutting down or blocking one’s own feeling or expression, and unresolved, emotionally charged unfinished business with a significant other. The client is engaged enough to try a brief two-chair or empty-chair enactment.",
+      "Self-attack; predictions that frighten or pressure the self; an observable way of stopping feeling or expression; or unresolved feeling toward a significant other. Confirm the process and readiness with the client before proposing the corresponding chair task.",
     aim:
-      "Set up the right chair task at the right moment so the key emotional process becomes vivid, organized, and workable. Help clients begin contacting core pain, unmet need, or self-interruption in a structured way that can later deepen into fuller emotional change.",
+      "Recognize the emotional process and collaboratively establish a fitting chair task clearly enough to begin.",
     practiceFocus:
-      "Name the marker, give a brief rationale, set up the chairs concretely, and keep the first turn simple.",
+      "Name the process, explain the relevant positions, check willingness, and offer one concrete first step.",
     commonMiss:
-      "Launching chair work without clear readiness, a clear marker, or specific enough instructions."
+      "Treating worry, self-attack, and interruption as interchangeable, or proposing chairs without a fitting marker, willingness, and clear first instruction."
   },
   {
     id: "alliance-repair",
@@ -175,11 +175,11 @@ const CORE_SKILLS = [
     summary:
       "Alliance repair begins when the client feels misunderstood, hurt, judged, or disconnected from the therapist. Receive what they say before explaining your intention. Reflect the impact in their terms and make room for them to correct your understanding.\n\nOwn your contribution when the client describes something you did: moving too quickly, choosing a hurtful phrase, overlooking a limit, or misreading silence. Apologize plainly where appropriate and offer a concrete change. If the concern is about uncertainty or treatment fit, explore it honestly rather than invent a mistake or a reassuring claim about competence.\n\nRepair is a conversation, not a speech. You can suggest slowing down, setting a topic aside, checking assumptions, or clarifying an agreement, then hear whether that helps. Do not ask the client to design the whole repair or return to technique before their concern has been heard.",
     marker:
-      "The client shows signs of disconnection, irritation, or mistrust toward you, such as 'You don’t get me,' coolness, guardedness, or avoidance of sessions, or you sense a shift in the atmosphere after a misattuned intervention. They may offer direct or indirect complaints about the therapy or about you.",
+      "The client expresses disappointment, irritation, mistrust, or disagreement about you or the therapy. They may also become quiet, disengaged, or unusually compliant after an intervention. A change in contact invites checking; agreement or silence alone does not establish a rupture.",
     aim:
       "Re-establish safety, trust, and collaboration by openly receiving rupture feedback, validating the client’s feelings, and owning your part where relevant. Clear obstacles in the relationship so the client can again engage vulnerably with their primary emotions and core pain in a secure therapeutic context.",
     practiceFocus:
-      "Hear the client’s experience, own your part where relevant, and offer one concrete adjustment together.",
+      "Check the change in contact, hear the client’s experience, own your part where relevant, and agree on an adjustment.",
     commonMiss:
       "Explaining your intention too soon, defending yourself, or moving back to technique before repair lands."
   },

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-arne_hard_05",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Leo uses his own concrete phrase and rejects a larger one.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-arne_hard_03",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "A later emotional moment needs neither silence nor many words.",
       "prompt": "Find a small amount of contact he can adjust.",
@@ -151,20 +151,20 @@
       "bridge": "He can name relief while rejecting a larger claim about change.",
       "prompt": "Reflect the change he describes without making it larger.",
       "text": "[Firmly] I can name the relief. Don’t make that proof I’ve accepted her death.",
-      "suggestion": "We’ll keep it to naming the relief. What, if anything, feels different about being able to say it?"
+      "suggestion": "You have found words for the relief. We can recognize that without making it a verdict about accepting Eva’s death."
     },
     {
       "id": "mastery_arne_hard_12",
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-arne_hard_12",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "The hour ends with sadness and a sense of being heard.",
       "prompt": "End without requiring sadness to turn into relief.",
-      "text": "[Steady] I’m leaving sad. I also feel heard. Let both be true.",
+      "text": "[Near session end; Steady] I’m leaving sad. I also feel heard. Let both be true.",
       "suggestion": "Both can be true. We can stop here, without asking the sadness to become something else."
     }
   ]

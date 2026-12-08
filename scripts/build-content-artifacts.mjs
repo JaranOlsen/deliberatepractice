@@ -438,7 +438,9 @@ function buildContentInventory(registry, registrySummary, benchmarkSummary) {
 const VALIDATION_LEGITIMACY_CUE_PATTERN =
   /(of course|makes .*sense|no wonder|understandabl[ey]|anyone would|sorry that happened|fits with|reasonable|legitimate|illegitimate|belongs to|can feel|can look like|can sound|has been treated|has meant|has protected|not proof|not a character flaw|trying to protect|trying to prevent|shows how much|matters to you|clear moral charge|grows out of|deserves? (care|attention|respect|room)|there is room for)/i;
 
-function lintSkillPurity(skillId, suggestion) {
+// Wording signals support editorial triage. They do not establish skill failure:
+// validation need not use stock phrases, and a fit question can convey empathy.
+function findEditorialReviewHints(skillId, suggestion) {
   const text = `${suggestion ?? ""}`.trim();
   const lower = text.toLowerCase();
   const warnings = [];
@@ -486,7 +488,7 @@ function lintSkillPurity(skillId, suggestion) {
 function buildQualityArtifacts(registry) {
   const duplicateMap = new Map();
   const reviewQueue = [];
-  const skillPurityWarnings = [];
+  const editorialReviewHints = [];
   const translationMap = STATEMENT_TRANSLATIONS.no ?? {};
 
   Object.entries(registry).forEach(([skillId, caseMap]) => {
@@ -505,21 +507,14 @@ function buildQualityArtifacts(registry) {
           text: contentItem.text
         });
 
-        const warnings = lintSkillPurity(skillId, contentItem.suggestion);
-        warnings.forEach((rule) => {
-          skillPurityWarnings.push({
+        const hints = findEditorialReviewHints(skillId, contentItem.suggestion);
+        hints.forEach((rule) => {
+          editorialReviewHints.push({
             id: meta.id,
             skillId,
             caseId,
             rule,
             suggestion: contentItem.suggestion
-          });
-          reviewQueue.push({
-            priority: "high",
-            id: meta.id,
-            skillId,
-            caseId,
-            reason: rule
           });
         });
 
@@ -587,10 +582,15 @@ function buildQualityArtifacts(registry) {
       generatedAt: new Date().toISOString(),
       revision: CONTENT_REVISION,
       duplicateStatementCount: duplicateStatements.length,
-      skillPurityWarningCount: skillPurityWarnings.length,
+      // Retain the earlier fields for artifact consumers, without presenting
+      // lexical heuristics as clinical judgments.
+      skillPurityWarningCount: 0,
+      editorialReviewHintCount: editorialReviewHints.length,
       reviewQueueCount: reviewQueue.length,
       duplicateStatements,
-      skillPurityWarnings
+      skillPurityWarnings: [],
+      editorialReviewHintNote: "Wording signals only; review the clinical intention and context before deciding whether an edit is needed.",
+      editorialReviewHints
     },
     reviewQueue
   };
@@ -630,6 +630,14 @@ function buildReviewItem(registry, skillId, caseId, index, caseLookup) {
 
 function buildSpotCheckPacket(registry) {
   const caseLookup = Object.fromEntries(CASES.map((entry) => [entry.id, entry]));
+  const priorityItems = Object.entries(registry).flatMap(([skillId, cases]) =>
+    Object.entries(cases).flatMap(([caseId, items]) => items.flatMap((meta, index) => {
+      if (!meta.reviewFocus || meta.reviewStatus === REVIEW_STATUSES.APPROVED) return [];
+      const item = buildReviewItem(registry, skillId, caseId, index, caseLookup);
+      if (!item) throw new Error(`Missing bilingual priority review item: ${meta.id}`);
+      return [{skillId, reviewStatus: meta.reviewStatus, reviewPass: meta.reviewPass,
+        reviewFocus: meta.reviewFocus, ...item}];
+    })));
 
   return {
     generatedAt: new Date().toISOString(),
@@ -637,8 +645,10 @@ function buildSpotCheckPacket(registry) {
     instructions: [
       "Open each listed item in the app in English and Norwegian.",
       "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
-      "Use the anchor items as a minimum sample; add adjacent items when a concern appears."
+      "Use the anchor items as a minimum sample; add adjacent items when a concern appears.",
+      "Review every priority item against its clinical question in both languages. Inclusion in this packet does not grant approval."
     ],
+    priorityItems,
     skills: CANONICAL_SKILL_ORDER.map((skillId, skillIndex) => {
       const firstCaseId = Object.keys(registry?.[skillId] ?? {})[0];
       const itemCount = (registry?.[skillId]?.[firstCaseId] ?? []).length;
@@ -822,6 +832,7 @@ function buildAcceptanceSummary(inventory, qualityReport, artifacts) {
       reviewStatusCounts,
       duplicateStatementCount: qualityReport.duplicateStatementCount,
       skillPurityWarningCount: qualityReport.skillPurityWarningCount,
+      editorialReviewHintCount: qualityReport.editorialReviewHintCount,
       reviewQueueCount: qualityReport.reviewQueueCount,
       qaClean:
         qualityReport.duplicateStatementCount === 0 &&
@@ -842,7 +853,9 @@ function buildAcceptanceChecklist(spotCheckPacket, blindCaseVoiceReview, blindDi
     "## Gate",
     `- Approved items: ${acceptanceSummary.status.reviewStatusCounts.approved ?? 0}/${acceptanceSummary.status.totalItems}`,
     `- Norwegian coverage: ${acceptanceSummary.status.translatedCount}/${acceptanceSummary.status.totalItems}`,
-    `- QA clean: ${acceptanceSummary.status.qaClean ? "yes" : "no"}`,
+    `- Automated issue queue clear: ${acceptanceSummary.status.qaClean ? "yes" : "no"}`,
+    `- Editorial wording hints: ${acceptanceSummary.status.editorialReviewHintCount} (signals to inspect, not skill-failure verdicts)`,
+    "- Automated checks do not grant clinical approval; keep review status and unresolved clinical questions visible.",
     "",
     "## Manual Spot-Check",
     "- Open each listed anchor item in the app in English and Norwegian.",
@@ -857,6 +870,14 @@ function buildAcceptanceChecklist(spotCheckPacket, blindCaseVoiceReview, blindDi
       .join(" | ");
     lines.push(`- ${skill.skillTitle}: ${summary}`);
   });
+
+  if (spotCheckPacket.priorityItems.length) {
+    lines.push("", "## Priority Review", "",
+      "Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep its current review status until an independent review is recorded.", "");
+    for (const item of spotCheckPacket.priorityItems) {
+      lines.push(`- ${item.id} (${item.reviewStatus}): ${item.reviewFocus}`);
+    }
+  }
 
   lines.push(
     "",

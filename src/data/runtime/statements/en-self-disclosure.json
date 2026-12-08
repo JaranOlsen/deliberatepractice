@@ -3,7 +3,7 @@
     {
       "id": "dp_self-disclosure_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -15,31 +15,31 @@
     {
       "id": "dp_self-disclosure_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] You probably get tired of hearing me cry about him every week.",
-      "suggestion": "Your tears do not tire me. I feel protective of how alone this gets for you, and I want that aloneness to have company here. Let that in only as much as feels safe."
+      "suggestion": "I am still interested in what you are going through. You do not have to stop crying or bring me a different story to keep my attention."
     },
     {
       "id": "dp_self-disclosure_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] When I cry and you stay quiet, I worry my tears make you want to pull away.",
-      "suggestion": "Your tears do not make me pull away. When you cry, I feel close and careful, not distant. Let's notice the part of you that expected me to leave."
+      "suggestion": "I am affected by what you tell me, even when I am quiet. I want to be here with you, and I want to hear how my quietness feels for you."
     },
     {
       "id": "dp_self-disclosure_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -51,7 +51,7 @@
     {
       "id": "dp_self-disclosure_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -63,7 +63,7 @@
     {
       "id": "dp_self-disclosure_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -75,7 +75,7 @@
     {
       "id": "dp_self-disclosure_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -87,31 +87,31 @@
     {
       "id": "dp_self-disclosure_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] Are you in a relationship? Does that make you judge me?",
-      "suggestion": "I keep details of my relationship private here, and I can say clearly that I am not judging you. I am interested in what it means to ask me that, and what you fear I might see in you."
+      "suggestion": "I keep my relationship status private here. I am not looking down on you for missing him, and I want to understand what you worry I might think."
     },
     {
       "id": "dp_self-disclosure_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Ashamed] I hate that I need anyone, and needing you makes me feel exposed.",
-      "suggestion": "Hearing that, I feel tenderness for how risky needing is for you. I am not pulling away from the need; we can notice the part of you that expects it to cost you."
+      "text": "[Ashamed, looking down] I asked my sister to stay. She said yes. I still feel like I am a burden for needing her.",
+      "suggestion": "Hearing you ask for company, I feel moved by how much courage it took to let someone know you needed them. I am glad you can bring that need here too."
     },
     {
       "id": "dp_self-disclosure_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -123,7 +123,7 @@
     {
       "id": "dp_self-disclosure_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -135,21 +135,21 @@
     {
       "id": "dp_self-disclosure_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Looking at the therapist] You smiled when I said I went to the cinema alone. Were you pleased, or was that just encouragement?",
-      "suggestion": "I was pleased to hear you found an evening you enjoyed. My smile was real; you don't have to keep making progress to earn it. What was it like to notice it?"
+      "suggestion": "I did feel pleased to hear you had gone to the cinema. That is my reaction, not a verdict on how the evening was for you. I want to hear what it was actually like."
     }
   ],
   "case-michael": [
     {
       "id": "dp_self-disclosure_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -161,7 +161,7 @@
     {
       "id": "dp_self-disclosure_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -173,19 +173,19 @@
     {
       "id": "dp_self-disclosure_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Tense] You probably think I am the problem at home, like everyone else does.",
-      "suggestion": "I do not see you as the problem. I feel how much pain is under the heat, and I want us to stay with that without turning you into the problem."
+      "text": "[Quietly] I told my son the yelling was my responsibility. I wanted him to know he had not made me do it.",
+      "suggestion": "I feel moved hearing you take responsibility for the yelling without blaming him. I want to keep his safety and your wish to respond differently in view."
     },
     {
       "id": "dp_self-disclosure_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -197,7 +197,7 @@
     {
       "id": "dp_self-disclosure_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -209,7 +209,7 @@
     {
       "id": "dp_self-disclosure_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -221,43 +221,43 @@
     {
       "id": "dp_self-disclosure_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Firm] You look calm while I describe yelling at home; does any of this actually get to you?",
-      "suggestion": "Yes, it does get to me. I stay calm on purpose so we can keep looking at it without either of us turning away; my calm is steadiness, not distance."
+      "suggestion": "Yes, it affects me. I am trying to stay steady while we look at it together, but my calm may come across differently to you. I would like to hear how it feels on your side."
     },
     {
       "id": "dp_self-disclosure_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Challenging] Do you respect working with someone who gets as heated as I do?",
-      "suggestion": "I do respect working with you. I feel the seriousness behind your directness and the cost you are trying to face, and I want us to make room for how hard respect from me may be to take in."
+      "text": "[Challenging] Do you respect me when I get as heated as I do?",
+      "suggestion": "I do respect you. I am interested in understanding your anger and its effects, without reducing you to it. I would like to hear what it is like to get that answer from me."
     },
     {
       "id": "dp_self-disclosure_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Curious] Are you married? I wonder if you take your anger home.",
-      "suggestion": "I keep details of my relationship private here, and I do know the work of slowing anger before it spills into relationships. I am not looking at yours from a distance. Let's notice why that matters for you to know."
+      "suggestion": "I keep my relationship status private here. I do know anger in my own life, and how I express it is my responsibility. What are you hoping to understand about me?"
     },
     {
       "id": "dp_self-disclosure_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -269,7 +269,7 @@
     {
       "id": "dp_self-disclosure_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -281,7 +281,7 @@
     {
       "id": "dp_self-disclosure_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -295,7 +295,7 @@
     {
       "id": "dp_self-disclosure_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -307,31 +307,31 @@
     {
       "id": "dp_self-disclosure_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] I ask if you ever feel awkward because I feel like an alien here.",
-      "suggestion": "I do know awkwardness in myself, and it makes me want to move gently here with you. That may make this feel less alone, or it may not yet."
+      "suggestion": "I do know awkwardness in myself, and it makes me want to move gently here with you. That may make this feel less lonely, or it may not."
     },
     {
       "id": "dp_self-disclosure_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Long pause] When I pause too long, I imagine you are thinking I am boring.",
-      "suggestion": "I do not experience you as boring. I feel curious and with you, including in the pauses, and the pauses do not make me leave."
+      "suggestion": "I do not experience you as boring. I am curious and here with you, including in the pauses. You do not have to fill them for my sake."
     },
     {
       "id": "dp_self-disclosure_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -343,31 +343,31 @@
     {
       "id": "dp_self-disclosure_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] When I skipped the party, did you feel disappointed in me or think I avoided too much again?",
-      "suggestion": "No. I do not feel disappointed. I feel aware of how much that party demanded from your whole system, and I want my answer to meet the part expecting a grade."
+      "suggestion": "I do not feel disappointed in you. I am interested in what was happening when you decided not to go, rather than giving you a grade for it."
     },
     {
       "id": "dp_self-disclosure_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Hesitant] Do you get impatient when I go quiet and cannot find words?",
-      "suggestion": "I notice a wish to help you find the words, but I do not want that wish to become pressure. I am choosing to give the pause some room. How is that for you?"
+      "text": "[Quietly] I have half a sentence. I do not have the rest yet.",
+      "suggestion": "I notice a wish to help you find the words, but I do not want that wish to become pressure. I am choosing to give the pause some room."
     },
     {
       "id": "dp_self-disclosure_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -379,7 +379,7 @@
     {
       "id": "dp_self-disclosure_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -391,7 +391,7 @@
     {
       "id": "dp_self-disclosure_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -403,7 +403,7 @@
     {
       "id": "dp_self-disclosure_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -415,7 +415,7 @@
     {
       "id": "dp_self-disclosure_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -427,7 +427,7 @@
     {
       "id": "dp_self-disclosure_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -441,7 +441,7 @@
     {
       "id": "dp_self-disclosure_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -453,7 +453,7 @@
     {
       "id": "dp_self-disclosure_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -465,7 +465,7 @@
     {
       "id": "dp_self-disclosure_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -477,31 +477,31 @@
     {
       "id": "dp_self-disclosure_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] Have you worked with trauma like mine, or am I too shut down for this?",
-      "suggestion": "Yes, I have worked with trauma before, and I do not see your shutdown as a failure. I will also tell you if I think we need more support. Your shutdown does not make this impossible for me."
+      "suggestion": "[Use the experience and support details only if they are true for you; otherwise answer from your actual background.] Yes, I have worked with trauma before, and I do not see your shutdown as a failure. I will also tell you if I think we need more support. Your shutdown does not make this impossible for me."
     },
     {
       "id": "dp_self-disclosure_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Distant] After hearing what happened, do you think less of me or see me as damaged?",
-      "suggestion": "I do not think less of you. I feel sadness for what you carried and respect for how carefully you survived."
+      "suggestion": "I do not think less of you. I feel sadness hearing what you went through, and I want to understand you without defining you by it."
     },
     {
       "id": "dp_self-disclosure_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -513,7 +513,7 @@
     {
       "id": "dp_self-disclosure_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -525,31 +525,31 @@
     {
       "id": "dp_self-disclosure_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] Do you think your kindness will make me worse or more dependent?",
-      "suggestion": "I do not want my kindness to force anything or make you dependent on me. I want care here to be something your protective parts can test, with you keeping choice."
+      "suggestion": "I want care here to support you, not make your choices for you. I do not want to assume it is helping; we can pay attention together to how it affects you."
     },
     {
       "id": "dp_self-disclosure_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Slow and flat] When I go blank, do you worry I am about to break down?",
-      "suggestion": "I am not worried about you breaking down with me. I feel ready to slow down the moment you need it, and I do not need you to stay composed for me."
+      "text": "[Softly] My friend left soup at the door. I let it stay instead of telling her I was fine. That felt like admitting something.",
+      "suggestion": "I feel touched hearing how that small act mattered to you. We do not have to make it bigger."
     },
     {
       "id": "dp_self-disclosure_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -561,7 +561,7 @@
     {
       "id": "dp_self-disclosure_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -573,7 +573,7 @@
     {
       "id": "dp_self-disclosure_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -587,7 +587,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -599,7 +599,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -611,7 +611,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -623,31 +623,31 @@
     {
       "id": "dp_self-disclosure_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] You probably look at me and just see another angry guy.",
-      "suggestion": "I do not see only anger. I feel the pride, hurt, and loyalty that come up fast underneath it. You are more to me than another angry guy."
+      "suggestion": "I do not see only anger when I look at you. I feel interested in what matters to you and what these moments are like for you. I do not want to reduce you to a label."
     },
     {
       "id": "dp_self-disclosure_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] Are you tough enough to sit with me when I get this angry?",
-      "suggestion": "I feel steady enough to sit with your anger. I am not here to overpower you or be overpowered by you; this does not need to become a contest. We can use my steadiness to understand what the anger protects."
+      "suggestion": "I am willing to hear your anger, and I will say if we need to pause or change how we are working. I do not want this to be a test of which of us is tougher."
     },
     {
       "id": "dp_self-disclosure_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -659,7 +659,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -671,19 +671,19 @@
     {
       "id": "dp_self-disclosure_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Curious] Are you married, and do you ever lose your temper with people you love?",
-      "suggestion": "I keep details of my relationship private here, and I can say anger is human to me. I am not sitting above yours in judgment. We can notice what the privacy and the honesty each stir in you."
+      "suggestion": "[Use only personal details that are true and useful here; a brief, honest privacy boundary is also valid.] I am married. I have sometimes spoken too sharply to someone close to me, and I am responsible for repairing that. I do not assume my experience is the same as yours. What would it mean for you to hear this?"
     },
     {
       "id": "dp_self-disclosure_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -695,7 +695,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -707,19 +707,19 @@
     {
       "id": "dp_self-disclosure_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
-      "text": "[Watching closely] You went quiet when I said my daughter flinched. Did that change what you think of me?",
-      "suggestion": "I felt concerned about what that moment was like for both of you. I want to take her fear seriously and keep talking with you about it. You're watching for whether I can do that without reducing you to that one moment."
+      "text": "[Shaken] My daughter flinched when I raised my voice. I saw it and lowered my voice. I cannot forget that look.",
+      "suggestion": "I feel concerned about what that was like for her, and I want to keep talking with you about it. Her fear matters here without reducing you to that one moment."
     },
     {
       "id": "dp_self-disclosure_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -733,7 +733,7 @@
     {
       "id": "dp_self-disclosure_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -745,7 +745,7 @@
     {
       "id": "dp_self-disclosure_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -757,7 +757,7 @@
     {
       "id": "dp_self-disclosure_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -769,7 +769,7 @@
     {
       "id": "dp_self-disclosure_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -781,31 +781,31 @@
     {
       "id": "dp_self-disclosure_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] When I cry like this, does it make you uncomfortable with me?",
-      "suggestion": "Your tears do not make me uncomfortable with you. I feel closer to you when they come, because they let me meet what you usually carry alone."
+      "suggestion": "I am comfortable being here with you while you cry. I feel care for you; you do not need to show more feeling, or less, for my sake."
     },
     {
       "id": "dp_self-disclosure_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Torn] When I ask for help, do I become a burden to you too?",
-      "suggestion": "You do not become a burden to me when you ask for help. I feel concern for how alone you are with so much responsibility, and that concern is mine to hold, not yours to manage."
+      "text": "[Torn] I asked my sister to handle dinner this time. Then I spent the afternoon wondering how I could make it up to her.",
+      "suggestion": "Hearing you make room for your own need, I feel glad that it has a place here. I do not want you to have to earn that place by caring for me."
     },
     {
       "id": "dp_self-disclosure_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -817,19 +817,19 @@
     {
       "id": "dp_self-disclosure_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Mistrustful] Do you get tired of me apologizing every time I need something?",
-      "suggestion": "You are not tiring to me. I feel warmth toward the needs you keep apologizing for, and we can go slowly with how hard that warmth is to take in."
+      "suggestion": "I do not feel tired of you. I feel warmth toward you and am interested in what you need. I would like to hear how it is for you to get that answer."
     },
     {
       "id": "dp_self-disclosure_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -841,7 +841,7 @@
     {
       "id": "dp_self-disclosure_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -853,19 +853,19 @@
     {
       "id": "dp_self-disclosure_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Apologetic] I noticed you took a breath when I said yes to another favour. Are you disappointed in me?",
-      "suggestion": "I'm not disappointed in you. I noticed how quickly your own tiredness disappeared from the conversation, and I wanted to slow down with you. It seems that breath made you worry you'd let me down too."
+      "suggestion": "I was not disappointed in you. I took a breath to slow myself down before responding. I am glad you asked, rather than having to guess what it meant."
     },
     {
       "id": "dp_self-disclosure_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -879,7 +879,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -891,7 +891,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -903,19 +903,19 @@
     {
       "id": "dp_self-disclosure_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Hesitant] Did I scare you when I said I wanted to hurt myself?",
-      "suggestion": "You did not scare me away. I was concerned because your safety matters, and I am still here with you. My concern means careful closeness, not distance."
+      "text": "[After a current safety check and agreement on support; Hesitant] Did I scare you when I said I wanted to hurt myself?",
+      "suggestion": "You did not scare me away. I was concerned because your safety matters, and I am still here with you. I would like to know how my concern came across to you."
     },
     {
       "id": "dp_self-disclosure_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -927,7 +927,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -939,19 +939,19 @@
     {
       "id": "dp_self-disclosure_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Ashamed] When I get intense like this, do you think I am too much?",
-      "suggestion": "I take your pain seriously, and I want to understand it without making you hide how intense it is. I will also be clear about my limits. What do you hear in that?"
+      "text": "[Ashamed, quietly] I miss the company here between sessions. I hate how much I want it.",
+      "suggestion": "I feel care for you as you say how much this company matters. I can be here with that wish during our sessions; you do not have to make it smaller for my sake."
     },
     {
       "id": "dp_self-disclosure_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -963,31 +963,31 @@
     {
       "id": "dp_self-disclosure_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] Are you disappointed in me, or are you just not saying it?",
-      "suggestion": "Disappointment is not what I am holding. I feel grateful you are letting me see what is happening, and we can notice how quickly you expected disappointment from me."
+      "suggestion": "I do not feel disappointed. I appreciate that you asked me directly. I want to know how my answer lands with you."
     },
     {
       "id": "dp_self-disclosure_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Accusing] You were two minutes late again. Do you even notice what that does to me, or is it just nothing to you?",
-      "suggestion": "I did notice I was late, and I am sorry. It was not nothing to me. I can imagine it landed as if you did not matter; let's stay with what happened in you when I was not here on time."
+      "suggestion": "I was late again, and I am sorry. I am concerned about the effect of that, and it is my responsibility to address it. I want to hear what it was like for you to wait."
     },
     {
       "id": "dp_self-disclosure_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -999,7 +999,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1011,7 +1011,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1025,7 +1025,7 @@
     {
       "id": "dp_self-disclosure_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1037,43 +1037,43 @@
     {
       "id": "dp_self-disclosure_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Challenging] Do you actually want to work with someone who can sound as arrogant as I do?",
-      "suggestion": "Yes, I am willing and engaged in working with you. I feel interested in what is at stake beneath the polish and arrogance; notice which lands first, the interest or the doubt."
+      "suggestion": "I do want to work with you. I feel interested in what matters to you, including what it is like to ask whether I would want you here. I do not want to reduce you to how you can sound."
     },
     {
       "id": "dp_self-disclosure_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] Part of me wants you to be impressed, which is embarrassing to admit.",
-      "suggestion": "What I feel most is interest in you, not a need to be impressed. I also appreciate you naming the embarrassing part directly; I am more interested in that honesty than in performance."
+      "suggestion": "I feel interested in you, and I appreciate you telling me about wanting to impress me. You do not have to put that wish away or perform for me to have my attention."
     },
     {
       "id": "dp_self-disclosure_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Challenging] Be honest—do you think I am the problem in every room I enter?",
-      "suggestion": "I do not hold you as the problem. I feel how quickly shame and defense come online for you; we can notice that pattern without making you into the problem."
+      "suggestion": "I do not see you as a problem. I want to understand what happens between you and other people, including your own part, without reducing you to a label."
     },
     {
       "id": "dp_self-disclosure_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1085,7 +1085,7 @@
     {
       "id": "dp_self-disclosure_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1097,19 +1097,19 @@
     {
       "id": "dp_self-disclosure_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Wounded but sharp] Do you ever feel ashamed of being wrong, or is that weakness just mine?",
-      "suggestion": "I do know shame about being wrong in my own life, and that helps me respect how hot it is for you, not dismiss it as weakness. I am not above you in that struggle."
+      "text": "[Wounded, quieter] I got one thing wrong in a meeting and spent the afternoon trying to make it disappear. I hate how ashamed I feel over one mistake.",
+      "suggestion": "I do know shame about being wrong in my own life, and that helps me respect how painful it is for you without dismissing it as weakness. I am not above you in that struggle."
     },
     {
       "id": "dp_self-disclosure_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1121,43 +1121,43 @@
     {
       "id": "dp_self-disclosure_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Curious] Are you married, and would that make you judge my affair?",
-      "suggestion": "I keep my relationship details private here, and I am not here to judge you. I am interested in what the affair means and what it costs you; my privacy is not a judgment."
+      "suggestion": "I keep my relationship status private here, and I am not here to judge you. I am interested in what the affair means and what it costs you; my choice about privacy is not meant as a judgment."
     },
     {
       "id": "dp_self-disclosure_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Challenging] Do you actually respect me when you see these parts of me?",
-      "suggestion": "I do respect you. Respect is strongest here when the harder parts are visible, not only when you are polished."
+      "suggestion": "I do respect you as a person. Seeing difficult parts of your experience does not take that away. You do not have to impress me or disclose more than you want for me to keep that respect."
     },
     {
       "id": "dp_self-disclosure_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Coolly] You say that was hurtful. Is that your professional formulation, or did you actually feel something when I told you?",
-      "suggestion": "I did feel sadness hearing how alone you were in that moment. That is my response, not proof of what you should feel. I'm interested in how it is for you to know it affected me."
+      "suggestion": "I did feel sadness as you told me about that. That is my response, not proof of what you should feel. I want to know how hearing it affects you."
     },
     {
       "id": "dp_self-disclosure_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1183,7 +1183,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1195,19 +1195,19 @@
     {
       "id": "dp_self-disclosure_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] Does this get to you, or do you stay outside it?",
-      "suggestion": "It does get to me, and I stay steady on purpose so you do not have to hold it alone. My steadiness is contact, not distance."
+      "suggestion": "It does get to me. I am trying to stay steady while listening, not keep you at a distance. I want to hear how you experience me here."
     },
     {
       "id": "dp_self-disclosure_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1219,19 +1219,19 @@
     {
       "id": "dp_self-disclosure_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
-      "text": "[Hesitant] Are you going to push me into things before I know how to stop?",
-      "suggestion": "No, I will not push you into things before you know how to stop. I feel more interested in keeping this tolerable than in going fast. We can check together what pace keeps this workable."
+      "text": "[Quietly] Half a word. I am not ready to make it a whole story.",
+      "suggestion": "I notice a pull to fill the pause, and I am choosing to wait instead. You do not need to find more words for me."
     },
     {
       "id": "dp_self-disclosure_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1255,31 +1255,31 @@
     {
       "id": "dp_self-disclosure_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] Do trauma stories scare you, or can you stay steady with mine?",
-      "suggestion": "Trauma stories affect me, and they do not scare me away. I work to stay grounded with them, and I am steady enough to hear yours at the pace you choose."
+      "suggestion": "They do affect me. I take responsibility for noticing and managing my reactions, rather than asking you to look after me. We can decide together how much to hear at a time."
     },
     {
       "id": "dp_self-disclosure_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Quiet and guarded] Have you actually worked with someone like me, or are you learning on me?",
-      "suggestion": "I have worked with trauma and with people who use few words to stay safe. I am always learning, but I am not using you as practice. I have support around this work and will say if we need another resource."
+      "suggestion": "[Use the experience and support details only if they are true for you; otherwise answer from your actual background.] I have worked with trauma, and I am still learning. That does not mean I already know your experience. I will be honest about what I can offer, the support I use, and when we might need someone with different experience."
     },
     {
       "id": "dp_self-disclosure_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1303,14 +1303,14 @@
     {
       "id": "dp_self-disclosure_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "case_matrix_expansion"
       ],
       "text": "[Flat, watching the therapist] Your eyes went wet. Now I have to worry about you too?",
-      "suggestion": "I was moved by what you told me, and I can take care of my reaction. You don't need to look after me. It sounds as though seeing it made this space feel less safe for you."
+      "suggestion": "I was moved by what you told me, and I can take care of my reaction. You do not need to look after me. I want to hear what it was like for you to see that."
     }
   ]
 }

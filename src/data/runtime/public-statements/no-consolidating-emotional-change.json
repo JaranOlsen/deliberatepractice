@@ -3,19 +3,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksomt] Jeg er fortsatt trist, men det kjennes ikke som et bevis på at det er noe galt med meg.",
-      "suggestion": "Tristheten er her fortsatt, og den trenger ikke bety at det er noe galt med deg. Hvilke ord kunne hjelpe deg å huske den forskjellen?"
+      "suggestion": "Akkurat nå er tristheten her fortsatt, og den kjennes ikke lenger som et bevis på at det er noe galt med deg. Begge deler hører med til det du merket i dag."
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -27,7 +27,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -39,19 +39,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Usikkert] Skuldrene mine sank da jeg sluttet å kalle meg patetisk. Det kommer sikkert tilbake i kveld.",
-      "suggestion": "Du merket at skuldrene sank, og du gruer deg til i kveld. Kan vi sette ord på det som hjalp nå, uten å forvente at du skal holde fast i det hele tiden?"
+      "suggestion": "Skuldrene dine sank da du sluttet å kalle deg patetisk. Det skjedde her, selv om kvelden er usikker; du trenger ikke holde fast i det hele tiden."
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -63,7 +63,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -75,7 +75,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -87,7 +87,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -99,7 +99,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -111,7 +111,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -123,7 +123,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -135,7 +135,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -149,19 +149,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Det var flaut å bli rettet. Det gjorde meg ikke ubrukelig.",
-      "suggestion": "Hva hjalp deg å skille det å være flau fra å være ubrukelig?"
+      "suggestion": "Her merket du at det var flaut uten å gjøre det til en dom om at du var ubrukelig. Vi kan gi den forskjellen plass."
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -173,7 +173,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -185,19 +185,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig] Ropingen var mitt ansvar. Ønsket om å bli lyttet til var også mitt.",
-      "suggestion": "Hvordan ville du si begge deler uten å bruke det ene til å unnskylde det andre?"
+      "suggestion": "Du setter ord på både ansvaret for ropingen og ønsket om å bli hørt. Ingen av delene trenger å viske ut den andre."
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -209,19 +209,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lettet] Jeg lot setningen stå uten å bevise at jeg hadde rett.",
-      "suggestion": "Hva hjalp deg å la den stå uten enda et argument?"
+      "suggestion": "Hva hjalp deg å la ordene stå uten å måtte bevise at du hadde rett?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -233,7 +233,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -245,7 +245,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -257,7 +257,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -269,7 +269,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -281,7 +281,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -295,19 +295,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Overrasket] Jeg stoppet, og du ventet fortsatt. Jeg trengte ikke fylle pausen.",
-      "suggestion": "Hva var annerledes med å ha tid til svaret ditt?"
+      "suggestion": "Denne gangen tok du en pause og merket at jeg fortsatt lyttet. Du trengte ikke fylle stillheten."
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -319,7 +319,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -331,19 +331,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lettet] Jeg kan være engstelig og fortsatt ønske invitasjonen.",
-      "suggestion": "Hvordan ville du sette de to tingene sammen med dine egne ord?"
+      "suggestion": "Du kan være engstelig og ønske invitasjonen. Engstelsen trenger ikke oppheve ønsket, slik du merker nå."
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -355,7 +355,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -367,7 +367,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -379,7 +379,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -391,7 +391,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -403,7 +403,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -415,7 +415,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -427,7 +427,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -441,20 +441,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksomt] «Jeg ønsket selskap» høres mindre strengt ut enn «jeg er masete».",
-      "suggestion": "Hva kjennes annerledes når du bruker de mildere ordene?",
+      "suggestion": "«Jeg ønsket selskap» lar deg høre ønsket uten det harde i «jeg er masete». Det er forskjellen i betydning du merket.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -467,7 +467,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -480,7 +480,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -493,7 +493,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -506,7 +506,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -519,7 +519,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -532,7 +532,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -545,7 +545,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -558,7 +558,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -571,7 +571,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -584,7 +584,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -597,20 +597,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksomt] Jeg kan innrømme at stillheten var god. Jeg savner henne fortsatt i den.",
-      "suggestion": "Hva hjelper deg å ha de to sannhetene sammen akkurat nå?",
+      "suggestion": "Stillheten kunne være god, og du savnet fortsatt Eva i den. Du fant rom til å sette ord på begge deler uten at det ene opphevet det andre.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -623,7 +623,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -636,7 +636,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -649,7 +649,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -662,7 +662,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -675,7 +675,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -688,7 +688,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -701,7 +701,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -714,7 +714,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -727,7 +727,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -740,7 +740,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -753,20 +753,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Bestemt] Jeg kan sette ord på lettelsen. Ikke gjør det til bevis på at jeg har akseptert døden hennes.",
-      "suggestion": "Vi holder oss til å sette ord på lettelsen. Hva kjennes annerledes ved å kunne si det, om noe?",
+      "suggestion": "Du har funnet ord for lettelsen. Vi kan anerkjenne det uten å gjøre det til en dom over om du har akseptert Evas død.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -779,7 +779,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -792,7 +792,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -805,7 +805,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -818,7 +818,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -831,7 +831,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -844,7 +844,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -857,7 +857,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -870,7 +870,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -883,7 +883,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -896,7 +896,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -911,20 +911,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg kan si at jeg savner tegningen uten å kalle meg utakknemlig.",
-      "suggestion": "Hva hjalp deg å gi tristheten plass uten den dommen?",
+      "suggestion": "Savnet etter å tegne kan få plass uten å bli en dom om at du er utakknemlig. Det er det du begynner å legge merke til.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -937,7 +937,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -950,7 +950,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -963,7 +963,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -976,7 +976,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -989,7 +989,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1002,7 +1002,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1015,7 +1015,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1028,7 +1028,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1041,7 +1041,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1054,7 +1054,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1067,20 +1067,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg fant et ønske under sinnet. Jeg liker fortsatt ikke hvordan jeg sa det.",
-      "suggestion": "Hvilket ønske vil du beholde, samtidig som du tar ansvar for måten det kom på?",
+      "suggestion": "Ønsket er tydeligere nå, og du vil fortsatt se på hvordan du sa det. Å finne ønsket betyr ikke at du må være fornøyd med alt ved måten det kom frem på.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1093,7 +1093,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1106,7 +1106,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1119,7 +1119,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1132,7 +1132,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1158,7 +1158,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1184,7 +1184,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1197,7 +1197,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1210,7 +1210,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1223,20 +1223,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg fant det jeg ville be om. Jeg har ikke funnet en vennlig måte å spørre på ennå.",
-      "suggestion": "Hva har blitt tydeligere i ønsket, selv om formuleringen fortsatt er uferdig?",
+      "suggestion": "Du fant det du ville be om. Hvordan du vil si det, er fortsatt uferdig; det ene steget trenger ikke fullføre det andre.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1249,7 +1249,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1262,7 +1262,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1275,7 +1275,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1288,7 +1288,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1301,7 +1301,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1314,7 +1314,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1327,7 +1327,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1340,7 +1340,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1353,7 +1353,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1366,7 +1366,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1381,20 +1381,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig] Jeg kan si at det såret uten å måtte bevise at jeg vanligvis er omgjengelig.",
-      "suggestion": "Hva hjalp deg å gi det såre plass uten den ekstra forklaringen?",
+      "suggestion": "Du kunne sette ord på det såre uten først å bevise at du er omgjengelig. Opplevelsen din fikk plass uten det ekstra forsvaret.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1407,7 +1407,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1420,7 +1420,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1433,7 +1433,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1446,7 +1446,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1459,7 +1459,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1472,7 +1472,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1485,7 +1485,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1498,7 +1498,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1511,7 +1511,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1524,7 +1524,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1537,20 +1537,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg kan elske arbeidet og protestere mot hvordan jeg ble behandlet.",
-      "suggestion": "Hva hjalp deg å gi begge deler plass?",
+      "suggestion": "Gleden over arbeidet og protesten mot behandlingen kan stå sammen. Vi kan beholde begge når vi prøver å forstå hva du ønsker av å arbeide der.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1563,7 +1563,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1576,7 +1576,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1589,7 +1589,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1602,7 +1602,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1615,7 +1615,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1628,7 +1628,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1641,7 +1641,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1654,7 +1654,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1667,7 +1667,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1680,7 +1680,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1693,20 +1693,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg kan si det som skjedde uten å gjøre hvert ord mildere. Jeg er ikke klar for å si det til Ben.",
-      "suggestion": "Hva hjalp ordene å bli tydeligere her, uten at et neste steg måtte følge?",
+      "suggestion": "Her kunne du sette ord på det som skjedde uten å gjøre hver del mildere. Den endringen krever ikke at du forteller Ben før du er klar.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1719,7 +1719,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1732,7 +1732,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1745,7 +1745,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1758,7 +1758,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1771,7 +1771,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1784,7 +1784,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1797,7 +1797,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1810,7 +1810,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1823,7 +1823,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1836,7 +1836,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",

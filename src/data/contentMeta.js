@@ -1,7 +1,7 @@
 "use strict";
 
-export const CONTENT_REVISION = "2026-10-04-v4";
-export const CONTENT_UPDATED_AT = "2026-10-04";
+export const CONTENT_REVISION = "2026-12-08-v7";
+export const CONTENT_UPDATED_AT = "2026-12-08";
 
 export const CONTENT_TRACKS = Object.freeze({
   CASE_MATRIX: "case_matrix",
@@ -95,7 +95,7 @@ export const SKILL_EXERCISE_MAP = Object.freeze({
   "empathic-evocations": {
     exerciseNumber: 7,
     title: "Empathic Evocations",
-    defaultCriteriaTags: ["evoke_image", "heighten_felt_sense"]
+    defaultCriteriaTags: ["evoke_experience", "heighten_felt_sense"]
   },
   "empathic-conjectures": {
     exerciseNumber: 8,
@@ -105,7 +105,7 @@ export const SKILL_EXERCISE_MAP = Object.freeze({
   "staying-in-contact-intense-affect": {
     exerciseNumber: 9,
     title: "Staying in Contact in the Face of Intense Affect",
-    defaultCriteriaTags: ["titrate_affect", "grounding", "co_regulation"]
+    defaultCriteriaTags: ["stay_in_contact", "notice_therapist_response", "responsive_support"]
   },
   "self-disclosure": {
     exerciseNumber: 10,
