@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-10-04T23:21:52.055Z",
-  "revision": "2026-10-04-v4",
+  "generatedAt": "2026-12-08T23:33:23.052Z",
+  "revision": "2026-12-08-v7",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -493,11 +493,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Controlled] When shame rises, I start listing achievements until I cannot feel it. I go through revenue numbers, promotions, things people envy. It works for a minute, but then I am alone with the same hollow feeling and even more contempt for needing the list.",
-            "response": "The achievement list interrupts the shame before it can be felt, and then the shame comes back with contempt added. Would it be okay to use two chairs? From this chair, list the achievements and make the case for blocking the shame; then we will switch and hear from the shamed side left after the list runs out."
+            "response": "The achievement list takes you away from the shame for a moment. Would you try two chairs to explore how you do that? If you want to, use this chair for the side listing achievements and picture yourself with the shame opposite. Tell him the achievements you use to push it away; then we can switch and hear their effect, without requiring more shame."
           },
           "no": {
             "statement": "[Kontrollert] Når skammen stiger, begynner jeg å ramse opp prestasjoner til jeg ikke kjenner den. Jeg går gjennom omsetningstall, forfremmelser, ting folk misunner. Det virker et øyeblikk, men så sitter jeg alene med den samme hule følelsen og enda mer forakt for at jeg trengte listen.",
-            "response": "Prestasjonslisten avbryter skammen før den kan kjennes, og så kommer skammen tilbake med forakt lagt oppå. Ville det være greit å bruke to stoler? Fra denne stolen ramser du opp prestasjonene og argumenterer for å blokkere skammen; så bytter vi og hører fra den skamfulle siden som står igjen når listen tar slutt."
+            "response": "Prestasjonslisten tar deg bort fra skammen et øyeblikk. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, bruk denne stolen til siden som ramser opp prestasjoner, og se deg selv for deg overfor med skammen. Fortell ham om prestasjonene du bruker for å skyve den unna; så kan vi bytte og høre hvordan det virker, uten at du må kjenne mer skam."
           }
         },
         {

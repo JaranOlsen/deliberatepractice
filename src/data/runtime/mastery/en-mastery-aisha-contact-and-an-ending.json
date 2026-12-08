@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Aisha · Contact and an ending",
   "orientation": "Non-acute moments about wanting contact and facing a bounded ending. No promise of constant availability or deeper disclosure is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-aisha_05",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "A later moment holds needing contact and shame about the need.",
@@ -167,13 +167,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-aisha_01",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "The imagined hour has a few minutes left.",
       "prompt": "Name time plainly and agree how to use it.",
-      "text": "[Upset, present] We’re nearly done. I need to hear that plainly, not notice you packing up.",
+      "text": "[Near session end; Upset, present] We’re nearly done. I need to hear that plainly, not notice you packing up.",
       "suggestion": "We have a few minutes left. I’m here for them; let’s agree how to use them for ending."
     }
   ]

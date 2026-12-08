@@ -3,19 +3,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I'm still sad, but it doesn't feel like proof that there's something wrong with me.",
-      "suggestion": "The sadness is still here, and it no longer has to mean you're wrong. What words would help you remember that difference?"
+      "suggestion": "Right now, the sadness is still here, and it no longer feels like proof that something is wrong with you. Both parts belong in what you noticed today."
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -27,7 +27,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -39,19 +39,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Uncertain] My shoulders dropped when I stopped calling myself pathetic. It'll probably be back tonight.",
-      "suggestion": "You noticed your shoulders drop, and you're wary of tonight. Could we name what helped just now, without expecting you to hold on to it perfectly?"
+      "suggestion": "Your shoulders dropped when you stopped calling yourself pathetic. That happened here, even with tonight uncertain; you do not have to hold on to it perfectly."
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -63,7 +63,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -75,7 +75,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -87,7 +87,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -99,7 +99,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -111,7 +111,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -123,7 +123,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -135,7 +135,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -149,19 +149,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] Being corrected felt embarrassing. It didn’t actually make me useless.",
-      "suggestion": "What helped you separate embarrassment from being useless?"
+      "suggestion": "Here you noticed the embarrassment without making it a verdict that you were useless. We can give that distinction a place."
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -173,7 +173,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -185,19 +185,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] The shouting was mine. So was the wish to be listened to.",
-      "suggestion": "How would you put both into words without using one to excuse the other?"
+      "suggestion": "You are naming both your responsibility for shouting and your wish to be heard. Neither has to erase the other."
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -209,19 +209,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved] I let the sentence stand without proving I was right.",
-      "suggestion": "What helped you leave it without another argument?"
+      "suggestion": "What helped you let the sentence stand without needing to prove you were right?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -233,7 +233,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -245,7 +245,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -257,7 +257,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -269,7 +269,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -281,7 +281,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -295,19 +295,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Surprised] I paused, and you still waited. I didn’t have to fill it.",
-      "suggestion": "What was different about having time for your answer?"
+      "suggestion": "This time, you paused and found I was still listening. You did not have to fill the space."
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -319,7 +319,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -331,19 +331,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved] I can be anxious and still want the invitation.",
-      "suggestion": "How would you put those two things together in your own words?"
+      "suggestion": "You can be anxious and want the invitation. The anxiety does not have to cancel the wanting, as you are noticing now."
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -355,7 +355,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -367,7 +367,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -379,7 +379,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -391,7 +391,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -403,7 +403,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -415,7 +415,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -427,7 +427,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -441,19 +441,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I said stop, and you stopped. I stayed in the room.",
-      "suggestion": "What was different about being able to stop?"
+      "suggestion": "You said stop and were heard, and you stayed here. We can give that small difference a moment without asking you to share more."
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -465,7 +465,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -477,19 +477,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Wary, relieved] I told you a little. You didn’t ask for the rest.",
-      "suggestion": "What mattered about leaving the rest yours to choose?"
+      "suggestion": "There was room here for the little you shared, without the rest being required. We can let that difference register."
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -501,7 +501,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -513,7 +513,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -525,7 +525,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -537,7 +537,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -549,7 +549,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -561,7 +561,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -573,7 +573,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -587,19 +587,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] Feeling humiliated and being in danger aren’t always the same thing.",
-      "suggestion": "What helped you notice that difference in this moment?"
+      "suggestion": "Here you are noticing that humiliation and danger are not always the same. That distinction can have a place when we look at what happens before an outburst."
     },
     {
       "id": "dp_consolidating-emotional-change_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -611,7 +611,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -623,19 +623,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Hesitant] I heard the fear before the anger swallowed it.",
-      "suggestion": "Which words fit the fear you could hear?"
+      "suggestion": "This time you could hear the fear before the anger took over. That gives the fear a place in how you understand the moment."
     },
     {
       "id": "dp_consolidating-emotional-change_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -647,7 +647,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -659,7 +659,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -671,7 +671,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -683,7 +683,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -695,7 +695,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -707,7 +707,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -719,7 +719,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -733,19 +733,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] Being tired doesn’t have to mean I haven’t cared enough.",
-      "suggestion": "What does being tired mean to you now?"
+      "suggestion": "You are noticing a different meaning in the tiredness: it does not have to measure how much you cared."
     },
     {
       "id": "dp_consolidating-emotional-change_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -757,7 +757,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -769,19 +769,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, calmer] Wanting care sounds different from wanting everyone to serve me.",
-      "suggestion": "Which words capture the care you actually want?"
+      "suggestion": "The care you want is becoming clearer, and it does not have to mean making everyone serve you. We can keep that distinction in your words."
     },
     {
       "id": "dp_consolidating-emotional-change_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -793,7 +793,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -805,7 +805,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -817,7 +817,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -829,7 +829,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -841,7 +841,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -853,7 +853,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -865,7 +865,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -879,19 +879,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quiet, uncertain] I wanted him near. I didn’t have to call myself disgusting for it this time.",
-      "suggestion": "What made that wish a little easier to hear?"
+      "suggestion": "This time, wanting him near did not have to turn into calling yourself disgusting. That is the small change you are noticing here."
     },
     {
       "id": "dp_consolidating-emotional-change_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -903,7 +903,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -915,19 +915,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, steadier] I can miss him without making the whole day a test of whether I matter.",
-      "suggestion": "What helped the missing stay that size for a moment?"
+      "suggestion": "For this moment, missing him did not have to decide whether you mattered. The missing is still here, with a different meaning."
     },
     {
       "id": "dp_consolidating-emotional-change_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -939,7 +939,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -951,7 +951,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -963,7 +963,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -975,7 +975,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -987,7 +987,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -999,7 +999,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1011,7 +1011,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1025,19 +1025,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I could want her attention without making it her performance review.",
-      "suggestion": "What changed in how you understood that wish?"
+      "suggestion": "You could want her attention without giving her a performance review. The wish could be yours to name, rather than a measure of whether she was doing enough."
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1049,7 +1049,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1061,19 +1061,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Unsure] I heard her complaint without instantly assembling my defense. Briefly.",
-      "suggestion": "What made that brief pause possible?"
+      "suggestion": "You noticed a brief moment of hearing her complaint without immediately assembling your defence. We can keep it as that brief difference."
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1085,7 +1085,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1097,7 +1097,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1109,7 +1109,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1121,7 +1121,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1133,7 +1133,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1157,7 +1157,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1171,19 +1171,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Quietly] Said stop. You stopped. Stayed here.",
-      "suggestion": "What was different about being able to stop?"
+      "text": "[Quietly] Said stop. You stopped. I stayed here.",
+      "suggestion": "You said stop. I stopped. You stayed here. We can give that difference room without needing more words."
     },
     {
       "id": "dp_consolidating-emotional-change_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1195,7 +1195,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1207,19 +1207,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved, guarded] Didn’t have to explain the name.",
-      "suggestion": "What mattered about having it heard without explaining?"
+      "suggestion": "This time the name could stand without an explanation. We can let that be enough for this moment."
     },
     {
       "id": "dp_consolidating-emotional-change_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1231,7 +1231,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1255,7 +1255,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1267,7 +1267,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1279,7 +1279,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1303,7 +1303,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1317,20 +1317,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] “I wanted company” sounds less harsh than “I’m needy.”",
-      "suggestion": "What feels different as you use those kinder words?",
+      "suggestion": "“I wanted company” lets you hear the wish without the harshness of “I’m needy.” That is the difference in meaning you noticed.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1343,7 +1343,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1356,7 +1356,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1369,7 +1369,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1382,7 +1382,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1395,7 +1395,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1408,7 +1408,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1421,7 +1421,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1434,7 +1434,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1447,7 +1447,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1460,7 +1460,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1473,20 +1473,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I can admit the quiet was good. I still miss her in it.",
-      "suggestion": "What helps you hold those two truths together just now?",
+      "suggestion": "The quiet could feel good, and you still missed Eva in it. You found room to name both without one cancelling the other.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1499,7 +1499,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1512,7 +1512,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1525,7 +1525,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1538,7 +1538,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1551,7 +1551,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1564,7 +1564,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1577,7 +1577,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1590,7 +1590,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1603,7 +1603,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1616,7 +1616,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1629,20 +1629,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Firmly] I can name the relief. Don’t make that proof I’ve accepted her death.",
-      "suggestion": "We’ll keep it to naming the relief. What, if anything, feels different about being able to say it?",
+      "suggestion": "You have found words for the relief. We can recognize that without making it a verdict about accepting Eva’s death.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1655,7 +1655,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1668,7 +1668,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1681,7 +1681,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1694,7 +1694,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1707,7 +1707,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1720,7 +1720,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1733,7 +1733,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1746,7 +1746,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1759,7 +1759,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1772,7 +1772,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1787,20 +1787,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I can say I miss drawing without calling myself ungrateful.",
-      "suggestion": "What helped you make room for that sadness without the judgment?",
+      "suggestion": "Missing drawing can have a place without becoming a verdict that you are ungrateful. That is what you are beginning to notice.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1813,7 +1813,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1826,7 +1826,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1839,7 +1839,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1852,7 +1852,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1865,7 +1865,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1878,7 +1878,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1891,7 +1891,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1904,7 +1904,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1917,7 +1917,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1930,7 +1930,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1943,20 +1943,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Reflective] I found a request underneath the anger. I still don’t like how I said it.",
-      "suggestion": "What request do you want to keep, while taking responsibility for the way it came out?",
+      "suggestion": "The request is clearer now, and you still want to reconsider how you said it. Finding the wish does not require approving every part of the way it came out.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1969,7 +1969,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1982,7 +1982,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1995,7 +1995,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2008,7 +2008,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2021,7 +2021,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2034,7 +2034,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2047,7 +2047,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2060,7 +2060,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2073,7 +2073,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2086,7 +2086,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2099,20 +2099,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I found what I wanted to ask. I haven’t found a kind way to ask it yet.",
-      "suggestion": "What has become clearer in the request, even with the wording still unfinished?",
+      "suggestion": "You found what you wanted to ask for. Finding how to say it is still unfinished; one step does not have to complete the other.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2125,7 +2125,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2138,7 +2138,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2151,7 +2151,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2164,7 +2164,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2177,7 +2177,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2190,7 +2190,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2203,7 +2203,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2216,7 +2216,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2229,7 +2229,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2242,7 +2242,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2257,20 +2257,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I can say it hurt without having to prove I’m usually easygoing.",
-      "suggestion": "What helped you give the hurt room without that extra explanation?",
+      "suggestion": "You could name the hurt without first proving you are easygoing. Your experience had a place without that extra defence.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2283,7 +2283,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2296,7 +2296,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2309,7 +2309,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2322,7 +2322,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2335,7 +2335,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2348,7 +2348,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2361,7 +2361,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2374,7 +2374,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2387,7 +2387,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2400,7 +2400,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2413,20 +2413,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I can love the work and object to how I was treated.",
-      "suggestion": "What helped those two things have room together?",
+      "suggestion": "Your love of the work and your objection to the treatment can stand together. We can keep both in how we understand what you want from working there.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2439,7 +2439,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2452,7 +2452,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2465,7 +2465,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2478,7 +2478,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2491,7 +2491,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2504,7 +2504,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2517,7 +2517,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2530,7 +2530,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2543,7 +2543,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2556,7 +2556,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2569,20 +2569,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I can say what happened without softening every word. I’m not ready to tell Ben.",
-      "suggestion": "What helped the words become plainer here, without making a next step necessary?",
+      "suggestion": "Here you could put what happened into words without softening every part. That change does not require you to tell Ben before you are ready.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2595,7 +2595,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2608,7 +2608,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2621,7 +2621,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2634,7 +2634,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2647,7 +2647,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2660,7 +2660,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2673,7 +2673,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2686,7 +2686,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2699,7 +2699,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2712,7 +2712,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",

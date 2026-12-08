@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-10-04T23:21:52.054Z",
-  "revision": "2026-10-04-v4",
+  "generatedAt": "2026-12-08T23:33:23.051Z",
+  "revision": "2026-12-08-v7",
   "duplicateStatementCount": 0,
-  "skillPurityWarningCount": 99,
-  "reviewQueueCount": 101,
+  "skillPurityWarningCount": 0,
+  "editorialReviewHintCount": 94,
+  "reviewQueueCount": 14,
   "duplicateStatements": [],
-  "skillPurityWarnings": [
+  "skillPurityWarnings": [],
+  "editorialReviewHintNote": "Wording signals only; review the clinical intention and context before deciding whether an edit is needed.",
+  "editorialReviewHints": [
     {
       "id": "dp_empathic-understanding_case-arne_hard_05",
       "skillId": "empathic-understanding",
@@ -581,13 +584,6 @@
       "suggestion": "Not to make it bigger. We could understand what shifted and what you want to keep, without promising it will stay that way."
     },
     {
-      "id": "dp_providing-treatment-rationale_case-arne_hard_02",
-      "skillId": "providing-treatment-rationale",
-      "caseId": "case-arne",
-      "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "They can be messy. This is a way to explore, not a rule that every feeling has one neat message."
-    },
-    {
       "id": "dp_providing-treatment-rationale_case-arne_hard_03",
       "skillId": "providing-treatment-rationale",
       "caseId": "case-arne",
@@ -609,13 +605,6 @@
       "suggestion": "Let’s start there. Emotional exploration is optional; practical support can be useful without a deeper memory first."
     },
     {
-      "id": "dp_providing-treatment-rationale_case-mia_easy_09",
-      "skillId": "providing-treatment-rationale",
-      "caseId": "case-mia",
-      "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "We could choose one small piece and stop when you need. Resting instead is also an option."
-    },
-    {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_01",
       "skillId": "providing-treatment-rationale",
       "caseId": "case-mia",
@@ -623,39 +612,11 @@
       "suggestion": "We could understand what it protects or asks for, without treating every angry reaction as helpful."
     },
     {
-      "id": "dp_providing-treatment-rationale_case-mia_moderate_03",
-      "skillId": "providing-treatment-rationale",
-      "caseId": "case-mia",
-      "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "We could hear what each part wants in one real moment, rather than decide that one is wrong."
-    },
-    {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_04",
       "skillId": "providing-treatment-rationale",
       "caseId": "case-mia",
       "rule": "treatment_rationale_missing_explanatory_language",
       "suggestion": "Stopping gives us information about the pace you need. The work isn’t to keep going for my sake."
-    },
-    {
-      "id": "dp_providing-treatment-rationale_case-mia_hard_02",
-      "skillId": "providing-treatment-rationale",
-      "caseId": "case-mia",
-      "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "Description may not be what you need today. We could explore one live moment, or choose practical support instead."
-    },
-    {
-      "id": "dp_providing-treatment-rationale_case-mia_hard_05",
-      "skillId": "providing-treatment-rationale",
-      "caseId": "case-mia",
-      "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "They don’t need to compete for that title. We could listen to each and see what you recognize."
-    },
-    {
-      "id": "dp_providing-treatment-rationale_case-nora_easy_01",
-      "skillId": "providing-treatment-rationale",
-      "caseId": "case-nora",
-      "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "No. We could explore how it affected you, alongside any practical response you want to consider."
     },
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_03",
@@ -669,7 +630,7 @@
       "skillId": "providing-treatment-rationale",
       "caseId": "case-nora",
       "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "We could hear which part of the event matters most in the anger, if that feels useful."
+      "suggestion": "We could explore what the anger is responding to and what you need, so any next step fits you. You do not have to become less angry for the work to be useful."
     },
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_12",
@@ -698,6 +659,13 @@
       "caseId": "case-nora",
       "rule": "treatment_rationale_missing_explanatory_language",
       "suggestion": "Not necessarily. We could explore its personal impact if wanted, or use the time for a practical need."
+    },
+    {
+      "id": "dp_alliance-repair_case-sara_12",
+      "skillId": "alliance-repair",
+      "caseId": "case-sara",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "You became quieter just then, and I wonder how my suggestion landed. We do not have to begin it. I would like to hear what it was like for you."
     }
   ]
 }

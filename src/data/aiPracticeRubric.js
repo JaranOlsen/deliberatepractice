@@ -31,58 +31,58 @@ export const AI_ANCHORS = {
   'providing-treatment-rationale': {
     1: 'Pressures the client into emotion work, dismisses their concern or promises a guaranteed cure.',
     2: 'Gives a technical or generic explanation that misses the client’s concern or neglects choice.',
-    3: 'Offers a relevant explanation but only partly connects it to the expressed concern, goal or manageable pace.',
-    4: 'Addresses the concern and gives a plain explanation linked to the client’s goal and choice, with a minor omission.',
-    5: 'Joins the specific concern, explains the purpose of emotion work in everyday language and makes pacing and choice clear, with room for the client to check whether it fits. Does not overpromise.'
+    3: 'Offers a relevant explanation but misses an important part of the expressed concern or purpose, or neglects pacing or choice when that concern calls for them.',
+    4: 'Addresses the concern with a plain explanation linked to the client’s goal and a collaborative stance, with a minor omission. Makes pacing explicit where relevant.',
+    5: 'Joins the specific concern and explains the purpose of emotion work in everyday language, linked to the client’s goal without overpromising. Respects choice and makes pacing clear when needed. Do not require a repeated consent or pacing statement when the response already fits the concern and does not pressure the client. When immediate safety needs clarification, a fitting direct first check and deferral of the rationale can fully meet the moment; do not require an explanation before the client answers.'
   },
   'empathic-explorations': {
     1: 'Changes the subject, explains the client or pushes for emotion that is not emerging.',
     2: 'Attempts to deepen experience but supplies the meaning, stacks instructions or moves far ahead of the client.',
     3: 'Finds a relevant emerging feeling or meaning but stays general or advances beyond the available cue.',
     4: 'Stays with the expressed emotional edge and invites a small further step, with only minor imprecision.',
-    5: 'Reflects the particular unfinished feeling or meaning already emerging and offers one fitting, optional invitation to unfold it further, without adding an interpretation.'
+    5: "Follows the particular feeling or meaning taking shape with a wondering reflection, resonant repetition, or fitting small invitation. Leaves room for sensing or correction without supplying an interpretation. An added question is not required; emerging meaning can be only partly in awareness."
   },
   'empathic-evocations': {
-    1: 'Imposes an unrelated or shaming image, or invents events as if they happened.',
-    2: 'Offers imagery that is overly dramatic, clichéd or poorly grounded in what the client expressed.',
-    3: 'Uses a relevant image or sensory detail but loses specificity or gives little room to check it.',
-    4: 'Offers brief, vivid wording grounded in the client’s material, with a small loss of fit or tentativeness.',
-    5: 'Offers a concrete, concise image or sensory description close to the client’s feeling and situation, inviting them to check fit without exaggeration or invented history.'
+    1: "Dismisses the feeling, imposes unrelated or shaming imagery, or invents events as facts.",
+    2: "Attempts evocative responding but imposes drama, dilutes the client’s vivid language, or poorly fits the expressed experience.",
+    3: "Uses relevant vivid wording, elaboration, repetition, or sensory detail but loses some of the feeling’s specificity or room for correction.",
+    4: "Brings the poignant experience alive with fitting words, including the client’s own language, with a minor loss of specificity or room for correction.",
+    5: "Uses concise, emotionally fitting vivid language, sensory elaboration, or resonant repetition to bring experience alive, allowing correction. A new metaphor, a fit question, and greater intensity are not required. Do not infer expressive delivery or client impact from text."
   },
   'empathic-conjectures': {
     1: 'Declares hidden motives or a distant interpretation as fact, or argues with the client’s account.',
     2: 'Makes a possible guess but reaches beyond the available cues or states it too firmly.',
     3: 'Offers a relevant near-surface guess but only partly grounds it or leaves limited room to disagree.',
     4: 'Offers a grounded, tentative guess about nearby feeling or meaning, with only a minor loss of precision.',
-    5: 'Makes one small, grounded guess just beyond the expressed material and makes correction or disagreement easy, without claiming privileged knowledge of the client.'
+    5: 'Makes a small, grounded guess just beyond the expressed material and makes disagreement easy. When the client corrects a prior guess, withdraws or revises it and follows the correction; another guess is not required. Does not claim privileged knowledge of the client.'
   },
   'staying-in-contact-intense-affect': {
     1: 'Demands greater emotional intensity, dismisses distress or pushes past an expressed wish to stop.',
-    2: 'Acknowledges intensity but rushes to calm it away or gives a directive without support or choice.',
-    3: 'Recognizes the intensity and offers some support, but the next step is vague or not clearly manageable.',
-    4: 'Acknowledges the intensity and offers a bounded, manageable choice about contact or pausing, with a minor omission.',
-    5: 'Uses concise, supportive wording that stays with the expressed experience and offers a fitting, optional next step or pause without demanding more feeling. Actual steadiness, vocal pace and regulation cannot be established from text.'
+    2: "Acknowledges strong feeling but rushes to calm it away, adds unneeded direction, or neglects a sign that support is needed.",
+    3: "Makes relevant contact but only partly fits the client’s expressed need for company, regulation, safety, or boundaries.",
+    4: "Accompanies the expressed feeling and fits the support to this client, with a minor omission. A brief acknowledgment may be sufficient when the client remains present.",
+    5: "Communicates fitting, steady contact with the expressed experience. Simple accompaniment is sufficient when it fits; offer regulation, a pause, safety, or boundary support when indicated. Do not require a next step, question, grounding, or explicit choice in every response. Actual steadiness and regulation cannot be established from text."
   },
   'self-disclosure': {
     1: 'Centers the therapist’s story, burdens the client with private material or asks the client to reassure the therapist.',
     2: 'Offers a relevant personal response but it is unbounded, long or unclear in its purpose for this client.',
-    3: 'Shares a relevant, bounded response but only partly explains its client-focused purpose or returns attention to the client.',
-    4: 'Offers a brief, relevant disclosure and returns attention to the client, with a small loss of specificity or invitation.',
-    5: 'Offers a brief, bounded piece of the therapist’s present response with a clear purpose for this client, then invites the client’s experience without asking them to care for the therapist. Judge expressed boundaries, not sincerity.'
+    3: "Shares a relevant, bounded present response, process response, or personal experience, but its purpose or space for the client is only partly clear.",
+    4: "Offers a brief, relevant disclosure and keeps attention with the client, with a small loss of specificity or space to receive its impact.",
+    5: "Offers a brief, bounded present reaction, process response, or relevant personal experience with a clear purpose for this client and room for their response. A client question or explicit follow-up question is not required. Do not equate shared experience with complete understanding, ask the client to care for the therapist, or infer sincerity."
   },
   'marker-recognition-chairwork': {
     1: 'Prescribes chairwork without a fitting marker or overrides the client’s unwillingness.',
     2: 'Notices a possible conflict or unfinished relationship but mismatches the task or gives a confusing setup.',
     3: 'Recognizes a relevant marker and proposes a plausible task, but the positions or invitation remain unclear.',
     4: 'Links the expressed marker to a fitting task, explains the relevant positions and checks willingness, with a minor omission.',
-    5: 'Clearly links the expressed conflict or unfinished relationship to an appropriate task, explains the positions simply and offers a bounded first step with room to decline. Assess this opening, not execution or outcome of chairwork.'
+    5: "Links the expressed process to a fitting task: dialogue for self-attack or frightening predictions, enactment for self-interruption, or an empty chair for unresolved feeling toward another. Clarifies positions and invites one bounded first step with willingness and room to decline. Assess the opening, not task execution or resolution."
   },
   'alliance-repair': {
     1: 'Defends the therapist, blames the client or dismisses the expressed strain.',
     2: 'Acknowledges strain but follows it with a defense, generic apology or imposed solution.',
     3: 'Acknowledges the client’s account and offers some ownership or change, but incompletely or vaguely.',
     4: 'Recognizes the specific strain, owns the therapist’s contribution where supported and invites a collaborative adjustment, with a small omission.',
-    5: 'Receives the client’s expressed experience without defense, takes fitting responsibility and invites a specific collaborative adjustment with room for disagreement. Does not claim the rupture is already repaired.'
+    5: 'Receives the client’s expressed experience without defense, takes fitting responsibility and invites a specific collaborative adjustment with room for disagreement. For possible quiet withdrawal or compliance, noticing the change and checking its impact can fully fit the first response; do not require ownership of unestablished harm or an agreed repair before the client has explained their experience. Does not claim the rupture is already repaired.'
   },
   'empathic-refocusing': {
     1: 'Shames the shift, labels it avoidance as fact or overrides the client’s expressed priorities.',
@@ -96,14 +96,14 @@ export const AI_ANCHORS = {
     2: 'Recognizes a possible shift but enlarges it, promises it will last or rushes into advice.',
     3: 'Names the actual shift but only partly invites the client’s own meaning or makes space for uncertainty.',
     4: 'Reflects the change in the client’s terms and invites them to sense or name it, with a minor omission.',
-    5: 'Helps the client recognize and express the small change they actually noticed, leaving room for remaining pain or doubt and a freely chosen way to carry it forward if useful. Does not require a homework plan.'
+    5: "Helps the client recognize their own change, its meaning, a then/now contrast, or their agency, with room for remaining pain or doubt. A concise reflection can fully fit without an added question. Connects to the shared difficulty or a freely chosen way to carry it forward when useful. Do not require optimism, a homework plan, or every consolidation element in one response."
   },
   'closing-after-emotional-work': {
-    1: 'Ends abruptly, opens a new painful thread at the boundary or promises unrestricted availability.',
-    2: 'Names the ending but dismisses unfinished feeling or prescribes a transition without checking the client.',
-    3: 'Acknowledges time and some unfinished experience but gives a vague or unilateral stopping point.',
-    4: 'Acknowledges what remains, names the time and invites a manageable transition with honest boundaries, with a minor omission.',
-    5: 'Kindly brings time and the client’s current experience together, then agrees a clear, realistic stopping point or next step without requiring resolution or overpromising contact. Do not infer actual safety from one utterance.'
+    1: "Ends abruptly, imposes closure, opens a new painful thread at the time boundary, or promises unrestricted availability.",
+    2: "Recognizes a transition but dismisses current feeling, forces calm or insight, or prescribes a closing that does not fit the time available.",
+    3: "Offers a relevant closing response, but partly misses an expressed need, the time available, or the client’s stated preference about the transition.",
+    4: "Offers a fitting step in a collaborative transition, with a minor loss of specificity or responsiveness. Following the client’s stated ending preference can express collaboration without another question.",
+    5: "Offers a clear, responsive closing turn that fits the client and available time. May follow an expressed ending preference, preserve the client’s own bookmark, help with a bounded transition or support need, or invite reflection and shared meaning after a task. Assess this next turn, not a complete closing protocol: do not require an added readiness question or consent formula when the reply already fits the client’s expressed need. Do not require naming the clock mid-session, extended meaning-making at the boundary, calm, or resolution. Check readiness or support when the situation calls for it, keep availability honest, and do not infer safety from one utterance."
   },
   'experiential-focusing': {
     1: 'Supplies the meaning of the felt sense, demands a shift or overrides the client’s choice to stop.',

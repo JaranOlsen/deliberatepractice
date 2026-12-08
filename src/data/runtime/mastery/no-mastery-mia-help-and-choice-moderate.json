@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -33,7 +33,7 @@
       "bridge": "Mia spør hvordan utforskning kan hjelpe med blandede følelser.",
       "prompt": "Forklar å lytte til begge ønsker uten å dømme bort det ene.",
       "text": "[Usikker] En del av meg vil ha hjelp. En del hater å bli hjulpet. Hvordan rydder samtalen i det?",
-      "suggestion": "Vi kan høre hva hver del ønsker i ett konkret øyeblikk, heller enn å bestemme at én er feil."
+      "suggestion": "Vi kan undersøke hva hver side ønsker i ett konkret øyeblikk. Det kan hjelpe oss å finne hvilken hjelp som passer deg, uten å bestemme at ett av ønskene er feil."
     },
     {
       "id": "mastery_mia_moderate_03",
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-mia_moderate_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Hun beskriver å være bak den hjelpsomme handlingen.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-mia_moderate_02",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "Et senere øyeblikk er sint og tårefylt, mens Mia fortsatt er til stede.",
       "prompt": "Lytt etter det hun vil ha hørt uten å øke tempoet.",
@@ -158,13 +158,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-mia_moderate_02",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Tiden er snart ute; om ordene skal brukes, er fortsatt hennes valg.",
       "prompt": "Avslutt uten å gjøre forespørselen til en hjemmeoppgave.",
-      "text": "[Lavt] Jeg fant ord til Alex, men vet ikke om jeg vil bruke dem i kveld.",
+      "text": "[Mot slutten av timen; Lavt] Jeg fant ord til Alex, men vet ikke om jeg vil bruke dem i kveld.",
       "suggestion": "Du trenger ikke bruke dem i kveld. Skal vi notere dem og se hva som heller passer for kvelden din?"
     }
   ]

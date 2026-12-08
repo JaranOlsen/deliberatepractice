@@ -1,6 +1,7 @@
 "use strict";
 
 import { CANONICAL_SKILL_ORDER, REVIEW_STATUSES, SKILL_EXERCISE_MAP } from "./contentMeta.js";
+import {CONTENT_LIBRARY_REVIEW} from './contentLibraryReview.js';
 
 const CASE_MATRIX_CASE_IDS = Object.freeze([
   "case-sara",
@@ -576,7 +577,7 @@ const CONTENT_RATIONALE_REPAIR_OVERRIDES = {
   "dp_alliance-repair_case-marcus_10": { ...CONTENT_RATIONALE_REPAIR_PASS, riskFlags: ["trauma"] },
 };
 
-export const CONTENT_ITEM_META_OVERRIDES = Object.freeze({
+const EDITORIAL_META_OVERRIDES = Object.freeze({
   "dp_therapist-self-awareness_case-laura_04": HIGH_RISK_PASS_1,
   "dp_therapist-self-awareness_case-carlos_07": HIGH_RISK_PASS_1,
   "dp_therapist-self-awareness_case-aisha_04": HIGH_RISK_PASS_1,
@@ -686,5 +687,26 @@ export const CONTENT_ITEM_META_OVERRIDES = Object.freeze({
   ...CONTENT_RATIONALE_REPAIR_OVERRIDES,
   // Mia is rearranging plant pots; the keyword heuristic mistakes "pot" for cannabis.
   // Correct the risk metadata without granting editorial approval.
-  'dp_empathic-conjectures_case-mia_moderate_03': {riskFlags: []}
+  'dp_empathic-conjectures_case-mia_moderate_03': {riskFlags: []},
+
+  // December curriculum edits: authored examples, pending independent review.
+  "dp_empathic-evocations_case-nina_02": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-08-calibration', reviewFocus: 'Does the blanket image evoke Nina’s present hurt and self-imposed gratitude without inventing concealment from other people?', riskFlags: []},
+  "dp_empathic-affirmation-validation_case-sara_12": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Does the response validate anger in its specific context without requiring shame or endorsing harmful action?', riskFlags: []},
+  "dp_exploratory-questions_case-sara_12": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Does one open question invite exploration of an already named feeling without supplying its meaning?', riskFlags: []},
+  "dp_empathic-explorations_case-sara_12": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Can the wondering reflection follow emerging relief without an added question or an imposed explanation?', riskFlags: []},
+  "dp_empathic-evocations_case-sara_12": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Does resonant repetition preserve the client’s vivid feeling without needing a new metaphor or greater intensity?', riskFlags: []},
+  "dp_empathic-conjectures_case-sara_12": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Does the therapist withdraw the rejected guess and follow the client’s anger without another guess?', riskFlags: []},
+  "dp_staying-in-contact-intense-affect_case-sara_10": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Does brief accompaniment meet the present client’s request for company without adding unwanted regulation?', riskFlags: []},
+  "dp_staying-in-contact-intense-affect_case-sara_12": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Does the response remain available to intense joy without automatically trying to calm it?', riskFlags: []},
+  "dp_self-disclosure_case-sara_09": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Is the therapist-initiated disclosure brief, bounded and useful here, with room for impact and no requirement that a trainee copy an untrue feeling?', riskFlags: []},
+  "dp_alliance-repair_case-sara_12": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Does the therapist check possible quiet compliance without treating a rupture as established or pushing ahead with the task?', riskFlags: []},
+  "dp_closing-after-emotional-work_case-sara_05": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Does the response close the chair task with time left for reflection and shared meaning, rather than end the session?', riskFlags: []},
+  "dp_closing-after-emotional-work_case-sara_08": {reviewStatus: REVIEW_STATUSES.PENDING, reviewPass: '2026-12-07-curriculum', reviewFocus: 'Can the task close without a required insight, resolution or session-ending time announcement?', riskFlags: []}
+
 });
+
+// A new review status must not discard earlier risk annotations or criteria.
+export const CONTENT_ITEM_META_OVERRIDES = Object.freeze(Object.fromEntries(
+  [...new Set([...Object.keys(EDITORIAL_META_OVERRIDES),...Object.keys(CONTENT_LIBRARY_REVIEW)])]
+    .map(id=>[id,{...EDITORIAL_META_OVERRIDES[id],...CONTENT_LIBRARY_REVIEW[id]}])
+));

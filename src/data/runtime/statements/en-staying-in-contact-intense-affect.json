@@ -3,11 +3,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] It hits me in a wave when I see his mug still in the cupboard, and then I cannot stop sobbing. I feel embarrassed by the sound of it, but it keeps coming.",
@@ -16,11 +16,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] My chest hurts like it is going to split open when I say I miss him. I try to hold it in because the ache feels too big for this room, but then my breath catches and I cannot pretend it is small.",
@@ -29,11 +29,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] I want to run when the grief starts because it feels endless. If I let one sob come, I am afraid the whole night will open and I will not find the edge of it again.",
@@ -42,11 +42,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] I saw his photo in someone else's post and my stomach dropped so hard I started shaking.",
@@ -55,24 +55,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Numb] Since the breakup, weekends feel like a blank wall. I do not see anything to look forward to.",
-      "suggestion": "That blankness sounds frighteningly empty. I am here with you in it; let us name just one piece of the weekend wall without asking you to solve the whole future."
+      "suggestion": "The weekends feel empty, with nothing ahead that you look forward to. I am here with you; we do not have to find a solution right now."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] I feel stupid for crying this hard, but I cannot stop it. I can hear myself making these wet, broken sounds, and part of me wants to apologize while another part just keeps breaking.",
@@ -81,37 +81,37 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Numb] My hands are going numb; I feel far away, like I might leave the room without moving. Your face is still here, but it is starting to look like something on a screen.",
-      "suggestion": "That far-away pull is getting strong. I am still here with you; let's name the distance in words so some part of you can stay connected to this room."
+      "suggestion": "That far-away feeling is getting stronger. We can pause the story. I am here; if it helps, look around the room with me and notice the chair supporting you. We can see whether that helps you feel more here."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Warm and tearful] My friend's little boy hugged me goodbye and said he loved me, and I felt so much love back that I could hardly breathe.",
-      "suggestion": "That love came in with so much force it almost took your breath. I can stay with you while it is warm, painful, and big all at once."
+      "suggestion": "That hug and his words brought such a rush of love. I am here with you; we can give that feeling room."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] I cannot look at you when I cry; it feels too exposed. If I see pity or even kindness on your face, I think I will lose the small bit of control I have left.",
@@ -120,24 +120,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Fearful] If I let the crying start, I am scared it will take the whole night with it. I have gone home from sessions and cried until my face hurt, and I do not want to open something I cannot close.",
-      "suggestion": "The fear is that crying will open wider than this hour can hold. I will stay with the first edge of it, and we will keep the room in view so you are not left alone with it tonight."
+      "text": "[Tearful, present] I am crying hard, but I am here. I do not need a breathing exercise. Please just stay with me for a moment.",
+      "suggestion": "I am here with you. We can stay with this for a moment."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Crying, struggling to speak] I got home and wanted to tell him one tiny thing about my day. He's not there. I know that. It still hurts so much.",
@@ -146,26 +146,26 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
-        "case_matrix_expansion"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
+        "legacy_matrix_item"
       ],
-      "text": "[Moved to tears] My sister said I could stay as long as I needed. I just started crying. I didn't realise how tired I was of trying not to need anybody.",
-      "suggestion": "Being welcomed like that touches something very deeply. We can stay with the tears and the relief, without asking you to pull yourself together."
+      "text": "[Laughing and crying, present] I told my sister I needed her, and she said yes. I am so happy I can hardly get the words out. I want to stay with this good feeling for a bit.",
+      "suggestion": "There is so much joy in being able to ask and hear her yes. I am here with you in that."
     }
   ],
   "case-michael": [
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Firm] My jaw locks and heat blasts up my neck when someone questions me, even here. It is like my body hears disrespect before my head knows what was said.",
@@ -174,24 +174,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and ashamed] I grabbed my son's arm too hard when he would not listen, and his face keeps replaying. I feel sick, but part of me wants him to stop being scared of me already.",
-      "suggestion": "That is such a hard mix: guilt, alarm, and wanting his fear to be over. I will stay with you as we face the look on his face without attacking you or excusing what happened."
+      "suggestion": "I hear how shaken you are by what happened. Before we go further, was your son hurt, and is he safe now?"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense] Humiliation burns when I replay the meeting where I stumbled over my words. My face gets hot again, and I want to erase the whole scene before anyone can see how much it got to me.",
@@ -200,11 +200,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Firm] I can feel the snap coming; if I open my mouth, it will come out sharp. My jaw is already forward, and there is a part of me that wants the sharpness to land before I feel cornered.",
@@ -213,11 +213,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Trembling] My hands are shaking, and I can hear my father calling that weak. The more I try to stop them, the more ashamed I feel, like the weakness is right there in front of you.",
@@ -226,11 +226,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] I hate this small feeling; it makes me want to tower over someone. It starts as this tiny, exposed place in my chest, and then my whole body wants height, volume, and distance from it.",
@@ -239,24 +239,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Defensive] Part of me wants to walk out before this turns into me looking pathetic in front of you.",
-      "suggestion": "Walking out would protect you from being seen as pathetic. I am here and not judging that shame; let it have a few words before the door decides for you."
+      "suggestion": "Being seen as pathetic feels hard to bear. I am here with you. We can pause, and you can choose how much you want to say."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] My voice is getting loud before I even decide to raise it. I can hear myself filling the room, and underneath it there is this flash of being dismissed that I do not want anyone to see.",
@@ -265,37 +265,37 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Fearful] If I do not blow up, I feel like I will disappear. In the argument with my wife, the second I lower my voice, I feel myself getting smaller and smaller until there is nothing left of me.",
-      "suggestion": "The blast keeps you from vanishing, and lowering your voice feels like becoming nothing. I am with both: the force that protects you and the smallness it is trying to save."
+      "suggestion": "When you lower your voice, you feel as though you are disappearing. I am here with you in how frightening that is; we can give it words without turning it into an attack."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Firm] I do not trust myself when the heat starts looking for someone to punish. It feels like the anger scans the room for a target before I have had time to ask what actually hurt.",
-      "suggestion": "I appreciate you naming the heat before it chooses a target. We can stay with the hurt signal under the anger while keeping the punishing impulse in words."
+      "suggestion": "I am glad you told me you do not trust yourself right now. Do you think you might hurt someone? We can pause the other work and focus on what is needed to keep people safe."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Voice breaking] My son said, 'You were nice today, Dad.' He meant it as a good thing. I can't stop thinking about what the other days must feel like for him.",
@@ -304,11 +304,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Angry, near tears] I worked so hard to keep everything together. Now she says she feels alone with me. I don't know whether to shout or just cry.",
@@ -319,11 +319,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] Everything goes fuzzy and my heart races like I am failing out loud. I can still hear you, but the words blur together and I start trying to look normal instead of listening.",
@@ -332,11 +332,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Trembling] My hands shake and I want to disappear before anyone notices. It is the same feeling as standing up in class: everyone can see the shaking before I can make one sentence.",
@@ -345,24 +345,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] I feel nauseous talking about the party, like I might disappear from embarrassment. Even saying I stood alone by the kitchen makes the room tilt and my face burn.",
-      "suggestion": "That lonely kitchen scene brings nausea and burning shame right into this room. I will stay with one small piece so the shame has company without swallowing you."
+      "suggestion": "Talking about that moment is bringing up nausea and shame, and even the room feels unsteady. We can stop the story here. I am with you; would looking around the room together help?"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] The room feels like it is shrinking around me, and I cannot find a normal sentence. The more I try to sound okay, the smaller my voice gets and the louder my heartbeat feels.",
@@ -371,11 +371,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Fearful] I cannot get a full breath, and I am scared you can see me panicking. I keep trying to breathe quietly so I do not look dramatic, but that makes it feel even tighter.",
@@ -384,11 +384,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] I want to hide under the table; my face feels like it is burning. I know that sounds childish, but the shame is so hot that even sitting upright feels like too much exposure.",
@@ -397,11 +397,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] I cannot make eye contact right now; my face is burning. If I look up and see you watching me, I think the burning will take over and I will stop being able to speak.",
@@ -410,11 +410,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] My ears are ringing and I feel trapped, like everyone is watching. I know we are only in this room, but it feels like the whole seminar is staring at me again.",
@@ -423,11 +423,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] When you remember what I said last week, I feel so relieved I could cry, and then I panic that I need this too much.",
@@ -436,11 +436,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Fearful] I think I should leave before you notice how much I am panicking. I keep looking at the door and planning the fastest way out, even though another part of me wants you to help me stay.",
@@ -449,11 +449,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Tearful, trying to apologise] They kept a place for me. I know it's just a lunch. I can't stop crying about being wanted there. Sorry, this is embarrassing.",
@@ -462,11 +462,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Overwhelmed, looking down] I tried so hard to join in. Afterwards I cried in the stairwell because I still felt like the one nobody wanted to sit beside.",
@@ -477,11 +477,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] When the door slammed outside, I disappeared inside before I could tell whether I was safe.",
@@ -490,63 +490,63 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] Everything goes numb when I try to feel anything about what happened. I can say the facts, but the second you ask how it felt, it is like the power cuts out inside me.",
-      "suggestion": "The numbness is protecting you from too much. I will stay with you right where the power cuts out; we do not have to break through it to be in contact."
+      "suggestion": "You go numb just as we turn toward how it felt. We do not have to push through that. I am here with you, and we can pause."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and guarded] I feel like the room is far away, and I am watching through glass. I can see your mouth moving, but my body is already somewhere else, waiting for the next thing to happen.",
-      "suggestion": "The glassy distance is already carrying you away from the danger feeling. I am still here with you, slow and close, while only a small piece of that waiting place is named."
+      "suggestion": "You are noticing that distance now. We can pause the work. I am here; would looking around the room together help you feel more here?"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Flat and guarded] My stomach drops and I freeze, like I am back waiting for the next blowup.",
-      "suggestion": "That drop and freeze are old danger arriving in the room. I will stay with you at the edge of it and help your body notice that this moment is not the blowup."
+      "suggestion": "It feels as though another blowup is about to happen. I am here with you. We can pause and look around the room together, noticing what is happening here now."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] I want to go numb before the memory opens wider than I can close. I can feel the edge of it opening, and my first instinct is to disappear before I see too much.",
-      "suggestion": "The numbness is trying to save you from seeing too much. I respect that protection; we can know the memory is near without opening it wider than you can bear."
+      "suggestion": "You feel the memory getting too close and want to switch off. We can stop here. I am here with you; you do not need to open the memory further."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and guarded] I think I have to put my old cat to sleep tomorrow, and the guilt is so big I can barely say it.",
@@ -555,11 +555,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Flat and guarded] I do not trust my own signals to tell me I am safe. My body says danger even when I know the door is closed and nothing is happening, so I do not know which part of me to believe.",
@@ -568,24 +568,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Distant] I feel dizzy and far away, like the room is sliding back. Your voice sounds farther away than it was a minute ago, and I am scared I will float out before I can answer.",
-      "suggestion": "The room is sliding back and you are afraid of floating out. I will stay in contact with you while we name just enough of the far-away feeling to keep you here."
+      "suggestion": "We can stop the story. I am here with you. If you can, notice the chair supporting you and look around the room with me; we can check whether that helps before doing anything else."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and guarded] My daughter said she missed me, and the love in that hit so hard I wanted to pull away.",
@@ -594,24 +594,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] I do not want to feel this at all; if it opens, I think I will disappear.",
-      "suggestion": "That is the danger point: if feeling opens, you fear you vanish. I will stay with you at the first edge of it, and we will stop before it becomes too much."
+      "suggestion": "You do not want to feel this now. We can stop here. I am here with you, and we can decide together what would help next."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Suddenly tearful] She said I didn't have to explain why I needed company. I couldn't speak. I wanted her there so much, and I was frightened of wanting it.",
@@ -620,11 +620,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Distressed, voice fading] I was telling you about the flat, and now everything feels far away. I can hear you, but I can't quite feel myself sitting here.",
@@ -635,11 +635,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Angry, clenching fists] Heat is rising; my fists want to clench before I know what got hit. It is like my hands are ready to answer a threat before I can even name what felt threatening.",
@@ -648,11 +648,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] My voice wants to shout before anyone sees I am rattled. When my partner asks one careful question, I feel the volume rising to cover the part of me that got scared.",
@@ -661,50 +661,50 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Furious] When I read the news, I get so enraged I want to tear the whole system down.",
-      "suggestion": "The rage is huge, and I am not backing away from it. Put the force into words, strong and clear, while we keep action out of it."
+      "suggestion": "The news has left you furious. I can hear how strong that anger is, and I am here with you."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Guilty] My son hid behind the couch when I yelled, and the guilt hits so hard I can barely stay in my skin.",
-      "suggestion": "That guilt shows how deeply his fear reaches you. I will stay with you near that ache; we can let it matter without turning it into self-attack or running from it."
+      "suggestion": "Seeing him hide from you has hit you hard. Is he safe now? We can give your guilt room while also attending to what he needs."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense] I am about to walk out because I can feel my hands wanting to break something. I am still sitting here, but my body is already halfway to the door looking for anything solid.",
-      "suggestion": "You are still here while the urge is looking for something solid. I will stay direct with you: the breaking impulse belongs in words here, and we will keep everyone safe while the wave passes."
+      "suggestion": "I hear that you feel close to breaking something. Let us pause here. Do you think you might act on that urge right now? We need to focus on keeping you and others safe."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] My chest is pounding like I am already in a fight. My shoulders are up, my eyes keep going to the door, and I can feel my body getting ready before I have chosen anything.",
@@ -713,24 +713,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Furious] When that guy at work mocked me, I wanted to beat him until he understood not to laugh at me.",
-      "suggestion": "The image is violent, and I am not backing away from you. We keep it in words here while the humiliation and fury get room without becoming action."
+      "suggestion": "I hear how furious you felt when he mocked you. Are you thinking about acting on that urge to hurt him?"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Fearful] I want to scare people off me before they see I am scared. If someone hears my voice shake, I feel like I have to get bigger fast so they do not know where to hurt me.",
@@ -739,11 +739,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] If I let that disrespect pass, I feel like I am nothing. The word nothing hits so hard that my chest goes hot and I want to prove immediately that I still matter.",
@@ -752,11 +752,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] I feel out of control, and I hate that you can see it. My hands are open because I am trying, but inside it feels humiliating that you can watch me fight myself.",
@@ -765,11 +765,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Furious, then shaking] He laughed when I asked him to stop. I can feel the anger again just telling you. I don't want to take it out on anybody, but it's right here.",
@@ -778,11 +778,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Choked up] My daughter put her arms around me. I froze. I wanted to hold her, but I was so scared of getting it wrong that I couldn't move.",
@@ -793,11 +793,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Guilty] I cannot stop crying, and then I feel ashamed for needing so much. My son only asked where his socks were, and suddenly I was at the counter sobbing like I had ruined everything.",
@@ -806,11 +806,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Apologetic] My chest is tight and my head throbs from keeping everyone okay. I can feel the list running through me: the boys, my mother, work, dinner, messages, and there is no room left to breathe.",
@@ -819,11 +819,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Torn] I keep saying sorry for feeling this much, like I am taking too much. Even now I want to check whether you are tired of me, and then I hate that I am making you manage me too.",
@@ -832,11 +832,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tired] I snapped at my son for needing me, and then I cried in the bathroom because I felt like a terrible mother.",
@@ -845,11 +845,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Apologetic] I feel like I am failing everyone, and my body wants to collapse. I sat on the bathroom floor for two minutes and even that felt stolen from someone who needed me.",
@@ -858,11 +858,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Torn] If I stop doing, I will fall apart and someone will need me anyway. I can feel the tears right behind my eyes, but the second they come I picture someone calling from the next room.",
@@ -871,11 +871,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tired] I want to leave the second I feel how badly I need someone to help me. The need rises and I get angry at myself, like I should be able to stand up and carry the whole thing alone.",
@@ -884,50 +884,50 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Apologetic] Sometimes I fantasize about driving away and not telling anyone where I went, and then the guilt makes me feel sick.",
-      "suggestion": "The wish to escape and the guilt are both strong. We can stay with both without choosing one against the other: the exhausted part that wants out, and the caring part that feels sick about leaving."
+      "suggestion": "Part of you longs to get away, and guilt follows so strongly that you feel sick. I am here with you in both feelings; you do not have to justify them to me."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Torn] I cannot catch my breath when I stop taking care of everyone. The second I sit down, I feel the whole house leaning toward me, like if I breathe for myself someone else will fall.",
-      "suggestion": "The whole house seems to lean on you the second you make room for yourself. I am here with you while your own breath gets a little space without making anyone else fall."
+      "suggestion": "Even taking a moment for yourself brings the fear that others will fall apart. I am here with you. We can pause and notice what you need right now."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] When my son says he would rather stay at his father's, I feel so much grief I cannot catch my breath.",
-      "suggestion": "That grief hits where losing him feels possible. I will stay with you as we take in only a small piece of that loss."
+      "suggestion": "Hearing that he would rather stay with his father brings such a rush of grief. I am here with you. We can pause; you do not need to say more until you are ready."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Sobbing] They all went out, and I finally had the house to myself. I just cried. I needed the quiet so badly, and then I felt awful for being glad they'd gone.",
@@ -936,11 +936,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Tearful, suddenly angry] I wanted just once to be the one someone looked after. Saying it makes me angry. Then I hear how selfish I sound, and I want to take it back.",
@@ -951,11 +951,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Longing, ashamed] I know you are my therapist, but sometimes I want you to love me romantically, in a way therapists are not supposed to.",
@@ -964,24 +964,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] The emptiness is burning so badly that I start thinking I have to hurt myself just to prove I am still here.",
-      "suggestion": "I am glad you put that into words. The emptiness is burning so desperately that harm starts to look like proof you exist; safety matters, and the need to feel real can stay here with me in words."
+      "suggestion": "I am glad you told me. Do you think you might hurt yourself right now? We can pause the other work and focus together on what help you need."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Desperate] I want to bolt from this room before you see how desperate I am. If you see it, I am afraid you will either pull away or become the only thing keeping me together.",
@@ -990,24 +990,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Desperate] When you say we have to stop on time, I want to cut myself so you can see how bad it gets.",
-      "suggestion": "That urge tells me how unbearable the ending feels and how badly you need it seen. We take the cutting risk seriously, and the message can stay here between us in words."
+      "suggestion": "I hear how unbearable the ending feels. Do you think you might act on that urge now or after you leave? We need to work out what support is needed before ending."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Desperate] I feel like I am too much, and I hate that I need you to stay.",
@@ -1016,11 +1016,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] My chest feels like a black hole, and I am scared it will swallow me. The more I notice it, the more I think I will drop into it and not come back the same.",
@@ -1029,37 +1029,37 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] My last therapist said she was transferring me, and I still feel the panic like she threw me away.",
-      "suggestion": "The old transfer still hits like being thrown away. I can sit in this room with the panic while we let it know which ending it belongs to."
+      "suggestion": "The transfer still feels like being thrown away, and the panic is strong now. I am here with you; we do not have to hurry past it."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] The urge to scratch myself is getting loud, and I need something real before I disappear.",
-      "suggestion": "The scratching urge is trying to give you something solid before you vanish. I will take safety seriously and stay close to the need to feel real in words."
+      "suggestion": "I am here with you. Do you think you might scratch yourself right now? We can pause and look together at what could help you feel more here without hurting yourself."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] The crying is taking over, and I feel disgusting for needing you to see it. I want you to stay, and that makes the shame worse, like needing comfort is the most exposed thing about me.",
@@ -1068,11 +1068,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Desperate] If you cancel, I will fall apart and then hate myself for needing you. I know one canceled session should not feel like the floor disappears, but that is exactly what happens in my body.",
@@ -1081,11 +1081,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Panicked, speaking rapidly] When you go quiet, I think I've lost you. I can see you're still here, but I can't make myself believe it. Please say something.",
@@ -1094,11 +1094,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Angry through tears] Don't tell me this is progress. I waited instead of sending another message, and it hurt the whole time. I need you to know how hard it was.",
@@ -1109,11 +1109,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Controlled] My face is burning, and I want to cut this off before you see how exposed I am.",
@@ -1122,24 +1122,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Disappointed and angry] Therapy is not working. I feel worse, and maybe it is because you do not have enough experience for someone like me.",
-      "suggestion": "It matters that you tell me this. Feeling worse brings disappointment and anger right into the room, and I want to meet that with you before I defend or explain."
+      "suggestion": "It matters that you tell me this. I hear how disappointed and angry you are about feeling worse here. I want to understand what has been happening, including anything I have done that has not helped."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Defensive] I want to walk out before you see me lose face. My throat is tight, my suit suddenly feels too small, and I would rather leave than sit here looking needy.",
@@ -1148,11 +1148,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] I keep seeing my wife's face after she found out about the affair, and the guilt is so hot I want to crawl out of my skin.",
@@ -1161,11 +1161,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Furious] I cannot stand the word 'cold'; it makes me feel exposed and furious. When my wife says it, I feel like she has found the one thing I cannot defend against, and I want to shut her down hard.",
@@ -1174,11 +1174,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] I am embarrassed I snapped at home; I sounded exactly like the person I judge. The sentence came out sharp, and then I saw myself from the outside and felt this hot disgust in my face.",
@@ -1187,11 +1187,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Controlled] I feel like shutting down so I do not say something desperate. I can feel the sentence coming up, and I hate that I might need my wife this much in front of you.",
@@ -1200,11 +1200,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Clearly uncomfortable] I used sexual pressure with someone years ago, and saying it makes me feel like there is no way back from who I was.",
@@ -1213,11 +1213,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Fearful] My defense is coming up fast, and I am scared I will lose control of my face. I can feel the polite expression cracking, and if it cracks I do not know what you will see.",
@@ -1226,24 +1226,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Angry, clenching fists] When I picture the man my wife was texting, I want to smash his face until he stops mattering.",
-      "suggestion": "That violent image is fierce, and I am taking it seriously. I will not step away; we keep it spoken, not acted, while the rage and injuredness are here."
+      "suggestion": "The anger is intense, and I take the urge to hurt him seriously. Do you think you might act on that urge?"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Voice cracking, then hardening] She said the children relax when I'm away. I can't get that out of my head. Don't look at me as if you've finally found the bad person underneath.",
@@ -1252,11 +1252,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Angry, trembling] I've held everything together for years. Now I'm sitting here barely able to speak, and I hate that you can see me like this.",
@@ -1267,11 +1267,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Flat] A wave is coming up my chest, and I want to shut it down before it takes me back there.",
@@ -1280,11 +1280,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Horrified, low voice] I saw footage from another war zone, children under rubble, and my whole body went sick and cold.",
@@ -1293,11 +1293,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] I feel nothing and everything at once, and it scares me. When the memory gets close, my chest goes hollow and then suddenly too full, like the switch is broken.",
@@ -1306,24 +1306,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] I want to shut down before the room starts feeling unreal. The edges of the walls are already softening, and I am afraid that if I keep talking, I will not know where I am.",
-      "suggestion": "The room softening is an important warning. I will slow with you at that threshold, close to the feeling but not inside the whole memory."
+      "suggestion": "The room is starting to feel unreal, and you are afraid of losing track of where you are. We can stop talking about the memory. I am here; if you can, look around with me and notice something in this room."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Trembling] My hands start trembling when I try to say even one piece of what happened. The story is still behind my teeth, but my hands are already telling you it is too close.",
@@ -1332,11 +1332,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Low voice] When I get home and it is silent, the weight lands on my chest like a door closing.",
@@ -1345,11 +1345,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Flat] After a crowd, my skin buzzes like I am still on watch. I can be home with the door locked and still feel every shoulder from the train brushing past me.",
@@ -1358,50 +1358,50 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Hypervigilant] I am afraid that if I let myself feel it, the whole thing will swallow me. I can handle facts, but feelings make it seem like the room, the past, and my body all collapse into one place.",
-      "suggestion": "The terror is that feeling will fold the room, the past, and your body into one place. I will stay oriented with you while only a fragment comes near."
+      "suggestion": "That possibility feels terrifying. We do not need to bring the memories closer. I am here with you, and we can pause or look around the room together."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] I want to disappear when the memories crowd in and the room stops feeling real. It is not that I want to die in that second; I want not to be located anywhere the memories can find me.",
-      "suggestion": "Wanting to disappear is a way to get away from memories that seem to find you anywhere. I am taking that seriously and keeping you located here while the crowding gets words."
+      "suggestion": "You do not need to describe more of the memories. I am here with you. If you can, look around and notice one thing in this room. We can check whether that helps."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "text": "[Hopeless] When the nights get long, I think it would be easier not to be alive, and then I hate myself for saying it.",
-      "suggestion": "I am glad you said the wish not to be alive out loud. We take safety seriously, and I will stay with the hopelessness and self-hate without leaving either of them alone."
+      "suggestion": "Thank you for telling me. Are you having thoughts of ending your life now? We can put the other work aside and find out what help you need."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Rigid, voice strained] Too close. The chair. I know you're not doing anything, but I need you farther away. I can't keep talking like this.",
@@ -1410,11 +1410,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "case_matrix_expansion"
       ],
       "text": "[Tearful, struggling to stay composed] I remembered his laugh. Haven't heard it in years. It hurts more than remembering what happened. Don't ask me for the story.",
@@ -1425,11 +1425,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, steady breath] I miss her so much just now. Can we be quiet?",
       "suggestion": "Yes. We can be quiet together. You don’t have to find words.",
@@ -1438,11 +1438,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] It hurts to picture her chair. I don’t want to go further.",
       "suggestion": "We can stop there. Would quiet company help, or would you like to turn your attention elsewhere?",
@@ -1451,11 +1451,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] Please don’t tell me to be strong.",
       "suggestion": "I won’t ask you to be strong. I’m here with you in how this feels.",
@@ -1464,11 +1464,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice shakes] I need a moment before I say anything else.",
       "suggestion": "Take that moment. We can pause the talking.",
@@ -1477,11 +1477,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful but present] I’m crying, but I can still hear you. I want to stay here.",
       "suggestion": "We can stay gently. Let me know if you want less talking or a different pace.",
@@ -1490,11 +1490,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I keep trying to apologize for this.",
       "suggestion": "You don’t need to apologize for the tears. We have room for you as you are.",
@@ -1503,11 +1503,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky] Could we look out the window for a bit?",
       "suggestion": "Yes. Let’s turn toward the window and pause.",
@@ -1516,11 +1516,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I don’t want a question right now.",
       "suggestion": "No question. I can sit with you.",
@@ -1529,11 +1529,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, slow breath] The sadness comes in a wave. I’m here, though.",
       "suggestion": "You’re here, and the sadness is strong. We can let the pace slow with it.",
@@ -1542,11 +1542,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I want to say her name once more. Eva.",
       "suggestion": "Eva. We can give her name a moment here.",
@@ -1555,11 +1555,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice trembles] It’s enough for today. I can feel the chair under me.",
       "suggestion": "We’ll stop this part. You can take time with the support of the chair.",
@@ -1568,11 +1568,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I need you to stay here, not fix it.",
       "suggestion": "I can stay here with you. We don’t have to make the sadness disappear.",
@@ -1581,11 +1581,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, present] I miss her and I’m angry. Don’t make me choose.",
       "suggestion": "You don’t have to choose. We can make room for both, slowly.",
@@ -1594,11 +1594,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice shaking] It’s getting stronger. I want you here, but fewer words.",
       "suggestion": "I’ll use fewer words. We can pause together.",
@@ -1607,11 +1607,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] Part of me wants to stay with it. Part wants the window.",
       "suggestion": "We can turn toward the window first. Staying with the feeling doesn’t have to mean more intensity.",
@@ -1620,11 +1620,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] If I stop, I’ll feel I’ve failed her again.",
       "suggestion": "Stopping isn’t a test of your love. We can pause and hear what you need now.",
@@ -1633,11 +1633,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky, alert] I’m here, but please don’t ask for the whole memory.",
       "suggestion": "We won’t go through the whole memory. Would you like quiet, or help turning toward the room?",
@@ -1646,11 +1646,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I can talk, but every question makes me hurry.",
       "suggestion": "I’ll pause the questions. You can take time without finding the next answer.",
@@ -1659,11 +1659,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful, tense] Don’t tell me it’s good that I’m crying. It just hurts.",
       "suggestion": "It hurts. I won’t turn the tears into an achievement. I can stay here with you.",
@@ -1672,11 +1672,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice catches] I need a pause, not to finish for the day.",
       "suggestion": "A pause. We can slow down and check what you want after it.",
@@ -1685,11 +1685,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, steady] I’m sad, and hearing myself makes it real. I don’t need fixing.",
       "suggestion": "I hear that. We can let it be real here without rushing to change it.",
@@ -1698,11 +1698,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky] I want my feet on the floor. No breathing exercise, please.",
       "suggestion": "No breathing exercise. Take time noticing your feet and whatever support feels useful.",
@@ -1711,11 +1711,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I’m afraid quiet will feel like being alone.",
       "suggestion": "I can stay attentive with you. Would a few words now and then help, or something else?",
@@ -1724,11 +1724,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] This is enough. I still want you to understand it mattered.",
       "suggestion": "It mattered, and we’ll stop this part. You don’t need more pain to show its importance.",
@@ -1737,11 +1737,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, firm] Please don’t touch me. Just stay where you are.",
       "suggestion": "I’ll stay here without touching you. We can pause together.",
@@ -1750,11 +1750,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful, alert] I’m upset, not unsafe. Don’t start treating me like I’m breaking.",
       "suggestion": "I hear you. You’re upset and here with me. What pace would help now?",
@@ -1763,11 +1763,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice shaking] Quiet feels lonely. Too much talking feels crowded.",
       "suggestion": "I can offer a little contact, then pause. Tell me if that amount doesn’t fit.",
@@ -1776,11 +1776,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I don’t want this called a release. I’m just hurting.",
       "suggestion": "You’re hurting. We don’t need to name it as progress. I can stay with you.",
@@ -1789,11 +1789,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky, steady gaze] I want to stop the memory. I don’t want you to disappear into silence.",
       "suggestion": "We’ll stop the memory. I’m still here, and can keep a little contact while we pause.",
@@ -1802,11 +1802,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I know I’m in this room. Part of me is still back in that kitchen with her.",
       "suggestion": "I’m here with you now. Would it help to pause the memory and notice this room, or do you want quiet company?",
@@ -1815,11 +1815,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, angry] I need this anger heard without being calmed out of it.",
       "suggestion": "We can hear the anger without trying to remove it. Let me know if you want less talking.",
@@ -1828,11 +1828,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky, alert] I can stay with this, but not if every tear gets a comment.",
       "suggestion": "I’ll stop commenting on the tears. You can set the pace, and I’ll stay attentive.",
@@ -1841,11 +1841,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice catches] I need to look away. That doesn’t mean I’m leaving the conversation.",
       "suggestion": "Looking away is okay. We can keep contact without asking for your eyes.",
@@ -1854,11 +1854,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] If you say she’d want me happy, I’ll stop talking.",
       "suggestion": "I won’t speak for Eva. I can hear how much this hurts now.",
@@ -1867,11 +1867,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful, firm] I want to end this part. Not explain my reasons first.",
       "suggestion": "We’ll end this part now. You don’t need to justify that choice.",
@@ -1880,11 +1880,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky] I’m here. I want the chair, the room, your ordinary voice. Not another technique.",
       "suggestion": "We can stay ordinary. I’m here, and we can take a quiet moment in this room.",
@@ -1895,11 +1895,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I’m so sad. Please don’t try to cheer me up.",
       "suggestion": "I won’t rush to cheer you up. I can stay with you while this is sad.",
@@ -1908,11 +1908,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice shaking] I’m angry. I’m here, I just need a moment.",
       "suggestion": "Take that moment. I’m here, and we don’t need to go further yet.",
@@ -1921,11 +1921,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I can talk, but more slowly.",
       "suggestion": "We can slow down. You don’t need to keep up with any pace of mine.",
@@ -1934,11 +1934,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I want you to hear me, not ask more questions right now.",
       "suggestion": "I’m listening. We can leave the questions and stay with what you’ve said.",
@@ -1947,11 +1947,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Upset] I need to change position. My hands hurt too.",
       "suggestion": "Let’s pause while you get more comfortable. We can decide together whether to continue.",
@@ -1960,11 +1960,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tears falling] I don’t want to stop, just don’t push.",
       "suggestion": "We can stay here without pushing. Let me know if that changes.",
@@ -1973,11 +1973,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaken] There’s a lot coming. I’d like a little quiet.",
       "suggestion": "We can be quiet for a while. I’m still here with you.",
@@ -1986,11 +1986,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I’m embarrassed that you’re seeing this.",
       "suggestion": "I’m here with you, and you don’t have to hide the tears from me.",
@@ -1999,11 +1999,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, steady] I need to say how unfair it feels.",
       "suggestion": "You can say it here. I’ll listen without turning it into something positive.",
@@ -2012,11 +2012,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Overwhelmed] I need to stop the story for now.",
       "suggestion": "We’ll stop the story. What would help you settle before we decide what’s next?",
@@ -2025,11 +2025,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] Could you say less? I can’t take in much.",
       "suggestion": "Yes. I’m here. We can pause.",
@@ -2038,11 +2038,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky, present] I can hear you. I want to keep talking about missing it.",
       "suggestion": "We can keep talking gently. You can slow us down whenever you need.",
@@ -2051,11 +2051,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, then apologizes] I need a moment. Sorry, I’m taking up all the time.",
       "suggestion": "This moment has a place here. We can pause without you needing to apologize for it.",
@@ -2064,11 +2064,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, voice shaking] I want you to hear this. I’m worried you’ll hear only the anger.",
       "suggestion": "I’m listening for what you want heard, not just the anger. We can take it slowly.",
@@ -2077,11 +2077,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I want company. I don’t want touch.",
       "suggestion": "I can stay with you without touching. Tell me if you want more space or quiet.",
@@ -2090,11 +2090,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaken] I’m upset, and I’m physically tired. I can’t sort them apart right now.",
       "suggestion": "We don’t have to sort them now. Let’s pause and find a pace your energy can manage.",
@@ -2103,11 +2103,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, present] Don’t ask me to breathe deeply. Just stay.",
       "suggestion": "I’ll stay. You don’t need to change your breathing for me.",
@@ -2116,11 +2116,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful, smiles] I’m trying to make this easier for you. It isn’t easier for me.",
       "suggestion": "You don’t need to make it easier for me. We can give your experience the time it needs.",
@@ -2129,11 +2129,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, then quiet] I’ve said enough. I don’t want you to disappear into silence, though.",
       "suggestion": "I’m still with you. We can stop the story, and I can check in gently rather than go silent.",
@@ -2142,11 +2142,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I want to keep going, but I’m struggling to hear long sentences.",
       "suggestion": "I’m here. We can use fewer words and go slowly.",
@@ -2155,11 +2155,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky, thoughtful] The tears feel right. I don’t need them fixed.",
       "suggestion": "We can let them be here. I’ll stay close without trying to fix them.",
@@ -2168,11 +2168,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Upset] I’ve reached my limit. I don’t mean I regret talking.",
       "suggestion": "We’ll stop here. Talking can have mattered and still need to end now.",
@@ -2181,11 +2181,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I’m here, but I need to look away from you for a bit.",
       "suggestion": "You can look away. We can stay in contact without needing eye contact.",
@@ -2194,11 +2194,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Quiet, shaken] I don’t know whether to go on or take a break.",
       "suggestion": "We can pause first. Then you can choose without having to decide while everything is coming.",
@@ -2207,11 +2207,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, firm] I want to talk. Not if every tear makes you ask whether we should stop.",
       "suggestion": "I can listen without checking at every tear. You can tell me when the pace needs to change.",
@@ -2220,11 +2220,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaken] I can’t tell you what would help. Please don’t give me lots of choices.",
       "suggestion": "We can pause together for a moment. I’ll keep this simple.",
@@ -2233,11 +2233,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, tearful] I’m looking away, but I’m not gone.",
       "suggestion": "I hear you. I’ll stay with what you’re saying without asking you to look at me.",
@@ -2246,11 +2246,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I’m glad this came. I’m also tired enough that we need to stop.",
       "suggestion": "Both can matter. We’ll stop exploring and take a quieter moment now.",
@@ -2259,11 +2259,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice shaking] You’re being very gentle. Somehow I feel more alone.",
       "suggestion": "I’m here with you. Would hearing me respond more plainly help us stay together in this?",
@@ -2272,11 +2272,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful, present] It hurts, but don’t make that a reason to move away from it.",
       "suggestion": "We can stay with it gently. I won’t assume the hurt means you want to leave it.",
@@ -2285,11 +2285,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Upset] I need a different position. Don’t interpret the movement, please.",
       "suggestion": "We’ll pause while you move. It doesn’t need an interpretation.",
@@ -2298,11 +2298,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Quiet, trembling] I’m not ready for a question. I’m not ready for complete silence either.",
       "suggestion": "I’m here, and I’m hearing how hard this is. We don’t need a question yet.",
@@ -2311,11 +2311,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, dry laugh] I’ve started reassuring you again. I can barely hear myself.",
       "suggestion": "You don’t need to reassure me. I’ll slow down and listen for you.",
@@ -2324,11 +2324,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, steady] I need you with me in this, without agreeing with everything I’ve said.",
       "suggestion": "I can stay close and hear the anger without settling every judgment right now.",
@@ -2337,11 +2337,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaken, pauses] I don’t know whether that was emotion or simply too much effort.",
       "suggestion": "We don’t need to decide now. Let’s reduce the effort and pause.",
@@ -2350,11 +2350,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] Stay a little. Don’t promise the feeling will get easier.",
       "suggestion": "I can stay with you now. We can leave what happens to the feeling open.",
@@ -2365,11 +2365,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I need you to hear how much that hurt.",
       "suggestion": "I’m listening. We can give the hurt room without rushing to a solution.",
@@ -2378,11 +2378,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, shaking] I’m here. I just need to say this slowly.",
       "suggestion": "We can go slowly. I’m here with you.",
@@ -2391,11 +2391,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] Please don’t ask me to explain the whole history now.",
       "suggestion": "We can stay with this moment. You don’t need to give the whole history.",
@@ -2404,11 +2404,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Upset] I need a pause before another question.",
       "suggestion": "Let’s pause. No new question yet.",
@@ -2417,11 +2417,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, present] I want to keep talking, just don’t cheer me up.",
       "suggestion": "I can stay with you without trying to make this brighter.",
@@ -2430,11 +2430,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry] I’m angry, and I don’t want to be calmed out of my point.",
       "suggestion": "I want to hear the point. We can slow the pace without making the anger wrong.",
@@ -2443,11 +2443,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaken] Could you use fewer words?",
       "suggestion": "Yes. I’m here, and listening.",
@@ -2456,11 +2456,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I need you nearby, but I don’t want touch.",
       "suggestion": "I can stay nearby without touching.",
@@ -2469,11 +2469,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] I can hear you. I need a little silence.",
       "suggestion": "We can be quiet. I’m still with you.",
@@ -2482,11 +2482,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Overwhelmed] I want to stop the story for today.",
       "suggestion": "We’ll stop the story. What would help you settle before we move on?",
@@ -2495,11 +2495,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Voice shaking] I’m embarrassed you’re seeing this.",
       "suggestion": "You don’t have to hide it here. I can stay with you.",
@@ -2508,11 +2508,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful, steady] I don’t need more questions. Just someone hearing me.",
       "suggestion": "I hear you. We can leave the questions aside.",
@@ -2521,11 +2521,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, apologizes] I want to say it. I’m sorry I’m taking so long.",
       "suggestion": "You can take time. We don’t need to hurry the words for my sake.",
@@ -2534,11 +2534,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, shaky] I want you to hear the hurt too, not just the anger.",
       "suggestion": "I’m listening for both. We can go slowly enough to hear what you want to say.",
@@ -2547,11 +2547,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I’m looking away. I’m still listening.",
       "suggestion": "You can look away. We don’t need eye contact to stay together in this.",
@@ -2560,11 +2560,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaken] I don’t know what would help. Too many questions won’t.",
       "suggestion": "We can pause first. I’ll keep this simple.",
@@ -2573,11 +2573,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, smiles] I’m making it sound fine for you again. It isn’t fine.",
       "suggestion": "You don’t need to make it easier for me. I can hear that it isn’t fine.",
@@ -2586,11 +2586,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, steady] I want you alongside me, not giving a speech on my behalf.",
       "suggestion": "I can stay alongside and listen. I won’t take over your words.",
@@ -2599,11 +2599,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I want a pause, not to end the whole conversation.",
       "suggestion": "We can pause and leave the choice of continuing open.",
@@ -2612,11 +2612,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky, present] The tears feel right. I don’t want them fixed.",
       "suggestion": "We can let them be here. I can stay without trying to fix them.",
@@ -2625,11 +2625,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Quiet, upset] Silence helps, but not if I feel you’ve gone away.",
       "suggestion": "I’m still here with you. We can be quiet, and I can check in briefly.",
@@ -2638,11 +2638,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] Don’t ask me to breathe differently. I want to talk more slowly.",
       "suggestion": "We can slow the conversation. You don’t need to change your breathing.",
@@ -2651,11 +2651,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Upset, firm] I need to stop today. I’m not taking back what I said.",
       "suggestion": "We’ll stop. What you said can stand without more exploration now.",
@@ -2664,11 +2664,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] I’m embarrassed, and I still want you to hear it.",
       "suggestion": "I’m listening. We can give both the embarrassment and the words room.",
@@ -2677,11 +2677,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, firm] I want to keep talking. Don’t make every tear a reason to check if I should stop.",
       "suggestion": "I can listen without checking every tear. Tell me when the pace needs to change.",
@@ -2690,11 +2690,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaken] I can’t tell you what helps. Please don’t turn that into another task.",
       "suggestion": "We can pause together. No task to solve right now.",
@@ -2703,11 +2703,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, tearful] I need you close without agreeing with everything I’m thinking.",
       "suggestion": "I can stay close and hear this without settling every thought right now.",
@@ -2716,11 +2716,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Quiet, trembling] Silence is too far away. More questions are too much.",
       "suggestion": "I’m here. I hear how much this hurts. No new question yet.",
@@ -2729,24 +2729,24 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying] You’re very careful. Somehow that makes me feel studied.",
-      "suggestion": "I hear that my carefulness is leaving you alone. I’m here with you; I’ll use plainer words.",
+      "suggestion": "I hear that my carefulness feels like studying you. I can speak more plainly; let me know whether that feels any different.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful, present] It hurts, but I want it heard. Don’t take me away from it yet.",
       "suggestion": "We can stay gently. I won’t assume the hurt means you want to leave it.",
@@ -2755,11 +2755,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Upset] I need to stand for a minute. It isn’t a statement about the conversation.",
       "suggestion": "You can stand. We can pause without interpreting it.",
@@ -2768,11 +2768,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Crying, tired] I’m glad I said it. I still need to stop now.",
       "suggestion": "We’ll stop. Having said it can matter without needing more from you now.",
@@ -2781,11 +2781,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Shaky, dry laugh] I’ve made it easier to hear again. I can barely hear myself.",
       "suggestion": "You don’t need to soften it for me. I’ll slow down and listen for you.",
@@ -2794,11 +2794,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Angry, steady] Don’t turn this into a speech about courage. Stay with me.",
       "suggestion": "I can stay with you without adding that speech.",
@@ -2807,11 +2807,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Quietly, shaken] I don’t want touch. I do want to know you’re still here.",
       "suggestion": "I’m still here with you. No touch.",
@@ -2820,11 +2820,11 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "text": "[Tearful] Stay a little without promising that this will feel better.",
       "suggestion": "I can stay now. We can leave how the feeling changes open.",

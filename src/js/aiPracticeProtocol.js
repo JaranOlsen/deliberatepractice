@@ -4,8 +4,8 @@ import {getSkillFeedback} from '../data/skillFeedback.js';
 export const AI_PROTOCOL = 'ai-practice-pilot-v1';
 export const AI_SKILLS = Object.keys(AI_ANCHORS);
 export const AI_CASE = 'case-sara';
-export const AI_RUBRIC = 'wording-coaching-v2';
-export const AI_PROMPT = 'supervisor-wording-v2';
+export const AI_RUBRIC = 'wording-coaching-v5';
+export const AI_PROMPT = 'supervisor-wording-v5';
 export const MAX_ATTEMPT_LENGTH = 1600;
 
 export function validateAttemptRequest(value) {
@@ -60,7 +60,7 @@ export function scriptedFeedback(languageId, skillId) {
     : 'This is a scripted demonstration. Your response has not been assessed.'};
 }
 
-export function spokenStatement(text) { return text.replace(/^\[[^\]]+\]\s*/, ''); }
+export function spokenStatement(text) { return text.replace(/\[[^\]]+\]\s*/g, '').trim(); }
 
 export function supervisorFeedbackText(assessment, languageId) {
   const result = assessment.result;

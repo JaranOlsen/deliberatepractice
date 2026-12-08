@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-mia_hard_12",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Hun beskriver pausen før hennes eget svar.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-mia_hard_08",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "Et senere rystet øyeblikk trenger noe kontakt, men ikke et nytt spørsmål.",
       "prompt": "Finn noen få vanlige ord som gir selskap.",
@@ -158,13 +158,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-mia_hard_01",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Timen slutter, uten plikt til å bruke ordene i dag.",
       "prompt": "Avslutt uten å legge til en plan hun ikke er klar for.",
-      "text": "[Sliten] Jeg har tydeligere ord. Jeg er ikke klar for en plan om å bruke dem.",
+      "text": "[Mot slutten av timen; Sliten] Jeg har tydeligere ord. Jeg er ikke klar for en plan om å bruke dem.",
       "suggestion": "Vi kan la dem være ord nå. Hva ville hjelpe deg å avslutte uten å legge til et nytt krav?"
     }
   ]

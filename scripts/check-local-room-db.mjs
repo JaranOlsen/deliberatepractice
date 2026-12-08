@@ -20,7 +20,7 @@ const db = new PGlite({extensions: {pgcrypto}});
 try {
   // Only Supabase's Auth interface is stubbed; schema, room RPCs and constraints are real.
   await db.exec(`create role anon; create role authenticated; create role service_role bypassrls; create schema auth; create schema extensions;
-    create table auth.users(id uuid primary key,aud text,role text,email text,raw_user_meta_data jsonb default '{}');
+    create table auth.users(id uuid primary key,aud text,role text,email text,email_confirmed_at timestamptz,is_anonymous boolean not null default false,raw_user_meta_data jsonb default '{}');
     create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('request.jwt.claim.sub',true),'')::uuid $$;
     create function auth.jwt() returns jsonb language sql stable as $$ select '{}'::jsonb $$;
     grant usage on schema public,auth to authenticated,anon;
@@ -48,6 +48,17 @@ try {
     const row=(await db.query('select scenes from dp_private.exercise_catalog where exercise_id=$1 and revision=$2',[exercise.id,exercise.revision])).rows[0];
     assert.deepEqual(row?.scenes,exercise.scenes.map(({id,skillId,criteriaTags})=>({id,skillId,criteriaTags})),'Mastery catalog drift: '+exercise.id);
   }
+  // New revisions register every current bank; older catalogs remain available
+  // to their original clients and are never rewritten by the curriculum update.
+  for(const [skill,guide] of Object.entries(BASE_PRACTICE))for(const [caseId,bank] of Object.entries(guide.cases)){
+    for(const level of new Set(bank.statements.map(item=>item.difficultyTier))){
+      const revision=bank.statements[0].revision;
+      const actual=(await db.query('select entries from dp_private.focused_level_catalog where skill_id=$1 and case_id=$2 and difficulty=$3 and revision=$4',[skill,caseId,level,revision])).rows[0];
+      assert.deepEqual(actual?.entries,bank.statements.filter(item=>item.difficultyTier===level).map(({id,criteriaTags})=>({id,criteriaTags})),`Current catalog drift: ${skill}/${caseId}/${level}`);
+    }
+  }
+  for(const revision of ['2026-10-04-v4','2026-12-07-v5','2026-12-08-v6'])
+    assert.ok((await db.query('select count(*)::int as total from dp_private.exercise_catalog where revision=$1',[revision])).rows[0].total>0,`Historical mastery catalog ${revision} must remain available`);
   for(const [caseId,skills,levels] of [['case-arne',ARNE_SKILLS,ARNE_LEVELS],['case-mia',MIA_SKILLS,MIA_LEVELS],['case-nora',NORA_SKILLS,NORA_LEVELS],...Object.entries(FOCUSING_BANKS).map(([caseId,levels])=>[caseId,[FOCUSING_SKILL_ID],Object.keys(levels)]),...Object.entries(FIXED_CASE_EXTENSION_BANKS).map(([caseId,banks])=>[caseId,Object.keys(banks),[BASE_PRACTICE[Object.keys(banks)[0]].cases[caseId].difficulty]])])for(const skill of skills)for(const level of levels) {
     const row=(await db.query('select entries from dp_private.focused_level_catalog where skill_id=$1 and difficulty=$2 and case_id=$3 and revision=$4',[skill,level,caseId,BASE_PRACTICE[skill].cases[caseId].statements[0].revision])).rows[0];
     const expected=BASE_PRACTICE[skill].cases[caseId].statements.filter(e=>e.difficultyTier===level).map(({id,criteriaTags})=>({id,criteriaTags}));

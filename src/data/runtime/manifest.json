@@ -221,31 +221,16 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-10-04-v4",
-  "CONTENT_UPDATED_AT": "2026-10-04",
-  "FOCUSED_CONTENT_COMPATIBILITY": {
-    "2026-10-04-v3": [
-      "therapist-self-awareness",
-      "empathic-understanding",
-      "empathic-affirmation-validation",
-      "exploratory-questions",
-      "providing-treatment-rationale",
-      "empathic-explorations",
-      "empathic-evocations",
-      "empathic-conjectures",
-      "staying-in-contact-intense-affect",
-      "self-disclosure",
-      "marker-recognition-chairwork",
-      "alliance-repair"
-    ]
-  },
+  "CONTENT_REVISION": "2026-12-08-v7",
+  "CONTENT_UPDATED_AT": "2026-12-08",
+  "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
     {
       "id": "mastery-sara-evenings",
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "supportedLevels": [
         "easy"
       ],
@@ -254,8 +239,8 @@
         "no": "Sara · Mer rom i kvelden"
       },
       "orientation": {
-        "en": "Twelve linked practice moments. Use the prompted skill, then give feedback and retry. The next scene is a new moment, not a response to your exact words.",
-        "no": "Tolv sammenhengende øvingsøyeblikk. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord."
+        "en": "Twelve scripted practice scenes. Several revisit the same cancellation moment with a different empathic intention. One possible continuation practises receiving a correction. Use the prompted skill, give feedback, and retry. Scenes are scripted, not generated from your words.",
+        "no": "Tolv manusfestede øvingsscener. Flere går tilbake til den samme avlysningen med ulik empatisk hensikt. Én mulig fortsettelse øver på å ta imot korrigering. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Scenene følger et manus og lages ikke ut fra dine ord."
       },
       "sceneIds": [
         "mastery_sara_evenings_01",
@@ -280,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -312,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -344,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -376,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -408,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -440,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -472,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -504,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -536,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -568,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -600,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -632,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -664,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -696,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -728,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -760,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -792,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -932,7 +917,7 @@
       ],
       "triadRetryHint": "You can repeat the response before finishing this item.",
       "triadRoundReady": "Choose roles, skill and case for the next twelve-item round. Keep roles and rate after each set of three.",
-      "selfAwarenessOrientation": "The reader presents the client statement. The therapist notices their internal reactions and shares only what feels comfortable in training. The reader and observer support awareness and boundaries, then the therapist listens again.",
+      "selfAwarenessOrientation": "Read three lines, leaving a pause after each. The therapist can keep their reactions private. At the break, share an observation about the process if you wish.",
       "selfAwarenessSteps": [
         "Notice",
         "Reader feedback",
@@ -1011,7 +996,7 @@
       "practiceModeTriad": "Group",
       "practiceModeTriadDescription": "Practice together on your own devices. Two or more people, rotating roles and focused feedback.",
       "triadOrientationTitle": "How the group practices",
-      "triadOrientation": "Keep roles for twelve items and rate after every three. The observer guides each item: the therapist responds, the client describes the impact, the observer offers focused coaching, and the therapist retries.",
+      "triadOrientation": "Read and respond to three lines in a row. Replay any line if you like. Save feedback for the set break.",
       "triadFeedbackGuideTitle": "Feedback guide",
       "triadGuideAttempt": "Comment on this attempt, not the therapist as a person.",
       "triadGuideClient": "The client speaks from their own experience.",
@@ -1351,7 +1336,7 @@
       ],
       "triadRetryHint": "Du kan gjenta responsen før du avslutter dette utsagnet.",
       "triadRoundReady": "Velg roller, ferdighet og kasus for neste runde med tolv utsagn. Behold rollene og vurder etter hvert sett med tre.",
-      "selfAwarenessOrientation": "Oppleseren leser klientutsagnet. Terapeuten legger merke til egne indre reaksjoner og deler bare det som kjennes greit i øvingssituasjonen. Oppleser og observatør støtter oppmerksomhet og grenser før terapeuten lytter på nytt.",
+      "selfAwarenessOrientation": "Les tre utsagn med en pause etter hvert. Terapeuten kan holde reaksjonene sine for seg selv. Del gjerne én observasjon om øvingen i pausen etterpå.",
       "selfAwarenessSteps": [
         "Legg merke til",
         "Oppleserens respons",
@@ -1430,7 +1415,7 @@
       "practiceModeTriad": "Gruppe",
       "practiceModeTriadDescription": "Øv sammen på hver deres enhet. To eller flere personer, roterende roller og konkrete tilbakemeldinger.",
       "triadOrientationTitle": "Slik øver gruppen",
-      "triadOrientation": "Behold rollene i tolv utsagn og vurder etter hvert tredje. Observatøren leder hvert utsagn: terapeuten svarer først, klienten beskriver hvordan responsen virket, observatøren gir målrettet tilbakemelding, og terapeuten prøver på nytt.",
+      "triadOrientation": "Les og svar på tre utsagn i strekk. Gjenta gjerne et utsagn. Spar tilbakemeldingene til settet er ferdig.",
       "triadFeedbackGuideTitle": "Guide for tilbakemelding",
       "triadGuideAttempt": "Gi tilbakemelding på dette forsøket, ikke på terapeuten som person.",
       "triadGuideClient": "Klienten snakker ut fra sin egen opplevelse.",
@@ -1644,8 +1629,8 @@
           "empati"
         ],
         "empathic-conjectures": [
-          "Empatiske",
-          "antakelser"
+          "Empatisk",
+          "gjetning"
         ],
         "staying-in-contact-intense-affect": [
           "Kontakt",
@@ -1724,8 +1709,8 @@
           ]
         },
         "definition": {
-          "en": "A feeling about a feeling – for example anger that covers hurt, or shame about fear. Secondary emotions often protect against more vulnerable primary emotions, but also obscure what really needs attention.",
-          "no": "En følelse om en følelse – for eksempel sinne som dekker sårhet, eller skam over å være redd. Sekundærfølelser beskytter ofte mot mer sårbare primærfølelser, men gjør det også vanskelig å merke hva som egentlig trenger oppmerksomhet."
+          "en": "An emotional response to another feeling or internal reaction, such as shame about fear or hopelessness after self-attack. It may mask or interrupt another response. Determine its role from the situation and sequence: anger can also be primary adaptive protection, and shame can be primary maladaptive pain.",
+          "no": "En følelsesmessig reaksjon på en annen følelse eller indre reaksjon, som skam over frykt eller håpløshet etter selvangrep. Den kan dekke over eller avbryte en annen reaksjon. Vurder rollen ut fra situasjon og rekkefølge: Sinne kan også være primær adaptiv beskyttelse, og skam kan være primær maladaptiv smerte."
         }
       },
       {
@@ -2108,42 +2093,42 @@
     "no": {
       "therapist-self-awareness": {
         "name": "Terapeutens selvbevissthet",
-        "description": "Legg merke til og sett ord på dine egne indre reaksjoner mens du lytter, med respekt for privatliv, grenser og tilstedeværelse.",
-        "summary": "Terapeutens selvbevissthet er en intrapersonlig EFT-ferdighet: å følge med på egen kropp, følelser, tanker, bilder og handlingsimpulser mens klienten snakker. I denne øvelsen er oppgaven ikke å finne den beste terapeutiske intervensjonen. Terapeuten lytter og legger merke til hva som skjer inni seg. Refleksjonen kan beholdes privat. Det er valgfritt å dele med øvingsgruppen.\n\nDette bygger kapasitet til å være til stede når klienten vekker varme, redningstrang, uro, irritasjon, tiltrekning, avsky, nummenhet, defensivitet eller press om å prestere. Du øver på å skille nyttig resonans fra terapeut-sentrert materiale som bør holdes privat eller tas med til veiledning. Ferdigheten handler også om å ivareta egne grenser: selvbevissthet betyr ikke at alt du merker, skal deles.\n\nAppen beholder et forslagstekstfelt for øvingens skyld, men teksten er et eksempel på refleksjon, ikke på hva terapeuten skal si til klienten. Din egen reaksjon kan være annerledes, også at du kjenner lite eller ingenting. Målet er ikke å kjenne det samme som i eksempelet. Et godt svar begynner ofte med «Jeg legger merke til...» eller «Jeg kjenner et drag mot...», og viser at terapeuten kan registrere aktivering uten å handle den ut eller flytte fokus bort fra klienten.",
-        "marker": "Klientmaterialet er sannsynlig å aktivere terapeuten: varme, redningstrang, uro, irritasjon, tiltrekning, avsky, frykt, defensivitet, prestasjonspress eller en trang til å gå for raskt frem. Klienten ber ikke om selvbevissthet; markøren er terapeutens egen indre reaksjon mens hen lytter.",
-        "aim": "Øke kapasiteten til å legge merke til, symbolisere og eie egne indre reaksjoner mens du fortsatt lytter til klienten. Bruk bevisstheten til å være til stede og ivareta grenser, ikke til å framføre en polert intervensjon.",
-        "practiceFocus": "Lytt og legg merke til kropp, følelser, tanker og impulser. Behold refleksjonen for deg selv, eller del bare det du selv velger med øvingsgruppen.",
-        "commonMiss": "Å gjøre forslagsteksten til en polert klientintervensjon, eller å dele for mye i stedet for å ivareta privatliv og grenser."
+        "description": "Vær til stede med deg selv samtidig som du lytter til klienten. Legg merke til egne følelser, kroppsreaksjoner, tanker og impulser uten å måtte handle på eller dele dem.",
+        "summary": "Terapeutens selvbevissthet handler om å være i kontakt med deg selv mens du er i kontakt med klienten. Legg merke til hva som skjer i kroppen, hvilke følelser og tanker som kommer, og hva du får lyst til å gjøre. I denne øvelsen undersøker du din egen reaksjon; du trenger ikke finne den beste intervensjonen eller si refleksjonen høyt til klienten.\n\nDet klienten uttrykker, kan vekke varme, omsorg, uro, irritasjon, tiltrekning, avsky, nummenhet eller en trang til å redde, løse, trekke deg unna eller prestere. Undersøk hva reaksjonen kan fortelle deg, uten å ta den som en fasit på klientens opplevelse. Noe kan være nyttig innlevelse; annet kan høre til ditt eget liv og passe bedre i veiledning.\n\nRefleksjonen kan være privat. Del bare det du selv velger med øvingsgruppen. Forslagsteksten er ett mulig eksempel, ikke en reaksjon du skal ha eller en replikk du skal si til klienten. Det er også gyldig å kjenne lite eller ingenting. Målet er å merke og eie reaksjonen uten å handle den ut eller miste kontakten med klienten.",
+        "marker": "Noe klienten uttrykker, vekker en reaksjon i deg: varme, omsorg, uro, irritasjon, tiltrekning, avsky eller trang til å redde, løse, trekke deg unna eller prestere. Det er din egen reaksjon mens du lytter som gir et signal; å merke lite eller ingenting er også nyttig øving.",
+        "aim": "Legg merke til og forstå egne reaksjoner mens du fortsatt lytter. Bruk bevisstheten til å bevare nærvær og grenser.",
+        "practiceFocus": "Lytt og legg merke til kropp, følelser, tanker og impulser. Behold refleksjonen privat eller del bare det du selv velger.",
+        "commonMiss": "Å gjøre refleksjonen til en flink replikk til klienten, tolke egen reaksjon som sannheten om klienten eller dele mer enn du ønsker."
       },
       "empathic-understanding": {
         "name": "Empatisk forståelse",
-        "description": "Speil klientens indre verden med følelsesnært, presist språk slik at de kjenner seg dypt forstått og invitert til å utforske videre.",
-        "summary": "Empatisk forståelse innebærer å gi korte, presise gjentakelser som både fanger hva som skjedde og hvordan det kjennes for klienten akkurat nå. Du lytter etter den emosjonelle meningen under historien og svarer med språk som treffer følelsen, ikke bare fakta. Responsene er korte, her-og-nå-orienterte og frie for råd og tolkninger, slik at klientens opplevelse forblir i sentrum. Hovedintensjonen er å formidle forståelse – dersom opplevelsen fordypes, skjer det som en naturlig følge av å bli møtt.\n\nNår du speiler følelsene med varme og presisjon, kjenner klienten seg mindre alene og mer sett, noe som demper sekundære reaksjoner som skam og tilbaketrekning. Opplevelsen av å være forstått gjør det lettere å bli værende i og utdype de primære følelsene, i stedet for å forklare dem bort eller skifte tema.\n\nOver tid hjelper denne måten å lytte på klienten til å skille mellom lag av følelser og se mønstre i egne reaksjoner. Den styrker alliansen og skaper den tryggheten som trengs for å nærme seg kjernesmerte og udekkede behov. Empatiske gjentakelser organiserer også opplevelsen – det som før var uklart og implisitt blir tydeligere og mer håndterbart. I følelsesfokusert og annen opplevelsesorientert terapi er dette en grunnleggende måte å støtte økt bevissthet, uttrykk og endring på.",
-        "marker": "Følelser er tydelig til stede i det klienten forteller, eller historien kjennes uklar, søkende eller fragmentert og de ser ut til å trenge hjelp til å organisere den. Klienten virker «sulten» på å bli hørt, validert og presist sett i sin emosjonelle opplevelse.",
-        "aim": "Formidle presis, varm forståelse som gjør at klienten kjenner seg trygg og akseptert akkurat der de er, og som gjør det lettere å utdype følelsene uten å føle seg feil eller overdrevet.",
-        "practiceFocus": "Speil den følte meningen i klientens opplevelse med kort, presist språk som ligger tett på deres egne ord.",
-        "commonMiss": "Å legge til forklaring, forsikring eller fordypning før klienten har rukket å kjenne seg fullt forstått."
+        "description": "Tilby presise, følelsesnære ord for klientens opplevelse, slik at hen kjenner seg forstått og kan sette flere ord på det som skjer inni seg.",
+        "summary": "Empatisk forståelse formidler at du er med klienten og forsøker å forstå hens indre verden. Speil følelsen og hva situasjonen betyr for klienten, med en dybde og intensitet som passer det hen uttrykker. Det er mer enn å gjenta fakta eller navngi en følelse. Ordene dine hjelper klienten å kjenne igjen og uttrykke sin egen opplevelse.\n\nHovedhensikten er å formidle forståelse. Opplevelsen kan naturlig fordypes når klienten kjenner seg møtt, men du trenger ikke legge et utforskende spørsmål til hver speiling. Hold deg nær det klienten uttrykker, og gi rom for korrigering. Unngå råd, årsaksforklaringer eller beroligelse som tar plassen til opplevelsen.\n\nDette er en gjennomgående terapeutisk holdning, ved smerte og usikkerhet så vel som lettelse og glede. Hvis klienten gjentar en fortelling, kan du undersøke om det er noe viktig du ennå ikke har forstått. Gjentakelse alene forteller ikke hvorfor det skjer. Følg klientens respons fremfor å anta at speilingen traff.",
+        "marker": "Klienten deler en opplevelse og trenger å kjenne seg hørt og forstått. En søkende eller gjentatt fortelling kan invitere til å undersøke om du har fått tak i den følelsesmessige betydningen, uten å anta at gjentakelse betyr manglende forståelse.",
+        "aim": "Formidle presis, varm forståelse og hjelpe klienten å sette ord på hva opplevelsen betyr for hen.",
+        "practiceFocus": "Speil følelsen og dens personlige betydning med ord klienten kan kjenne igjen og korrigere.",
+        "commonMiss": "Å legge til forklaring, beroligelse eller fordypning før klientens opplevelse er forstått."
       },
       "empathic-affirmation-validation": {
         "name": "Empatisk bekreftelse og validering",
-        "description": "Sett følelsene inn i en meningsfull sammenheng og si tydelig at de gir mening, slik at skam og selvangrep myknes og det blir tryggere å føle.",
-        "summary": "Empatisk bekreftelse og validering handler om å si tydelig at klientens følelser gir mening i lys av det de har opplevd. Du setter ord på de situasjonene, relasjonene eller livserfaringene som gjør en gitt følelse forståelig, og går imot indre budskap som «jeg overreagerer» eller «jeg burde ikke føle dette». Når du merker skam og selvkritikk, bekrefter du både gyldigheten i følelsen og motet det krever å vise den.\n\nPå den måten demper du sekundære, hemmende følelser som skam, skyld og forakt, som ellers lett kveler primære reaksjoner og hindrer bearbeiding. For mange som har fått følelsene sine avvist, gjort narr av eller straffet, blir ekte validering en korrigerende emosjonell erfaring – tristhet, sinne, frykt eller sårethet møtes med respekt i stedet for kritikk. Det gjør det mulig å bli værende i følelsen lenge nok til at kjernesmerte og udekkede behov kan tre tydeligere frem.\n\nValidering betyr ikke å støtte alle handlinger; du skiller mellom at følelsen er forståelig, og hvordan man velger å handle på den. Over tid hjelper konsistent bekreftelse klienten til å utvikle en mer medfølende indre stemme og mindre kronisk selvangrep, slik at også dypt skambelagte følelser kan komme frem og forandres.",
-        "marker": "Klienten uttrykker skam eller hard selvkritikk, bagatelliserer eller unnskylder følelsene sine med utsagn som «jeg burde ikke føle dette» eller «det er teit at jeg er så lei meg». De ser kanskje ned, unngår blikk eller skyver følelsene raskt vekk etter at de har vist seg.",
-        "aim": "Legitimere klientens følelsesreaksjoner i lys av livssituasjonen, slik at skam og selvangrep mister grepet og klienten kjenner mer tillatelse til å føle. Bygge emosjonell trygghet og selvmedfølelse slik at primære følelser og kjernesmerte kan nås, utforskes og etter hvert forandres.",
-        "practiceFocus": "Sett ord på hvorfor følelsen gir mening i kontekst, særlig når skam eller selvangrep er aktivt.",
-        "commonMiss": "Å validere handlinger i stedet for følelser, eller å bli så generell at du mister koblingen til klientens livssituasjon."
+        "description": "Vis hvordan klientens følelser gir mening i situasjonen, slik at hen lettere kan akseptere og tillate opplevelsen.",
+        "summary": "Empatisk bekreftelse og validering formidler at klientens opplevelse er forståelig i sin sammenheng. Bli ved klientens side: Ut fra det som skjedde og det som var viktig, gir det mening å føle det slik. Hensikten er å gi følelsen plass, uten å argumentere den bort eller kreve videre utforskning.\n\nDette er særlig nyttig når klienten unnskylder, bagatelliserer eller holder en følelse tilbake, men skam er ingen forutsetning. Sinne etter en krenkelse, frykt i en truende situasjon, sorg, lettelse eller et behov som er på vei frem, kan også trenge bekreftelse. Knytt den til klientens konkrete situasjon fremfor generell ros eller utsagn om at alle ville følt det samme.\n\nValider opplevelsen uten å støtte skadelige handlinger eller bekrefte en nedvurdering av hele personen. En følelse av verdiløshet fortjener forståelse; den betyr ikke at personen er verdiløs. Følelsens rolle avhenger av sammenheng og rekkefølge: Skam kan være primær maladaptiv eller en sekundær reaksjon, og sinne kan være adaptiv selvbeskyttelse. Navnet på følelsen avgjør ikke rollen.",
+        "marker": "Klienten trenger aksept og støtte for en følelsesmessig opplevelse. Hen kan skamme seg, unnskylde, bagatellisere, se bort eller holde en fremvoksende følelse tilbake. Tydelig sorg, frykt, sinne eller lettelse kan også trenge validering uten tegn til skam.",
+        "aim": "Hjelp klienten å oppleve følelsene som forståelige og tillatte. Skill mellom å akseptere en følelse og å støtte skadelig atferd.",
+        "practiceFocus": "Sett ord på hva som gjør akkurat denne følelsen forståelig her, og gi den plass uten å kreve endring.",
+        "commonMiss": "Å validere en skadelig handling, bruke generell ros eller forklare følelsen bort i stedet for å møte den."
       },
       "exploratory-questions": {
         "name": "Utforskende spørsmål",
-        "description": "Still åpne, erfaringsnære spørsmål som vender oppmerksomheten innover og utfolder det som er i ferd med å komme.",
-        "summary": "Utforskende spørsmål er enkle, åpne invitasjoner som vender klientens oppmerksomhet mot øyeblikkets kroppslige og emosjonelle opplevelse heller enn analyser og forklaringer. Du spør hva de legger merke til i kroppen, hvilken følelse som er der, eller hva som kjennes mest «i live» akkurat nå.\n\nSlik kan utydelig uro eller rent kognitiv beskrivelse gradvis ta form som mer spesifikke, primære følelser som kan navngis og bearbeides. Du unngår «hvorfor»-spørsmål som lett trekker klienten opp i hodet, og bruker heller «hva», «hvordan» og «hvor» som inviterer til sansing og beskrivelse. Dette beveger klienten fra å snakke om hendelser på avstand til å være mer til stede i egen opplevelse her og nå.\n\nUtforskende spørsmål hjelper også klienten å skille mellom sekundære reaksjoner, som irritasjon eller oppgitthet, og de mer sårbare primære følelsene under, som sårethet, frykt eller skam. Over tid støtter denne måten å spørre på en bevegelse fra diffus uro og kaos til tydeligere kjernesmerte, udekkede behov og nye meninger.",
-        "marker": "Klienten beskriver opplevelsen som uklar, blandet, forvirrende eller «bare en merkelig reaksjon», eller de blir værende i historie og analyse uten tydelig kontakt med hva de føler. Du får en fornemmelse av at det finnes en emosjonell kant som er sanset, men ennå ikke satt ord på.",
-        "aim": "Lede oppmerksomheten innover slik at implisitt, vag eller før-språklig erfaring kan krystallisere seg til mer konkrete, navngitte følelser. Støtte dypere nivåer av opplevelse og legge grunnlaget for å kunne arbeide direkte med både adaptive og maladaptive primærfølelser.",
-        "practiceFocus": "Still ett åpent, innovervendt spørsmål om gangen om kropp, følelse eller mening.",
-        "commonMiss": "Å stable spørsmål, spørre «hvorfor», eller trekke klienten opp i analyse i stedet for ned i erfaring."
+        "description": "Still et åpent, opplevelsesnært spørsmål som vender oppmerksomheten innover mot det som kjennes følelsesmessig viktig.",
+        "summary": "Utforskende spørsmål inviterer klienten til å legge merke til sin egen opplevelse fremfor bare å forklare hendelser. Still ett åpent spørsmål om en følelse, en kroppslig fornemmelse, en impuls, et behov eller en personlig betydning. Gi tid til å kjenne etter, og følg det klienten oppdager.\n\nOpplevelsen trenger ikke være uklar. Klienten kan si «jeg var trist» uten å ha undersøkt hvordan tristheten var. Et enkelt spørsmål om det øyeblikket kan gi mer kontakt med opplevelsen. Spørsmål om årsaker og grunner kan trekke oppmerksomheten bort fra å kjenne etter; vurder hva spørsmålet inviterer til, fremfor å forby et bestemt spørreord.\n\nUtforskning kan hjelpe klienten å skille mellom følelsesreaksjoner, men ikke anta at den primære følelsen må være mer sårbar. Selvhevdende sinne, sorg, frykt og skam kan ha ulike roller ut fra situasjon og rekkefølge. La svaret være åpent fremfor å gi klienten følelsen hen forventes å finne.",
+        "marker": "Klienten forteller om hendelser, analyserer en situasjon eller navngir en følelse uten å undersøke hvordan det oppleves. Det kan være noe uklart, eller en tydelig navngitt følelse der kroppslig kvalitet, betydning eller behov ennå ikke er utforsket.",
+        "aim": "Inviter til direkte utforskning slik at følelser, betydning og behov blir tydeligere med klientens egne ord.",
+        "practiceFocus": "Still ett åpent, innoverrettet spørsmål om gangen om kropp, følelse eller mening.",
+        "commonMiss": "Å stille flere spørsmål samtidig, gi svaret selv eller be om forklaringer når øyeblikket trenger at klienten kjenner etter."
       },
       "providing-treatment-rationale": {
-        "name": "Behandlingsrasjonale for følelsesfokusert terapi",
+        "name": "Behandlingsrasjonale for emosjonsfokusert terapi",
         "description": "Forklar hensikten med følelsesarbeid med enkelt språk, knyttet til klientens bekymringer, mål og valgmuligheter.",
         "summary": "En begrunnelse for behandlingen hjelper klienten å forstå hvorfor du inviterer til å rette oppmerksomheten mot følelser, og hvordan det henger sammen med det de ønsker fra terapien. Begynn med den konkrete bekymringen: Kanskje praten virker meningsløs, følelser kjennes farlige, eller klienten ønsker en praktisk endring. Svar kort på den bekymringen, fremfor å gi en generell innføring i EFT.\n\nFølelser kan hjelpe oss å legge merke til det som gjør vondt, det som betyr noe, og det vi trenger. Å utforske en reaksjon kan også gjøre det lettere å kjenne igjen det som skjer før vi trekker oss unna, angriper oss selv eller får et utbrudd. Beskriv dette som noe dere kan jobbe mot, ikke som et løfte om at én følelse vil gi et bestemt resultat.\n\nGjør arbeidet til et samarbeid. Forklar hvordan dere kan senke tempoet, ta en pause eller begynne med ett lite øyeblikk, og undersøk om begrunnelsen passer for klienten. Akutte behov for sikkerhet kommer først. En god begrunnelse gir oversikt og valgfrihet. Den overtaler ikke klienten til en oppgave og lover ikke hvor lang tid endring vil ta.",
         "marker": "Klienten spør hvordan terapien virker, uttrykker skepsis eller frykt, eller nøler før en oppgave.",
@@ -2152,72 +2137,72 @@
         "commonMiss": "Å bli abstrakt, belærende eller for teoritung i stedet for samarbeidende og personlig relevant."
       },
       "empathic-explorations": {
-        "name": "Empatiske utforskninger",
-        "description": "Følg og utvid forsiktig det som allerede er til stede, slik at klienten kan bli i og utdype opplevelsen.",
-        "summary": "Empatisk utforskning følger en følelse eller betydning som allerede er i ferd med å komme frem. Speil det klienten har vist, og inviter deretter til å legge merke til litt mer. Dere kan stoppe opp ved et ord, en kroppslig fornemmelse eller et øyeblikk i fortellingen og undersøke hva klienten merker nå.\n\nMålet er å la opplevelsen bli tydeligere i klientens tempo. Bli ved den, fremfor å tolke den utenfra eller bestemme hva som må ligge under. En varsom invitasjon gir rom for å fortsette, korrigere deg eller stoppe. Når følelsen er skjør, kan det være mer nyttig å bli ved det lille som allerede er der, enn å be om sterkere følelse.\n\nDette skiller seg fra en empatisk gjetning, som foreslår en mulig følelse eller betydning klienten ikke har satt ord på, og fra en evokasjon, som gjør opplevelsen mer levende gjennom bilder. Utforskning hjelper klienten å oppdage mer av sin egen opplevelse uten at du gir svaret.",
-        "marker": "Følelser er tydelig på vei frem, men oppleves som skjøre, tentative eller bare delvis uttrykt, og klienten virker villig, men usikker på om de tør å gå dypere. Det er en «levende kant» der små invitasjoner og gjentakelser bringer frem mer følelse og mening.",
-        "aim": "Holde og fordype kontakten med fremvoksende emosjonelt materiale slik at både adaptive og maladaptive primærfølelser kan komme fullt til uttrykk og bearbeides. Støtte en dosert, trygg utdyping av kjernesmerte og tilhørende udekkede behov, og legge grunnlaget for senere transformasjon.",
-        "practiceFocus": "Hold deg ett lite skritt bak klientens ledende kant og inviter til litt mer kontakt med det som allerede er der.",
-        "commonMiss": "Å hoppe for raskt til tolkning, intensitet eller innsikt før følelsen har fått folde seg ut."
+        "name": "Empatisk utforskning",
+        "description": "Bli ved det som er i ferd med å komme frem, og hjelp klienten å oppdage mer av følelsen og betydningen i det.",
+        "summary": "Empatisk utforskning følger det som er i ferd med å ta form i klientens ord, uttrykk eller kroppslige fornemmelse. Noe kan være tydelig, annet bare svakt anet. Dere leter sammen etter ord som passer, uten å bestemme på forhånd hva som må ligge under.\n\nEn undrende speiling, gjentakelse av et viktig uttrykk, «det er noe ved …» eller «en del av deg …» kan invitere til å oppdage mer. En speiling fulgt av lyttende stillhet kan være nok; utforskning krever ikke et nytt spørsmål. Bruk delspråk bare når det passer klienten, uten å påføre en modell om at hen består av bestemte deler.\n\nFølg klientens tempo, også ved korrigering, pause eller ønske om å stoppe. Utforskning følger en opplevelse som folder seg ut; gjetning foreslår en bestemt følelse eller betydning som ennå ikke er uttalt. Responsene kan overlappe. Forskjellen ligger i hovedhensikten, ikke i en regel om at utforskning bare gjelder det som allerede er helt bevisst.",
+        "marker": "Klienten er i kontakt med en følelsesmessig viktig opplevelse som det er mer å oppdage i. Et ord, en pause, et uttrykk eller en kroppslig fornemmelse peker mot mening som er på vei frem, men ennå ikke fullt uttrykt.",
+        "aim": "Hjelp det som kommer frem å folde seg ut til tydeligere følelse og personlig forståelse, uten å gi et forhåndsbestemt svar.",
+        "practiceFocus": "Bli ved det som kommer frem. Tilby en undrende speiling eller en liten invitasjon, og gi rom.",
+        "commonMiss": "Å gjøre all utforskning til nye spørsmål, påføre en tolkning eller gå fortere frem enn klienten kan følge."
       },
       "empathic-evocations": {
         "name": "Evokativ empati",
-        "description": "Tilby levende språk og metaforer for å gjøre opplevelsen tydeligere og øke kontakten med følelsen.",
-        "summary": "En empatisk evokasjon bruker et kort bilde, en metafor eller et sanselig uttrykk for å gjøre en følelsesladet opplevelse mer merkbar. Det kan være nyttig når klienten beskriver noe vondt på en flat eller distansert måte. Et treffende bilde hjelper klienten å kjenne igjen hvordan opplevelsen kjennes, fremfor bare å forklare den.\n\nTilby ett bilde som ligger nær klientens ord og situasjon. Bildet kan være nytt uten å legge til et nytt faktum: En glassrute kan uttrykke avstand, men en tom side av senga skal ikke tas for gitt hvis klienten ikke har beskrevet den. Bruk varsomme formuleringer når bildet går litt lenger, og ta imot korrigering. Klienten avgjør om det passer.\n\nLevende språk trenger ikke gjøre følelsen sterkere. Unngå dramatiske bilder som gjør opplevelsen mer skremmende eller retter oppmerksomheten mot hvor flink terapeuten er med ord. Hvis innholdet gir grunn til bekymring for sikkerhet, må det tas opp direkte. Et bilde erstatter ikke det arbeidet.",
-        "marker": "Klienten forteller om smertefulle eller viktige hendelser på en flat, distansert eller svært kognitiv måte, med lite synlig affekt eller kroppsbevissthet, samtidig som du aner at følelsene ligger nær – for eksempel gjennom små stemmebrudd, pauser eller korte glimt av følelsesuttrykk. De kan si at de «sånn halvveis» kjenner noe, men ikke helt får tak i det.",
-        "aim": "Øke den emosjonelle kontakten ved å tilby levende, resonante bilder som gjør implisitte følelser mer tydelige og kroppslig erfarte. Støtte et skifte fra å beskrive på avstand til å være mer direkte i opplevelsen, slik at primære følelser og kjernesmerte kan nås og bearbeides.",
-        "practiceFocus": "Tilby levende, sanselig språk som hjelper nær-overflate-følelsen til å komme mer til live i kroppen.",
-        "commonMiss": "Å bruke språk som kjennes poetisk, importert eller mer dramatisk enn klientens faktiske opplevelse."
+        "description": "Bruk levende, treffende språk for å gjøre opplevelsen tydeligere eller fordype kontakten med en følelse som allerede er der.",
+        "summary": "Evokativ empati gjør det viktige i en opplevelse mer levende. Det kan hjelpe både når følelsen er på avstand, og når klienten allerede kjenner noe betydningsfullt. Bruk bilder, et sanselig uttrykk, en levende utdyping eller en treffende gjentakelse av klientens egne ord. En ny metafor er én mulighet, ikke et krav.\n\nLa klientens opplevelse styre dybden og styrken i responsen. Hvis hen beskriver et ønske om å forsvinne, kan en lavmælt gjentakelse av de ordene virke mer evokativt enn et nytt bilde. Å gjøre ordene generelle eller svakere kan miste følelsen; å legge til dramatikk klienten ikke kjenner seg igjen i, kan også bomme. Uttrykksfull formidling kan hjelpe, men virkningen kan ikke vurderes ut fra skrevne ord alene.\n\nMålet er nyttig kontakt med følelsen, ikke mest mulig intensitet. Primær smerte eller en adaptiv reaksjon som vokser frem, kan trenge fordypning. Sekundære reaksjoner kan trenge validering og nyansering, og adaptiv sorg kan først og fremst trenge selskap. Følg det denne klienten kan bruke nå. Ta imot korrigering, tilby bilder varsomt ved behov, og ikke gjør forestilte detaljer til fakta. Akutte sikkerhetsbekymringer må møtes direkte.",
+        "marker": "Et følelsesmessig viktig øyeblikk kan bli mer levende gjennom treffende ord eller uttrykk. Følelsen kan være svak eller fjern, eller allerede til stede og åpen for mer kontakt. Flat formidling er ingen forutsetning.",
+        "aim": "Gjør opplevelsen levende med en dybde og styrke klienten kan bruke. Følg betydningen og klientens respons fremfor å søke intensitet i seg selv.",
+        "practiceFocus": "Bruk levende ord, et sanselig uttrykk eller en treffende gjentakelse som passer klientens opplevelse.",
+        "commonMiss": "Å svekke klientens levende språk, påføre dramatikk eller gjøre en ny metafor eller sterkere følelse til målet."
       },
       "empathic-conjectures": {
-        "name": "Empatiske antakelser",
-        "description": "Tilby forsiktige gjetninger om opplevelser som ligger nær overflaten, for å hjelpe det usagte frem.",
-        "summary": "Empatiske antakelser er tentative hypoteser om hva klienten kan føle rett under det de sier. Du lytter til stemme, ansiktsuttrykk, kropp og kontekst, og forsøker forsiktig å sette ord på mulig smerte, frykt, skam eller lengsel som ennå ikke er fullt uttalt. Du markerer tydelig at du kan ta feil – med uttrykk som «jeg lurer på om…» eller «kan det være at…» – slik at klienten står fritt til å bekrefte, justere eller avkrefte.\n\nI motsetning til empatisk utforsking, som utvider det som allerede er klart i bevisstheten, strekker antakelser seg forsiktig under eller bak det som sies for å gi foreløpige ord til det som fortsatt er uklart. Når du treffer, opplever klienten ofte lettelse og gjenkjennelse – som å bli dypt sett – og det blir lettere å eie og uttrykke egen sannhet. Det kan også hjelpe dem å gå fra sekundære forsvar som spøk, irritasjon eller vaghet til mer sårbare, primære følelser.\n\nSelv når antakelsen bommer, vil klientens korrigering som regel tydeliggjøre hva som faktisk kjennes sant og dermed bevege prosessen videre. Denne intervensjonen er særlig nyttig når klienten sirkler rundt kjernesmerte eller når viktige følelser bare slipper gjennom i bruddstykker. Brukt varsomt og med respekt kan empatiske antakelser gi raskere kontakt med spesifikke, maladaptive følelser og de udekkede behovene som ligger under, uten at terapeuten overtar meningsskapingen.",
-        "marker": "Hint om dypere følelser viser seg gjennom tonebrudd, flyktige uttrykk, unngåelse eller uavsluttede fortellinger, men klienten navngir ikke følelsene og blir ikke værende i dem. De skifter raskt tema eller glatter over når noe sårt begynner å vise seg.",
-        "aim": "Hjelpe nær-overflate, usagt emosjonell erfaring til å ta tydeligere form slik at klienten kan eie, utforske og arbeide med den. Legge til rette for overganger fra defensive eller sekundære reaksjoner til mer direkte kontakt med primærfølelser og kjernesmerte.",
-        "practiceFocus": "Gi en myk, tentativ gjetning om følelsen eller behovet som ligger rett under overflaten.",
-        "commonMiss": "Å høres sikker ut, lese tanker eller hoppe for langt utover det klienten faktisk har vist."
+        "name": "Empatisk gjetning",
+        "description": "Tilby en forsiktig gjetning om en uuttalt følelse, et behov eller en betydning nær klientens opplevelse her og nå.",
+        "summary": "En empatisk gjetning tilbyr mulige ord for noe klienten ennå ikke har sagt eller rettet oppmerksomheten mot. Forankre gjetningen i det hen sier nå, stemmen, uttrykket eller sammenhengen. Vis at du kan ta feil, og gjør det lett å korrigere deg.\n\nDu kan først anerkjenne reaksjonen som uttrykkes, og så undre deg over en annen følelse eller et behov. Dette kan hjelpe fra en sekundær reaksjon mot en primær følelse, men oppdagelsen trenger ikke være mer sårbar: Selvhevdende sinne eller et ønske om å sette en grense kan også være viktig. Verken følelsens navn eller en spøk avgjør hvilken rolle reaksjonen har.\n\nUtforskning følger en opplevelse som folder seg ut, også når den bare delvis er bevisst. Gjetning foreslår en bestemt uuttalt mulighet. Responsene kan overlappe. En gjetning gjelder opplevelsen her og nå, ikke en autoritativ forklaring om barndomsårsaker eller skjulte motiver. Hvis klienten sier nei, trekk gjetningen tilbake eller juster den og følg det hen forteller. En korrigering er nyttig informasjon, ikke bevis på at du egentlig hadde rett.",
+        "marker": "Klientens ord, uttrykk, stemme eller uavsluttede fortelling antyder en følelse, et behov eller en betydning som ennå ikke er satt ord på. Det finnes nok holdepunkter her og nå for en liten gjetning, med rom for et annet svar. Når klienten korrigerer en tidligere gjetning, tar du imot og trekker den tilbake eller justerer den.",
+        "aim": "Hjelp det uuttalte å få form, samtidig som klienten avgjør hva som passer.",
+        "practiceFocus": "Anerkjenn det som uttrykkes, tilby en liten forankret gjetning når det hjelper, og ta imot korrigering.",
+        "commonMiss": "Å høres sikker ut, tolke skjulte motiver eller forsvare gjetningen når klienten sier at den ikke passer."
       },
       "staying-in-contact-intense-affect": {
-        "name": "Være i kontakt med intens affekt",
-        "description": "Behold kontakten når følelsene er sterke. Tilpass tempoet, gi valgfrihet og tilby støtte ved behov.",
-        "summary": "Denne ferdigheten handler om å være følelsesmessig til stede når klientens følelser er sterke eller vanskelige å høre. Sorg, sinne, panikk, skam eller sterk lettelse kan få terapeuten til å trekke seg unna, berolige raskt eller ta over. Oppgaven er å formidle at du er til stede, samtidig som du lytter til det klienten faktisk opplever.\n\nSvar på situasjonen fremfor å følge en fast rekkefølge. En klient som kan være til stede med tårene, kan først og fremst trenge selskap og tid. Hvis stemmen blir fjern, rommet kjennes langt unna eller oppmerksomheten mot følelsen blir for mye, kan du tilby en pause eller invitere varsomt til å merke rommet, stemmen din eller støtten fra stolen. Å orientere seg til her og nå er støtte ved behov, ikke en måte å stanse alle sterke følelser på.\n\nIvareta valgfrihet, grenser og sikkerhet. Ikke krev blikkontakt, flere detaljer eller sterkere følelse. Ta risiko opp direkte når den er til stede, samtidig som du beholder varmen i kontakten. Eksemplene øver på et øyeblikk av kontakt. De gir ikke en fullstendig risikovurdering eller krisehåndtering.",
-        "marker": "Affekten eskalerer brått til hulking, skjelving, raseri, panikk, nummenhet eller skamkollaps, og klienten ser ut til å risikere å bli overveldet, dissosiere eller trygle om å stoppe. Pusten blir kanskje grunn, språket uorganisert eller blikket fjernt.",
-        "aim": "Beholde kontakten når følelsene blir sterke. Tilpass tempoet, gi følelsen plass uten å kreve mer av den, og ivareta sikkerhet eller grenser når det trengs.",
-        "practiceFocus": "Vær til stede med følelsen. Tilpass tempoet, gi rom for en pause, og hjelp klienten å orientere seg i rommet ved behov.",
-        "commonMiss": "Enten å la affekten oversvømme klienten eller å stenge den ned før den emosjonelle meningen får komme fram."
+        "name": "Bevare tilstedeværelse ved sterke følelser",
+        "description": "Forbli til stede med klienten når følelsene er sterke, og legg merke til egen trang til å trekke deg unna, redde eller ta over.",
+        "summary": "Denne ferdigheten handler om å være følelsesmessig tilgjengelig når sterke følelser er vanskelige for terapeuten å bli ved. Sorg, sinne, frykt, skam, nærhet, tiltrekning, glede eller beundring kan vekke trang til å trekke seg unna, berolige, løse eller kontrollere. Merk den impulsen for deg selv mens du fortsatt er oppmerksom på klienten.\n\nSterke følelser betyr ikke i seg selv at klienten er overveldet. En klient som gråter intenst og fortsatt er til stede, kan trenge selskap, lyttende stillhet eller en kort anerkjennelse. Ikke legg til orientering, spørsmål eller et neste steg bare for å vise at du gjør noe. Formidle kontakt med ord, stemme, uttrykk og tempo, uten å kreve blikkontakt eller sterkere følelse.\n\nHvis klienten mister kontakt, blir overveldet eller ber om å stoppe, tilbyr du støtte som passer: senk tempoet, ta en pause eller orienter dere i rommet sammen. Ivareta sikkerhet og grenser direkte når det trengs, med varme i kontakten. Tilpass responsen til det klienten viser. Øvingsøyeblikkene erstatter ikke en fullstendig risikovurdering eller krisehåndtering.",
+        "marker": "Klienten uttrykker sterke følelser, både smertefulle og positive, eller følelser rettet mot deg. Du kan merke egen trang til å trekke deg unna, trøste raskt, løse, dømme eller avbryte. Vurder for seg om klienten fortsatt er til stede eller trenger hjelp til regulering.",
+        "aim": "Bevar kontakten med klienten og egne reaksjoner. Bli ved sterke følelser, og tilby reguleringsstøtte eller ivareta sikkerhet og grenser når det trengs.",
+        "practiceFocus": "Merk din egen impuls, bli hos klienten og tilby bare den støtten øyeblikket trenger.",
+        "commonMiss": "Å behandle alle sterke følelser som overveldelse, trekke seg unna i teknikk eller overse at kontakt eller sikkerhet er i ferd med å gå tapt."
       },
       "self-disclosure": {
-        "name": "Selvavsløring",
-        "description": "Del korte, relevante glimt av din indre opplevelse på en tydelig avgrenset måte som er til for klientens prosess – ikke din egen.",
-        "summary": "Selvavsløring gir kort, ærlig åpenhet når det tjener klienten. Det kan være en ekte reaksjon, en forpliktelse i den profesjonelle rollen eller en grense for hva du kan tilby. Svar på det klienten trenger å vite, og vend deretter oppmerksomheten tilbake til hvordan det er for dem å høre det.\n\nEksemplene viser mulige svar, ikke følelser alle som øver må ha. Tilpass dem til din faktiske reaksjon, rolle og erfaring. Ikke gi inntrykk av ro eller sikkerhet du ikke har, og ikke finn på personlig historie, kvalifikasjoner eller tilgjengelighet. Hvis du er usikker, kan det være mer ærlig å si tydelig hva du ønsker eller hvor grensene går, enn å berolige med en følelse du ikke har.\n\nLa hensikten være å hjelpe klienten. Ikke søk bekreftelse, beundring eller omsorg for din egen reaksjon. En nyttig deling er kort nok til at klienten får rom til å svare, være uenig eller si at den ikke hjalp.",
-        "marker": "Klienten ber direkte eller indirekte om åpenhet fra terapeuten: et personlig spørsmål, et spørsmål om terapiprosessen, bekymring for din interesse eller kompetanse, en reaksjon på noe du gjorde, eller usikkerhet om omsorg, grenser eller innvirkning. Et kort, ærlig og tydelig avgrenset svar fra deg vil trolig kunne klargjøre din posisjon, styrke tillit eller validere klientens betydning før fokuset vendes tilbake til klienten.",
-        "aim": "Bruke kort, nøye valgt åpenhet til å styrke den terapeutiske relasjonen, validere klientens emosjonelle virkelighet eller reparere misattuneringer. Modellere kongruent følelsesuttrykk samtidig som klientens opplevelse forblir sentrum i arbeidet.",
-        "practiceFocus": "Vær kort og ærlig når åpenhet tjener klienten, og vend så tilbake til klientens opplevelse. Tilpass eksemplene til din faktiske erfaring og rolle. Ikke finn på følelser eller kvalifikasjoner.",
-        "commonMiss": "Å gli over i biografi, forsikring eller terapeut-sentrert prat som gjør øyeblikket mindre om klienten."
+        "name": "Empatisk selvavsløring",
+        "description": "Del kort en ekte reaksjon eller relevant egen erfaring når det hjelper klienten, og vær oppmerksom på virkningen.",
+        "summary": "Terapeutisk selvavsløring gjør noe av terapeutens egen opplevelse tilgjengelig til hjelp for klienten. I EFT er det oftest en følelse eller reaksjon i rommet. En kort, relevant egen erfaring eller ærlig åpenhet om terapiprosessen kan også være nyttig.\n\nKlienten kan spørre om deg, eller du kan vurdere at en deling kan møte skam, avstand, ubalanse i relasjonen eller vansker med å ta imot omsorg. Ingen av disse situasjonene krever automatisk selvavsløring. Vurder hvorfor akkurat denne klienten kan ha nytte av det, hva du vil dele, og hvor lite som er nok. Gi rom for å høre eller merke virkningen. En relevant deling kan følges av plass til respons; den trenger ikke alltid et nytt spørsmål. Skill din egen reaksjon eller hensikt fra klientens faktiske opplevelse: At du kjenner nærhet eller prøver å være stødig, betyr ikke at klienten opplever kontakt. Klienten skal ikke måtte dele mer for å gjøre seg fortjent til din respekt.\n\nBruk bare det som er sant for deg. Eksemplene viser muligheter, ikke følelser, livshistorie, kvalifikasjoner eller tilgjengelighet du skal kopiere som din egen. La oppmerksomheten bli hos klienten, og ikke søk bekreftelse, beundring eller omsorg for deg selv. En egen erfaring kan hjelpe uten at du hevder å vite nøyaktig hvordan klienten har det. Ta imot responsen og juster hvis delingen ikke hjelper.",
+        "marker": "En kort deling ser ut til å kunne hjelpe klientens prosess eller relasjonen mellom dere. Klienten kan be om åpenhet, være usikker på hvordan du ser hen, kjenne skam eller avstand eller streve med å ta imot omsorg. Du kan selv ta initiativ; et personlig spørsmål er ingen forutsetning.",
+        "aim": "Bruk nøye valgt åpenhet til å støtte tillit, aksept eller ny følelsesmessig erfaring. Følg klientens respons og ivareta grenser.",
+        "practiceFocus": "Del bare det som er ekte, kort og nyttig her. Gi plass til klientens respons.",
+        "commonMiss": "Å unngå en nyttig deling, anta at en felles erfaring gir full forståelse eller legge ansvaret for terapeutens følelser på klienten."
       },
       "marker-recognition-chairwork": {
-        "name": "Gjenkjenne markører og sette opp stolarbeid",
-        "description": "Gjenkjenn markører for selvkritiske og selvavbrytende splits, samt uferdig arbeid, og sett deretter opp målrettet to-stols- eller tom-stol-arbeid på en trygg måte.",
-        "summary": "I denne øvelsen betyr markørgjenkjenning å høre tre bestemte typer oppgavemarkører: en selvkritisk eller selv-evaluerende split, en selvavbrytende split, eller uferdig arbeid med en betydningsfull annen. Når en av disse markørene viser seg, setter du ord på den kort og gir en enkel, opplevelsesnær begrunnelse for hvorfor en to-stols-dialog (ved kritiker- eller avbryter-splits) eller en tom-stol-dialog (ved uferdig arbeid) kan være hjelpsom.\n\nDeretter setter du opp oppgaven konkret: plasserer stolene, avklarer hvem eller hva hver stol representerer, og gir enkle førsteinstruksjoner, som å la kritikeren si noen få direkte linjer eller å se den andre for seg i stolen og fortelle hva det kostet. Du følger med på beredskap, tempo og aktivering, slik at oppgaven oppleves samarbeidsbasert og ikke presset fram.\n\nPå dette stadiet er målet ikke å fullføre hele oppgaven, men å starte den tydelig nok til at den relevante emosjonelle prosessen blir levende og organisert. Et godt oppsett hjelper klienten til å eie hvordan de kritiserer eller avbryter seg selv, eller til å begynne å henvende seg til uløst smerte knyttet til en annen person. Etter de første replikkene holder du strukturen klar, det emosjonelle fokuset spesifikt, og klienten godt nok jordet til å kunne fortsette.",
-        "marker": "Markører inkluderer gjentatte selvangrep eller bekymringsspiraler som fungerer som en indre kritiker, tydelige tegn på at klienten stopper eller blokkerer egne følelser eller uttrykk, og emosjonelt ladet, uferdig arbeid med en betydningsfull annen. Klienten er nok involvert til å kunne prøve en kort to-stols- eller tom-stol-enactment.",
-        "aim": "Sette opp riktig stoloppgave på riktig tidspunkt, slik at den sentrale emosjonelle prosessen blir tydelig, organisert og mulig å arbeide med. Hjelpe klienten inn i kontakt med kjernesmerte, udekkede behov eller selvavbrytelse på en strukturert måte som senere kan utdypes til mer gjennomgripende emosjonell endring.",
-        "practiceFocus": "Navngi markøren, gi en kort begrunnelse, sett opp stolene konkret, og hold første runde enkel og tydelig.",
-        "commonMiss": "Å sette i gang stolarbeid uten tydelig beredskap, en klar markør eller spesifikke nok instrukser."
+        "name": "Gjenkjenne markører og etablere stolarbeid",
+        "description": "Gjenkjenn selvkritikk, angstsplitt, selvavbrytelse eller et uoppgjort forhold, og hjelp klienten inn i en passende stoloppgave i samarbeid.",
+        "summary": "Lytt etter hvordan den følelsesmessige vansken skjer. Ved en selvkritisk splitt angriper eller presser klienten seg selv. Ved en angstsplitt skremmer klienten seg selv med forestillinger om hva som kan gå galt. Ved selvavbrytelse stopper hen følelser, behov eller uttrykk. Et uoppgjort forhold innebærer vedvarende uavklarte følelser overfor en viktig annen, også noen klienten fortsatt har i livet sitt.\n\nVed selvkritikk eller bekymring kan en tostolsdialog tydeliggjøre stemmen som angriper eller skremmer, og hvordan den virker på den som hører den. Ved selvavbrytelse inviterer du klienten til å vise hvordan hen stopper uttrykket: strammer seg, svelger ordene eller vender seg bort. Ved et uoppgjort forhold gir en tom stol mulighet til å henvende seg til den forestilte andre. Følelsen kan være sårethet, sinne, frykt, sorg, skyld eller lengsel; det trenger ikke være en klage.\n\nSett ord på det du merker med hverdagsspråk, gi en kort opplevelsesnær begrunnelse, undersøk om klienten vil prøve, og avklar hvem eller hva hver stol representerer. Gi én konkret invitasjon til å begynne, med rom for å si nei eller endre tempo. Selvavbrytelse vises gjennom klientens eget uttrykk; ikke be en annen deltaker holde hen fast. Nummenhet alene viser ikke hvordan klienten avbryter følelser; undersøk prosessen uten å kreve at en skjult følelse skal komme fram. En samtale i fantasien forplikter ikke klienten til å si det samme i virkeligheten og forteller ikke hva den andre faktisk tenker. Her øver dere på å gjenkjenne og starte en oppgave, ikke på hele prosessen frem til en løsning.",
+        "marker": "Selvangrep, forestillinger som skremmer eller presser klienten, en måte å stoppe egne følelser eller uttrykk på, eller uavklarte følelser overfor en viktig annen. Undersøk prosessen og om klienten er klar og villig før du foreslår stoloppgaven.",
+        "aim": "Gjenkjenn den følelsesmessige prosessen og etabler en passende stoloppgave tydelig nok til at klienten kan begynne.",
+        "practiceFocus": "Sett ord på prosessen, forklar posisjonene, undersøk om klienten vil prøve, og tilby ett konkret første steg.",
+        "commonMiss": "Å behandle bekymring, selvangrep og selvavbrytelse som det samme, eller foreslå stoler uten en passende markør, villighet og en tydelig første invitasjon."
       },
       "alliance-repair": {
-        "name": "Reparasjon av alliansen",
-        "description": "Legg merke til og adresser brudd i alliansen med empati, ansvarlighet og samarbeid for å gjenopprette trygghet og tillit.",
+        "name": "Reparasjon av alliansebrudd",
+        "description": "Legg merke til og ta opp det som har blitt vanskelig i relasjonen. Møt klientens opplevelse, ta ansvar for ditt bidrag og samarbeid om å gjenopprette trygghet og tillit.",
         "summary": "Alliansereparasjon begynner når klienten kjenner seg misforstått, såret, dømt eller uten kontakt med terapeuten. Ta imot det de sier før du forklarer hensikten din. Speil virkningen med ord som ligger nær deres opplevelse, og gi dem rom til å korrigere forståelsen din.\n\nTa ansvar for din del når klienten beskriver noe du gjorde: at du gikk for fort frem, brukte et sårende uttrykk, overså en grense eller tolket stillhet feil. Be enkelt om unnskyldning når det er relevant, og tilby en konkret endring. Hvis bekymringen gjelder usikkerhet eller om behandlingen passer, undersøk det ærlig fremfor å finne på en feil eller berolige med en påstand om kompetanse.\n\nReparasjon er en samtale, ikke en tale. Du kan foreslå å senke tempoet, legge bort et tema, undersøke antakelser eller avklare en avtale, og så høre om det hjelper. Ikke be klienten utforme hele reparasjonen eller gå tilbake til teknikken før bekymringen er blitt hørt.",
-        "marker": "Klienten viser tegn til avstand, irritasjon eller mistillit mot deg – for eksempel «du forstår meg ikke», kjølighet, økt gardering eller at de uteblir fra timer – eller du merker en tydelig endring i stemning etter en intervensjon som ikke traff. De kan gi direkte eller indirekte klager på terapien eller på deg som terapeut.",
+        "marker": "Klienten uttrykker skuffelse, irritasjon, mistillit eller uenighet om deg eller terapien. Hen kan også bli stille, trekke seg unna eller føye seg uvanlig mye etter en intervensjon. En endring i kontakten inviterer til å undersøke; enighet eller stillhet alene betyr ikke et alliansebrudd.",
         "aim": "Gjenopprette trygghet, tillit og samarbeid ved å ta imot bruddsignaler med empati, validere klientens reaksjoner og eie din del der det er relevant. Fjerne hindringer i relasjonen slik at klienten igjen kan våge seg inn i sårbare primærfølelser og kjernesmerte innenfor en trygg, terapeutisk ramme.",
-        "practiceFocus": "Hør klientens opplevelse, ta ansvar for din del der det er relevant, og tilby én konkret endring i samarbeidet.",
+        "practiceFocus": "Undersøk endringen i kontakten, hør klientens opplevelse, ta ansvar for ditt bidrag der det er relevant, og avtal en justering.",
         "commonMiss": "Å forklare intensjonen din for tidlig, gå i forsvar eller hoppe tilbake til teknikk før reparasjonen har landet."
       },
       "empathic-refocusing": {
         "name": "Empatisk refokusering",
         "description": "Legg merke til når kontakten med en følelse blir svakere, og inviter tilbake til øyeblikket, med rom for klientens eget valg.",
-        "summary": "Legg merke til at samtalen beveger seg bort fra en følelse som var i ferd med å komme frem. Knytt invitasjonen til akkurat det øyeblikket, fremfor å kalle klienten unnvikende. En spøk, en praktisk bekymring eller et temaskifte kan ha flere betydninger. Undersøk før du antar at det er beskyttelse.\n\nTilby en liten, valgfri tilbakevending. Klienten kan ønske å fortsette med det nye temaet, senke tempoet eller stoppe. Refokusering skal støtte kontakt med opplevelsen, ikke terapeutens foretrukne agenda. Ta imot en korrigering hvis invitasjonen ikke passer, og følg det som er viktig for klienten.",
+        "summary": "Legg merke til at samtalen beveger seg bort fra en følelse som var i ferd med å komme frem. Anerkjenn det klienten nå forteller om, og inviter deretter tilbake til det konkrete øyeblikket. En spøk, en praktisk bekymring eller et temaskifte kan ha flere betydninger. Undersøk før du antar at det er beskyttelse.\n\nTilby en liten, valgfri tilbakevending. Klienten kan ønske å fortsette med det nye temaet, senke tempoet eller stoppe. Refokusering skal støtte kontakt med opplevelsen, ikke terapeutens foretrukne agenda. Ta imot en korrigering hvis invitasjonen ikke passer, og følg det som er viktig for klienten.",
         "marker": "En følelse som kommer frem, viker for analyse, en spøk eller et annet tema. Det finnes nok holdepunkter til å undersøke om det forrige øyeblikket fortsatt er viktig.",
         "aim": "Hjelp klienten å velge om hen vil vende tilbake til et bestemt følelsesmessig øyeblikk, uten å skape skam eller overstyre et praktisk behov.",
         "practiceFocus": "Vis til øyeblikket dere nettopp forlot, og inviter varsomt tilbake, med rom for å si nei.",
@@ -2226,23 +2211,23 @@
       "consolidating-emotional-change": {
         "name": "Konsolidering av emosjonell endring",
         "description": "Hjelp klienten å kjenne igjen en endring i følelse eller betydning, finne egne ord for den og utforske hvordan den kan tas med videre.",
-        "summary": "Begynn med en endring klienten selv merker: en mildere holdning til seg selv, et tydeligere behov eller en ny betydning. Speil den med klientens ord, og inviter til å kjenne etter hva som er annerledes. Ikke erklær et gjennombrudd eller krev en positiv følelse. Lettelse kan finnes sammen med sorg, tvil eller en praktisk situasjon som er uendret.\n\nHjelp klienten å finne egne ord for endringen og, når det passer, en liten måte å huske eller øve på den utenfor timen. La klienten velge. Konsolidering betyr ikke å gi hjemmeoppgaver med en gang, love at endringen vil vare eller behandle usikkerhet som et nederlag.",
+        "summary": "Begynn med en endring klienten selv merker: en mildere holdning til seg selv, et tydeligere behov eller en ny betydning. Hjelp klienten å kjenne forskjellen mellom før og nå og legge merke til sitt eget bidrag til det som ble mulig. Ikke erklær et gjennombrudd eller krev en positiv følelse. Lettelse kan finnes sammen med sorg, tvil eller en praktisk situasjon som er uendret.\n\nHjelp klienten å finne egne ord for endringen og, når det passer, knytte den til vanskene dere arbeider med sammen. Undersøk hva hen vil huske eller prøve utenfor timen, uten å foreskrive hjemmeoppgaver eller love at endringen vil vare. En kort speiling kan hjelpe klienten å kjenne igjen endringen uten et nytt spørsmål. Utforskning oppdager mer av en opplevelse; konsolidering hjelper en endring i den å bli gjenkjennelig og mulig å bruke. Det kan skje under utforskning eller avrunding, når endringen viser seg.",
         "marker": "Klienten merker en liten forskjell i følelse, betydning eller forholdet til seg selv, ofte sammen med tvil om den vil vare.",
         "aim": "Gjør den begynnende endringen gjenkjennelig og personlig meningsfull, uten å gjøre den større eller bestemme neste steg.",
         "practiceFocus": "Bli ved endringen klienten beskriver; hjelp hen å finne egne ord å ta med seg.",
         "commonMiss": "Å feire et gjennombrudd klienten ikke har beskrevet, eller skynde seg til råd."
       },
       "closing-after-emotional-work": {
-        "name": "Avslutning etter emosjonelt arbeid",
-        "description": "Avslutt timen på en håndterbar måte ved å anerkjenne det uferdige, undersøke hvordan klienten har det og bli enige om hvor dere stopper.",
-        "summary": "Ta tiden inn i samtalen på en vennlig og tydelig måte. Hør hvordan klienten har det nå, også hvilke følelser eller hvilket uferdig arbeid som er igjen. Mot slutten bør du unngå å åpne et nytt smertefullt tema bare for å fullføre en teknikk. En time kan slutte mens sorgen fortsatt er der.\n\nBli enige om et avgrenset sted å stoppe og et realistisk neste steg: en pause for å orientere seg, en kort oppsummering med klientens ord, eller hva dere kan vende tilbake til neste gang. Undersøk hva klienten trenger for overgangen ut av rommet, fremfor å foreskrive et ritual. Vær ærlig om tid, kontakt og tilgjengelighet. Akutte sikkerhetsbekymringer må møtes direkte; disse eksemplene erstatter ikke vurdering eller en sikkerhetsplan.",
-        "marker": "Timen nærmer seg slutten mens klienten fortsatt er berørt, usikker eller oppmerksom på noe uferdig.",
-        "aim": "Støtt en tydelig overgang i samarbeid med klienten, uten å antyde at følelsen må forsvinne eller arbeidet må være ferdig.",
-        "practiceFocus": "Anerkjenn det som er igjen, nevn tiden og finn et håndterbart sted å stoppe sammen.",
-        "commonMiss": "Å avslutte brått, åpne mer materiale eller love ubegrenset tilgjengelighet."
+        "name": "Avrunde en emosjonelt krevende prosess",
+        "description": "Hjelp klienten å lande etter emosjonelt arbeid, undersøk hvordan hen har det nå, og finn en god overgang underveis i eller mot slutten av timen.",
+        "summary": "En avrunding kan komme etter stolarbeid eller et annet betydningsfullt emosjonelt øyeblikk mens dere fortsatt har tid, eller mot slutten av timen. Anerkjenn hvor dere har vært, og undersøk hvordan klienten har det nå. Gi plass til slitenhet, usikkerhet, tristhet og det som er uferdig. Å lande betyr ikke at følelsen må forsvinne.\n\nNår tiden og klientens tilstand tillater det, kan dere reflektere sammen over hva arbeidet betydde, og hvordan det henger sammen med vanskene klienten kom med. La dette bidra til den felles kasusforståelsen og hva dere arbeider videre med. En oppsummering eller et reflekterende spørsmål kan hjelpe; ikke påfør en forklaring eller start en ny intens oppgave.\n\nMot slutten av timen tar du tiden inn på en vennlig måte og finner et håndterbart sted å stoppe sammen med klienten. En kort anerkjennelse og en avtale om hva dere vender tilbake til, kan være nok; dere trenger ikke skape mening i alt nå. Når klienten allerede har sagt hvordan hen ønsker å avslutte, kan det være nok å følge det. Du trenger ikke stille et nytt spørsmål bare for å vise samarbeid. Undersøk om klienten er klar til å avslutte eller trenger støtte når situasjonen tilsier det. Vær ærlig om kontakt og tilgjengelighet. Akutte sikkerhetsbekymringer må møtes direkte; eksemplene erstatter ikke vurdering eller en sikkerhetsplan.",
+        "marker": "En emosjonelt krevende eller betydningsfull arbeidssekvens trenger en overgang, underveis i eller mot slutten av timen. Klienten kan trenge å orientere seg, reflektere over det som skjedde, eller avtale hvor dere stopper med noe uferdig.",
+        "aim": "Støtt en overgang i samarbeid med klienten og nyttig meningsskaping innenfor tiden og overskuddet dere har, uten å kreve at noe er løst.",
+        "practiceFocus": "Undersøk hvordan klienten har det nå. Tilpass avrundingen til tiden dere har: reflekter sammen eller avtal hvor dere stopper.",
+        "commonMiss": "Å behandle all avrunding som slutten på timen, kreve innsikt eller ro, åpne mer smerte når tiden er ute eller love for mye kontakt."
       },
       "experiential-focusing": {
-        "name": "Opplevelsesbasert fokusering",
+        "name": "Fokusering",
         "description": "Hjelp klienten å gi plass til en uklar kroppslig fornemmelse av en situasjon, finne egne ord eller bilder og undersøke hva som passer.",
         "summary": "Begynn der klienten aner noe, men ikke helt kan si hva det er. Med klientens samtykke kan dere gi plass til en kroppslig fornemmelse av hele situasjonen slik den oppleves nå, fremfor å forklare den eller straks velge et følelsesord. Et ord, en formulering eller et bilde kan komme frem. Det er klientens beskrivelse. Hjelp hen å undersøke om den stemmer med fornemmelsen, og justere den når den ikke passer. Stillhet, usikkerhet og en korrigering er nyttige deler av arbeidet.\n\nHer øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en fullstendig prosess. Tilpass invitasjonen: gi plass, finne en beskrivelse, undersøke om den passer, eller ta imot det som kommer frem. Unngå kroppsskanning, en rekke instrukser eller en tolkning av hva fornemmelsen må bety. Øynene kan være åpne, og klienten kan si nei til å vende oppmerksomheten innover. Ikke krev kroppslig endring, innsikt eller lettelse. Når klienten vil stoppe, respekter valget fremfor å gjøre avslaget til mer innoverrettet arbeid.",
         "marker": "Klienten aner noe ved hele situasjonen som ennå er uklart, eller leter etter en beskrivelse som kjennes riktig.",
@@ -2255,39 +2240,39 @@
   "skills": {
     "therapist-self-awareness": {
       "name": "Therapist Self-Awareness",
-      "description": "Notice and name your own internal reactions while listening, protecting privacy and staying present rather than performing an intervention.",
+      "description": "Stay present with yourself while listening to the client. Notice your feelings, bodily responses, thoughts, and urges without having to act on or disclose them.",
       "summary": "Therapist self-awareness is an intrapersonal EFT practice: tracking your own body, emotions, thoughts, images, and action impulses while the client is speaking. In this exercise, the task is not to find the best clinical intervention. The trainee listens and notices what is happening inside. The reflection can stay private; sharing with the practice group is optional.\n\nThis builds the capacity to stay present when the client evokes warmth, urgency to rescue, anxiety, irritation, attraction, disgust, numbness, defensiveness, or pressure to perform. You learn to distinguish useful resonance from therapist-centered material that should stay private or be taken to supervision. The skill includes respecting your own boundaries: self-awareness does not require disclosing everything you notice.\n\nThe app keeps a suggested response for practice purposes, but it is a sample reflection rather than a model client-facing intervention. Your actual reaction may differ, including feeling little or nothing; matching the example is not the goal. A good response sounds like, \"I notice...\" or \"I feel a pull to...\" and shows that the therapist can monitor activation without acting it out or shifting the work away from the client.",
-      "marker": "The client material is likely to activate the therapist: warmth, rescue, anxiety, irritation, attraction, disgust, fear, defensiveness, pressure to perform, or a pull to move too quickly. The client does not ask for self-awareness; the marker is the therapist's own internal reaction while listening.",
+      "marker": "Something the client expresses brings a reaction in you: warmth, care, anxiety, irritation, attraction, disgust, or a pull to rescue, solve, withdraw, or perform. The cue is your own response while listening; noticing little or nothing is also valid practice.",
       "aim": "Increase the capacity to notice, symbolize, and own internal reactions while still listening to the client. Use that awareness to stay present and bounded, not to perform a polished intervention.",
       "practiceFocus": "Listen and notice your body, feelings, thoughts, and urges. Keep the reflection private, or share only what you choose with the practice group.",
       "commonMiss": "Turning the suggestion into a polished client intervention, or disclosing too much instead of protecting privacy and boundaries."
     },
     "empathic-understanding": {
       "name": "Empathic Understanding",
-      "description": "Mirror the client’s inner world with feeling-rich, accurate reflections so they feel deeply understood and invited to go further.",
-      "summary": "Empathic understanding involves offering concise reflections that capture both what happened and how it feels for the client right now. You listen for the emotional meaning beneath the story and respond in language that resonates with the client’s felt experience, not just the facts. You keep your responses short, present-focused, and free of advice or interpretation so the client’s experience stays central. The primary intention here is to convey understanding rather than to actively deepen or change the client’s emotional state; if the client’s experience deepens, it is a natural consequence of feeling understood.\n\nBy mirroring their emotions with warmth and precision, you help them feel seen and less alone, which lowers defensive secondary emotions like shame or guardedness. This sense of being understood encourages clients to linger in and elaborate their primary emotions instead of avoiding or explaining them away.\n\nOver time, empathic understanding helps clients differentiate layers of feeling and recognize patterns in their emotional responses. It strengthens the therapeutic alliance and creates the safety needed to access core pain and unmet needs. Empathic reflections also gently organize the client’s experience, making implicit emotional meanings more explicit and workable. In emotion-focused, experiential work, this is a foundational way of supporting awareness, expression, and transformation of emotion.",
-      "marker": "Emotion is present in the client’s narrative, or their story feels unclear, searching, or fragmented and they seem to need help organizing it. The client appears hungry to feel heard, validated, and accurately seen in their emotional experience.",
-      "aim": "Convey precise, compassionate understanding so the client feels safe and accepted in exactly where they are. Keep the focus on accurate mirroring rather than on actively deepening emotion, while allowing any spontaneous deepening of experience that may naturally arise from feeling understood.",
-      "practiceFocus": "Mirror the client’s felt meaning in concise, accurate language that stays close to their words.",
+      "description": "Offer precise, feeling-rich words for the client’s experience so they feel understood and can put more of it into words.",
+      "summary": "Empathic understanding communicates that you are with the client and trying to understand their inner world. Reflect the feeling and what the situation means to them, matching the depth and intensity they convey. This is more than repeating facts or naming an emotion. Your words help the client recognize and articulate their own experience.\n\nThe main intention is to convey understanding. Feeling understood may naturally lead to more exploration, but there is no need to add a deepening question to every reflection. Keep the response close to what the client expresses, with room for correction. Avoid advice, causal explanations, or reassurance that displaces the experience.\n\nThis is a continuing therapeutic stance, useful with pain, uncertainty, relief, and positive feelings. If the client repeats a story, consider checking whether something important has not yet been understood. Repetition alone does not establish why it is happening. Follow the client’s response rather than assume the reflection has landed.",
+      "marker": "The client shares an experience and needs to feel heard and understood. A searching or repeated account can invite a check that you have grasped its emotional meaning, without assuming that repetition means a failure of understanding.",
+      "aim": "Communicate accurate, compassionate understanding and help the client articulate what their experience means to them.",
+      "practiceFocus": "Reflect the feeling and its personal meaning in words the client can recognize and correct.",
       "commonMiss": "Adding explanation, reassurance, or deepening before the client fully feels understood."
     },
     "empathic-affirmation-validation": {
       "name": "Empathic Affirmation and Validation",
-      "description": "Contextualize and legitimize the client’s feelings so shame and self-attack soften and emotional safety to feel grows.",
-      "summary": "Empathic affirmation and validation explicitly state that the client’s emotions make sense in light of what they have lived through. You name the situational or developmental context that makes a given feeling understandable, countering internal messages like 'I’m overreacting' or 'I shouldn’t feel this way.' You respond to signs of shame and self-criticism by affirming both the legitimacy of the emotion and the courage it takes to share it.\n\nThis reduces secondary inhibitory feelings like shame, guilt, and contempt that often suppress primary emotion and block processing. Validation also serves as a corrective emotional experience for clients who historically had their feelings dismissed, mocked, or punished. When done well, it invites clients to stay with their sadness, anger, fear, or hurt long enough for the underlying core pain and unmet need to emerge.\n\nAffirmation does not mean endorsing all behaviors; it separates the validity of the emotion from the question of how to act on it. Over time, consistent validation helps clients internalize a more compassionate stance toward their own inner world, reducing chronic self-attack. This creates a safer inner space for primary maladaptive emotions, such as shame and worthlessness, to be accessed and transformed.",
-      "marker": "The client shows shame, self-criticism, minimization, or apologizes for their feelings with phrases like 'I shouldn’t feel this way' or 'It’s stupid that I’m so upset.' They may look down, avert gaze, or quickly try to push feelings away after they arise.",
-      "aim": "Legitimize the client’s emotional responses in context so shame and self-attack loosen their grip and the client feels permission to feel. Strengthen emotional safety and self-compassion so primary emotions and core pain can be more fully accessed, explored, and transformed.",
-      "practiceFocus": "Name why the feeling makes sense in context, especially where shame or self-attack appears.",
+      "description": "Show how the client’s feelings make sense in their situation, helping them accept and allow the experience.",
+      "summary": "Empathic affirmation and validation communicate that the client’s experience is understandable in its particular context. Stay alongside them: given what happened and what mattered to them, it makes sense that they feel this way. The purpose is to help the feeling have a place, without arguing it away or requiring further exploration.\n\nThis is especially useful when a client apologizes, minimizes, or holds back a feeling, but shame is not required. Anger after a violation, fear in a threatening situation, grief, relief, and an emerging need can also call for affirmation. Keep the context specific instead of offering generic praise or saying everyone would react the same way.\n\nValidate the experience without endorsing harmful action or confirming a global self-judgment. A feeling of worthlessness deserves understanding; it does not establish that the person is worthless. An emotion’s role depends on its context and sequence: shame can be primary maladaptive or a secondary response, and anger can be adaptive self-protection. Do not assign its role from its name alone.",
+      "marker": "The client needs acceptance and support for an emotional experience. They may feel ashamed of it, apologize, minimize, look away, or hold an emerging feeling back. Clear grief, fear, anger, or relief can also need contextual validation without a shame cue.",
+      "aim": "Help the client experience their feelings as understandable and permitted, while distinguishing emotional acceptance from endorsement of harmful behavior.",
+      "practiceFocus": "Name what makes this feeling understandable here, and give it room without requiring it to change.",
       "commonMiss": "Validating behavior instead of emotion, or sounding generic instead of linking the feeling to the client’s history or situation."
     },
     "exploratory-questions": {
       "name": "Exploratory Questions",
-      "description": "Ask open, experiential questions that turn clients inward and help vague or mixed feelings take clearer emotional form.",
-      "summary": "Exploratory questions are simple, open-ended prompts that direct the client’s attention toward their immediate felt sense rather than toward analysis or explanation. You ask about what they notice in their body, what emotion seems to be there, or what feels most emotionally alive right now.\n\nThese questions help transform undifferentiated distress or cognitive description into more specific primary feelings that can be named and processed. You avoid 'why' questions that pull the client into intellectualization and instead ask 'how,' 'what,' or 'where' questions that invite them to sense and describe. This process moves clients up the levels of experiencing, from talking about events at a distance to inhabiting their emotional experience in the present moment. It also helps them distinguish between secondary reactions (e.g., irritability) and the more vulnerable primary emotions underneath (e.g., hurt, fear, shame).\n\nBy unfolding the leading edge of experience at a tolerable pace, exploratory questions support the CAMS sequence from global distress toward specific core emotions and eventually to unmet needs and new meanings. Over time, clients become more skilled at turning inward and tracking their own emotional shifts, which strengthens emotional literacy and self-awareness.",
-      "marker": "The client describes their experience as fuzzy, mixed, confusing, or 'just a weird reaction,' or they seem stuck in story and analysis without clear access to what they feel. There is a sensed but not-yet-articulated emotional edge that wants help to take shape.",
-      "aim": "Guide attention inward so implicit, vague, or pre-verbal experience can crystallize into specific, nameable emotions. Facilitate deeper levels of experiencing and pave the way for accessing primary adaptive or maladaptive emotions that can be processed and transformed.",
+      "description": "Ask an open, experience-near question that turns attention inward toward what feels emotionally important.",
+      "summary": "Exploratory questions invite the client to notice their experience rather than only explain events. Ask one open question about a feeling, bodily sense, impulse, need, or personal meaning, then allow time to sense an answer. Follow what the client discovers.\n\nThe experience need not be vague. A client may say “I was sad” without exploring what that sadness was like. A simple question about that moment can help them move from a label or explanation into contact with their experience. Questions about causes or reasons can pull attention away from sensing; attend to the function of the question rather than ban a particular question word.\n\nExploration can help distinguish emotional responses, but do not assume that the primary feeling must be more vulnerable. Protective anger, grief, fear, and shame can have different roles depending on the situation and sequence. Leave the answer open rather than supply the feeling the client is expected to find.",
+      "marker": "The client recounts events, analyzes a situation, or names a feeling without exploring what it is like. There may be an unclear experience, or a clearly named emotion whose bodily quality, meaning, or need remains unexplored.",
+      "aim": "Invite direct exploration of the client’s experience so its feelings, meaning, and needs can become clearer in their own terms.",
       "practiceFocus": "Ask one open, inward-turning question at a time about body, feeling, or meaning.",
-      "commonMiss": "Stacking questions, asking 'why,' or pulling the client into analysis instead of experience."
+      "commonMiss": "Stacking questions, supplying the answer, or asking for explanations when the moment calls for sensing."
     },
     "providing-treatment-rationale": {
       "name": "Providing Treatment Rationale for Emotion-Focused Therapy",
@@ -2300,71 +2285,71 @@
     },
     "empathic-explorations": {
       "name": "Empathic Explorations",
-      "description": "Stay with and gently deepen the client’s leading edge of emotion so it can unfold into fuller primary experience and meaning.",
-      "summary": "Empathic exploration follows a feeling or meaning that is already beginning to emerge. Reflect what the client has shown, then offer one small invitation to notice more. You might pause with a word, a bodily sensation, or a moment in the story and ask what the client notices now.\n\nThe aim is to help the experience unfold at the client’s pace. Stay beside it rather than interpret it from a distance or decide what must be underneath. A tentative, collaborative invitation leaves room to continue, correct you, or stop. When the feeling is fragile, staying with the small amount already present can be more useful than asking for greater intensity.\n\nThis differs from a conjecture, which offers a possible feeling or meaning the client has not named, and from an evocation, which makes experience more vivid through imagery. Exploration helps the client discover more of their own experience without you supplying the answer.",
-      "marker": "Emotion is clearly emerging but feels delicate, tentative, or only partially expressed, and the client seems willing but uncertain about going deeper. There is a 'live edge' where slight prompting and reflection leads to more feeling and meaning.",
-      "aim": "Sustain and deepen contact with emerging emotional material so primary adaptive or maladaptive emotions can fully surface and be worked with. Support a paced, safe unfolding of core pain and associated unmet needs, setting the stage for later transformation.",
-      "practiceFocus": "Stay one small step behind the client’s leading edge and invite a little more contact with what is already there.",
-      "commonMiss": "Jumping ahead with interpretation, intensity, or insight before the feeling has had room to unfold."
+      "description": "Stay with what is beginning to emerge and help the client discover more of its feeling and meaning.",
+      "summary": "Empathic exploration follows the emerging meaning in the client’s words, expression, or bodily sense. Some of it may be clear and some only faintly sensed. You search together for words that fit, without deciding in advance what must be underneath.\n\nA wondering reflection, a repeated poignant phrase, “something about…”, or “part of you…” can leave an open invitation to discover more. A reflection followed by receptive silence can be enough; exploration does not require another question. Use parts language only when it fits the client, without imposing a model of separate parts.\n\nSupport the client’s pace, including a correction, a pause, or a choice to stop. Exploration follows an unfolding experience; conjecture offers a particular guess about an unstated feeling or meaning. These response modes can overlap. The distinction is their main intention, not a rule that exploration is limited to what is already fully conscious.",
+      "marker": "The client is in contact with an emotionally important experience, with more to discover in it. A word, pause, expression, or bodily sense suggests meaning that is emerging but not yet fully expressed.",
+      "aim": "Help emerging experience unfold into fuller feeling and personally meaningful understanding, without supplying a predetermined answer.",
+      "practiceFocus": "Stay with what is emerging. Offer a wondering reflection or one small invitation, then leave room.",
+      "commonMiss": "Turning every exploration into a question, supplying an interpretation, or moving faster than the client can follow."
     },
     "empathic-evocations": {
       "name": "Empathic Evocations",
-      "description": "Use vivid, sensory-rich language or metaphor to help near-surface feelings come alive and be more fully contacted.",
-      "summary": "An empathic evocation uses a brief image, metaphor, or sensory phrase to make an emotionally charged experience more tangible. It can be useful when the client describes something painful in a flat or distant way. A fitting image helps the client recognize what the experience feels like, rather than merely explain it.\n\nOffer one image close to the client’s words and situation. An image can be new without adding a new fact: a pane of glass may convey distance, but an empty side of the bed should not be assumed if the client has not described it. Use tentative language for a bolder image and welcome correction; the client decides whether it fits.\n\nVividness is not the same as intensity. Avoid dramatic imagery that makes the experience more frightening or pulls attention toward the therapist’s cleverness. If the material raises a safety concern, address it directly; an image does not replace that work.",
-      "marker": "The client describes painful or important events in a flat, detached, or overly cognitive way, with little affect or body awareness, yet there are signs that feelings are close (e.g., subtle cracks in tone or brief pauses). They may say they 'sort of' feel something but cannot quite access it.",
-      "aim": "Heighten emotional contact by offering vivid, resonant language that helps implicit feelings become explicit and embodied. Support a shift from distant narration to active experiencing so primary emotion and core pain can be more fully accessed and processed.",
-      "practiceFocus": "Offer vivid, sensory language that helps near-surface feeling come alive in the body.",
-      "commonMiss": "Using language that feels poetic, imported, or too dramatic for the client’s actual experience."
+      "description": "Use vivid, fitting language to bring emotional experience alive or deepen contact with a feeling already present.",
+      "summary": "Evocative empathy makes the poignant part of an experience more alive. It can help when feeling is distant, and when the client is already feeling something important. Use imagery, a sensory phrase, vivid elaboration, or a resonant repetition of the client’s own words. A new metaphor is one option, not a requirement.\n\nLet the client’s experience guide the depth and force of the response. If they describe wanting to disappear, a quiet echo of those words may be more evocative than a new image. Generalizing or softening their words can lose emotional contact; adding drama they do not recognize can also miss. Expressive delivery may help, but its effect cannot be established from written words alone.\n\nThe aim is productive contact, not greater intensity as an end in itself. Primary pain or an emerging adaptive response may benefit from deepening. Secondary reactions may need validation and differentiation, and adaptive grief may mainly need company. Attend to what this client can use in this moment. Welcome correction, offer images tentatively where needed, and do not turn imagined details into facts. Immediate safety concerns require direct attention.",
+      "marker": "An emotionally important moment could become more vivid through fitting words or expression. Feeling may be faint or distant, or already present and open to deeper contact; flat delivery is not required.",
+      "aim": "Bring experience alive at a usable depth and intensity, following the client’s meaning and response rather than seeking intensity for its own sake.",
+      "practiceFocus": "Use vivid words, a sensory phrase, or a resonant repetition that fits this client’s experience.",
+      "commonMiss": "Diluting vivid client language, imposing drama, or treating a new metaphor or stronger emotion as the goal."
     },
     "empathic-conjectures": {
       "name": "Empathic Conjectures",
-      "description": "Offer soft, tentative guesses about near-surface feelings so unspoken primary experience can take form and be owned.",
-      "summary": "Empathic conjectures are gentle hypotheses about what the client may be feeling just beneath what they are saying. You draw on tone, facial expression, body language, and context to tentatively name a possible hurt, fear, shame, or longing that the client has not yet put into words. You frame your guess with clear tentativeness, using phrases like 'I wonder if' or 'Could it be that,' so the client feels free to confirm, modify, or reject it.\n\nUnlike empathic exploration, which extends what is already clearly in awareness, empathic conjecture gently reaches underneath or behind current experience to give tentative words to what is not yet fully in focus. When accurate, a conjecture often brings a sense of relief and recognition as the client feels deeply seen and finally able to articulate their inner truth. It can help them move from secondary defenses (joking, irritation, vagueness) to more vulnerable primary emotions.\n\nEven if the conjecture is off, the client’s correction usually clarifies the true feeling and advances the process. This intervention is especially useful when clients skirt around core pain or when important emotions leak through in half-finished sentences or micro-expressions. Empathic conjectures can accelerate the CAMS sequence by helping the client contact specific maladaptive emotions and underlying unmet needs sooner.\n\nUsed sparingly and respectfully, they demonstrate the therapist’s active attunement without taking over the client’s meaning-making.",
-      "marker": "Hints of deeper emotion appear through tonal cracks, fleeting expressions, avoidance, or unfinished narratives, but the client does not explicitly name or dwell in those feelings. They may quickly move away when something tender starts to surface.",
-      "aim": "Help near-surface, unspoken emotional experience take clearer shape so clients can own, explore, and work with it. Facilitate transitions from defensive or secondary reactions to more direct contact with primary emotions and core pain.",
-      "practiceFocus": "Make a soft, tentative guess about the unspoken feeling or need just beneath the surface.",
+      "description": "Offer a tentative guess about an unstated feeling, need, or meaning close to the client’s present experience.",
+      "summary": "An empathic conjecture offers possible words for something the client has not yet said or focused on. Ground the guess in their present words, voice, expression, or context. Use a tentative stance and make it easy to correct you.\n\nYou may first acknowledge the expressed reaction, then wonder about another feeling or need. This can help move from a secondary reaction toward a primary emotion, but the discovery need not be more vulnerable: protective anger or a wish to assert a boundary may be important too. Neither a feeling’s name nor a joke establishes its role in the process.\n\nExploration follows an unfolding experience, which may itself be only partly in awareness; conjecture proposes a particular unstated possibility. Both can overlap. A conjecture is about current inner experience, not an authoritative explanation of childhood causes or hidden motives. If the client says no, withdraw or revise the guess and follow what they tell you. A correction is useful information, not proof the original guess was right.",
+      "marker": "The client’s words, expression, tone, or unfinished account suggest a feeling, need, or meaning they have not yet articulated. There are enough present cues for a small guess, with room for a different answer. A correction of a prior guess calls for receiving it and withdrawing or revising the guess.",
+      "aim": "Help unstated experience take form while keeping the client the authority on what fits.",
+      "practiceFocus": "Acknowledge what is expressed, offer one grounded guess where useful, and accept correction.",
       "commonMiss": "Sounding certain, mind-reading, or leaping too far beyond what the client has shown."
     },
     "staying-in-contact-intense-affect": {
       "name": "Staying in Contact with Intense Affect",
-      "description": "Stay emotionally present with powerful feelings, offering pacing, choice, and support when needed.",
-      "summary": "This skill is about staying emotionally present when the client’s feelings are strong or difficult to hear. Grief, anger, panic, shame, or powerful relief can pull the therapist toward withdrawal, quick reassurance, or taking over. The task is to communicate steady contact while listening to what the client is actually experiencing.\n\nRespond to the situation rather than follow a fixed order. A client who can remain present with tears may mainly need company and time. If speech fades, the room feels distant, or attention to the feeling becomes too much, offer a pause or a small invitation to notice the room, your voice, or the support of the chair. Grounding is support when needed, not a way to shut every strong feeling down.\n\nKeep choice, boundaries, and safety in view. Do not require eye contact, more detail, or greater intensity. Address risk directly when it is present while maintaining warmth. These examples practice a moment of contact; they do not supply a complete risk assessment or crisis response.",
-      "marker": "Affect suddenly escalates into sobbing, shaking, rage, panic, numbness, or shame collapse, and the client seems at risk of being overwhelmed, dissociating, or pleading to stop. Their breathing may become shallow, their speech disorganized, or their gaze distant.",
-      "aim": "Stay in contact as emotion intensifies. Adjust the pace, allow the feeling without demanding more of it, and address safety or boundaries when needed.",
-      "practiceFocus": "Stay present with the feeling. Adjust the pace, offer room to pause, and help the client orient to the room when needed.",
-      "commonMiss": "Either letting affect flood the client or shutting it down before the emotional meaning can emerge."
+      "description": "Remain present with the client when feelings are strong, noticing your own urge to retreat, rescue, or take over.",
+      "summary": "This skill is about remaining emotionally available when strong feelings are hard for the therapist to stay with. Grief, anger, fear, shame, affection, desire, joy, or admiration may evoke a wish to withdraw, reassure, solve, or control. Notice that pull privately while staying attentive to the client.\n\nStrong emotion does not itself mean the client is overwhelmed. A client who is crying hard but remains present may need company, receptive silence, or a brief acknowledgment. Do not add grounding, a question, or a next step just to demonstrate that you are doing something. Communicate contact through words, voice, expression, and pacing, without requiring eye contact or more intensity.\n\nIf the client is losing contact, becoming overwhelmed, or asking to stop, offer appropriate support: slow down, pause, or orient to the room together. Address safety or boundaries directly when needed while maintaining warmth. Match the intervention to what the client shows. These practice moments do not replace a full risk assessment or crisis response.",
+      "marker": "The client expresses strong feeling, including painful or positive emotion or feeling directed toward you. You may notice your own urge to retreat, comfort quickly, solve, judge, or interrupt. Assess separately whether the client remains present or needs help with regulation.",
+      "aim": "Stay available to the client and your own reactions, accompanying strong emotion and offering regulation, safety, or boundary support when needed.",
+      "practiceFocus": "Notice your own urge, stay with the client, and offer only the support this moment needs.",
+      "commonMiss": "Treating every strong feeling as dysregulation, withdrawing into technique, or missing signs that contact or safety is being lost."
     },
     "self-disclosure": {
       "name": "Self-Disclosure",
-      "description": "Share brief, relevant pieces of your inner experience in a boundaried way that serves the client’s process, not your own.",
-      "summary": "Self-disclosure offers brief, honest transparency when it serves the client. It may describe a genuine reaction, a professional commitment, or a limit on what you can offer. Answer the part the client needs to know, then return attention to their experience of hearing it.\n\nThe examples model possible disclosures, not feelings every trainee must have. Adapt them to your actual reaction, role, and experience. Do not invent comfort, certainty, personal history, qualifications, or availability. If you are unsure, a clear statement of your intention or limits may be more honest than reassuring the client with a feeling you do not have.\n\nKeep the purpose with the client. Do not seek reassurance, admiration, or care for your own reaction. A useful disclosure is short enough that the client has room to respond, disagree, or say that it did not help.",
-      "marker": "The client directly or indirectly asks for therapist transparency: a personal or process question, concern about your interest or competence, a reaction to your behavior, or uncertainty about your care, boundaries, or impact. A brief, honest, well-boundaried response would likely clarify your stance, strengthen trust, or validate their importance before returning focus to the client.",
-      "aim": "Use brief, carefully chosen transparency to strengthen the therapeutic bond, validate the client’s emotional reality, or repair misattunements. Model congruent emotional expression while keeping the client’s experience at the center of the work.",
-      "practiceFocus": "Offer brief, honest transparency that serves the client, then return focus. Adapt examples to your actual experience and role; do not invent feelings or credentials.",
-      "commonMiss": "Slipping into biography, reassurance, or therapist-centered talk that makes the moment less about the client."
+      "description": "Share a brief, genuine reaction or relevant personal experience when it serves the client, and attend to its impact.",
+      "summary": "Therapeutic self-disclosure makes something of the therapist’s own experience available for the client’s benefit. In EFT this is most often a feeling or response in the room. A brief, relevant personal experience or honest transparency about the therapeutic process may also help.\n\nThe client may ask about you, or you may judge that a disclosure could meet shame, distance, an imbalance in the relationship, or difficulty receiving care. None of these automatically calls for disclosure. Consider why this client might benefit, what you will share, and how little is enough. Leave room to hear or notice its impact. A relevant disclosure can end with space for response; it does not always need an added question. Distinguish your reaction or intention from the client’s actual experience: feeling close or intending steadiness does not establish that they feel contact. Do not make greater disclosure a way to earn your respect.\n\nUse only what is true for you. Examples are possibilities, not feelings, biography, qualifications, or availability to copy as your own. Keep attention with the client and do not seek reassurance, admiration, or care for yourself. Personal experience can help without claiming that you know exactly how the client feels. If the disclosure misses, receive that response and adjust.",
+      "marker": "A brief disclosure seems likely to help the client’s process or relationship with you. They may ask for transparency, worry how you see them, feel ashamed or distant, or struggle to receive care. The therapist may initiate a relevant disclosure; a personal question is not required.",
+      "aim": "Use carefully chosen transparency to support trust, emotional acceptance, or new experience, while attending to the client’s response and maintaining boundaries.",
+      "practiceFocus": "Share only what is genuine, brief, and useful here; leave room for the client’s response.",
+      "commonMiss": "Avoiding a useful disclosure, equating shared experience with complete understanding, or shifting the burden of care onto the client."
     },
     "marker-recognition-chairwork": {
       "name": "Marker Recognition & Chair-Work Task Setup",
-      "description": "Identify self-critical, self-interruptive, and unfinished-business markers, then collaboratively set up focused two-chair or empty-chair work.",
-      "summary": "Marker recognition in this exercise means hearing three specific task markers: a self-evaluative or self-critical split, a self-interruptive split, or unfinished business with a significant other. When one of these markers appears, you name it briefly and offer a short experiential rationale for why a two-chair dialogue (for critic or interrupter splits) or an empty-chair dialogue (for unfinished business) might help.\n\nYou then set the task up concretely: place the chairs, specify who or what each chair represents, and give simple first-turn instructions such as letting the critic speak in a few direct lines or imagining the other person in the chair and telling them what it cost. You monitor readiness, pacing, and arousal so the task stays collaborative rather than pushed.\n\nAt this stage, the goal is not to complete the whole task but to launch it clearly enough that the relevant emotional process becomes vivid and organized. A good setup helps clients take ownership of how they criticize or interrupt themselves, or begin to address unresolved pain with another person. After the first exchange, you keep the structure clear, the emotional focus specific, and the client grounded enough to continue.",
-      "marker": "Markers include repetitive self-attack or worry that functions like an inner critic, clear signs of shutting down or blocking one’s own feeling or expression, and unresolved, emotionally charged unfinished business with a significant other. The client is engaged enough to try a brief two-chair or empty-chair enactment.",
-      "aim": "Set up the right chair task at the right moment so the key emotional process becomes vivid, organized, and workable. Help clients begin contacting core pain, unmet need, or self-interruption in a structured way that can later deepen into fuller emotional change.",
-      "practiceFocus": "Name the marker, give a brief rationale, set up the chairs concretely, and keep the first turn simple.",
-      "commonMiss": "Launching chair work without clear readiness, a clear marker, or specific enough instructions."
+      "description": "Recognize self-criticism, worry, self-interruption, or unfinished business, and collaboratively begin the fitting chair task.",
+      "summary": "Listen for how the emotional difficulty is happening. A self-critical split attacks or coerces the self. A worry or anxiety split frightens the self with predictions of what may go wrong. Self-interruption blocks feeling, need, or expression. Unfinished business involves enduring unresolved feeling toward a significant other, including someone still in the client’s life.\n\nFor self-criticism or worry, two-chair dialogue can make the attacking or frightening voice and its impact clear. For self-interruption, invite an enactment of how the client stops expression: tightening, swallowing words, or turning away. For unfinished business, an empty-chair encounter allows the client to address the imagined other. The feeling may be hurt, anger, fear, grief, guilt, or longing; it need not be a complaint.\n\nName what you notice in ordinary language, offer a brief experiential rationale, check willingness, and clarify who or what each chair represents. Give one concrete first invitation and allow the client to decline or adjust the pace. Self-interruption is shown through the client’s own expression; do not ask another person to restrain them. Numbness alone does not establish how a client interrupts emotion; confirm the process without insisting on a hidden feeling. An imagined encounter does not oblige real-life disclosure or establish what the other person actually thinks. This exercise trains recognizing and starting a task, not completing its whole resolution process.",
+      "marker": "Self-attack; predictions that frighten or pressure the self; an observable way of stopping feeling or expression; or unresolved feeling toward a significant other. Confirm the process and readiness with the client before proposing the corresponding chair task.",
+      "aim": "Recognize the emotional process and collaboratively establish a fitting chair task clearly enough to begin.",
+      "practiceFocus": "Name the process, explain the relevant positions, check willingness, and offer one concrete first step.",
+      "commonMiss": "Treating worry, self-attack, and interruption as interchangeable, or proposing chairs without a fitting marker, willingness, and clear first instruction."
     },
     "alliance-repair": {
       "name": "Alliance Repair",
       "description": "Recognize and address ruptures with empathy, ownership, and collaboration to restore safety and trust in the relationship.",
       "summary": "Alliance repair begins when the client feels misunderstood, hurt, judged, or disconnected from the therapist. Receive what they say before explaining your intention. Reflect the impact in their terms and make room for them to correct your understanding.\n\nOwn your contribution when the client describes something you did: moving too quickly, choosing a hurtful phrase, overlooking a limit, or misreading silence. Apologize plainly where appropriate and offer a concrete change. If the concern is about uncertainty or treatment fit, explore it honestly rather than invent a mistake or a reassuring claim about competence.\n\nRepair is a conversation, not a speech. You can suggest slowing down, setting a topic aside, checking assumptions, or clarifying an agreement, then hear whether that helps. Do not ask the client to design the whole repair or return to technique before their concern has been heard.",
-      "marker": "The client shows signs of disconnection, irritation, or mistrust toward you, such as 'You don’t get me,' coolness, guardedness, or avoidance of sessions, or you sense a shift in the atmosphere after a misattuned intervention. They may offer direct or indirect complaints about the therapy or about you.",
+      "marker": "The client expresses disappointment, irritation, mistrust, or disagreement about you or the therapy. They may also become quiet, disengaged, or unusually compliant after an intervention. A change in contact invites checking; agreement or silence alone does not establish a rupture.",
       "aim": "Re-establish safety, trust, and collaboration by openly receiving rupture feedback, validating the client’s feelings, and owning your part where relevant. Clear obstacles in the relationship so the client can again engage vulnerably with their primary emotions and core pain in a secure therapeutic context.",
-      "practiceFocus": "Hear the client’s experience, own your part where relevant, and offer one concrete adjustment together.",
+      "practiceFocus": "Check the change in contact, hear the client’s experience, own your part where relevant, and agree on an adjustment.",
       "commonMiss": "Explaining your intention too soon, defending yourself, or moving back to technique before repair lands."
     },
     "empathic-refocusing": {
       "name": "Empathic Refocusing",
       "description": "Notice when contact with a feeling fades, and invite a return to that moment while leaving the client free to choose.",
-      "summary": "Notice a shift away from a feeling that was beginning to emerge. Link your invitation to that specific moment rather than labeling the client as avoidant. A joke, practical concern or change of subject can have several meanings; check before assuming it is protection.\n\nOffer a small, optional return. The client may want to stay with the new topic, slow down or stop. Refocusing serves contact with experience, not the therapist’s preferred agenda. If your invitation does not fit, accept the correction and follow what matters to the client.",
+      "summary": "Notice a shift away from a feeling that was beginning to emerge. Acknowledge what the client has just brought up, then link an invitation back to the specific emotional moment. A joke, practical concern or change of subject can have several meanings; check before assuming it is protection.\n\nOffer a small, optional return. The client may want to stay with the new topic, slow down or stop. Refocusing serves contact with experience, not the therapist’s preferred agenda. If your invitation does not fit, accept the correction and follow what matters to the client.",
       "marker": "An emerging feeling gives way to analysis, a joke or another topic. There is enough evidence to check whether the earlier moment still matters.",
       "aim": "Help the client choose whether to return to a particular emotional moment without shaming the shift or overriding a practical need.",
       "practiceFocus": "Refer to the moment just left and invite a small return, with room to decline.",
@@ -2373,20 +2358,20 @@
     "consolidating-emotional-change": {
       "name": "Consolidating Emotional Change",
       "description": "Help the client recognize a change in feeling or meaning, put it into their own words, and consider how to carry it forward.",
-      "summary": "Begin with a change the client actually notices: a softer stance toward themselves, a clearer need or a different meaning. Reflect it in their terms, then invite them to sense what is different. Do not announce a breakthrough or require a positive feeling. Relief can coexist with grief, doubt or an unchanged practical situation.\n\nHelp the client find their own words for the shift and, when useful, a small way to remember or practise it outside the session. Let them choose. Consolidation does not mean setting homework immediately, promising that a change will last or treating uncertainty as failure.",
+      "summary": "Begin with a change the client actually notices: a softer stance toward themselves, a clearer need or a different meaning. Help them sense the difference between then and now and recognize their own part in what became possible. Do not announce a breakthrough or require a positive feeling. Relief can coexist with grief, doubt or an unchanged practical situation.\n\nHelp the client find their own words for the shift and connect it, when useful, to the difficulty you are working on together. Ask what they want to remember or try outside the session without prescribing homework or promising permanence. A concise reflection can help the client recognize the change without another question. Exploration discovers more of an experience; consolidation helps a change in it become recognizable and usable. It can happen during exploration or closing, whenever the change appears.",
       "marker": "The client notices a small difference in feeling, meaning or how they relate to themselves, often alongside doubt about whether it will last.",
       "aim": "Make the emerging change recognizable and personally meaningful without enlarging it or prescribing what comes next.",
       "practiceFocus": "Stay with the shift the client names; help them put it into words they can carry.",
       "commonMiss": "Celebrating a breakthrough the client has not claimed, or rushing into advice."
     },
     "closing-after-emotional-work": {
-      "name": "Closing After Emotional Work",
-      "description": "Bring the session to a manageable close by acknowledging what remains, checking how the client is, and agreeing on where to stop.",
-      "summary": "Bring time into the conversation kindly and clearly. Hear how the client is now, including emotion or unfinished work that remains. Near the end, avoid opening a new painful thread simply to finish the technique. A session can end with sadness still present.\n\nAgree on a bounded stopping point and a realistic next step: a pause to orient, a brief summary in the client’s words, or what to return to next time. Check what they need for the transition out of the room rather than prescribe a ritual. Be honest about time, contact and availability. Immediate safety concerns require direct attention; these examples do not replace assessment or a safety plan.",
-      "marker": "The end of the session is approaching while the client remains emotional, uncertain or aware of unfinished work.",
-      "aim": "Support a clear, collaborative transition without implying that the feeling must disappear or the work must be resolved.",
-      "practiceFocus": "Acknowledge what remains, name the time and agree on a manageable stopping point.",
-      "commonMiss": "Abruptly ending, opening more material, or promising unlimited availability."
+      "name": "Closing an Emotional Process",
+      "description": "Help the client land after emotional work, hear how they are now, and agree on a fitting transition within the session or at its end.",
+      "summary": "Closing may follow a chair task or another significant emotional episode while time remains, or come at the end of the hour. Acknowledge where you have been and hear how the client is now. Leave room for tiredness, uncertainty, sadness, or work that is unfinished. Landing does not require making the feeling disappear.\n\nWhen time and readiness allow, reflect together on what the work meant and how it relates to the difficulty that brought the client to therapy. Let this inform your shared formulation and what to work on next. A summary or reflective question can help; do not impose an explanation or restart an intense task.\n\nNear the session boundary, name the time kindly and agree on a manageable stopping point and transition. A brief acknowledgment and what to return to next time may be enough; extended meaning-making is not required. Following a closing preference the client has already expressed can be enough; do not add another question solely to demonstrate collaboration. Ask about readiness or support when the situation calls for it. Be honest about contact and availability. Immediate safety concerns require direct attention; these examples do not replace assessment or a safety plan.",
+      "marker": "An emotionally demanding or significant working episode needs a transition, with time remaining or near the end of the session. The client may need to orient, reflect on what happened, or agree where to stop with unfinished feeling.",
+      "aim": "Support a collaborative transition and useful meaning-making within the time and readiness available, without requiring resolution.",
+      "practiceFocus": "Hear how the client is now and match the closing to the time available: reflect together or agree where to stop.",
+      "commonMiss": "Treating every closing as the end of the hour, forcing insight or calm, opening more pain at the time boundary, or overpromising contact."
     },
     "experiential-focusing": {
       "name": "Experiential Focusing",

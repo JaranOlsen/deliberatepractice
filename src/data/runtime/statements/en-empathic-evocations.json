@@ -3,9 +3,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -15,9 +15,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -27,9 +27,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -39,9 +39,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -51,9 +51,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -63,9 +63,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -75,21 +75,21 @@
     {
       "id": "dp_empathic-evocations_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Softly] A song came on in a store, and I had to leave before I cried.",
-      "suggestion": "The first notes find you in the aisle, and suddenly grief is right there under the fluorescent lights."
+      "suggestion": "The first notes catch you there in the shop, and suddenly the grief is so close."
     },
     {
       "id": "dp_empathic-evocations_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -99,9 +99,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -111,9 +111,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -123,9 +123,9 @@
     {
       "id": "dp_empathic-evocations_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -135,23 +135,23 @@
     {
       "id": "dp_empathic-evocations_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
-        "case_matrix_expansion"
+        "legacy_matrix_item"
       ],
-      "text": "[Controlled] I keep the evenings busy. When there's nothing planned, I notice how much I miss having someone to tell the little things to.",
-      "suggestion": "All the activity goes quiet, and there's that empty place where the day's little stories used to go."
+      "text": "[Tearful] When he cancelled again, I felt so small. Not even worth making time for. I can feel that smallness now.",
+      "suggestion": "So small... not even worth a little space in his day. Those words really hurt."
     }
   ],
   "case-michael": [
     {
       "id": "dp_empathic-evocations_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -161,9 +161,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -173,9 +173,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -185,9 +185,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -197,9 +197,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -209,9 +209,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -221,9 +221,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -233,9 +233,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -245,9 +245,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -257,9 +257,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -269,9 +269,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -281,9 +281,9 @@
     {
       "id": "dp_empathic-evocations_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -295,9 +295,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -307,9 +307,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -319,9 +319,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -331,9 +331,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -343,9 +343,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -355,9 +355,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -367,9 +367,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -379,9 +379,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -391,9 +391,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -403,9 +403,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -415,9 +415,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -427,9 +427,9 @@
     {
       "id": "dp_empathic-evocations_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -441,9 +441,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -453,9 +453,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -465,9 +465,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -477,9 +477,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -489,9 +489,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -501,9 +501,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -513,9 +513,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -525,9 +525,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -537,9 +537,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -549,9 +549,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -561,9 +561,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -573,9 +573,9 @@
     {
       "id": "dp_empathic-evocations_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -587,9 +587,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -599,9 +599,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -611,9 +611,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -623,9 +623,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -635,9 +635,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -647,9 +647,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -659,9 +659,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -671,9 +671,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -683,9 +683,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -695,9 +695,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -707,9 +707,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -719,9 +719,9 @@
     {
       "id": "dp_empathic-evocations_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -733,9 +733,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -745,21 +745,21 @@
     {
       "id": "dp_empathic-evocations_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Hurt] Sometimes I feel used, and then I immediately think of all the reasons I should be more grateful.",
-      "suggestion": "The hurt rises for a second, and then gratitude is pulled over it like a blanket before anyone can see."
+      "suggestion": "The hurt rises for a second, and then the thought that you should be grateful is pulled over it like a blanket."
     },
     {
       "id": "dp_empathic-evocations_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -769,9 +769,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -781,9 +781,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -793,9 +793,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -805,9 +805,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -817,9 +817,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -829,9 +829,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -841,9 +841,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -853,9 +853,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -865,9 +865,9 @@
     {
       "id": "dp_empathic-evocations_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -879,9 +879,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -891,9 +891,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -903,9 +903,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -915,9 +915,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -927,9 +927,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -939,9 +939,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -951,9 +951,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -963,9 +963,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -975,9 +975,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -987,9 +987,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -999,9 +999,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -1011,9 +1011,9 @@
     {
       "id": "dp_empathic-evocations_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -1025,9 +1025,9 @@
     {
       "id": "dp_empathic-evocations_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1037,9 +1037,9 @@
     {
       "id": "dp_empathic-evocations_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1049,9 +1049,9 @@
     {
       "id": "dp_empathic-evocations_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1061,9 +1061,9 @@
     {
       "id": "dp_empathic-evocations_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1073,9 +1073,9 @@
     {
       "id": "dp_empathic-evocations_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1085,9 +1085,9 @@
     {
       "id": "dp_empathic-evocations_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1097,9 +1097,9 @@
     {
       "id": "dp_empathic-evocations_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1109,9 +1109,9 @@
     {
       "id": "dp_empathic-evocations_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1121,9 +1121,9 @@
     {
       "id": "dp_empathic-evocations_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1133,9 +1133,9 @@
     {
       "id": "dp_empathic-evocations_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1145,9 +1145,9 @@
     {
       "id": "dp_empathic-evocations_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -1157,9 +1157,9 @@
     {
       "id": "dp_empathic-evocations_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -1171,9 +1171,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1183,9 +1183,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1195,9 +1195,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1207,9 +1207,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1219,9 +1219,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1231,9 +1231,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1243,9 +1243,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1255,9 +1255,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1267,9 +1267,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1279,9 +1279,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -1291,9 +1291,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -1303,9 +1303,9 @@
     {
       "id": "dp_empathic-evocations_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
@@ -1317,9 +1317,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I make coffee. One cup now. That’s how mornings go.",
@@ -1329,9 +1329,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] There’s nobody to show the repaired gate to. Just a gate that works.",
@@ -1341,9 +1341,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] Her side of the wardrobe is still full. Mine hasn’t changed either.",
@@ -1353,9 +1353,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] After Emma leaves, I turn the radio up. It fills the time.",
@@ -1365,9 +1365,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] Her recipe is in the drawer. Grease mark and all.",
@@ -1377,9 +1377,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] The bed is easier to make. Half of it isn’t used.",
@@ -1389,9 +1389,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] I listen for her when a floorboard creaks. Then I remember.",
@@ -1401,9 +1401,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I keep the photograph where I can see it from the chair.",
@@ -1413,9 +1413,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] At the workshop I forgot to check the time. I used to check it constantly.",
@@ -1425,9 +1425,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] I have small things to tell her. Weather. Tom’s joke.",
@@ -1437,9 +1437,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] Sundays are long. I look at the time until dinner.",
@@ -1449,9 +1449,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] Her handwriting is still on the label. Mine is underneath.",
@@ -1461,9 +1461,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] A quiet breakfast. Nice, objectively. Then the guilt starts.",
@@ -1473,9 +1473,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I’m off duty now. Strange phrase for your wife, but there it is.",
@@ -1485,9 +1485,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] The workshop is noisy. Home isn’t. That’s the difference.",
@@ -1497,9 +1497,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I keep her coat, but move my own things around it.",
@@ -1509,9 +1509,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I tell the good story about her. People like that one.",
@@ -1521,9 +1521,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Dryly] Emma visits. I put my capable face on. We have tea.",
@@ -1533,9 +1533,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] The laugh was there, the guilt was there. A busy afternoon.",
@@ -1545,9 +1545,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I sleep now. The house doesn’t need me awake.",
@@ -1557,9 +1557,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] There’s a list of unfinished jobs. Nothing urgent. I read it anyway.",
@@ -1569,9 +1569,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I can remember her laughing or remember the illness. Different files.",
@@ -1581,9 +1581,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] Tom’s offer is there. I don’t use it.",
@@ -1593,9 +1593,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] Sundays are either full of visitors or entirely empty.",
@@ -1605,9 +1605,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant, firm] The chair is empty. Don’t make it a symbol of my whole life.",
@@ -1617,9 +1617,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] Home after the workshop feels like changing languages. Don’t know what I mean.",
@@ -1629,9 +1629,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Watchful] No “waves of grief,” please. It’s more ordinary than that.",
@@ -1641,9 +1641,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I tell a cheerful story and feel myself leave the room a little.",
@@ -1653,9 +1653,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Dryly] I’m off duty. Don’t call it freedom; that’s too grand.",
@@ -1665,9 +1665,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] Her recipe looks like a conversation I can’t finish.",
@@ -1677,9 +1677,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] The good day doesn’t fit. Like a key to the old lock.",
@@ -1689,9 +1689,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Watchful] I can picture her laughing. I won’t recreate her last days for you.",
@@ -1701,9 +1701,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I can put the coat away. It’s the hallway afterward I can’t picture.",
@@ -1713,9 +1713,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant, half-smile] My hands know the workbench. The rest of me is less certain.",
@@ -1725,9 +1725,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Dryly] Visitors fill the room. They don’t always fill the lonely part.",
@@ -1737,9 +1737,9 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quiet, distant] I don’t want an image. The plain words are “I miss her.”",
@@ -1751,9 +1751,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] The drawing is unfinished. That’s the situation.",
@@ -1763,9 +1763,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] They talk about me as though I’m not in the meeting.",
@@ -1775,9 +1775,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] I have to explain the fatigue again every time.",
@@ -1787,9 +1787,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] My good day is the one they remember.",
@@ -1799,9 +1799,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] The sketchbook is there, but I leave it shut.",
@@ -1811,9 +1811,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] Alex’s help gets ahead of me.",
@@ -1823,9 +1823,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I used to give the whole tour. Now I give part of it.",
@@ -1835,9 +1835,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] Sam left the chair where I needed it.",
@@ -1847,9 +1847,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I cancel the visit, and the afternoon is empty.",
@@ -1859,9 +1859,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] I’m tired of describing myself as a list of limits.",
@@ -1871,9 +1871,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I looked at the plants while Ella did the watering.",
@@ -1883,9 +1883,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] When I spoke about the painting, they stopped and listened.",
@@ -1895,9 +1895,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] Alex does the helpful thing. I’m somewhere behind it, getting cross.",
@@ -1907,9 +1907,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I carry a whole explanation around for the next person who asks.",
@@ -1919,9 +1919,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Practical] Three days leaves more room, but less of my old working life.",
@@ -1931,9 +1931,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I say “fine” and the conversation closes. Convenient, I suppose.",
@@ -1943,9 +1943,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] I kept the pencil beside me, even after I stopped.",
@@ -1955,9 +1955,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] They see the good day. I’m the one who has the day after it.",
@@ -1967,9 +1967,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] There’s help everywhere and not much room for me in it.",
@@ -1979,9 +1979,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I chose the music. That was my little job.",
@@ -1991,9 +1991,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I’m proud of the tour. Also watching the clock the whole time.",
@@ -2003,9 +2003,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] I want to be helped, not handled. Those are my words.",
@@ -2015,9 +2015,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] Ella’s visit becomes a list of things she can do.",
@@ -2027,9 +2027,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] Sam waited for my answer. It felt like an unusual amount of time.",
@@ -2039,9 +2039,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I’m consulted after the practical arrangements are settled. That’s apparently choice.",
@@ -2051,9 +2051,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] My explanation is polished. Nobody hears the part I haven’t polished.",
@@ -2063,9 +2063,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Corrects, distant] Not trapped. I can leave the meeting. I lose something if I do.",
@@ -2075,9 +2075,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] The pencil is there. I don’t want it turned into a symbol of my whole life.",
@@ -2087,9 +2087,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] Everyone relaxed on my good day. I had to keep watching the time.",
@@ -2099,9 +2099,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] I want help at my side, not moving out ahead of me.",
@@ -2111,9 +2111,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] The shorter tour has space for my body. Less space for the bits I loved.",
@@ -2123,9 +2123,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] When Ella visits, our old conversations get crowded out by things to do.",
@@ -2135,9 +2135,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] I’m the same person. People seem to arrive with a different script now.",
@@ -2147,9 +2147,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Corrects] Not a wall. I do want company. Your wall image makes me sound closed.",
@@ -2159,9 +2159,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I had an ordinary conversation about art. That’s why I remember it.",
@@ -2171,9 +2171,9 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] My own answer takes time. Someone usually puts an answer in that space.",
@@ -2185,9 +2185,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] They wanted the design, just not me presenting it.",
@@ -2197,9 +2197,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] My answer is Norway. Then comes another question.",
@@ -2209,9 +2209,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] Max’s words take up the space before mine arrive.",
@@ -2221,9 +2221,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] I’ve prepared an explanation for every version of the question.",
@@ -2233,9 +2233,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] I looked at the drawings, but didn’t want to touch them.",
@@ -2245,9 +2245,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I’m introduced by where my parents came from before what I do.",
@@ -2257,9 +2257,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I held the meeting together and took the feeling home.",
@@ -2269,9 +2269,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] Lina listened. I didn’t have to arrange the story neatly.",
@@ -2281,9 +2281,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] I’m tired of being asked to prove I belong.",
@@ -2293,9 +2293,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] An ordinary conversation about dinner was surprisingly welcome.",
@@ -2305,9 +2305,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I want my own voice in the room.",
@@ -2317,9 +2317,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] The comment stayed after everyone left.",
@@ -2329,9 +2329,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I have a portfolio and an explanation of belonging. Both come to the meeting.",
@@ -2341,9 +2341,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] They applaud how I cope. The work gets less attention.",
@@ -2353,9 +2353,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] “Norway” opens the next question instead of closing the first.",
@@ -2365,9 +2365,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] I kept the conversation smooth. The rough part waited at home.",
@@ -2377,9 +2377,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] Max’s help can crowd me out. That’s my phrase.",
@@ -2389,9 +2389,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I’m always preparing the next explanation.",
@@ -2401,9 +2401,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] Lina heard the story without making me line everything up.",
@@ -2413,9 +2413,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I’ve become the person they ask about diversity before architecture.",
@@ -2425,9 +2425,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] I can stay, at a cost. I can leave, at a cost.",
@@ -2437,9 +2437,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] An ordinary evening felt like a place I’d forgotten I could have.",
@@ -2449,9 +2449,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I want the credit without a spotlight on how generous they are.",
@@ -2461,9 +2461,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I have a voice, and an acceptable version of that voice for meetings.",
@@ -2473,9 +2473,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] My work is on the table. My place at the table becomes the discussion.",
@@ -2485,9 +2485,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] I’ve polished the explanation. The part I haven’t polished is mine alone.",
@@ -2497,9 +2497,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Corrects, distant] Not between cultures. Between wanting my job and not wanting this treatment.",
@@ -2509,9 +2509,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] The drawings are just drawings today. Don’t load them with everything.",
@@ -2521,9 +2521,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] A simple request becomes a whole presentation about why I’m reasonable.",
@@ -2533,9 +2533,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Matter-of-fact] I want Max beside me. He keeps reaching the answer first.",
@@ -2545,9 +2545,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] They recognize the problem. I’m still the person doing the follow-up.",
@@ -2557,9 +2557,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] I chose silence. It wasn’t an empty silence.",
@@ -2569,9 +2569,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Quietly] I’m tired of the acceptable version of this story.",
@@ -2581,9 +2581,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Corrects] Not a wall. I want company. I don’t want people walking straight into the story.",
@@ -2593,9 +2593,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Distant] We talked about photographs. I didn’t have to introduce the problem first.",
@@ -2605,9 +2605,9 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-10-04-v4",
+      "revision": "2026-12-08-v7",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatly] Leaving wouldn’t give back the part of this job I liked.",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-mia_easy_06",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Mia beskriver tidspunktet for hjelpen fra Alex på avstand.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-mia_easy_02",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "Et senere emosjonelt øyeblikk trenger et roligere tempo.",
       "prompt": "Behold kontakten uten å presse på for mer.",
@@ -158,13 +158,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-mia_easy_03",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Den tenkte timen er snart over.",
       "prompt": "Ta vare på ordene hun valgte og gi plass til å gå.",
-      "text": "[Ettertenksom] Jeg vil huske de ordene til Alex.",
+      "text": "[Mot slutten av timen; Ettertenksom] Jeg vil huske de ordene til Alex.",
       "suggestion": "Kan vi skrive ned ordene du valgte, og så se at du har det du trenger for å gå?"
     }
   ]

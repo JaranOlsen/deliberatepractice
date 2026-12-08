@@ -17,7 +17,7 @@ declare host uuid:=gen_random_uuid(); client uuid:=gen_random_uuid(); observer u
  cfg jsonb; bad jsonb; r jsonb; rid uuid; parent uuid; rejected boolean; count_before integer; local_round uuid; saved uuid; replay uuid;
 begin
  insert into auth.users(id,email) values(host,'host@focusing.invalid'),(client,'client@focusing.invalid'),(observer,'observer@focusing.invalid');
- if (select count(*) from dp_private.focused_level_catalog where skill_id='experiential-focusing')<>4 then raise exception 'Missing focusing banks';end if;
+ if exists(select revision from dp_private.focused_level_catalog where skill_id='experiential-focusing' group by revision having count(*)<>4) then raise exception 'Missing focusing banks';end if;
  for bank in select * from dp_private.focused_level_catalog where skill_id='experiential-focusing' loop
   perform set_config('request.jwt.claim.sub',host::text,true);rid:=gen_random_uuid();
   cfg:=jsonb_build_object('languageId','no','skillId',bank.skill_id,'caseId',bank.case_id,'difficulty',bank.difficulty,

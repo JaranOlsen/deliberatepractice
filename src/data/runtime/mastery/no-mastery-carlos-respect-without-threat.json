@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Carlos · Respekt uten trusler",
   "orientation": "Øyeblikk om ydmykelse, frykt og ønsket om nærhet. Å forstå det såre unnskylder aldri skremmende oppførsel. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -97,7 +97,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-carlos_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
@@ -125,9 +125,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-carlos_02",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "Et senere øyeblikk fanger frykt når stemmen stiger.",
@@ -167,14 +167,14 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-carlos_03",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Timen slutter; han vil at ansvaret beholdes i bildet.",
       "prompt": "Avslutt uten å gjøre forståelse til en unnskyldning.",
-      "text": "[Angrende] Jeg vil ikke gå med en unnskyldning for det jeg gjorde.",
-      "suggestion": "Vi kan beholde både ansvaret og det du lærte om det såre. Hvilke ord passer?"
+      "text": "[Mot slutten av timen; Angrende] Jeg vil ikke gå med en unnskyldning for det jeg gjorde.",
+      "suggestion": "Vi kan avslutte uten å unnskylde det du gjorde. Vi kan notere hva du vil ta ansvar for, uten å åpne hele historien igjen."
     }
   ]
 }

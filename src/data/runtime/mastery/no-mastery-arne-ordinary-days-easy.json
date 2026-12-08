@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-arne_easy_10",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Han beskriver på avstand de vanlige tingene han ville fortalt henne.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-arne_easy_01",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "Et senere øyeblikk er tårefylt, mens Leo fortsatt er til stede.",
       "prompt": "Følg ønsket hans om stille selskap.",
@@ -158,13 +158,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-arne_easy_12",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Den tenkte timen er snart over.",
       "prompt": "Gi plass til slitenheten og en håndterbar avslutning.",
-      "text": "[Reflektert] Jeg er glad vi snakket. Jeg er også utslitt.",
+      "text": "[Mot slutten av timen; Reflektert] Jeg er glad vi snakket. Jeg er også utslitt.",
       "suggestion": "Begge deler betyr noe når vi avslutter. Hva ville gjøre det lettere å gå herfra i dag, når du er så sliten?"
     }
   ]

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -83,12 +83,12 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-marcus_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "bridge": "Han beskriver å gjøre det forventede uten å være helt med.",
-      "prompt": "Bruk et nært bilde med rom for å avvise det.",
+      "prompt": "Bruk levende ord med rom for å avvise eller korrigere dem.",
       "text": "[Håpløs] De fleste dager går jeg bare gjennom rutinene, møter opp der jeg skal, og ser fortsatt ikke poenget med å snakke om det.",
       "suggestion": "Det høres ut som å komme seg gjennom en dag der alle fargene er borte, og praten kjennes som enda en anstrengelse som ikke fører noe sted."
     },
@@ -111,9 +111,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-marcus_01",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation",
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support",
         "legacy_matrix_item"
       ],
       "bridge": "Et eget øyeblikk vekker en bølge han ikke vil gå lenger inn i.",
@@ -159,21 +159,21 @@
       ],
       "bridge": "Marcus merker å kunne stoppe og fortsatt være til stede.",
       "prompt": "Hjelp ham å si den lille forskjellen.",
-      "text": "[Lavt] Sa stopp. Du stoppet. Ble her.",
-      "suggestion": "Hva var annerledes med å kunne stoppe?"
+      "text": "[Lavt] Sa stopp. Du stoppet. Jeg ble her.",
+      "suggestion": "Du sa stopp. Jeg stoppet. Du ble her. Vi kan gi den forskjellen plass uten å trenge flere ord."
     },
     {
       "id": "mastery_marcus_12",
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-marcus_09",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Den tenkte timen slutter med en avstand han vil ha husket.",
       "prompt": "Behold det ønsket uten å be om mer deling.",
-      "text": "[Lavt] Neste gang, samme avstand i starten.",
+      "text": "[Mot slutten av timen; Lavt] Neste gang, samme avstand i starten.",
       "suggestion": "Vi noterer den avstanden, så du ikke må få den på plass igjen i starten."
     }
   ]

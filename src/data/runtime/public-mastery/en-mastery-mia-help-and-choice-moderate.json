@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -33,7 +33,7 @@
       "bridge": "Mia asks how exploration could help with mixed feelings.",
       "prompt": "Explain listening to both wishes without judging one away.",
       "text": "[Unsure] Part of me wants help. Part of me hates being helped. How does talking untangle that?",
-      "suggestion": "We could hear what each part wants in one real moment, rather than decide that one is wrong."
+      "suggestion": "We could explore what each side wants in one real moment. That may help us find what kind of help fits you, without deciding that either wish is wrong."
     },
     {
       "id": "mastery_mia_moderate_03",
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-mia_moderate_01",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "She describes being behind the helpful action.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-mia_moderate_02",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "A later moment is angry and tearful, with Mia still present.",
       "prompt": "Listen for what she wants heard without speeding up.",
@@ -158,13 +158,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-mia_moderate_02",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Time is nearly over; using the words remains her choice.",
       "prompt": "End without turning the request into homework.",
-      "text": "[Quietly] I found words for Alex, but I don’t know if I want to use them tonight.",
+      "text": "[Near session end; Quietly] I found words for Alex, but I don’t know if I want to use them tonight.",
       "suggestion": "You don’t need to use them tonight. Shall we note them and check what fits your evening instead?"
     }
   ]

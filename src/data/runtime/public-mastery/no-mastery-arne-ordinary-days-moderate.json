@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-10-04-v4",
+  "revision": "2026-12-08-v7",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -91,7 +91,7 @@
       "skillId": "empathic-evocations",
       "sourceItemId": "dp_empathic-evocations_case-arne_moderate_02",
       "criteriaTags": [
-        "evoke_image",
+        "evoke_experience",
         "heighten_felt_sense"
       ],
       "bridge": "Han bruker et praktisk uttrykk for livet etter omsorgen.",
@@ -118,9 +118,9 @@
       "skillId": "staying-in-contact-intense-affect",
       "sourceItemId": "dp_staying-in-contact-intense-affect_case-arne_moderate_08",
       "criteriaTags": [
-        "titrate_affect",
-        "grounding",
-        "co_regulation"
+        "stay_in_contact",
+        "notice_therapist_response",
+        "responsive_support"
       ],
       "bridge": "Leo er berørt og ber om en avgrenset pause.",
       "prompt": "Respekter pausen uten å anta at han vil avslutte.",
@@ -158,13 +158,13 @@
       "skillId": "closing-after-emotional-work",
       "sourceItemId": "dp_closing-after-emotional-work_case-arne_moderate_01",
       "criteriaTags": [
-        "acknowledge_unfinished",
-        "bounded_transition",
+        "acknowledge_current_experience",
+        "match_closing_to_time",
         "respect_choice"
       ],
       "bridge": "Tiden er kort, og arbeidet er fortsatt uferdig.",
       "prompt": "Avslutt timen uten å hevde at noe er løst.",
-      "text": "[Med tårer, oppmerksom] Det går greit å gå, men ikke kall dette løst.",
+      "text": "[Mot slutten av timen; Med tårer, oppmerksom] Det går greit å gå, men ikke kall dette løst.",
       "suggestion": "Det er ikke løst. Vi avslutter timen og kan notere det du vil vende tilbake til."
     }
   ]
