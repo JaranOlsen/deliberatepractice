@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T08:42:22.502Z",
-  "revision": "2026-12-09-v8",
+  "generatedAt": "2026-12-09T11:28:42.671Z",
+  "revision": "2026-12-09-v9",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -8101,11 +8101,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Sceptical] I need to stop snapping. How does telling you I felt embarrassed in a meeting help me do that at home?",
-                "response": "You want a change you can use at home. Noticing the embarrassment before it becomes anger may help you catch the reaction earlier and choose how to respond, rather than only fighting the anger afterwards. We can begin with a manageable moment you choose."
+                "response": "You want a change you can use at home. We can explore how embarrassment and anger fit together in a particular moment, rather than assume they always come in the same order. Understanding that reaction may help us practise a different response, and check whether it helps at home."
               },
               "no": {
                 "statement": "[Skeptisk] Jeg må slutte å glefse. Hvordan hjelper det hjemme at jeg forteller deg at jeg ble flau i et møte?",
-                "response": "Du vil ha en endring du kan bruke hjemme. Å merke flauheten før den blir til sinne, kan hjelpe deg å oppdage reaksjonen tidligere og velge hvordan du vil svare, i stedet for bare å kjempe mot sinnet etterpå. Vi kan begynne med et håndterlig øyeblikk du velger."
+                "response": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på et annet svar, og se om det hjelper hjemme."
               }
             }
           ]
@@ -8146,11 +8146,11 @@
               "difficulty": "moderate",
               "riskFlags": [],
               "en": {
-                "statement": "[Tense] How is breathing supposed to matter when I'm already two seconds from snapping?",
+                "statement": "[Tense] In arguments at home, how is breathing supposed to matter when I'm already two seconds from snapping?",
                 "response": "When you are that close to snapping, breathing alone may not be enough. We also need to understand how the pressure builds before that point. Noticing the earlier signs can help you step away before anyone is frightened or hurt."
               },
               "no": {
-                "statement": "[Anspent] Hvordan skal pust bety noe når jeg allerede er to sekunder fra å smelle?",
+                "statement": "[Anspent] I krangler hjemme, hvordan skal pust bety noe når jeg allerede er to sekunder fra å smelle?",
                 "response": "Når du er så nær ved å eksplodere, er det ikke sikkert at pust alene er nok. Vi trenger også å forstå hvordan trykket bygger seg opp før det punktet. Å merke de tidligere tegnene kan hjelpe deg å trekke deg unna før noen blir skremt eller skadet."
               }
             },
@@ -8227,11 +8227,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Coolly] I can explain my childhood perfectly well. It hasn't changed anything. Why would another conversation about feelings be different?",
-                "response": "You want more than another explanation. The aim is to notice what happens to you as you speak, so we can meet the hurt in the moment rather than only explain it afterwards. We can try a small piece and check how it is for you."
+                "response": "You want more than another explanation. If you're willing, we can work with one manageable moment as the hurt shows up, and help you experience a more caring or self-respecting response to yourself. That may change how you carry the hurt, rather than only explain where it came from. We would check whether it is useful to you."
               },
               "no": {
                 "statement": "[Kjølig] Jeg kan forklare barndommen min helt fint. Det har ikke endret noe. Hvorfor skulle enda en samtale om følelser være annerledes?",
-                "response": "Du vil ha mer enn enda en forklaring. Målet er å merke hva som skjer i deg mens du snakker, så vi kan møte smerten i øyeblikket fremfor bare å forklare den etterpå. Vi kan prøve en liten bit og sjekke hvordan det er for deg."
+                "response": "Du vil ha mer enn enda en forklaring. Hvis du vil, kan vi arbeide med ett håndterbart øyeblikk når det såre kommer frem, og hjelpe deg å kjenne en mer omsorgsfull eller respektfull måte å møte deg selv på. Det kan endre hvordan du bærer det vonde, fremfor bare å forklare hvor det kom fra. Vi må undersøke om det er nyttig for deg."
               }
             }
           ]

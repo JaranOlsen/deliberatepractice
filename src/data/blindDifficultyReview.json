@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T08:42:22.502Z",
-  "revision": "2026-12-09-v8",
+  "generatedAt": "2026-12-09T11:28:42.671Z",
+  "revision": "2026-12-09-v9",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -232,11 +232,11 @@
           "order": 6,
           "riskFlags": [],
           "en": {
-            "statement": "[Tense] How is breathing supposed to matter when I'm already two seconds from snapping?",
+            "statement": "[Tense] In arguments at home, how is breathing supposed to matter when I'm already two seconds from snapping?",
             "response": "When you are that close to snapping, breathing alone may not be enough. We also need to understand how the pressure builds before that point. Noticing the earlier signs can help you step away before anyone is frightened or hurt."
           },
           "no": {
-            "statement": "[Anspent] Hvordan skal pust bety noe når jeg allerede er to sekunder fra å smelle?",
+            "statement": "[Anspent] I krangler hjemme, hvordan skal pust bety noe når jeg allerede er to sekunder fra å smelle?",
             "response": "Når du er så nær ved å eksplodere, er det ikke sikkert at pust alene er nok. Vi trenger også å forstå hvordan trykket bygger seg opp før det punktet. Å merke de tidligere tegnene kan hjelpe deg å trekke deg unna før noen blir skremt eller skadet."
           }
         }

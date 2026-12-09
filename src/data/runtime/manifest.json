@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-09-v8",
+  "CONTENT_REVISION": "2026-12-09-v9",
   "CONTENT_UPDATED_AT": "2026-12-09",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v8",
+      "revision": "2026-12-09-v9",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2130,10 +2130,10 @@
       "providing-treatment-rationale": {
         "name": "Behandlingsrasjonale for emosjonsfokusert terapi",
         "description": "Forklar hensikten med følelsesarbeid med enkelt språk, knyttet til klientens bekymringer, mål og valgmuligheter.",
-        "summary": "En begrunnelse for behandlingen hjelper klienten å forstå hvorfor du inviterer til å rette oppmerksomheten mot følelser, og hvordan det henger sammen med det de ønsker fra terapien. Begynn med den konkrete bekymringen: Kanskje praten virker meningsløs, følelser kjennes farlige, eller klienten ønsker en praktisk endring. Svar kort på den bekymringen, fremfor å gi en generell innføring i EFT.\n\nFølelser kan hjelpe oss å legge merke til det som gjør vondt, det som betyr noe, og det vi trenger. Å utforske en reaksjon kan også gjøre det lettere å kjenne igjen det som skjer før vi trekker oss unna, angriper oss selv eller får et utbrudd. Beskriv dette som noe dere kan jobbe mot, ikke som et løfte om at én følelse vil gi et bestemt resultat.\n\nGjør arbeidet til et samarbeid. Forklar hvordan dere kan senke tempoet, ta en pause eller begynne med ett lite øyeblikk, og undersøk om begrunnelsen passer for klienten. Akutte behov for sikkerhet kommer først. En god begrunnelse gir oversikt og valgfrihet. Den overtaler ikke klienten til en oppgave og lover ikke hvor lang tid endring vil ta.",
+        "summary": "En begrunnelse for behandlingen hjelper klienten å forstå hvorfor du inviterer til å rette oppmerksomheten mot følelser, og hvordan det henger sammen med det de ønsker fra terapien. Begynn med den konkrete bekymringen: Kanskje praten virker meningsløs, følelser kjennes farlige, eller klienten ønsker en praktisk endring. Svar kort på den bekymringen, fremfor å gi en generell innføring i EFT.\n\nFølelser kan hjelpe oss å legge merke til det som gjør vondt, det som betyr noe, og det vi trenger. Å utforske en reaksjon kan også gjøre det lettere å kjenne igjen det som skjer før vi trekker oss unna, angriper oss selv eller får et utbrudd. Beskriv dette som noe dere kan jobbe mot, ikke som et løfte om at én følelse vil gi et bestemt resultat.\n\nGjør arbeidet til et samarbeid. Forklar hvordan dere kan senke tempoet, ta en pause eller begynne med ett lite øyeblikk, og undersøk om begrunnelsen passer for klienten. Akutte behov for sikkerhet kommer først. En god begrunnelse gir oversikt og valgfrihet. Den overtaler ikke klienten til en oppgave og lover ikke hvor lang tid endring vil ta.\n\nÅ forstå en tilbakevendende smertefull reaksjon er ett steg. I EFT kan vi også arbeide med å kjenne en annen reaksjon på den, for eksempel omsorg for en redd side av seg selv eller sinne som hjelper en å verne en grense. Det kan endre hvordan en gammel smerte kjennes. Vi følger det som passer for klienten; ingen bestemt følelsesrekkefølge eller avslutning er et krav. Et tydelig nei er nok til å endre planen; en begrunnelse skal ikke brukes til å fortsette å be om et ja.",
         "marker": "Klienten spør hvordan terapien virker, uttrykker skepsis eller frykt, eller nøler før en oppgave.",
         "aim": "Hjelpe klienten å forstå hensikten med emosjonsarbeidet ut fra sin egen bekymring eller sitt eget mål. Gi en kort, ærlig forklaring med rom for å velge, stille spørsmål eller si nei.",
-        "practiceFocus": "Forklar følelsesarbeid med enkelt språk som er direkte knyttet til akkurat denne klientens frykt, mål og behov for trygghet.",
+        "practiceFocus": "Svar på den aktuelle bekymringen om arbeidsmåten med hverdagsspråk. Knytt begrunnelsen til denne klientens mål når det trengs, og respekter valgene og grensene deres.",
         "commonMiss": "Å bli abstrakt, belærende eller for teoritung i stedet for samarbeidende og personlig relevant."
       },
       "empathic-explorations": {
@@ -2277,10 +2277,10 @@
     "providing-treatment-rationale": {
       "name": "Providing Treatment Rationale for Emotion-Focused Therapy",
       "description": "Explain the purpose of emotion work in plain language, connected to the client’s concerns, goals, and choices.",
-      "summary": "A treatment rationale helps the client understand why you are inviting attention to feelings and how that connects to what they want from therapy. Begin with the actual concern: perhaps talking seems pointless, emotion feels dangerous, or the client wants a practical change. Give a brief explanation that answers that concern rather than a general lesson about EFT.\n\nFeelings can help us notice what hurts, what matters, and what we need. Exploring an emotional reaction may also make it easier to recognize what happens before withdrawal, self-attack, or an outburst. Explain this as a purpose to work toward, not a promise that noticing one feeling will produce a particular result.\n\nMake the work collaborative. Describe how you can slow down, pause, or begin with a small moment, and check whether the explanation fits. Immediate safety needs take priority. A good rationale offers orientation and choice; it does not argue the client into a task or guarantee a timetable for change.",
+      "summary": "A treatment rationale helps the client understand why you are inviting attention to feelings and how that connects to what they want from therapy. Begin with the actual concern: perhaps talking seems pointless, emotion feels dangerous, or the client wants a practical change. Give a brief explanation that answers that concern rather than a general lesson about EFT.\n\nFeelings can help us notice what hurts, what matters, and what we need. Exploring an emotional reaction may also make it easier to recognize what happens before withdrawal, self-attack, or an outburst. Explain this as a purpose to work toward, not a promise that noticing one feeling will produce a particular result.\n\nUnderstanding a recurring painful reaction is one step. In EFT we can also work toward experiencing a different response to it, such as compassion for a frightened side of oneself or anger that helps protect a boundary. This may change how an old painful feeling is experienced. Follow what fits the client; there is no required emotional sequence or prescribed ending.\n\nMake the work collaborative. Describe how you can slow down, pause, or begin with a small moment, and check whether the explanation fits. Immediate safety needs take priority. A good rationale offers orientation and choice; it does not argue the client into a task or guarantee a timetable for change. A clear refusal is enough to change the plan; a rationale is not a way to keep seeking agreement.",
       "marker": "Clients ask how therapy works, question the value of focusing on feelings, voice fears about being overwhelmed, or hesitate before experiential tasks. They may look puzzled, skeptical, or disconnected when you invite attention to emotion or the body.",
       "aim": "Help the client understand the purpose of emotion work in relation to their concern or goal. Give a brief, honest explanation with room to choose, question, or decline.",
-      "practiceFocus": "Explain emotion work in plain language that connects directly to this client’s fear, goals, and safety needs.",
+      "practiceFocus": "Answer the current concern about the method in plain language. Connect a rationale to this client’s goal when needed, and respect their choices and limits.",
       "commonMiss": "Sounding abstract, preachy, or theory-heavy rather than collaborative and personally relevant."
     },
     "empathic-explorations": {

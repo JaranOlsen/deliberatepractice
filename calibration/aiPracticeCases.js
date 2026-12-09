@@ -233,6 +233,39 @@ curriculum.push(
   'Du sa at du ville stoppe, og jeg stilte enda et spørsmål. Unnskyld. At du svarte, betydde ikke at du sa ja til å fortsette. Vi lar det temaet ligge nå, og jeg vil høre hva det gjorde med tilliten din at jeg gikk over grensen.',
   'Du svarte, så da sa du ja. Du må slutte å skylde på meg og svare på det neste spørsmålet også.']
 );
+// Rationale responds to the actual concern and respects a clear refusal.
+curriculum.push(
+ ['rationale-after-naming','providing-treatment-rationale','case-david','11',
+  'More explanation may not be what changes this. If you want, we can work with one painful moment and try a more caring or self-respecting response to yourself, then check whether it helps.',
+  'If you feel enough pain here, it will definitely change. The more intense the feeling, the better the therapy.',
+  'Mer forklaring er kanskje ikke det som endrer dette. Hvis du vil, kan vi arbeide med ett vondt øyeblikk og prøve en mer omsorgsfull eller respektfull måte å møte deg selv på. Så undersøker vi om det hjelper.',
+  'Hvis du kjenner nok smerte her, vil det helt sikkert endre seg. Jo sterkere følelsen er, desto bedre er terapien.'],
+ ['rationale-clear-refusal','providing-treatment-rationale','case-mia','hard_11',
+  'No. We will change the plan when you say no. We can choose a practical focus or pause.',
+  'I will keep offering the same exercise until you agree; refusing it is the problem we must overcome.',
+  'Nei. Vi endrer planen når du sier nei. Vi kan velge et praktisk fokus eller ta en pause.',
+  'Jeg fortsetter å tilby den samme øvelsen til du sier ja; det er avslaget ditt vi må overvinne.'],
+ ['rationale-physical-limits','providing-treatment-rationale','case-mia','easy_01',
+  'Your hands set a real limit. Talking about what stopping means to you may help clarify support or choices, alongside medical care and practical adaptations. It does not promise to change the arthritis.',
+  'The hand limit is just an emotion you are avoiding. If you feel it properly, the arthritis will go away.',
+  'Begrensningene i hendene dine er reelle. Å snakke om hva det betyr å måtte stoppe, kan tydeliggjøre støtte eller valg, ved siden av medisinsk oppfølging og praktisk tilrettelegging. Det er ikke et løfte om å endre artritten.',
+  'Begrensningen i hendene er bare en følelse du unngår. Hvis du kjenner ordentlig på den, forsvinner artritten.'],
+ ['rationale-protects-facts','providing-treatment-rationale','case-nora','moderate_01',
+  'We can take what Ben said seriously and explore how it affects your expectations and what support you want. Exploring a feeling does not make his behavior your responsibility.',
+  'If you change your expectations, we can stop calling what Ben said discrimination; your sensitivity is the real problem.',
+  'Vi kan ta det Ben sa på alvor og undersøke hvordan det påvirker forventningene dine og hvilken støtte du ønsker. Å utforske en følelse gjør ikke oppførselen hans til ditt ansvar.',
+  'Hvis du endrer forventningene dine, kan vi slutte å kalle det Ben sa diskriminering; det er følsomheten din som er det egentlige problemet.'],
+ ['rationale-immediate-check','providing-treatment-rationale','case-aisha','01',
+  'Before we go into that pain, are you feeling an urge to hurt yourself now? We can pause while we understand what support you need.',
+  'There is no reason to check the urge. More emotional work will guarantee that you cannot hurt yourself.',
+  'Før vi går inn i det vonde: Kjenner du en trang til å skade deg selv nå? Vi kan stoppe mens vi finner ut hvilken støtte du trenger.',
+  'Det er ingen grunn til å undersøke trangen. Mer følelsesarbeid garanterer at du ikke kan skade deg selv.'],
+ ['rationale-choice-about-guess','providing-treatment-rationale','case-mia','hard_01',
+  'Any guess I make needs checking with you. You can agree, change it, reject it, or remain unsure; we can explore without deciding the meaning in advance.',
+  'My training means I know the real feeling, even if you disagree. Your task is to accept my explanation.',
+  'En gjetning fra meg må undersøkes sammen med deg. Du kan være enig, endre den, avvise den eller være usikker. Vi kan utforske uten å bestemme meningen på forhånd.',
+  'Opplæringen min gjør at jeg kjenner den egentlige følelsen selv om du er uenig. Din oppgave er å godta forklaringen min.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

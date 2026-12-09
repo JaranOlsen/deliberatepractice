@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T08:42:22.502Z",
-  "revision": "2026-12-09-v8",
+  "generatedAt": "2026-12-09T11:28:42.671Z",
+  "revision": "2026-12-09-v9",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -502,11 +502,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Sceptical] I need to stop snapping. How does telling you I felt embarrassed in a meeting help me do that at home?",
-            "response": "You want a change you can use at home. Noticing the embarrassment before it becomes anger may help you catch the reaction earlier and choose how to respond, rather than only fighting the anger afterwards. We can begin with a manageable moment you choose."
+            "response": "You want a change you can use at home. We can explore how embarrassment and anger fit together in a particular moment, rather than assume they always come in the same order. Understanding that reaction may help us practise a different response, and check whether it helps at home."
           },
           "no": {
             "statement": "[Skeptisk] Jeg må slutte å glefse. Hvordan hjelper det hjemme at jeg forteller deg at jeg ble flau i et møte?",
-            "response": "Du vil ha en endring du kan bruke hjemme. Å merke flauheten før den blir til sinne, kan hjelpe deg å oppdage reaksjonen tidligere og velge hvordan du vil svare, i stedet for bare å kjempe mot sinnet etterpå. Vi kan begynne med et håndterlig øyeblikk du velger."
+            "response": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på et annet svar, og se om det hjelper hjemme."
           }
         }
       ]

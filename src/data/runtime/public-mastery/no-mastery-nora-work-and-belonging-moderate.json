@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-09-v8",
+  "revision": "2026-12-09-v9",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -31,9 +31,9 @@
         "normalize_experiential_work"
       ],
       "bridge": "Nora spør om å undersøke forventninger betyr å tvile på utestengingen.",
-      "prompt": "Forklar forskjellen mellom et uklart øyeblikk og konkrete hendelser.",
+      "prompt": "Forklar utforskning uten å bortforklare utestengingen.",
       "text": "[På vakt] Hvis vi ser på forventningene mine, ender vi med å si at diskrimineringen er i hodet mitt?",
-      "suggestion": "Vi kan skille dette uklare øyeblikket fra den konkrete utestengingen uten å tvile på det Ben sa."
+      "suggestion": "Å undersøke forventninger skal ikke bortforklare utestengingen du har beskrevet. Det kan hjelpe oss å forstå hvordan erfaringene påvirker det du venter deg og hvilken støtte du ønsker. Vi kan undersøke usikkerhet der den faktisk oppstår, og samtidig holde fast ved det Ben sa og andres ansvar."
     },
     {
       "id": "mastery_nora_moderate_03",
