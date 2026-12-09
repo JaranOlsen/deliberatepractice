@@ -4994,7 +4994,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Embarrassed] When you keep calling it grief, I feel like you have already decided what this is. Some of it is grief, but some of it is anger, humiliation, missing him, and feeling foolish, and I do not want it flattened.",
-        "suggestion": "I kept using \"grief\" when you were telling me there was more to it. I am sorry. I can set that word aside and listen to the anger, humiliation, and missing him without deciding it all means one thing."
+        "suggestion": "I've kept using 'grief' in a way that flattened what you were trying to tell me. I'm sorry. I can set that label aside and listen to the anger, humiliation and missing him too. Have I understood what felt lost in the word, or is there more?"
       },
       {
         "text": "[Tearful] Last session ended while I was still crying, and I walked to the car feeling dropped. I know time was up, but I kept thinking I should not have let myself get that open so close to the end.",
@@ -5010,7 +5010,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Embarrassed] When I admitted I checked his profile, your face looked disappointed, and I wanted to take it back. I came here because I am already ashamed of doing it, so that look made me want to hide.",
-        "suggestion": "You saw disappointment in my face and wanted to hide what you had just told me. I am sorry my expression had that effect. I want to understand what checking his profile is like for you. What did you need from me then?"
+        "suggestion": "You saw disappointment in my face and wanted to hide what you'd just told me. I'm sorry my expression had that effect. I want to stay with what happened between us before asking more about his profile. What was it like to see that look from me?"
       },
       {
         "text": "[Anxious] When you asked who else supports me, it sounded like you were trying to pass me off to someone else.",
@@ -5044,7 +5044,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] When you asked about my wife's fear first, it felt like you had already decided I was the problem. I could feel myself building a defense instead of listening to the question.",
-        "suggestion": "I asked about her fear before hearing your experience, and you felt I had already taken a side. I am sorry. I want to hear what happened for you too, while taking seriously that she felt afraid. What did I miss?"
+        "suggestion": "I asked about her fear first, and the way I did it left you feeling I'd already judged you. I'm sorry. I can pause those questions and hear what I missed in your experience. Would that help, or is there something else about how I asked that you need me to hear?"
       },
       {
         "text": "[Skeptical] When you said anger protects hurt, it sounded like something from a textbook, like you had the model ready before you heard me. I know I get angry, but I do not want to be turned into a therapy example.",
@@ -5082,7 +5082,7 @@ export const STATEMENT_SETS = {
     "case-jason": [
       {
         "text": "[Quietly] When I freeze and say I do not know, I worry I am doing therapy wrong and wasting the session.",
-        "suggestion": "Thank you for telling me. I hear that losing the words makes this feel like a test you are failing. We can stop trying to force an answer and take the pause together. What would help you feel less under pressure here?"
+        "suggestion": "Thank you for telling me. Not finding the words leaves you wondering whether you're getting this wrong here. What do you imagine I'm expecting from you in those pauses? You don't have to find an answer right away."
       },
       {
         "text": "[Hesitant] When you looked at the clock while I was searching for words, I felt unimportant. I know sessions have time limits, but in that moment it felt like my slow words were using up too much space.",
@@ -5152,11 +5152,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] When you said I am safe now, my body felt like you did not believe the danger. I know I am sitting in your office, but the words made it sound like I should be over what my body is still doing.",
-        "suggestion": "Saying \"safe now\" made it sound as though you should be over the reaction. I am sorry. I want to understand what it is actually like for you, rather than tell you how your body should feel."
+        "suggestion": "Saying 'safe now' made it sound as though you should be over the reaction. I'm sorry. I can set that reassurance aside and check what you're actually noticing instead of telling you how your body should feel. Would that help, or is there something else you need me to understand about those words?"
       },
       {
         "text": "[Distant] When you suggested imagining my mother here, I felt pushed toward something too big. I know it might be useful someday, but in that moment it felt like being pulled into deep water before I had said yes.",
-        "suggestion": "I suggested that before checking whether you wanted to try it, and it felt too big. I am sorry. We can leave it aside. I will ask before suggesting we go further, and you can say no."
+        "suggestion": "My suggestion felt like being pulled into something before you'd agreed to it. I'm sorry. We can leave the chair exercise aside. I want us to agree on whether to try anything and how much, before we begin. What do you need me to understand about how that suggestion felt?"
       },
       {
         "text": "[Flat] You moved from my ex to childhood so quickly that it felt like you were following a checklist. I had barely said what happened this week before it became about the past.",
@@ -5186,7 +5186,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] When you kept saying 'slow down,' it sounded like you wanted me to act soft. I know you probably meant regulate, but in my head it became, Be smaller, be easier to handle.",
-        "suggestion": "When I said \"slow down\", you heard \"make yourself smaller\". I am sorry. I can ask what is happening for you and whether a pause would help, without asking you to hide the anger or agree with me."
+        "suggestion": "When I kept saying 'slow down,' you heard 'make yourself smaller.' I'm sorry. I can ask what's happening for you and whether a pause would help, without asking you to hide the anger or agree with me."
       },
       {
         "text": "[Angry] When I talked about my kid flinching from me, you looked away for a second. I know it might have been nothing, but it felt like even you did not want to look at what I did.",
@@ -5210,15 +5210,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] When you brought up drinking, you sounded exactly like my wife, like you already had the case built. I came in ready to be honest, and then I felt like I was on trial.",
-        "suggestion": "My question about drinking sounded like an accusation, and you felt on trial. I am sorry. We can start again with what the drinking is like for you. I want to understand it before making assumptions."
+        "suggestion": "My question about drinking sounded like an accusation, and you felt on trial. I'm sorry. I don't want to carry on with those questions while you feel I've already made up my mind. Can we first look at what I said or how I said it that gave you that impression?"
       },
       {
         "text": "[Angry] When you used the word violence, I felt like you had already decided I am a criminal. I am not saying what I did was okay, but that word made it feel like there was no whole person left to talk to.",
-        "suggestion": "When I said \"violence\", you felt written off as a criminal. I am sorry I left you feeling that. We need to speak honestly about the harm, and I also want to understand the whole person here. What did that word stop you from telling me?"
+        "suggestion": "When I said 'violence,' you felt I'd already written you off as a person. I'm sorry I left you with that. I want to hear what my words did to your trust in me. Could we talk about what happened and its effects in concrete terms, with room for you to correct what I miss?"
       },
       {
         "text": "[Defensive] When you ask about my family, it feels like you are blaming where I come from. There are things that hurt me there, but there is pride there too, and I do not want you looking at it like a pathology.",
-        "suggestion": "I hear that my family questions feel like blame toward your background, and I am sorry I gave that impression. What do I need to respect about where you come from before we explore what hurt you there?"
+        "suggestion": "My questions left you feeling that I saw your background as something wrong, without hearing the pride in it too. I'm sorry. I want to understand what in my questions gave you that impression, and then agree with you on what is useful to explore. We can make room for both what matters to you and what hurt you there."
       },
       {
         "text": "[Angry, restrained] When you asked if I felt 'small,' I heard you calling me weak. Then you kept using that word. I don't want to sit here being talked down to.",
@@ -5236,7 +5236,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Apologetic] When you asked about his side of chores, it felt like you took my ex's side. I know there are two perspectives, but I came here because mine keeps disappearing.",
-        "suggestion": "I asked about his side before hearing yours, and you felt overlooked again. I am sorry. We can stay with your experience now. What did you need me to hear about how the chores fall on you?"
+        "suggestion": "When I asked for his perspective, yours felt lost again. I'm sorry. I can pause that question and give your experience more room. What had you needed me to hear when I turned to his side?"
       },
       {
         "text": "[Torn] Sometimes when I talk about chores and the kids, I see you look tired and wonder if even you are sick of this.",
@@ -5264,7 +5264,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Apologetic] I said sorry five times and you did not notice, so I felt invisible again. It is embarrassing to say, because I know you cannot catch everything, but it felt like the whole pattern was happening right in front of us.",
-        "suggestion": "I missed the repeated apologies, and you felt invisible again. I am sorry. Thank you for pointing it out. We can pause here and notice what you were apologizing for; you do not need to apologize for bringing this to me."
+        "suggestion": "I missed the repeated apologies, and you felt invisible again. I'm sorry, and thank you for pointing it out. I want to pause with what it was like for you that I didn't notice, before turning it into another pattern to work on. What did you need me to hear then?"
       },
       {
         "text": "[Torn] When you focused on my ex, I felt like the kids disappeared from the room. I know he matters, but every choice I make goes through them first, and I felt like you missed that.",
@@ -5276,7 +5276,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Small smile, then tears] You said 'we've got five minutes' and I immediately wrapped everything up nicely. I went home crying. I think I was trying to make ending easy for you.",
-        "suggestion": "My time reminder left you feeling you had to tidy away what you felt for my sake. I'm sorry I didn't notice that happening. We do need to end on time, but not by asking you to seem fine. Could we agree on a way to approach the ending that leaves room for how you actually are?"
+        "suggestion": "My time reminder left you feeling you had to tidy away your feelings for my sake, and I didn't notice. I'm sorry. We need to keep the agreed ending time, and you don't have to seem fine for me. Could I leave time before the end to check how you're actually doing and plan the transition with you? You can tell me if that doesn't help."
       }
     ],
     "case-aisha": [
@@ -5286,7 +5286,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] When the session ended exactly on time, it felt like you dropped me. I know there has to be a clock, but the way it happened made me feel like the connection disappeared the second the hour was over.",
-        "suggestion": "When we ended, you felt the connection disappear. I am sorry the ending felt so abrupt. I need to keep the time limit, and we can leave room before it to check how you are and what support you need until we meet again."
+        "suggestion": "When we ended, you felt the connection disappear. I'm sorry the ending felt so abrupt. We need to keep the agreed time, and I can begin preparing the ending earlier so it isn't just the clock stopping us. Could we leave time to check how you are and agree on what support is available until we meet again?"
       },
       {
         "text": "[Mistrustful] This is awkward, but after you asked so much about who I sleep with, I wondered if you were interested in me like that.",
@@ -5301,8 +5301,8 @@ export const STATEMENT_SETS = {
         "suggestion": "The way I spoke about boundaries made them sound like punishment for needing me. I am sorry. I can explain what each limit is and why it is there, and listen to how it affects you. Your needs still belong in that conversation."
       },
       {
-        "text": "[Ashamed] When I mentioned cutting, your eyes got wide and I felt like I scared you. Then I wanted to take care of you instead of tell you how bad it had been.",
-        "suggestion": "My reaction made you feel you had to take care of me. I am sorry. That is my responsibility. I want to hear how bad it has been for you and check how you are now, without you having to protect me from it."
+        "text": "[Ashamed] When I mentioned I'd been cutting this week, your eyes got wide and I felt like I scared you. Then I wanted to take care of you instead of telling you how bad it's been.",
+        "suggestion": "My reaction made you feel you had to take care of me. I'm sorry; managing my reaction is my responsibility. I want to hear how bad it's been. Before we go on, is there an injury or an urge to cut that needs attention now?"
       },
       {
         "text": "[Mistrustful] When you said you write notes, I wondered what version of me you are putting in there. I started imagining a file where I sound unstable, dramatic, or worse than I mean to be.",
@@ -5314,7 +5314,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Panicked] You sounded so calm when I was falling apart that I thought you did not care. I know calm can be grounding, but it felt like you were on the other side of glass watching me lose it.",
-        "suggestion": "My calm sounded distant when you needed to feel me with you. I am sorry. I can be more direct about what I hear and check how you are, rather than sit quietly while you feel alone. Would that help us reconnect now?"
+        "suggestion": "My calm sounded distant when you needed to feel me with you. I'm sorry. I can say more clearly what I'm hearing and check how it comes across to you. What would help you feel that I'm here with you now?"
       },
       {
         "text": "[Angry] When you used that diagnosis word, I felt reduced to a problem. It was like all the reasons I react this way disappeared, and now I was just a label you knew how to handle.",
@@ -5326,7 +5326,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tearful, accusing] You told me we'd talk about your holiday today. Then I had to bring it up. If I don't keep track, you just forget what matters to me.",
-        "suggestion": "I said I would bring up the holiday and then left you to do it. I'm sorry. That put the burden on you and made it harder to trust that I'd remember what matters. Let's give it time now, including clear arrangements for the break. What has been hardest about my not raising it?"
+        "suggestion": "We'd agreed to talk about my holiday today, and I didn't make room for it until you brought it up. I'm sorry. You were left feeling you had to keep track of what matters. Let's give it time now and agree on the arrangements for the break. What was it like to have to raise it with me?"
       }
     ],
     "case-david": [
@@ -5336,7 +5336,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Dismissive] When I asked for strategy, you kept returning to feelings, and I felt ignored. I came in asking for something I could actually do, and it felt like you kept taking the tool out of my hand.",
-        "suggestion": "You asked for something practical, and I kept taking us back to feelings. I am sorry I missed what you were asking for. We can begin with one situation you want to handle differently and agree on something concrete to try."
+        "suggestion": "You asked for something practical, and I kept taking us back to feelings. I'm sorry I didn't respond to your request. Before choosing another task, I'd like us to agree on what you need from this work, including a concrete step you could try. Is there more about feeling ignored by me that you want me to hear first?"
       },
       {
         "text": "[Wounded but sharp] When you named my wife's hurt first, it felt like you were siding with her. I know she is hurt, but I was trying to show you mine, and it felt like mine was already less important.",
@@ -5344,15 +5344,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Stern] When you challenged me in that tone, I felt humiliated, not helped. It reminded me of being dressed down in a meeting, and after that I stopped listening to the point you were making.",
-        "suggestion": "My tone left you humiliated and unable to hear what I was saying. I am sorry. I can put the challenge aside and hear how I spoke to you before we return to the issue. What did that moment bring up?"
+        "suggestion": "My tone left you feeling humiliated rather than helped. I'm sorry for how I spoke to you. I can set the challenge aside while we talk about what happened between us. What was it like to hear that tone from me?"
       },
       {
         "text": "[Dismissive] When you called it self-protection, it sounded like a polite clinical way of saying narcissistic. I could hear the soft wording, but underneath it I still felt diagnosed and looked down on.",
         "suggestion": "\"Self-protection\" sounded like a diagnosis hidden in softer words. I am sorry. We can leave that term aside and look at what actually happens in a difficult conversation, without deciding beforehand what it says about you."
       },
       {
-        "text": "[Wounded but sharp] You took my wife's tears more seriously than mine. When I talk sharply, it seems like you hear arrogance; when she cries, you hear pain.",
-        "suggestion": "I hear that I have overlooked your pain when you spoke sharply, while taking her tears seriously. I am sorry. Your pain deserves my attention too. What did you need me to hear in that moment?"
+        "text": "[Wounded but sharp] When I told you my wife cried, you seemed to take her pain more seriously than mine. When I speak sharply here, it seems like you hear arrogance. When I describe her tears, you hear pain.",
+        "suggestion": "When you described her tears, I focused on her pain, while you felt I heard arrogance in your sharp words. I'm sorry I left your pain unheard. I want to listen for it without making the two of you compete for whose hurt matters. What had you needed me to understand then?"
       },
       {
         "text": "[Controlled] When you asked for details about the affair, I felt judged and exposed. I could not tell whether the questions were helping the work or whether I was being made to confess.",
@@ -5426,7 +5426,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Guarded, voice low] You said 'at least you came home.' That's what everyone says. I thought I wouldn't have to hear it here.",
-        "suggestion": "'At least' made your loss sound as though surviving should cancel it out. I'm sorry. You expected room here for what coming home has actually been like. I want to hear what my words left out, without asking you to be grateful instead."
+        "suggestion": "I used a phrase you've heard from other people, and it sounded dismissive here too. I'm sorry. I want to hear what coming home has actually been like for you, without asking you to put a positive spin on it. What was it like to hear those words from me?"
       }
     ]
   }

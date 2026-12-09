@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:33:23.051Z",
-  "revision": "2026-12-08-v7",
+  "generatedAt": "2026-12-09T08:42:22.502Z",
+  "revision": "2026-12-09-v8",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -9447,11 +9447,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Quietly] When I freeze and say I do not know, I worry I am doing therapy wrong and wasting the session.",
-                "response": "Thank you for telling me. I hear that losing the words makes this feel like a test you are failing. We can stop trying to force an answer and take the pause together. What would help you feel less under pressure here?"
+                "response": "Thank you for telling me. Not finding the words leaves you wondering whether you're getting this wrong here. What do you imagine I'm expecting from you in those pauses? You don't have to find an answer right away."
               },
               "no": {
                 "statement": "[Stille] Når jeg fryser og sier at jeg ikke vet, blir jeg redd for at jeg gjør terapi feil og kaster bort timen.",
-                "response": "Takk for at du sier fra. Jeg hører at det å miste ordene får dette til å kjennes som en prøve du ikke består. Vi kan slutte å presse frem et svar og være i pausen sammen. Hva ville hjelpe deg å kjenne mindre press her?"
+                "response": "Takk for at du sier fra. Når du ikke finner ordene, blir du usikker på om du gjør dette feil her. Hva forestiller du deg at jeg forventer av deg i de pausene? Du trenger ikke finne et svar med en gang."
               }
             },
             {

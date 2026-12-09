@@ -1,7 +1,7 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-08-v7
-Generated: 2026-12-08T23:33:23.052Z
+Revision: 2026-12-09-v8
+Generated: 2026-12-09T08:42:22.502Z
 
 ## Gate
 - Approved items: 1208/2856

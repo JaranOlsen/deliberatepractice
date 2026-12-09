@@ -3,7 +3,7 @@
     {
       "id": "dp_alliance-repair_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -15,7 +15,7 @@
     {
       "id": "dp_alliance-repair_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -27,7 +27,7 @@
     {
       "id": "dp_alliance-repair_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -39,19 +39,19 @@
     {
       "id": "dp_alliance-repair_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] When you keep calling it grief, I feel like you have already decided what this is. Some of it is grief, but some of it is anger, humiliation, missing him, and feeling foolish, and I do not want it flattened.",
-      "suggestion": "I kept using \"grief\" when you were telling me there was more to it. I am sorry. I can set that word aside and listen to the anger, humiliation, and missing him without deciding it all means one thing."
+      "suggestion": "I've kept using 'grief' in a way that flattened what you were trying to tell me. I'm sorry. I can set that label aside and listen to the anger, humiliation and missing him too. Have I understood what felt lost in the word, or is there more?"
     },
     {
       "id": "dp_alliance-repair_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -63,7 +63,7 @@
     {
       "id": "dp_alliance-repair_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -75,7 +75,7 @@
     {
       "id": "dp_alliance-repair_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -87,19 +87,19 @@
     {
       "id": "dp_alliance-repair_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] When I admitted I checked his profile, your face looked disappointed, and I wanted to take it back. I came here because I am already ashamed of doing it, so that look made me want to hide.",
-      "suggestion": "You saw disappointment in my face and wanted to hide what you had just told me. I am sorry my expression had that effect. I want to understand what checking his profile is like for you. What did you need from me then?"
+      "suggestion": "You saw disappointment in my face and wanted to hide what you'd just told me. I'm sorry my expression had that effect. I want to stay with what happened between us before asking more about his profile. What was it like to see that look from me?"
     },
     {
       "id": "dp_alliance-repair_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -111,7 +111,7 @@
     {
       "id": "dp_alliance-repair_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -123,7 +123,7 @@
     {
       "id": "dp_alliance-repair_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -135,7 +135,7 @@
     {
       "id": "dp_alliance-repair_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -149,7 +149,7 @@
     {
       "id": "dp_alliance-repair_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -161,7 +161,7 @@
     {
       "id": "dp_alliance-repair_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -173,7 +173,7 @@
     {
       "id": "dp_alliance-repair_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -185,19 +185,19 @@
     {
       "id": "dp_alliance-repair_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Defensive] When you asked about my wife's fear first, it felt like you had already decided I was the problem. I could feel myself building a defense instead of listening to the question.",
-      "suggestion": "I asked about her fear before hearing your experience, and you felt I had already taken a side. I am sorry. I want to hear what happened for you too, while taking seriously that she felt afraid. What did I miss?"
+      "suggestion": "I asked about her fear first, and the way I did it left you feeling I'd already judged you. I'm sorry. I can pause those questions and hear what I missed in your experience. Would that help, or is there something else about how I asked that you need me to hear?"
     },
     {
       "id": "dp_alliance-repair_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -209,7 +209,7 @@
     {
       "id": "dp_alliance-repair_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -221,7 +221,7 @@
     {
       "id": "dp_alliance-repair_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -233,7 +233,7 @@
     {
       "id": "dp_alliance-repair_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -245,7 +245,7 @@
     {
       "id": "dp_alliance-repair_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -257,7 +257,7 @@
     {
       "id": "dp_alliance-repair_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -269,7 +269,7 @@
     {
       "id": "dp_alliance-repair_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -281,7 +281,7 @@
     {
       "id": "dp_alliance-repair_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -295,19 +295,19 @@
     {
       "id": "dp_alliance-repair_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] When I freeze and say I do not know, I worry I am doing therapy wrong and wasting the session.",
-      "suggestion": "Thank you for telling me. I hear that losing the words makes this feel like a test you are failing. We can stop trying to force an answer and take the pause together. What would help you feel less under pressure here?"
+      "suggestion": "Thank you for telling me. Not finding the words leaves you wondering whether you're getting this wrong here. What do you imagine I'm expecting from you in those pauses? You don't have to find an answer right away."
     },
     {
       "id": "dp_alliance-repair_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -319,7 +319,7 @@
     {
       "id": "dp_alliance-repair_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -331,7 +331,7 @@
     {
       "id": "dp_alliance-repair_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -343,7 +343,7 @@
     {
       "id": "dp_alliance-repair_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -355,7 +355,7 @@
     {
       "id": "dp_alliance-repair_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -367,7 +367,7 @@
     {
       "id": "dp_alliance-repair_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -379,7 +379,7 @@
     {
       "id": "dp_alliance-repair_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -391,7 +391,7 @@
     {
       "id": "dp_alliance-repair_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -403,7 +403,7 @@
     {
       "id": "dp_alliance-repair_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -415,7 +415,7 @@
     {
       "id": "dp_alliance-repair_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -427,7 +427,7 @@
     {
       "id": "dp_alliance-repair_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
