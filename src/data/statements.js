@@ -14,7 +14,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Nervous] I am glad I booked this, but I am also nervous because I have never really done therapy before. Part of me worries I will just sit here and talk about him for an hour and you will think this is not a real problem. Another part of me is scared that if I start talking, I will cry and not be able to stop.",
-        "suggestion": "[Self-awareness] I notice a pull to reassure her quickly and organize the session for her. I pause and notice my breathing before letting that urge decide what I do."
+        "suggestion": "[Self-awareness] I notice a pull to reassure her quickly and organize the session for her. I pause and notice my breathing rather than let that urge decide what I do."
       },
       {
         "text": "[Anxious] Since I moved apartments after the breakup, everything feels unfamiliar. The neighbors are louder, the streets are busier, and I keep comparing it to the old place where I knew exactly what sounds belonged where. I know that is a small thing, but I feel jumpy and out of place all the time. Can you help me settle into this?",
@@ -42,7 +42,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Anxious] I keep watching your face while I talk, and if you look serious I start wondering whether I said too much. I know you are probably just listening, but I get busy trying not to make you uncomfortable. Then I lose track of what I was saying because I am checking whether you can still handle me.",
-        "suggestion": "[Self-awareness] I notice the unusual feeling of being managed by the client and a wish to prove I am comfortable; I would ground that reaction before speaking."
+        "suggestion": "[Self-awareness] I notice worry about how I appear and a wish to prove I am comfortable. I can recognize those as my reactions rather than assume they tell me what she needs."
       },
       {
         "text": "[Quietly] I moved apartments after the breakup, and I thought unpacking would make me feel like I was starting over. Instead every box feels like proof that I am doing this alone. I found mugs we bought together and stood there for twenty minutes, then I felt ridiculous because people move on from breakups all the time.",
@@ -84,7 +84,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Firm] If we are not fixing my temper fast, I start feeling like I am failing at therapy too. That probably sounds like I am trying to grade you, but I grade myself first. I came here because I do not want to scare my family, and if I keep having the same reactions then I wonder whether I am just bad at this like everything else emotional.",
-        "suggestion": "[Self-awareness] I notice performance pressure moving into me, as if I need to show progress quickly; I would name that pressure internally and slow my breathing."
+        "suggestion": "[Self-awareness] I notice pressure in myself to show progress quickly. I can name that pressure privately and keep listening without promising results to relieve it."
       },
       {
         "text": "[Defensive] My dad was strict, but that is how men learned discipline where I grew up. You did not talk back, you did not complain, and you did not make every feeling into an event. Part of me thinks people now are too soft, and part of me knows I sound exactly like him when I say that. I do not know what you are going to do with that.",
@@ -96,7 +96,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense and angry] If I let up even a little, people walk over me. I have seen it happen at work and at home. Someone pushes, I try to stay calm, and then suddenly I am the one backing down while they decide what happens next. I hate that feeling. It is like everyone can see I lost position before I even know what I feel.",
-        "suggestion": "[Self-awareness] I notice my shoulders bracing and an urge to calm him down; I would track the bracing as information about the pressure in the room."
+        "suggestion": "[Self-awareness] I notice my shoulders bracing and an urge to calm him down. That tells me I am becoming tense; it does not establish what he feels or intends. I can notice it while listening."
       },
       {
         "text": "[Pleased but awkward] My son asked me to help with his bike. We managed it without me snapping once. He stayed beside me afterwards. I didn't know what to do with that.",
@@ -104,7 +104,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Matter-of-fact] I made a spreadsheet of every argument this month. I thought you could identify the pattern and tell me exactly what to change.",
-        "suggestion": "[Self-awareness] I notice myself moving into expert mode and enjoying being useful. I can notice that pull before joining his demand for a perfect solution."
+        "suggestion": "[Self-awareness] I notice myself moving into expert mode and enjoying being useful. I can notice that pull without assuming his practical request requires a perfect answer from me."
       }
     ],
     "case-jason": [
@@ -114,11 +114,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Blank] I am blank again. I had things in my head in the waiting room, but now that you are looking at me they are gone. I can feel myself trying to guess whether you are bored or disappointed. Then I get more blank because I am watching your face instead of remembering what I wanted to say.",
-        "suggestion": "[Self-awareness] I notice pressure to reassure him and rescue the silence; I would describe the urge to fill space only if it helped me stay aware."
+        "suggestion": "[Self-awareness] I notice pressure to reassure him and fill the silence. I can name that urge to myself and keep listening; I do not need to disclose it to him."
       },
       {
         "text": "[Hesitant] Please do not make me close my eyes. I know people do mindfulness and body stuff in therapy, but when I close my eyes I feel ridiculous, like I am performing relaxation while you watch me fail at it. Then I start wondering what my face looks like, and the whole thing gets worse instead of calming me down.",
-        "suggestion": "[Self-awareness] I notice a small embarrassment and a wish to adjust the exercise immediately; I would stay aware of wanting to make the discomfort disappear."
+        "suggestion": "[Self-awareness] I notice embarrassment that the exercise may have felt exposing, and a wish to make that discomfort disappear. I can own my reaction while respecting his choice to keep his eyes open."
       },
       {
         "text": "[Long pause] Sorry. I do that every time I go quiet, because I assume the silence is awkward for you. At work, if there is a pause, someone jumps in and fixes it. Here it feels like the pause points straight at me. I start thinking you are waiting for something important and I am giving you nothing.",
@@ -138,7 +138,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Anxious] I moved here for work, and people talk like they already know the rules. They joke faster, interrupt more, and seem to know when it is okay to join in. Where I grew up, people waited longer and did not push themselves into a conversation. I feel behind before I even open my mouth, and then I hear myself sounding stiff.",
-        "suggestion": "[Self-awareness] I notice curiosity about the cultural adjustment and a pull to coach him socially; I would keep that advice impulse private and stay with my own uncertainty."
+        "suggestion": "[Self-awareness] I notice little emotional reaction right now. I can stay curious and attentive without inventing a feeling or assuming I already understand the social rules he describes."
       },
       {
         "text": "[Hopeful, then embarrassed] Part of me thinks therapy might actually help. I noticed that after last session I did not replay one meeting as long as usual. Then I felt stupid for getting my hopes up after one small thing. I am telling you because I want to believe it matters, but I also do not want you to think I am making too much of it.",
@@ -160,7 +160,7 @@ export const STATEMENT_SETS = {
     "case-laura": [
       {
         "text": "[Ashamed] I tried to cook for myself this week and stood there staring at the pan like I needed someone to tell me each step. It was just eggs, nothing complicated. I kept thinking, What kind of adult cannot manage dinner? Then I heard my ex's voice in my head saying I make everything harder than it needs to be, and I just shut the stove off.",
-        "suggestion": "[Self-awareness] I notice tenderness and a rescue impulse around her adult shame; I would track the urge to make the task feel small and stay aware of my sadness."
+        "suggestion": "[Self-awareness] I notice tenderness and an urge to reassure her that the cooking task was simple. I can recognize that urge without minimizing how difficult the moment was for her."
       },
       {
         "text": "[Sad] My ex dropped off some mail and barely stayed five minutes. He was polite, which somehow made it worse, because there was nothing to be angry at. After he left I cried in the hallway over a person I am supposedly done with. I felt stupid standing there holding envelopes like they were evidence that the marriage was really over.",
@@ -188,7 +188,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Slow and flat] When therapists push, I shut down and then they act like I am resisting. It is strange, because I can still nod and answer questions, but inside I am gone. Then they write things like guarded or avoidant, and I feel like I have failed therapy by protecting myself. I do not want that to happen here.",
-        "suggestion": "[Self-awareness] I notice defensiveness on behalf of therapy and a wish to repair therapists as a group; I would keep that reaction private and stay with my body response."
+        "suggestion": "[Self-awareness] I notice defensiveness on behalf of therapists and a wish to restore her trust in the profession. I can hold that wish privately without arguing against what happened to her."
       },
       {
         "text": "[Tense and guarded] I think I am broken in a way people eventually get tired of. At first they are patient because the story sounds sad, and then they realize I still cannot do normal things like answer messages, sleep through the night, or believe someone is not angry. I am telling you now because I would rather know early if this is too much.",
@@ -196,11 +196,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat and guarded] Keeping everything controlled feels safer than finding out what is underneath. I can make lists, work extra shifts, keep the house clean enough, and pour a glass of wine at night. None of that is ideal, but it is predictable. If we start opening things up, I do not know what happens after I leave your office.",
-        "suggestion": "[Self-awareness] I notice respect for the control and concern about avoidance; I would hold both reactions without letting concern become pressure."
+        "suggestion": "[Self-awareness] I notice respect for what helps her cope and worry that we may not find a useful way forward. I can hold that worry as mine rather than assume her caution is a problem to overcome."
       },
       {
         "text": "[Flat] I'm a nurse. I sit with people who are dying and do what needs doing. Here, being asked whether I'm sad makes me feel strangely useless.",
-        "suggestion": "[Self-awareness] I notice admiration for her competence and an urge to explain the difference. I can hold those reactions without hiding my uncertainty behind an explanation."
+        "suggestion": "[Self-awareness] I notice little feeling in myself at this moment, although I am following what she says. I can remain attentive without manufacturing admiration or sadness to match an example."
       },
       {
         "text": "[Guarded] I brought the card you sent after I missed the appointment. I haven't opened it. I don't know whether I want it to be kind or just administrative.",
@@ -260,7 +260,7 @@ export const STATEMENT_SETS = {
     "case-nina": [
       {
         "text": "[Ashamed] I burned dinner after a long day and ended up crying in the pantry where the boys would not see me. It was such a small thing, but I kept thinking, What kind of mother cannot even manage pasta? Then I remembered my ex saying I make everything chaotic, and I felt like maybe he was right. I know it sounds dramatic.",
-        "suggestion": "[Self-awareness] I notice a wish to absolve her quickly and protect her from shame; I would feel that tenderness without rushing to remove it."
+        "suggestion": "[Self-awareness] I notice tenderness and a wish to absolve her quickly. I can stay aware of that wish without rushing to make her shame disappear."
       },
       {
         "text": "[Apologetic] I feel guilty sitting here when my family probably needs something. My mother called twice before I came in, and I ignored it because I knew if I answered I would be late. Now I am sitting here thinking about whether she is upset, whether the boys remembered their lunches, whether I am selfish for paying someone to listen to me talk.",
@@ -272,7 +272,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Guilty] If I rest while someone needs me, I feel lazy and selfish. Even when I sit down, I am listening for laundry, dishes, someone asking where something is. My husband tells me to relax, but if I actually relax, things pile up and then I feel worse. I know I sound like I am making excuses, but rest never feels neutral.",
-        "suggestion": "[Self-awareness] I notice fatigue in myself and an urge to challenge the rule; I would hold the urge back and track the heaviness she evokes."
+        "suggestion": "[Self-awareness] I notice a personal reaction that I choose not to describe in the practice group. I can recognize it as mine and stay attentive without asking her to look after it."
       },
       {
         "text": "[Tearful] I can feel tears coming, and I want to apologize so you do not feel burdened. I know you are a therapist and this is probably normal for you, but I still imagine you getting tired of me. People have enough to carry without me adding my mess. So even when I cry, part of me is checking whether it is too much.",
@@ -300,7 +300,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Brightly] I brought you some cake from the school fair. I know you probably can't accept it. I just didn't want to arrive here needing something again.",
-        "suggestion": "[Self-awareness] I notice pleasure at being appreciated and a wish to spare her embarrassment. I would hold that pull privately while staying aware of the boundary."
+        "suggestion": "[Self-awareness] I notice pleasure at being appreciated and a wish to spare her embarrassment. I can hold those reactions privately; they do not decide whether accepting the gift would be appropriate."
       },
       {
         "text": "[Smiling through tears] A colleague covered my class so I could come here. She didn't make me explain. I don't think I knew how badly I wanted someone to do that.",
@@ -322,7 +322,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Panicked] When the emptiness gets sharp, I want to hurt myself so it stops. I am not saying that to scare you. I am saying it because if I do not say it, I will sit here pretending to be normal and then go home with it. Part of me wants you to react so I know it matters, and part of me is terrified you will overreact and send me away.",
-        "suggestion": "[Self-awareness] I feel fear in my stomach and urgency to shift into safety management; I would name the urgency inside so my next step is calm, not panicked."
+        "suggestion": "[Self-awareness] I notice fear in my stomach and an urge to take over. I can recognize that urgency while attending to the risk; I do not have to feel fully calm before taking a needed safety step."
       },
       {
         "text": "[Desperate] I keep expecting you to leave, and then I hate myself for needing you. It is exhausting because I can hear myself testing you, watching your face, waiting for proof that you are done. Then if you are kind, I feel even more attached and angry. I do not know how to be in this room without making you too important.",
@@ -338,11 +338,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flirtatious and scared] Sometimes I imagine what it would be like if you met me outside therapy and actually wanted me. I hope you do not freak out. I know this is therapy, but I also notice what you wear and wonder if you ever think I am attractive. Part of me wants you to say no so I can stop hoping, and part of me wants you to hesitate.",
-        "suggestion": "[Self-awareness] I notice flattery, alarm, and a wish to hide behind professionalism; I would keep private any personal reaction that does not serve safety and boundary clarity."
+        "suggestion": "[Self-awareness] I notice feeling flattered, uneasy, and pulled to avoid the topic. I can keep my personal feelings private and recognize any urge to blur the professional boundary; I can take material I need help with to supervision."
       },
       {
         "text": "[Fearful and ashamed] I feel disgusting because of what was done to me. I know people say it was not my fault, and I can repeat that sentence like homework, but it does not touch the feeling. When I imagine you knowing more details, I start watching your face for the smallest change. If you even blink differently, I will think you are trying not to look disgusted, even if you stay kind.",
-        "suggestion": "[Self-awareness] I notice grief, protectiveness, and a strong urge to cleanse the shame with reassurance; I would feel the urge and not rush to correct the feeling for her."
+        "suggestion": "[Self-awareness] I notice grief, protectiveness, and an urge to reassure her until the shame goes away. I can recognize that urge without assuming I can correct her feeling or asking her to manage mine."
       },
       {
         "text": "[Panicked] Promise you will not give up on me, even when I get too much. People always say they will not, and then I watch the moment they start getting tired. I can feel myself becoming that person in here too, the one who asks for too much and ruins it. I need you to promise, but I also know I will not fully believe you.",
@@ -364,7 +364,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Dismissive] My success speaks for itself. My wife says I am cold, but she also benefits from the life my standards created. She overreacts when she cannot keep up, and then somehow I am supposed to apologize for being the competent one. I know that sounds arrogant, but I am tired of being punished for functioning better than the people criticizing me.",
-        "suggestion": "[Self-awareness] I notice judgment and a wish to debate the arrogance; I would mark that reaction privately so it does not become a hidden counterattack."
+        "suggestion": "[Self-awareness] I notice irritation and a wish to argue with his account. I can own those reactions rather than treat them as proof of what kind of person he is."
       },
       {
         "text": "[Demanding] I need efficient solutions, not a slow tour through my feelings. I have a marriage problem, a reputation problem, and a time problem. If the method is to sit with discomfort until something magical happens, I am skeptical. I am willing to do difficult work, but I need to see that you can distinguish depth from inefficiency.",
@@ -404,7 +404,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Coolly] I checked your qualifications again. It isn't personal. If I'm going to let someone see me at my worst, I need to know they aren't learning on me.",
-        "suggestion": "[Self-awareness] I feel exposed and want to list my credentials. I can notice that defensive impulse and keep my need to appear impressive out of the response."
+        "suggestion": "[Self-awareness] I feel exposed and want to list my credentials to relieve that feeling. I can notice the defensive urge while distinguishing it from his legitimate need for accurate information about my qualifications."
       }
     ],
     "case-marcus": [
@@ -418,7 +418,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hypervigilant] Nightmares are just part of it, and I do not want you making a big deal. If I tell you one detail, people usually lean forward like they are waiting for the movie version. Then I have to manage their face while I am already back there. I sleep badly, I wake up checking the room, and then I go to work. That is the whole report.",
-        "suggestion": "[Self-awareness] I notice concern, curiosity, and a forward lean in myself; I would use that awareness to stop myself from asking for the movie version of the trauma."
+        "suggestion": "[Self-awareness] I notice concern, curiosity, and that I am leaning forward. I can notice the urge to ask for details and respect what he does not want to describe."
       },
       {
         "text": "[Flat] I prefer to keep to myself because people usually want more than I have. They want answers, emotion, reassurance that I am okay, a version of me that makes them comfortable. Then I have to either perform normal or disappoint them. Alone is simpler. The problem is that alone also gets loud at night, so I am not pretending it works perfectly.",
@@ -438,11 +438,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hypervigilant] Let us stick to practical tips. Feelings make this too loose, and loose feels unsafe. If there is a plan, I can follow it. If we just start exploring, I have to track you, the door, my body, whatever memory decides to show up, and whether I can still drive home afterward. Structure is not me being difficult. It is how I stay here.",
-        "suggestion": "[Self-awareness] I notice relief at the concrete request and concern that structure may avoid emotion; I would hold both reactions without arguing for depth."
+        "suggestion": "[Self-awareness] I notice relief at his concrete request and a worry that I should be doing deeper work. I can recognize that worry as mine without treating the structure he needs as avoidance."
       },
       {
         "text": "[Quiet and guarded] On the drive here I saw a truck and thought, If I turned into it, at least the noise would stop. I did not turn. I kept driving. I am saying it because pretending I did not think it seems stupid, but I do not want you to panic or start treating me like I am fragile. I have had thoughts before. I am still here.",
-        "suggestion": "[Self-awareness] I notice fear, urgency, and a pull to take over safety; I would steady my body first so I can respond to risk without panic or collapse."
+        "suggestion": "[Self-awareness] I notice fear, urgency, and an urge to take over. I can stay aware of my activation while responding to the risk; I must not use reflection to postpone needed safety assessment or action."
       },
       {
         "text": "[Defensive] I can handle it alone; that is how I have made it this far. People say that like it is a problem, but being able to shut down and keep moving is why I am alive. If therapy means taking that apart, I am not interested. Maybe it costs me something, but depending on people has cost me more. I do not need another person looking sad because I learned how to survive.",

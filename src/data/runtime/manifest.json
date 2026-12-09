@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-09-v9",
+  "CONTENT_REVISION": "2026-12-09-v10",
   "CONTENT_UPDATED_AT": "2026-12-09",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2094,7 +2094,7 @@
       "therapist-self-awareness": {
         "name": "Terapeutens selvbevissthet",
         "description": "Vær til stede med deg selv samtidig som du lytter til klienten. Legg merke til egne følelser, kroppsreaksjoner, tanker og impulser uten å måtte handle på eller dele dem.",
-        "summary": "Terapeutens selvbevissthet handler om å være i kontakt med deg selv mens du er i kontakt med klienten. Legg merke til hva som skjer i kroppen, hvilke følelser og tanker som kommer, og hva du får lyst til å gjøre. I denne øvelsen undersøker du din egen reaksjon; du trenger ikke finne den beste intervensjonen eller si refleksjonen høyt til klienten.\n\nDet klienten uttrykker, kan vekke varme, omsorg, uro, irritasjon, tiltrekning, avsky, nummenhet eller en trang til å redde, løse, trekke deg unna eller prestere. Undersøk hva reaksjonen kan fortelle deg, uten å ta den som en fasit på klientens opplevelse. Noe kan være nyttig innlevelse; annet kan høre til ditt eget liv og passe bedre i veiledning.\n\nRefleksjonen kan være privat. Del bare det du selv velger med øvingsgruppen. Forslagsteksten er ett mulig eksempel, ikke en reaksjon du skal ha eller en replikk du skal si til klienten. Det er også gyldig å kjenne lite eller ingenting. Målet er å merke og eie reaksjonen uten å handle den ut eller miste kontakten med klienten.",
+        "summary": "Terapeutens selvbevissthet handler om å være i kontakt med deg selv mens du er i kontakt med klienten. Legg merke til hva som skjer i kroppen, hvilke følelser og tanker som kommer, og hva du får lyst til å gjøre. I denne øvelsen undersøker du din egen reaksjon; du trenger ikke finne den beste intervensjonen eller si refleksjonen høyt til klienten.\n\nDet klienten uttrykker, kan vekke varme, omsorg, uro, irritasjon, tiltrekning, avsky, nummenhet eller en trang til å redde, løse, trekke deg unna eller prestere. Undersøk hva reaksjonen kan fortelle deg, uten å ta den som en fasit på klientens opplevelse. Noe kan være nyttig innlevelse; annet kan høre til ditt eget liv og passe bedre i veiledning.\n\nRefleksjonen kan være privat. Del bare det du selv velger med øvingsgruppen. Forslagsteksten er ett mulig eksempel, ikke en reaksjon du skal ha eller en replikk du skal si til klienten. Det er også gyldig å kjenne lite eller ingenting. Målet er å merke og eie reaksjonen uten å handle den ut eller miste kontakten med klienten. I klinisk arbeid følger denne bevisstheten nødvendig vurdering og handling for sikkerheten; du trenger ikke være helt rolig først. Å merke en trang til å forsvare eller redde er også forenlig med å respektere en grense eller gi relevant praktisk informasjon.",
         "marker": "Noe klienten uttrykker, vekker en reaksjon i deg: varme, omsorg, uro, irritasjon, tiltrekning, avsky eller trang til å redde, løse, trekke deg unna eller prestere. Det er din egen reaksjon mens du lytter som gir et signal; å merke lite eller ingenting er også nyttig øving.",
         "aim": "Legg merke til og forstå egne reaksjoner mens du fortsatt lytter. Bruk bevisstheten til å bevare nærvær og grenser.",
         "practiceFocus": "Lytt og legg merke til kropp, følelser, tanker og impulser. Behold refleksjonen privat eller del bare det du selv velger.",
@@ -2241,11 +2241,11 @@
     "therapist-self-awareness": {
       "name": "Therapist Self-Awareness",
       "description": "Stay present with yourself while listening to the client. Notice your feelings, bodily responses, thoughts, and urges without having to act on or disclose them.",
-      "summary": "Therapist self-awareness is an intrapersonal EFT practice: tracking your own body, emotions, thoughts, images, and action impulses while the client is speaking. In this exercise, the task is not to find the best clinical intervention. The trainee listens and notices what is happening inside. The reflection can stay private; sharing with the practice group is optional.\n\nThis builds the capacity to stay present when the client evokes warmth, urgency to rescue, anxiety, irritation, attraction, disgust, numbness, defensiveness, or pressure to perform. You learn to distinguish useful resonance from therapist-centered material that should stay private or be taken to supervision. The skill includes respecting your own boundaries: self-awareness does not require disclosing everything you notice.\n\nThe app keeps a suggested response for practice purposes, but it is a sample reflection rather than a model client-facing intervention. Your actual reaction may differ, including feeling little or nothing; matching the example is not the goal. A good response sounds like, \"I notice...\" or \"I feel a pull to...\" and shows that the therapist can monitor activation without acting it out or shifting the work away from the client.",
+      "summary": "Therapist self-awareness is an intrapersonal EFT practice: tracking your own body, emotions, thoughts, images, and action impulses while the client is speaking. In this exercise, the task is not to find the best clinical intervention. The trainee listens and notices what is happening inside. The reflection can stay private; sharing with the practice group is optional.\n\nThis builds the capacity to stay present when the client evokes warmth, urgency to rescue, anxiety, irritation, attraction, disgust, numbness, defensiveness, or pressure to perform. Your reaction may inform a tentative understanding, but it is not proof of what the client feels or intends. Distinguish this resonance from personal material that you choose to keep private or take to supervision. The skill includes respecting your own boundaries: self-awareness does not require disclosing everything you notice.\n\nThe app keeps a suggested response for practice purposes, but it is a sample reflection rather than a model client-facing intervention. Your actual reaction may differ, including feeling little or nothing; matching the example is not the goal. A good response sounds like, \"I notice...\" or \"I feel a pull to...\" and shows that the therapist can monitor activation without acting it out or shifting the work away from the client. In clinical work, awareness accompanies timely safety assessment and action; you do not have to feel fully calm first. Noticing a defensive or rescuing urge also leaves room to honor a boundary or give fitting practical information.",
       "marker": "Something the client expresses brings a reaction in you: warmth, care, anxiety, irritation, attraction, disgust, or a pull to rescue, solve, withdraw, or perform. The cue is your own response while listening; noticing little or nothing is also valid practice.",
       "aim": "Increase the capacity to notice, symbolize, and own internal reactions while still listening to the client. Use that awareness to stay present and bounded, not to perform a polished intervention.",
       "practiceFocus": "Listen and notice your body, feelings, thoughts, and urges. Keep the reflection private, or share only what you choose with the practice group.",
-      "commonMiss": "Turning the suggestion into a polished client intervention, or disclosing too much instead of protecting privacy and boundaries."
+      "commonMiss": "Turning the reflection into a polished client intervention, taking your reaction as proof about the client, or sharing more than you choose."
     },
     "empathic-understanding": {
       "name": "Empathic Understanding",

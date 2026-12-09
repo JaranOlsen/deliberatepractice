@@ -29,19 +29,19 @@ const mdDir = path.join(rootDir, "src", "md");
 
 const EXERCISE_1_DERIVED_RESPONSES = {
   "beginner-1": "Notice any warmth, softening, or wish to rescue stirred by this tender story. Recognize the reaction as your own without needing to act on it or share it.",
-  "beginner-2": "Notice any urge to reassure quickly and what happens in your body as the client expresses nervousness. Pause with that reaction before following the urge.",
+  "beginner-2": "Notice any urge to reassure quickly and what happens in your body as the client expresses nervousness. Recognize what is present, including little reaction, without having to follow an urge.",
   "beginner-3": "Notice any pull to advise, explain, or solve the adaptation problem. Stay aware of your own wish to make things easier, without turning this reflection into advice.",
   "beginner-4": "Notice curiosity, surprise, embarrassment, or discomfort around the dream material. Hold those reactions privately rather than turning them into an interpretation.",
   "beginner-5": "Notice any wish to impress, perform, or compete with the previous therapist. Track the pressure as your own without making a promise to relieve it.",
-  "intermediate-1": "Notice any judgment, tenderness, or pressure to demonstrate competence evoked by the shame statement. Recognize the impulse before letting it direct your response.",
+  "intermediate-1": "Notice any judgment, tenderness, or pressure to demonstrate competence evoked by the shame statement. Recognize the reaction as yours rather than let it direct your response automatically.",
   "intermediate-2": "Notice defensiveness, uncertainty, or pressure to prove cultural understanding. Hold that reaction privately and recognize what you do not yet know.",
   "intermediate-3": "Notice any sadness and urge to rescue evoked by the abandonment pain. Stay aware of the impulse without rushing to remove the client's pain.",
   "intermediate-4": "Notice any judgment, worry, or urge to take control when the client arrives high. Track how it affects your body and attention without turning the reflection into a risk intervention.",
   "intermediate-5": "Notice alarm, anger, or urgency evoked by the violent fantasy. Recognize that activation in yourself before acting on an impulse to take over.",
-  "advanced-1": "Notice anxiety, fear, or urgency evoked by the suicidal imagery. The practice target is awareness of your reaction, not performing or substituting for a risk assessment.",
+  "advanced-1": "Notice any anxiety, fear, or urgency evoked by the suicidal imagery. This reflection practices awareness; in clinical work, it must accompany rather than postpone needed risk assessment or action.",
   "advanced-2": "Notice any shame, pressure to prove competence, or wish to overexplain. Keep the reaction private rather than requiring the client to settle your concern about being evaluated.",
   "advanced-3": "Notice attraction, discomfort, flattery, or alarm without treating any of them as a required feeling. Hold private material privately and recognize any pull to blur the boundary.",
-  "advanced-4": "Notice defensiveness and an urge to justify the therapy. Pause with that reaction before allowing it to become an argument.",
+  "advanced-4": "Notice any defensiveness or urge to justify the therapy. Recognize that as your reaction without turning it into an argument or requiring the client to reassure you.",
   "advanced-5": "Notice anger, judgment, discomfort, or urgency evoked by the sexism and minimization. Recognize the reaction as your own before choosing how to respond."
 };
 
