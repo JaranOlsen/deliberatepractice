@@ -3,7 +3,7 @@
     {
       "id": "dp_alliance-repair_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -15,7 +15,7 @@
     {
       "id": "dp_alliance-repair_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -27,7 +27,7 @@
     {
       "id": "dp_alliance-repair_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -39,19 +39,19 @@
     {
       "id": "dp_alliance-repair_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Når du stadig kaller det sorg, føles det som om du allerede har bestemt hva dette er. Noe av det er sorg, men noe er sinne, ydmykelse, savn og følelsen av å være dum, og jeg vil ikke at det skal flates ut.",
-      "suggestion": "Jeg fortsatte å si «sorg» mens du fortalte at det var mer enn det. Unnskyld. Jeg kan legge det ordet bort og lytte til sinnet, ydmykelsen og savnet uten å bestemme at alt betyr det samme."
+      "suggestion": "Jeg har fortsatt å bruke «sorg» på en måte som flatet ut det du prøvde å fortelle. Unnskyld. Jeg kan legge den merkelappen bort og lytte til sinnet, ydmykelsen og savnet også. Har jeg forstått hva som ble borte i det ordet, eller er det mer?"
     },
     {
       "id": "dp_alliance-repair_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -63,7 +63,7 @@
     {
       "id": "dp_alliance-repair_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -75,7 +75,7 @@
     {
       "id": "dp_alliance-repair_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -87,19 +87,19 @@
     {
       "id": "dp_alliance-repair_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Da jeg innrømmet at jeg sjekket profilen hans, så ansiktet ditt skuffet ut, og jeg fikk lyst til å ta det tilbake. Jeg kom hit fordi jeg allerede skammer meg over det, så det blikket fikk meg til å ville gjemme meg.",
-      "suggestion": "Du så skuffelse i ansiktet mitt og ville skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil forstå hvordan det er for deg å sjekke profilen hans. Hva trengte du fra meg da?"
+      "suggestion": "Du så skuffelse i ansiktet mitt og fikk lyst til å skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil bli ved det som skjedde mellom oss, før jeg spør mer om profilen hans. Hvordan var det å se det blikket hos meg?"
     },
     {
       "id": "dp_alliance-repair_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -111,7 +111,7 @@
     {
       "id": "dp_alliance-repair_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -123,7 +123,7 @@
     {
       "id": "dp_alliance-repair_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -135,7 +135,7 @@
     {
       "id": "dp_alliance-repair_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -149,7 +149,7 @@
     {
       "id": "dp_alliance-repair_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -161,7 +161,7 @@
     {
       "id": "dp_alliance-repair_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -173,7 +173,7 @@
     {
       "id": "dp_alliance-repair_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -185,19 +185,19 @@
     {
       "id": "dp_alliance-repair_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Defensiv] Da du spurte om frykten til kona mi først, føltes det som om du allerede hadde bestemt at jeg var problemet. Jeg kjente at jeg begynte å bygge et forsvar i stedet for å høre på spørsmålet.",
-      "suggestion": "Jeg spurte om frykten hennes før jeg hadde hørt din opplevelse, og du kjente at jeg allerede hadde tatt side. Unnskyld. Jeg vil høre hva som skjedde for deg også, samtidig som jeg tar frykten hennes på alvor. Hva overså jeg?"
+      "suggestion": "Jeg spurte om frykten hennes først, og måten jeg gjorde det på, fikk deg til å kjenne at jeg allerede hadde dømt deg. Unnskyld. Jeg kan la de spørsmålene ligge litt og høre hva jeg overså i opplevelsen din. Ville det hjelpe, eller er det noe annet ved måten jeg spurte på som du trenger at jeg hører?"
     },
     {
       "id": "dp_alliance-repair_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -209,7 +209,7 @@
     {
       "id": "dp_alliance-repair_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -221,7 +221,7 @@
     {
       "id": "dp_alliance-repair_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -233,7 +233,7 @@
     {
       "id": "dp_alliance-repair_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -245,7 +245,7 @@
     {
       "id": "dp_alliance-repair_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -257,7 +257,7 @@
     {
       "id": "dp_alliance-repair_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -269,7 +269,7 @@
     {
       "id": "dp_alliance-repair_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -281,7 +281,7 @@
     {
       "id": "dp_alliance-repair_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -295,19 +295,19 @@
     {
       "id": "dp_alliance-repair_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Stille] Når jeg fryser og sier at jeg ikke vet, blir jeg redd for at jeg gjør terapi feil og kaster bort timen.",
-      "suggestion": "Takk for at du sier fra. Jeg hører at det å miste ordene får dette til å kjennes som en prøve du ikke består. Vi kan slutte å presse frem et svar og være i pausen sammen. Hva ville hjelpe deg å kjenne mindre press her?"
+      "suggestion": "Takk for at du sier fra. Når du ikke finner ordene, blir du usikker på om du gjør dette feil her. Hva forestiller du deg at jeg forventer av deg i de pausene? Du trenger ikke finne et svar med en gang."
     },
     {
       "id": "dp_alliance-repair_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -319,7 +319,7 @@
     {
       "id": "dp_alliance-repair_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -331,19 +331,19 @@
     {
       "id": "dp_alliance-repair_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Stille] Du sier at det er greit å ta pause, men når jeg tar pause, føler jeg meg sett på. Ansiktet ditt er vennlig, men det kjennes likevel som en spotlight, og så skynder jeg meg å si noe for at pausen skal ta slutt.",
-      "suggestion": "Du føler deg overvåket selv når jeg sier at det er greit med en pause. Jeg beklager at oppmerksomheten min øker presset. Jeg kan gi deg mer plass og la være å holde blikket festet på deg. Ville det gjøre det lettere å ta en pause?"
+      "suggestion": "Blikket mitt legger press på deg, selv når jeg sier at det er greit å ta en pause. Det beklager jeg. Jeg kan la blikket hvile andre steder, så du får mer rom. Ville det gjøre det lettere å ta en pause?"
     },
     {
       "id": "dp_alliance-repair_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -355,7 +355,7 @@
     {
       "id": "dp_alliance-repair_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -367,7 +367,7 @@
     {
       "id": "dp_alliance-repair_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -379,7 +379,7 @@
     {
       "id": "dp_alliance-repair_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -391,7 +391,7 @@
     {
       "id": "dp_alliance-repair_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -403,7 +403,7 @@
     {
       "id": "dp_alliance-repair_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -415,7 +415,7 @@
     {
       "id": "dp_alliance-repair_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -427,7 +427,7 @@
     {
       "id": "dp_alliance-repair_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",

@@ -221,8 +221,8 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-08-v7",
-  "CONTENT_UPDATED_AT": "2026-12-08",
+  "CONTENT_REVISION": "2026-12-09-v8",
+  "CONTENT_UPDATED_AT": "2026-12-09",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
     {
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-08-v7",
+      "revision": "2026-12-09-v8",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2193,9 +2193,9 @@
       "alliance-repair": {
         "name": "Reparasjon av alliansebrudd",
         "description": "Legg merke til og ta opp det som har blitt vanskelig i relasjonen. Møt klientens opplevelse, ta ansvar for ditt bidrag og samarbeid om å gjenopprette trygghet og tillit.",
-        "summary": "Alliansereparasjon begynner når klienten kjenner seg misforstått, såret, dømt eller uten kontakt med terapeuten. Ta imot det de sier før du forklarer hensikten din. Speil virkningen med ord som ligger nær deres opplevelse, og gi dem rom til å korrigere forståelsen din.\n\nTa ansvar for din del når klienten beskriver noe du gjorde: at du gikk for fort frem, brukte et sårende uttrykk, overså en grense eller tolket stillhet feil. Be enkelt om unnskyldning når det er relevant, og tilby en konkret endring. Hvis bekymringen gjelder usikkerhet eller om behandlingen passer, undersøk det ærlig fremfor å finne på en feil eller berolige med en påstand om kompetanse.\n\nReparasjon er en samtale, ikke en tale. Du kan foreslå å senke tempoet, legge bort et tema, undersøke antakelser eller avklare en avtale, og så høre om det hjelper. Ikke be klienten utforme hele reparasjonen eller gå tilbake til teknikken før bekymringen er blitt hørt.",
+        "summary": "Alliansereparasjon begynner når klienten kjenner seg misforstått, såret, dømt eller uten kontakt med terapeuten. Ta imot det de sier før du forklarer hensikten din. Speil virkningen med ord som ligger nær deres opplevelse, og gi dem rom til å korrigere forståelsen din.\n\nTa ansvar for din del når klienten beskriver noe du gjorde: at du gikk for fort frem, brukte et sårende uttrykk, overså en grense eller tolket stillhet feil. Be enkelt om unnskyldning når det er relevant, og tilby en konkret endring. Hvis bekymringen gjelder usikkerhet eller om behandlingen passer, undersøk det ærlig fremfor å finne på en feil eller berolige med en påstand om kompetanse.\n\nReparasjon er en samtale, ikke en tale. Du kan foreslå å senke tempoet, legge bort et tema, undersøke antakelser eller avklare en avtale, og så høre om det hjelper. Ikke be klienten utforme hele reparasjonen eller gå tilbake til teknikken før bekymringen er blitt hørt.\n\nNår du ber om unnskyldning, ta ansvar for det du faktisk bidro med, uten å finne på en tidligere feil, hensikt eller et løfte. Hold profesjonelle grenser og hensyn til sikkerhet tydelige mens dere avtaler hvordan dere skal arbeide. Klientens faktiske reaksjon avgjør om tilliten eller samarbeidet er blitt bedre; en godt formulert åpning alene viser ikke at bruddet er reparert.",
         "marker": "Klienten uttrykker skuffelse, irritasjon, mistillit eller uenighet om deg eller terapien. Hen kan også bli stille, trekke seg unna eller føye seg uvanlig mye etter en intervensjon. En endring i kontakten inviterer til å undersøke; enighet eller stillhet alene betyr ikke et alliansebrudd.",
-        "aim": "Gjenopprette trygghet, tillit og samarbeid ved å ta imot bruddsignaler med empati, validere klientens reaksjoner og eie din del der det er relevant. Fjerne hindringer i relasjonen slik at klienten igjen kan våge seg inn i sårbare primærfølelser og kjernesmerte innenfor en trygg, terapeutisk ramme.",
+        "aim": "Gjenoppbygg felles forståelse, tillit og valgmuligheter ved å ta imot klientens opplevelse og ta ansvar for ditt bidrag der det er relevant. Bli enige om veien videre: endre mål eller oppgaver, avklare grenser eller vurdere om en annen terapeut eller tilnærming passer bedre. Klienten kan velge å ta pause eller avslutte arbeidet.",
         "practiceFocus": "Undersøk endringen i kontakten, hør klientens opplevelse, ta ansvar for ditt bidrag der det er relevant, og avtal en justering.",
         "commonMiss": "Å forklare intensjonen din for tidlig, gå i forsvar eller hoppe tilbake til teknikk før reparasjonen har landet."
       },
@@ -2340,9 +2340,9 @@
     "alliance-repair": {
       "name": "Alliance Repair",
       "description": "Recognize and address ruptures with empathy, ownership, and collaboration to restore safety and trust in the relationship.",
-      "summary": "Alliance repair begins when the client feels misunderstood, hurt, judged, or disconnected from the therapist. Receive what they say before explaining your intention. Reflect the impact in their terms and make room for them to correct your understanding.\n\nOwn your contribution when the client describes something you did: moving too quickly, choosing a hurtful phrase, overlooking a limit, or misreading silence. Apologize plainly where appropriate and offer a concrete change. If the concern is about uncertainty or treatment fit, explore it honestly rather than invent a mistake or a reassuring claim about competence.\n\nRepair is a conversation, not a speech. You can suggest slowing down, setting a topic aside, checking assumptions, or clarifying an agreement, then hear whether that helps. Do not ask the client to design the whole repair or return to technique before their concern has been heard.",
+      "summary": "Alliance repair begins when the client feels misunderstood, hurt, judged, or disconnected from the therapist. Receive what they say before explaining your intention. Reflect the impact in their terms and make room for them to correct your understanding.\n\nOwn your contribution when the client describes something you did: moving too quickly, choosing a hurtful phrase, overlooking a limit, or misreading silence. Apologize plainly where appropriate and offer a concrete change. If the concern is about uncertainty or treatment fit, explore it honestly rather than invent a mistake or a reassuring claim about competence.\n\nRepair is a conversation, not a speech. You can suggest slowing down, setting a topic aside, checking assumptions, or clarifying an agreement, then hear whether that helps. Do not ask the client to design the whole repair or return to technique before their concern has been heard.\n\nAn apology should name the contribution you can own without inventing an earlier mistake, motive or promise. Keep professional and safety limits clear while negotiating how the work is carried out. The client’s actual response determines whether trust or collaboration has improved; a well-worded opening alone cannot establish repair.",
       "marker": "The client expresses disappointment, irritation, mistrust, or disagreement about you or the therapy. They may also become quiet, disengaged, or unusually compliant after an intervention. A change in contact invites checking; agreement or silence alone does not establish a rupture.",
-      "aim": "Re-establish safety, trust, and collaboration by openly receiving rupture feedback, validating the client’s feelings, and owning your part where relevant. Clear obstacles in the relationship so the client can again engage vulnerably with their primary emotions and core pain in a secure therapeutic context.",
+      "aim": "Rebuild shared understanding, trust and choice by receiving the client’s experience and taking fitting responsibility. Agree together on how to proceed, including changes to goals or tasks, clearer boundaries, or whether another therapist or approach would fit better. The client can choose to pause or end the work.",
       "practiceFocus": "Check the change in contact, hear the client’s experience, own your part where relevant, and agree on an adjustment.",
       "commonMiss": "Explaining your intention too soon, defending yourself, or moving back to technique before repair lands."
     },

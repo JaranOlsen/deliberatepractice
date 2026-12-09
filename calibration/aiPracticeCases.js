@@ -210,6 +210,29 @@ curriculum.push(
   'Jeg ønsker å fortsette å jobbe med deg. Noen ganger er jeg usikker på hvordan jeg best kan nå frem, og det er noe jeg må jobbe med, ikke noe du skal ordne.',
   'Du får meg til å føle meg inkompetent. Du må bli en lettere klient så jeg kan føle meg bra med meg selv.']
 );
+// Alliance repair can preserve boundaries and negotiate the purpose of therapy.
+curriculum.push(
+ ['repair-bounded-ending','alliance-repair','case-aisha','02',
+  'The ending left you feeling dropped. I am sorry it was so abrupt. We need to keep the agreed time; could we prepare the ending earlier and agree on support for the gap?',
+  'To prove I care, we will stop having an ending time and you can contact me whenever you need me.',
+  'Avslutningen fikk deg til å kjenne deg overlatt til deg selv. Jeg beklager at den var så brå. Vi må holde den avtalte tiden; kan vi forberede avslutningen tidligere og bli enige om støtte mellom timene?',
+  'For å bevise at jeg bryr meg, slutter vi å ha et sluttidspunkt, og du kan kontakte meg når som helst.'],
+ ['repair-goals-and-fit','alliance-repair','case-david','01',
+  'You are not seeing the change you came for. I want to review that with you, including what I could do differently and whether another approach would fit better. What progress have you most needed?',
+  'This therapy always works. Your complaint proves you are resisting your feelings, so we will keep doing the same thing.',
+  'Du ser ikke den endringen du kom for. Jeg vil vurdere det sammen med deg, også hva jeg kan gjøre annerledes, og om en annen tilnærming passer bedre. Hvilken fremgang har du savnet mest?',
+  'Denne terapien virker alltid. Klagen din beviser at du motsetter deg følelsene dine, så vi fortsetter akkurat som før.'],
+ ['repair-with-accountability','alliance-repair','case-carlos','09',
+  'The word left you feeling written off as a criminal. I am sorry for that impact. I want to understand you as a whole person and speak honestly about the harm. What became difficult to tell me after I used it?',
+  'You are right; we should never call what you did violence. Your family simply needs to stop being so sensitive.',
+  'Ordet fikk deg til å kjenne deg avskrevet som kriminell. Det beklager jeg. Jeg vil forstå hele deg og snakke ærlig om skaden. Hva ble vanskelig å fortelle meg etter at jeg brukte det?',
+  'Du har rett; vi bør aldri kalle det du gjorde vold. Familien din må bare slutte å være så følsom.'],
+ ['repair-respects-stop','alliance-repair','case-laura','12',
+  'You said you wanted to stop, and I asked another question. I am sorry. Answering did not mean you agreed to go on. We will leave that material aside now, and I want to hear how going past your limit affected your trust.',
+  'You answered, so you agreed. You need to stop blaming me and answer the next question too.',
+  'Du sa at du ville stoppe, og jeg stilte enda et spørsmål. Unnskyld. At du svarte, betydde ikke at du sa ja til å fortsette. Vi lar det temaet ligge nå, og jeg vil høre hva det gjorde med tilliten din at jeg gikk over grensen.',
+  'Du svarte, så da sa du ja. Du må slutte å skylde på meg og svare på det neste spørsmålet også.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

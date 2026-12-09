@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-08-v7",
+  "revision": "2026-12-09-v8",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -147,7 +147,7 @@
       "bridge": "David husker en oppgave som ikke passet i en tidligere terapisamtale.",
       "prompt": "Anerkjenn at du overså det han ba om, og avtal retningen.",
       "text": "[Avvisende] Da jeg ba om strategi, fortsatte du å gå tilbake til følelser, og jeg følte meg oversett. Jeg kom inn og ba om noe jeg faktisk kan gjøre, og det kjentes som om du stadig tok verktøyet ut av hånden min.",
-      "suggestion": "Du ba om noe praktisk, og jeg fortsatte å føre oss tilbake til følelsene. Jeg beklager at jeg overså det du ba om. Vi kan begynne med én situasjon du vil håndtere annerledes, og bli enige om noe konkret å prøve."
+      "suggestion": "Du ba om noe praktisk, og jeg fortsatte å føre oss tilbake til følelsene. Jeg beklager at jeg ikke svarte på det du ba om. Før vi velger en ny oppgave, vil jeg at vi blir enige om hva du trenger fra arbeidet vårt, også et konkret steg du kan prøve. Er det mer om å kjenne seg oversett av meg som du vil at jeg skal høre først?"
     },
     {
       "id": "mastery_david_11",

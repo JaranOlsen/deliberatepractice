@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:33:23.051Z",
-  "revision": "2026-12-08-v7",
+  "generatedAt": "2026-12-09T08:42:22.502Z",
+  "revision": "2026-12-09-v8",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -1300,11 +1300,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Tense] When you said I am safe now, my body felt like you did not believe the danger. I know I am sitting in your office, but the words made it sound like I should be over what my body is still doing.",
-            "response": "Saying \"safe now\" made it sound as though you should be over the reaction. I am sorry. I want to understand what it is actually like for you, rather than tell you how your body should feel."
+            "response": "Saying 'safe now' made it sound as though you should be over the reaction. I'm sorry. I can set that reassurance aside and check what you're actually noticing instead of telling you how your body should feel. Would that help, or is there something else you need me to understand about those words?"
           },
           "no": {
             "statement": "[Anspent] Da du sa at jeg er trygg nå, kjentes det i kroppen som om du ikke trodde på faren. Jeg vet at jeg sitter på kontoret ditt, men ordene fikk det til å høres ut som om jeg burde være over det kroppen fortsatt reagerer på.",
-            "response": "Da jeg sa «trygg nå», hørtes det ut som om du burde være ferdig med reaksjonen. Unnskyld. Jeg vil forstå hvordan det faktisk er for deg, fremfor å fortelle deg hva kroppen burde kjenne."
+            "response": "Da jeg sa «trygg nå», hørtes det ut som om du burde være ferdig med reaksjonen. Unnskyld. Jeg kan legge den forsikringen bort og spørre hva du faktisk merker, fremfor å fortelle deg hva kroppen burde kjenne. Ville det hjelpe, eller er det noe annet ved de ordene som du trenger at jeg forstår?"
           }
         }
       ]

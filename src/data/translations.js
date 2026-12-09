@@ -1822,9 +1822,9 @@ export const LANGUAGE_OVERRIDES = {
     "alliance-repair": {
       "name": "Reparasjon av alliansebrudd",
       "description": "Legg merke til og ta opp det som har blitt vanskelig i relasjonen. Møt klientens opplevelse, ta ansvar for ditt bidrag og samarbeid om å gjenopprette trygghet og tillit.",
-      "summary": "Alliansereparasjon begynner når klienten kjenner seg misforstått, såret, dømt eller uten kontakt med terapeuten. Ta imot det de sier før du forklarer hensikten din. Speil virkningen med ord som ligger nær deres opplevelse, og gi dem rom til å korrigere forståelsen din.\n\nTa ansvar for din del når klienten beskriver noe du gjorde: at du gikk for fort frem, brukte et sårende uttrykk, overså en grense eller tolket stillhet feil. Be enkelt om unnskyldning når det er relevant, og tilby en konkret endring. Hvis bekymringen gjelder usikkerhet eller om behandlingen passer, undersøk det ærlig fremfor å finne på en feil eller berolige med en påstand om kompetanse.\n\nReparasjon er en samtale, ikke en tale. Du kan foreslå å senke tempoet, legge bort et tema, undersøke antakelser eller avklare en avtale, og så høre om det hjelper. Ikke be klienten utforme hele reparasjonen eller gå tilbake til teknikken før bekymringen er blitt hørt.",
+      "summary": "Alliansereparasjon begynner når klienten kjenner seg misforstått, såret, dømt eller uten kontakt med terapeuten. Ta imot det de sier før du forklarer hensikten din. Speil virkningen med ord som ligger nær deres opplevelse, og gi dem rom til å korrigere forståelsen din.\n\nTa ansvar for din del når klienten beskriver noe du gjorde: at du gikk for fort frem, brukte et sårende uttrykk, overså en grense eller tolket stillhet feil. Be enkelt om unnskyldning når det er relevant, og tilby en konkret endring. Hvis bekymringen gjelder usikkerhet eller om behandlingen passer, undersøk det ærlig fremfor å finne på en feil eller berolige med en påstand om kompetanse.\n\nReparasjon er en samtale, ikke en tale. Du kan foreslå å senke tempoet, legge bort et tema, undersøke antakelser eller avklare en avtale, og så høre om det hjelper. Ikke be klienten utforme hele reparasjonen eller gå tilbake til teknikken før bekymringen er blitt hørt.\n\nNår du ber om unnskyldning, ta ansvar for det du faktisk bidro med, uten å finne på en tidligere feil, hensikt eller et løfte. Hold profesjonelle grenser og hensyn til sikkerhet tydelige mens dere avtaler hvordan dere skal arbeide. Klientens faktiske reaksjon avgjør om tilliten eller samarbeidet er blitt bedre; en godt formulert åpning alene viser ikke at bruddet er reparert.",
       "marker": "Klienten uttrykker skuffelse, irritasjon, mistillit eller uenighet om deg eller terapien. Hen kan også bli stille, trekke seg unna eller føye seg uvanlig mye etter en intervensjon. En endring i kontakten inviterer til å undersøke; enighet eller stillhet alene betyr ikke et alliansebrudd.",
-      "aim": "Gjenopprette trygghet, tillit og samarbeid ved å ta imot bruddsignaler med empati, validere klientens reaksjoner og eie din del der det er relevant. Fjerne hindringer i relasjonen slik at klienten igjen kan våge seg inn i sårbare primærfølelser og kjernesmerte innenfor en trygg, terapeutisk ramme.",
+      "aim": "Gjenoppbygg felles forståelse, tillit og valgmuligheter ved å ta imot klientens opplevelse og ta ansvar for ditt bidrag der det er relevant. Bli enige om veien videre: endre mål eller oppgaver, avklare grenser eller vurdere om en annen terapeut eller tilnærming passer bedre. Klienten kan velge å ta pause eller avslutte arbeidet.",
       "practiceFocus": "Undersøk endringen i kontakten, hør klientens opplevelse, ta ansvar for ditt bidrag der det er relevant, og avtal en justering.",
       "commonMiss": "Å forklare intensjonen din for tidlig, gå i forsvar eller hoppe tilbake til teknikk før reparasjonen har landet.",
       "cases": {
@@ -5982,7 +5982,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-sara_04": {
       "text": "[Flau] Når du stadig kaller det sorg, føles det som om du allerede har bestemt hva dette er. Noe av det er sorg, men noe er sinne, ydmykelse, savn og følelsen av å være dum, og jeg vil ikke at det skal flates ut.",
-      "suggestion": "Jeg fortsatte å si «sorg» mens du fortalte at det var mer enn det. Unnskyld. Jeg kan legge det ordet bort og lytte til sinnet, ydmykelsen og savnet uten å bestemme at alt betyr det samme."
+      "suggestion": "Jeg har fortsatt å bruke «sorg» på en måte som flatet ut det du prøvde å fortelle. Unnskyld. Jeg kan legge den merkelappen bort og lytte til sinnet, ydmykelsen og savnet også. Har jeg forstått hva som ble borte i det ordet, eller er det mer?"
     },
     "dp_alliance-repair_case-sara_05": {
       "text": "[På gråten] Forrige time sluttet mens jeg fortsatt gråt, og jeg gikk til bilen med følelsen av å være overlatt til meg selv. Jeg vet at tiden var ute, men jeg fortsatte å tenke at jeg ikke burde ha åpnet meg så mye så nær slutten.",
@@ -5998,7 +5998,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-sara_08": {
       "text": "[Flau] Da jeg innrømmet at jeg sjekket profilen hans, så ansiktet ditt skuffet ut, og jeg fikk lyst til å ta det tilbake. Jeg kom hit fordi jeg allerede skammer meg over det, så det blikket fikk meg til å ville gjemme meg.",
-      "suggestion": "Du så skuffelse i ansiktet mitt og ville skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil forstå hvordan det er for deg å sjekke profilen hans. Hva trengte du fra meg da?"
+      "suggestion": "Du så skuffelse i ansiktet mitt og fikk lyst til å skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil bli ved det som skjedde mellom oss, før jeg spør mer om profilen hans. Hvordan var det å se det blikket hos meg?"
     },
     "dp_alliance-repair_case-sara_09": {
       "text": "[Engstelig] Da du spurte hvem andre som støtter meg, hørtes det ut som om du prøvde å sende meg videre til noen andre.",
@@ -6022,7 +6022,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-michael_04": {
       "text": "[Defensiv] Da du spurte om frykten til kona mi først, føltes det som om du allerede hadde bestemt at jeg var problemet. Jeg kjente at jeg begynte å bygge et forsvar i stedet for å høre på spørsmålet.",
-      "suggestion": "Jeg spurte om frykten hennes før jeg hadde hørt din opplevelse, og du kjente at jeg allerede hadde tatt side. Unnskyld. Jeg vil høre hva som skjedde for deg også, samtidig som jeg tar frykten hennes på alvor. Hva overså jeg?"
+      "suggestion": "Jeg spurte om frykten hennes først, og måten jeg gjorde det på, fikk deg til å kjenne at jeg allerede hadde dømt deg. Unnskyld. Jeg kan la de spørsmålene ligge litt og høre hva jeg overså i opplevelsen din. Ville det hjelpe, eller er det noe annet ved måten jeg spurte på som du trenger at jeg hører?"
     },
     "dp_alliance-repair_case-michael_05": {
       "text": "[Skeptisk] Da du sa at sinne beskytter sårhet, hørtes det ut som noe fra en lærebok, som om du hadde modellen klar før du hadde hørt meg. Jeg vet at jeg blir sint, men jeg vil ikke bli gjort om til et terapieksempel.",
@@ -6050,7 +6050,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-jason_01": {
       "text": "[Stille] Når jeg fryser og sier at jeg ikke vet, blir jeg redd for at jeg gjør terapi feil og kaster bort timen.",
-      "suggestion": "Takk for at du sier fra. Jeg hører at det å miste ordene får dette til å kjennes som en prøve du ikke består. Vi kan slutte å presse frem et svar og være i pausen sammen. Hva ville hjelpe deg å kjenne mindre press her?"
+      "suggestion": "Takk for at du sier fra. Når du ikke finner ordene, blir du usikker på om du gjør dette feil her. Hva forestiller du deg at jeg forventer av deg i de pausene? Du trenger ikke finne et svar med en gang."
     },
     "dp_alliance-repair_case-jason_02": {
       "text": "[Nølende] Da du så på klokka mens jeg lette etter ord, følte jeg meg uviktig. Jeg vet at timer har tidsgrenser, men akkurat da føltes det som om de langsomme ordene mine tok for mye plass.",
@@ -6062,7 +6062,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-jason_04": {
       "text": "[Stille] Du sier at det er greit å ta pause, men når jeg tar pause, føler jeg meg sett på. Ansiktet ditt er vennlig, men det kjennes likevel som en spotlight, og så skynder jeg meg å si noe for at pausen skal ta slutt.",
-      "suggestion": "Du føler deg overvåket selv når jeg sier at det er greit med en pause. Jeg beklager at oppmerksomheten min øker presset. Jeg kan gi deg mer plass og la være å holde blikket festet på deg. Ville det gjøre det lettere å ta en pause?"
+      "suggestion": "Blikket mitt legger press på deg, selv når jeg sier at det er greit å ta en pause. Det beklager jeg. Jeg kan la blikket hvile andre steder, så du får mer rom. Ville det gjøre det lettere å ta en pause?"
     },
     "dp_alliance-repair_case-jason_05": {
       "text": "[Engstelig] Da du foreslo å øve i en gruppe, følte jeg at du ikke forstod hvor umulig det høres ut. Jeg gikk derfra og tenkte at du så frykten min som noe jeg bare kunne øve meg ut av.",
@@ -6110,11 +6110,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-laura_06": {
       "text": "[Anspent] Da du sa at jeg er trygg nå, kjentes det i kroppen som om du ikke trodde på faren. Jeg vet at jeg sitter på kontoret ditt, men ordene fikk det til å høres ut som om jeg burde være over det kroppen fortsatt reagerer på.",
-      "suggestion": "Da jeg sa «trygg nå», hørtes det ut som om du burde være ferdig med reaksjonen. Unnskyld. Jeg vil forstå hvordan det faktisk er for deg, fremfor å fortelle deg hva kroppen burde kjenne."
+      "suggestion": "Da jeg sa «trygg nå», hørtes det ut som om du burde være ferdig med reaksjonen. Unnskyld. Jeg kan legge den forsikringen bort og spørre hva du faktisk merker, fremfor å fortelle deg hva kroppen burde kjenne. Ville det hjelpe, eller er det noe annet ved de ordene som du trenger at jeg forstår?"
     },
     "dp_alliance-repair_case-laura_07": {
       "text": "[Fjern] Da du foreslo å forestille meg moren min her, følte jeg meg dyttet mot noe altfor stort. Jeg vet at det kanskje kan være nyttig en dag, men i det øyeblikket kjentes det som å bli dratt ut på dypt vann før jeg hadde sagt ja.",
-      "suggestion": "Jeg foreslo det før jeg hadde hørt om du ville prøve, og det kjentes for stort. Unnskyld. Vi kan legge det bort. Jeg vil spørre før jeg foreslår at vi går videre, og du kan si nei."
+      "suggestion": "Forslaget mitt kjentes som å bli dratt inn i noe før du hadde sagt ja. Unnskyld. Vi kan la stoløvelsen ligge. Jeg vil at vi blir enige om hvorvidt vi skal prøve noe og hvor mye, før vi begynner. Hva trenger du at jeg forstår om hvordan forslaget var for deg?"
     },
     "dp_alliance-repair_case-laura_08": {
       "text": "[Flatt] Du gikk så fort fra eksen min til barndommen at det føltes som om du fulgte en sjekkliste. Jeg hadde knapt sagt hva som skjedde denne uken før det handlet om fortiden.",
@@ -6134,7 +6134,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-carlos_02": {
       "text": "[Anspent] Da du fortsatte å si «brems», hørtes det ut som om du ville at jeg skulle være myk. Jeg vet at du sikkert mente regulering, men i hodet mitt ble det: Bli mindre, bli lettere å håndtere.",
-      "suggestion": "Da jeg sa «senk tempoet», hørte du «gjør deg mindre». Unnskyld. Jeg kan spørre hva som skjer for deg, og om en pause ville hjelpe, uten å be deg skjule sinnet eller være enig med meg."
+      "suggestion": "Da jeg gjentok «brems», hørte du «gjør deg mindre». Unnskyld. Jeg kan spørre hva som skjer for deg, og om en pause ville hjelpe, uten å be deg skjule sinnet eller være enig med meg."
     },
     "dp_alliance-repair_case-carlos_03": {
       "text": "[Sint] Da jeg snakket om at ungen min skvatt av meg, så du bort et øyeblikk. Jeg vet at det kanskje ikke var noe, men det føltes som om selv du ikke ville se på det jeg hadde gjort.",
@@ -6158,15 +6158,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-carlos_08": {
       "text": "[Defensiv] Da du tok opp drikking, hørtes du akkurat ut som kona mi, som om saken allerede var bygget opp mot meg. Jeg kom inn klar til å være ærlig, og så følte jeg at jeg stod tiltalt.",
-      "suggestion": "Spørsmålet mitt om drikking hørtes ut som en anklage, og du kjente at du satt på tiltalebenken. Unnskyld. Vi kan begynne på nytt med hvordan drikkingen er for deg. Jeg vil forstå den før jeg antar noe."
+      "suggestion": "Spørsmålet mitt om drikking hørtes ut som en anklage, og du kjente at du satt på tiltalebenken. Unnskyld. Jeg vil ikke fortsette med de spørsmålene mens du kjenner at jeg allerede har bestemt meg. Kan vi først se på hva jeg sa, eller hvordan jeg sa det, som ga deg den opplevelsen?"
     },
     "dp_alliance-repair_case-carlos_09": {
       "text": "[Sint] Da du brukte ordet vold, følte jeg at du allerede hadde bestemt at jeg er kriminell. Jeg sier ikke at det jeg gjorde var greit, men det ordet gjorde at det føltes som om det ikke fantes et helt menneske igjen å snakke med.",
-      "suggestion": "Da jeg sa «vold», kjente du deg avskrevet som kriminell. Jeg beklager at du satt igjen med det. Vi trenger å snakke ærlig om skaden, og jeg vil også forstå hele mennesket som sitter her. Hva ble vanskelig å fortelle meg etter det ordet?"
+      "suggestion": "Da jeg sa «vold», kjente du at jeg avskrev deg som menneske. Jeg beklager at du satt igjen med det. Jeg vil høre hva ordene mine gjorde med tilliten din til meg. Kan vi snakke konkret om det som skjedde og virkningene av det, med rom for at du retter på det jeg misforstår?"
     },
     "dp_alliance-repair_case-carlos_10": {
       "text": "[Defensiv] Når du spør om familien min, føles det som om du klandrer stedet jeg kommer fra. Det finnes ting der som skadet meg, men det finnes stolthet der også, og jeg vil ikke at du skal se på det som en patologi.",
-      "suggestion": "Jeg hører at spørsmålene mine om familien kjennes som en anklage mot bakgrunnen din. Jeg beklager at jeg ga det inntrykket. Hva er det viktig at jeg respekterer ved der du kommer fra, før vi utforsker det som såret deg?"
+      "suggestion": "Spørsmålene mine fikk deg til å kjenne at jeg så på bakgrunnen din som noe galt, uten å høre stoltheten også. Unnskyld. Jeg vil forstå hva ved spørsmålene mine som ga deg det inntrykket, og så bli enig med deg om hva som er nyttig å utforske. Vi kan gi plass til både det som betyr noe for deg, og det som såret deg der."
     },
     "dp_alliance-repair_case-nina_01": {
       "text": "[På gråten] Da jeg gråt, var du stille lenge. Jeg vet at stillhet kan være støttende, men jeg følte meg alene i det, som om jeg skulle finne ut selv hvordan jeg skulle slutte å gråte.",
@@ -6174,7 +6174,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-nina_02": {
       "text": "[Unnskyldende] Da du spurte om hans side av husarbeidet, kjentes det som om du tok eksens side. Jeg vet at det finnes to perspektiver, men jeg kom hit fordi mitt stadig forsvinner.",
-      "suggestion": "Jeg spurte om hans side før jeg hadde hørt din, og du kjente deg oversett igjen. Unnskyld. Vi kan bli ved din opplevelse nå. Hva trengte du at jeg hørte om hvordan oppgavene faller på deg?"
+      "suggestion": "Da jeg spurte etter hans perspektiv, kjente du at ditt ble borte igjen. Unnskyld. Jeg kan la det spørsmålet ligge og gi opplevelsen din mer plass. Hva trengte du at jeg hørte da jeg gikk over til hans side?"
     },
     "dp_alliance-repair_case-nina_03": {
       "text": "[Splittet] Noen ganger når jeg snakker om husarbeid og barna, ser jeg at du virker trøtt, og da lurer jeg på om selv du er lei av dette.",
@@ -6202,7 +6202,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-nina_09": {
       "text": "[Unnskyldende] Jeg sa unnskyld fem ganger og du la ikke merke til det, så jeg følte meg usynlig igjen. Det er flaut å si, for jeg vet at du ikke kan få med deg alt, men det kjentes som om hele mønsteret skjedde rett foran oss.",
-      "suggestion": "Jeg overså de gjentatte unnskyldningene, og du kjente deg usynlig igjen. Unnskyld. Takk for at du sier fra. Vi kan stoppe opp her og merke hva du unnskyldte deg for. Du trenger ikke beklage at du tar dette opp med meg."
+      "suggestion": "Jeg overså de gjentatte unnskyldningene, og du kjente deg usynlig igjen. Unnskyld, og takk for at du sier fra. Jeg vil stoppe ved hvordan det var for deg at jeg ikke la merke til det, før vi gjør det til enda et mønster å jobbe med. Hva trengte du at jeg hørte da?"
     },
     "dp_alliance-repair_case-nina_10": {
       "text": "[Splittet] Da du fokuserte på eksen min, føltes det som om barna forsvant ut av rommet. Jeg vet at han betyr noe, men hvert valg jeg tar går først gjennom dem, og jeg følte at du overså det.",
@@ -6214,7 +6214,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-aisha_02": {
       "text": "[Desperat] Da timen sluttet helt presis, føltes det som at du slapp meg. Jeg vet at det må finnes en klokke, men måten det skjedde på fikk det til å kjennes som om kontakten forsvant i samme sekund som timen var over.",
-      "suggestion": "Da vi avsluttet, kjente du at kontakten forsvant. Jeg beklager at avslutningen kjentes så brå. Jeg må holde tidsrammen, og vi kan sette av litt tid før den til å høre hvordan du har det, og hvilken støtte du trenger frem til vi møtes igjen."
+      "suggestion": "Da vi avsluttet, kjente du at kontakten forsvant. Jeg beklager at avslutningen kjentes så brå. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen tidligere, så det ikke bare er klokka som stopper oss. Kan vi sette av tid til å høre hvordan du har det, og bli enige om hvilken støtte som er tilgjengelig frem til vi møtes igjen?"
     },
     "dp_alliance-repair_case-aisha_03": {
       "text": "[Mistenksom] Dette er kleint å spørre om, men etter at du spurte så mye om hvem jeg ligger med, lurte jeg på om du er interessert i meg på den måten.",
@@ -6229,8 +6229,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Måten jeg snakket om grenser på, fikk dem til å høres ut som straff for å trenge meg. Unnskyld. Jeg kan forklare hva hver grense er og hvorfor den er der, og lytte til hvordan den påvirker deg. Behovene dine har fortsatt plass i den samtalen."
     },
     "dp_alliance-repair_case-aisha_06": {
-      "text": "[Skamfull] Da jeg nevnte kutting, ble øynene dine store, og jeg følte at jeg skremte deg. Så fikk jeg lyst til å ta vare på deg i stedet for å fortelle hvor ille det hadde vært.",
-      "suggestion": "Reaksjonen min fikk deg til å føle at du måtte ta vare på meg. Unnskyld. Den er mitt ansvar. Jeg vil høre hvor vondt du har hatt det og undersøke hvordan du har det nå, uten at du må beskytte meg mot det."
+      "text": "[Skamfull] Da jeg nevnte at jeg hadde kuttet meg denne uken, ble øynene dine store, og jeg følte at jeg skremte deg. Så fikk jeg lyst til å ta vare på deg i stedet for å fortelle hvor vondt jeg har hatt det.",
+      "suggestion": "Reaksjonen min fikk deg til å kjenne at du måtte ta vare på meg. Unnskyld; det er mitt ansvar å håndtere reaksjonen min. Jeg vil høre hvor vondt du har hatt det. Før vi fortsetter, er det en skade eller en trang til å kutte deg som trenger oppmerksomhet nå?"
     },
     "dp_alliance-repair_case-aisha_07": {
       "text": "[Mistenksom] Da du sa at du skriver notater, lurte jeg på hvilken versjon av meg du legger der. Jeg begynte å se for meg en fil der jeg høres ustabil, dramatisk eller verre ut enn jeg mener å være.",
@@ -6242,7 +6242,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-aisha_09": {
       "text": "[Panisk] Du hørtes så rolig ut da jeg falt fra hverandre at jeg trodde du ikke brydde deg. Jeg vet at ro kan gi fotfeste, men det føltes som om du sto på andre siden av glasset og så på at jeg gikk i oppløsning.",
-      "suggestion": "Roen min kjentes fjern da du trengte å merke at jeg var med deg. Unnskyld. Jeg kan si tydeligere hva jeg hører og spørre hvordan du har det, fremfor å sitte stille mens du kjenner deg alene. Ville det hjelpe oss å få kontakt igjen nå?"
+      "suggestion": "Roen min kjentes fjern da du trengte å merke at jeg var med deg. Unnskyld. Jeg kan si tydeligere hva jeg hører, og undersøke hvordan det oppleves for deg. Hva ville hjelpe deg å merke at jeg er her med deg nå?"
     },
     "dp_alliance-repair_case-aisha_10": {
       "text": "[Sint] Da du brukte det diagnoseordet, følte jeg meg redusert til et problem. Det var som om alle grunnene til at jeg reagerer sånn forsvant, og nå var jeg bare en merkelapp du visste hvordan du skulle håndtere.",
@@ -6254,7 +6254,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-david_02": {
       "text": "[Avvisende] Da jeg ba om strategi, fortsatte du å gå tilbake til følelser, og jeg følte meg oversett. Jeg kom inn og ba om noe jeg faktisk kan gjøre, og det kjentes som om du stadig tok verktøyet ut av hånden min.",
-      "suggestion": "Du ba om noe praktisk, og jeg fortsatte å føre oss tilbake til følelsene. Jeg beklager at jeg overså det du ba om. Vi kan begynne med én situasjon du vil håndtere annerledes, og bli enige om noe konkret å prøve."
+      "suggestion": "Du ba om noe praktisk, og jeg fortsatte å føre oss tilbake til følelsene. Jeg beklager at jeg ikke svarte på det du ba om. Før vi velger en ny oppgave, vil jeg at vi blir enige om hva du trenger fra arbeidet vårt, også et konkret steg du kan prøve. Er det mer om å kjenne seg oversett av meg som du vil at jeg skal høre først?"
     },
     "dp_alliance-repair_case-david_03": {
       "text": "[Såret, men skarp] Da du satte ord på hvor såret kona mi var først, kjentes det som om du tok hennes parti. Jeg vet at hun er såret, men jeg prøvde å vise deg det som var vondt for meg, og det føltes som om det allerede var mindre viktig.",
@@ -6262,15 +6262,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-david_04": {
       "text": "[Streng] Da du utfordret meg med den tonen, følte jeg meg ydmyket, ikke hjulpet. Det minnet meg om å bli satt på plass i et møte, og etter det sluttet jeg å høre poenget du prøvde å få fram.",
-      "suggestion": "Tonen min gjorde at du kjente deg ydmyket og ikke klarte å høre det jeg sa. Unnskyld. Jeg kan la saken ligge og høre hvordan tonen min virket på deg, før vi går tilbake til den. Hva vekket det øyeblikket?"
+      "suggestion": "Tonen min fikk deg til å kjenne deg ydmyket fremfor hjulpet. Jeg beklager måten jeg snakket til deg på. Jeg kan la utfordringen ligge mens vi snakker om det som skjedde mellom oss. Hvordan var det å høre den tonen fra meg?"
     },
     "dp_alliance-repair_case-david_05": {
       "text": "[Avvisende] Da du kalte det selvbeskyttelse, hørtes det ut som en høflig klinisk måte å si narsissistisk på. Jeg hørte den myke formuleringen, men under den følte jeg meg fortsatt diagnostisert og sett ned på.",
       "suggestion": "«Selvbeskyttelse» hørtes ut som en diagnose gjemt i mildere ord. Unnskyld. Vi kan legge det uttrykket bort og se på hva som faktisk skjer i en vanskelig samtale, uten å bestemme på forhånd hva det sier om deg."
     },
     "dp_alliance-repair_case-david_06": {
-      "text": "[Såret, men skarp] Du tok tårene til kona mi mer alvorlig enn mine. Når jeg snakker skarpt, virker det som om du hører arroganse; når hun gråter, hører du smerte.",
-      "suggestion": "Jeg hører at jeg har oversett smerten din når du snakket skarpt, mens jeg tok tårene hennes på alvor. Unnskyld. Smerten din fortjener også oppmerksomheten min. Hva trengte du at jeg hørte i det øyeblikket?"
+      "text": "[Såret, men skarp] Da jeg fortalte at kona mi gråt, virket det som om du tok smerten hennes mer alvorlig enn min. Når jeg snakker skarpt her, virker det som om du hører arroganse. Når jeg forteller om tårene hennes, hører du smerte.",
+      "suggestion": "Da du fortalte om tårene hennes, var jeg opptatt av smerten hennes, mens du kjente at jeg hørte arroganse i de skarpe ordene dine. Jeg beklager at smerten din ikke ble hørt. Jeg vil lytte etter den uten at dere må konkurrere om hvem sin smerte som teller. Hva trengte du at jeg forsto da?"
     },
     "dp_alliance-repair_case-david_07": {
       "text": "[Kontrollert] Da du spurte om detaljer rundt affæren, følte jeg meg dømt og blottlagt. Jeg klarte ikke å vite om spørsmålene hjalp arbeidet, eller om jeg ble presset til å tilstå.",
@@ -7166,7 +7166,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-nina_12": {
       "text": "[Lite smil, så tårer] Du sa «vi har fem minutter igjen», og jeg pakket straks alt pent sammen. Jeg gråt da jeg kom hjem. Jeg tror jeg prøvde å gjøre avslutningen enkel for deg.",
-      "suggestion": "Påminnelsen min om tiden fikk deg til å føle at du måtte rydde bort følelsene dine for min skyld. Jeg er lei meg for at jeg ikke la merke til det. Vi må avslutte til avtalt tid, men uten å be deg late som du har det fint. Kan vi avtale en måte å nærme oss slutten på som gir plass til hvordan du faktisk har det?"
+      "suggestion": "Påminnelsen min om tiden fikk deg til å kjenne at du måtte rydde bort følelsene dine for min skyld, og det la jeg ikke merke til. Unnskyld. Vi må holde den avtalte tiden, og du trenger ikke virke som om du har det fint for min skyld. Kan jeg sette av tid før slutten til å høre hvordan du faktisk har det, og planlegge overgangen sammen med deg? Du kan si fra hvis det ikke hjelper."
     },
     "dp_alliance-repair_case-aisha_11": {
       "text": "[Sint, såret] Du sa «dette har vi snakket om før». Jeg hørte: «Jeg er lei av deg.» Nå vil jeg ikke fortelle deg noe, og jeg vil at du skal ordne opp.",
@@ -7174,7 +7174,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-aisha_12": {
       "text": "[På gråten, anklagende] Du sa at vi skulle snakke om ferien din i dag. Så måtte jeg ta det opp. Hvis jeg ikke passer på, glemmer du bare det som betyr noe for meg.",
-      "suggestion": "Jeg sa at jeg skulle ta opp ferien, og så overlot jeg det til deg. Unnskyld. Det la ansvaret på deg og gjorde det vanskeligere å stole på at jeg husker det som betyr noe. La oss gi det tid nå, med tydelige avtaler for pausen. Hva har vært vanskeligst med at jeg ikke tok det opp?"
+      "suggestion": "Vi hadde avtalt å snakke om ferien min i dag, og jeg ga det ikke plass før du tok det opp. Unnskyld. Du satt igjen med følelsen av at du måtte passe på det som betyr noe. La oss gi det tid nå og bli enige om avtalene for pausen. Hvordan var det å måtte ta det opp med meg?"
     },
     "dp_alliance-repair_case-david_11": {
       "text": "[Behersket, strengt] Du kalte forklaringen min «intellektualisering». Det er en bekvem måte å avvise alt jeg sier som ikke passer teorien din. Hvorfor skal jeg fortsette?",
@@ -7190,7 +7190,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-marcus_12": {
       "text": "[Avventende, lav stemme] Du sa «du kom i det minste hjem». Det sier alle. Jeg trodde jeg skulle slippe å høre det her.",
-      "suggestion": "«I det minste» fikk tapet ditt til å høres ut som om det å overleve skulle oppheve det. Unnskyld. Du ventet at det var plass her til hvordan det faktisk har vært å komme hjem. Jeg vil høre hva ordene mine utelot, uten å be deg være takknemlig i stedet."
+      "suggestion": "Jeg brukte en formulering du har hørt fra andre, og den kjentes avvisende her også. Unnskyld. Jeg vil høre hvordan det faktisk har vært å komme hjem, uten å be deg sette et positivt fortegn på det. Hvordan var det å høre de ordene fra meg?"
     }
   }
 };
