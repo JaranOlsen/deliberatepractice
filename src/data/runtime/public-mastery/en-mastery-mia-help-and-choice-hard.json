@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-09-v10",
+  "revision": "2026-12-10-v11",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -81,10 +81,10 @@
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "bridge": "An offer leaves Mia needing time she has not asked for.",
+      "bridge": "Ella asks, and Mia is unsure how to answer.",
       "prompt": "Tentatively check whether time matters alongside choice.",
       "text": "[Hesitates] I want Ella to ask. I don’t always know my answer when she does.",
-      "suggestion": "Maybe you need permission to take time, as well as permission to choose?"
+      "suggestion": "Maybe having time to find your answer matters as well as being asked."
     },
     {
       "id": "mastery_mia_hard_07",

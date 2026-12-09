@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-09-v10",
+  "revision": "2026-12-10-v11",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -81,10 +81,10 @@
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "bridge": "Et tilbud lar Mia trenge tid hun ikke har bedt om.",
+      "bridge": "Ella spør, og Mia er usikker på hva hun skal svare.",
       "prompt": "Undersøk tentativt om tid betyr noe ved siden av valg.",
       "text": "[Nøler] Jeg vil at Ella spør. Jeg vet ikke alltid svaret når hun gjør det.",
-      "suggestion": "Kanskje du trenger lov til å ta tid, i tillegg til lov til å velge?"
+      "suggestion": "Kanskje det å få tid til å finne svaret ditt betyr noe, i tillegg til å bli spurt."
     },
     {
       "id": "mastery_mia_hard_07",

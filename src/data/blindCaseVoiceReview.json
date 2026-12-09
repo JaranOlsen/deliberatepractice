@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T12:08:33.025Z",
-  "revision": "2026-12-09-v10",
+  "generatedAt": "2026-12-09T23:20:41.086Z",
+  "revision": "2026-12-10-v11",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -849,11 +849,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Slow and flat] Most days I feel shut down. People talk, and I mostly just nod.",
-            "response": "You feel sealed off; I wonder if numbness may be keeping a lot of pain from getting through all at once."
+            "response": "I wonder if nodding can feel like going through the motions rather than really being there with them."
           },
           "no": {
             "statement": "[Langsomt og flatt] De fleste dager føler jeg meg avstengt. Folk snakker, og jeg nikker for det meste bare.",
-            "response": "Du kjenner deg avstengt; jeg lurer på om nummenheten kan holde mye smerte unna, så ikke alt slipper inn på én gang."
+            "response": "Jeg lurer på om det å nikke kan kjennes som å gjøre det som forventes, uten egentlig å være til stede sammen med dem."
           }
         },
         {
@@ -862,11 +862,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Flat and guarded] When someone is kind, I get suspicious fast, like warmth always has a catch.",
-            "response": "You distance from kindness; I wonder if closeness can stir an old fear that warmth will turn into danger or betrayal."
+            "response": "I wonder if you find yourself waiting for a demand that might come with the kindness."
           },
           "no": {
             "statement": "[Flatt og på vakt] Når noen er vennlige, blir jeg fort mistenksom, som om varme alltid har en hake.",
-            "response": "Du tar avstand fra vennlighet; jeg lurer på om nærhet kan vekke en gammel frykt for at varme skal bli til fare eller svik."
+            "response": "Jeg lurer på om du tar deg i å vente på et krav som kanskje følger med vennligheten."
           }
         }
       ]

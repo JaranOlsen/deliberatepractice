@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-09-v10",
+  "revision": "2026-12-10-v11",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -84,7 +84,7 @@
       "bridge": "He names two kinds of relief, with their meaning still open.",
       "prompt": "Make one small guess and leave room for correction.",
       "text": "[Watchful] Relief isn’t one thing. There was less worry for her, and less demand on me.",
-      "suggestion": "Perhaps the guilt catches the part about your own rest more than the relief for her. Is that right?"
+      "suggestion": "I wonder if there is more hesitation about saying the relief for yourself than about the relief for her."
     },
     {
       "id": "mastery_arne_hard_07",

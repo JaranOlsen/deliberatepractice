@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-09-v10",
+  "revision": "2026-12-10-v11",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -84,7 +84,7 @@
       "bridge": "In another moment, Mia can describe the tasks but not her quiet.",
       "prompt": "Offer one tentative meaning and leave room for correction.",
       "text": "[Brisk] I can list exactly what Alex did. I can’t explain why I went quiet.",
-      "suggestion": "Perhaps the help was useful, while not being asked left you feeling less included?"
+      "suggestion": "I wonder if what Alex did left you feeling that your wishes had not been considered."
     },
     {
       "id": "mastery_mia_moderate_07",

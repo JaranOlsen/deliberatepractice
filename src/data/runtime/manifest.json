@@ -221,8 +221,8 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-09-v10",
-  "CONTENT_UPDATED_AT": "2026-12-09",
+  "CONTENT_REVISION": "2026-12-10-v11",
+  "CONTENT_UPDATED_AT": "2026-12-10",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
     {
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2157,7 +2157,7 @@
       "empathic-conjectures": {
         "name": "Empatisk gjetning",
         "description": "Tilby en forsiktig gjetning om en uuttalt følelse, et behov eller en betydning nær klientens opplevelse her og nå.",
-        "summary": "En empatisk gjetning tilbyr mulige ord for noe klienten ennå ikke har sagt eller rettet oppmerksomheten mot. Forankre gjetningen i det hen sier nå, stemmen, uttrykket eller sammenhengen. Vis at du kan ta feil, og gjør det lett å korrigere deg.\n\nDu kan først anerkjenne reaksjonen som uttrykkes, og så undre deg over en annen følelse eller et behov. Dette kan hjelpe fra en sekundær reaksjon mot en primær følelse, men oppdagelsen trenger ikke være mer sårbar: Selvhevdende sinne eller et ønske om å sette en grense kan også være viktig. Verken følelsens navn eller en spøk avgjør hvilken rolle reaksjonen har.\n\nUtforskning følger en opplevelse som folder seg ut, også når den bare delvis er bevisst. Gjetning foreslår en bestemt uuttalt mulighet. Responsene kan overlappe. En gjetning gjelder opplevelsen her og nå, ikke en autoritativ forklaring om barndomsårsaker eller skjulte motiver. Hvis klienten sier nei, trekk gjetningen tilbake eller juster den og følg det hen forteller. En korrigering er nyttig informasjon, ikke bevis på at du egentlig hadde rett.",
+        "summary": "En empatisk gjetning tilbyr mulige ord for noe klienten ennå ikke har sagt eller rettet oppmerksomheten mot. Forankre gjetningen i det hen sier nå, stemmen, uttrykket eller sammenhengen. Vis at du kan ta feil, og gjør det lett å korrigere deg.\n\nDu kan først anerkjenne reaksjonen som uttrykkes, og så undre deg over en annen følelse eller et behov. Dette kan hjelpe fra en sekundær reaksjon mot en primær følelse, men oppdagelsen trenger ikke være mer sårbar: Selvhevdende sinne eller et ønske om å sette en grense kan også være viktig. Verken følelsens navn eller en spøk avgjør hvilken rolle reaksjonen har.\n\nUtforskning følger en opplevelse som folder seg ut, også når den bare delvis er bevisst. Gjetning foreslår en bestemt uuttalt mulighet. Responsene kan overlappe. Gjetningen kan være et kort spørsmål eller en forsiktig speiling; et eget spørsmål om den passer, er valgfritt. Vær også forsiktig med antatte motiver og årsaker: Å legge til «kanskje» gjør ikke en usagt opplysning til et faktum. En gjetning gjelder opplevelsen her og nå, ikke en autoritativ forklaring om barndomsårsaker eller skjulte motiver. Hvis klienten sier nei, trekk gjetningen tilbake eller juster den og følg det hen forteller. En korrigering er nyttig informasjon, ikke bevis på at du egentlig hadde rett.",
         "marker": "Klientens ord, uttrykk, stemme eller uavsluttede fortelling antyder en følelse, et behov eller en betydning som ennå ikke er satt ord på. Det finnes nok holdepunkter her og nå for en liten gjetning, med rom for et annet svar. Når klienten korrigerer en tidligere gjetning, tar du imot og trekker den tilbake eller justerer den.",
         "aim": "Hjelp det uuttalte å få form, samtidig som klienten avgjør hva som passer.",
         "practiceFocus": "Anerkjenn det som uttrykkes, tilby en liten forankret gjetning når det hjelper, og ta imot korrigering.",
@@ -2304,7 +2304,7 @@
     "empathic-conjectures": {
       "name": "Empathic Conjectures",
       "description": "Offer a tentative guess about an unstated feeling, need, or meaning close to the client’s present experience.",
-      "summary": "An empathic conjecture offers possible words for something the client has not yet said or focused on. Ground the guess in their present words, voice, expression, or context. Use a tentative stance and make it easy to correct you.\n\nYou may first acknowledge the expressed reaction, then wonder about another feeling or need. This can help move from a secondary reaction toward a primary emotion, but the discovery need not be more vulnerable: protective anger or a wish to assert a boundary may be important too. Neither a feeling’s name nor a joke establishes its role in the process.\n\nExploration follows an unfolding experience, which may itself be only partly in awareness; conjecture proposes a particular unstated possibility. Both can overlap. A conjecture is about current inner experience, not an authoritative explanation of childhood causes or hidden motives. If the client says no, withdraw or revise the guess and follow what they tell you. A correction is useful information, not proof the original guess was right.",
+      "summary": "An empathic conjecture offers possible words for something the client has not yet said or focused on. Ground the guess in their present words, voice, expression, or context. Use a tentative stance and make it easy to correct you.\n\nYou may first acknowledge the expressed reaction, then wonder about another feeling or need. This can help move from a secondary reaction toward a primary emotion, but the discovery need not be more vulnerable: protective anger or a wish to assert a boundary may be important too. Neither a feeling’s name nor a joke establishes its role in the process.\n\nExploration follows an unfolding experience, which may itself be only partly in awareness; conjecture proposes a particular unstated possibility. Both can overlap. The guess may be a brief question or a tentative reflection; a separate fit question is optional. Keep inferred motives and causes tentative too: adding \"maybe\" does not establish an unstated fact. A conjecture is about current inner experience, not an authoritative explanation of childhood causes or hidden motives. If the client says no, withdraw or revise the guess and follow what they tell you. A correction is useful information, not proof the original guess was right.",
       "marker": "The client’s words, expression, tone, or unfinished account suggest a feeling, need, or meaning they have not yet articulated. There are enough present cues for a small guess, with room for a different answer. A correction of a prior guess calls for receiving it and withdrawing or revising the guess.",
       "aim": "Help unstated experience take form while keeping the client the authority on what fits.",
       "practiceFocus": "Acknowledge what is expressed, offer one grounded guess where useful, and accept correction.",

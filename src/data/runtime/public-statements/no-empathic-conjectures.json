@@ -3,7 +3,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -15,7 +15,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -27,7 +27,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -39,7 +39,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -51,7 +51,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -63,7 +63,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -75,31 +75,31 @@
     {
       "id": "dp_empathic-conjectures_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Jeg sier til meg selv at andre har ekte problemer, så jeg burde være takknemlig.",
-      "suggestion": "Du gjør smerten mindre før noen andre kan gjøre det; jeg gjetter at du kanskje beskytter deg mot å bli avfeid."
+      "suggestion": "Du sier til deg selv at andre har ekte problemer. Jeg lurer på om det å la din egen smerte telle vekker en frykt for å bli avfeid."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Jeg har skrevet en unnskyldning til ham tre ganger denne uken, selv om jeg ikke vet hva jeg egentlig gjorde galt.",
-      "suggestion": "Unnskyldningen gir deg noe konkret å reparere; jeg lurer på om det å finne feil hos deg selv kjennes mindre hjelpeløst enn å ikke vite hvorfor han dro."
+      "suggestion": "Jeg lurer på om det å finne noe å be om unnskyldning for ville gi deg en måte å forstå bruddet på, fremfor å bli stående uten å vite."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -111,7 +111,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -123,7 +123,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -135,7 +135,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -149,7 +149,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -161,7 +161,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -173,19 +173,19 @@
     {
       "id": "dp_empathic-conjectures_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Kona mi sier at jeg er hard, og jeg sier at jeg bare er ærlig.",
-      "suggestion": "Ærlighet er det tryggere stedet å stå; jeg lurer på om det å mykne ville bringe deg nærmere skyld."
+      "suggestion": "Når hun sier at du er hard, lurer jeg på om du kjenner deg dømt og vil at din side skal bli hørt."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -197,7 +197,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -209,7 +209,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -221,7 +221,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -233,7 +233,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -245,7 +245,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -257,7 +257,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -269,7 +269,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -281,7 +281,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -295,7 +295,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -307,7 +307,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -319,7 +319,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -331,7 +331,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -343,7 +343,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -355,7 +355,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -367,7 +367,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -379,7 +379,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -391,7 +391,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -403,7 +403,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -415,7 +415,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -427,7 +427,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -441,7 +441,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -453,7 +453,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -465,7 +465,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -477,7 +477,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -489,7 +489,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -501,7 +501,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -513,7 +513,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -525,7 +525,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -537,7 +537,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -549,7 +549,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -561,7 +561,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -573,7 +573,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -585,7 +585,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -597,7 +597,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -609,7 +609,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -621,7 +621,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -633,7 +633,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -645,7 +645,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -657,7 +657,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -669,7 +669,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -681,7 +681,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -693,7 +693,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -705,7 +705,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -717,7 +717,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -729,7 +729,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -741,7 +741,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -753,19 +753,19 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Bestemt] Jeg trenger ikke kåpen for å holde fast i henne. Jeg liker hvordan den får gangen til å se ut.",
-      "suggestion": "Da trenger jeg ikke lete etter en skjult grunn. Er en kjent gang noe du setter pris på, eller bare hvordan den ser ut?",
+      "text": "[Korrigerer terapeutens gjetning] Jeg trenger ikke kåpen for å holde fast i henne. Jeg liker hvordan den får gangen til å se ut.",
+      "suggestion": "Der tok jeg feil. Du liker hvordan den ser ut i gangen. Vi kan la det være med det.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -777,19 +777,19 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg er sint på Eva i dag. Nei, ikke fordi hun døde.",
-      "suggestion": "Kan det handle om noe mellom dere som aldri ble hørt? Eller er sinnet et annet sted?",
+      "suggestion": "Da handler det ikke om at hun døde. Vi kan bli ved det du er sint for i dag.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -801,7 +801,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -813,7 +813,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -825,19 +825,19 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Oppmerksom] Lettelse er ikke én ting. Det var mindre bekymring for henne og færre krav til meg.",
-      "suggestion": "Kanskje skylden griper delen om din egen hvile mer enn lettelsen for henne. Stemmer det?",
+      "suggestion": "Jeg lurer på om det er vanskeligere å si høyt det som gjelder lettelsen for deg selv enn lettelsen for henne.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -849,7 +849,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -861,7 +861,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -875,7 +875,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -887,7 +887,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -899,7 +899,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -911,7 +911,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -923,7 +923,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -935,19 +935,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Urolig] Jeg sier fort ja når noen spør om det går bra.",
-      "suggestion": "Kan du prøve å slippe å måtte forklare hele dagen?",
+      "suggestion": "Jeg lurer på om det raske ja-et gjør at du slipper å forklare hvordan du egentlig har det.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -959,7 +959,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -971,7 +971,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -983,7 +983,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -995,7 +995,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1007,7 +1007,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1019,19 +1019,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Raskt] Jeg kan liste opp akkurat hva Alex gjorde. Jeg kan ikke forklare hvorfor jeg ble stille.",
-      "suggestion": "Kanskje hjelpen var nyttig, mens det å ikke bli spurt fikk deg til å føle deg mindre inkludert?",
+      "suggestion": "Jeg lurer på om det Alex gjorde, fikk deg til å føle at ønskene dine ikke var tatt med i betraktningen.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1043,7 +1043,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1055,7 +1055,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1067,7 +1067,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1079,7 +1079,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1091,7 +1091,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1103,7 +1103,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1115,7 +1115,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1127,7 +1127,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1139,7 +1139,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1151,7 +1151,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1163,7 +1163,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1175,7 +1175,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1187,31 +1187,31 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Retter] Ikke skamfull over å trenge stolen. Jeg vil bare ikke ha talen som følger med.",
-      "suggestion": "Kanskje den uønskede oppmerksomheten er vanskeligere enn selve stolen?",
+      "text": "[Korrigerer terapeutens gjetning] Jeg skammer meg ikke over å trenge stolen. Jeg vil bare ikke ha talen som følger med.",
+      "suggestion": "Da passer ikke skam over stolen. Det er talen som følger med, du ikke vil ha.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Nøler] Jeg vil at Ella spør. Jeg vet ikke alltid svaret når hun gjør det.",
-      "suggestion": "Kanskje du trenger lov til å ta tid, i tillegg til lov til å velge?",
+      "suggestion": "Kanskje det å få tid til å finne svaret ditt betyr noe, i tillegg til å bli spurt.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1223,7 +1223,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1235,7 +1235,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1247,19 +1247,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Retter] Jeg trenger ikke en lettere hobby. Det var ikke det tegningen handlet om.",
-      "suggestion": "Jeg lurer på om tegningen rommet en del av livet som en erstatning ikke bare kunne fylle?",
+      "text": "[Etter at terapeuten foreslo en lettere hobby; Bestemt] Jeg trenger ikke en lettere hobby. Det var ikke det tegningen handlet om.",
+      "suggestion": "Jeg gikk for raskt til en erstatning. Vi kan bli ved hva tegningen betydde for deg.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1271,7 +1271,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1283,7 +1283,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1295,7 +1295,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1309,19 +1309,19 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Jeg rettet på tegningene etter møtet. Jeg klarte ikke begynne å jobbe.",
+      "text": "[Lavmælt] Etter møtet der Ben kom med den kommentaren, rettet jeg på tegningene. Jeg klarte ikke begynne å jobbe.",
       "suggestion": "Jeg lurer på om kommentaren gjorde det vanskelig å kjenne deg hjemme i ditt eget arbeid?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1333,7 +1333,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1345,7 +1345,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1357,7 +1357,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1369,7 +1369,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1381,7 +1381,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1393,7 +1393,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1405,7 +1405,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1417,19 +1417,19 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg holdt stemmen rolig, og etterpå skalv jeg.",
-      "suggestion": "Jeg lurer på om det å holde møtet i gang lot følelsene vente til etterpå?",
+      "suggestion": "Jeg lurer på om du kjente deg mye mer rystet inni deg enn du kunne vise mens du snakket.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1441,7 +1441,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1453,7 +1453,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1465,7 +1465,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1477,7 +1477,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1489,19 +1489,19 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Urolig] Jeg forklarer hvor glad jeg er i jobben før jeg ber om anerkjennelse.",
-      "suggestion": "Kanskje du er redd beskjeden blir hørt som illojalitet heller enn et rimelig krav?",
+      "text": "[Urolig] Jeg forklarer hvor glad jeg er i jobben før jeg ber om å bli kreditert for designet mitt.",
+      "suggestion": "Kanskje du er redd kravet om å bli kreditert blir hørt som illojalitet heller enn et rimelig krav.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1513,7 +1513,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1525,7 +1525,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1537,7 +1537,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1549,7 +1549,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1561,7 +1561,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1573,7 +1573,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1585,7 +1585,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1597,19 +1597,19 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg gjør kommentaren mildere når jeg forteller. Selv til Lina.",
-      "suggestion": "Jeg lurer på om du gjør det mildere for å skåne Lina, selv om du tror hun kunne hørt det slik det var?",
+      "suggestion": "Jeg lurer på om du forbereder deg på hvordan hun kan reagere hvis du forteller det uten å gjøre det mildere.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1621,19 +1621,19 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Retter] Ikke skamfull over bakgrunnen. Lei av at den er hele presentasjonen.",
-      "suggestion": "Kanskje du vil ha mer valgfrihet om hvilken del av deg som kommer først i samtalen?",
+      "text": "[Korrigerer terapeutens gjetning] Jeg skammer meg ikke over bakgrunnen min. Jeg er lei av at den blir hele presentasjonen.",
+      "suggestion": "Da passer ikke skam over bakgrunnen din. Du er lei av at den blir hele presentasjonen.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1645,7 +1645,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1657,7 +1657,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1669,7 +1669,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1681,31 +1681,31 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Retter] Stillheten var ikke å gi opp. Jeg trengte litt av ettermiddagen til meg.",
-      "suggestion": "Jeg lurer på om stillheten vernet tid du ikke ville at dette tok?",
+      "text": "[Etter at terapeuten tolket stillheten som å gi opp; Bestemt] Stillheten var ikke å gi opp. Jeg trengte litt av ettermiddagen til meg.",
+      "suggestion": "Der tok jeg feil. Å være stille var et valg for å beholde litt av ettermiddagen til deg selv.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Mykt] Jeg ønsket et enkelt «jeg merket det». Det lange svaret gjorde meg sliten.",
-      "suggestion": "Kanskje den enkle anerkjennelsen betydde mer enn å få en ny tolkning?",
+      "suggestion": "Kunne den enkle anerkjennelsen gitt en følelse av å bli hørt, uten at du måtte ta inn flere ord?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1717,7 +1717,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1729,7 +1729,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v10",
+      "revision": "2026-12-10-v11",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
