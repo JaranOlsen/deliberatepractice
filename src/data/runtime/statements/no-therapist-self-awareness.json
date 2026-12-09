@@ -3,7 +3,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -15,19 +15,19 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Nervøs] Jeg er glad for at jeg bestilte denne timen, men jeg er også nervøs, for jeg har egentlig aldri gått i terapi før. En del av meg er redd for at jeg bare kommer til å sitte her og snakke om ham i en time, og at du tenker at dette ikke er et ordentlig problem. En annen del er redd for at hvis jeg begynner å snakke, kommer jeg til å gråte og ikke klare å stoppe.",
-      "suggestion": "[Selvbevissthet] Jeg merker en trang til å berolige henne raskt og strukturere timen for henne. Jeg stopper litt opp og legger merke til pusten før jeg lar trangen styre det jeg gjør."
+      "suggestion": "[Selvbevissthet] Jeg merker en trang til å berolige henne raskt og strukturere timen for henne. Jeg stopper litt opp og legger merke til pusten, fremfor å la trangen styre det jeg gjør."
     },
     {
       "id": "dp_therapist-self-awareness_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -39,7 +39,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -51,7 +51,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -63,7 +63,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -75,7 +75,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -87,7 +87,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -99,19 +99,19 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Jeg følger med på ansiktet ditt mens jeg snakker, og hvis du ser alvorlig ut, begynner jeg å lure på om jeg har sagt for mye. Jeg vet at du sikkert bare lytter, men jeg blir opptatt av å ikke gjøre deg utilpass. Da mister jeg tråden, fordi jeg sjekker om du fortsatt tåler meg.",
-      "suggestion": "[Selvbevissthet] Jeg merker den uvante følelsen av å bli passet på av klienten og et ønske om å bevise at jeg er komfortabel; jeg ville forankret den reaksjonen før jeg sier noe."
+      "suggestion": "[Selvbevissthet] Jeg merker uro for hvordan jeg fremstår og et ønske om å bevise at jeg er komfortabel. Jeg kan kjenne igjen dette som mine reaksjoner, uten å anta at de forteller meg hva hun trenger."
     },
     {
       "id": "dp_therapist-self-awareness_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -123,7 +123,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -135,7 +135,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -149,7 +149,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -161,7 +161,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -173,7 +173,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -185,7 +185,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -197,7 +197,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -209,7 +209,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -221,19 +221,19 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Fast] Hvis vi ikke fikser temperamentet mitt raskt, begynner jeg å føle at jeg mislykkes i terapi også. Det høres sikkert ut som om jeg vurderer deg, men jeg vurderer meg selv først. Jeg kom hit fordi jeg ikke vil skremme familien min, og hvis jeg fortsetter å reagere likt, lurer jeg på om jeg bare er dårlig på dette også, som alt annet følelsesmessig.",
-      "suggestion": "[Selvbevissthet] Jeg merker prestasjonspresset flytte seg inn i meg, som om jeg må vise fremgang raskt; jeg ville navngitt presset inni meg og senket pusten."
+      "suggestion": "[Selvbevissthet] Jeg merker et press i meg selv om å vise rask fremgang. Jeg kan sette ord på presset for meg selv og fortsette å lytte, uten å love resultater for å lette det."
     },
     {
       "id": "dp_therapist-self-awareness_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -245,7 +245,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -257,19 +257,19 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Hvis jeg slipper opp bare litt, går folk over meg. Jeg har sett det skje på jobb og hjemme. Noen presser, jeg prøver å holde meg rolig, og plutselig er jeg den som viker mens de bestemmer hva som skjer videre. Jeg hater den følelsen. Det er som om alle kan se at jeg har tapt posisjon før jeg engang vet hva jeg føler.",
-      "suggestion": "[Selvbevissthet] Jeg merker at skuldrene mine spenner seg og en trang til å roe ham ned; jeg ville brukt den spenningen som informasjon om trykket i rommet."
+      "suggestion": "[Selvbevissthet] Jeg merker at skuldrene mine spenner seg og får lyst til å roe ham ned. Det forteller meg at jeg blir anspent, men slår ikke fast hva han føler eller har til hensikt. Jeg kan merke det mens jeg lytter."
     },
     {
       "id": "dp_therapist-self-awareness_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -281,21 +281,21 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "case_matrix_expansion"
       ],
       "text": "[Saklig] Jeg har laget et regneark over alle kranglene denne måneden. Jeg tenkte du kunne finne mønsteret og fortelle meg nøyaktig hva jeg skal endre.",
-      "suggestion": "[Selvbevissthet] Jeg merker at jeg går inn i ekspertrollen og liker å være nyttig. Jeg kan legge merke til det før jeg blir med på kravet om en perfekt løsning."
+      "suggestion": "[Selvbevissthet] Jeg merker at jeg går inn i ekspertrollen og liker å være nyttig. Jeg kan legge merke til det uten å anta at det praktiske ønsket hans krever et perfekt svar fra meg."
     }
   ],
   "case-jason": [
     {
       "id": "dp_therapist-self-awareness_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -307,31 +307,31 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Blank] Jeg blir blank igjen. Jeg hadde ting i hodet ute på venterommet, men nå som du ser på meg, er de borte. Jeg kjenner at jeg prøver å gjette om du kjeder deg eller er skuffet. Så blir jeg enda mer blank, fordi jeg følger med på ansiktet ditt i stedet for å huske hva jeg ville si.",
-      "suggestion": "[Selvbevissthet] Jeg merker press om å berolige ham og redde stillheten; jeg ville bare beskrevet trangen til å fylle rommet hvis det hjalp meg å være oppmerksom."
+      "suggestion": "[Selvbevissthet] Jeg merker et press om å berolige ham og fylle stillheten. Jeg kan sette ord på trangen for meg selv og fortsette å lytte; jeg trenger ikke dele den med ham."
     },
     {
       "id": "dp_therapist-self-awareness_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Ikke få meg til å lukke øynene. Jeg vet at folk gjør mindfulness og kroppsting i terapi, men når jeg lukker øynene, føler jeg meg latterlig, som om jeg framfører avslapning mens du ser på at jeg mislykkes. Så begynner jeg å lure på hvordan ansiktet mitt ser ut, og hele greia blir verre i stedet for roligere.",
-      "suggestion": "[Selvbevissthet] Jeg merker litt flauhet og et ønske om å justere øvelsen med en gang; jeg ville fulgt med på ønsket om å få ubehaget til å forsvinne."
+      "suggestion": "[Selvbevissthet] Jeg merker flauhet over at øvelsen kan ha kjentes utleverende, og et ønske om å få ubehaget til å forsvinne. Jeg kan eie reaksjonen min og samtidig respektere at han vil ha øynene åpne."
     },
     {
       "id": "dp_therapist-self-awareness_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -343,7 +343,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -355,7 +355,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -367,7 +367,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -379,19 +379,19 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Jeg flyttet hit for jobb, og folk snakker som om de allerede kjenner reglene. De spøker raskere, avbryter mer, og virker som om de vet når det er greit å hive seg på. Der jeg vokste opp, ventet folk lenger og presset seg ikke inn i samtaler. Jeg føler meg bakpå før jeg åpner munnen, og så hører jeg at jeg høres stiv ut.",
-      "suggestion": "[Selvbevissthet] Jeg merker nysgjerrighet på den kulturelle tilpasningen og et drag mot å coache ham sosialt; jeg ville holdt rådimpulsen privat og blitt ved min egen usikkerhet."
+      "suggestion": "[Selvbevissthet] Jeg merker lite følelsesmessig reaksjon akkurat nå. Jeg kan være nysgjerrig og oppmerksom uten å finne på en følelse eller anta at jeg allerede forstår de sosiale reglene han beskriver."
     },
     {
       "id": "dp_therapist-self-awareness_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -403,7 +403,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -415,7 +415,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -427,7 +427,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -441,19 +441,19 @@
     {
       "id": "dp_therapist-self-awareness_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Jeg prøvde å lage mat til meg selv denne uken og ble stående og stirre på stekepannen som om jeg trengte at noen fortalte meg hvert steg. Det var bare egg, ikke noe komplisert. Jeg tenkte: Hva slags voksen klarer ikke å lage middag? Så hørte jeg stemmen til eksen min i hodet, han som sa at jeg gjør alt vanskeligere enn det trenger å være, og jeg bare slo av komfyren.",
-      "suggestion": "[Selvbevissthet] Jeg merker ømhet og en redningstrang rundt den voksne skammen hennes; jeg ville fulgt trangen til å gjøre oppgaven liten og samtidig vært oppmerksom på min egen tristhet."
+      "suggestion": "[Selvbevissthet] Jeg merker ømhet og en trang til å forsikre henne om at matlagingen var enkel. Jeg kan kjenne igjen trangen uten å bagatellisere hvor vanskelig øyeblikket var for henne."
     },
     {
       "id": "dp_therapist-self-awareness_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -465,7 +465,7 @@
     {
       "id": "dp_therapist-self-awareness_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -477,7 +477,7 @@
     {
       "id": "dp_therapist-self-awareness_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -489,7 +489,7 @@
     {
       "id": "dp_therapist-self-awareness_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -501,7 +501,7 @@
     {
       "id": "dp_therapist-self-awareness_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -513,7 +513,7 @@
     {
       "id": "dp_therapist-self-awareness_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -525,19 +525,19 @@
     {
       "id": "dp_therapist-self-awareness_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Langsomt og flatt] Når terapeuter presser, stenger jeg ned, og så oppfører de seg som om jeg gjør motstand. Det rare er at jeg fortsatt kan nikke og svare på spørsmål, men inni meg er jeg borte. Så skriver de ting som på vakt eller unnvikende, og jeg føler at jeg har mislyktes i terapi ved å beskytte meg selv. Jeg vil ikke at det skal skje her.",
-      "suggestion": "[Selvbevissthet] Jeg merker forsvar på vegne av terapi og et ønske om å reparere terapeuter som gruppe; jeg ville holdt den reaksjonen privat og blitt ved kroppssvaret mitt."
+      "suggestion": "[Selvbevissthet] Jeg merker at jeg vil forsvare terapeuter og gjenopprette tilliten hennes til yrkesgruppen. Jeg kan beholde ønsket for meg selv uten å argumentere mot det hun har opplevd."
     },
     {
       "id": "dp_therapist-self-awareness_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -549,31 +549,31 @@
     {
       "id": "dp_therapist-self-awareness_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Flatt og på vakt] Å holde alt under kontroll kjennes tryggere enn å finne ut hva som ligger under. Jeg kan lage lister, ta ekstravakter, holde huset rent nok og helle opp et glass vin om kvelden. Ingenting av det er ideelt, men det er forutsigbart. Hvis vi begynner å åpne ting, vet jeg ikke hva som skjer etter at jeg går ut av kontoret ditt.",
-      "suggestion": "[Selvbevissthet] Jeg merker respekt for kontrollen og bekymring for unngåelsen; jeg ville holdt begge reaksjonene uten å la bekymringen bli til press."
+      "suggestion": "[Selvbevissthet] Jeg merker respekt for det som hjelper henne å mestre hverdagen, og uro for om vi finner en nyttig vei videre. Jeg kan eie den uroen uten å anta at varsomheten hennes er et problem som må overvinnes."
     },
     {
       "id": "dp_therapist-self-awareness_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "case_matrix_expansion"
       ],
       "text": "[Flatt] Jeg er sykepleier. Jeg sitter hos folk som skal dø og gjør det som trengs. Her føler jeg meg merkelig ubrukelig når du spør om jeg er trist.",
-      "suggestion": "[Selvbevissthet] Jeg merker beundring for kompetansen hennes og en trang til å forklare forskjellen. Jeg kan romme reaksjonene uten å skjule min egen usikkerhet bak en forklaring."
+      "suggestion": "[Selvbevissthet] Jeg merker lite følelse i meg selv akkurat nå, selv om jeg følger det hun sier. Jeg kan fortsatt være oppmerksom uten å frembringe beundring eller tristhet for å passe med et eksempel."
     },
     {
       "id": "dp_therapist-self-awareness_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -587,7 +587,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -599,7 +599,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -611,7 +611,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -623,7 +623,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -635,7 +635,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -647,7 +647,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -659,7 +659,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -671,7 +671,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -683,7 +683,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -695,7 +695,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -707,7 +707,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -719,7 +719,7 @@
     {
       "id": "dp_therapist-self-awareness_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -733,19 +733,19 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Jeg svidde middagen etter en lang dag og endte med å gråte i spiskammeret der guttene ikke kunne se meg. Det var en så liten ting, men jeg tenkte: Hva slags mor klarer ikke engang pasta? Så husket jeg at eksen min sa at jeg gjør alt kaotisk, og jeg kjente at han kanskje hadde rett. Jeg vet det høres dramatisk ut.",
-      "suggestion": "[Selvbevissthet] Jeg merker et ønske om å frikjenne henne raskt og beskytte henne mot skam; jeg ville kjent den ømheten uten å skynde meg å fjerne den."
+      "suggestion": "[Selvbevissthet] Jeg merker ømhet og et ønske om raskt å forsikre henne om at hun ikke har gjort noe galt. Jeg kan være oppmerksom på ønsket uten å skynde meg å få skammen hennes til å forsvinne."
     },
     {
       "id": "dp_therapist-self-awareness_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -757,7 +757,7 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -769,19 +769,19 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Skyldpreget] Hvis jeg hviler mens noen trenger meg, føler jeg meg lat og egoistisk. Selv når jeg setter meg ned, lytter jeg etter klesvask, oppvask, noen som spør hvor noe er. Mannen min sier at jeg skal slappe av, men hvis jeg faktisk slapper av, hoper ting seg opp og så føler jeg meg verre. Jeg vet jeg høres ut som jeg kommer med unnskyldninger, men hvile føles aldri nøytralt.",
-      "suggestion": "[Selvbevissthet] Jeg merker trøtthet i meg selv og en trang til å utfordre regelen; jeg ville holdt trangen tilbake og fulgt tyngden hun vekker."
+      "suggestion": "[Selvbevissthet] Jeg merker en personlig reaksjon som jeg velger å ikke beskrive for øvingsgruppen. Jeg kan kjenne den igjen som min og være oppmerksom, uten å be henne ta vare på den."
     },
     {
       "id": "dp_therapist-self-awareness_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -793,7 +793,7 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -805,7 +805,7 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -817,7 +817,7 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -829,7 +829,7 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -841,7 +841,7 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -853,19 +853,19 @@
     {
       "id": "dp_therapist-self-awareness_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "case_matrix_expansion"
       ],
       "text": "[Lyst] Jeg tok med litt kake fra skolearrangementet. Du kan sikkert ikke ta imot den. Jeg hadde bare ikke lyst til å komme hit og trenge noe igjen.",
-      "suggestion": "[Selvbevissthet] Jeg merker glede over å bli satt pris på og et ønske om å spare henne for å bli flau. Jeg ville holdt den trangen for meg selv og samtidig vært oppmerksom på grensen."
+      "suggestion": "[Selvbevissthet] Jeg merker glede over å bli satt pris på og et ønske om å spare henne for å bli flau. Jeg kan beholde reaksjonene for meg selv; de avgjør ikke om det er passende å ta imot gaven."
     },
     {
       "id": "dp_therapist-self-awareness_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -879,7 +879,7 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -891,7 +891,7 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -903,7 +903,7 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -915,19 +915,19 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Panisk] Når tomheten blir skarp, vil jeg skade meg selv så den stopper. Jeg sier det ikke for å skremme deg. Jeg sier det fordi hvis jeg ikke sier det, kommer jeg til å sitte her og late som jeg er normal og så dra hjem med det. En del av meg vil at du skal reagere så jeg vet at det betyr noe, og en del er livredd for at du skal overreagere og sende meg bort.",
-      "suggestion": "[Selvbevissthet] Jeg kjenner frykt i magen og hastverk mot sikkerhetshåndtering; jeg ville navngitt hastverket inni meg, slik at neste steg blir rolig og ikke panisk."
+      "suggestion": "[Selvbevissthet] Jeg merker frykt i magen og en trang til å ta over. Jeg kan kjenne igjen hastverket samtidig som jeg er oppmerksom på risikoen; jeg trenger ikke være helt rolig før jeg tar et nødvendig steg for sikkerheten."
     },
     {
       "id": "dp_therapist-self-awareness_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -939,7 +939,7 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -951,7 +951,7 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -963,31 +963,31 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Flørtende og redd] Noen ganger ser jeg for meg hvordan det ville vært hvis du møtte meg utenfor terapi og faktisk ville ha meg. Jeg håper du ikke freaker ut. Jeg vet at dette er terapi, men jeg legger også merke til hva du har på deg og lurer på om du noen gang synes jeg er attraktiv. En del av meg vil at du skal si nei så jeg kan slutte å håpe, og en del vil at du skal nøle.",
-      "suggestion": "[Selvbevissthet] Jeg merker smiger, alarm og et ønske om å gjemme meg bak profesjonalitet; jeg ville holdt private reaksjoner for meg selv når de ikke tjener trygghet og tydelige grenser."
+      "suggestion": "[Selvbevissthet] Jeg merker at jeg føler meg smigret og urolig, og får lyst til å unngå temaet. Jeg kan beholde mine personlige følelser for meg selv og merke enhver trang til å viske ut den profesjonelle grensen. Det jeg trenger hjelp med, kan jeg ta opp i veiledning."
     },
     {
       "id": "dp_therapist-self-awareness_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Redd og skamfull] Jeg føler meg skitten på grunn av det som ble gjort mot meg. Jeg vet at folk sier at det ikke var min skyld, og jeg kan gjenta den setningen som lekser, men den treffer ikke følelsen. Når jeg ser for meg at du vet flere detaljer, begynner jeg å følge med på ansiktet ditt for den minste endring. Hvis du blunker annerledes, kommer jeg til å tenke at du prøver å skjule avsky, selv om du fortsatt er vennlig.",
-      "suggestion": "[Selvbevissthet] Jeg merker sorg, beskyttertrang og en sterk trang til å vaske bort skammen med beroligelse; jeg ville kjent trangen og ikke skyndet meg å korrigere følelsen hennes."
+      "suggestion": "[Selvbevissthet] Jeg merker sorg, beskyttertrang og et ønske om å berolige henne til skammen forsvinner. Jeg kan kjenne igjen trangen uten å anta at jeg kan rette på følelsen hennes eller be henne håndtere min."
     },
     {
       "id": "dp_therapist-self-awareness_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -999,7 +999,7 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1011,7 +1011,7 @@
     {
       "id": "dp_therapist-self-awareness_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1025,7 +1025,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1037,19 +1037,19 @@
     {
       "id": "dp_therapist-self-awareness_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Avvisende] Suksessen min taler for seg. Kona mi sier at jeg er kald, men hun nyter også godt av livet standardene mine har skapt. Hun overreagerer når hun ikke klarer å henge med, og så skal jeg visst beklage at jeg er den kompetente. Jeg vet at det høres arrogant ut, men jeg er lei av å bli straffet for å fungere bedre enn de som kritiserer meg.",
-      "suggestion": "[Selvbevissthet] Jeg merker vurdering og et ønske om å diskutere arrogansen; jeg ville markert reaksjonen privat, så den ikke blir et skjult motangrep."
+      "suggestion": "[Selvbevissthet] Jeg merker irritasjon og et ønske om å argumentere mot fremstillingen hans. Jeg kan eie reaksjonene uten å ta dem som bevis på hva slags person han er."
     },
     {
       "id": "dp_therapist-self-awareness_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1061,7 +1061,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1073,7 +1073,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1085,7 +1085,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1097,7 +1097,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1109,7 +1109,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1121,7 +1121,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1133,7 +1133,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_therapist-self-awareness_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1157,33 +1157,33 @@
     {
       "id": "dp_therapist-self-awareness_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "case_matrix_expansion"
       ],
       "text": "[Kjølig] Jeg sjekket kvalifikasjonene dine igjen. Det er ikke personlig. Hvis noen skal se meg på mitt verste, må jeg vite at de ikke bruker meg til å lære.",
-      "suggestion": "[Selvbevissthet] Jeg kjenner meg blottstilt og får lyst til å ramse opp kvalifikasjonene mine. Jeg kan merke forsvarsimpulsen og holde behovet for å imponere ute av svaret."
+      "suggestion": "[Selvbevissthet] Jeg kjenner meg blottstilt og får lyst til å ramse opp kvalifikasjonene mine for å lette følelsen. Jeg kan merke forsvarsimpulsen og skille den fra hans berettigede behov for riktig informasjon om kvalifikasjonene mine."
     }
   ],
   "case-marcus": [
     {
       "id": "dp_therapist-self-awareness_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
-      "text": "[Langsomt og flatt] Jeg sier at det går bra fordi jeg ikke vet hva annet du vil ha fra meg. Bra er ikke bra, men det er nøyaktig nok. Jeg stod opp, gikk på jobb, kom hit. Det er mer enn noen dager. Når terapeuter fortsetter å spørre hva bra betyr, begynner det å kjennes som om de vil at jeg skal produsere noe for dem, og jeg har ikke så mye å produsere.",
+      "text": "[Langsomt og flatt] Jeg sier at det går greit fordi jeg ikke vet hva annet du vil ha fra meg. Greit er ikke det samme som bra, men det er presist nok. Jeg stod opp, gikk på jobb, kom hit. Det er mer enn jeg klarer enkelte dager. Når terapeuter fortsetter å spørre hva greit betyr, begynner det å kjennes som om de vil at jeg skal produsere noe for dem, og jeg har ikke så mye å produsere.",
       "suggestion": "[Selvbevissthet] Jeg merker ubehag med flatheten og et drag mot å få ham til å produsere mer; jeg ville fulgt draget som mitt og latt rommet få være sparsomt."
     },
     {
       "id": "dp_therapist-self-awareness_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1195,19 +1195,19 @@
     {
       "id": "dp_therapist-self-awareness_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Hyperårvåken] Mareritt er bare en del av det, og jeg vil ikke at du gjør et stort nummer ut av det. Hvis jeg forteller én detalj, lener folk seg vanligvis fram som om de venter på filmversjonen. Så må jeg håndtere ansiktet deres mens jeg allerede er tilbake der. Jeg sover dårlig, våkner og sjekker rommet, og så går jeg på jobb. Det er hele rapporten.",
-      "suggestion": "[Selvbevissthet] Jeg merker bekymring, nysgjerrighet og at jeg lener meg fram inni meg; jeg ville brukt den bevisstheten til å stoppe meg selv fra å be om filmversjonen av traumet."
+      "suggestion": "[Selvbevissthet] Jeg merker bekymring og nysgjerrighet, og at jeg lener meg frem. Jeg kan merke trangen til å spørre etter detaljer og respektere det han ikke vil beskrive."
     },
     {
       "id": "dp_therapist-self-awareness_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1219,7 +1219,7 @@
     {
       "id": "dp_therapist-self-awareness_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1231,7 +1231,7 @@
     {
       "id": "dp_therapist-self-awareness_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_therapist-self-awareness_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1255,31 +1255,31 @@
     {
       "id": "dp_therapist-self-awareness_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Hyperårvåken] Kan vi holde oss til praktiske tips? Følelser gjør dette for løst, og løst kjennes utrygt. Hvis det finnes en plan, kan jeg følge den. Hvis vi bare begynner å utforske, må jeg følge med på deg, døra, kroppen min, det minnet som eventuelt dukker opp, og om jeg fortsatt kan kjøre hjem etterpå. Struktur er ikke at jeg er vanskelig. Det er sånn jeg blir her.",
-      "suggestion": "[Selvbevissthet] Jeg merker lettelse over det konkrete ønsket og bekymring for at struktur kan unngå følelser; jeg ville holdt begge reaksjonene uten å argumentere for dybde."
+      "suggestion": "[Selvbevissthet] Jeg merker lettelse over det konkrete ønsket hans og en uro for at jeg burde arbeide dypere. Jeg kan kjenne igjen uroen som min uten å behandle strukturen han trenger som unngåelse."
     },
     {
       "id": "dp_therapist-self-awareness_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Stille og på vakt] På vei hit så jeg en lastebil og tenkte: Hvis jeg svingte inn i den, ville i det minste bråket stoppe. Jeg svingte ikke. Jeg fortsatte å kjøre. Jeg sier det fordi det virker dumt å late som jeg ikke tenkte det, men jeg vil ikke at du skal få panikk eller begynne å behandle meg som skjør. Jeg har hatt tanker før. Jeg er fortsatt her.",
-      "suggestion": "[Selvbevissthet] Jeg merker frykt, hastverk og et drag mot å ta over sikkerheten; jeg ville stødiggjort kroppen først, så jeg kan møte risiko uten panikk eller kollaps."
+      "suggestion": "[Selvbevissthet] Jeg merker frykt, hastverk og en trang til å ta over. Jeg kan være oppmerksom på aktiveringen min mens jeg møter risikoen; jeg må ikke bruke refleksjon til å utsette nødvendig vurdering eller handling for sikkerheten."
     },
     {
       "id": "dp_therapist-self-awareness_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_therapist-self-awareness_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -1303,7 +1303,7 @@
     {
       "id": "dp_therapist-self-awareness_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",

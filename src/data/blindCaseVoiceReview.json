@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T11:28:42.671Z",
-  "revision": "2026-12-09-v9",
+  "generatedAt": "2026-12-09T12:08:33.025Z",
+  "revision": "2026-12-09-v10",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -34,11 +34,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Ashamed] I burned dinner after a long day and ended up crying in the pantry where the boys would not see me. It was such a small thing, but I kept thinking, What kind of mother cannot even manage pasta? Then I remembered my ex saying I make everything chaotic, and I felt like maybe he was right. I know it sounds dramatic.",
-            "response": "[Self-awareness] I notice a wish to absolve her quickly and protect her from shame; I would feel that tenderness without rushing to remove it."
+            "response": "[Self-awareness] I notice tenderness and a wish to absolve her quickly. I can stay aware of that wish without rushing to make her shame disappear."
           },
           "no": {
             "statement": "[Skamfull] Jeg svidde middagen etter en lang dag og endte med å gråte i spiskammeret der guttene ikke kunne se meg. Det var en så liten ting, men jeg tenkte: Hva slags mor klarer ikke engang pasta? Så husket jeg at eksen min sa at jeg gjør alt kaotisk, og jeg kjente at han kanskje hadde rett. Jeg vet det høres dramatisk ut.",
-            "response": "[Selvbevissthet] Jeg merker et ønske om å frikjenne henne raskt og beskytte henne mot skam; jeg ville kjent den ømheten uten å skynde meg å fjerne den."
+            "response": "[Selvbevissthet] Jeg merker ømhet og et ønske om raskt å forsikre henne om at hun ikke har gjort noe galt. Jeg kan være oppmerksom på ønsket uten å skynde meg å få skammen hennes til å forsvinne."
           }
         }
       ]
@@ -93,11 +93,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Flat] I'm a nurse. I sit with people who are dying and do what needs doing. Here, being asked whether I'm sad makes me feel strangely useless.",
-            "response": "[Self-awareness] I notice admiration for her competence and an urge to explain the difference. I can hold those reactions without hiding my uncertainty behind an explanation."
+            "response": "[Self-awareness] I notice little feeling in myself at this moment, although I am following what she says. I can remain attentive without manufacturing admiration or sadness to match an example."
           },
           "no": {
             "statement": "[Flatt] Jeg er sykepleier. Jeg sitter hos folk som skal dø og gjør det som trengs. Her føler jeg meg merkelig ubrukelig når du spør om jeg er trist.",
-            "response": "[Selvbevissthet] Jeg merker beundring for kompetansen hennes og en trang til å forklare forskjellen. Jeg kan romme reaksjonene uten å skjule min egen usikkerhet bak en forklaring."
+            "response": "[Selvbevissthet] Jeg merker lite følelse i meg selv akkurat nå, selv om jeg følger det hun sier. Jeg kan fortsatt være oppmerksom uten å frembringe beundring eller tristhet for å passe med et eksempel."
           }
         },
         {

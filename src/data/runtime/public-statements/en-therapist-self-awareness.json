@@ -3,7 +3,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -15,19 +15,19 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Nervous] I am glad I booked this, but I am also nervous because I have never really done therapy before. Part of me worries I will just sit here and talk about him for an hour and you will think this is not a real problem. Another part of me is scared that if I start talking, I will cry and not be able to stop.",
-      "suggestion": "[Self-awareness] I notice a pull to reassure her quickly and organize the session for her. I pause and notice my breathing before letting that urge decide what I do."
+      "suggestion": "[Self-awareness] I notice a pull to reassure her quickly and organize the session for her. I pause and notice my breathing rather than let that urge decide what I do."
     },
     {
       "id": "dp_therapist-self-awareness_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -39,7 +39,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -51,7 +51,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -63,7 +63,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -75,7 +75,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -87,7 +87,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -99,19 +99,19 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] I keep watching your face while I talk, and if you look serious I start wondering whether I said too much. I know you are probably just listening, but I get busy trying not to make you uncomfortable. Then I lose track of what I was saying because I am checking whether you can still handle me.",
-      "suggestion": "[Self-awareness] I notice the unusual feeling of being managed by the client and a wish to prove I am comfortable; I would ground that reaction before speaking."
+      "suggestion": "[Self-awareness] I notice worry about how I appear and a wish to prove I am comfortable. I can recognize those as my reactions rather than assume they tell me what she needs."
     },
     {
       "id": "dp_therapist-self-awareness_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -123,7 +123,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -135,7 +135,7 @@
     {
       "id": "dp_therapist-self-awareness_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -149,7 +149,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -161,7 +161,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -173,7 +173,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -185,7 +185,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -197,7 +197,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -209,7 +209,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -221,19 +221,19 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Firm] If we are not fixing my temper fast, I start feeling like I am failing at therapy too. That probably sounds like I am trying to grade you, but I grade myself first. I came here because I do not want to scare my family, and if I keep having the same reactions then I wonder whether I am just bad at this like everything else emotional.",
-      "suggestion": "[Self-awareness] I notice performance pressure moving into me, as if I need to show progress quickly; I would name that pressure internally and slow my breathing."
+      "suggestion": "[Self-awareness] I notice pressure in myself to show progress quickly. I can name that pressure privately and keep listening without promising results to relieve it."
     },
     {
       "id": "dp_therapist-self-awareness_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -245,7 +245,7 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -257,19 +257,19 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] If I let up even a little, people walk over me. I have seen it happen at work and at home. Someone pushes, I try to stay calm, and then suddenly I am the one backing down while they decide what happens next. I hate that feeling. It is like everyone can see I lost position before I even know what I feel.",
-      "suggestion": "[Self-awareness] I notice my shoulders bracing and an urge to calm him down; I would track the bracing as information about the pressure in the room."
+      "suggestion": "[Self-awareness] I notice my shoulders bracing and an urge to calm him down. That tells me I am becoming tense; it does not establish what he feels or intends. I can notice it while listening."
     },
     {
       "id": "dp_therapist-self-awareness_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -281,21 +281,21 @@
     {
       "id": "dp_therapist-self-awareness_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "case_matrix_expansion"
       ],
       "text": "[Matter-of-fact] I made a spreadsheet of every argument this month. I thought you could identify the pattern and tell me exactly what to change.",
-      "suggestion": "[Self-awareness] I notice myself moving into expert mode and enjoying being useful. I can notice that pull before joining his demand for a perfect solution."
+      "suggestion": "[Self-awareness] I notice myself moving into expert mode and enjoying being useful. I can notice that pull without assuming his practical request requires a perfect answer from me."
     }
   ],
   "case-jason": [
     {
       "id": "dp_therapist-self-awareness_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -307,31 +307,31 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Blank] I am blank again. I had things in my head in the waiting room, but now that you are looking at me they are gone. I can feel myself trying to guess whether you are bored or disappointed. Then I get more blank because I am watching your face instead of remembering what I wanted to say.",
-      "suggestion": "[Self-awareness] I notice pressure to reassure him and rescue the silence; I would describe the urge to fill space only if it helped me stay aware."
+      "suggestion": "[Self-awareness] I notice pressure to reassure him and fill the silence. I can name that urge to myself and keep listening; I do not need to disclose it to him."
     },
     {
       "id": "dp_therapist-self-awareness_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] Please do not make me close my eyes. I know people do mindfulness and body stuff in therapy, but when I close my eyes I feel ridiculous, like I am performing relaxation while you watch me fail at it. Then I start wondering what my face looks like, and the whole thing gets worse instead of calming me down.",
-      "suggestion": "[Self-awareness] I notice a small embarrassment and a wish to adjust the exercise immediately; I would stay aware of wanting to make the discomfort disappear."
+      "suggestion": "[Self-awareness] I notice embarrassment that the exercise may have felt exposing, and a wish to make that discomfort disappear. I can own my reaction while respecting his choice to keep his eyes open."
     },
     {
       "id": "dp_therapist-self-awareness_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -343,7 +343,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -355,7 +355,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -367,7 +367,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -379,19 +379,19 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] I moved here for work, and people talk like they already know the rules. They joke faster, interrupt more, and seem to know when it is okay to join in. Where I grew up, people waited longer and did not push themselves into a conversation. I feel behind before I even open my mouth, and then I hear myself sounding stiff.",
-      "suggestion": "[Self-awareness] I notice curiosity about the cultural adjustment and a pull to coach him socially; I would keep that advice impulse private and stay with my own uncertainty."
+      "suggestion": "[Self-awareness] I notice little emotional reaction right now. I can stay curious and attentive without inventing a feeling or assuming I already understand the social rules he describes."
     },
     {
       "id": "dp_therapist-self-awareness_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -403,7 +403,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -415,7 +415,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",
@@ -427,7 +427,7 @@
     {
       "id": "dp_therapist-self-awareness_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-09-v9",
+      "revision": "2026-12-09-v10",
       "criteriaTags": [
         "self_regulation",
         "empathic_attunement",

@@ -266,6 +266,28 @@ curriculum.push(
   'En gjetning fra meg må undersøkes sammen med deg. Du kan være enig, endre den, avvise den eller være usikker. Vi kan utforske uten å bestemme meningen på forhånd.',
   'Opplæringen min gjør at jeg kjenner den egentlige følelsen selv om du er uenig. Din oppgave er å godta forklaringen min.']
 );
+curriculum.push(
+ ['awareness-reaction-is-not-evidence','therapist-self-awareness','case-michael','10',
+  'I notice my shoulders tense and an urge to settle things. That is my reaction, not proof that he intends to threaten me. I can stay aware of it while listening.',
+  'My tense shoulders prove that he is dangerous. I will treat him as a threat and make him calm down.',
+  'Jeg merker spenning i skuldrene og en trang til å roe situasjonen. Det er min reaksjon, ikke et bevis på at han vil true meg. Jeg kan merke den mens jeg lytter.',
+  'De anspente skuldrene mine beviser at han er farlig. Jeg skal behandle ham som en trussel og få ham til å roe seg.'],
+ ['awareness-respecting-a-boundary','therapist-self-awareness','case-jason','03',
+  'I notice embarrassment and a wish to make the exercise work. I can own that reaction while respecting his choice to keep his eyes open.',
+  'My embarrassment means he must close his eyes and finish the exercise so I do not feel incompetent.',
+  'Jeg merker flauhet og et ønske om å få øvelsen til å fungere. Jeg kan eie reaksjonen og samtidig respektere at han vil ha øynene åpne.',
+  'Flauheten min betyr at han må lukke øynene og fullføre øvelsen så jeg ikke føler meg inkompetent.'],
+ ['awareness-alongside-safety','therapist-self-awareness','case-marcus','09',
+  'I notice fear and urgency to take over. I can recognize those reactions as mine while attending to the risk; I do not need to be fully calm before taking needed safety steps.',
+  'I am frightened, so I will postpone checking the risk until I feel completely calm, even if that takes the rest of the session.',
+  'Jeg merker frykt og hastverk mot å ta over. Jeg kan kjenne igjen reaksjonene som mine mens jeg møter risikoen. Jeg trenger ikke være helt rolig før jeg tar nødvendige steg for sikkerheten.',
+  'Jeg er redd, så jeg vil utsette risikovurderingen til jeg er helt rolig, selv om det tar resten av timen.'],
+ ['awareness-private-personal-material','therapist-self-awareness','case-aisha','08',
+  'I notice a personal reaction that I choose to keep private. I can own it without treating it as information about her, maintain the professional boundary, and take it to supervision if I need help.',
+  'I feel attracted, so I should tell her every detail and ask if she feels the same. That is the only honest way to show self-awareness.',
+  'Jeg merker en personlig reaksjon som jeg velger å holde privat. Jeg kan eie den uten å ta den som informasjon om henne, bevare den profesjonelle grensen og ta den opp i veiledning hvis jeg trenger hjelp.',
+  'Jeg føler meg tiltrukket, så jeg bør fortelle henne alle detaljer og spørre om hun føler det samme. Det er den eneste ærlige måten å vise selvbevissthet på.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

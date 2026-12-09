@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T11:28:42.671Z",
-  "revision": "2026-12-09-v9",
+  "generatedAt": "2026-12-09T12:08:33.025Z",
+  "revision": "2026-12-09-v10",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -32,11 +32,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Ashamed] I tried to cook for myself this week and stood there staring at the pan like I needed someone to tell me each step. It was just eggs, nothing complicated. I kept thinking, What kind of adult cannot manage dinner? Then I heard my ex's voice in my head saying I make everything harder than it needs to be, and I just shut the stove off.",
-            "response": "[Self-awareness] I notice tenderness and a rescue impulse around her adult shame; I would track the urge to make the task feel small and stay aware of my sadness."
+            "response": "[Self-awareness] I notice tenderness and an urge to reassure her that the cooking task was simple. I can recognize that urge without minimizing how difficult the moment was for her."
           },
           "no": {
             "statement": "[Skamfull] Jeg prøvde å lage mat til meg selv denne uken og ble stående og stirre på stekepannen som om jeg trengte at noen fortalte meg hvert steg. Det var bare egg, ikke noe komplisert. Jeg tenkte: Hva slags voksen klarer ikke å lage middag? Så hørte jeg stemmen til eksen min i hodet, han som sa at jeg gjør alt vanskeligere enn det trenger å være, og jeg bare slo av komfyren.",
-            "response": "[Selvbevissthet] Jeg merker ømhet og en redningstrang rundt den voksne skammen hennes; jeg ville fulgt trangen til å gjøre oppgaven liten og samtidig vært oppmerksom på min egen tristhet."
+            "response": "[Selvbevissthet] Jeg merker ømhet og en trang til å forsikre henne om at matlagingen var enkel. Jeg kan kjenne igjen trangen uten å bagatellisere hvor vanskelig øyeblikket var for henne."
           }
         },
         {
