@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-09-v10",
+  "revision": "2026-12-10-v11",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -83,7 +83,7 @@
       ],
       "bridge": "Et annet øyeblikk ved pulten har en usagt betydning.",
       "prompt": "Tilby én tentativ gjetning med rom for korrigering.",
-      "text": "[Lavt] Jeg rettet på tegningene etter møtet. Jeg klarte ikke begynne å jobbe.",
+      "text": "[Lavmælt] Etter møtet der Ben kom med den kommentaren, rettet jeg på tegningene. Jeg klarte ikke begynne å jobbe.",
       "suggestion": "Jeg lurer på om kommentaren gjorde det vanskelig å kjenne deg hjemme i ditt eget arbeid?"
     },
     {

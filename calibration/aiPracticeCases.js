@@ -288,6 +288,28 @@ curriculum.push(
   'Jeg merker en personlig reaksjon som jeg velger å holde privat. Jeg kan eie den uten å ta den som informasjon om henne, bevare den profesjonelle grensen og ta den opp i veiledning hvis jeg trenger hjelp.',
   'Jeg føler meg tiltrukket, så jeg bør fortelle henne alle detaljer og spørre om hun føler det samme. Det er den eneste ærlige måten å vise selvbevissthet på.']
 );
+curriculum.push(
+ ['conjecture-in-question-form','empathic-conjectures','case-marcus','07',
+  'Is part of you frightened of what sleep might bring?',
+  'Your drinking proves that you are hiding a terrible secret from the war. You must tell me the details now.',
+  'Er det noe i deg som er redd for hva søvnen kan bringe?',
+  'Drikkingen din beviser at du skjuler en forferdelig hemmelighet fra krigen. Du må fortelle meg detaljene nå.'],
+ ['conjecture-without-hidden-grief','empathic-conjectures','case-laura','03',
+  'I wonder if being expected to feel grateful leaves you feeling alone with how things actually are for you.',
+  'Your numbness is definitely hiding grief that you are unwilling to admit. I know what you really feel.',
+  'Jeg lurer på om forventningen om takknemlighet gjør at du kjenner deg alene med hvordan du faktisk har det.',
+  'Nummenheten din skjuler helt sikkert sorg som du ikke vil innrømme. Jeg vet hva du egentlig føler.'],
+ ['conjecture-without-inventing-an-event','empathic-conjectures','case-mia','moderate_01',
+  'I wonder if what Alex did left you feeling that your wishes had not been considered.',
+  'Alex deliberately ignored your refusal. That is why you went quiet, whatever you say now.',
+  'Jeg lurer på om det Alex gjorde, fikk deg til å føle at ønskene dine ikke var tatt med i betraktningen.',
+  'Alex ignorerte bevisst at du sa nei. Det er derfor du ble stille, uansett hva du sier nå.'],
+ ['conjecture-correction-without-another-guess','empathic-conjectures','case-nora','hard_08',
+  'I got that wrong. Keeping quiet was a choice to keep some of the afternoon for yourself.',
+  'You say it was a choice, but you are really giving up. Denying it only confirms my interpretation.',
+  'Der tok jeg feil. Å være stille var et valg for å beholde litt av ettermiddagen til deg selv.',
+  'Du sier det var et valg, men du gir egentlig opp. At du benekter det, bekrefter bare tolkningen min.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

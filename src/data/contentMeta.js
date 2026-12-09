@@ -1,7 +1,7 @@
 "use strict";
 
-export const CONTENT_REVISION = "2026-12-09-v10";
-export const CONTENT_UPDATED_AT = "2026-12-09";
+export const CONTENT_REVISION = "2026-12-10-v11";
+export const CONTENT_UPDATED_AT = "2026-12-10";
 
 export const CONTENT_TRACKS = Object.freeze({
   CASE_MATRIX: "case_matrix",

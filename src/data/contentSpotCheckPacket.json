@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T12:08:33.025Z",
-  "revision": "2026-12-09-v10",
+  "generatedAt": "2026-12-09T23:20:41.085Z",
+  "revision": "2026-12-10-v11",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -425,11 +425,11 @@
       ],
       "en": {
         "statement": "[After a current safety check and agreement on support; Desperate] I scared everyone last week saying I might kill myself, but he texted today, so it is fine and maybe I do not need to talk about it.",
-        "response": "Part of you wants to close it quickly now that contact came back; I wonder if looking back at how close the edge got feels frightening."
+        "response": "I wonder if thinking about what was happening last week still feels frightening, even with contact restored today."
       },
       "no": {
         "statement": "[Etter at sikkerheten er vurdert og støtte er avtalt; Desperat] Jeg skremte alle forrige uke da jeg sa at jeg kanskje kom til å ta livet mitt, men han tekstet i dag, så nå er det greit og kanskje jeg ikke trenger å snakke om det.",
-        "response": "En del av deg vil lukke det raskt nå som kontakten kom tilbake; jeg lurer på om det kjennes skremmende å se tilbake på hvor nær kanten det var."
+        "response": "Jeg lurer på om det fortsatt kjennes skremmende å tenke på det som skjedde forrige uke, selv om kontakten er gjenopprettet i dag."
       }
     },
     {

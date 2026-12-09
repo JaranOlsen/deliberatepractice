@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-09-v10",
+  "revision": "2026-12-10-v11",
   "title": "Nora · Work and belonging",
   "orientation": "Twelve linked moments about exclusion, valued work and having a voice. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -83,7 +83,7 @@
       ],
       "bridge": "Another moment at her desk has an unspoken meaning.",
       "prompt": "Offer one tentative guess, leaving room for correction.",
-      "text": "[Quietly] I straightened the drawings after the meeting. I couldn’t start working.",
+      "text": "[Quietly] After the meeting where Ben made that comment, I straightened the drawings. I could not start working.",
       "suggestion": "I wonder if the comment had made it hard to feel at home with your own work?"
     },
     {

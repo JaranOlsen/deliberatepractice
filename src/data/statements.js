@@ -3198,11 +3198,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] I tell myself other people have real problems, so I should be grateful.",
-        "suggestion": "You make your pain smaller before anyone else can; I guess you may be protecting yourself from being dismissed."
+        "suggestion": "You tell yourself other people have real problems. I wonder if letting your own pain count brings a fear of being dismissed."
       },
       {
         "text": "[Embarrassed] I drafted an apology to him three times this week, even though I do not know what I did wrong.",
-        "suggestion": "The apology gives you something concrete to fix; I wonder if finding fault in yourself feels less helpless than not knowing why he left."
+        "suggestion": "I wonder if finding something to apologize for would give you a way to make sense of the breakup, rather than be left not knowing."
       },
       {
         "text": "[Tearful] Nights are the worst; I replay little moments until I find something I could have done differently.",
@@ -3232,7 +3232,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] My wife says I am harsh, and I tell her I am just being honest.",
-        "suggestion": "Honesty is the safer position to stand behind; I wonder if softening would bring you closer to guilt."
+        "suggestion": "When she calls you harsh, I wonder if you feel judged and want your side to be heard."
       },
       {
         "text": "[Firm] I keep favors even. I do not like owing anyone.",
@@ -3324,7 +3324,7 @@ export const STATEMENT_SETS = {
     "case-laura": [
       {
         "text": "[Flat and guarded] When someone is kind, I get suspicious fast, like warmth always has a catch.",
-        "suggestion": "You distance from kindness; I wonder if closeness can stir an old fear that warmth will turn into danger or betrayal."
+        "suggestion": "I wonder if you find yourself waiting for a demand that might come with the kindness."
       },
       {
         "text": "[Fearful] When voices rise, I freeze before I know whether the anger is even aimed at me.",
@@ -3332,15 +3332,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Slow and flat] Part of me feels guilty that I seem numb when people expect me to be grateful.",
-        "suggestion": "You judge the numbness; I guess it may be protecting a very sore grief that gratitude cannot reach."
+        "suggestion": "I wonder if being expected to feel grateful leaves you feeling alone with how things actually are for you."
       },
       {
         "text": "[Flat and guarded] I avoid movies with family fights because the sound follows me home.",
-        "suggestion": "You steer clear; I wonder if the sound might wake old terror and shame that do not stay on the screen."
+        "suggestion": "I wonder if, even after the film has ended, some part of you is still braced for a fight."
       },
       {
         "text": "[Slow and flat] Sometimes I stare at the wall until the room goes flat and nothing can reach me.",
-        "suggestion": "The flatness seems protective; I wonder if it keeps you away from the ache that might come if the room felt real."
+        "suggestion": "Could there be a little relief in that sense that nothing can reach you?"
       },
       {
         "text": "[Tense and guarded] A kind man asked me out, and I immediately listed every reason he would probably hurt me.",
@@ -3352,15 +3352,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Distant] When people say trauma survivors are strong, I want to leave the room.",
-        "suggestion": "That praise pushes you away; I wonder if it misses the shame and aloneness that still feel hard to reach."
+        "suggestion": "I wonder if being called strong leaves too little room for how hard things still are."
       },
       {
         "text": "[Slow and flat] My routine is work, groceries, home. It feels safer that way.",
-        "suggestion": "You keep the world narrow and predictable; I wonder if smallness helps control risk and keep old pain from getting too close."
+        "suggestion": "The routine feels safer. I wonder if an unexpected change would leave you on edge."
       },
       {
         "text": "[Tense and ashamed] If I cry, I apologize before anyone even reacts.",
-        "suggestion": "The apology comes before anyone has done anything; I wonder if tears carry an old expectation of danger, blame, or care that was not safe."
+        "suggestion": "The apology comes before anyone reacts. I wonder if you expect your tears will be too much for other people."
       },
       {
         "text": "[Guarded] When my friend offers to come over, I say I'm working. I wasn't working last night. I did keep looking at my phone.",
@@ -3386,11 +3386,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Ashamed] My son saw me slam a door, and later I could not stop seeing his face.",
-        "suggestion": "I wonder if his face brought up not just regret, but shame and fear about what he is learning from you."
+        "suggestion": "I wonder if you are afraid he felt unsafe with you when you slammed the door."
       },
       {
         "text": "[Tense] After a fight, my wife gets quiet, and I cannot look at her face.",
-        "suggestion": "Her quiet seems to reach past the anger; I wonder if looking at her would bring up regret, tenderness, and the fear that you scared her."
+        "suggestion": "I wonder if looking at her would bring you closer to how much the fight affected her."
       },
       {
         "text": "[Tense and angry] I puff up when someone challenges me, before they can see it lands.",
@@ -3398,7 +3398,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Ashamed] I break things so I do not hit people, but afterward I can see everyone is still scared.",
-        "suggestion": "You are trying not to hit people; I wonder if breaking things pushes hurt away for a moment, then leaves shame when you see the fear."
+        "suggestion": "You see that everyone is still scared. I wonder if that leaves you worried about what this is doing to your relationship with them."
       },
       {
         "text": "[Defensive] My father used to say feelings make men weak, and I still hear that in my head.",
@@ -3436,11 +3436,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Guilty] If the house is messy when people stop by, I start explaining before they say anything.",
-        "suggestion": "You explain before there is even a charge; I wonder if the mess might touch shame about having to prove you are good through doing."
+        "suggestion": "You start explaining before anyone comments. I wonder if you expect the mess to count against you, as though it says something about you."
       },
       {
         "text": "[Apologetic] If someone seems disappointed, I start fixing things before I know what I want.",
-        "suggestion": "The fixing comes in fast; I wonder if disappointment might touch an old fear that love could be withdrawn."
+        "suggestion": "I wonder if their disappointment feels like a sign that you might lose their approval."
       },
       {
         "text": "[Torn] I swallow my anger because it is not nice, and then I resent everyone quietly.",
@@ -3460,7 +3460,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tired] If I slow down after everyone is asleep, a lump rises in my throat.",
-        "suggestion": "The lump comes when no one needs you; maybe grief is close and asking to be noticed."
+        "suggestion": "When you finally slow down, I wonder if sadness begins to make itself felt in that lump."
       },
       {
         "text": "[Smiling] They said I didn't need to bring anything. I cooked anyway. Arriving empty-handed would have felt strange.",
@@ -3481,16 +3481,16 @@ export const STATEMENT_SETS = {
         "suggestion": "You swing fast; maybe the fury rushes in to protect the scared, raw part that feels left."
       },
       {
-        "text": "[Numb] Sometimes I want to scratch my arms just to cut through the numbness.",
-        "suggestion": "You want a way through the numbness; I wonder if there is unbearable emptiness underneath."
+        "text": "[After checking the current urge and agreeing on support; Numb] Sometimes I want to scratch my arms just to cut through the numbness.",
+        "suggestion": "I wonder if feeling something, even pain, seems preferable to this blankness."
       },
       {
         "text": "[After a current safety check and agreement on support; Desperate] I scared everyone last week saying I might kill myself, but he texted today, so it is fine and maybe I do not need to talk about it.",
-        "suggestion": "Part of you wants to close it quickly now that contact came back; I wonder if looking back at how close the edge got feels frightening."
+        "suggestion": "I wonder if thinking about what was happening last week still feels frightening, even with contact restored today."
       },
       {
         "text": "[Desperate] If you cancel, a part of me wants to never come back and pretend I do not care.",
-        "suggestion": "That cancellation stings like being dropped; I wonder if rejecting first feels safer than waiting for it to happen again."
+        "suggestion": "Even the thought of a cancellation matters here. I wonder if staying away first could feel less painful than waiting to find out whether you can rely on me."
       },
       {
         "text": "[Ashamed] When I ask someone to stay, I hate how intense I sound afterward.",
@@ -3506,11 +3506,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Ashamed] After I lash out, I call myself disgusting before anyone else can say it.",
-        "suggestion": "The attack turns inward quickly; I wonder if calling yourself disgusting gets there before the fear that someone else will."
+        "suggestion": "I wonder if there is a fear that people will stop wanting you around once they have seen that side of you."
       },
       {
         "text": "[Panicked] I panic when I say goodbye, even when I know you'll be back.",
-        "suggestion": "Goodbyes spike panic even when your mind knows better; I wonder if they touch that old fear that no one comes back."
+        "suggestion": "You know I will be back, and goodbye still brings panic. I wonder if the gap between sessions feels like being left alone with too much."
       },
       {
         "text": "[Sharp, then watching] Don't bother saying you'll remember me next week. You'll say it because you have to. I keep wondering whether you've thought about me between sessions, though.",
@@ -3540,7 +3540,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Dismissive] Apologizing makes me cringe; I start explaining before the words are even out.",
-        "suggestion": "It feels humiliating; I wonder if admitting wrong might touch an old shame of being reduced to failure."
+        "suggestion": "When you begin to apologize, could it feel as though the other person will see you as a failure?"
       },
       {
         "text": "[Avoidant] In hard talks, I reach for my phone when the conversation starts to get personal.",
@@ -3548,7 +3548,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Controlled] I brag when I feel insecure, before anyone can see the gap.",
-        "suggestion": "You pump yourself up quickly; I guess it covers the fragile gap before anyone else can see it."
+        "suggestion": "I wonder if you expect people to lose respect for you if they see that uncertainty."
       },
       {
         "text": "[Wounded but sharp] If the kids push back, I hear disrespect and go straight into lecture mode.",
@@ -3574,7 +3574,7 @@ export const STATEMENT_SETS = {
     "case-marcus": [
       {
         "text": "[Slow and flat] Most days I feel shut down. People talk, and I mostly just nod.",
-        "suggestion": "You feel sealed off; I wonder if numbness may be keeping a lot of pain from getting through all at once."
+        "suggestion": "I wonder if nodding can feel like going through the motions rather than really being there with them."
       },
       {
         "text": "[Low voice] I sleep with the TV on so the room does not get too quiet.",
@@ -3586,7 +3586,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Low voice] I do not answer when my sister calls, even though I know she is just checking in.",
-        "suggestion": "You keep distance; I wonder if her voice gets through the numbness and makes feelings harder to manage."
+        "suggestion": "I wonder if answering would mean trying to sound okay when you do not feel okay."
       },
       {
         "text": "[Tense] Loud noises make me jump and then I get angry at myself.",
@@ -3597,12 +3597,12 @@ export const STATEMENT_SETS = {
         "suggestion": "You find yourself waiting for something to go wrong. I wonder if enjoying the good moment also brings a fear of losing it."
       },
       {
-        "text": "[Flat] I drink to knock myself out sometimes because I do not want to dream.",
-        "suggestion": "You knock yourself out before sleep can pull you back there; I guess it keeps nightmares and feelings at bay."
+        "text": "[After checking current alcohol-related safety; Flat] I drink to knock myself out sometimes because I do not want to dream.",
+        "suggestion": "Is part of you frightened of what sleep might bring?"
       },
       {
         "text": "[Slow and flat] I keep the lights low at home so nothing feels too sharp.",
-        "suggestion": "You keep things dim and softened; I wonder if brightness feels too exposing or too sharp."
+        "suggestion": "Could the softer light help you feel less on edge?"
       },
       {
         "text": "[Quiet and guarded] I do not remember the last time I laughed, and even trying feels fake.",
@@ -3610,14 +3610,14 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat] I tell myself I am better off alone. Closeness gets complicated fast.",
-        "suggestion": "That part seems protective; I wonder if it fears that closeness means hurting someone, being hurt, or losing control again."
+        "suggestion": "I wonder if getting close feels like allowing someone to hurt you."
       },
       {
         "text": "[Flat] I put the neighbour's invitation in the bin. Took it out again. Haven't replied.",
         "suggestion": "Maybe there is some wish for company there, alongside the need to keep your distance."
       },
       {
-        "text": "[Guarded] I don't ask people to remember the date. Still notice when nobody does. Doesn't make much sense.",
+        "text": "[Guarded] I do not ask people to remember the date my friend died. Still notice when nobody does. Does not make much sense.",
         "suggestion": "I wonder if you want the loss to matter to someone else too, without having to explain it all."
       }
     ]

@@ -1454,7 +1454,7 @@ export const LANGUAGE_OVERRIDES = {
     "empathic-conjectures": {
       "name": "Empatisk gjetning",
       "description": "Tilby en forsiktig gjetning om en uuttalt følelse, et behov eller en betydning nær klientens opplevelse her og nå.",
-      "summary": "En empatisk gjetning tilbyr mulige ord for noe klienten ennå ikke har sagt eller rettet oppmerksomheten mot. Forankre gjetningen i det hen sier nå, stemmen, uttrykket eller sammenhengen. Vis at du kan ta feil, og gjør det lett å korrigere deg.\n\nDu kan først anerkjenne reaksjonen som uttrykkes, og så undre deg over en annen følelse eller et behov. Dette kan hjelpe fra en sekundær reaksjon mot en primær følelse, men oppdagelsen trenger ikke være mer sårbar: Selvhevdende sinne eller et ønske om å sette en grense kan også være viktig. Verken følelsens navn eller en spøk avgjør hvilken rolle reaksjonen har.\n\nUtforskning følger en opplevelse som folder seg ut, også når den bare delvis er bevisst. Gjetning foreslår en bestemt uuttalt mulighet. Responsene kan overlappe. En gjetning gjelder opplevelsen her og nå, ikke en autoritativ forklaring om barndomsårsaker eller skjulte motiver. Hvis klienten sier nei, trekk gjetningen tilbake eller juster den og følg det hen forteller. En korrigering er nyttig informasjon, ikke bevis på at du egentlig hadde rett.",
+      "summary": "En empatisk gjetning tilbyr mulige ord for noe klienten ennå ikke har sagt eller rettet oppmerksomheten mot. Forankre gjetningen i det hen sier nå, stemmen, uttrykket eller sammenhengen. Vis at du kan ta feil, og gjør det lett å korrigere deg.\n\nDu kan først anerkjenne reaksjonen som uttrykkes, og så undre deg over en annen følelse eller et behov. Dette kan hjelpe fra en sekundær reaksjon mot en primær følelse, men oppdagelsen trenger ikke være mer sårbar: Selvhevdende sinne eller et ønske om å sette en grense kan også være viktig. Verken følelsens navn eller en spøk avgjør hvilken rolle reaksjonen har.\n\nUtforskning følger en opplevelse som folder seg ut, også når den bare delvis er bevisst. Gjetning foreslår en bestemt uuttalt mulighet. Responsene kan overlappe. Gjetningen kan være et kort spørsmål eller en forsiktig speiling; et eget spørsmål om den passer, er valgfritt. Vær også forsiktig med antatte motiver og årsaker: Å legge til «kanskje» gjør ikke en usagt opplysning til et faktum. En gjetning gjelder opplevelsen her og nå, ikke en autoritativ forklaring om barndomsårsaker eller skjulte motiver. Hvis klienten sier nei, trekk gjetningen tilbake eller juster den og følg det hen forteller. En korrigering er nyttig informasjon, ikke bevis på at du egentlig hadde rett.",
       "marker": "Klientens ord, uttrykk, stemme eller uavsluttede fortelling antyder en følelse, et behov eller en betydning som ennå ikke er satt ord på. Det finnes nok holdepunkter her og nå for en liten gjetning, med rom for et annet svar. Når klienten korrigerer en tidligere gjetning, tar du imot og trekker den tilbake eller justerer den.",
       "aim": "Hjelp det uuttalte å få form, samtidig som klienten avgjør hva som passer.",
       "practiceFocus": "Anerkjenn det som uttrykkes, tilby en liten forankret gjetning når det hjelper, og ta imot korrigering.",
@@ -4554,11 +4554,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-sara_07": {
       "text": "[Lavmælt] Jeg sier til meg selv at andre har ekte problemer, så jeg burde være takknemlig.",
-      "suggestion": "Du gjør smerten mindre før noen andre kan gjøre det; jeg gjetter at du kanskje beskytter deg mot å bli avfeid."
+      "suggestion": "Du sier til deg selv at andre har ekte problemer. Jeg lurer på om det å la din egen smerte telle vekker en frykt for å bli avfeid."
     },
     "dp_empathic-conjectures_case-sara_08": {
       "text": "[Flau] Jeg har skrevet en unnskyldning til ham tre ganger denne uken, selv om jeg ikke vet hva jeg egentlig gjorde galt.",
-      "suggestion": "Unnskyldningen gir deg noe konkret å reparere; jeg lurer på om det å finne feil hos deg selv kjennes mindre hjelpeløst enn å ikke vite hvorfor han dro."
+      "suggestion": "Jeg lurer på om det å finne noe å be om unnskyldning for ville gi deg en måte å forstå bruddet på, fremfor å bli stående uten å vite."
     },
     "dp_empathic-conjectures_case-sara_09": {
       "text": "[På gråten] Nettene er verst; jeg spiller om igjen små øyeblikk til jeg finner noe jeg kunne gjort annerledes.",
@@ -4578,7 +4578,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-michael_03": {
       "text": "[Anspent] Kona mi sier at jeg er hard, og jeg sier at jeg bare er ærlig.",
-      "suggestion": "Ærlighet er det tryggere stedet å stå; jeg lurer på om det å mykne ville bringe deg nærmere skyld."
+      "suggestion": "Når hun sier at du er hard, lurer jeg på om du kjenner deg dømt og vil at din side skal bli hørt."
     },
     "dp_empathic-conjectures_case-michael_04": {
       "text": "[Fast] Jeg holder tjenester i balanse. Jeg liker ikke å skylde noen noe.",
@@ -4650,7 +4650,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-laura_01": {
       "text": "[Flatt og på vakt] Når noen er vennlige, blir jeg fort mistenksom, som om varme alltid har en hake.",
-      "suggestion": "Du tar avstand fra vennlighet; jeg lurer på om nærhet kan vekke en gammel frykt for at varme skal bli til fare eller svik."
+      "suggestion": "Jeg lurer på om du tar deg i å vente på et krav som kanskje følger med vennligheten."
     },
     "dp_empathic-conjectures_case-laura_02": {
       "text": "[Redd] Når stemmer heves, fryser jeg før jeg vet om sinnet i det hele tatt er rettet mot meg.",
@@ -4658,15 +4658,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-laura_03": {
       "text": "[Langsomt og flatt] En del av meg føler skyld over at jeg virker nummen når folk forventer at jeg skal være takknemlig.",
-      "suggestion": "Du dømmer nummenheten; jeg gjetter at den kanskje beskytter en veldig sår sorg som takknemlighet ikke når inn til."
+      "suggestion": "Jeg lurer på om forventningen om takknemlighet gjør at du kjenner deg alene med hvordan du faktisk har det."
     },
     "dp_empathic-conjectures_case-laura_04": {
       "text": "[Flatt og på vakt] Jeg unngår filmer med familiekrangler fordi lydene følger meg hjem.",
-      "suggestion": "Du styrer unna; jeg lurer på om lyden kan vekke gammel skrekk og skam som ikke blir igjen på skjermen."
+      "suggestion": "Jeg lurer på om noe i deg fortsatt er på vakt mot en krangel, selv etter at filmen er slutt."
     },
     "dp_empathic-conjectures_case-laura_05": {
       "text": "[Langsomt og flatt] Noen ganger stirrer jeg på veggen til rommet blir flatt og ingenting kan nå meg.",
-      "suggestion": "Flatheten virker beskyttende; jeg lurer på om den holder deg unna smerten som kunne komme hvis rommet kjentes virkelig."
+      "suggestion": "Kan det ligge litt lettelse i at ingenting kan nå deg?"
     },
     "dp_empathic-conjectures_case-laura_06": {
       "text": "[Anspent og på vakt] En snill mann spurte meg ut, og jeg begynte straks å ramse opp alle grunnene til at han sikkert kom til å såre meg.",
@@ -4678,15 +4678,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-laura_08": {
       "text": "[Fjern] Når folk sier at traumeoverlevere er sterke, får jeg lyst til å gå ut av rommet.",
-      "suggestion": "Den rosen skyver deg bort; jeg lurer på om den bommer på skammen og ensomheten som fortsatt kjennes vanskelig å nå."
+      "suggestion": "Jeg lurer på om det å bli kalt sterk gir for lite plass til hvor vanskelig det fortsatt er."
     },
     "dp_empathic-conjectures_case-laura_09": {
       "text": "[Langsomt og flatt] Rutinen min er jobb, butikk, hjem. Det kjennes tryggere sånn.",
-      "suggestion": "Du holder verden smal og forutsigbar; jeg lurer på om det lille formatet hjelper deg å kontrollere risiko og holde gammel smerte unna."
+      "suggestion": "Rutinen kjennes tryggere. Jeg lurer på om en uventet endring ville gjort deg urolig."
     },
     "dp_empathic-conjectures_case-laura_10": {
       "text": "[Anspent og skamfull] Hvis jeg gråter, unnskylder jeg meg før noen rekker å reagere.",
-      "suggestion": "Unnskyldningen kommer før noen har gjort noe; jeg lurer på om tårer bærer en gammel forventning om fare, skyld eller omsorg som ikke var trygg."
+      "suggestion": "Unnskyldningen kommer før noen reagerer. Jeg lurer på om du venter at tårene dine blir for mye for andre."
     },
     "dp_empathic-conjectures_case-carlos_01": {
       "text": "[Anspent og sint] En respektløs tone vipper en bryter i meg før jeg vet hva som ble truffet.",
@@ -4702,19 +4702,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-carlos_04": {
       "text": "[Skamfull] Sønnen min så meg smelle igjen en dør, og senere klarte jeg ikke slutte å se ansiktet hans for meg.",
-      "suggestion": "Jeg lurer på om ansiktet hans ikke bare vekket anger, men også skam og frykt for hva han lærer av deg."
+      "suggestion": "Jeg lurer på om du er redd for at han kjente seg utrygg med deg da du smalt igjen døren."
     },
     "dp_empathic-conjectures_case-carlos_05": {
       "text": "[Anspent] Etter en krangel blir kona mi stille, og jeg klarer ikke å se ansiktet hennes.",
-      "suggestion": "Stillheten hennes ser ut til å nå forbi sinnet; jeg lurer på om blikket hennes ville vekke anger, ømhet og frykten for at du skremte henne."
+      "suggestion": "Jeg lurer på om det å se på henne ville gjort det tydeligere for deg hvor mye krangelen påvirket henne."
     },
     "dp_empathic-conjectures_case-carlos_06": {
       "text": "[Anspent og sint] Jeg blåser meg opp når noen utfordrer meg, før de kan se at det treffer.",
       "suggestion": "Du reagerer sterkt før de ser at utfordringen treffer. Jeg lurer på om du kjenner deg liten et øyeblikk som du ikke vil at de skal se."
     },
     "dp_empathic-conjectures_case-carlos_07": {
-      "text": "[Skamfull] Jeg knuser ting så jeg ikke skader folk, men etterpå ser jeg at alle fortsatt er redde.",
-      "suggestion": "Du prøver å ikke skade folk; jeg lurer på om det å knuse ting skyver smerten unna et øyeblikk, og så kommer skammen når du ser frykten."
+      "text": "[Skamfull] Jeg knuser ting så jeg ikke slår folk, men etterpå ser jeg at alle fortsatt er redde.",
+      "suggestion": "Du ser at alle fortsatt er redde. Jeg lurer på om det gjør deg urolig for hva dette gjør med forholdet ditt til dem."
     },
     "dp_empathic-conjectures_case-carlos_08": {
       "text": "[Defensiv] Faren min pleide å si at følelser gjør menn svake, og jeg hører det fortsatt i hodet.",
@@ -4742,11 +4742,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-nina_04": {
       "text": "[Skyldpreget] Hvis huset er rotete når folk stikker innom, begynner jeg å forklare før de sier noe.",
-      "suggestion": "Du forklarer før det engang finnes en anklage; jeg lurer på om rotet kan berøre skam over å måtte bevise at du er god gjennom å gjøre."
+      "suggestion": "Du begynner å forklare før noen kommenterer. Jeg lurer på om du venter at rotet skal telle mot deg, som om det sier noe om deg som person."
     },
     "dp_empathic-conjectures_case-nina_05": {
       "text": "[Unnskyldende] Hvis noen virker skuffet, begynner jeg å ordne opp før jeg vet hva jeg selv vil.",
-      "suggestion": "Ordningen starter raskt; jeg lurer på om skuffelse kan treffe en gammel frykt for at kjærlighet kunne bli trukket tilbake."
+      "suggestion": "Jeg lurer på om skuffelsen deres kjennes som et tegn på at du kan miste godkjenningen deres."
     },
     "dp_empathic-conjectures_case-nina_06": {
       "text": "[Splittet] Jeg svelger sinnet fordi det ikke er pent, og så bærer jeg bitterhet stille.",
@@ -4766,7 +4766,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-nina_10": {
       "text": "[Sliten] Hvis jeg roer ned etter at alle har sovnet, stiger en klump i halsen.",
-      "suggestion": "Klumpen kommer når ingen trenger deg; kanskje er sorgen nær og ber om å bli sett."
+      "suggestion": "Når du endelig roer ned, lurer jeg på om tristheten begynner å kjennes i den klumpen."
     },
     "dp_empathic-conjectures_case-aisha_01": {
       "text": "[Desperat] Hvis du kaster et blikk på klokka, synker magen som om du allerede er på vei bort fra meg.",
@@ -4777,16 +4777,16 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du svinger fort; kanskje raseriet skynder seg inn for å beskytte den redde, rå delen som føler seg forlatt."
     },
     "dp_empathic-conjectures_case-aisha_03": {
-      "text": "[Nummen] Noen ganger får jeg lyst til å klore meg på armene bare for å skjære gjennom nummenheten.",
-      "suggestion": "Du vil finne en vei gjennom nummenheten; jeg lurer på om det ligger en uutholdelig tomhet under."
+      "text": "[Etter at den aktuelle trangen er undersøkt og støtte er avtalt; Nummen] Noen ganger får jeg lyst til å klore meg på armene bare for å skjære gjennom nummenheten.",
+      "suggestion": "Jeg lurer på om det å kjenne noe, selv smerte, virker bedre enn denne nummenheten."
     },
     "dp_empathic-conjectures_case-aisha_04": {
       "text": "[Etter at sikkerheten er vurdert og støtte er avtalt; Desperat] Jeg skremte alle forrige uke da jeg sa at jeg kanskje kom til å ta livet mitt, men han tekstet i dag, så nå er det greit og kanskje jeg ikke trenger å snakke om det.",
-      "suggestion": "En del av deg vil lukke det raskt nå som kontakten kom tilbake; jeg lurer på om det kjennes skremmende å se tilbake på hvor nær kanten det var."
+      "suggestion": "Jeg lurer på om det fortsatt kjennes skremmende å tenke på det som skjedde forrige uke, selv om kontakten er gjenopprettet i dag."
     },
     "dp_empathic-conjectures_case-aisha_05": {
       "text": "[Desperat] Hvis du avlyser, er det en del av meg som aldri vil komme tilbake og late som jeg ikke bryr meg.",
-      "suggestion": "Avlysningen stikker som å bli sluppet; jeg lurer på om det kjennes tryggere å avvise først enn å vente på at det skjer igjen."
+      "suggestion": "Selv tanken på en avlysning betyr noe her. Jeg lurer på om det å holde seg borte først kunne kjennes mindre vondt enn å vente og se om du kan stole på meg."
     },
     "dp_empathic-conjectures_case-aisha_06": {
       "text": "[Skamfull] Når jeg ber noen bli, hater jeg hvor intens jeg høres ut etterpå.",
@@ -4801,12 +4801,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du tester og skammer deg etterpå; jeg lurer på om du prøver å bevise at du betyr noe før du våger å stole på."
     },
     "dp_empathic-conjectures_case-aisha_09": {
-      "text": "[Skamfull] Etter at jeg slår ut, kaller jeg meg ekkel før noen andre rekker å si det.",
-      "suggestion": "Angrepet vender raskt innover; jeg lurer på om det å kalle deg ekkel kommer før frykten for at noen andre skal si det."
+      "text": "[Skamfull] Etter at jeg har gått hardt ut mot noen, kaller jeg meg ekkel før noen andre rekker å si det.",
+      "suggestion": "Jeg lurer på om det finnes en frykt for at folk ikke vil ha deg nær når de har sett den siden av deg."
     },
     "dp_empathic-conjectures_case-aisha_10": {
       "text": "[Panisk] Jeg får panikk når jeg skal si farvel, selv når jeg vet at du kommer tilbake.",
-      "suggestion": "Farvel utløser panikk selv når hodet vet bedre; jeg lurer på om avskjeder berører den gamle frykten for at ingen kommer tilbake."
+      "suggestion": "Du vet at jeg kommer tilbake, og avskjeden vekker likevel panikk. Jeg lurer på om tiden mellom timene kjennes som å bli alene med for mye."
     },
     "dp_empathic-conjectures_case-david_01": {
       "text": "[Håpløs] Når kona mi kaller meg kald, kommer jeg med en spydig kommentar før hun rekker å se at det såret.",
@@ -4826,7 +4826,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-david_05": {
       "text": "[Avvisende] Å be om unnskyldning får meg til å krympe meg; jeg begynner å forklare før ordene er ute.",
-      "suggestion": "Det kjennes ydmykende; jeg lurer på om det å innrømme feil kan treffe en gammel skam over å bli redusert til mislykket."
+      "suggestion": "Når du begynner å be om unnskyldning, kan det kjennes som om den andre vil se deg som mislykket?"
     },
     "dp_empathic-conjectures_case-david_06": {
       "text": "[Unnvikende] I vanskelige samtaler griper jeg etter telefonen når praten begynner å bli personlig.",
@@ -4834,7 +4834,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-david_07": {
       "text": "[Kontrollert] Jeg skryter når jeg føler meg utrygg, før noen kan se glippen.",
-      "suggestion": "Du pumper deg raskt opp; jeg lurer på om det dekker den sårbare glippen før noen andre kan se den."
+      "suggestion": "Jeg lurer på om du venter at folk vil miste respekten for deg hvis de ser den usikkerheten."
     },
     "dp_empathic-conjectures_case-david_08": {
       "text": "[Såret, men skarp] Hvis barna sier imot, hører jeg respektløshet og går rett i forelesningsmodus.",
@@ -4842,7 +4842,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-david_09": {
       "text": "[Såret, men skarp] Når kona mi misforstår meg, blir jeg skarp og fortsetter å bevise poenget mitt.",
-      "suggestion": "Du fortsetter å bevise poenget; jeg lurer på om det under sinnet ligger en sorg over ikke å bli kjent."
+      "suggestion": "Du fortsetter å bevise poenget; jeg lurer på om det under sinnet ligger en sorg over ikke å bli sett og forstått."
     },
     "dp_empathic-conjectures_case-david_10": {
       "text": "[Kontrollert] Hvis kona mi blir, føler jeg meg fanget og kritisert; hvis hun går, føler jeg meg ydmyket. Det finnes ingen måte å vinne på.",
@@ -4850,7 +4850,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-marcus_01": {
       "text": "[Langsomt og flatt] De fleste dager føler jeg meg avstengt. Folk snakker, og jeg nikker for det meste bare.",
-      "suggestion": "Du kjenner deg avstengt; jeg lurer på om nummenheten kan holde mye smerte unna, så ikke alt slipper inn på én gang."
+      "suggestion": "Jeg lurer på om det å nikke kan kjennes som å gjøre det som forventes, uten egentlig å være til stede sammen med dem."
     },
     "dp_empathic-conjectures_case-marcus_02": {
       "text": "[Lav stemme] Jeg sover med TV-en på så rommet ikke blir for stille.",
@@ -4862,7 +4862,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-marcus_04": {
       "text": "[Lav stemme] Jeg svarer ikke når søsteren min ringer, selv om jeg vet at hun bare sjekker hvordan jeg har det.",
-      "suggestion": "Du holder avstand; jeg lurer på om stemmen hennes slipper gjennom nummenheten og gjør følelsene vanskeligere å håndtere."
+      "suggestion": "Jeg lurer på om det å svare ville bety å prøve å høres ut som du har det bra, når du ikke har det bra."
     },
     "dp_empathic-conjectures_case-marcus_05": {
       "text": "[Anspent] Høye lyder får meg til å skvette, og så blir jeg sint på meg selv.",
@@ -4873,12 +4873,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du tar deg i å vente på at noe skal gå galt. Jeg lurer på om det å glede seg over det gode også vekker en frykt for å miste det."
     },
     "dp_empathic-conjectures_case-marcus_07": {
-      "text": "[Flatt] Jeg drikker noen ganger for å slå meg selv ut fordi jeg ikke vil drømme.",
-      "suggestion": "Du slår deg ut før søvnen kan trekke deg tilbake dit; jeg lurer på om det holder mareritt og følelser på avstand."
+      "text": "[Etter at aktuell sikkerhet knyttet til alkoholbruken er undersøkt; Flatt] Jeg drikker noen ganger for å slå meg selv ut fordi jeg ikke vil drømme.",
+      "suggestion": "Er det noe i deg som er redd for hva søvnen kan bringe?"
     },
     "dp_empathic-conjectures_case-marcus_08": {
       "text": "[Langsomt og flatt] Jeg holder lyset lavt hjemme så ingenting kjennes for skarpt.",
-      "suggestion": "Du holder alt dempet og mykt; jeg lurer på om lys og klarhet kjennes for avslørende eller for skarpt."
+      "suggestion": "Kan det dempede lyset hjelpe deg å kjenne deg mindre på vakt?"
     },
     "dp_empathic-conjectures_case-marcus_09": {
       "text": "[Stille og på vakt] Jeg husker ikke sist jeg lo, og selv det å prøve kjennes falskt.",
@@ -4886,7 +4886,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-conjectures_case-marcus_10": {
       "text": "[Flatt] Jeg sier til meg selv at jeg har det bedre alene. Nærhet blir fort komplisert.",
-      "suggestion": "Den delen virker beskyttende; jeg lurer på om den frykter at nærhet betyr å såre noen, bli såret eller miste kontrollen igjen."
+      "suggestion": "Jeg lurer på om det å komme nær kjennes som å gi noen mulighet til å såre deg."
     },
     "dp_staying-in-contact-intense-affect_case-sara_01": {
       "text": "[På gråten] Det treffer meg som en bølge når jeg ser koppen hans fortsatt stå i skapet, og så klarer jeg ikke slutte å hulke. Jeg blir flau over lyden av det, men det fortsetter å komme.",
@@ -6901,7 +6901,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Kanskje det finnes et ønske om selskap der, ved siden av behovet for å holde avstand."
     },
     "dp_empathic-conjectures_case-marcus_12": {
-      "text": "[På vakt] Jeg ber ikke folk huske datoen. Merker det likevel når ingen gjør det. Gir ikke mye mening.",
+      "text": "[På vakt] Jeg ber ikke folk huske datoen da vennen min døde. Merker det likevel når ingen gjør det. Gir ikke mye mening.",
       "suggestion": "Jeg lurer på om du ønsker at tapet skal bety noe for en annen også, uten at du må forklare alt."
     },
     "dp_staying-in-contact-intense-affect_case-sara_11": {

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-09-v10",
+  "revision": "2026-12-10-v11",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -84,7 +84,7 @@
       "bridge": "I et annet øyeblikk kan Mia beskrive oppgavene, men ikke stillheten sin.",
       "prompt": "Tilby én tentativ betydning og gi rom for korrigering.",
       "text": "[Raskt] Jeg kan liste opp akkurat hva Alex gjorde. Jeg kan ikke forklare hvorfor jeg ble stille.",
-      "suggestion": "Kanskje hjelpen var nyttig, mens det å ikke bli spurt fikk deg til å føle deg mindre inkludert?"
+      "suggestion": "Jeg lurer på om det Alex gjorde, fikk deg til å føle at ønskene dine ikke var tatt med i betraktningen."
     },
     {
       "id": "mastery_mia_moderate_07",
