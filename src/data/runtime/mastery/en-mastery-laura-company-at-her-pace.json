@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-09-v8",
+  "revision": "2026-12-09-v9",
   "title": "Laura · Company at her pace",
   "orientation": "Linked moments about exhaustion, guarded contact and receiving a little care. No memory detail or greater emotional intensity is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -35,7 +35,7 @@
       "bridge": "She asks about the risk of being pulled into memories.",
       "prompt": "Explain choice and manageable pacing.",
       "text": "[Slow and flat] How do I know this will not make me relive trauma when I already disappear?",
-      "suggestion": "You already know how easily you can feel far away. We can begin with what you notice now, without asking you to relive the trauma. Small steps and pauses help us find a pace you can stay with, and we can adjust if it becomes too much."
+      "suggestion": "You know how easily you can feel far away, and you're worried about being pulled back into the trauma. I can't promise that difficult reactions won't come up. We can begin with what helps you stay present now, without retelling events, and check the effects here and afterwards. We can change or stop the work if it is too much."
     },
     {
       "id": "mastery_laura_03",

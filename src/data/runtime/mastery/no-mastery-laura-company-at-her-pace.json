@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-09-v8",
+  "revision": "2026-12-09-v9",
   "title": "Laura · Selskap i hennes tempo",
   "orientation": "Sammenhengende øyeblikk om utmattelse, varsom kontakt og å ta imot litt omsorg. Ingen detaljer fra minner eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -35,7 +35,7 @@
       "bridge": "Hun spør om risikoen for å bli trukket inn i minner.",
       "prompt": "Forklar valg og et håndterbart tempo.",
       "text": "[Langsomt og flatt] Hvordan vet jeg at dette ikke får meg til å gjenoppleve traumer når jeg allerede forsvinner?",
-      "suggestion": "Du vet allerede hvor lett du kan kjenne deg langt borte. Vi kan begynne med det du merker nå, uten å be deg gjenoppleve traumet. Små steg og pauser hjelper oss å finne et tempo du kan være med på, og vi kan tilpasse det hvis det blir for mye."
+      "suggestion": "Du vet hvor lett du kan kjenne deg langt borte, og du er redd for å bli trukket tilbake i traumet. Jeg kan ikke love at det ikke kommer vanskelige reaksjoner. Vi kan begynne med det som hjelper deg å være til stede nå, uten å gjenfortelle hendelser, og følge med på virkningen her og etterpå. Vi kan endre eller stoppe arbeidet hvis det blir for mye."
     },
     {
       "id": "mastery_laura_03",

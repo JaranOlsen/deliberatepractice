@@ -1908,7 +1908,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Sceptical] I need to stop snapping. How does telling you I felt embarrassed in a meeting help me do that at home?",
-        "suggestion": "You want a change you can use at home. Noticing the embarrassment before it becomes anger may help you catch the reaction earlier and choose how to respond, rather than only fighting the anger afterwards. We can begin with a manageable moment you choose."
+        "suggestion": "You want a change you can use at home. We can explore how embarrassment and anger fit together in a particular moment, rather than assume they always come in the same order. Understanding that reaction may help us practise a different response, and check whether it helps at home."
       },
       {
         "text": "[Practical] Couldn't we agree on a rule for arguments? If I have a rule, I can follow it. Feelings don't seem very reliable.",
@@ -1972,7 +1972,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Slow and flat] How do I know this will not make me relive trauma when I already disappear?",
-        "suggestion": "You already know how easily you can feel far away. We can begin with what you notice now, without asking you to relive the trauma. Small steps and pauses help us find a pace you can stay with, and we can adjust if it becomes too much."
+        "suggestion": "You know how easily you can feel far away, and you're worried about being pulled back into the trauma. I can't promise that difficult reactions won't come up. We can begin with what helps you stay present now, without retelling events, and check the effects here and afterwards. We can change or stop the work if it is too much."
       },
       {
         "text": "[Slow and flat] If I go numb before I can feel anything, what exactly are we working with?",
@@ -2008,7 +2008,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat] I spend my working day helping people cope. I don't understand why talking about what hurts is better than learning to cope with it.",
-        "suggestion": "Coping matters, and we won't take it away. We can also approach a little of what the numbness keeps at a distance, so coping doesn't have to mean being cut off from everything you feel. You can choose how much we approach."
+        "suggestion": "Coping matters. Emotional work may add a way to meet a painful moment differently, such as finding care for yourself if self-blame appears. We can explore whether that is useful at a pace you choose, without assuming numbness hides a particular feeling or giving up what already helps."
       },
       {
         "text": "[Guarded] You say we don't have to discuss the past. Then how can this work if the past is what's wrong with me?",
@@ -2037,7 +2037,7 @@ export const STATEMENT_SETS = {
         "suggestion": "Anger feels protective, and you want to keep that protection. Exploring what sets it off can help us understand what you need to stand up for. We can work on protecting your boundaries without letting the anger become harmful."
       },
       {
-        "text": "[Tense] How is breathing supposed to matter when I'm already two seconds from snapping?",
+        "text": "[Tense] In arguments at home, how is breathing supposed to matter when I'm already two seconds from snapping?",
         "suggestion": "When you are that close to snapping, breathing alone may not be enough. We also need to understand how the pressure builds before that point. Noticing the earlier signs can help you step away before anyone is frightened or hurt."
       },
       {
@@ -2068,7 +2068,7 @@ export const STATEMENT_SETS = {
     "case-nina": [
       {
         "text": "[Guilty] Isn't it selfish to focus on my feelings when everyone needs something from me?",
-        "suggestion": "It feels selfish to turn toward your own feelings. They can help us notice your needs and limits, including when you are exhausted. Making room for those needs is part of finding ways to care for others without wearing yourself out."
+        "suggestion": "You worry that attending to your feelings is selfish when others need you. Feelings can help us understand your own needs and limits, including exhaustion. Those needs matter in their own right. We can explore how to make room for you alongside the care you value giving others."
       },
       {
         "text": "[Apologetic] What does noticing my body even do when guilt hits before I think?",
@@ -2118,7 +2118,7 @@ export const STATEMENT_SETS = {
     "case-aisha": [
       {
         "text": "[Worried] What if talking about being left makes me want to hurt myself again before I can stop it?",
-        "suggestion": "That fear needs our attention before we go into the pain. First, I need to understand whether you might hurt yourself now. Then we can agree on support and pacing; exploring feelings should not mean pushing you beyond what you can manage."
+        "suggestion": "That fear matters before we go further into the pain. Are you feeling an urge to hurt yourself now? We can pause the emotional work while we understand what support you need."
       },
       {
         "text": "[Desperate] I need you to promise you will never leave, or I do not see how this helps.",
@@ -2158,7 +2158,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Urgent] I can name every feeling. It doesn't stop me panicking when someone goes quiet. What is supposed to happen after I name it?",
-        "suggestion": "Naming is only a beginning. We can work slowly with the panic and what you need in that moment, so you aren't left just describing it or urgently trying to make someone else remove it."
+        "suggestion": "Naming the panic is only a beginning. We can explore what someone's silence means to you, and work toward a more caring response to the frightened feeling, alongside ways of asking for support directly. The aim is to change how you meet the fear, not leave you only describing it. We can try a little and check how it is for you."
       },
       {
         "text": "[Sceptical, scared] If we practise being with the fear here, does that mean you're teaching me to accept people leaving me?",
@@ -2172,7 +2172,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Skeptical] How is this practical if I do not want to be psychoanalyzed or reduced to childhood?",
-        "suggestion": "We stay practical by starting with present moments you want changed. History comes in only if it helps explain why a reaction gets so fast or intense, so the work stays in service of steadier choices now."
+        "suggestion": "We can begin with a present situation you want to handle differently. Exploring what you feel as it happens may help us understand why the reaction gets so fast and practise another response. If a link to earlier experience seems relevant, we can discuss whether you want to include it; it isn't a requirement to start."
       },
       {
         "text": "[Challenging] Will this help my marriage or is this just about me?",
@@ -2192,7 +2192,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Challenging] Can we skip childhood stuff and stay with what is happening now?",
-        "suggestion": "Yes, we can stay present-focused. We only name earlier patterns if they show up in today's reactions, so history serves change instead of becoming a detour."
+        "suggestion": "Yes. We can explore a present reaction and what you want to change in it. Understanding the feelings involved may help us choose a useful next step. We don't need to go into childhood; if you want to consider a connection later, we can decide that together."
       },
       {
         "text": "[Worried] What if I do not feel anything when you ask me to look inside?",
@@ -2204,11 +2204,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Controlled] How will I know this is worth it instead of another insight project?",
-        "suggestion": "We use concrete markers because insight alone will not be enough: less shutdown in hard conversations, quicker repair after you miss, and more room to stay present when shame gets hit."
+        "suggestion": "We can agree on one change that matters to you, such as staying in a difficult conversation. Working with what you feel when criticism hits may help you respond with more choice. Then we can review what actually changes and whether the approach is useful, rather than measure progress by insight alone."
       },
       {
         "text": "[Coolly] I can explain my childhood perfectly well. It hasn't changed anything. Why would another conversation about feelings be different?",
-        "suggestion": "You want more than another explanation. The aim is to notice what happens to you as you speak, so we can meet the hurt in the moment rather than only explain it afterwards. We can try a small piece and check how it is for you."
+        "suggestion": "You want more than another explanation. If you're willing, we can work with one manageable moment as the hurt shows up, and help you experience a more caring or self-respecting response to yourself. That may change how you carry the hurt, rather than only explain where it came from. We would check whether it is useful to you."
       },
       {
         "text": "[Guarded] If I let you see how much the criticism hurt, what stops this turning into an exercise in taking me down a peg?",
@@ -2258,7 +2258,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat] Telling the story didn't help before. It just meant I didn't sleep. I'm not doing that again.",
-        "suggestion": "You have reason to be cautious. We can begin with what happens here now, without retelling the events, and keep the work small enough that you can stay present and choose whether to continue."
+        "suggestion": "You don't want to repeat work that cost you sleep. We can leave the story aside. If you want, we can start with what helps you stay present today and consider a small amount of work whose effects we check here and afterwards. You can choose a practical focus or a pause instead."
       },
       {
         "text": "[Guarded] The numbness lets me get through the day. Why would I want you to get rid of the thing that's keeping me going?",

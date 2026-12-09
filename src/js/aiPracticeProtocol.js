@@ -4,8 +4,8 @@ import {getSkillFeedback} from '../data/skillFeedback.js';
 export const AI_PROTOCOL = 'ai-practice-pilot-v1';
 export const AI_SKILLS = Object.keys(AI_ANCHORS);
 export const AI_CASE = 'case-sara';
-export const AI_RUBRIC = 'wording-coaching-v5';
-export const AI_PROMPT = 'supervisor-wording-v5';
+export const AI_RUBRIC = 'wording-coaching-v6';
+export const AI_PROMPT = 'supervisor-wording-v6';
 export const MAX_ATTEMPT_LENGTH = 1600;
 
 export function validateAttemptRequest(value) {

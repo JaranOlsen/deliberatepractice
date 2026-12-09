@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-09-v8",
+  "revision": "2026-12-09-v9",
   "title": "Nina · Et eget behov",
   "orientation": "Øyeblikk om utmattelse, bitterhet og å be om omsorg mens dårlig samvittighet er der. Et tydeligere ønske trenger ikke bli en umiddelbar livsendring. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -48,7 +48,7 @@
       "bridge": "Hun spør om å gi følelsene oppmerksomhet er egoistisk.",
       "prompt": "Knytt arbeidet til et eget behov.",
       "text": "[Skyldpreget] Er det ikke egoistisk å fokusere på følelsene mine når alle trenger noe fra meg?",
-      "suggestion": "Det kjennes egoistisk å vende oppmerksomheten mot dine egne følelser. De kan hjelpe oss å merke behovene og grensene dine, også når du er utslitt. Å gi dem plass er en del av å finne måter å ta vare på andre uten å slite deg helt ut."
+      "suggestion": "Du er redd for at det er egoistisk å gi følelsene dine oppmerksomhet når andre trenger deg. Følelsene kan hjelpe oss å forstå dine egne behov og grenser, også når du er utslitt. De behovene har verdi i seg selv. Vi kan undersøke hvordan du kan få plass ved siden av omsorgen du verdsetter å gi andre."
     },
     {
       "id": "mastery_nina_04",

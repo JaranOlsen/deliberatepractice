@@ -33,7 +33,7 @@ export const AI_ANCHORS = {
     2: 'Gives a technical or generic explanation that misses the client’s concern or neglects choice.',
     3: 'Offers a relevant explanation but misses an important part of the expressed concern or purpose, or neglects pacing or choice when that concern calls for them.',
     4: 'Addresses the concern with a plain explanation linked to the client’s goal and a collaborative stance, with a minor omission. Makes pacing explicit where relevant.',
-    5: 'Joins the specific concern and explains the purpose of emotion work in everyday language, linked to the client’s goal without overpromising. Respects choice and makes pacing clear when needed. Do not require a repeated consent or pacing statement when the response already fits the concern and does not pressure the client. When immediate safety needs clarification, a fitting direct first check and deferral of the rationale can fully meet the moment; do not require an explanation before the client answers.'
+    5: 'Answers the client’s specific concern about emotion work in plain language without overpromising. When they ask why or how it may help, connects its purpose to their goal. Respects choice and makes pacing clear where called for. A direct answer about the limits of the work can fully fit a scope question. Accepting a clear refusal or practical priority and changing the plan can fully fit that turn; do not require another rationale or renewed invitation. An indicated first safety clarification with deferral of the rationale can also fully meet the moment. Assess the response the client currently permits, not every later step.'
   },
   'empathic-explorations': {
     1: 'Changes the subject, explains the client or pushes for emotion that is not emerging.',
