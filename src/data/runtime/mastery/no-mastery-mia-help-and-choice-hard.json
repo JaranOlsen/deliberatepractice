@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v14",
+  "revision": "2026-12-10-v15",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -42,8 +42,8 @@
       "criteriaTags": [
         "validate_context"
       ],
-      "bridge": "Et annet velment tilbud vekker likevel noe sårt.",
-      "prompt": "Valider det såre uten å bestemme at den som hjalp, gjorde feil.",
+      "bridge": "I et annet øyeblikk sier Mia at Ella spurte på en ordentlig måte, og at hun likevel ble såret.",
+      "prompt": "Gi det såre plass uten å avgjøre hvem som hadde skyld.",
       "text": "[Skamfull] Ella spurte på en ordentlig måte. Jeg ble likevel såret. Det gjør meg urettferdig, ikke sant?",
       "suggestion": "Det såre kan være der selv når noen spør godt. Vi trenger ikke klandre henne for å gi det plass."
     },

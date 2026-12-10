@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T13:58:31.215Z",
-  "revision": "2026-12-10-v14",
+  "generatedAt": "2026-12-10T16:56:24.374Z",
+  "revision": "2026-12-10-v15",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -2474,6 +2474,174 @@
     {
       "skillId": "empathic-affirmation-validation",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Take the painful pull seriously without asserting that every trace of social media provides contact or that this is why she checks. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-sara_01",
+      "order": 1,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] Before bed I keep checking his social media even though it wrecks me.",
+        "response": "There is room to understand that pull to check his page, especially when the breakup still hurts this much."
+      },
+      "no": {
+        "statement": "[Lavmælt] Før jeg legger meg, sjekker jeg kontoene hans på sosiale medier selv om det knuser meg.",
+        "response": "Det er plass til å forstå dragningen mot å sjekke siden hans, særlig når bruddet fortsatt gjør så vondt."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Remove the anyone-would claim and allow embarrassment alongside tears, rather than imply that shame must be replaced or forbidden. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-sara_02",
+      "order": 2,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I smiled through the whole team meeting and then cried in the bathroom afterward.",
+        "response": "You kept smiling through that meeting; it is understandable that the tears came afterward. They can have room here, even with the embarrassment."
+      },
+      "no": {
+        "statement": "[Flau] Jeg smilte meg gjennom hele teammøtet og gråt på toalettet etterpå.",
+        "response": "Du fortsatte å smile gjennom møtet; det er forståelig at tårene kom etterpå. De kan få plass her, også sammen med flauheten."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Affirm the expressed unwanted feeling without supplying a need for company or confirming the global unwanted verdict. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] At night it gets too quiet, and I start feeling like I was never really wanted.",
+        "response": "It can hurt deeply to feel unwanted after a breakup, especially in those quiet nights. That feeling deserves care here; it is not proof that you were never wanted."
+      },
+      "no": {
+        "statement": "[Lavmælt] Om natten blir det for stille, og jeg begynner å kjenne det som om jeg aldri egentlig var ønsket.",
+        "response": "Det kan gjøre dypt vondt å føle seg uønsket etter et brudd, særlig i de stille nettene. Den følelsen fortjener omsorg her; den er ikke et bevis på at du aldri var ønsket."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Preserve forgetting-then-remembering without inventing an unprotected reaction or a need to defend against grief. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-sara_06",
+      "order": 6,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] When I wake up, I forget for a second and then it slams me.",
+        "response": "After that brief moment of forgetting, remembering the loss can hurt sharply. That sadness deserves care."
+      },
+      "no": {
+        "statement": "[På gråten] Når jeg våkner, glemmer jeg det et sekund og så smeller det.",
+        "response": "Etter det korte øyeblikket med glemsel kan det gjøre vondt å huske tapet igjen. Den sorgen fortjener omsorg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Offer direct contextual acceptance rather than a theoretical explanation of comparison making grief illegitimate. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-sara_08",
+      "order": 8,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I feel guilty for being this upset when I am only dealing with a breakup and other people have bigger problems.",
+        "response": "This breakup is a real loss for you, and your grief deserves room even when other people are struggling too."
+      },
+      "no": {
+        "statement": "[Flau] Jeg får dårlig samvittighet for å være så lei meg når dette bare er et brudd og andre har større problemer.",
+        "response": "Dette bruddet er et virkelig tap for deg, og sorgen din fortjener plass selv om andre også har det vanskelig."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not assert she will cry in public or decide that fear is a protective function; accept the specific fear without deciding whether she should go. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-sara_09",
+      "order": 9,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] My friends say I should come out for dinner, but I am scared I will cry at the table.",
+        "response": "It is understandable to be afraid of crying at dinner when your sadness is still so close. We can give that fear some room."
+      },
+      "no": {
+        "statement": "[Redd] Vennene mine sier at jeg burde bli med ut og spise, men jeg er redd jeg kommer til å begynne å gråte ved bordet.",
+        "response": "Det er forståelig å være redd for å gråte ved middagsbordet når sorgen fortsatt ligger så nær. Vi kan gi den frykten plass."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Stay with the expressed painful belief rather than supply an unreported problem trusting love again. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-sara_10",
+      "order": 10,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] After this breakup, part of me thinks love must be for other people, not me.",
+        "response": "It can hurt to feel that love is for everyone else after this breakup. That hurt deserves room; the thought is not a verdict on your future."
+      },
+      "no": {
+        "statement": "[Lavmælt] Etter dette bruddet tenker en del av meg at kjærlighet må være for andre, ikke for meg.",
+        "response": "Det kan gjøre vondt å føle at kjærlighet er for alle andre etter dette bruddet. Smerten fortjener plass; tanken er ikke en dom over fremtiden din."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Validate company and the embarrassment without assuming a prior shared-evening routine or telling her shame has no place. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-sara_11",
+      "order": 11,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I asked my sister to stay for dinner because I didn't want another evening alone. I'm an adult. I shouldn't need someone just to get through a Tuesday.",
+        "response": "After this breakup, an ordinary Tuesday can feel lonely. Wanting your sister’s company can have room here, along with the embarrassment about needing it."
+      },
+      "no": {
+        "statement": "[Flau] Jeg ba søsteren min bli til middag fordi jeg ikke ville ha enda en kveld alene. Jeg er voksen. Jeg burde ikke trenge noen bare for å komme meg gjennom en tirsdag.",
+        "response": "Etter dette bruddet kan en vanlig tirsdag kjennes ensom. Ønsket om søsterens selskap kan få plass her, sammen med flauheten over å trenge det."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-07-curriculum",
       "reviewFocus": "Does the response validate anger in its specific context without requiring shame or endorsing harmful action?",
       "id": "dp_empathic-affirmation-validation_case-sara_12",
@@ -2490,6 +2658,2505 @@
       "no": {
         "statement": "[Sint] Han avlyste middagen igjen med en melding klokken fem. Jeg hadde holdt kvelden av til ham. Jeg er sint for at tiden min ikke så ut til å telle.",
         "response": "Du hadde satt av tid til ham, og enda en avlysning i siste liten gjorde at tiden din kjentes uviktig. Det gir mening at du er sint over å bli behandlet slik."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep his actual action and injury visible while distinguishing guilt from an independent finding about responsibility. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_01",
+      "order": 1,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] I hit a cyclist with my car last week. The road was slick, but he still broke his wrist and I cannot stop feeling guilty.",
+        "response": "A cyclist was injured when you hit him with your car, and it is understandable to feel guilt about that harm. The feeling alone does not settle the full question of responsibility."
+      },
+      "no": {
+        "statement": "[Skyldpreget] Jeg traff en syklist med bilen forrige uke. Veien var glatt, men han brakk likevel håndleddet, og jeg klarer ikke slutte å kjenne skyld.",
+        "response": "En syklist ble skadet da du traff ham med bilen, og det er forståelig å kjenne skyld for den skaden. Følelsen alene avgjør ikke hele spørsmålet om ansvar."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not assume a dismissive meaning or a hurt underneath anger. Accept the emotion without endorsing lashing out. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_04",
+      "order": 4,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm] At home, when my wife sighs or rolls her eyes, I go off before I think.",
+        "response": "We can give the anger that comes up in those moments room here, while taking your responsibility for how you respond to her seriously."
+      },
+      "no": {
+        "statement": "[Fast] Hjemme, når kona mi sukker eller himler med øynene, eksploderer jeg før jeg rekker å tenke.",
+        "response": "Vi kan gi sinnet som kommer i de øyeblikkene plass her, samtidig som vi tar ansvaret ditt for hvordan du møter henne på alvor."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep perceived unfairness as the context without certifying that particular people actually avoided consequences. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Furious] Watching the news, I get so angry at people in charge acting like consequences are optional.",
+        "response": "When it looks as though people with power can ignore consequences, anger about that unfairness can be understandable. That concern can be taken seriously here."
+      },
+      "no": {
+        "statement": "[Rasende] Når jeg ser på nyhetene, blir jeg så sint på folk med makt som later som konsekvenser er valgfritt.",
+        "response": "Når det ser ut som folk med makt slipper å ta konsekvensene, kan sinne over den urettferdigheten være forståelig. Det du reagerer på, kan vi ta på alvor her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Affirm the painful self-judgment without declaring an unreported safe-father motive or agreeing with the global verdict. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_06",
+      "order": 6,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] When my kid asks why I am angry, I feel like the worst father.",
+        "response": "Your child’s question seems to touch a painful judgment of yourself as a father. That pain deserves room here without making “the worst father” the whole account of you."
+      },
+      "no": {
+        "statement": "[Skamfull] Når barnet mitt spør hvorfor jeg er sint, føler jeg meg som verdens verste far.",
+        "response": "Spørsmålet fra barnet ditt ser ut til å treffe en vond dom over deg selv som far. Den smerten fortjener plass her uten at «den verste faren» blir hele beskrivelsen av deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-affirmation-validation",
+      "reviewFocus": "Correct Norwegian double down: he insists harder on his position, rather than simply increasing effort. Ground affirmation in being challenged rather than an unspoken value of good judgment as its established cause. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_08",
+      "order": 8,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] If someone challenges me in front of the team, I double down even if I'm wrong.",
+        "response": "It can be hard to be challenged in front of the team, even when the other person has a point. We can make room for that difficulty here."
+      },
+      "no": {
+        "statement": "[Defensiv] Hvis noen utfordrer meg foran teamet, står jeg enda hardere på mitt selv om jeg tar feil.",
+        "response": "Det kan være vanskelig å bli utfordret foran teamet, også når den andre har et poeng. Vi kan gi plass til det som er vanskelig med det her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Use the stated meaning of help now rather than invent a specific learned rule in his history. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_09",
+      "order": 9,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I hate that I need help with anger; it makes me feel weak.",
+        "response": "It is understandable that you feel ashamed when needing help means weakness to you. We can take that shame seriously without agreeing that help makes you weak."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg hater at jeg trenger hjelp med sinne; det får meg til å føle meg svak.",
+        "response": "Når det å trenge hjelp betyr svakhet for deg, er det forståelig at skammen kommer. Vi kan ta skammen på alvor uten å være enige i at det å trenge hjelp gjør deg svak."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide what their faces meant or certify that all family members were frightened; preserve his shame and responsibility. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_10",
+      "order": 10,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] After I blow up at home, I lie awake replaying their faces and hating myself.",
+        "response": "After blowing up at home, you are left with their faces and painful shame. That shame deserves care here alongside responsibility for what happened."
+      },
+      "no": {
+        "statement": "[Skamfull] Etter at jeg eksploderer hjemme, ligger jeg våken og ser ansiktene deres for meg mens jeg hater meg selv.",
+        "response": "Etter at du eksploderte hjemme, sitter du igjen med ansiktene deres og vond skam. Den skammen fortjener omsorg her, sammen med ansvar for det som skjedde."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Ground the wish in the actual successful project rather than a generalized history of needing approval. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_11",
+      "order": 11,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] The project went well, but I still wanted my boss to say he was pleased. I hate needing that. I should know for myself whether I've done a decent job.",
+        "response": "After a project goes well, wanting to hear that your boss is pleased is understandable. There is room for that wish alongside your own assessment of the work."
+      },
+      "no": {
+        "statement": "[Skamfull] Prosjektet gikk bra, men jeg ville likevel høre sjefen si at han var fornøyd. Jeg hater å trenge det. Jeg burde selv vite om jeg har gjort en ordentlig jobb.",
+        "response": "Når et prosjekt går bra, er det forståelig å ønske å høre at sjefen er fornøyd. Det er plass til det ønsket ved siden av din egen vurdering av arbeidet."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not supply fear of criticism or upgrade nothing-bad-happened to a meeting that went well. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-michael_12",
+      "order": 12,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uncomfortable] I was scared before the meeting, not angry. Nothing bad even happened. It seems ridiculous to be nervous about people I see every day.",
+        "response": "A meeting with familiar people can still bring anxiety. The fear you felt beforehand deserves attention even though nothing bad happened."
+      },
+      "no": {
+        "statement": "[Utilpass] Jeg var redd før møtet, ikke sint. Det skjedde ikke noe galt engang. Det virker latterlig å være nervøs for folk jeg ser hver dag.",
+        "response": "Også et møte med folk du kjenner kan vekke uro. Frykten du kjente på forhånd er verdt å ta på alvor selv om det ikke skjedde noe galt."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Affirm the apparent unease without specifying that he expects people to laugh at him. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-jason_02",
+      "order": 2,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] I keep my eyes on the floor so no one has a reason to look at me.",
+        "response": "Being looked at seems uncomfortable for you. That unease can have room here, without judging you for looking down."
+      },
+      "no": {
+        "statement": "[Nølende] Jeg holder blikket på gulvet så ingen får en grunn til å se på meg.",
+        "response": "Det virker ubehagelig for deg å bli sett på. Den uroen kan få plass her, uten at du blir dømt for å se ned."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep the specific anxious small-talk context without introducing a flawed-person verdict that the marker does not raise. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-jason_03",
+      "order": 3,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious] At team lunches, I pretend to text so I have somewhere to hide during small talk.",
+        "response": "At those team lunches, trying to join small talk can feel exposing. It is understandable to want relief from that anxiety, and there is room for it here."
+      },
+      "no": {
+        "statement": "[Engstelig] På teamlunsjer later jeg som jeg tekster så jeg har et sted å gjemme meg under småprat.",
+        "response": "På de lunsjene med teamet kan småpraten kjennes sårbar. Det er forståelig å ønske lettelse fra den angsten, og det er plass til den her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Accept ambivalence about praise without giving habitual self-criticism as its certain cause or requiring immediate trust. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-jason_05",
+      "order": 5,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Compliments bounce off; part of me wants to believe them, but the suspicious part wins.",
+        "response": "It is hard to take praise in when part of you wants to believe it and another part is suspicious. Both reactions can have room without making you trust it immediately."
+      },
+      "no": {
+        "statement": "[Nølende] Komplimenter preller av; en del av meg vil tro på dem, men den mistenksomme delen vinner.",
+        "response": "Det er vanskelig å ta imot ros når du både vil tro på den og er mistenksom. Begge reaksjonene kan få plass uten at du må stole på rosen med en gang."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-affirmation-validation",
+      "reviewFocus": "Keep direct care for the actual shame and replay without an ambiguous claim that someone else is attacking him, or belonging as an established reason for this particular feeling. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-jason_06",
+      "order": 6,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet and ashamed] After I talk in a group, I replay every sentence and feel ashamed for sounding awkward.",
+        "response": "It sounds painful to go back over every sentence and feel ashamed of how you sounded. We can meet that shame with care here."
+      },
+      "no": {
+        "statement": "[Stille og skamfull] Etter at jeg har snakket i en gruppe, spiller jeg av hver setning og skammer meg for å høres klein ut.",
+        "response": "Det høres vondt ut å gå gjennom hver setning og skamme seg over hvordan du hørtes ut. Vi kan møte den skammen med omsorg her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide he wanted to stay home or add disappointment about missing out; validate stated shame without confirming the label. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-jason_07",
+      "order": 7,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet and ashamed] I skipped another team lunch and then felt pathetic for hiding in my apartment.",
+        "response": "After missing another lunch, it is painful to judge yourself as “pathetic.” We can make room for that shame without treating it as the truth about you."
+      },
+      "no": {
+        "statement": "[Stille og skamfull] Jeg droppet enda en lunsj med teamet, og etterpå følte jeg meg patetisk som gjemte meg i leiligheten.",
+        "response": "Etter enda en lunsj du ikke var med på, gjør det vondt å dømme deg selv som «patetisk». Det er plass til skammen her uten at vi trenger å godta den dommen over deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Give both expressed reactions room without declaring a hidden exposure fear or a reason panic inevitably arrived. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Nervous, almost smiling] Someone invited me to a game night, and I wanted to go for about ten seconds before panic took over.",
+        "response": "An invitation can touch a wish to join in and bring anxiety too. Both of those reactions deserve room here."
+      },
+      "no": {
+        "statement": "[Nervøs, nesten smilende] Noen inviterte meg på spillkveld, og jeg hadde lyst til å gå i omtrent ti sekunder før panikken tok over.",
+        "response": "En invitasjon kan vekke både lyst til å bli med og angst. Begge de reaksjonene dine kan få plass her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep actual conversation effort rather than say the effort was to feel at ease; appreciation and a limit can coexist. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-jason_11",
+      "order": 11,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] I left the team lunch early. It was nice being invited, but keeping up with everyone exhausted me. I feel ungrateful saying that.",
+        "response": "You can be glad of the invitation and exhausted by the conversation. Needing a break after the effort of keeping up does not erase your appreciation."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Jeg gikk tidlig fra lunsjen med teamet. Det var fint å bli invitert, men jeg ble utslitt av å følge med alle. Jeg føler meg utakknemlig som sier det.",
+        "response": "Du kan være glad for invitasjonen og samtidig bli utslitt av å følge med i samtalen. Det at du trenger en pause, tar ikke bort at du satte pris på å bli invitert."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Preserve uncertainty about awareness rather than certify benign intent or treat anger as petty. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-jason_12",
+      "order": 12,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly angry] They kept talking over me. I know they probably didn't notice, but I was angry afterwards. It feels petty when I hardly said anything anyway.",
+        "response": "Being talked over can hurt, whether or not people noticed they were doing it. Your anger about not getting room to speak deserves to be heard."
+      },
+      "no": {
+        "statement": "[Lavmælt sint] De snakket over meg hele tiden. De la sikkert ikke merke til det, men jeg var sint etterpå. Det føles smålig når jeg knapt sa noe uansett.",
+        "response": "Det kan gjøre vondt å bli snakket over, enten de la merke til det eller ikke. Sinnet over å ikke få plass til å snakke kan få plass her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Accept the stated difficulty without a diagnostic explanation or treating comparison with other mornings as proof of laziness. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_01",
+      "order": 1,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat and ashamed] On days off I can stay in bed until noon, not exactly sleeping, just not able to start. Then I tell myself I am lazy because other people manage normal mornings.",
+        "response": "When starting the day feels beyond you, getting out of bed can be a real struggle. That struggle deserves care rather than a verdict of laziness."
+      },
+      "no": {
+        "statement": "[Flat og skamfull] På fridager kan jeg bli liggende til tolv, ikke egentlig sovende, bare ute av stand til å komme i gang. Så sier jeg til meg selv at jeg er lat, fordi andre mennesker klarer normale morgener.",
+        "response": "Når bare det å begynne dagen kjennes for mye, kan det være et strev å komme seg ut av senga. Det strevet fortjener omsorg, fremfor en dom om latskap."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not infer what raised voices specifically meant in her past from a general trauma history. A present loss of contact would need direct attention; the marker describes a recurring pattern. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_02",
+      "order": 2,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] If voices rise, my stomach drops and I go somewhere else in my head.",
+        "response": "Raised voices bring fear and a sense of going far away for you. That reaction deserves careful attention, without blaming you for having it."
+      },
+      "no": {
+        "statement": "[Redd] Hvis stemmer heves, synker magen og jeg forsvinner et annet sted i hodet.",
+        "response": "Hevede stemmer vekker frykt og en følelse av å bli fjern hos deg. Den reaksjonen fortjener varsom oppmerksomhet, uten at du får skylden for den."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep pleasure then numbness without deciding that she wants company, fears closeness, or has a particular trauma mechanism. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_03",
+      "order": 3,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded and confused] A man from work asked if I wanted coffee, and I felt a tiny bit pleased before I went completely numb. I keep telling myself that is ridiculous at my age.",
+        "response": "A little pleasure at an invitation and then numbness can both be taken seriously. Your age does not make either reaction ridiculous, and we do not have to decide yet why the numbness came."
+      },
+      "no": {
+        "statement": "[På vakt og forvirret] En mann på jobben spurte om jeg ville ta en kaffe, og jeg ble bitte litt glad før jeg ble helt nummen. Jeg sier til meg selv at det er latterlig i min alder.",
+        "response": "Litt glede over en invitasjon og så nummenhet kan begge tas på alvor. Alderen din gjør ingen av reaksjonene latterlige, og vi trenger ikke avgjøre nå hvorfor nummenheten kom."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Use her stated felt comparison rather than certify the water as safe or human comfort as historically dangerous or unreliable. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_04",
+      "order": 4,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat and guarded] I take long showers because warm water feels safer than asking anyone for comfort.",
+        "response": "The warmth of the shower feels safer than asking someone for comfort. Wanting comfort and a sense of safety can have room here."
+      },
+      "no": {
+        "statement": "[Flatt og på vakt] Jeg tar lange dusjer fordi varmt vann kjennes tryggere enn å be noen om trøst.",
+        "response": "Varmen i dusjen kjennes tryggere enn å be noen om trøst. Ønsket om trøst og trygghet kan få plass her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Distinguish a hoped-for family life from a home and family she actually had; hoping is not proof she kept trying to create it. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_05",
+      "order": 5,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad] I like the new apartment, but when I unpacked the photos from the old house, I missed the version of my family I kept hoping we would become.",
+        "response": "Unpacking those photos can bring grief for the family life you hoped for, even while you like the new apartment. That hoped-for life can be worth grieving too."
+      },
+      "no": {
+        "statement": "[Trist] Jeg liker den nye leiligheten, men da jeg pakket ut bildene fra det gamle huset, savnet jeg den versjonen av familien jeg hele tiden håpet at vi skulle bli.",
+        "response": "Bildene kan vekke sorg over familielivet du håpet på, selv om du liker den nye leiligheten. Det er plass til sorgen over det som ikke ble slik du ønsket."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Affirm the startle and bodily boundary without asserting a specific unsafe-touch history or that benign intent makes accepting touch necessary. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_06",
+      "order": 6,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and guarded] Being touched, even kindly, startles me, and then I feel broken for reacting that way.",
+        "response": "Touch can feel startling even when it is kindly meant. We can give that reaction care without treating you as broken or requiring you to welcome the touch."
+      },
+      "no": {
+        "statement": "[Anspent og på vakt] Berøring skremmer meg, selv når den er vennlig, og etterpå føler jeg meg ødelagt for å reagere sånn.",
+        "response": "Berøring kan få deg til å skvette selv når den er vennlig ment. Vi kan møte reaksjonen med omsorg uten å behandle deg som ødelagt eller kreve at du skal ønske berøringen velkommen."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not supply closeness teaching her to apologize as a historical cause; accept the current need and apology without making either a defect. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_08",
+      "order": 8,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I apologize the second I need comfort, like wanting it is already too much.",
+        "response": "Wanting comfort can have room here, including when asking for it brings an apology. We do not have to treat that wish as already too much."
+      },
+      "no": {
+        "statement": "[Fjern] Jeg beklager med en gang jeg trenger trøst, som om det allerede er for mye å ønske det.",
+        "response": "Ønsket om trøst kan få plass her, også når du beklager at du ber om den. Vi trenger ikke behandle det ønsket som om det allerede er for mye."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Remove the asserted guarding/closeness mechanism and a verdict about whether she cares; keep the specific difficult kindness. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_09",
+      "order": 9,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat and embarrassed] My daughter sent a song she thought I would like, and I could not make myself listen. I hate that even something kind feels like work.",
+        "response": "Your daughter’s song was kindly meant, and you still could not bring yourself to listen. There is room for how hard even that small act felt, and for the embarrassment."
+      },
+      "no": {
+        "statement": "[Flat og flau] Datteren min sendte en sang hun trodde jeg ville like, og jeg klarte ikke få meg til å høre på den. Jeg hater at selv noe vennlig kjennes som arbeid.",
+        "response": "Sangen fra datteren din var vennlig ment, og likevel klarte du ikke å høre på den. Det er plass til hvor vanskelig selv den lille handlingen kjentes, og til flauheten."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not assert that a part learned a particular danger-watch function; validate current reported tension without confirming actual threat. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_10",
+      "order": 10,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat and guarded] Even in bed, my shoulders stay up like someone might come through the door.",
+        "response": "In bed, you still feel braced for someone coming through the door. There can be room here for that unease, without treating it as something you ought to be able to switch off."
+      },
+      "no": {
+        "statement": "[Flatt og på vakt] Selv i senga ligger skuldrene oppe, som om noen kan komme inn døra.",
+        "response": "I senga kjenner du deg fortsatt på vakt mot at noen skal komme inn døra. Den uroen kan få plass her, uten at den blir noe du burde klare å slå av."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Preserve relief then loneliness without deciding a visit felt pressured or that fear of closeness caused the conflict. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_11",
+      "order": 11,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat, ashamed] I felt relieved when my friend cancelled. Then I was lonely all night. I keep thinking a decent person would just be glad someone wanted to visit.",
+        "response": "Relief when the visit was cancelled and loneliness afterward can both be real. That mix deserves understanding rather than a verdict on whether you are a decent person."
+      },
+      "no": {
+        "statement": "[Flatt, skamfullt] Jeg ble lettet da venninnen min avlyste. Så var jeg ensom hele kvelden. Jeg tenker stadig at et ordentlig menneske bare ville vært glad for at noen ville komme.",
+        "response": "Lettelse da besøket ble avlyst og ensomhet etterpå kan begge være virkelige. Den blandingen fortjener forståelse fremfor en dom over om du er et ordentlig menneske."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep her request for the key, not her returning it or an assumed completed handover; respect her stated boundary about what tears mean. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-laura_12",
+      "order": 12,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded] I asked my ex to return the key. It was sensible. Still, I cried afterwards. I don't want you thinking I secretly want everything back.",
+        "response": "Asking for the key back can be sensible and still feel like a loss. Your tears can have room without being made into a wish to return to the relationship."
+      },
+      "no": {
+        "statement": "[På vakt] Jeg ba eksen levere tilbake nøkkelen. Det var fornuftig. Likevel gråt jeg etterpå. Jeg vil ikke at du skal tro jeg egentlig vil ha alt tilbake.",
+        "response": "Å be om nøkkelen tilbake kan være fornuftig og likevel kjennes som et tap. Tårene kan få plass uten å bli gjort til et ønske om å gå tilbake til forholdet."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A focused current check is appropriate to the expressed coming-fight concern. Do not equate a bodily cue with completed intimidation or confirm a fight as inevitable; this is not a complete assessment. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-carlos_05",
+      "order": 5,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry and ashamed] When my fists clench, I feel like the fight is already coming, and then I hate myself for looking like every man I promised I would never become.",
+        "response": "There is room here for the shame about your clenched fists. Are you feeling close to hitting or hurting anyone right now?"
+      },
+      "no": {
+        "statement": "[Sint og skamfull] Når nevene knyter seg, føles det som om kampen allerede er på vei, og så hater jeg meg selv for å ligne alle mennene jeg lovet at jeg aldri skulle bli.",
+        "response": "Det er plass her til skammen rundt de knyttede nevene. Kjenner du at du kan komme til å slå eller skade noen akkurat nå?"
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Use the expressed frightened people and regret without assuming they were family or certifying a specific safety motive for his remorse. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-carlos_06",
+      "order": 6,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I break things and then regret it when I see how scared everyone looks.",
+        "response": "Seeing how frightened people looked after you broke things can make regret painful. There is room for that regret alongside responsibility for what you did."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg ødelegger ting og angrer etterpå når jeg ser hvor redde alle ser ut.",
+        "response": "Å se hvor redde folk virket etter at du ødela ting, kan gjøre angeren vond. Det er plass til den angeren sammen med ansvar for det du gjorde."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep the actual shame/distance/appearance conflict instead of introducing a rule that responsibility would require pretending not to care. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-carlos_07",
+      "order": 7,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] Coworkers steer clear after I blow up, and I feel ashamed even while I act like I do not care.",
+        "response": "It can be painful to feel ashamed while coworkers keep their distance after an outburst. That shame can be taken seriously here, even when you have been acting as though you do not care."
+      },
+      "no": {
+        "statement": "[Skamfull] Kollegaene holder avstand etter at jeg eksploderer, og jeg kjenner skam selv om jeg later som jeg ikke bryr meg.",
+        "response": "Det kan være vondt å skamme seg mens kollegaene holder avstand etter et utbrudd. Skammen kan tas på alvor her, selv om du har latt som du ikke bryr deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Recognize his stated effort to step away without certifying that everyone was thereby safe or declaring an unreported safety intention. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-carlos_08",
+      "order": 8,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] I leave the room so I do not explode, but then I hear my father's voice calling that weak.",
+        "response": "You chose to step away rather than explode, and your father’s judgment of weakness still hurts. Both the choice and the conflict can be taken seriously."
+      },
+      "no": {
+        "statement": "[Splittet] Jeg går ut av rommet for å ikke eksplodere, men så hører jeg stemmen til faren min si at det er svakt.",
+        "response": "Du valgte å gå ut for å unngå å eksplodere, og kjenner samtidig farens dom om svakhet. Det er plass til både valget og konflikten her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not infer a child’s actual trust or safety from sleeping; validate his explicit mixed feelings and wish using the history he himself states. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-carlos_10",
+      "order": 10,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Vulnerable] My son fell asleep against me on the couch, and I felt proud, scared, and sad all at once because I want him to feel safe with me in a way I never felt.",
+        "response": "Pride, fear and sadness can have room together in that moment, with your son asleep against you and your wish that he have a safety you did not have."
+      },
+      "no": {
+        "statement": "[Sårbar] Sønnen min sovnet mot meg i sofaen, og jeg kjente stolthet, redsel og sorg på en gang, fordi jeg vil at han skal føle seg trygg med meg på en måte jeg aldri gjorde.",
+        "response": "Stolthet, redsel og sorg kan få plass sammen i det øyeblikket, med sønnen din sovende inntil deg og ønsket om at han skal få en trygghet du selv manglet."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not add relief she has not reported; keep guilt and the legitimacy of rest in the established demands context. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_01",
+      "order": 1,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] If I sit down before everything is done, guilt starts listing what I should be doing.",
+        "response": "With so many demands on you, stopping before every task is done can bring guilt. Your need for rest can have room even while the unfinished jobs are still there."
+      },
+      "no": {
+        "statement": "[Sliten] Hvis jeg setter meg ned før alt er gjort, begynner skyldfølelsen å ramse opp hva jeg burde gjøre.",
+        "response": "Når så mye kreves av deg, kan det å stoppe før alt er gjort vekke skyld. Behovet for hvile kan få plass selv om det fortsatt er oppgaver igjen."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Correct the Norwegian whole-night timing and remove the extra claim that she lay awake; the context supports a generosity/limit distinction without assigning a religious rule. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_02",
+      "order": 2,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] The church asked me to bring food for another event, and I said I could not. I spent the whole night feeling like I had failed at being generous.",
+        "response": "When generosity matters to you, saying no can bring guilt. That feeling is understandable; having a limit does not mean you have stopped caring about the people at church."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Kirken spurte om jeg kunne ta med mat til enda et arrangement, og jeg sa at jeg ikke kunne. Hele natten følte jeg at jeg hadde mislyktes i å være raus.",
+        "response": "Når raushet betyr noe for deg, kan et nei vekke skyld. Følelsen er forståelig. Å ha en grense betyr ikke at du har sluttet å bry deg om menneskene i menigheten."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide the tears mean being moved by care or certify a particular cause from her caregiving role; allow the actual mixed response. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_03",
+      "order": 3,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad and guilty] My husband made dinner without asking me, and instead of just feeling cared for I cried and then apologized for making it strange.",
+        "response": "Being cared for can bring more than one feeling. Your tears at that dinner can have room here, along with the guilt about them."
+      },
+      "no": {
+        "statement": "[Trist og skyldpreget] Mannen min laget middag uten at jeg spurte, og i stedet for bare å føle meg tatt vare på begynte jeg å gråte og så beklaget jeg at jeg gjorde det rart.",
+        "response": "Å bli tatt vare på kan vekke mer enn én følelse. Tårene ved den middagen kan få plass her, sammen med skyldfølelsen rundt dem."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Use the current meaning of asking rather than a generalized history of carrying everyone for years. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_05",
+      "order": 5,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] When I ask for help, I feel like a burden before anyone even answers.",
+        "response": "Asking for help can feel exposing when it immediately means “I am a burden” to you. There is room here for that painful feeling and the support you need."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Når jeg ber om hjelp, føler jeg meg som en byrde før noen engang svarer.",
+        "response": "Å be om hjelp kan kjennes sårbart når det med en gang betyr «jeg er en byrde» for deg. Det er plass her til den vonde følelsen og til støtten du trenger."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not substitute disappointment about an unfinished task for the expressed global self-judgment; keep pain distinct from the verdict. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_06",
+      "order": 6,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] A messy counter can make me feel like I have failed as a whole person.",
+        "response": "When a messy counter comes to mean you have failed as a person, it can hurt deeply. That pain can have room without agreeing with the verdict."
+      },
+      "no": {
+        "statement": "[Skyldpreget] En rotete kjøkkenbenk kan få meg til å føle at jeg har mislyktes som person.",
+        "response": "Når en rotete benk kommer til å bety at du har mislyktes som person, kan det gjøre vondt. Smerten kan få plass uten at den dommen blir sannheten om deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep resentment alongside tiredness instead of diluting it to frustration or declaring gratitude already present. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I tell myself other mothers have it harder, so I should be grateful instead of resentful.",
+        "response": "Comparing your situation with other mothers’ does not have to remove room for your tiredness and resentment. Those feelings deserve care too."
+      },
+      "no": {
+        "statement": "[Sliten] Jeg sier til meg selv at andre mødre har det vanskeligere, så jeg burde være takknemlig i stedet for bitter.",
+        "response": "At du sammenligner situasjonen din med andre mødres, trenger ikke ta bort plassen til slitenheten og bitterheten din. Også de følelsene fortjener omsorg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Clarify this authored marker as exhaustion requiring rest, rather than leave collapse ambiguous between an idiom and an acute faint/fall. Keep guilt permitted rather than require it to disappear. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_08",
+      "order": 8,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] I keep working while I’m sick, then I’m so exhausted I have to lie down. I feel guilty for not keeping going.",
+        "response": "When you have kept working while ill and end up that exhausted, needing to lie down deserves care. The guilt can have room too, without making rest another failure."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Jeg fortsetter å jobbe når jeg er syk, og etterpå er jeg så utslitt at jeg må legge meg. Jeg får dårlig samvittighet for at jeg ikke orker mer.",
+        "response": "Når du har fortsatt å jobbe mens du var syk og blir så utslitt, fortjener behovet for hvile omsorg. Skyldfølelsen kan også få plass, uten at hvilen blir enda et nederlag."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A seeming disappointment is not a known feeling in the other person; preserve the fear without confirming the impression or feared relationship loss. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_09",
+      "order": 9,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] If someone seems disappointed, I panic like I have ruined the relationship.",
+        "response": "When a sign of disappointment feels like a threat to the relationship, that fear can be understandable. We can take the panic seriously without treating that impression as proof the relationship is ruined."
+      },
+      "no": {
+        "statement": "[Panisk] Hvis noen virker skuffet, får jeg panikk som om jeg har ødelagt forholdet.",
+        "response": "Når et tegn på skuffelse kjennes som en trussel mot forholdet, kan frykten være forståelig. Vi kan ta panikken på alvor uten å gjøre inntrykket til et bevis på at forholdet er ødelagt."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not assign courage, a military value judgment or a particular future cost as the reason she is proud and afraid. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_10",
+      "order": 10,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] My son talks about joining the army, and I feel proud of him and terrified, then guilty because a good mother should be braver.",
+        "response": "When your son talks about joining the army, pride and fear can both belong. We can give the fear room, including the guilt you feel about having it."
+      },
+      "no": {
+        "statement": "[Splittet] Sønnen min snakker om å verve seg, og jeg blir stolt av ham og livredd, og så får jeg skyldfølelse fordi en god mor burde være modigere.",
+        "response": "Når sønnen din snakker om å verve seg, kan både stolthet og redsel høre til. Vi kan gi frykten plass, også skyldfølelsen du kjenner over å ha den."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A wish to celebrate does not necessarily mean wanting others to notice her effort; validate the actual wish without prescribing its meaning. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nina_11",
+      "order": 11,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] I wanted to celebrate getting through the school year. Everyone needed something, so I said it didn't matter. It did matter. That sounds so self-centred.",
+        "response": "Getting through the school year mattered to you, and wanting to celebrate that is understandable. There is room for your wish, even when others have needs too."
+      },
+      "no": {
+        "statement": "[Skyldbetynget] Jeg ville feire at jeg kom meg gjennom skoleåret. Alle trengte noe, så jeg sa det ikke var viktig. Det var viktig. Det høres så selvopptatt ut.",
+        "response": "Det betydde noe for deg å komme deg gjennom skoleåret, og ønsket om å feire det er forståelig. Det er plass til ditt ønske selv om andre også trenger noe."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Use the specific current feared meaning rather than declare many abrupt endings as the known cause; do not promise uninterrupted presence. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-aisha_01",
+      "order": 1,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] I watched the door most of session to make sure you won't leave. Every time the hallway got quiet, I thought this might be the moment you decide I am too much and walk out.",
+        "response": "The thought that I might walk out because you are “too much” sounds frightening. That fear deserves care here without making “too much” the truth about you."
+      },
+      "no": {
+        "statement": "[Panisk] Jeg fulgte med på døra mesteparten av timen for å være sikker på at du ikke drar. Hver gang det ble stille i gangen, tenkte jeg at nå bestemmer du deg kanskje for at jeg er for mye og går.",
+        "response": "Tanken på at jeg kan gå fordi du er «for mye», høres skremmende ut. Den frykten fortjener omsorg her uten at «for mye» blir sannheten om deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep her felt power and the subsequent emptiness/shame rather than certify actual control, unbearable pain or a particular psychological function. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-aisha_02",
+      "order": 2,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] I ripped up photos after the breakup and felt powerful for maybe one minute, like I could erase him first. Then the floor was covered in pieces and I felt empty and ashamed.",
+        "response": "Feeling powerful for a minute, then empty and ashamed, can all be part of how painful this breakup is for you. We can take that change seriously without requiring you to feel only one way."
+      },
+      "no": {
+        "statement": "[Splittet] Jeg rev i stykker bilder etter bruddet og følte meg sterk i kanskje ett minutt, som om jeg kunne slette ham først. Så lå gulvet fullt av biter, og jeg kjente meg tom og skamfull.",
+        "response": "Å kjenne seg sterk et øyeblikk og så tom og skamfull kan høre til det samme vanskelige bruddet. Det er plass til skiftet uten at du må ha bare én reaksjon."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-affirmation-validation",
+      "reviewFocus": "Take the explicit panic and wish for relief seriously without adding an unnecessary dismissal/proving frame. Scratching sleeves is not established skin injury or proof of an immediate emergency. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-aisha_03",
+      "order": 3,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] Sometimes the panic gets so loud I want to crawl out of my skin. I pace, scratch at my sleeves, and cannot find a place inside myself that feels safe to stay in.",
+        "response": "When panic feels that unbearable, wanting relief is understandable. We can take that distress seriously here."
+      },
+      "no": {
+        "statement": "[Panisk] Noen ganger blir panikken så høy at jeg vil krype ut av huden min. Jeg går fram og tilbake, klorer på genserermene og finner ikke noe sted inni meg som kjennes trygt å bli værende i.",
+        "response": "Når panikken kjennes så uutholdelig, er det forståelig å ønske lettelse. Vi kan ta den smerten på alvor her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "The therapist knows their own notes. Offer truthful bounded clarity rather than pretend both parties cannot know the content or confirm the feared labels. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-aisha_04",
+      "order": 4,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] When you take notes, I think you are writing proof that I am unstable or too dramatic. I know that may not be fair, but my body wants to bolt before you finish the sentence.",
+        "response": "The thought that my notes could label you unfairly sounds frightening. I can take that fear seriously and be clear with you about what I am recording."
+      },
+      "no": {
+        "statement": "[Panisk] Når du noterer, tenker jeg at du skriver bevis på at jeg er ustabil eller altfor dramatisk. Jeg vet at det kanskje ikke er rettferdig, men kroppen min vil løpe før du er ferdig med setningen.",
+        "response": "Tanken på at notatene mine kan stemple deg urettferdig, høres skremmende ut. Jeg kan ta den frykten på alvor og være tydelig med deg om hva jeg skriver ned."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Remove a quasi-diagnostic trauma-mark explanation; preserve the painful feeling and non-blame without confirming contamination. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-aisha_06",
+      "order": 6,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful and ashamed] I know it was done to me, but I still feel dirty in my own skin. Sometimes I shower and still feel like there is something wrong with me for having been there.",
+        "response": "Feeling dirty after what was done to you can be deeply painful. We can take that shame seriously without treating it as evidence that your body is dirty or that you were to blame."
+      },
+      "no": {
+        "statement": "[Redd og skamfull] Jeg vet at det ble gjort mot meg, men jeg føler meg fortsatt skitten i min egen hud. Noen ganger dusjer jeg og kjenner likevel at det er noe galt med meg fordi jeg var der.",
+        "response": "Å føle seg skitten etter det som ble gjort mot deg kan gjøre dypt vondt. Vi kan ta skammen på alvor uten å behandle den som et bevis på at kroppen din er skitten eller at du hadde skylden."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide that the trap is needing care or assert unsafe closeness as its specific cause. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-aisha_07",
+      "order": 7,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] When someone says something kind, I sob like I need it and panic like it is a trap. Kindness should feel good, but it makes me feel exposed and hungry at the same time.",
+        "response": "Kindness can bring longing and fear together when it feels both needed and like a trap. We can make room for that mixed reaction without requiring kindness to feel good."
+      },
+      "no": {
+        "statement": "[Panisk] Når noen sier noe vennlig, hulker jeg som om jeg trenger det og får panikk som om det er en felle. Vennlighet burde kjennes godt, men det får meg til å føle meg blottstilt og sulten samtidig.",
+        "response": "Vennlighet kan vekke både lengsel og frykt når den kjennes både nødvendig og som en felle. Det er plass til den blandingen uten at vennlighet må kjennes godt."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not automatically turn a disclosed feeling into a demand that the friend fix it; retain the friend’s actual boundary and care for hurt and shame. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-aisha_11",
+      "order": 11,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, ashamed] My friend needed a quiet evening. I understood it, and I still hated being left out. Then I hated myself for making her tiredness about me.",
+        "response": "You can understand her need for a quiet evening and still be hurt by being apart. Those feelings can have room here, along with the shame about having them."
+      },
+      "no": {
+        "statement": "[Sint, skamfull] Venninnen min trengte en rolig kveld. Jeg forsto det, og hatet likevel å bli holdt utenfor. Så hatet jeg meg selv for å gjøre hennes slitenhet til noe om meg.",
+        "response": "Du kan forstå behovet hennes for en rolig kveld og likevel kjenne smerte over å være fra hverandre. Det er plass til de følelsene her, sammen med skammen over å ha dem."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Steadiness is not necessarily closeness; do not supply repeated interruption as the cause or a definite other part that wants enjoyment. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-aisha_12",
+      "order": 12,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] Things have been steady for a week, and I'm scared to enjoy it. If I relax and it all disappears, I'll feel stupid for believing it could last.",
+        "response": "It is understandable to feel cautious about enjoying this steadiness when you fear blaming yourself if it ends. We can give both the possible enjoyment and the fear room."
+      },
+      "no": {
+        "statement": "[På gråten] Det har vært stabilt i en uke, og jeg er redd for å glede meg over det. Hvis jeg slapper av og alt forsvinner, føler jeg meg dum som trodde det kunne vare.",
+        "response": "Det er forståelig å være varsom med å glede seg over stabiliteten når du er redd for å føle deg dum hvis den tar slutt. Det er plass til både mulig glede og frykt."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-affirmation-validation",
+      "reviewFocus": "A felt fraud judgment is not proof either way. Ground care in the performed competence and self-doubt rather than an unspoken fatherhood value or a claim that he cannot be deceiving anyone. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_03",
+      "order": 3,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I compare myself to other dads and feel like a fraud. They seem relaxed at school events, and I stand there performing competence while wondering when someone will see through it.",
+        "response": "It sounds painful to feel you are performing competence while others seem relaxed. That self-doubt deserves care; feeling like a fraud is not proof that you are one."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg sammenligner meg med andre fedre og føler meg som en bløff. De virker avslappet på skolearrangementer, og jeg står der og spiller kompetent mens jeg lurer på når noen gjennomskuer meg.",
+        "response": "Det høres vondt ut å føle at du spiller kompetent mens de andre virker avslappet. Tvilen på deg selv fortjener omsorg; følelsen av å være en bløff er ikke et bevis på at du er det."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not add old humiliation as the specific cause of current apology shame. Accountability and care can coexist. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_04",
+      "order": 4,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] When I apologize, it feels like handing someone proof that I am small. I can know I owe the apology and still feel my face burn like I have given away my last piece of ground.",
+        "response": "An apology can feel exposing even when you know you owe it. There is room for the shame, without making the feeling of being small a verdict on you."
+      },
+      "no": {
+        "statement": "[Skamfull] Når jeg beklager, kjennes det som å gi noen bevis på at jeg er liten. Jeg kan vite at jeg skylder en unnskyldning og likevel kjenne ansiktet brenne, som om jeg har gitt bort den siste grunnen jeg hadde å stå på.",
+        "response": "En unnskyldning kan kjennes blottstillende selv når du vet at du skylder den. Det er plass til skammen uten at følelsen av å være liten blir en dom over deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not claim he already wants the difficulty understood when he explicitly describes trying to conceal it in photos; offer acceptance without prescribing that wish. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_05",
+      "order": 5,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dismissive] I plan perfect vacations so we look good from the outside. If the photos look happy enough, maybe no one sees how tense dinner was or how little I know what to do at home.",
+        "response": "There is room here for the tension at home and for not knowing what to do with it. You do not have to make it look perfect for that difficulty to be taken seriously."
+      },
+      "no": {
+        "statement": "[Avvisende] Jeg planlegger perfekte ferier så vi ser bra ut utenfra. Hvis bildene ser lykkelige nok ut, ser kanskje ingen hvor anspent middagen var eller hvor lite jeg vet hva jeg skal gjøre hjemme.",
+        "response": "Det er plass her til spenningen hjemme og til at du ikke vet hva du skal gjøre med den. Du trenger ikke få det til å se perfekt ut for at strevet skal bli tatt på alvor."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep his stated meaning rather than a causal formulation of admiration holding worth together or an unreported contrast with rest. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_06",
+      "order": 6,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] The idea of being ordinary scares me, like I would disappear if I stopped impressing people. I do not know who I am without someone needing to admire the result.",
+        "response": "When being ordinary feels like disappearing, it is understandable that it scares you. That fear deserves care without requiring you to keep impressing people here."
+      },
+      "no": {
+        "statement": "[Redd] Tanken på å være ordinær skremmer meg, som om jeg forsvinner hvis jeg slutter å imponere. Jeg vet ikke hvem jeg er uten at noen må beundre resultatet.",
+        "response": "Når det å være ordinær kjennes som å forsvinne, er det forståelig at det skremmer deg. Frykten kan møtes med omsorg uten at du må fortsette å imponere her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not substitute admiration for respect or add disappointment and a requirement to feel grateful or satisfied. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_08",
+      "order": 8,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dismissive] I brag to get respect, then sit alone feeling emptier than before. The room reacts the way I wanted, and somehow that makes it worse when I am by myself.",
+        "response": "There is room for the emptiness you notice after getting the response you wanted. That reaction is worth taking seriously, even if you cannot yet explain why it feels worse."
+      },
+      "no": {
+        "statement": "[Avvisende] Jeg skryter for å få respekt, og så sitter jeg alene og føler meg tommere enn før. Rommet reagerer slik jeg ville, og av en eller annen grunn gjør det det verre når jeg er for meg selv.",
+        "response": "Det er plass til tomheten du merker etter at du fikk reaksjonen du ønsket. Den er verdt å ta på alvor selv om du ennå ikke kan forklare hvorfor det kjennes verre."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep the father’s grading as his felt experience rather than independently confirm an actual current judgment. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_09",
+      "order": 9,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wounded but sharp] I still feel like my father is marking me down from somewhere. I can be in my own office, with my own family, and still hear the grade before I know what I did wrong.",
+        "response": "That sense of still being graded by your father can hurt, even in a life you have built yourself. There is room for that pain here without requiring it to have vanished by now."
+      },
+      "no": {
+        "statement": "[Såret, men skarp] Jeg føler fortsatt at faren min sitter et sted og setter karakter på meg. Jeg kan være på mitt eget kontor, med min egen familie, og likevel høre karakteren før jeg vet hva jeg gjorde feil.",
+        "response": "Følelsen av fortsatt å bli vurdert av faren din kan gjøre vondt, også i et liv du har bygget selv. Det er plass til smerten her uten at den burde ha forsvunnet nå."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A should-be-proud rule does not prove he wishes he felt pride. Accept threatened feeling without confirming replacement or endorsing retaliation. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_10",
+      "order": 10,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] When my team outshines me, I feel threatened instead of proud. I know a good leader should celebrate them, but part of me hears their success as my replacement notice.",
+        "response": "If your team’s success feels like a threat to your place, fear can be understandable. There is room for that feeling without making it decide how you treat them."
+      },
+      "no": {
+        "statement": "[Kontrollert] Når teamet mitt overgår meg, føler jeg meg truet i stedet for stolt. Jeg vet at en god leder burde feire dem, men en del av meg hører suksessen deres som et varsel om at jeg kan erstattes.",
+        "response": "Hvis teamets suksess kjennes som en trussel mot plassen din, kan frykten være forståelig. Det er plass til den følelsen uten at den må bestemme hvordan du behandler dem."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not establish that the relationship’s importance is the exact cause of the hurt; accept the stated impact and self-rule. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_11",
+      "order": 11,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled, embarrassed] My daughter's criticism stayed with me longer than any business setback. I keep telling myself I should be above needing a child's approval.",
+        "response": "Criticism from your daughter has affected you strongly. That hurt deserves care, even when part of you thinks you should be above needing her approval."
+      },
+      "no": {
+        "statement": "[Behersket, flau] Kritikken fra datteren min satt i lenger enn noe tilbakeslag i jobben. Jeg sier til meg selv at jeg burde være hevet over å trenge et barns godkjenning.",
+        "response": "Kritikken fra datteren din har gått sterkt inn på deg. Den smerten fortjener omsorg selv om en del av deg mener at du burde være hevet over å trenge godkjenningen hennes."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Not getting a role is not losing one he already held. Keep stated envy without requiring an extra disappointment. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-david_12",
+      "order": 12,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Bitter] I envy the colleague who got the role. I can congratulate him and still hate that he has it. Admitting that feels beneath me.",
+        "response": "Not getting a role you wanted can bring envy. There is room for that feeling even as you congratulate him; acknowledging envy does not dictate how you treat him."
+      },
+      "no": {
+        "statement": "[Bitter] Jeg misunner kollegaen som fikk rollen. Jeg kan gratulere ham og samtidig hate at han fikk den. Det føles nedverdigende å innrømme det.",
+        "response": "Å ikke få en rolle du ønsket kan vekke misunnelse. Det er plass til den følelsen selv om du gratulerer ham; å erkjenne misunnelsen bestemmer ikke hvordan du behandler ham."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Accept reported distance without inventing a failure-to-care self-judgment or requiring a feeling underneath. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-marcus_01",
+      "order": 1,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] Most days I move through routines like I am not fully there. I make coffee, shower, answer people, and it feels like a version of me is doing it while the rest stays back.",
+        "response": "The distance you describe, even while doing ordinary things, deserves patient attention. You do not have to produce a feeling here for the difficulty to be taken seriously."
+      },
+      "no": {
+        "statement": "[Flatt] De fleste dager går jeg gjennom rutinene som om jeg ikke er helt til stede. Jeg lager kaffe, dusjer, svarer folk, og det føles som en versjon av meg gjør det mens resten holder seg tilbake.",
+        "response": "Avstanden du beskriver, også mens du gjør vanlige ting, fortjener tålmodig oppmerksomhet. Du trenger ikke frembringe en følelse her for at strevet skal tas på alvor."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide that not knowing is caused by overwhelm or that nothing definitely means numbness; validate his actual difficulty with words. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-marcus_02",
+      "order": 2,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dazed] I do not know what I feel. It is pressure, anger, and nothing at the same time, and I feel stupid for not having words.",
+        "response": "Pressure, anger and a sense of nothing all at once can be hard to put into words. Not having words deserves patience, not a judgment that you are stupid."
+      },
+      "no": {
+        "statement": "[Fortumlet] Jeg vet ikke hva jeg føler. Det er trykk, sinne og ingenting på samme tid, og jeg føler meg dum fordi jeg ikke har ord.",
+        "response": "Trykk, sinne og en følelse av ingenting på samme tid kan være vanskelig å sette ord på. Det fortjener tålmodighet, fremfor en dom om at du er dum."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not assert that everyone expects particular feelings or insert loneliness when he reports hollowness and distance. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-marcus_05",
+      "order": 5,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] Holidays feel hollow; I don't feel anything I'm supposed to feel. People talk about family and gratitude, and I mostly feel like I am watching through a window.",
+        "response": "Holidays can feel difficult with that sense of how you are supposed to feel while your own experience is distant. There is room for that distance without asking you to produce warmth or gratitude."
+      },
+      "no": {
+        "statement": "[Lav stemme] Høytider kjennes hule; jeg føler ingenting av det jeg «burde» føle. Folk snakker om familie og takknemlighet, og jeg føler mest at jeg ser på gjennom et vindu.",
+        "response": "Høytider kan være vanskelige med den forestillingen om hva du burde føle, mens din egen opplevelse er fjern. Det er plass til avstanden uten at du må få frem varme eller takknemlighet."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep uncertainty about a good moment rather than declare fear of losing enjoyment or require present enjoyment. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-marcus_08",
+      "order": 8,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] I cannot remember the last time I laughed and trusted it would last. Even when something is funny, I catch myself waiting for the feeling to disappear.",
+        "response": "It can be hard to trust a good moment when you are already waiting for it to disappear. We can give that uncertainty room without requiring you to settle it."
+      },
+      "no": {
+        "statement": "[Lav stemme] Jeg husker ikke sist jeg lo og stolte på at det kunne vare. Selv når noe er morsomt, merker jeg at jeg venter på at følelsen skal forsvinne.",
+        "response": "Det kan være vanskelig å stole på en god stund når du allerede venter på at den skal forsvinne. Den usikkerheten kan få plass uten at du må løse den."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Respect the stated privacy/control concern without deciding he must acknowledge another actual need for support. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-marcus_09",
+      "order": 9,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet and guarded] I do not want to need anyone, because needing people has usually meant losing control. If someone matters, they can ask questions, leave, or get inside places I would rather keep closed.",
+        "response": "When needing people feels like losing control over what you keep private, caution about closeness is understandable. Your need for privacy and choice can be respected here."
+      },
+      "no": {
+        "statement": "[Stille og på vakt] Jeg vil ikke trenge noen, fordi det å trenge folk som regel har betydd å miste kontroll. Hvis noen betyr noe, kan de stille spørsmål, dra eller komme inn på steder jeg helst vil holde lukket.",
+        "response": "Når det å trenge noen kjennes som å miste kontroll over det du vil holde privat, er varsomhet med nærhet forståelig. Behovet for privatliv og valg kan respekteres her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Use the stated feared meaning rather than assign a specific history of being hurt in close relationships or endorse permanent isolation. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-marcus_10",
+      "order": 10,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] Sometimes I think I am better off alone forever, because closeness only gives people more ways to hurt me. Alone is not good, exactly, but at least nobody can reach what is left.",
+        "response": "If closeness feels like giving people more ways to hurt you, wanting distance is understandable. There is room for that vulnerability and for the difficulty of being alone too."
+      },
+      "no": {
+        "statement": "[Flatt] Noen ganger tenker jeg at jeg har det best alene for alltid, fordi nærhet bare gir folk flere måter å såre meg på. Alene er ikke bra, akkurat, men da kan i hvert fall ingen nå det som er igjen.",
+        "response": "Hvis nærhet kjennes som å gi folk flere måter å såre deg på, er det forståelig å ønske avstand. Det er plass til den sårbarheten og til at det også er vanskelig å være alene."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "The issue is receiving help and feeling weak, not gratitude making him weak; keep the stated former role without an unfamiliarity claim. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-marcus_11",
+      "order": 11,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, ashamed] A neighbour helped carry the shopping. I was grateful. Then I felt weak. I used to be the one people counted on.",
+        "response": "Having been the person others relied on, receiving help with the shopping can feel exposing. There is room for the gratitude and for feeling weak, without making that feeling a verdict."
+      },
+      "no": {
+        "statement": "[Lavmælt, skamfull] En nabo hjalp meg å bære varene. Jeg var takknemlig. Så følte jeg meg svak. Før var det meg folk stolte på.",
+        "response": "Når du har vært den andre stolte på, kan det kjennes sårbart å få hjelp med varene. Det er plass til takknemligheten og til følelsen av å være svak, uten at den følelsen blir en dom."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A medication schedule does not establish constant attention, and the end of caregiving is not merely a temporary break. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_easy_03",
+      "order": 3,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] I liked not having to watch the clock for her medicine. That sounds selfish.",
+        "response": "Keeping track of her medicine took attention. Enjoying no longer watching that clock can have room alongside your care for her."
+      },
+      "no": {
+        "statement": "[Skyldbetynget] Jeg likte å slippe å følge med på klokken for medisinen hennes. Det høres egoistisk ut.",
+        "response": "Å følge med på medisinene hennes krevde oppmerksomhet. Det er plass til lettelsen over å slippe den klokka, sammen med omsorgen du hadde for henne."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Remove the unreported lonely day; accept the actual invitation and embarrassment without claiming Tom’s reaction. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_easy_04",
+      "order": 4,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I asked Tom to stay for tea. I felt needy.",
+        "response": "Wanting Tom to stay for tea is an understandable wish for company. Feeling needy does not have to make that wish wrong."
+      },
+      "no": {
+        "statement": "[Flau] Jeg ba Tom bli på te. Jeg følte meg masete.",
+        "response": "Å ønske at Tom blir på te er et forståelig ønske om selskap. Følelsen av å være masete trenger ikke gjøre ønsket galt."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Tired of/lei av is not necessarily physical exhaustion; preserve the expressed feeling rather than substitute fatigue. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_easy_09",
+      "order": 9,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Self-critical] I was tired of caring, even though I loved her.",
+        "response": "You were tired of the caring, and you loved her. Both deserve to be heard without turning one into a verdict on the other."
+      },
+      "no": {
+        "statement": "[Selvkritisk] Jeg var lei av å ha omsorgen, selv om jeg elsket henne.",
+        "response": "Du var lei av omsorgen, og du elsket henne. Begge deler fortjener å bli hørt uten at det ene blir en dom over det andre."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Remove unspecified demanding years and accept the actually stated enjoyment and shame without judging the whole marriage. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_01",
+      "order": 13,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I enjoyed breakfast alone. Then I thought, what kind of husband likes that?",
+        "response": "A quiet breakfast alone can feel good, and there can still be shame about liking it. That moment does not have to be a judgment on the husband you were."
+      },
+      "no": {
+        "statement": "[Skamfullt] Jeg likte frokosten alene. Så tenkte jeg: Hva slags ektemann liker det?",
+        "response": "En stille frokost alene kan kjennes god, og det kan likevel komme skam over å like den. Det øyeblikket trenger ikke bli en dom over hva slags ektemann du var."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Waiting at the hospital is not necessarily the strain of visits; preserve his own distinction. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_02",
+      "order": 14,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Self-critical] I miss her, but not the endless waiting at the hospital. I shouldn’t separate those.",
+        "response": "You can miss Eva without missing the endless waiting at the hospital. Those feelings can have room together."
+      },
+      "no": {
+        "statement": "[Selvkritisk] Jeg savner henne, men ikke den endeløse ventingen på sykehuset. Jeg burde ikke skille dem.",
+        "response": "Du kan savne Eva uten å savne den endeløse ventingen på sykehuset. De følelsene kan få plass sammen."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide that Tom’s help meant wanted company or that wanting him to leave proves a need for quiet. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_03",
+      "order": 15,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] Tom helped, and then I wanted him to leave. I’m impossible.",
+        "response": "Tom can have helped, and you can still have wanted him to leave afterward. That reaction can have room without making you “impossible.”"
+      },
+      "no": {
+        "statement": "[Skyldbetynget] Tom hjalp, og så ville jeg at han skulle gå. Jeg er håpløs.",
+        "response": "Tom kan ha vært til hjelp, og du kan likevel ha ønsket at han gikk etterpå. Det er plass til den reaksjonen uten at du må kalle deg «håpløs»."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Affirm stated irritation rather than replace it with missing and hurt or decide that he does not want to blame Emma. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_04",
+      "order": 16,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I’m cross with Emma for being busy. I know that’s unfair.",
+        "response": "The irritation can have room here, even while you recognize that Emma has her own demands. Feeling it does not have to decide what you ask of her."
+      },
+      "no": {
+        "statement": "[Flau] Jeg er irritert på Emma fordi hun er opptatt. Jeg vet at det er urettferdig.",
+        "response": "Irritasjonen kan få plass her, samtidig som du vet at Emma har sitt å gjøre. Følelsen trenger ikke bestemme hva du ber henne om."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep the actual ambivalence rather than supply being remembered or explaining everything as its meaning. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_06",
+      "order": 18,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Self-critical] I want people to ask, then hate answering. That’s ridiculous.",
+        "response": "Wanting to be asked and not wanting to answer can both have room. We can take that tension seriously without calling you ridiculous."
+      },
+      "no": {
+        "statement": "[Selvkritisk] Jeg vil at folk skal spørre, og så hater jeg å svare. Det er latterlig.",
+        "response": "Både ønsket om å bli spurt og motviljen mot å svare kan få plass. Vi kan ta den spenningen på alvor uten å kalle deg latterlig."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not label anger unfinished or imply an unfinished-business task is needed; accept what he actually names. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_07",
+      "order": 19,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I’m angry about decisions we made during her illness. She can’t answer now.",
+        "response": "Anger about those decisions can have room even though Eva cannot answer now. Acknowledging it does not have to turn into a verdict on her or the whole relationship."
+      },
+      "no": {
+        "statement": "[Skamfullt] Jeg er sint over avgjørelser vi tok under sykdommen hennes. Hun kan ikke svare nå.",
+        "response": "Sinnet over de avgjørelsene kan få plass selv om Eva ikke kan svare nå. Å erkjenne det trenger ikke bli en dom over henne eller hele forholdet."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Validate both wishes without prescribing a slower pace or an implied new beginning. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_08",
+      "order": 20,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] I want to change the bedroom, but I don’t want it to look as if she never lived there.",
+        "response": "Wanting to change the bedroom and keep traces of her life there can both make sense. Neither wish has to cancel the other."
+      },
+      "no": {
+        "statement": "[Nølende] Jeg vil endre soverommet, men ikke få det til å se ut som om hun aldri bodde der.",
+        "response": "Det kan gi mening både å ville endre soverommet og å beholde spor av livet hennes der. Ingen av ønskene trenger å oppheve det andre."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A good day is not necessarily enjoyment; keep both experiences and the self-doubt without supplying a particular positive feeling. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_10",
+      "order": 22,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Self-critical] The bad day came after a good one. I must have fooled myself.",
+        "response": "That hard day deserves care, and it does not have to make the good day before it false. Both can have room."
+      },
+      "no": {
+        "statement": "[Selvkritisk] Den dårlige dagen kom etter en god. Jeg må ha lurt meg selv.",
+        "response": "Den vanskelige dagen fortjener omsorg, uten at den gjør den gode dagen før mindre virkelig. Det er plass til begge."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep this client’s known-but-not-felt gap rather than a universal claim that permission does not reach inner experience. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_hard_04",
+      "order": 28,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dryly] I know I’m allowed to enjoy things. Knowing doesn’t stop the guilt.",
+        "response": "Permission alone has not stopped the guilt for you. That guilt can receive care here rather than another reminder that you are allowed."
+      },
+      "no": {
+        "statement": "[Tørt] Jeg vet at jeg har lov til å glede meg. Det stanser ikke skylden.",
+        "response": "Tillatelse alene har ikke stanset skyldfølelsen for deg. Den kan få omsorg her, fremfor enda en påminnelse om at du har lov."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Accept the explicit correction without asserting the therapist would replace anger because hurt is easier to hear. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_hard_06",
+      "order": 30,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firmly] I’m angry at her, and I still love her. Don’t call it just hurt underneath.",
+        "response": "The anger itself can have room alongside your love. I do not need to rename it as hurt in order to take it seriously."
+      },
+      "no": {
+        "statement": "[Bestemt] Jeg er sint på henne, og jeg elsker henne fortsatt. Ikke kall det bare smerte under.",
+        "response": "Selve sinnet kan få plass ved siden av kjærligheten. Jeg trenger ikke omtolke det til noe annet for å ta det på alvor."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not enlarge appearing fine into disappearing from the relationship or assign protecting Emma as his motive. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_hard_08",
+      "order": 32,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Careful] Emma is grieving too. That doesn’t mean I must always look fine for her.",
+        "response": "It is understandable to want room for how you are doing as well as Emma’s grief. Her grief does not require you always to appear fine."
+      },
+      "no": {
+        "statement": "[Forsiktig] Emma sørger også. Det betyr ikke at jeg alltid må se ut som om alt er fint.",
+        "response": "Det er forståelig å ønske plass til hvordan du har det, samtidig som Emma sørger. Sorgen hennes krever ikke at du alltid skal se ut som om alt er fint."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Validate his bounded goal in ordinary language and align languages rather than turn the Norwegian into an additional planning task. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-arne_hard_11",
+      "order": 35,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I don’t want closure. I want a bearable Thursday.",
+        "response": "Wanting a bearable Thursday is a legitimate aim. We can take that seriously without requiring a final resolution."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vil ikke ha en endelig avslutning. Jeg vil ha en torsdag jeg kan holde ut.",
+        "response": "En torsdag du kan holde ut er et mål vi kan ta på alvor. Du trenger ikke ønske en endelig løsning."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "The established love of drawing can contextualize tears, without claiming she had to stop or making the pencil symbolic of her whole life. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_easy_01",
+      "order": 1,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I cried over putting away a pencil. It sounds so small.",
+        "response": "Drawing matters to you, and even putting a pencil away can bring tears. Those tears deserve room without judging the moment as too small to matter."
+      },
+      "no": {
+        "statement": "[Flau] Jeg gråt over å legge bort en blyant. Det høres så lite ut.",
+        "response": "Tegningen betyr noe for deg. Det er plass til tårene over å legge bort blyanten, selv om du tenker at det er en liten ting."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Allow the actual awkwardness alongside her established physical need rather than replace it with reassurance about the worth of her contribution. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_easy_03",
+      "order": 3,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] Everyone else stands through the tour. I feel awkward sitting.",
+        "response": "Sitting can feel awkward when everyone else is standing. Your need for a seat deserves respect alongside that discomfort."
+      },
+      "no": {
+        "statement": "[Skamfull] Alle andre står gjennom omvisningen. Jeg føler meg utilpass når jeg sitter.",
+        "response": "Det kan kjennes utilpass å sitte når alle andre står. Behovet ditt for en stol fortjener respekt sammen med det ubehaget."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide that the comment means others overlook limits, or that this is the sole reason for her anger. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_easy_05",
+      "order": 5,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Frustrated] I get angry when people tell me I look well.",
+        "response": "There is room for your anger at those words, even if they were intended kindly. We can take seriously how “you look well” lands for you."
+      },
+      "no": {
+        "statement": "[Frustrert] Jeg blir sint når folk sier at jeg ser frisk ut.",
+        "response": "Det er plass til sinnet ditt over de ordene, selv om de skulle være vennlig ment. Vi kan ta på alvor hvordan «du ser frisk ut» treffer deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Cancelling does not establish that she wanted to go but could not manage it, or why she cancelled. Keep self-judgment distinct from fact. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_easy_07",
+      "order": 7,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Self-critical] I cancelled again. I must be such a disappointing friend.",
+        "response": "Cancelling again has brought that harsh judgment about yourself. We can take the distress seriously without accepting “a disappointing friend” as a verdict on you."
+      },
+      "no": {
+        "statement": "[Selvkritisk] Jeg avlyste igjen. Jeg må være en skuffende venn.",
+        "response": "Etter at du avlyste igjen, dømmer du deg selv hardt. Det vonde kan tas på alvor uten at «en skuffende venn» blir en dom over deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not assign making life easier for others as her motive for bravery. A brief specific affirmation can be sufficient. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_easy_10",
+      "order": 10,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I’m tired of being brave about it.",
+        "response": "You do not have to keep being brave here for what you are going through to deserve care."
+      },
+      "no": {
+        "statement": "[Med tårer] Jeg er lei av å være tapper med dette.",
+        "response": "Du trenger ikke fortsette å være tapper her for at det du strever med skal fortjene omsorg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide what demands needed relief or certify how she values her friends; accept the reported relief without a moral verdict. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_moderate_03",
+      "order": 15,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Self-critical] I’m relieved to miss the party. A good friend wouldn’t be.",
+        "response": "There is room for the relief at missing the party. We do not have to turn that feeling into a verdict about whether you are a good friend."
+      },
+      "no": {
+        "statement": "[Selvkritisk] Jeg er lettet over å slippe festen. En god venn ville ikke vært det.",
+        "response": "Det er plass til lettelsen over å slippe festen. Vi trenger ikke gjøre den følelsen til en dom over om du er en god venn."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Drop the unreported repeated burden; affirm her wish without claiming a legal rule about documentation or workplace procedures. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_moderate_04",
+      "order": 16,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry] I shouldn’t have to give a presentation on my illness to get a shorter meeting.",
+        "response": "It is understandable to want a shorter meeting without having to explain your illness at length."
+      },
+      "no": {
+        "statement": "[Sint] Jeg burde ikke måtte holde foredrag om sykdommen for å få et kortere møte.",
+        "response": "Det er forståelig å ønske et kortere møte uten å måtte holde et foredrag om sykdommen."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep the specific wish to finish it herself rather than a broader artistic identity or an assumed physical reason for stopping. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_moderate_05",
+      "order": 17,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, smiles] It’s only a drawing. But I wanted to finish it myself.",
+        "response": "Wanting to finish the drawing yourself can matter, even if you call it “only a drawing.” That wish deserves room."
+      },
+      "no": {
+        "statement": "[Trist, smiler] Det er bare en tegning. Men jeg ville gjøre den ferdig selv.",
+        "response": "Ønsket om å gjøre tegningen ferdig selv kan bety noe, selv om du kaller det «bare en tegning». Det ønsket fortjener plass."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Asking Ella to stay does not establish company as the sole purpose; practical help and other meanings remain possible. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_moderate_06",
+      "order": 18,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I asked Ella to stay. Then I wished I could be the one looking after her.",
+        "response": "Wanting Ella to stay does not take away the wish to care for her. Both can be taken seriously, without judging you for having asked."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg ba Ella bli. Så ønsket jeg at jeg kunne være den som tok vare på henne.",
+        "response": "Ønsket om at Ella skal bli tar ikke bort ønsket om å ta vare på henne. Begge deler kan tas på alvor, uten at du blir dømt for å ha spurt."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Distinguish enforced proof/performance of gratitude from simply expressing it; avoid adding an every-time frequency rule. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_moderate_09",
+      "order": 21,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I don’t want gratitude to be the price of being helped.",
+        "response": "Your need for help can be heard without making gratitude something you have to prove."
+      },
+      "no": {
+        "statement": "[Med tårer] Jeg vil ikke at takknemlighet skal være prisen for å få hjelp.",
+        "response": "Behovet ditt for hjelp kan bli hørt uten at takknemlighet blir noe du må bevise."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not assume that every worry in the chronic-illness case concerns future physical capacity; keep the fear’s topic open. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_moderate_10",
+      "order": 22,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] I’m scared about next month, although nothing new has happened.",
+        "response": "Nothing new has happened, and the fear about next month is still real. We can take that worry seriously without requiring a fresh event to justify it."
+      },
+      "no": {
+        "statement": "[Bekymret] Jeg er redd for neste måned, selv om det ikke har skjedd noe nytt.",
+        "response": "Det har ikke skjedd noe nytt, og frykten for neste måned er likevel virkelig. Vi kan ta bekymringen på alvor uten å kreve en ny hendelse for å begrunne den."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Her stated cannot and tiredness are not merely a preference. Respect capacity without requiring emotional exploration first. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_moderate_12",
+      "order": 24,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm, tired] I have feelings about it. I just can’t work on them today.",
+        "response": "Those feelings can matter even when you do not have the energy to work on them today. We can respect that limit."
+      },
+      "no": {
+        "statement": "[Bestemt, sliten] Jeg har følelser rundt det. Jeg kan bare ikke jobbe med dem i dag.",
+        "response": "De følelsene kan bety noe selv om du ikke har krefter til å jobbe med dem i dag. Den grensen kan vi respektere."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not decide why the usual praise is unwelcome or that it necessarily misses what matters. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_hard_04",
+      "order": 28,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I wanted my effort noticed. I hate the usual praise for it.",
+        "response": "You can want your effort noticed and still dislike the usual praise. Both reactions can be taken seriously."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg ville at innsatsen ble sett. Jeg hater den vanlige rosen for den.",
+        "response": "Du kan ønske at innsatsen blir sett og likevel mislike den vanlige rosen. Begge reaksjonene kan tas på alvor."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A good day need not mean enjoyment, and quiet days need not be assigned a specific recovery mechanism. Preserve both actual experiences. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_hard_05",
+      "order": 29,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uneasy] The good day was real. So was needing two quiet days afterwards.",
+        "response": "Both can be taken seriously: the good day and the need for two quiet days afterward."
+      },
+      "no": {
+        "statement": "[Urolig] Den gode dagen var ekte. Det var også behovet for to rolige dager etterpå.",
+        "response": "Begge deler kan tas på alvor: den gode dagen og behovet for to rolige dager etterpå."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Respect her actual scale and rejection of new-beginning framing without requiring her to name the afternoon as loss. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_hard_07",
+      "order": 31,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad] I’m not ready to call this a new beginning. It’s a smaller afternoon.",
+        "response": "We can stay with your words: “a smaller afternoon.” It does not need an uplifting name to deserve attention."
+      },
+      "no": {
+        "statement": "[Trist] Jeg er ikke klar for å kalle dette en ny begynnelse. Det er en mindre ettermiddag.",
+        "response": "Vi kan bli ved ordene dine: «en mindre ettermiddag». Den trenger ikke et oppmuntrende navn for å fortjene oppmerksomhet."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not specify what the gratitude is for or make proof of appreciating help a required topic. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_hard_08",
+      "order": 32,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] I can be grateful and not want to talk about gratitude today.",
+        "response": "You can be grateful and not talk about gratitude today. There is room for that boundary."
+      },
+      "no": {
+        "statement": "[Nølende] Jeg kan være takknemlig og ikke ville snakke om takknemlighet i dag.",
+        "response": "Du kan være takknemlig og la være å snakke om takknemlighet i dag. Det er plass til den grensen."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-affirmation-validation",
+      "reviewFocus": "Distinguish confidence in asking from actual safety in Norwegian. Affirm the concrete request while leaving her uncertainty welcome rather than saying she did not need safety. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_hard_10",
+      "order": 34,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I asked for the chair without feeling confident. It still needed asking.",
+        "response": "Your request for the chair deserves to be taken seriously, even when you do not feel confident about asking."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg ba om stolen uten å føle meg sikker på meg selv. Jeg måtte likevel spørre.",
+        "response": "Forespørselen om stolen fortjener å bli tatt på alvor, også når du føler deg usikker på deg selv."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not presume a particular energy limit as the only legitimate reason to stop or require more inner work before respecting the choice. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_hard_11",
+      "order": 35,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I want to leave something unfinished without it being called avoidance.",
+        "response": "We can take your wish to leave it unfinished seriously without calling it avoidance or requiring another reason first."
+      },
+      "no": {
+        "statement": "[Sliten] Jeg vil la noe være uferdig uten at det blir kalt unngåelse.",
+        "response": "Vi kan ta ønsket ditt om å la det være uferdig på alvor uten å kalle det unngåelse eller kreve en annen grunn først."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep being believed distinct from merely being heard, and psychological help distinct from a promised change in physical illness. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-mia_hard_12",
+      "order": 36,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, guarded] Being believed helps. It doesn’t fix my hands.",
+        "response": "Being believed helps, and it does not fix your hands. Both parts deserve to be taken seriously."
+      },
+      "no": {
+        "statement": "[Berørt, på vakt] Å bli trodd hjelper. Det fikser ikke hendene mine.",
+        "response": "Å bli trodd hjelper, uten at det dermed fikser hendene. Begge deler fortjener å bli tatt på alvor."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not assign getting through the meeting as the purpose of her smile or treat the smile as consent to the comment. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_easy_03",
+      "order": 3,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I smiled in the meeting. Maybe that means I can’t complain.",
+        "response": "You can have smiled and still have reason to be upset about the comment. The smile does not decide whether your experience deserves a hearing."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg smilte i møtet. Kanskje det betyr at jeg ikke kan klage.",
+        "response": "Du kan ha smilt og likevel ha grunn til å være opprørt over kommentaren. Smilet avgjør ikke om opplevelsen din fortjener å bli hørt."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Wanting him to ask first is not necessarily wanting always to speak herself; preserve choice rather than choose her preferred speaker. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_easy_04",
+      "order": 4,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] Max means well. I still want him to ask before speaking for me.",
+        "response": "His support and your wish to be asked first can both matter."
+      },
+      "no": {
+        "statement": "[Skyldfull] Max mener det godt. Jeg vil likevel at han spør før han snakker for meg.",
+        "response": "Både støtten hans og ønsket ditt om at han spør først kan bety noe."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Make the authored emotional hook explicit so the sample does not automatically treat every workday feeling in this case as exclusion. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_easy_05",
+      "order": 5,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I cried after work when I thought about the “Norwegian face” comment. I’m supposed to be a professional.",
+        "response": "Being professional does not make that comment less painful. There is room for your tears here."
+      },
+      "no": {
+        "statement": "[Flau] Jeg gråt etter jobb da jeg tenkte på kommentaren om et «norsk ansikt». Jeg skal jo være profesjonell.",
+        "response": "Å være profesjonell gjør ikke den kommentaren mindre vond. Det er plass til tårene dine her."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Not explaining tonight does not necessarily mean choosing rest or not wanting any conversation; respect the actual boundary. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_easy_06",
+      "order": 6,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I don’t want to do the explaining tonight.",
+        "response": "You do not have to keep explaining tonight for what happened to matter. We can respect your wish to stop that work for now."
+      },
+      "no": {
+        "statement": "[Sliten] Jeg vil ikke gjøre forklaringsjobben i kveld.",
+        "response": "Du trenger ikke fortsette å forklare i kveld for at det som skjedde skal bety noe. Vi kan respektere ønsket om å stoppe det arbeidet for nå."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Keep support for agency within the conversation rather than a blanket claim that no one can ever require a timely response. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_easy_09",
+      "order": 9,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I want to choose when I raise it.",
+        "response": "Your wish to choose the timing deserves respect. We do not have to rush that decision in this conversation."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vil velge når jeg tar det opp.",
+        "response": "Ønsket ditt om å velge tidspunkt fortjener respekt. Vi trenger ikke skynde frem den avgjørelsen i denne samtalen."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A say is not total control of another person’s words. Correct the Norwegian marker and preserve her wish without granting unlimited authority over others’ speech. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_moderate_01",
+      "order": 13,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] Max stood up for me. I still wanted a say in what he said.",
+        "response": "His support does not remove your wish for a say in how he speaks about your experience. That wish deserves to be taken seriously."
+      },
+      "no": {
+        "statement": "[Skyldfull] Max stilte opp for meg. Jeg ville likevel ha noe å si om hva han sa.",
+        "response": "Støtten hans tar ikke bort ønsket ditt om å ha noe å si om hvordan han omtaler opplevelsen din. Det ønsket fortjener å bli tatt på alvor."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Lack of proof is not necessarily lack of knowledge; do not assume the interrupter’s gender or settle their motive from a feeling. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_moderate_02",
+      "order": 14,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uneasy] I can’t prove why that interruption happened. I’m still unsettled.",
+        "response": "Not being able to prove why it happened does not make your unease unworthy of attention. We can take that feeling seriously without deciding the motive from it alone."
+      },
+      "no": {
+        "statement": "[Urolig] Jeg kan ikke bevise hvorfor den avbrytelsen kom. Jeg er fortsatt urolig.",
+        "response": "At du ikke kan bevise hvorfor det skjedde, gjør ikke uroen mindre verdt å ta på alvor. Vi kan høre den uten at følelsen alene avgjør hvorfor avbrytelsen kom."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "A good job need not mean she values every aspect of it; stay with the particular comment rather than enlarge the scope or dismiss its impact. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_moderate_04",
+      "order": 16,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then smiles] I still have a good job. So why does the comment matter so much?",
+        "response": "Having a good job does not mean the comment cannot hurt. There is room to care about both what is good and what affected you."
+      },
+      "no": {
+        "statement": "[Trist, så smiler] Jeg har fortsatt en god jobb. Så hvorfor betyr kommentaren så mye?",
+        "response": "Det at du har en god jobb betyr ikke at kommentaren ikke kan såre. Det er plass til både det som er godt og det som gikk inn på deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not invent actual costs, risks or consequences of a formal complaint; accept uncertainty without making a legal recommendation. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_moderate_06",
+      "order": 18,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I don’t know if I want to complain formally. I feel cowardly.",
+        "response": "Not knowing yet whether to complain formally can have room. We can take the decision seriously without calling your uncertainty cowardice."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vet ikke om jeg vil klage formelt. Jeg føler meg feig.",
+        "response": "Det er plass til at du ennå ikke vet om du vil klage formelt. Vi kan ta avgjørelsen på alvor uten å kalle usikkerheten feighet."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Liking a spell of forgetting does not establish a planned pleasure activity or a particular positive feeling. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_moderate_07",
+      "order": 19,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] I liked forgetting it for a while.",
+        "response": "It is understandable to appreciate a pause from thinking about it. That pause does not have to mean that you approve of what happened."
+      },
+      "no": {
+        "statement": "[Skyldfull] Jeg likte å glemme det en stund.",
+        "response": "Det er forståelig å sette pris på en stund uten å tenke på det. Den pausen trenger ikke bety at du godtar det som skjedde."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Replace the unnatural Norwegian det opprørte with a direct acknowledgment of upset and regret, preserving responsibility. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_moderate_08",
+      "order": 20,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, regretful] I snapped at Adam. I had good reason to be upset, not to snap at him.",
+        "response": "Your upset deserves care, and your regret about how you spoke deserves room too."
+      },
+      "no": {
+        "statement": "[Sint, angrende] Jeg glefset til Adam. Jeg hadde god grunn til å være opprørt, ikke til å glefse til ham.",
+        "response": "Det er plass til at du ble opprørt, og til angeren over hvordan du snakket."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not turn a history of questioned belonging into the established cause of this urge, or assume Lina demanded evidence. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_moderate_10",
+      "order": 22,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Self-critical] Lina believed me. Why did I keep showing her the evidence?",
+        "response": "There can be room for the urge to show the evidence, even when Lina already believes you. We do not have to make the urge into a fault or decide its cause immediately."
+      },
+      "no": {
+        "statement": "[Selvkritisk] Lina trodde meg. Hvorfor fortsatte jeg å vise bevisene?",
+        "response": "Det kan være plass til trangen til å vise bevisene selv om Lina allerede tror deg. Vi trenger ikke gjøre den trangen til en feil eller avgjøre årsaken med en gang."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Accept her explicit clarity without recasting the problem as her own identity confusion or introducing a diagnostic-sounding identity problem. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_hard_01",
+      "order": 25,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I’m not confused about where I belong. I’m tired of having it disputed.",
+        "response": "Having your belonging repeatedly disputed deserves to be taken seriously. We can respect the clarity you already have about where you belong."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg er ikke forvirret om hvor jeg hører til. Jeg er lei av at det blir bestridt.",
+        "response": "At tilhørigheten din stadig blir bestridt fortjener å bli tatt på alvor. Vi kan respektere klarheten du allerede har om hvor du hører til."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not prescribe hurt as the feeling beneath regret or use the meeting to absolve her actual conduct. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_hard_03",
+      "order": 27,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] I regret snapping at Adam. Please don’t justify it all by the meeting.",
+        "response": "There is room for the regret about how you spoke to Adam, as well as what the meeting brought up. Taking that distress seriously does not require justifying the snapping."
+      },
+      "no": {
+        "statement": "[Skyldfull] Jeg angrer på at jeg glefset til Adam. Ikke rettferdiggjør alt med møtet.",
+        "response": "Det er plass til angeren over hvordan du snakket til Adam, og til det møtet vekket. At vi tar reaksjonen din på alvor, betyr ikke at måten du snakket på må rettferdiggjøres."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not import a cost from another item or claim that every choice was deliberated. Accept the specific correction without an imposed self-abandonment story. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_hard_05",
+      "order": 29,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm] I chose silence that time. Don’t tell me I abandoned myself.",
+        "response": "You chose silence. I can take that choice seriously without calling it a betrayal of yourself."
+      },
+      "no": {
+        "statement": "[Bestemt] Jeg valgte stillhet den gangen. Ikke si at jeg sviktet meg selv.",
+        "response": "Du valgte stillhet. Jeg kan ta det valget på alvor uten å kalle det et svik mot deg selv."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Preserve being believed rather than merely heard, and do not claim that therapeutic support restores the actual lost opportunity. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_hard_09",
+      "order": 33,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, guarded] Being believed helps. It doesn’t give me the presentation back.",
+        "response": "Being believed helps you, and it does not return the opportunity you lost. Both parts can be taken seriously."
+      },
+      "no": {
+        "statement": "[Berørt, på vakt] Å bli trodd hjelper. Det gir meg ikke presentasjonen tilbake.",
+        "response": "Å bli trodd hjelper deg, uten at du får presentasjonen tilbake av den grunn. Begge deler kan tas på alvor."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Affirm the ordinary frustrations she already has; do not phrase it as though she deserves to be given frustration. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_hard_10",
+      "order": 34,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dry laugh] Sometimes I’m irritated for reasons that have nothing to do with this.",
+        "response": "Your ordinary frustrations deserve attention too, without being reduced to a single story about you."
+      },
+      "no": {
+        "statement": "[Tørr latter] Noen ganger er jeg irritert av grunner som ikke har noe med dette å gjøre.",
+        "response": "De vanlige frustrasjonene dine fortjener også oppmerksomhet, uten at alle skal reduseres til én fortelling om deg."
+      }
+    },
+    {
+      "skillId": "empathic-affirmation-validation",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-10-complete-clinical-batch-13",
+      "reviewFocus": "Do not infer a need for more time or an announced preferred outcome; honor her actual request for support before celebration. Independent clinical approval remains pending.",
+      "id": "dp_empathic-affirmation-validation_case-nora_hard_12",
+      "order": 36,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I want help making a choice. I don’t want my choice celebrated before I’ve made it.",
+        "response": "We can support you in making the choice without celebrating a decision you have not made yet."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vil ha hjelp til å velge. Jeg vil ikke at valget feires før jeg har tatt det.",
+        "response": "Vi kan støtte deg i valget uten å feire en avgjørelse du ennå ikke har tatt."
       }
     },
     {
@@ -12284,11 +14951,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Quiet and ashamed] After I talk in a group, I replay every sentence and feel ashamed for sounding awkward.",
-                "response": "Speaking in a group can feel exposing when belonging matters so much to you. It is understandable to feel self-conscious afterwards; you do not deserve to be attacked for trying to join in."
+                "response": "It sounds painful to go back over every sentence and feel ashamed of how you sounded. We can meet that shame with care here."
               },
               "no": {
                 "statement": "[Stille og skamfull] Etter at jeg har snakket i en gruppe, spiller jeg av hver setning og skammer meg for å høres klein ut.",
-                "response": "Å snakke i en gruppe kan kjennes sårbart når det betyr så mye å høre til. Det er forståelig å bli usikker på seg selv etterpå. Du fortjener ikke å bli angrepet for å prøve å delta."
+                "response": "Det høres vondt ut å gå gjennom hver setning og skamme seg over hvordan du hørtes ut. Vi kan møte den skammen med omsorg her."
               }
             },
             {
@@ -12301,11 +14968,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Apologetic] I left the team lunch early. It was nice being invited, but keeping up with everyone exhausted me. I feel ungrateful saying that.",
-                "response": "You can appreciate being invited and still find the conversation exhausting. With how much effort it takes to feel at ease, needing a break is understandable."
+                "response": "You can be glad of the invitation and exhausted by the conversation. Needing a break after the effort of keeping up does not erase your appreciation."
               },
               "no": {
                 "statement": "[Unnskyldende] Jeg gikk tidlig fra lunsjen med teamet. Det var fint å bli invitert, men jeg ble utslitt av å følge med alle. Jeg føler meg utakknemlig som sier det.",
-                "response": "Du kan sette pris på invitasjonen og likevel bli utslitt av samtalen. Når det koster så mye å kjenne seg til rette, er det forståelig å trenge en pause."
+                "response": "Du kan være glad for invitasjonen og samtidig bli utslitt av å følge med i samtalen. Det at du trenger en pause, tar ikke bort at du satte pris på å bli invitert."
               }
             }
           ]
@@ -12330,11 +14997,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Tired] If I sit down before everything is done, guilt starts listing what I should be doing.",
-                "response": "With so many demands on you, stopping can understandably bring guilt as well as relief. Needing rest is legitimate even when there are things left to do."
+                "response": "With so many demands on you, stopping before every task is done can bring guilt. Your need for rest can have room even while the unfinished jobs are still there."
               },
               "no": {
                 "statement": "[Sliten] Hvis jeg setter meg ned før alt er gjort, begynner skyldfølelsen å ramse opp hva jeg burde gjøre.",
-                "response": "Når så mye kreves av deg, er det forståelig at det å stoppe kan vekke skyld så vel som lettelse. Du har lov til å trenge hvile selv om noe fortsatt er ugjort."
+                "response": "Når så mye kreves av deg, kan det å stoppe før alt er gjort vekke skyld. Behovet for hvile kan få plass selv om det fortsatt er oppgaver igjen."
               }
             },
             {
@@ -12347,11 +15014,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Guilty] A messy counter can make me feel like I have failed as a whole person.",
-                "response": "With how much you expect yourself to keep going, an unfinished task can feel painfully disappointing. That feeling deserves room without making a messy counter a verdict on your worth."
+                "response": "When a messy counter comes to mean you have failed as a person, it can hurt deeply. That pain can have room without agreeing with the verdict."
               },
               "no": {
                 "statement": "[Skyldpreget] En rotete kjøkkenbenk kan få meg til å føle at jeg har mislyktes som person.",
-                "response": "Når du krever så mye av deg selv, kan en ugjort oppgave vekke vond skuffelse. Det er plass til følelsen uten at en rotete benk må bli en dom over verdien din."
+                "response": "Når en rotete benk kommer til å bety at du har mislyktes som person, kan det gjøre vondt. Smerten kan få plass uten at den dommen blir sannheten om deg."
               }
             },
             {
@@ -12364,11 +15031,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Guilty] I wanted to celebrate getting through the school year. Everyone needed something, so I said it didn't matter. It did matter. That sounds so self-centred.",
-                "response": "After giving so much through the year, wanting your effort to be noticed is understandable. There is room for your celebration as well as everyone else's needs."
+                "response": "Getting through the school year mattered to you, and wanting to celebrate that is understandable. There is room for your wish, even when others have needs too."
               },
               "no": {
                 "statement": "[Skyldbetynget] Jeg ville feire at jeg kom meg gjennom skoleåret. Alle trengte noe, så jeg sa det ikke var viktig. Det var viktig. Det høres så selvopptatt ut.",
-                "response": "Når du har gitt så mye gjennom året, er det forståelig å ønske at innsatsen blir sett. Det er plass til din feiring også, ikke bare til andres behov."
+                "response": "Det betydde noe for deg å komme deg gjennom skoleåret, og ønsket om å feire det er forståelig. Det er plass til ditt ønske selv om andre også trenger noe."
               }
             }
           ]
@@ -12393,11 +15060,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Flat] Most days I move through routines like I am not fully there. I make coffee, shower, answer people, and it feels like a version of me is doing it while the rest stays back.",
-                "response": "After what you have been through, struggling to feel fully present deserves care, not blame. The numbness does not mean you are failing to care about the people around you."
+                "response": "The distance you describe, even while doing ordinary things, deserves patient attention. You do not have to produce a feeling here for the difficulty to be taken seriously."
               },
               "no": {
                 "statement": "[Flatt] De fleste dager går jeg gjennom rutinene som om jeg ikke er helt til stede. Jeg lager kaffe, dusjer, svarer folk, og det føles som en versjon av meg gjør det mens resten holder seg tilbake.",
-                "response": "Etter det du har opplevd, fortjener strevet med å være helt til stede omsorg, ikke skyld. Nummenheten er ikke et bevis på at du ikke bryr deg om folk rundt deg."
+                "response": "Avstanden du beskriver, også mens du gjør vanlige ting, fortjener tålmodig oppmerksomhet. Du trenger ikke frembringe en følelse her for at strevet skal tas på alvor."
               }
             },
             {
@@ -12427,11 +15094,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Quiet, ashamed] A neighbour helped carry the shopping. I was grateful. Then I felt weak. I used to be the one people counted on.",
-                "response": "Having been the person others relied on, receiving help can feel unfamiliar and exposing. Being grateful for it doesn't make you weak."
+                "response": "Having been the person others relied on, receiving help with the shopping can feel exposing. There is room for the gratitude and for feeling weak, without making that feeling a verdict."
               },
               "no": {
                 "statement": "[Lavmælt, skamfull] En nabo hjalp meg å bære varene. Jeg var takknemlig. Så følte jeg meg svak. Før var det meg folk stolte på.",
-                "response": "Når du har vært den andre stolte på, kan det kjennes uvant og sårbart å ta imot hjelp. Å være takknemlig for den gjør deg ikke svak."
+                "response": "Når du har vært den andre stolte på, kan det kjennes sårbart å få hjelp med varene. Det er plass til takknemligheten og til følelsen av å være svak, uten at den følelsen blir en dom."
               }
             }
           ]

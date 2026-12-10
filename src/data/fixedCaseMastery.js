@@ -66,7 +66,7 @@ const paths={
   rows:[
    ['empathic-understanding',10,'Carlos begins with a changed plan at work.','Carlos begynner med en endret plan på jobb.','Reflect the anger and later embarrassment.','Speil sinnet og det flaue etterpå.'],
    ['providing-treatment-rationale',1,'He asks for something useful when the heat rises.','Han ber om noe nyttig når varmen stiger.','Connect understanding to choosing a different response.','Knytt forståelse til å velge et annet svar.'],
-   ['empathic-affirmation-validation',1,'Another moment concerns fearing how others see him.','Et annet øyeblikk gjelder frykt for andres blikk.','Validate vulnerability without endorsing domination.','Valider sårbarhet uten å støtte dominering.'],
+   ['empathic-affirmation-validation',1,'Another moment concerns fearing how others see him.','Et annet øyeblikk gjelder frykt for andres blikk.','Validate the fear of humiliation without requiring toughness.','Valider frykten for ydmykelse uten å kreve at han virker tøff.'],
    ['exploratory-questions',0,'He recalls a question from the foreman.','Han husker et spørsmål fra formannen.','Ask openly about the effect on him.','Spør åpent om virkningen på ham.'],
    ['empathic-explorations',1,'A separate moment follows an argument at home.','Et eget øyeblikk kommer etter en krangel hjemme.','Explore the uncertainty without choosing for him.','Undersøk uvissheten uten å velge for ham.'],
    ['empathic-conjectures',0,'He describes the speed of reacting to a tone.','Han beskriver hvor raskt han reagerer på en tone.','Offer one small, rejectable guess.','Tilby én liten gjetning han kan avvise.'],
@@ -123,7 +123,7 @@ const paths={
   rows:[
    ['empathic-understanding',11,'David begins with the possibility of an evening without achievement.','David begynner med muligheten for en kveld uten prestasjoner.','Reflect the wish and the sense of worthlessness.','Speil ønsket og følelsen av verdiløshet.'],
    ['providing-treatment-rationale',0,'He asks how feelings connect to visible results.','Han spør hvordan følelser henger sammen med synlige resultater.','Give a practical rationale without promising an outcome.','Gi en praktisk begrunnelse uten å love et resultat.'],
-   ['empathic-affirmation-validation',0,'Another conversation feels like a trial.','En annen samtale kjennes som en rettssak.','Validate feeling cornered without endorsing contempt.','Valider å føle seg presset uten å støtte forakt.'],
+   ['empathic-affirmation-validation',0,'Another conversation feels like a trial.','En annen samtale kjennes som en rettssak.','Validate feeling cornered without treating his wife’s feelings as an accusation.','Valider følelsen av å være presset uten å gjøre konas følelser til en anklage.'],
    ['exploratory-questions',0,'He notices a criticism staying after he dismisses it.','Han merker at kritikk blir igjen etter at han avfeier den.','Ask about its personal impact.','Spør om den personlige virkningen.'],
    ['empathic-explorations',0,'Another moment holds proving himself and wanting to disappear.','Et annet øyeblikk rommer å bevise seg og ønske å forsvinne.','Explore the competing responses.','Undersøk de motstridende reaksjonene.'],
    ['empathic-conjectures',0,'A cutting joke arrives before the hurt can be seen.','En skarp spøk kommer før det såre kan bli sett.','Check one tentative meaning of the quick joke.','Undersøk én tentativ betydning av den raske spøken.'],

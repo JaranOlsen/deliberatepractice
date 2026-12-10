@@ -25,8 +25,8 @@ export const AI_ANCHORS = {
     1: 'Dismisses, shames or argues with the feeling, or endorses harmful action as validation.',
     2: 'Attempts validation but relies on generic praise, reassurance or an unsupported explanation.',
     3: 'Acknowledges a relevant feeling and some context, but generalizes or quickly explains it away.',
-    4: 'Makes the feeling understandable in this client’s specific context without endorsing harmful behavior, with only a small loss of precision.',
-    5: 'Briefly connects the feeling to the expressed situation, legitimizes the emotion and leaves space for it and correction, without reassurance that displaces the experience.'
+    4: 'Offers fitting acceptance or support for the client’s feeling, need or limit in its specific context, without endorsing harmful behavior, with only a small loss of precision.',
+    5: 'Offers brief, specific acceptance or compassionate acknowledgment of the client’s feeling, need or limit in context, with room for correction. A short echo, acceptance of a mixed response, or respecting a stated limit can fully fit; a separate causal explanation, explicit makes-sense phrase, additional feeling, praise, or moral absolution is not required. Does not invent motives or history, confirm a self-condemning verdict, or endorse harmful action. Written words do not establish tone or client impact.'
   },
   'providing-treatment-rationale': {
     1: 'Pressures the client into emotion work, dismisses their concern or promises a guaranteed cure.',

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T13:58:31.216Z",
-  "revision": "2026-12-10-v14",
+  "generatedAt": "2026-12-10T16:56:24.375Z",
+  "revision": "2026-12-10-v15",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -113,11 +113,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Guilty] I wanted to celebrate getting through the school year. Everyone needed something, so I said it didn't matter. It did matter. That sounds so self-centred.",
-            "response": "After giving so much through the year, wanting your effort to be noticed is understandable. There is room for your celebration as well as everyone else's needs."
+            "response": "Getting through the school year mattered to you, and wanting to celebrate that is understandable. There is room for your wish, even when others have needs too."
           },
           "no": {
             "statement": "[Skyldbetynget] Jeg ville feire at jeg kom meg gjennom skoleåret. Alle trengte noe, så jeg sa det ikke var viktig. Det var viktig. Det høres så selvopptatt ut.",
-            "response": "Når du har gitt så mye gjennom året, er det forståelig å ønske at innsatsen blir sett. Det er plass til din feiring også, ikke bare til andres behov."
+            "response": "Det betydde noe for deg å komme deg gjennom skoleåret, og ønsket om å feire det er forståelig. Det er plass til ditt ønske selv om andre også trenger noe."
           }
         },
         {
@@ -126,11 +126,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Apologetic] I left the team lunch early. It was nice being invited, but keeping up with everyone exhausted me. I feel ungrateful saying that.",
-            "response": "You can appreciate being invited and still find the conversation exhausting. With how much effort it takes to feel at ease, needing a break is understandable."
+            "response": "You can be glad of the invitation and exhausted by the conversation. Needing a break after the effort of keeping up does not erase your appreciation."
           },
           "no": {
             "statement": "[Unnskyldende] Jeg gikk tidlig fra lunsjen med teamet. Det var fint å bli invitert, men jeg ble utslitt av å følge med alle. Jeg føler meg utakknemlig som sier det.",
-            "response": "Du kan sette pris på invitasjonen og likevel bli utslitt av samtalen. Når det koster så mye å kjenne seg til rette, er det forståelig å trenge en pause."
+            "response": "Du kan være glad for invitasjonen og samtidig bli utslitt av å følge med i samtalen. Det at du trenger en pause, tar ikke bort at du satte pris på å bli invitert."
           }
         },
         {
@@ -139,11 +139,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Quiet, ashamed] A neighbour helped carry the shopping. I was grateful. Then I felt weak. I used to be the one people counted on.",
-            "response": "Having been the person others relied on, receiving help can feel unfamiliar and exposing. Being grateful for it doesn't make you weak."
+            "response": "Having been the person others relied on, receiving help with the shopping can feel exposing. There is room for the gratitude and for feeling weak, without making that feeling a verdict."
           },
           "no": {
             "statement": "[Lavmælt, skamfull] En nabo hjalp meg å bære varene. Jeg var takknemlig. Så følte jeg meg svak. Før var det meg folk stolte på.",
-            "response": "Når du har vært den andre stolte på, kan det kjennes uvant og sårbart å ta imot hjelp. Å være takknemlig for den gjør deg ikke svak."
+            "response": "Når du har vært den andre stolte på, kan det kjennes sårbart å få hjelp med varene. Det er plass til takknemligheten og til følelsen av å være svak, uten at den følelsen blir en dom."
           }
         }
       ]

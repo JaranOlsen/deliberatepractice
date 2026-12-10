@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v14",
+  "revision": "2026-12-10-v15",
   "title": "Marcus · Company with room to stop",
   "orientation": "Small, non-acute moments about distance, loneliness and choosing contact. No trauma detail or increase in feeling is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -48,7 +48,7 @@
       "bridge": "Another moment brings judgment about missing words.",
       "prompt": "Validate difficulty without demanding a clear account.",
       "text": "[Dazed] I do not know what I feel. It is pressure, anger, and nothing at the same time, and I feel stupid for not having words.",
-      "suggestion": "Words can disappear when pressure, anger, and numbness arrive together; not knowing belongs to the overwhelm, not to stupidity."
+      "suggestion": "Pressure, anger and a sense of nothing all at once can be hard to put into words. Not having words deserves patience, not a judgment that you are stupid."
     },
     {
       "id": "mastery_marcus_04",

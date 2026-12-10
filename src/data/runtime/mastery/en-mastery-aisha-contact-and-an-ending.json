@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v14",
+  "revision": "2026-12-10-v15",
   "title": "Aisha · Contact and an ending",
   "orientation": "Non-acute moments about wanting contact and facing a bounded ending. No promise of constant availability or deeper disclosure is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -48,7 +48,7 @@
       "bridge": "Another appointment brings fear around the door.",
       "prompt": "Validate the alarm without treating it as proof of leaving.",
       "text": "[Panicked] I watched the door most of session to make sure you won't leave. Every time the hallway got quiet, I thought this might be the moment you decide I am too much and walk out.",
-      "suggestion": "After so many abrupt endings, it is understandable to fear being left again. That fear deserves care; you do not have to dismiss it just because it shows up here too."
+      "suggestion": "The thought that I might walk out because you are “too much” sounds frightening. That fear deserves care here without making “too much” the truth about you."
     },
     {
       "id": "mastery_aisha_04",

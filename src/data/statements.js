@@ -914,11 +914,11 @@ export const STATEMENT_SETS = {
     "case-sara": [
       {
         "text": "[Softly] Before bed I keep checking his social media even though it wrecks me.",
-        "suggestion": "That pull toward his page fits with how fresh the loss is; each trace offers contact and hurts at the same time."
+        "suggestion": "There is room to understand that pull to check his page, especially when the breakup still hurts this much."
       },
       {
         "text": "[Embarrassed] I smiled through the whole team meeting and then cried in the bathroom afterward.",
-        "suggestion": "Anyone would need room for tears after holding themselves together through that meeting; the tears deserve room rather than embarrassment."
+        "suggestion": "You kept smiling through that meeting; it is understandable that the tears came afterward. They can have room here, even with the embarrassment."
       },
       {
         "text": "[Tearful] When I think about the last weeks, I keep wondering if he'd have stayed if I had been more fun or easier.",
@@ -926,7 +926,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] At night it gets too quiet, and I start feeling like I was never really wanted.",
-        "suggestion": "After losing someone who mattered, a quiet evening can bring a very painful loneliness. Feeling unwanted in that moment does not make your need for company unreasonable."
+        "suggestion": "It can hurt deeply to feel unwanted after a breakup, especially in those quiet nights. That feeling deserves care here; it is not proof that you were never wanted."
       },
       {
         "text": "[Angry, then embarrassed] A friend told me to stop checking my phone, and I snapped at her.",
@@ -934,7 +934,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tearful] When I wake up, I forget for a second and then it slams me.",
-        "suggestion": "Understandably, waking into the loss again is a harsh start to the day; there is no time to protect yourself before it lands."
+        "suggestion": "After that brief moment of forgetting, remembering the loss can hurt sharply. That sadness deserves care."
       },
       {
         "text": "[Tearful] I apologize when I start crying, like my sadness is taking up too much room.",
@@ -942,19 +942,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Embarrassed] I feel guilty for being this upset when I am only dealing with a breakup and other people have bigger problems.",
-        "suggestion": "Comparing losses can make grief feel illegitimate, but being left is still a real wound."
+        "suggestion": "This breakup is a real loss for you, and your grief deserves room even when other people are struggling too."
       },
       {
         "text": "[Fearful] My friends say I should come out for dinner, but I am scared I will cry at the table.",
-        "suggestion": "Dinner would put a private sadness in public view; fear of crying there is a reasonable wish to protect something tender."
+        "suggestion": "It is understandable to be afraid of crying at dinner when your sadness is still so close. We can give that fear some room."
       },
       {
         "text": "[Softly] After this breakup, part of me thinks love must be for other people, not me.",
-        "suggestion": "Being left can make it painful to imagine trusting love again. That hurt is understandable; there is room for it without treating the thought as a verdict on your future."
+        "suggestion": "It can hurt to feel that love is for everyone else after this breakup. That hurt deserves room; the thought is not a verdict on your future."
       },
       {
         "text": "[Embarrassed] I asked my sister to stay for dinner because I didn't want another evening alone. I'm an adult. I shouldn't need someone just to get through a Tuesday.",
-        "suggestion": "After losing the person you shared your evenings with, wanting company on an ordinary Tuesday is an understandable need, not something to be ashamed of."
+        "suggestion": "After this breakup, an ordinary Tuesday can feel lonely. Wanting your sister’s company can have room here, along with the embarrassment about needing it."
       },
       {
         "text": "[Angry] He cancelled our dinner again with a message at five. I had kept the evening free for him. I am angry that my time did not seem to count.",
@@ -964,7 +964,7 @@ export const STATEMENT_SETS = {
     "case-michael": [
       {
         "text": "[Guilty] I hit a cyclist with my car last week. The road was slick, but he still broke his wrist and I cannot stop feeling guilty.",
-        "suggestion": "Someone was hurt in an accident you were involved in, so your guilt is understandable. We can take that feeling seriously without deciding from it alone how much was your responsibility."
+        "suggestion": "A cyclist was injured when you hit him with your car, and it is understandable to feel guilt about that harm. The feeling alone does not settle the full question of responsibility."
       },
       {
         "text": "[Defensive] In meetings, if I don't have the answer, I feel exposed and I bluff.",
@@ -976,15 +976,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Firm] At home, when my wife sighs or rolls her eyes, I go off before I think.",
-        "suggestion": "A sigh or an eye roll can hurt when you hear it as dismissal. The hurt and anger are understandable; they do not excuse frightening or lashing out at your wife."
+        "suggestion": "We can give the anger that comes up in those moments room here, while taking your responsibility for how you respond to her seriously."
       },
       {
         "text": "[Furious] Watching the news, I get so angry at people in charge acting like consequences are optional.",
-        "suggestion": "Seeing people with power avoid consequences can understandably make you angry when fairness matters to you. That concern deserves to be taken seriously."
+        "suggestion": "When it looks as though people with power can ignore consequences, anger about that unfairness can be understandable. That concern can be taken seriously here."
       },
       {
         "text": "[Ashamed] When my kid asks why I am angry, I feel like the worst father.",
-        "suggestion": "Your child's question hurts because being a safe father matters to you. That pain is understandable; taking responsibility for the anger does not mean condemning yourself as the worst father."
+        "suggestion": "Your child’s question seems to touch a painful judgment of yourself as a father. That pain deserves room here without making “the worst father” the whole account of you."
       },
       {
         "text": "[Firm] Slamming a door feels awful later, but in the moment it keeps me from feeling small.",
@@ -992,23 +992,23 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] If someone challenges me in front of the team, I double down even if I'm wrong.",
-        "suggestion": "Being questioned in front of the team can feel embarrassing when your judgment matters to you. That discomfort is understandable, even when the other person has a valid point."
+        "suggestion": "It can be hard to be challenged in front of the team, even when the other person has a point. We can make room for that difficulty here."
       },
       {
         "text": "[Ashamed] I hate that I need help with anger; it makes me feel weak.",
-        "suggestion": "If you have been taught that needing help is weakness, asking for it can feel exposing. That shame is understandable; needing support does not make you less worthy of respect."
+        "suggestion": "It is understandable that you feel ashamed when needing help means weakness to you. We can take that shame seriously without agreeing that help makes you weak."
       },
       {
         "text": "[Ashamed] After I blow up at home, I lie awake replaying their faces and hating myself.",
-        "suggestion": "Seeing that your family was frightened can bring painful regret, especially when their safety matters to you. That pain deserves attention alongside responsibility for what happened, rather than only attacking yourself."
+        "suggestion": "After blowing up at home, you are left with their faces and painful shame. That shame deserves care here alongside responsibility for what happened."
       },
       {
         "text": "[Ashamed] The project went well, but I still wanted my boss to say he was pleased. I hate needing that. I should know for myself whether I've done a decent job.",
-        "suggestion": "When being approved of has mattered so much, wanting to hear that your effort was valued is understandable. That wish doesn't cancel your ability to judge your own work."
+        "suggestion": "After a project goes well, wanting to hear that your boss is pleased is understandable. There is room for that wish alongside your own assessment of the work."
       },
       {
         "text": "[Uncomfortable] I was scared before the meeting, not angry. Nothing bad even happened. It seems ridiculous to be nervous about people I see every day.",
-        "suggestion": "If a meeting feels like a place where you could be criticised, nervousness is understandable even among familiar people. You don't have to dismiss it because the meeting went well."
+        "suggestion": "A meeting with familiar people can still bring anxiety. The fear you felt beforehand deserves attention even though nothing bad happened."
       }
     ],
     "case-jason": [
@@ -1018,11 +1018,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] I keep my eyes on the floor so no one has a reason to look at me.",
-        "suggestion": "It is understandable that being looked at feels risky when you expect people to laugh at you. There is room for that fear without judging you for looking down."
+        "suggestion": "Being looked at seems uncomfortable for you. That unease can have room here, without judging you for looking down."
       },
       {
         "text": "[Anxious] At team lunches, I pretend to text so I have somewhere to hide during small talk.",
-        "suggestion": "Small talk can feel exposing when you are worried about being judged. Wanting some relief from that anxiety is understandable; it does not make you a flawed person."
+        "suggestion": "At those team lunches, trying to join small talk can feel exposing. It is understandable to want relief from that anxiety, and there is room for it here."
       },
       {
         "text": "[Quietly] When people laugh politely after I say something, I assume they are trying to escape me.",
@@ -1030,15 +1030,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] Compliments bounce off; part of me wants to believe them, but the suspicious part wins.",
-        "suggestion": "It can feel difficult to trust praise when you are so used to finding fault with yourself. That hesitation is understandable, even while you wish you could believe the compliment."
+        "suggestion": "It is hard to take praise in when part of you wants to believe it and another part is suspicious. Both reactions can have room without making you trust it immediately."
       },
       {
         "text": "[Quiet and ashamed] After I talk in a group, I replay every sentence and feel ashamed for sounding awkward.",
-        "suggestion": "Speaking in a group can feel exposing when belonging matters so much to you. It is understandable to feel self-conscious afterwards; you do not deserve to be attacked for trying to join in."
+        "suggestion": "It sounds painful to go back over every sentence and feel ashamed of how you sounded. We can meet that shame with care here."
       },
       {
         "text": "[Quiet and ashamed] I skipped another team lunch and then felt pathetic for hiding in my apartment.",
-        "suggestion": "When joining others feels frightening, wanting to stay home is understandable. Feeling disappointed about missing out can be here too; neither feeling makes you pathetic."
+        "suggestion": "After missing another lunch, it is painful to judge yourself as “pathetic.” We can make room for that shame without treating it as the truth about you."
       },
       {
         "text": "[Hesitant] I scan every room for who is doing better than me, then feel defective.",
@@ -1046,7 +1046,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Nervous, almost smiling] Someone invited me to a game night, and I wanted to go for about ten seconds before panic took over.",
-        "suggestion": "No wonder panic rushed in; that same invitation touched both the ten-second hope for connection and the fear of exposure."
+        "suggestion": "An invitation can touch a wish to join in and bring anxiety too. Both of those reactions deserve room here."
       },
       {
         "text": "[Quietly] Some nights I lie there certain I will always be alone because I am too awkward to love.",
@@ -1054,37 +1054,37 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Apologetic] I left the team lunch early. It was nice being invited, but keeping up with everyone exhausted me. I feel ungrateful saying that.",
-        "suggestion": "You can appreciate being invited and still find the conversation exhausting. With how much effort it takes to feel at ease, needing a break is understandable."
+        "suggestion": "You can be glad of the invitation and exhausted by the conversation. Needing a break after the effort of keeping up does not erase your appreciation."
       },
       {
         "text": "[Quietly angry] They kept talking over me. I know they probably didn't notice, but I was angry afterwards. It feels petty when I hardly said anything anyway.",
-        "suggestion": "Being talked over can hurt even when it isn't deliberate. It makes sense that you felt angry about not having room to speak, rather than that anger being petty."
+        "suggestion": "Being talked over can hurt, whether or not people noticed they were doing it. Your anger about not getting room to speak deserves to be heard."
       }
     ],
     "case-laura": [
       {
         "text": "[Flat and ashamed] On days off I can stay in bed until noon, not exactly sleeping, just not able to start. Then I tell myself I am lazy because other people manage normal mornings.",
-        "suggestion": "When even starting the day feels beyond you, getting out of bed can be a real struggle. That difficulty deserves care; comparing yourself with other people's mornings does not make you lazy."
+        "suggestion": "When starting the day feels beyond you, getting out of bed can be a real struggle. That struggle deserves care rather than a verdict of laziness."
       },
       {
         "text": "[Fearful] If voices rise, my stomach drops and I go somewhere else in my head.",
-        "suggestion": "Given what raised voices have meant in your life, it is understandable that they frighten you. Feeling far away in that moment deserves attention without blaming you for it."
+        "suggestion": "Raised voices bring fear and a sense of going far away for you. That reaction deserves careful attention, without blaming you for having it."
       },
       {
         "text": "[Guarded and confused] A man from work asked if I wanted coffee, and I felt a tiny bit pleased before I went completely numb. I keep telling myself that is ridiculous at my age.",
-        "suggestion": "Wanting company and feeling uneasy about closeness can both be understandable after what you have been through. Being pleased, or then feeling numb, is not ridiculous because of your age."
+        "suggestion": "A little pleasure at an invitation and then numbness can both be taken seriously. Your age does not make either reaction ridiculous, and we do not have to decide yet why the numbness came."
       },
       {
         "text": "[Flat and guarded] I take long showers because warm water feels safer than asking anyone for comfort.",
-        "suggestion": "Small, safe warmth can feel deeply important when human comfort has been dangerous or unreliable."
+        "suggestion": "The warmth of the shower feels safer than asking someone for comfort. Wanting comfort and a sense of safety can have room here."
       },
       {
         "text": "[Sad] I like the new apartment, but when I unpacked the photos from the old house, I missed the version of my family I kept hoping we would become.",
-        "suggestion": "The grief belongs to what this move carries: not only a new start but the loss of the home and family you kept trying to have."
+        "suggestion": "Unpacking those photos can bring grief for the family life you hoped for, even while you like the new apartment. That hoped-for life can be worth grieving too."
       },
       {
         "text": "[Tense and guarded] Being touched, even kindly, startles me, and then I feel broken for reacting that way.",
-        "suggestion": "When touch has not always felt safe, being startled by it is understandable, even if this person means well. The reaction deserves care rather than a judgment that you are broken."
+        "suggestion": "Touch can feel startling even when it is kindly meant. We can give that reaction care without treating you as broken or requiring you to welcome the touch."
       },
       {
         "text": "[Fearful] When sadness pushes through, I get scared I won't come back from it.",
@@ -1092,23 +1092,23 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Distant] I apologize the second I need comfort, like wanting it is already too much.",
-        "suggestion": "Wanting comfort is legitimate and deeply human, even when closeness has taught you to apologize for needing it."
+        "suggestion": "Wanting comfort can have room here, including when asking for it brings an apology. We do not have to treat that wish as already too much."
       },
       {
         "text": "[Flat and embarrassed] My daughter sent a song she thought I would like, and I could not make myself listen. I hate that even something kind feels like work.",
-        "suggestion": "Even kindness can understandably feel demanding after so much guarding; the effort says how hard closeness has become, not that you do not care."
+        "suggestion": "Your daughter’s song was kindly meant, and you still could not bring yourself to listen. There is room for how hard even that small act felt, and for the embarrassment."
       },
       {
         "text": "[Flat and guarded] Even in bed, my shoulders stay up like someone might come through the door.",
-        "suggestion": "Rest can feel hard to find when part of you learned to keep watch for danger."
+        "suggestion": "In bed, you still feel braced for someone coming through the door. There can be room here for that unease, without treating it as something you ought to be able to switch off."
       },
       {
         "text": "[Flat, ashamed] I felt relieved when my friend cancelled. Then I was lonely all night. I keep thinking a decent person would just be glad someone wanted to visit.",
-        "suggestion": "Wanting company and feeling relieved when the pressure of a visit lifts can coexist. Given how difficult closeness feels, that conflict is understandable; it doesn't make you a bad friend."
+        "suggestion": "Relief when the visit was cancelled and loneliness afterward can both be real. That mix deserves understanding rather than a verdict on whether you are a decent person."
       },
       {
         "text": "[Guarded] I asked my ex to return the key. It was sensible. Still, I cried afterwards. I don't want you thinking I secretly want everything back.",
-        "suggestion": "Returning the key can be the right decision and still carry a loss. It's understandable that you cried; your tears don't have to mean you want to return to the relationship."
+        "suggestion": "Asking for the key back can be sensible and still feel like a loss. Your tears can have room without being made into a wish to return to the relationship."
       }
     ],
     "case-carlos": [
@@ -1130,19 +1130,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Angry and ashamed] When my fists clench, I feel like the fight is already coming, and then I hate myself for looking like every man I promised I would never become.",
-        "suggestion": "It is understandable to feel distressed when you see yourself acting in a way you promised you would avoid. We can take that shame seriously without excusing intimidation or condemning your whole self."
+        "suggestion": "There is room here for the shame about your clenched fists. Are you feeling close to hitting or hurting anyone right now?"
       },
       {
         "text": "[Ashamed] I break things and then regret it when I see how scared everyone looks.",
-        "suggestion": "Seeing your family afraid can bring painful regret because their safety matters to you. That regret deserves attention, and it does not remove your responsibility for breaking things."
+        "suggestion": "Seeing how frightened people looked after you broke things can make regret painful. There is room for that regret alongside responsibility for what you did."
       },
       {
         "text": "[Ashamed] Coworkers steer clear after I blow up, and I feel ashamed even while I act like I do not care.",
-        "suggestion": "It can hurt to see coworkers keeping their distance, especially when you feel ashamed of what happened. That shame is understandable; taking responsibility does not require pretending you do not care."
+        "suggestion": "It can be painful to feel ashamed while coworkers keep their distance after an outburst. That shame can be taken seriously here, even when you have been acting as though you do not care."
       },
       {
         "text": "[Torn] I leave the room so I do not explode, but then I hear my father's voice calling that weak.",
-        "suggestion": "Stepping away can feel difficult when you hear your father's judgment of weakness. That conflict is understandable; feeling it does not undo your choice to keep others safe."
+        "suggestion": "You chose to step away rather than explode, and your father’s judgment of weakness still hurts. Both the choice and the conflict can be taken seriously."
       },
       {
         "text": "[Mistrustful] Calm feels suspicious, like someone is setting me up to be walked over.",
@@ -1150,7 +1150,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Vulnerable] My son fell asleep against me on the couch, and I felt proud, scared, and sad all at once because I want him to feel safe with me in a way I never felt.",
-        "suggestion": "This mix of pride, fear, and sadness belongs to the same moment here; his trust touches your love for him and the grief of not having that kind of safety yourself."
+        "suggestion": "Pride, fear and sadness can have room together in that moment, with your son asleep against you and your wish that he have a safety you did not have."
       },
       {
         "text": "[Ashamed] I didn't yell this time. I walked out. But I was still furious, and I keep thinking that means I haven't changed at all.",
@@ -1164,7 +1164,7 @@ export const STATEMENT_SETS = {
     "case-nina": [
       {
         "text": "[Tired] If I sit down before everything is done, guilt starts listing what I should be doing.",
-        "suggestion": "With so many demands on you, stopping can understandably bring guilt as well as relief. Needing rest is legitimate even when there are things left to do."
+        "suggestion": "With so many demands on you, stopping before every task is done can bring guilt. Your need for rest can have room even while the unfinished jobs are still there."
       },
       {
         "text": "[Apologetic] The church asked me to bring food for another event, and I said I could not. I spent the whole night feeling like I had failed at being generous.",
@@ -1172,7 +1172,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Sad and guilty] My husband made dinner without asking me, and instead of just feeling cared for I cried and then apologized for making it strange.",
-        "suggestion": "Being cared for can be moving when you are so often the one doing the caring. It is understandable that tears came; you did not make the gesture wrong by being touched by it."
+        "suggestion": "Being cared for can bring more than one feeling. Your tears at that dinner can have room here, along with the guilt about them."
       },
       {
         "text": "[Guilty] When anger comes up, I instantly hear myself being selfish and feel guilty.",
@@ -1180,31 +1180,31 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Apologetic] When I ask for help, I feel like a burden before anyone even answers.",
-        "suggestion": "Needing help can feel risky after years of being the one who carries everyone else."
+        "suggestion": "Asking for help can feel exposing when it immediately means “I am a burden” to you. There is room here for that painful feeling and the support you need."
       },
       {
         "text": "[Guilty] A messy counter can make me feel like I have failed as a whole person.",
-        "suggestion": "With how much you expect yourself to keep going, an unfinished task can feel painfully disappointing. That feeling deserves room without making a messy counter a verdict on your worth."
+        "suggestion": "When a messy counter comes to mean you have failed as a person, it can hurt deeply. That pain can have room without agreeing with the verdict."
       },
       {
         "text": "[Tired] I tell myself other mothers have it harder, so I should be grateful instead of resentful.",
-        "suggestion": "Other mothers can have difficulties and you can still be exhausted by your own demands. Your frustration is understandable; gratitude does not have to cancel it out."
+        "suggestion": "Comparing your situation with other mothers’ does not have to remove room for your tiredness and resentment. Those feelings deserve care too."
       },
       {
-        "text": "[Apologetic] I work through being sick, then collapse and feel guilty for collapsing.",
-        "suggestion": "Being ill can make it hard to keep doing everything, so needing rest is understandable. Your exhaustion deserves care; it is not another failure you need to apologize for."
+        "text": "[Apologetic] I keep working while I’m sick, then I’m so exhausted I have to lie down. I feel guilty for not keeping going.",
+        "suggestion": "When you have kept working while ill and end up that exhausted, needing to lie down deserves care. The guilt can have room too, without making rest another failure."
       },
       {
         "text": "[Panicked] If someone seems disappointed, I panic like I have ruined the relationship.",
-        "suggestion": "When a relationship matters so much, the thought of disappointing someone can feel frightening. That fear is understandable, even though their disappointment does not necessarily mean the relationship is ruined."
+        "suggestion": "When a sign of disappointment feels like a threat to the relationship, that fear can be understandable. We can take the panic seriously without treating that impression as proof the relationship is ruined."
       },
       {
         "text": "[Torn] My son talks about joining the army, and I feel proud of him and terrified, then guilty because a good mother should be braver.",
-        "suggestion": "This mix of pride and terror belongs to the same moment; loving his courage does not cancel the fear of what his courage may cost him."
+        "suggestion": "When your son talks about joining the army, pride and fear can both belong. We can give the fear room, including the guilt you feel about having it."
       },
       {
         "text": "[Guilty] I wanted to celebrate getting through the school year. Everyone needed something, so I said it didn't matter. It did matter. That sounds so self-centred.",
-        "suggestion": "After giving so much through the year, wanting your effort to be noticed is understandable. There is room for your celebration as well as everyone else's needs."
+        "suggestion": "Getting through the school year mattered to you, and wanting to celebrate that is understandable. There is room for your wish, even when others have needs too."
       },
       {
         "text": "[Apologetic] My mother called during the one hour I'd kept for myself. I didn't answer. The relief was lovely, and then I felt cruel.",
@@ -1214,19 +1214,19 @@ export const STATEMENT_SETS = {
     "case-aisha": [
       {
         "text": "[Panicked] I watched the door most of session to make sure you won't leave. Every time the hallway got quiet, I thought this might be the moment you decide I am too much and walk out.",
-        "suggestion": "After so many abrupt endings, it is understandable to fear being left again. That fear deserves care; you do not have to dismiss it just because it shows up here too."
+        "suggestion": "The thought that I might walk out because you are “too much” sounds frightening. That fear deserves care here without making “too much” the truth about you."
       },
       {
         "text": "[Torn] I ripped up photos after the breakup and felt powerful for maybe one minute, like I could erase him first. Then the floor was covered in pieces and I felt empty and ashamed.",
-        "suggestion": "The tearing gave you a moment of control inside unbearable hurt, and the emptiness afterward belongs to the same loss, not a contradiction."
+        "suggestion": "Feeling powerful for a minute, then empty and ashamed, can all be part of how painful this breakup is for you. We can take that change seriously without requiring you to feel only one way."
       },
       {
         "text": "[Panicked] Sometimes the panic gets so loud I want to crawl out of my skin. I pace, scratch at my sleeves, and cannot find a place inside myself that feels safe to stay in.",
-        "suggestion": "When panic feels that unbearable, wanting relief is understandable. Your distress deserves care; you do not need to dismiss it or prove how intense it is."
+        "suggestion": "When panic feels that unbearable, wanting relief is understandable. We can take that distress seriously here."
       },
       {
         "text": "[Panicked] When you take notes, I think you are writing proof that I am unstable or too dramatic. I know that may not be fair, but my body wants to bolt before you finish the sentence.",
-        "suggestion": "Feeling that you might be judged or misrepresented can be frightening. That fear is understandable and deserves to be heard, without assuming we know what the notes say."
+        "suggestion": "The thought that my notes could label you unfairly sounds frightening. I can take that fear seriously and be clear with you about what I am recording."
       },
       {
         "text": "[Desperate] I send twenty texts because I need them close, then block them before they can leave. Afterward I hate how needy it looks, but in the moment silence feels like being erased.",
@@ -1234,11 +1234,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Fearful and ashamed] I know it was done to me, but I still feel dirty in my own skin. Sometimes I shower and still feel like there is something wrong with me for having been there.",
-        "suggestion": "Feeling contaminated after violation can be a painful trauma mark; the shame belongs to what was done to you, not to your worth or your body."
+        "suggestion": "Feeling dirty after what was done to you can be deeply painful. We can take that shame seriously without treating it as evidence that your body is dirty or that you were to blame."
       },
       {
         "text": "[Panicked] When someone says something kind, I sob like I need it and panic like it is a trap. Kindness should feel good, but it makes me feel exposed and hungry at the same time.",
-        "suggestion": "Kindness can feel like it reaches both the longing for care and the fear of being trapped by needing it after closeness has been so unsafe."
+        "suggestion": "Kindness can bring longing and fear together when it feels both needed and like a trap. We can make room for that mixed reaction without requiring kindness to feel good."
       },
       {
         "text": "[Furious] If you look away for a second, I feel erased and then furious. I know it is one second, but inside it feels like I vanished from the room and have to fight my way back.",
@@ -1254,11 +1254,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Angry, ashamed] My friend needed a quiet evening. I understood it, and I still hated being left out. Then I hated myself for making her tiredness about me.",
-        "suggestion": "You can understand her need for rest and still feel the sting of being apart. Given how frightening distance can feel, that reaction is understandable; it doesn't make her responsible for fixing it."
+        "suggestion": "You can understand her need for a quiet evening and still be hurt by being apart. Those feelings can have room here, along with the shame about having them."
       },
       {
         "text": "[Tearful] Things have been steady for a week, and I'm scared to enjoy it. If I relax and it all disappears, I'll feel stupid for believing it could last.",
-        "suggestion": "When closeness has been interrupted so often, enjoying steadiness can also feel risky. Your caution is understandable, even while another part of you wants to take in the good week."
+        "suggestion": "It is understandable to feel cautious about enjoying this steadiness when you fear blaming yourself if it ends. We can give both the possible enjoyment and the fear room."
       }
     ],
     "case-david": [
@@ -1272,19 +1272,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Ashamed] I compare myself to other dads and feel like a fraud. They seem relaxed at school events, and I stand there performing competence while wondering when someone will see through it.",
-        "suggestion": "When being a capable father matters to you, comparisons can bring painful self-doubt. That uncertainty is understandable; feeling it does not by itself make you a fraud."
+        "suggestion": "It sounds painful to feel you are performing competence while others seem relaxed. That self-doubt deserves care; feeling like a fraud is not proof that you are one."
       },
       {
         "text": "[Ashamed] When I apologize, it feels like handing someone proof that I am small. I can know I owe the apology and still feel my face burn like I have given away my last piece of ground.",
-        "suggestion": "Apology can feel exposing when it asks for accountability while touching old humiliation about being made small."
+        "suggestion": "An apology can feel exposing even when you know you owe it. There is room for the shame, without making the feeling of being small a verdict on you."
       },
       {
         "text": "[Dismissive] I plan perfect vacations so we look good from the outside. If the photos look happy enough, maybe no one sees how tense dinner was or how little I know what to do at home.",
-        "suggestion": "It can feel painful to have tension at home that no one sees in the happy photos. Wanting that difficulty to be understood is legitimate; you do not have to make everything look perfect here."
+        "suggestion": "There is room here for the tension at home and for not knowing what to do with it. You do not have to make it look perfect for that difficulty to be taken seriously."
       },
       {
         "text": "[Fearful] The idea of being ordinary scares me, like I would disappear if I stopped impressing people. I do not know who I am without someone needing to admire the result.",
-        "suggestion": "If admiration has held your sense of worth together, ordinary can feel like vanishing rather than resting."
+        "suggestion": "When being ordinary feels like disappearing, it is understandable that it scares you. That fear deserves care without requiring you to keep impressing people here."
       },
       {
         "text": "[Ashamed] I say I am fine while feeling empty, because admitting the emptiness feels humiliating. I can run a meeting and handle pressure, but saying I feel empty makes me feel pathetic.",
@@ -1292,33 +1292,33 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Dismissive] I brag to get respect, then sit alone feeling emptier than before. The room reacts the way I wanted, and somehow that makes it worse when I am by myself.",
-        "suggestion": "Getting the admiration you wanted and still feeling empty can be painfully disappointing. That feeling deserves attention; appreciation from others does not mean you must feel satisfied inside."
+        "suggestion": "There is room for the emptiness you notice after getting the response you wanted. That reaction is worth taking seriously, even if you cannot yet explain why it feels worse."
       },
       {
         "text": "[Wounded but sharp] I still feel like my father is marking me down from somewhere. I can be in my own office, with my own family, and still hear the grade before I know what I did wrong.",
-        "suggestion": "Having felt measured by your father for so long, it is understandable that his judgment still hurts. You do not have to dismiss that pain because you now have your own life."
+        "suggestion": "That sense of still being graded by your father can hurt, even in a life you have built yourself. There is room for that pain here without requiring it to have vanished by now."
       },
       {
         "text": "[Controlled] When my team outshines me, I feel threatened instead of proud. I know a good leader should celebrate them, but part of me hears their success as my replacement notice.",
-        "suggestion": "If their success feels like a threat to your place, it is understandable to feel afraid as well as wish you could be proud. Those feelings do not have to decide how you treat your team."
+        "suggestion": "If your team’s success feels like a threat to your place, fear can be understandable. There is room for that feeling without making it decide how you treat them."
       },
       {
         "text": "[Controlled, embarrassed] My daughter's criticism stayed with me longer than any business setback. I keep telling myself I should be above needing a child's approval.",
-        "suggestion": "It makes sense that her criticism hurts: her view of you matters because the relationship matters. Being hurt isn't something you have to outgrow or treat as beneath you."
+        "suggestion": "Criticism from your daughter has affected you strongly. That hurt deserves care, even when part of you thinks you should be above needing her approval."
       },
       {
         "text": "[Bitter] I envy the colleague who got the role. I can congratulate him and still hate that he has it. Admitting that feels beneath me.",
-        "suggestion": "Losing a role you wanted can bring envy as well as disappointment. Those feelings are understandable; acknowledging them doesn't mean letting them decide how you treat your colleague."
+        "suggestion": "Not getting a role you wanted can bring envy. There is room for that feeling even as you congratulate him; acknowledging envy does not dictate how you treat him."
       }
     ],
     "case-marcus": [
       {
         "text": "[Flat] Most days I move through routines like I am not fully there. I make coffee, shower, answer people, and it feels like a version of me is doing it while the rest stays back.",
-        "suggestion": "After what you have been through, struggling to feel fully present deserves care, not blame. The numbness does not mean you are failing to care about the people around you."
+        "suggestion": "The distance you describe, even while doing ordinary things, deserves patient attention. You do not have to produce a feeling here for the difficulty to be taken seriously."
       },
       {
         "text": "[Dazed] I do not know what I feel. It is pressure, anger, and nothing at the same time, and I feel stupid for not having words.",
-        "suggestion": "Words can disappear when pressure, anger, and numbness arrive together; not knowing belongs to the overwhelm, not to stupidity."
+        "suggestion": "Pressure, anger and a sense of nothing all at once can be hard to put into words. Not having words deserves patience, not a judgment that you are stupid."
       },
       {
         "text": "[Quiet and guarded] I sit in the car before going inside because I can't face the quiet. The engine is off, but at least the car still feels like a place between the day and the apartment.",
@@ -1330,7 +1330,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Low voice] Holidays feel hollow; I don't feel anything I'm supposed to feel. People talk about family and gratitude, and I mostly feel like I am watching through a window.",
-        "suggestion": "When everyone expects warmth and gratitude, feeling distant can make holidays lonely. That difficulty is understandable; you do not have to produce the feelings others expect."
+        "suggestion": "Holidays can feel difficult with that sense of how you are supposed to feel while your own experience is distant. There is room for that distance without asking you to produce warmth or gratitude."
       },
       {
         "text": "[Quiet and guarded] I avoid reminders of my service because they open the floodgates. A news clip or a sound in the street can put me back there faster than I can explain.",
@@ -1342,19 +1342,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Low voice] I cannot remember the last time I laughed and trusted it would last. Even when something is funny, I catch myself waiting for the feeling to disappear.",
-        "suggestion": "When good moments have felt uncertain, it is understandable to hesitate to trust one. You can have both the enjoyment and the fear of losing it; neither makes the other false."
+        "suggestion": "It can be hard to trust a good moment when you are already waiting for it to disappear. We can give that uncertainty room without requiring you to settle it."
       },
       {
         "text": "[Quiet and guarded] I do not want to need anyone, because needing people has usually meant losing control. If someone matters, they can ask questions, leave, or get inside places I would rather keep closed.",
-        "suggestion": "When needing people has felt like losing control, closeness can understandably feel risky. Your need for privacy and choice deserves respect, without requiring you to deny every need for support."
+        "suggestion": "When needing people feels like losing control over what you keep private, caution about closeness is understandable. Your need for privacy and choice can be respected here."
       },
       {
         "text": "[Flat] Sometimes I think I am better off alone forever, because closeness only gives people more ways to hurt me. Alone is not good, exactly, but at least nobody can reach what is left.",
-        "suggestion": "After being hurt in close relationships, it is understandable to fear letting someone near again. That fear deserves to be taken seriously, even while being alone does not feel good either."
+        "suggestion": "If closeness feels like giving people more ways to hurt you, wanting distance is understandable. There is room for that vulnerability and for the difficulty of being alone too."
       },
       {
         "text": "[Quiet, ashamed] A neighbour helped carry the shopping. I was grateful. Then I felt weak. I used to be the one people counted on.",
-        "suggestion": "Having been the person others relied on, receiving help can feel unfamiliar and exposing. Being grateful for it doesn't make you weak."
+        "suggestion": "Having been the person others relied on, receiving help with the shopping can feel exposing. There is room for the gratitude and for feeling weak, without making that feeling a verdict."
       },
       {
         "text": "[Flat] I laughed at something on the radio. Felt wrong afterwards. There are people who never got to come home. Why should I get a good morning?",

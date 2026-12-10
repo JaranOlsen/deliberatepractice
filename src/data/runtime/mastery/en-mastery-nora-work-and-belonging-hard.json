@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v14",
+  "revision": "2026-12-10-v15",
   "title": "Nora · Work and belonging",
   "orientation": "Twelve linked moments about exclusion, valued work and having a voice. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -43,9 +43,9 @@
         "validate_context"
       ],
       "bridge": "Another moment distinguishes disputed belonging from identity confusion.",
-      "prompt": "Validate her distinction rather than assigning an identity problem.",
+      "prompt": "Respect her clear belonging while accepting how the repeated questioning affects her.",
       "text": "[Quietly] I’m not confused about where I belong. I’m tired of having it disputed.",
-      "suggestion": "You don’t need an identity problem for that repeated questioning to hurt."
+      "suggestion": "Having your belonging repeatedly disputed deserves to be taken seriously. We can respect the clarity you already have about where you belong."
     },
     {
       "id": "mastery_nora_hard_04",

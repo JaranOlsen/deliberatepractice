@@ -10,9 +10,33 @@ export const SKILL_FEEDBACK = {
     no: {selfCues: ["Speilet jeg følelsen og hva den betydde for klienten?", "Holdt jeg meg nær klientens ord uten å legge til en forklaring?"], cues: ['Speil følelsen som uttrykkes og dens personlige betydning.', 'Hold deg nær klientens ord uten å legge til en forklaring.'], middle: 'Speiler en relevant følelse, men mister noe av betydningen eller legger til en tolkning klienten ikke har uttrykt.', high: 'Gir en kort, treffende speiling av følelsen, ønsket, usikkerheten eller den opplevde betydningen som er tilgjengelig, også en nær underforstått betydning, med rom for korrigering. Et følelsesnavn eller en ny tolkning er ikke nødvendig.', target: 'Ta en pause, og speil følelsen og dens betydning.'}
   },
   'empathic-affirmation-validation': {
-    en: {selfCues: ["Did I show why the feeling made sense in this situation?", "Did I leave room for the feeling without rushing to reassure?"], cues: ['Link the feeling to the specific situation that makes it understandable.', 'Validate the emotion without endorsing harmful action or rushing to reassure.'], middle: 'Affirms the feeling, but the validation is general or moves too quickly into reassurance.', high: 'Makes the feeling understandable in this client’s context, with a warm tone that leaves space for the feeling rather than explaining it away.', target: 'Name the context before saying the feeling makes sense.'},
-    no: {selfCues: ["Viste jeg hvorfor følelsen var forståelig i denne situasjonen?", "Ga jeg følelsen plass uten å skynde meg å berolige?"], cues: ['Knytt følelsen til den konkrete situasjonen som gjør den forståelig.', 'Bekreft følelsen uten å støtte skadelige handlinger eller skynde deg å berolige.'], middle: 'Bekrefter følelsen, men valideringen er generell eller går for raskt over i beroligelse.', high: 'Gjør følelsen forståelig i denne klientens situasjon, med en varm tone som gir følelsen plass fremfor å forklare den bort.', target: 'Nevn sammenhengen som gjør følelsen forståelig.'}
+  "en": {
+    "selfCues": [
+      "Did I offer acceptance that fits what this client expressed?",
+      "Did I leave room for the feeling without inventing its cause or arguing it away?"
+    ],
+    "cues": [
+      "Offer specific acceptance or support for the feeling, need or limit in context.",
+      "Respect mixed reactions and correction; distinguish feelings from harmful actions when needed."
+    ],
+    "middle": "Acknowledges a relevant experience, but stays generic, invents an explanation or reassures it away.",
+    "high": "Offers specific, fitting acceptance or compassionate acknowledgment, with room for correction. A short response or respect for a stated need can be enough; an added cause, feeling label or moral verdict is not required.",
+    "target": "Give the actual experience fitting acceptance."
   },
+  "no": {
+    "selfCues": [
+      "Ga jeg aksept som passer det denne klienten uttrykte?",
+      "Ga jeg følelsen plass uten å finne på en årsak eller argumentere den bort?"
+    ],
+    "cues": [
+      "Gi konkret aksept eller støtte til følelsen, behovet eller grensen i sammenhengen.",
+      "Respekter blandede reaksjoner og korrigering; skill følelser fra skadelige handlinger når det trengs."
+    ],
+    "middle": "Møter en relevant opplevelse, men blir generell, finner på en forklaring eller beroliger den bort.",
+    "high": "Gir konkret, treffende aksept eller medfølende bekreftelse, med rom for korrigering. Et kort svar eller respekt for et uttrykt behov kan være nok; en ekstra årsak, et følelsesnavn eller en moralsk dom er ikke nødvendig.",
+    "target": "Møt den faktiske opplevelsen med treffende aksept."
+  }
+},
   'exploratory-questions': {
     en: {selfCues: ["Did I ask one open question about the present experience?", "Did I leave time to sense an answer before speaking again?"], cues: ['Ask one open question about the immediate body, feeling or meaning.', 'Leave a pause for sensing; follow the answer rather than stacking questions.'], middle: 'Asks an inward-facing question, but narrows the answer, asks several questions at once or fills the pause.', high: 'Asks one simple, open question close to the client’s present experience and allows time to sense an answer.', target: 'Ask one question, then leave a full pause.'},
     no: {selfCues: ["Stilte jeg ett åpent spørsmål om opplevelsen her og nå?", "Ga jeg tid til å kjenne etter et svar før jeg snakket igjen?"], cues: ['Still ett åpent spørsmål om kropp, følelse eller betydning her og nå.', 'Gi tid til å kjenne etter; følg svaret fremfor å legge flere spørsmål oppå.'], middle: 'Stiller et innoverrettet spørsmål, men begrenser svaret, stiller flere spørsmål samtidig eller fyller pausen.', high: 'Stiller ett enkelt, åpent spørsmål nær klientens opplevelse her og nå, og gir tid til å kjenne etter et svar.', target: 'Still ett spørsmål, og la pausen få plass.'}

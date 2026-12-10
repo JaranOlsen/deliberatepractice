@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v14",
+  "revision": "2026-12-10-v15",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -45,7 +45,7 @@
       "bridge": "I et annet øyeblikk skiller han Eva fra kravene på sykehuset.",
       "prompt": "Valider forskjellen uten å viske ut kjærligheten.",
       "text": "[Selvkritisk] Jeg savner henne, men ikke den endeløse ventingen på sykehuset. Jeg burde ikke skille dem.",
-      "suggestion": "Du kan savne Eva og ikke savne belastningen ved de besøkene. Det er ikke det samme."
+      "suggestion": "Du kan savne Eva uten å savne den endeløse ventingen på sykehuset. De følelsene kan få plass sammen."
     },
     {
       "id": "mastery_arne_moderate_04",

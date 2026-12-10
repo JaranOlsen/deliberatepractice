@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v14",
+  "revision": "2026-12-10-v15",
   "title": "Laura · Company at her pace",
   "orientation": "Linked moments about exhaustion, guarded contact and receiving a little care. No memory detail or greater emotional intensity is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -48,7 +48,7 @@
       "bridge": "Another morning brings judgment about being unable to begin.",
       "prompt": "Validate difficulty without calling it laziness.",
       "text": "[Flat and ashamed] On days off I can stay in bed until noon, not exactly sleeping, just not able to start. Then I tell myself I am lazy because other people manage normal mornings.",
-      "suggestion": "When even starting the day feels beyond you, getting out of bed can be a real struggle. That difficulty deserves care; comparing yourself with other people's mornings does not make you lazy."
+      "suggestion": "When starting the day feels beyond you, getting out of bed can be a real struggle. That struggle deserves care rather than a verdict of laziness."
     },
     {
       "id": "mastery_laura_04",
