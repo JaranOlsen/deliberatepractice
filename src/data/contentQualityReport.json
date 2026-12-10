@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T13:58:31.215Z",
-  "revision": "2026-12-10-v14",
+  "generatedAt": "2026-12-10T16:56:24.374Z",
+  "revision": "2026-12-10-v15",
   "duplicateStatementCount": 0,
   "skillPurityWarningCount": 0,
-  "editorialReviewHintCount": 98,
+  "editorialReviewHintCount": 124,
   "reviewQueueCount": 21,
   "duplicateStatements": [],
   "skillPurityWarnings": [],
@@ -45,11 +45,242 @@
       "suggestion": "Not exactly guilt; more a sense that the enjoyment has nowhere to belong. Is that closer?"
     },
     {
+      "id": "dp_empathic-affirmation-validation_case-sara_01",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-sara",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "There is room to understand that pull to check his page, especially when the breakup still hurts this much."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-michael_04",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-michael",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "We can give the anger that comes up in those moments room here, while taking your responsibility for how you respond to her seriously."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-michael_08",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-michael",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "It can be hard to be challenged in front of the team, even when the other person has a point. We can make room for that difficulty here."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-jason_02",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-jason",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Being looked at seems uncomfortable for you. That unease can have room here, without judging you for looking down."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-jason_05",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-jason",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "It is hard to take praise in when part of you wants to believe it and another part is suspicious. Both reactions can have room without making you trust it immediately."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-jason_06",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-jason",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "It sounds painful to go back over every sentence and feel ashamed of how you sounded. We can meet that shame with care here."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-jason_07",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-jason",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "After missing another lunch, it is painful to judge yourself as “pathetic.” We can make room for that shame without treating it as the truth about you."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-jason_11",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-jason",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "You can be glad of the invitation and exhausted by the conversation. Needing a break after the effort of keeping up does not erase your appreciation."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-jason_12",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-jason",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Being talked over can hurt, whether or not people noticed they were doing it. Your anger about not getting room to speak deserves to be heard."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-laura_03",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-laura",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "A little pleasure at an invitation and then numbness can both be taken seriously. Your age does not make either reaction ridiculous, and we do not have to decide yet why the numbness came."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-laura_04",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-laura",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "The warmth of the shower feels safer than asking someone for comfort. Wanting comfort and a sense of safety can have room here."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-laura_05",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-laura",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Unpacking those photos can bring grief for the family life you hoped for, even while you like the new apartment. That hoped-for life can be worth grieving too."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-laura_08",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-laura",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Wanting comfort can have room here, including when asking for it brings an apology. We do not have to treat that wish as already too much."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-laura_10",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-laura",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "In bed, you still feel braced for someone coming through the door. There can be room here for that unease, without treating it as something you ought to be able to switch off."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-laura_11",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-laura",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Relief when the visit was cancelled and loneliness afterward can both be real. That mix deserves understanding rather than a verdict on whether you are a decent person."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-laura_12",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-laura",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Asking for the key back can be sensible and still feel like a loss. Your tears can have room without being made into a wish to return to the relationship."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-carlos_05",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-carlos",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "There is room here for the shame about your clenched fists. Are you feeling close to hitting or hurting anyone right now?"
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-carlos_07",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-carlos",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "It can be painful to feel ashamed while coworkers keep their distance after an outburst. That shame can be taken seriously here, even when you have been acting as though you do not care."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-carlos_08",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-carlos",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "You chose to step away rather than explode, and your father’s judgment of weakness still hurts. Both the choice and the conflict can be taken seriously."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-carlos_10",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-carlos",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Pride, fear and sadness can have room together in that moment, with your son asleep against you and your wish that he have a safety you did not have."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-nina_01",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-nina",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "With so many demands on you, stopping before every task is done can bring guilt. Your need for rest can have room even while the unfinished jobs are still there."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-nina_03",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-nina",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Being cared for can bring more than one feeling. Your tears at that dinner can have room here, along with the guilt about them."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-nina_06",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-nina",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "When a messy counter comes to mean you have failed as a person, it can hurt deeply. That pain can have room without agreeing with the verdict."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-nina_10",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-nina",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "When your son talks about joining the army, pride and fear can both belong. We can give the fear room, including the guilt you feel about having it."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-aisha_02",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-aisha",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Feeling powerful for a minute, then empty and ashamed, can all be part of how painful this breakup is for you. We can take that change seriously without requiring you to feel only one way."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-aisha_04",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-aisha",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "The thought that my notes could label you unfairly sounds frightening. I can take that fear seriously and be clear with you about what I am recording."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-aisha_06",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-aisha",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Feeling dirty after what was done to you can be deeply painful. We can take that shame seriously without treating it as evidence that your body is dirty or that you were to blame."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-aisha_07",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-aisha",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Kindness can bring longing and fear together when it feels both needed and like a trap. We can make room for that mixed reaction without requiring kindness to feel good."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-aisha_11",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-aisha",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "You can understand her need for a quiet evening and still be hurt by being apart. Those feelings can have room here, along with the shame about having them."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-david_05",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-david",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "There is room here for the tension at home and for not knowing what to do with it. You do not have to make it look perfect for that difficulty to be taken seriously."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-marcus_01",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-marcus",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "The distance you describe, even while doing ordinary things, deserves patient attention. You do not have to produce a feeling here for the difficulty to be taken seriously."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-marcus_02",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-marcus",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Pressure, anger and a sense of nothing all at once can be hard to put into words. Not having words deserves patience, not a judgment that you are stupid."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-marcus_08",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-marcus",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "It can be hard to trust a good moment when you are already waiting for it to disappear. We can give that uncertainty room without requiring you to settle it."
+    },
+    {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_03",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Those days demanded constant attention. Enjoying a break from that demand doesn’t have to erase your care for her."
+      "suggestion": "Keeping track of her medicine took attention. Enjoying no longer watching that clock can have room alongside your care for her."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_05",
@@ -70,7 +301,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Caring could exhaust you while you loved her. Both deserve to be heard."
+      "suggestion": "You were tired of the caring, and you loved her. Both deserve to be heard without turning one into a verdict on the other."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_10",
@@ -98,14 +329,21 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can miss Eva and not miss the strain of those visits. They aren’t the same thing."
+      "suggestion": "You can miss Eva without missing the endless waiting at the hospital. Those feelings can have room together."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_03",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can want company and later need quiet. Changing needs don’t make you impossible."
+      "suggestion": "Tom can have helped, and you can still have wanted him to leave afterward. That reaction can have room without making you “impossible.”"
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_04",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-arne",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "The irritation can have room here, even while you recognize that Emma has her own demands. Feeling it does not have to decide what you ask of her."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_05",
@@ -115,11 +353,25 @@
       "suggestion": "A memory can bring affection and loss together. You don’t need to choose one feeling for it to make sense."
     },
     {
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_06",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-arne",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Wanting to be asked and not wanting to answer can both have room. We can take that tension seriously without calling you ridiculous."
+    },
+    {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_07",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Unfinished anger can remain in a relationship that mattered. Hearing it needn’t mean putting her on trial."
+      "suggestion": "Anger about those decisions can have room even though Eva cannot answer now. Acknowledging it does not have to turn into a verdict on her or the whole relationship."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-arne_moderate_08",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-arne",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "Wanting to change the bedroom and keep traces of her life there can both make sense. Neither wish has to cancel the other."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_09",
@@ -127,13 +379,6 @@
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
       "suggestion": "You can cherish her and need a break from performing cheerful memories for other people."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-arne_moderate_10",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-arne",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "A hard day doesn’t make yesterday’s enjoyment false. Both can be part of these days."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_11",
@@ -161,7 +406,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Permission alone doesn’t reach what happens inside. The guilt is still worth understanding."
+      "suggestion": "Permission alone has not stopped the guilt for you. That guilt can receive care here rather than another reminder that you are allowed."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_05",
@@ -175,7 +420,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "The anger itself matters alongside the love. We don’t need to replace it with something easier to hear."
+      "suggestion": "The anger itself can have room alongside your love. I do not need to rename it as hurt in order to take it seriously."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_07",
@@ -185,13 +430,6 @@
       "suggestion": "You can ask for company and keep parts of the story private. You don’t owe the whole account."
     },
     {
-      "id": "dp_empathic-affirmation-validation_case-arne_hard_08",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-arne",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Her grief matters, and your needs matter too. You needn’t disappear from the relationship to protect her."
-    },
-    {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_09",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
@@ -199,25 +437,11 @@
       "suggestion": "You found yourself checking for a feeling. You don’t have to produce one here for us to take this seriously."
     },
     {
-      "id": "dp_empathic-affirmation-validation_case-arne_hard_11",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-arne",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "A bearable Thursday is a valid place to work. You don’t have to want a final resolution."
-    },
-    {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_12",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
       "rule": "validation_missing_explicit_legitimizing_cue",
       "suggestion": "The gratitude can stand alongside what was difficult. Neither needs to cancel the other."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-mia_easy_03",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-mia",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You’re responding to a real limit. Needing a seat doesn’t make your contribution less worthwhile."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_04",
@@ -238,7 +462,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You wanted to go and couldn’t manage it. Having to cancel doesn’t say how much you care about them."
+      "suggestion": "Cancelling again has brought that harsh judgment about yourself. We can take the distress seriously without accepting “a disappointing friend” as a verdict on you."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_09",
@@ -246,13 +470,6 @@
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
       "suggestion": "You gave him information about what you could manage. That need deserves to be heard."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-mia_easy_10",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-mia",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You don’t have to make this easier for others by sounding brave here."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_11",
@@ -269,18 +486,11 @@
       "suggestion": "You can appreciate the effort and miss a choice that mattered. Those feelings don’t cancel each other."
     },
     {
-      "id": "dp_empathic-affirmation-validation_case-mia_moderate_03",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-mia",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Needing relief from the demands doesn’t mean you don’t value your friends."
-    },
-    {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_06",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Wanting company and wanting to offer care can both belong in being her sister."
+      "suggestion": "Wanting Ella to stay does not take away the wish to care for her. Both can be taken seriously, without judging you for having asked."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_07",
@@ -301,14 +511,14 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can need help without having to perform gratitude every time."
+      "suggestion": "Your need for help can be heard without making gratitude something you have to prove."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_10",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Not knowing what your capacity will be can be frightening without a new event."
+      "suggestion": "Nothing new has happened, and the fear about next month is still real. We can take that worry seriously without requiring a fresh event to justify it."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_11",
@@ -322,7 +532,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can have those feelings and choose not to explore them with today’s energy."
+      "suggestion": "Those feelings can matter even when you do not have the energy to work on them today. We can respect that limit."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_01",
@@ -339,25 +549,18 @@
       "suggestion": "You can judge whether the offer fits. Refusing it doesn’t need to be explained as proving something."
     },
     {
+      "id": "dp_empathic-affirmation-validation_case-mia_hard_04",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-mia",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "You can want your effort noticed and still dislike the usual praise. Both reactions can be taken seriously."
+    },
+    {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_05",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Both belong to your experience. Enjoyment doesn’t disprove the recovery time you needed."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-mia_hard_07",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-mia",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can call it a smaller afternoon. We don’t need to give the loss an uplifting name."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-mia_hard_08",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-mia",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can choose what needs room today without having to prove you appreciate the help."
+      "suggestion": "Both can be taken seriously: the good day and the need for two quiet days afterward."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_09",
@@ -371,49 +574,42 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You didn’t need confidence to make a valid request for an adjustment."
+      "suggestion": "Your request for the chair deserves to be taken seriously, even when you do not feel confident about asking."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_11",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Ending at your energy limit can be a choice to respect, even with something left unfinished."
+      "suggestion": "We can take your wish to leave it unfinished seriously without calling it avoidance or requiring another reason first."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_12",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Both are true. Being heard matters without having to change the physical limit."
+      "suggestion": "Being believed helps, and it does not fix your hands. Both parts deserve to be taken seriously."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_03",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Smiling to get through a meeting doesn’t make the comment acceptable or remove your hurt."
+      "suggestion": "You can have smiled and still have reason to be upset about the comment. The smile does not decide whether your experience deserves a hearing."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_04",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "His support and your wish to speak for yourself can both matter."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-nora_easy_05",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-nora",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Being professional doesn’t mean exclusion can’t hurt you."
+      "suggestion": "His support and your wish to be asked first can both matter."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_06",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can choose rest without having to explain away what happened."
+      "suggestion": "You do not have to keep explaining tonight for what happened to matter. We can respect your wish to stop that work for now."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_07",
@@ -430,13 +626,6 @@
       "suggestion": "A lovely evening doesn’t prove the meeting was harmless. Both experiences can be real."
     },
     {
-      "id": "dp_empathic-affirmation-validation_case-nora_easy_09",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-nora",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "That choice deserves space. You don’t owe an immediate response."
-    },
-    {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_12",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
@@ -448,14 +637,14 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "His support doesn’t cancel your right to choose how your experience is spoken about."
+      "suggestion": "His support does not remove your wish for a say in how he speaks about your experience. That wish deserves to be taken seriously."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_02",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can be unsettled without knowing his motive. There’s room for that uncertainty too."
+      "suggestion": "Not being able to prove why it happened does not make your unease unworthy of attention. We can take that feeling seriously without deciding the motive from it alone."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_03",
@@ -469,7 +658,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Valuing the job doesn’t make exclusion within it harmless."
+      "suggestion": "Having a good job does not mean the comment cannot hurt. There is room to care about both what is good and what affected you."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_05",
@@ -483,14 +672,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "The decision has real costs to consider. Not knowing yet isn’t evidence of cowardice."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-nora_moderate_07",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-nora",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Taking some time for pleasure doesn’t mean you approve of what happened."
+      "suggestion": "Not knowing yet whether to complain formally can have room. We can take the decision seriously without calling your uncertainty cowardice."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_09",
@@ -498,6 +680,13 @@
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
       "suggestion": "You can want ordinary recognition for your contribution without becoming a story for the firm."
+    },
+    {
+      "id": "dp_empathic-affirmation-validation_case-nora_moderate_10",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-nora",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "There can be room for the urge to show the evidence, even when Lina already believes you. We do not have to make the urge into a fault or decide its cause immediately."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_11",
@@ -518,7 +707,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You don’t need an identity problem for that repeated questioning to hurt."
+      "suggestion": "Having your belonging repeatedly disputed deserves to be taken seriously. We can respect the clarity you already have about where you belong."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_02",
@@ -539,7 +728,7 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Silence can be a considered choice. Its cost doesn’t make it a betrayal of yourself."
+      "suggestion": "You chose silence. I can take that choice seriously without calling it a betrayal of yourself."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_06",
@@ -567,21 +756,14 @@
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Both can be true. Being heard matters without undoing the opportunity you lost."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-nora_hard_10",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-nora",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You deserve ordinary frustrations too, without having them all reduced to one story about you."
+      "suggestion": "Being believed helps you, and it does not return the opportunity you lost. Both parts can be taken seriously."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_12",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-nora",
       "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You can need time and support without a preferred outcome being announced for you."
+      "suggestion": "We can support you in making the choice without celebrating a decision you have not made yet."
     },
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_02",

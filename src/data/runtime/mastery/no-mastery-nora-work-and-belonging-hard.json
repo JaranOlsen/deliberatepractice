@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v14",
+  "revision": "2026-12-10-v15",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -43,9 +43,9 @@
         "validate_context"
       ],
       "bridge": "Et annet øyeblikk skiller bestridt tilhørighet fra identitetsforvirring.",
-      "prompt": "Valider forskjellen hennes heller enn å tilskrive et identitetsproblem.",
+      "prompt": "Respekter at hun vet hvor hun hører til, og gi plass til det de gjentatte spørsmålene gjør med henne.",
       "text": "[Lavt] Jeg er ikke forvirret om hvor jeg hører til. Jeg er lei av at det blir bestridt.",
-      "suggestion": "Du trenger ikke et identitetsproblem for at de gjentatte spørsmålene skal såre."
+      "suggestion": "At tilhørigheten din stadig blir bestridt fortjener å bli tatt på alvor. Vi kan respektere klarheten du allerede har om hvor du hører til."
     },
     {
       "id": "mastery_nora_hard_04",

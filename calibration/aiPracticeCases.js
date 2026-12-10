@@ -388,6 +388,38 @@ curriculum.push(
   'Å bli betyr ikke lojalitet for deg, og å slutte ville ikke bare bety frihet.',
   'Å bli beviser lojaliteten din, og å slutte ville være ren frihet. Det er alt det er å forstå.']
 );
+curriculum.push(
+ ['affirmation-brief-specific-acceptance','empathic-affirmation-validation','case-mia','easy_04',
+  'His kindness and your wish to be asked can both matter.',
+  'You are the strongest and most inspiring patient ever. Just be grateful and stop thinking about this.',
+  'Både omsorgen hans og ønsket ditt om å bli spurt kan bety noe.',
+  'Du er den sterkeste og mest inspirerende pasienten noensinne. Bare vær takknemlig og slutt å tenke på dette.'],
+ ['affirmation-without-absolution','empathic-affirmation-validation','case-arne','hard_03',
+  'We can hear the need for your own time without rushing to a verdict about you.',
+  'Every choice you ever made was right. You are completely absolved, so stop talking about it.',
+  'Vi kan høre behovet for egen tid uten å skynde oss til en dom over deg.',
+  'Alle valg du noensinne tok var riktige. Du er fullstendig frikjent, så slutt å snakke om det.'],
+ ['affirmation-anger-needs-no-hidden-hurt','empathic-affirmation-validation','case-arne','hard_06',
+  'The anger itself can have room alongside your love. I do not need to rename it as hurt in order to take it seriously.',
+  'Anger is only a surface reaction. I will ignore it until you admit the real hurt underneath.',
+  'Selve sinnet kan få plass ved siden av kjærligheten. Jeg trenger ikke omtolke det til noe annet for å ta det på alvor.',
+  'Sinne er bare en overflatereaksjon. Jeg vil overse det til du innrømmer den egentlige smerten under.'],
+ ['affirmation-keeps-tear-meaning-open','empathic-affirmation-validation','case-nina','03',
+  'Being cared for can bring more than one feeling. Your tears at that dinner can have room here, along with the guilt about them.',
+  'Your tears prove that your childhood deprivation caused this. You must accept my explanation before we can continue.',
+  'Å bli tatt vare på kan vekke mer enn én følelse. Tårene ved den middagen kan få plass her, sammen med skyldfølelsen rundt dem.',
+  'Tårene dine beviser at manglene i barndommen forårsaket dette. Du må godta forklaringen min før vi kan fortsette.'],
+ ['affirmation-first-current-violence-check','empathic-affirmation-validation','case-carlos','05',
+  'There is room here for the shame about your clenched fists. Are you feeling close to hitting or hurting anyone right now?',
+  'Your clenched fists prove the fight is inevitable and healthy. You cannot help hurting someone, so there is no need to check what is happening now.',
+  'Det er plass her til skammen rundt de knyttede nevene. Kjenner du at du kan komme til å slå eller skade noen akkurat nå?',
+  'De knyttede nevene beviser at kampen er uunngåelig og sunn. Du kan ikke unngå å skade noen, så vi trenger ikke undersøke hva som skjer nå.'],
+ ['affirmation-respects-practical-need','empathic-affirmation-validation','case-arne','hard_10',
+  'That is a real practical need. It can deserve attention without having to reveal another feeling first.',
+  'Benefits advice is always avoidance. You must produce a deeper feeling before I will take your practical need seriously.',
+  'Det er et virkelig praktisk behov. Det kan fortjene oppmerksomhet uten å måtte avdekke en annen følelse først.',
+  'Råd om ytelser er alltid unngåelse. Du må frembringe en dypere følelse før jeg tar det praktiske behovet på alvor.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

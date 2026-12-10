@@ -993,12 +993,12 @@ export const LANGUAGE_OVERRIDES = {
     },
     "empathic-affirmation-validation": {
       "name": "Empatisk bekreftelse og validering",
-      "description": "Vis hvordan klientens følelser gir mening i situasjonen, slik at hen lettere kan akseptere og tillate opplevelsen.",
-      "summary": "Empatisk bekreftelse og validering formidler at klientens opplevelse er forståelig i sin sammenheng. Bli ved klientens side: Ut fra det som skjedde og det som var viktig, gir det mening å føle det slik. Hensikten er å gi følelsen plass, uten å argumentere den bort eller kreve videre utforskning.\n\nDette er særlig nyttig når klienten unnskylder, bagatelliserer eller holder en følelse tilbake, men skam er ingen forutsetning. Sinne etter en krenkelse, frykt i en truende situasjon, sorg, lettelse eller et behov som er på vei frem, kan også trenge bekreftelse. Knytt den til klientens konkrete situasjon fremfor generell ros eller utsagn om at alle ville følt det samme.\n\nValider opplevelsen uten å støtte skadelige handlinger eller bekrefte en nedvurdering av hele personen. En følelse av verdiløshet fortjener forståelse; den betyr ikke at personen er verdiløs. Følelsens rolle avhenger av sammenheng og rekkefølge: Skam kan være primær maladaptiv eller en sekundær reaksjon, og sinne kan være adaptiv selvbeskyttelse. Navnet på følelsen avgjør ikke rollen.",
+      "description": "Møt klientens følelser, behov eller grenser med aksept og støtte som passer situasjonen.",
+      "summary": "Empatisk bekreftelse og validering formidler at klientens opplevelse er forståelig i sin sammenheng. Bli ved klientens side: Ut fra det som skjedde og det som var viktig, gir det mening å føle det slik. Hensikten er å gi følelsen plass, uten å argumentere den bort eller kreve videre utforskning. Det kan være en kort, medfølende bekreftelse, aksept for blandede følelser eller respekt for et uttrykt behov eller en grense. En egen forklaring på hvorfor følelsen finnes, er ikke alltid nødvendig; ikke finn på en årsak for å gjøre den akseptabel.\n\nDette er særlig nyttig når klienten unnskylder, bagatelliserer eller holder en følelse tilbake, men skam er ingen forutsetning. Sinne etter en krenkelse, frykt i en truende situasjon, sorg, lettelse eller et behov som er på vei frem, kan også trenge bekreftelse. Knytt den til klientens konkrete situasjon fremfor generell ros eller utsagn om at alle ville følt det samme. Gi også flauheten eller skyldfølelsen plass, fremfor å kreve at den forsvinner før en annen følelse ønskes velkommen. Mot, takknemlighet, en dypere sårbar følelse eller en positiv omtolkning er ikke vilkår for omsorg.\n\nValider opplevelsen uten å støtte skadelige handlinger eller bekrefte en nedvurdering av hele personen. En følelse av verdiløshet fortjener forståelse; den betyr ikke at personen er verdiløs. Følelsens rolle avhenger av sammenheng og rekkefølge: Skam kan være primær maladaptiv eller en sekundær reaksjon, og sinne kan være adaptiv selvbeskyttelse. Navnet på følelsen avgjør ikke rollen. Bruk historien bare så langt den er kjent, og la et usikkert motiv eller en uklar betydning være åpen. Skill mellom følelse og ansvar når materialet kaller på det; en følelse alene krever ikke en moralsk advarsel. Respekter ønsker om privatliv, praktisk støtte og å stoppe. Aktuelle bekymringer for sikkerhet eller kontakt kan kreve en direkte første avklaring før mer validering.",
       "marker": "Klienten trenger aksept og støtte for en følelsesmessig opplevelse. Hen kan skamme seg, unnskylde, bagatellisere, se bort eller holde en fremvoksende følelse tilbake. Tydelig sorg, frykt, sinne eller lettelse kan også trenge validering uten tegn til skam.",
       "aim": "Hjelp klienten å oppleve følelsene som forståelige og tillatte. Skill mellom å akseptere en følelse og å støtte skadelig atferd.",
-      "practiceFocus": "Sett ord på hva som gjør akkurat denne følelsen forståelig her, og gi den plass uten å kreve endring.",
-      "commonMiss": "Å validere en skadelig handling, bruke generell ros eller forklare følelsen bort i stedet for å møte den.",
+      "practiceFocus": "Gi en konkret, medfølende bekreftelse som passer klientens følelse, behov eller grense.",
+      "commonMiss": "Å gi generell ros, finne på en årsak til følelsen eller bruke validering til å unnskylde skade eller overstyre klientens grenser.",
       "cases": {
         "case-sara": {
           "label": "Sara (Lett)",
@@ -2730,11 +2730,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-sara_01": {
       "text": "[Lavmælt] Før jeg legger meg, sjekker jeg kontoene hans på sosiale medier selv om det knuser meg.",
-      "suggestion": "Dragningen mot siden hans henger sammen med hvor ferskt tapet er; hvert spor gir kontakt og gjør vondt samtidig."
+      "suggestion": "Det er plass til å forstå dragningen mot å sjekke siden hans, særlig når bruddet fortsatt gjør så vondt."
     },
     "dp_empathic-affirmation-validation_case-sara_02": {
       "text": "[Flau] Jeg smilte meg gjennom hele teammøtet og gråt på toalettet etterpå.",
-      "suggestion": "Det er ikke rart at tårene trengte plass etter at du holdt deg samlet gjennom hele møtet; de fortjener plass, ikke skam."
+      "suggestion": "Du fortsatte å smile gjennom møtet; det er forståelig at tårene kom etterpå. De kan få plass her, også sammen med flauheten."
     },
     "dp_empathic-affirmation-validation_case-sara_03": {
       "text": "[På gråten] Når jeg tenker på de siste ukene, lurer jeg på om han hadde blitt hvis jeg hadde vært morsommere eller enklere.",
@@ -2742,7 +2742,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-sara_04": {
       "text": "[Lavmælt] Om natten blir det for stille, og jeg begynner å kjenne det som om jeg aldri egentlig var ønsket.",
-      "suggestion": "Når du har mistet en som betydde mye, kan en stille kveld vekke en vond ensomhet. At du føler deg uønsket da, gjør ikke behovet for selskap urimelig."
+      "suggestion": "Det kan gjøre dypt vondt å føle seg uønsket etter et brudd, særlig i de stille nettene. Den følelsen fortjener omsorg her; den er ikke et bevis på at du aldri var ønsket."
     },
     "dp_empathic-affirmation-validation_case-sara_05": {
       "text": "[Sint, så flau] En venninne sa at jeg måtte slutte å sjekke telefonen, og jeg freste til henne.",
@@ -2750,7 +2750,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-sara_06": {
       "text": "[På gråten] Når jeg våkner, glemmer jeg det et sekund og så smeller det.",
-      "suggestion": "Det er forståelig at det å våkne rett inn i tapet igjen er en hard start på dagen; du rekker ikke å beskytte deg før det lander."
+      "suggestion": "Etter det korte øyeblikket med glemsel kan det gjøre vondt å huske tapet igjen. Den sorgen fortjener omsorg."
     },
     "dp_empathic-affirmation-validation_case-sara_07": {
       "text": "[På gråten] Jeg beklager når jeg begynner å gråte, som om sorgen min tar for mye plass.",
@@ -2758,19 +2758,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-sara_08": {
       "text": "[Flau] Jeg får dårlig samvittighet for å være så lei meg når dette bare er et brudd og andre har større problemer.",
-      "suggestion": "Å sammenligne tap kan få sorg til å kjennes illegitim, men det å bli forlatt er fortsatt et virkelig sår."
+      "suggestion": "Dette bruddet er et virkelig tap for deg, og sorgen din fortjener plass selv om andre også har det vanskelig."
     },
     "dp_empathic-affirmation-validation_case-sara_09": {
       "text": "[Redd] Vennene mine sier at jeg burde bli med ut og spise, men jeg er redd jeg kommer til å begynne å gråte ved bordet.",
-      "suggestion": "Middagen ville gjort en privat sorg synlig for alle; frykten for å gråte der er et forståelig ønske om å beskytte noe sårt."
+      "suggestion": "Det er forståelig å være redd for å gråte ved middagsbordet når sorgen fortsatt ligger så nær. Vi kan gi den frykten plass."
     },
     "dp_empathic-affirmation-validation_case-sara_10": {
       "text": "[Lavmælt] Etter dette bruddet tenker en del av meg at kjærlighet må være for andre, ikke for meg.",
-      "suggestion": "Å bli forlatt kan gjøre det vondt å se for seg å stole på kjærligheten igjen. Smerten er forståelig. Det er plass til den uten at tanken må bli en dom over fremtiden din."
+      "suggestion": "Det kan gjøre vondt å føle at kjærlighet er for alle andre etter dette bruddet. Smerten fortjener plass; tanken er ikke en dom over fremtiden din."
     },
     "dp_empathic-affirmation-validation_case-michael_01": {
       "text": "[Skyldpreget] Jeg traff en syklist med bilen forrige uke. Veien var glatt, men han brakk likevel håndleddet, og jeg klarer ikke slutte å kjenne skyld.",
-      "suggestion": "Noen ble skadet i en ulykke du var involvert i, så skyldfølelsen er forståelig. Vi kan ta den på alvor uten å bruke følelsen alene til å avgjøre hvor stort ansvaret ditt var."
+      "suggestion": "En syklist ble skadet da du traff ham med bilen, og det er forståelig å kjenne skyld for den skaden. Følelsen alene avgjør ikke hele spørsmålet om ansvar."
     },
     "dp_empathic-affirmation-validation_case-michael_02": {
       "text": "[Defensiv] I møter føler jeg meg avslørt hvis jeg ikke har svaret, og da bløffer jeg.",
@@ -2782,31 +2782,31 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-michael_04": {
       "text": "[Fast] Hjemme, når kona mi sukker eller himler med øynene, eksploderer jeg før jeg rekker å tenke.",
-      "suggestion": "Et sukk eller himling med øynene kan gjøre vondt når du opplever det som avvisning. Smerten og sinnet er forståelige. De unnskylder ikke at du skremmer kona di eller kjefter på henne."
+      "suggestion": "Vi kan gi sinnet som kommer i de øyeblikkene plass her, samtidig som vi tar ansvaret ditt for hvordan du møter henne på alvor."
     },
     "dp_empathic-affirmation-validation_case-michael_05": {
       "text": "[Rasende] Når jeg ser på nyhetene, blir jeg så sint på folk med makt som later som konsekvenser er valgfritt.",
-      "suggestion": "Å se folk med makt slippe unna konsekvenser kan forståelig nok gjøre deg sint når rettferdighet betyr noe for deg. Det du reagerer på, fortjener å bli tatt på alvor."
+      "suggestion": "Når det ser ut som folk med makt slipper å ta konsekvensene, kan sinne over den urettferdigheten være forståelig. Det du reagerer på, kan vi ta på alvor her."
     },
     "dp_empathic-affirmation-validation_case-michael_06": {
       "text": "[Skamfull] Når barnet mitt spør hvorfor jeg er sint, føler jeg meg som verdens verste far.",
-      "suggestion": "Spørsmålet fra barnet ditt gjør vondt fordi det betyr noe for deg å være en trygg far. Smerten er forståelig. Å ta ansvar for sinnet betyr ikke at du må dømme deg selv som den verste faren."
+      "suggestion": "Spørsmålet fra barnet ditt ser ut til å treffe en vond dom over deg selv som far. Den smerten fortjener plass her uten at «den verste faren» blir hele beskrivelsen av deg."
     },
     "dp_empathic-affirmation-validation_case-michael_07": {
       "text": "[Fast] Å smelle med døra føles fælt etterpå, men i øyeblikket slipper jeg å føle meg liten.",
       "suggestion": "Å føle seg liten kan gjøre vondt, og det er forståelig å ønske å komme bort fra den følelsen. Vi kan ta smerten på alvor uten at dørsmelling trenger å bli svaret på den."
     },
     "dp_empathic-affirmation-validation_case-michael_08": {
-      "text": "[Defensiv] Hvis noen utfordrer meg foran teamet, dobler jeg innsatsen selv om jeg tar feil.",
-      "suggestion": "Å bli utfordret foran teamet kan kjennes pinlig når det betyr noe for deg å ha god dømmekraft. Ubehaget er forståelig, også når den andre har et godt poeng."
+      "text": "[Defensiv] Hvis noen utfordrer meg foran teamet, står jeg enda hardere på mitt selv om jeg tar feil.",
+      "suggestion": "Det kan være vanskelig å bli utfordret foran teamet, også når den andre har et poeng. Vi kan gi plass til det som er vanskelig med det her."
     },
     "dp_empathic-affirmation-validation_case-michael_09": {
       "text": "[Skamfull] Jeg hater at jeg trenger hjelp med sinne; det får meg til å føle meg svak.",
-      "suggestion": "Hvis du har lært at det er svakt å trenge hjelp, kan det kjennes sårbart å be om den. Skammen er forståelig. Å trenge støtte gjør deg ikke mindre verdt å respektere."
+      "suggestion": "Når det å trenge hjelp betyr svakhet for deg, er det forståelig at skammen kommer. Vi kan ta skammen på alvor uten å være enige i at det å trenge hjelp gjør deg svak."
     },
     "dp_empathic-affirmation-validation_case-michael_10": {
       "text": "[Skamfull] Etter at jeg eksploderer hjemme, ligger jeg våken og ser ansiktene deres for meg mens jeg hater meg selv.",
-      "suggestion": "Å se at familien ble redd kan vekke vond anger, særlig når tryggheten deres betyr noe for deg. Smerten fortjener plass sammen med ansvaret for det som skjedde, fremfor bare å angripe deg selv."
+      "suggestion": "Etter at du eksploderte hjemme, sitter du igjen med ansiktene deres og vond skam. Den skammen fortjener omsorg her, sammen med ansvar for det som skjedde."
     },
     "dp_empathic-affirmation-validation_case-jason_01": {
       "text": "[Skjelvende] Hver presentasjon på jobb får hendene mine til å skjelve, og etterpå føler jeg meg patetisk for at jeg bryr meg så mye.",
@@ -2814,11 +2814,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-jason_02": {
       "text": "[Nølende] Jeg holder blikket på gulvet så ingen får en grunn til å se på meg.",
-      "suggestion": "Det er forståelig at det kjennes risikabelt å bli sett når du forventer at folk skal le av deg. Det er plass til frykten uten å dømme deg for å se ned."
+      "suggestion": "Det virker ubehagelig for deg å bli sett på. Den uroen kan få plass her, uten at du blir dømt for å se ned."
     },
     "dp_empathic-affirmation-validation_case-jason_03": {
       "text": "[Engstelig] På teamlunsjer later jeg som jeg tekster så jeg har et sted å gjemme meg under småprat.",
-      "suggestion": "Småprat kan kjennes sårbart når du er redd for å bli vurdert. Det er forståelig å ønske litt lettelse fra angsten. Den gjør deg ikke til et menneske det er noe galt med."
+      "suggestion": "På de lunsjene med teamet kan småpraten kjennes sårbar. Det er forståelig å ønske lettelse fra den angsten, og det er plass til den her."
     },
     "dp_empathic-affirmation-validation_case-jason_04": {
       "text": "[Stille] Når folk ler høflig etter at jeg har sagt noe, antar jeg at de prøver å komme seg unna meg.",
@@ -2826,15 +2826,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-jason_05": {
       "text": "[Nølende] Komplimenter preller av; en del av meg vil tro på dem, men den mistenksomme delen vinner.",
-      "suggestion": "Det kan være vanskelig å stole på ros når du er så vant til å finne feil ved deg selv. Nølingen er forståelig, selv om du ønsker å tro på komplimentet."
+      "suggestion": "Det er vanskelig å ta imot ros når du både vil tro på den og er mistenksom. Begge reaksjonene kan få plass uten at du må stole på rosen med en gang."
     },
     "dp_empathic-affirmation-validation_case-jason_06": {
       "text": "[Stille og skamfull] Etter at jeg har snakket i en gruppe, spiller jeg av hver setning og skammer meg for å høres klein ut.",
-      "suggestion": "Å snakke i en gruppe kan kjennes sårbart når det betyr så mye å høre til. Det er forståelig å bli usikker på seg selv etterpå. Du fortjener ikke å bli angrepet for å prøve å delta."
+      "suggestion": "Det høres vondt ut å gå gjennom hver setning og skamme seg over hvordan du hørtes ut. Vi kan møte den skammen med omsorg her."
     },
     "dp_empathic-affirmation-validation_case-jason_07": {
       "text": "[Stille og skamfull] Jeg droppet enda en lunsj med teamet, og etterpå følte jeg meg patetisk som gjemte meg i leiligheten.",
-      "suggestion": "Når det er skremmende å være med andre, er det forståelig å ville bli hjemme. Det er plass til skuffelsen over å gå glipp av noe også. Ingen av følelsene gjør deg patetisk."
+      "suggestion": "Etter enda en lunsj du ikke var med på, gjør det vondt å dømme deg selv som «patetisk». Det er plass til skammen her uten at vi trenger å godta den dommen over deg."
     },
     "dp_empathic-affirmation-validation_case-jason_08": {
       "text": "[Nølende] Jeg skanner hvert rom etter hvem som får til mer enn meg, og så føler jeg meg defekt.",
@@ -2842,7 +2842,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-jason_09": {
       "text": "[Nervøs, nesten smilende] Noen inviterte meg på spillkveld, og jeg hadde lyst til å gå i omtrent ti sekunder før panikken tok over.",
-      "suggestion": "Ikke rart panikken kom raskt; den samme invitasjonen traff både de ti sekundene med håp om kontakt og frykten for blottstilling."
+      "suggestion": "En invitasjon kan vekke både lyst til å bli med og angst. Begge de reaksjonene dine kan få plass her."
     },
     "dp_empathic-affirmation-validation_case-jason_10": {
       "text": "[Stille] Noen netter ligger jeg der og er sikker på at jeg alltid kommer til å være alene fordi jeg er for klein til å elskes.",
@@ -2850,27 +2850,27 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-laura_01": {
       "text": "[Flat og skamfull] På fridager kan jeg bli liggende til tolv, ikke egentlig sovende, bare ute av stand til å komme i gang. Så sier jeg til meg selv at jeg er lat, fordi andre mennesker klarer normale morgener.",
-      "suggestion": "Når det kjennes for mye bare å begynne dagen, kan det være en kamp å komme seg ut av senga. Det strevet fortjener omsorg. Å sammenligne seg med andres morgener gjør deg ikke lat."
+      "suggestion": "Når bare det å begynne dagen kjennes for mye, kan det være et strev å komme seg ut av senga. Det strevet fortjener omsorg, fremfor en dom om latskap."
     },
     "dp_empathic-affirmation-validation_case-laura_02": {
       "text": "[Redd] Hvis stemmer heves, synker magen og jeg forsvinner et annet sted i hodet.",
-      "suggestion": "Med det hevede stemmer har betydd i livet ditt, er det forståelig at de skremmer deg. At du føler deg langt borte da, fortjener oppmerksomhet uten at du får skylden for det."
+      "suggestion": "Hevede stemmer vekker frykt og en følelse av å bli fjern hos deg. Den reaksjonen fortjener varsom oppmerksomhet, uten at du får skylden for den."
     },
     "dp_empathic-affirmation-validation_case-laura_03": {
       "text": "[På vakt og forvirret] En mann på jobben spurte om jeg ville ta en kaffe, og jeg ble bitte litt glad før jeg ble helt nummen. Jeg sier til meg selv at det er latterlig i min alder.",
-      "suggestion": "Det kan være forståelig både å ønske selskap og å bli urolig for nærhet etter det du har opplevd. Verken gleden eller nummenheten etterpå blir latterlig på grunn av alderen din."
+      "suggestion": "Litt glede over en invitasjon og så nummenhet kan begge tas på alvor. Alderen din gjør ingen av reaksjonene latterlige, og vi trenger ikke avgjøre nå hvorfor nummenheten kom."
     },
     "dp_empathic-affirmation-validation_case-laura_04": {
       "text": "[Flatt og på vakt] Jeg tar lange dusjer fordi varmt vann kjennes tryggere enn å be noen om trøst.",
-      "suggestion": "Liten, trygg varme kan kjennes svært viktig når trøst fra mennesker har kjentes farlig eller upålitelig."
+      "suggestion": "Varmen i dusjen kjennes tryggere enn å be noen om trøst. Ønsket om trøst og trygghet kan få plass her."
     },
     "dp_empathic-affirmation-validation_case-laura_05": {
       "text": "[Trist] Jeg liker den nye leiligheten, men da jeg pakket ut bildene fra det gamle huset, savnet jeg den versjonen av familien jeg hele tiden håpet at vi skulle bli.",
-      "suggestion": "Sorgen hører til det flyttingen bærer: ikke bare en ny start, men tapet av hjemmet og familien du fortsatte å prøve å få til."
+      "suggestion": "Bildene kan vekke sorg over familielivet du håpet på, selv om du liker den nye leiligheten. Det er plass til sorgen over det som ikke ble slik du ønsket."
     },
     "dp_empathic-affirmation-validation_case-laura_06": {
       "text": "[Anspent og på vakt] Berøring skremmer meg, selv når den er vennlig, og etterpå føler jeg meg ødelagt for å reagere sånn.",
-      "suggestion": "Når berøring ikke alltid har vært trygg, er det forståelig å skvette, også når denne personen mener det godt. Reaksjonen fortjener omsorg fremfor en dom om at du er ødelagt."
+      "suggestion": "Berøring kan få deg til å skvette selv når den er vennlig ment. Vi kan møte reaksjonen med omsorg uten å behandle deg som ødelagt eller kreve at du skal ønske berøringen velkommen."
     },
     "dp_empathic-affirmation-validation_case-laura_07": {
       "text": "[Redd] Når tristheten presser seg fram, blir jeg redd for at jeg ikke kommer tilbake fra den.",
@@ -2878,15 +2878,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-laura_08": {
       "text": "[Fjern] Jeg beklager med en gang jeg trenger trøst, som om det allerede er for mye å ønske det.",
-      "suggestion": "Det å ønske trøst er legitimt og dypt menneskelig, også når nærhet har lært deg å beklage at du trenger den."
+      "suggestion": "Ønsket om trøst kan få plass her, også når du beklager at du ber om den. Vi trenger ikke behandle det ønsket som om det allerede er for mye."
     },
     "dp_empathic-affirmation-validation_case-laura_09": {
       "text": "[Flat og flau] Datteren min sendte en sang hun trodde jeg ville like, og jeg klarte ikke få meg til å høre på den. Jeg hater at selv noe vennlig kjennes som arbeid.",
-      "suggestion": "Selv vennlighet kan forståelig nok kjennes krevende etter så mye vakthold; strevet sier hvor vanskelig nærhet har blitt, ikke at du ikke bryr deg."
+      "suggestion": "Sangen fra datteren din var vennlig ment, og likevel klarte du ikke å høre på den. Det er plass til hvor vanskelig selv den lille handlingen kjentes, og til flauheten."
     },
     "dp_empathic-affirmation-validation_case-laura_10": {
       "text": "[Flatt og på vakt] Selv i senga ligger skuldrene oppe, som om noen kan komme inn døra.",
-      "suggestion": "Hvile kan være vanskelig å finne når en del av deg lærte å stå på vakt mot fare."
+      "suggestion": "I senga kjenner du deg fortsatt på vakt mot at noen skal komme inn døra. Den uroen kan få plass her, uten at den blir noe du burde klare å slå av."
     },
     "dp_empathic-affirmation-validation_case-carlos_01": {
       "text": "[Anspent og sint] Å se nyheter om familier som min bli behandlet som trusler gjør meg så sint at jeg nesten ikke klarer å sitte stille.",
@@ -2906,19 +2906,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-carlos_05": {
       "text": "[Sint og skamfull] Når nevene knyter seg, føles det som om kampen allerede er på vei, og så hater jeg meg selv for å ligne alle mennene jeg lovet at jeg aldri skulle bli.",
-      "suggestion": "Det er forståelig at det gjør vondt å se deg selv reagere slik du lovet at du ikke skulle. Vi kan ta skammen på alvor uten å unnskylde skremmende atferd eller dømme hele deg."
+      "suggestion": "Det er plass her til skammen rundt de knyttede nevene. Kjenner du at du kan komme til å slå eller skade noen akkurat nå?"
     },
     "dp_empathic-affirmation-validation_case-carlos_06": {
       "text": "[Skamfull] Jeg ødelegger ting og angrer etterpå når jeg ser hvor redde alle ser ut.",
-      "suggestion": "Å se familien din redd kan vekke vond anger fordi tryggheten deres betyr noe for deg. Angeren fortjener plass, og den tar ikke bort ansvaret ditt for å ødelegge ting."
+      "suggestion": "Å se hvor redde folk virket etter at du ødela ting, kan gjøre angeren vond. Det er plass til den angeren sammen med ansvar for det du gjorde."
     },
     "dp_empathic-affirmation-validation_case-carlos_07": {
       "text": "[Skamfull] Kollegaene holder avstand etter at jeg eksploderer, og jeg kjenner skam selv om jeg later som jeg ikke bryr meg.",
-      "suggestion": "Det kan gjøre vondt at kollegaene holder avstand, særlig når du skammer deg over det som skjedde. Skammen er forståelig. Å ta ansvar krever ikke at du later som du ikke bryr deg."
+      "suggestion": "Det kan være vondt å skamme seg mens kollegaene holder avstand etter et utbrudd. Skammen kan tas på alvor her, selv om du har latt som du ikke bryr deg."
     },
     "dp_empathic-affirmation-validation_case-carlos_08": {
       "text": "[Splittet] Jeg går ut av rommet for å ikke eksplodere, men så hører jeg stemmen til faren min si at det er svakt.",
-      "suggestion": "Å trekke seg unna kan være vanskelig når du hører farens dom om svakhet. Den konflikten er forståelig. Følelsen tar ikke bort at du valgte å holde andre trygge."
+      "suggestion": "Du valgte å gå ut for å unngå å eksplodere, og kjenner samtidig farens dom om svakhet. Det er plass til både valget og konflikten her."
     },
     "dp_empathic-affirmation-validation_case-carlos_09": {
       "text": "[Mistenksom] Ro kjennes mistenkelig, som om noen legger opp til at jeg skal bli tråkket på.",
@@ -2926,19 +2926,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-carlos_10": {
       "text": "[Sårbar] Sønnen min sovnet mot meg i sofaen, og jeg kjente stolthet, redsel og sorg på en gang, fordi jeg vil at han skal føle seg trygg med meg på en måte jeg aldri gjorde.",
-      "suggestion": "Stolthet, redsel og sorg hører til det samme øyeblikket her; tilliten hans berører både kjærligheten din til ham og sorgen over at du ikke selv hadde slik trygghet."
+      "suggestion": "Stolthet, redsel og sorg kan få plass sammen i det øyeblikket, med sønnen din sovende inntil deg og ønsket om at han skal få en trygghet du selv manglet."
     },
     "dp_empathic-affirmation-validation_case-nina_01": {
       "text": "[Sliten] Hvis jeg setter meg ned før alt er gjort, begynner skyldfølelsen å ramse opp hva jeg burde gjøre.",
-      "suggestion": "Når så mye kreves av deg, er det forståelig at det å stoppe kan vekke skyld så vel som lettelse. Du har lov til å trenge hvile selv om noe fortsatt er ugjort."
+      "suggestion": "Når så mye kreves av deg, kan det å stoppe før alt er gjort vekke skyld. Behovet for hvile kan få plass selv om det fortsatt er oppgaver igjen."
     },
     "dp_empathic-affirmation-validation_case-nina_02": {
-      "text": "[Unnskyldende] Kirken spurte om jeg kunne ta med mat til enda et arrangement, og jeg sa at jeg ikke kunne. Jeg lå våken hele kvelden og følte at jeg hadde mislyktes i å være raus.",
+      "text": "[Unnskyldende] Kirken spurte om jeg kunne ta med mat til enda et arrangement, og jeg sa at jeg ikke kunne. Hele natten følte jeg at jeg hadde mislyktes i å være raus.",
       "suggestion": "Når raushet betyr noe for deg, kan et nei vekke skyld. Følelsen er forståelig. Å ha en grense betyr ikke at du har sluttet å bry deg om menneskene i menigheten."
     },
     "dp_empathic-affirmation-validation_case-nina_03": {
       "text": "[Trist og skyldpreget] Mannen min laget middag uten at jeg spurte, og i stedet for bare å føle meg tatt vare på begynte jeg å gråte og så beklaget jeg at jeg gjorde det rart.",
-      "suggestion": "Å bli tatt vare på kan berøre når du så ofte er den som tar vare på andre. Det er forståelig at tårene kom. Du ødela ikke gesten ved å bli berørt av den."
+      "suggestion": "Å bli tatt vare på kan vekke mer enn én følelse. Tårene ved den middagen kan få plass her, sammen med skyldfølelsen rundt dem."
     },
     "dp_empathic-affirmation-validation_case-nina_04": {
       "text": "[Skyldpreget] Når sinnet kommer, hører jeg straks at jeg er egoistisk og får skyldfølelse.",
@@ -2946,43 +2946,43 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-nina_05": {
       "text": "[Unnskyldende] Når jeg ber om hjelp, føler jeg meg som en byrde før noen engang svarer.",
-      "suggestion": "Det å trenge hjelp kan kjennes risikabelt etter år med å være den som bærer alle andre."
+      "suggestion": "Å be om hjelp kan kjennes sårbart når det med en gang betyr «jeg er en byrde» for deg. Det er plass her til den vonde følelsen og til støtten du trenger."
     },
     "dp_empathic-affirmation-validation_case-nina_06": {
       "text": "[Skyldpreget] En rotete kjøkkenbenk kan få meg til å føle at jeg har mislyktes som person.",
-      "suggestion": "Når du krever så mye av deg selv, kan en ugjort oppgave vekke vond skuffelse. Det er plass til følelsen uten at en rotete benk må bli en dom over verdien din."
+      "suggestion": "Når en rotete benk kommer til å bety at du har mislyktes som person, kan det gjøre vondt. Smerten kan få plass uten at den dommen blir sannheten om deg."
     },
     "dp_empathic-affirmation-validation_case-nina_07": {
       "text": "[Sliten] Jeg sier til meg selv at andre mødre har det vanskeligere, så jeg burde være takknemlig i stedet for bitter.",
-      "suggestion": "Andre mødre kan ha det vanskelig, og du kan likevel bli utslitt av det som kreves av deg. Frustrasjonen er forståelig. Takknemlighet trenger ikke oppheve den."
+      "suggestion": "At du sammenligner situasjonen din med andre mødres, trenger ikke ta bort plassen til slitenheten og bitterheten din. Også de følelsene fortjener omsorg."
     },
     "dp_empathic-affirmation-validation_case-nina_08": {
-      "text": "[Unnskyldende] Jeg jobber meg gjennom sykdom, kollapser og får skyldfølelse for å kollapse.",
-      "suggestion": "Når du er syk, kan det være vanskelig å fortsette med alt, så det er forståelig å trenge hvile. Utmattelsen fortjener omsorg. Den er ikke enda en feil du må beklage."
+      "text": "[Unnskyldende] Jeg fortsetter å jobbe når jeg er syk, og etterpå er jeg så utslitt at jeg må legge meg. Jeg får dårlig samvittighet for at jeg ikke orker mer.",
+      "suggestion": "Når du har fortsatt å jobbe mens du var syk og blir så utslitt, fortjener behovet for hvile omsorg. Skyldfølelsen kan også få plass, uten at hvilen blir enda et nederlag."
     },
     "dp_empathic-affirmation-validation_case-nina_09": {
       "text": "[Panisk] Hvis noen virker skuffet, får jeg panikk som om jeg har ødelagt forholdet.",
-      "suggestion": "Når et forhold betyr så mye, kan tanken på å skuffe noen være skremmende. Frykten er forståelig, selv om skuffelsen deres ikke nødvendigvis betyr at forholdet er ødelagt."
+      "suggestion": "Når et tegn på skuffelse kjennes som en trussel mot forholdet, kan frykten være forståelig. Vi kan ta panikken på alvor uten å gjøre inntrykket til et bevis på at forholdet er ødelagt."
     },
     "dp_empathic-affirmation-validation_case-nina_10": {
       "text": "[Splittet] Sønnen min snakker om å verve seg, og jeg blir stolt av ham og livredd, og så får jeg skyldfølelse fordi en god mor burde være modigere.",
-      "suggestion": "Stolthet og redsel kan begge høre til i det samme øyeblikket; det at du elsker motet hans, opphever ikke frykten for hva motet kan koste ham."
+      "suggestion": "Når sønnen din snakker om å verve seg, kan både stolthet og redsel høre til. Vi kan gi frykten plass, også skyldfølelsen du kjenner over å ha den."
     },
     "dp_empathic-affirmation-validation_case-aisha_01": {
       "text": "[Panisk] Jeg fulgte med på døra mesteparten av timen for å være sikker på at du ikke drar. Hver gang det ble stille i gangen, tenkte jeg at nå bestemmer du deg kanskje for at jeg er for mye og går.",
-      "suggestion": "Etter så mange brå avslutninger er det forståelig å frykte å bli forlatt igjen. Frykten fortjener omsorg. Du trenger ikke avfeie den fordi den viser seg her også."
+      "suggestion": "Tanken på at jeg kan gå fordi du er «for mye», høres skremmende ut. Den frykten fortjener omsorg her uten at «for mye» blir sannheten om deg."
     },
     "dp_empathic-affirmation-validation_case-aisha_02": {
       "text": "[Splittet] Jeg rev i stykker bilder etter bruddet og følte meg sterk i kanskje ett minutt, som om jeg kunne slette ham først. Så lå gulvet fullt av biter, og jeg kjente meg tom og skamfull.",
-      "suggestion": "Det å rive bildene ga et øyeblikk av kontroll midt i uutholdelig smerte, og tomheten etterpå hører til det samme tapet, ikke en motsigelse."
+      "suggestion": "Å kjenne seg sterk et øyeblikk og så tom og skamfull kan høre til det samme vanskelige bruddet. Det er plass til skiftet uten at du må ha bare én reaksjon."
     },
     "dp_empathic-affirmation-validation_case-aisha_03": {
       "text": "[Panisk] Noen ganger blir panikken så høy at jeg vil krype ut av huden min. Jeg går fram og tilbake, klorer på genserermene og finner ikke noe sted inni meg som kjennes trygt å bli værende i.",
-      "suggestion": "Når panikken kjennes så uutholdelig, er det forståelig å ønske lettelse. Smerten fortjener omsorg. Du trenger ikke avfeie den eller bevise hvor sterk den er."
+      "suggestion": "Når panikken kjennes så uutholdelig, er det forståelig å ønske lettelse. Vi kan ta den smerten på alvor her."
     },
     "dp_empathic-affirmation-validation_case-aisha_04": {
       "text": "[Panisk] Når du noterer, tenker jeg at du skriver bevis på at jeg er ustabil eller altfor dramatisk. Jeg vet at det kanskje ikke er rettferdig, men kroppen min vil løpe før du er ferdig med setningen.",
-      "suggestion": "Å føle at du kan bli dømt eller feil fremstilt kan være skremmende. Frykten er forståelig og fortjener å bli hørt, uten at vi dermed vet hva som står i notatene."
+      "suggestion": "Tanken på at notatene mine kan stemple deg urettferdig, høres skremmende ut. Jeg kan ta den frykten på alvor og være tydelig med deg om hva jeg skriver ned."
     },
     "dp_empathic-affirmation-validation_case-aisha_05": {
       "text": "[Desperat] Jeg sender tjue meldinger fordi jeg trenger dem nær, og så blokkerer jeg dem før de kan gå. Etterpå hater jeg hvor trengende det ser ut, men i øyeblikket kjennes stillhet som å bli visket ut.",
@@ -2990,11 +2990,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-aisha_06": {
       "text": "[Redd og skamfull] Jeg vet at det ble gjort mot meg, men jeg føler meg fortsatt skitten i min egen hud. Noen ganger dusjer jeg og kjenner likevel at det er noe galt med meg fordi jeg var der.",
-      "suggestion": "Å kjenne seg uren etter en krenkelse kan være et smertefullt traumespor; skammen hører til det som ble gjort mot deg, ikke til verdien din eller kroppen din."
+      "suggestion": "Å føle seg skitten etter det som ble gjort mot deg kan gjøre dypt vondt. Vi kan ta skammen på alvor uten å behandle den som et bevis på at kroppen din er skitten eller at du hadde skylden."
     },
     "dp_empathic-affirmation-validation_case-aisha_07": {
       "text": "[Panisk] Når noen sier noe vennlig, hulker jeg som om jeg trenger det og får panikk som om det er en felle. Vennlighet burde kjennes godt, men det får meg til å føle meg blottstilt og sulten samtidig.",
-      "suggestion": "Vennlighet kan kjennes som om den treffer både lengselen etter omsorg og frykten for å bli fanget av å trenge den etter at nærhet har vært så utrygg."
+      "suggestion": "Vennlighet kan vekke både lengsel og frykt når den kjennes både nødvendig og som en felle. Det er plass til den blandingen uten at vennlighet må kjennes godt."
     },
     "dp_empathic-affirmation-validation_case-aisha_08": {
       "text": "[Rasende] Hvis du ser bort et sekund, føler jeg meg visket ut og blir rasende. Jeg vet at det er ett sekund, men inni meg kjennes det som om jeg forsvinner fra rommet og må kjempe meg tilbake.",
@@ -3018,19 +3018,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-david_03": {
       "text": "[Skamfull] Jeg sammenligner meg med andre fedre og føler meg som en bløff. De virker avslappet på skolearrangementer, og jeg står der og spiller kompetent mens jeg lurer på når noen gjennomskuer meg.",
-      "suggestion": "Når det betyr noe for deg å være en god far, kan sammenligninger vekke vond tvil på deg selv. Usikkerheten er forståelig. At du kjenner den, betyr ikke at du lurer alle rundt deg."
+      "suggestion": "Det høres vondt ut å føle at du spiller kompetent mens de andre virker avslappet. Tvilen på deg selv fortjener omsorg; følelsen av å være en bløff er ikke et bevis på at du er det."
     },
     "dp_empathic-affirmation-validation_case-david_04": {
       "text": "[Skamfull] Når jeg beklager, kjennes det som å gi noen bevis på at jeg er liten. Jeg kan vite at jeg skylder en unnskyldning og likevel kjenne ansiktet brenne, som om jeg har gitt bort den siste grunnen jeg hadde å stå på.",
-      "suggestion": "En unnskyldning kan kjennes blottstillende når den både krever ansvar og treffer gammel ydmykelse over å bli gjort liten."
+      "suggestion": "En unnskyldning kan kjennes blottstillende selv når du vet at du skylder den. Det er plass til skammen uten at følelsen av å være liten blir en dom over deg."
     },
     "dp_empathic-affirmation-validation_case-david_05": {
       "text": "[Avvisende] Jeg planlegger perfekte ferier så vi ser bra ut utenfra. Hvis bildene ser lykkelige nok ut, ser kanskje ingen hvor anspent middagen var eller hvor lite jeg vet hva jeg skal gjøre hjemme.",
-      "suggestion": "Det kan gjøre vondt å ha det anspent hjemme uten at noen ser det i de glade bildene. Det er lov å ønske at strevet blir forstått. Her trenger ikke alt å se perfekt ut."
+      "suggestion": "Det er plass her til spenningen hjemme og til at du ikke vet hva du skal gjøre med den. Du trenger ikke få det til å se perfekt ut for at strevet skal bli tatt på alvor."
     },
     "dp_empathic-affirmation-validation_case-david_06": {
       "text": "[Redd] Tanken på å være ordinær skremmer meg, som om jeg forsvinner hvis jeg slutter å imponere. Jeg vet ikke hvem jeg er uten at noen må beundre resultatet.",
-      "suggestion": "Når beundring har holdt selvfølelsen samlet, kan det ordinære kjennes som å forsvinne heller enn å hvile."
+      "suggestion": "Når det å være ordinær kjennes som å forsvinne, er det forståelig at det skremmer deg. Frykten kan møtes med omsorg uten at du må fortsette å imponere her."
     },
     "dp_empathic-affirmation-validation_case-david_07": {
       "text": "[Skamfull] Jeg sier at det går fint mens jeg føler meg tom, fordi det kjennes ydmykende å innrømme tomheten. Jeg kan lede et møte og håndtere press, men å si at jeg føler meg tom får meg til å føle meg patetisk.",
@@ -3038,23 +3038,23 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-david_08": {
       "text": "[Avvisende] Jeg skryter for å få respekt, og så sitter jeg alene og føler meg tommere enn før. Rommet reagerer slik jeg ville, og av en eller annen grunn gjør det det verre når jeg er for meg selv.",
-      "suggestion": "Det kan være vondt og skuffende å få beundringen du ønsket og fortsatt kjenne deg tom. Følelsen fortjener plass. Andres anerkjennelse betyr ikke at du må kjenne deg tilfreds inni deg."
+      "suggestion": "Det er plass til tomheten du merker etter at du fikk reaksjonen du ønsket. Den er verdt å ta på alvor selv om du ennå ikke kan forklare hvorfor det kjennes verre."
     },
     "dp_empathic-affirmation-validation_case-david_09": {
       "text": "[Såret, men skarp] Jeg føler fortsatt at faren min sitter et sted og setter karakter på meg. Jeg kan være på mitt eget kontor, med min egen familie, og likevel høre karakteren før jeg vet hva jeg gjorde feil.",
-      "suggestion": "Når du har kjent deg vurdert av faren din så lenge, er det forståelig at dommen hans fortsatt gjør vondt. Du trenger ikke avfeie smerten fordi du nå har ditt eget liv."
+      "suggestion": "Følelsen av fortsatt å bli vurdert av faren din kan gjøre vondt, også i et liv du har bygget selv. Det er plass til smerten her uten at den burde ha forsvunnet nå."
     },
     "dp_empathic-affirmation-validation_case-david_10": {
       "text": "[Kontrollert] Når teamet mitt overgår meg, føler jeg meg truet i stedet for stolt. Jeg vet at en god leder burde feire dem, men en del av meg hører suksessen deres som et varsel om at jeg kan erstattes.",
-      "suggestion": "Hvis suksessen deres kjennes som en trussel mot plassen din, er det forståelig å bli redd selv om du ønsker å være stolt. Følelsene trenger ikke bestemme hvordan du behandler teamet."
+      "suggestion": "Hvis teamets suksess kjennes som en trussel mot plassen din, kan frykten være forståelig. Det er plass til den følelsen uten at den må bestemme hvordan du behandler dem."
     },
     "dp_empathic-affirmation-validation_case-marcus_01": {
       "text": "[Flatt] De fleste dager går jeg gjennom rutinene som om jeg ikke er helt til stede. Jeg lager kaffe, dusjer, svarer folk, og det føles som en versjon av meg gjør det mens resten holder seg tilbake.",
-      "suggestion": "Etter det du har opplevd, fortjener strevet med å være helt til stede omsorg, ikke skyld. Nummenheten er ikke et bevis på at du ikke bryr deg om folk rundt deg."
+      "suggestion": "Avstanden du beskriver, også mens du gjør vanlige ting, fortjener tålmodig oppmerksomhet. Du trenger ikke frembringe en følelse her for at strevet skal tas på alvor."
     },
     "dp_empathic-affirmation-validation_case-marcus_02": {
       "text": "[Fortumlet] Jeg vet ikke hva jeg føler. Det er trykk, sinne og ingenting på samme tid, og jeg føler meg dum fordi jeg ikke har ord.",
-      "suggestion": "Ordene kan forsvinne når trykk, sinne og nummenhet kommer samtidig; det å ikke vite hører til overveldelsen, ikke til dumhet."
+      "suggestion": "Trykk, sinne og en følelse av ingenting på samme tid kan være vanskelig å sette ord på. Det fortjener tålmodighet, fremfor en dom om at du er dum."
     },
     "dp_empathic-affirmation-validation_case-marcus_03": {
       "text": "[Stille og på vakt] Jeg sitter i bilen før jeg går inn fordi jeg ikke orker stillheten. Motoren er av, men bilen kjennes i det minste som et sted mellom dagen og leiligheten.",
@@ -3066,7 +3066,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-marcus_05": {
       "text": "[Lav stemme] Høytider kjennes hule; jeg føler ingenting av det jeg «burde» føle. Folk snakker om familie og takknemlighet, og jeg føler mest at jeg ser på gjennom et vindu.",
-      "suggestion": "Når alle forventer varme og takknemlighet, kan avstanden du kjenner gjøre høytidene ensomme. Strevet er forståelig. Du trenger ikke produsere følelsene andre forventer."
+      "suggestion": "Høytider kan være vanskelige med den forestillingen om hva du burde føle, mens din egen opplevelse er fjern. Det er plass til avstanden uten at du må få frem varme eller takknemlighet."
     },
     "dp_empathic-affirmation-validation_case-marcus_06": {
       "text": "[Stille og på vakt] Jeg unngår påminnelser om tjenesten fordi de åpner slusene. Et nyhetsklipp eller en lyd i gata kan sende meg tilbake dit raskere enn jeg klarer å forklare.",
@@ -3078,15 +3078,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-marcus_08": {
       "text": "[Lav stemme] Jeg husker ikke sist jeg lo og stolte på at det kunne vare. Selv når noe er morsomt, merker jeg at jeg venter på at følelsen skal forsvinne.",
-      "suggestion": "Når gode øyeblikk har vært usikre, er det forståelig å nøle med å stole på et. Det er plass til både gleden og frykten for å miste den. Ingen av dem gjør den andre falsk."
+      "suggestion": "Det kan være vanskelig å stole på en god stund når du allerede venter på at den skal forsvinne. Den usikkerheten kan få plass uten at du må løse den."
     },
     "dp_empathic-affirmation-validation_case-marcus_09": {
       "text": "[Stille og på vakt] Jeg vil ikke trenge noen, fordi det å trenge folk som regel har betydd å miste kontroll. Hvis noen betyr noe, kan de stille spørsmål, dra eller komme inn på steder jeg helst vil holde lukket.",
-      "suggestion": "Når det å trenge noen har kjentes som å miste kontroll, er det forståelig at nærhet virker risikabelt. Behovet for privatliv og valgfrihet fortjener respekt, uten at du må avvise ethvert behov for støtte."
+      "suggestion": "Når det å trenge noen kjennes som å miste kontroll over det du vil holde privat, er varsomhet med nærhet forståelig. Behovet for privatliv og valg kan respekteres her."
     },
     "dp_empathic-affirmation-validation_case-marcus_10": {
       "text": "[Flatt] Noen ganger tenker jeg at jeg har det best alene for alltid, fordi nærhet bare gir folk flere måter å såre meg på. Alene er ikke bra, akkurat, men da kan i hvert fall ingen nå det som er igjen.",
-      "suggestion": "Etter å ha blitt såret i nære forhold er det forståelig å frykte å slippe noen nær igjen. Frykten fortjener å bli tatt på alvor, selv om det heller ikke er godt å være alene."
+      "suggestion": "Hvis nærhet kjennes som å gi folk flere måter å såre deg på, er det forståelig å ønske avstand. Det er plass til den sårbarheten og til at det også er vanskelig å være alene."
     },
     "dp_exploratory-questions_case-sara_01": {
       "text": "[Lavmælt] Du skulle sett blikket hun ga meg; jeg følte meg så liten.",
@@ -6474,7 +6474,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-sara_11": {
       "text": "[Flau] Jeg ba søsteren min bli til middag fordi jeg ikke ville ha enda en kveld alene. Jeg er voksen. Jeg burde ikke trenge noen bare for å komme meg gjennom en tirsdag.",
-      "suggestion": "Når du har mistet den du delte kveldene med, er det forståelig å ønske selskap på en helt vanlig tirsdag. Det er ikke noe å skamme seg over."
+      "suggestion": "Etter dette bruddet kan en vanlig tirsdag kjennes ensom. Ønsket om søsterens selskap kan få plass her, sammen med flauheten over å trenge det."
     },
     "dp_empathic-affirmation-validation_case-sara_12": {
       "text": "[Sint] Han avlyste middagen igjen med en melding klokken fem. Jeg hadde holdt kvelden av til ham. Jeg er sint for at tiden min ikke så ut til å telle.",
@@ -6482,27 +6482,27 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-michael_11": {
       "text": "[Skamfull] Prosjektet gikk bra, men jeg ville likevel høre sjefen si at han var fornøyd. Jeg hater å trenge det. Jeg burde selv vite om jeg har gjort en ordentlig jobb.",
-      "suggestion": "Når andres godkjenning har vært så viktig, er det forståelig å ønske å høre at innsatsen din ble verdsatt. Det ønsket tar ikke fra deg evnen til å vurdere eget arbeid."
+      "suggestion": "Når et prosjekt går bra, er det forståelig å ønske å høre at sjefen er fornøyd. Det er plass til det ønsket ved siden av din egen vurdering av arbeidet."
     },
     "dp_empathic-affirmation-validation_case-michael_12": {
       "text": "[Utilpass] Jeg var redd før møtet, ikke sint. Det skjedde ikke noe galt engang. Det virker latterlig å være nervøs for folk jeg ser hver dag.",
-      "suggestion": "Hvis møtet kjennes som et sted der du kan bli kritisert, er nervøsiteten forståelig også blant folk du kjenner. Du trenger ikke avfeie den fordi møtet gikk bra."
+      "suggestion": "Også et møte med folk du kjenner kan vekke uro. Frykten du kjente på forhånd er verdt å ta på alvor selv om det ikke skjedde noe galt."
     },
     "dp_empathic-affirmation-validation_case-jason_11": {
       "text": "[Unnskyldende] Jeg gikk tidlig fra lunsjen med teamet. Det var fint å bli invitert, men jeg ble utslitt av å følge med alle. Jeg føler meg utakknemlig som sier det.",
-      "suggestion": "Du kan sette pris på invitasjonen og likevel bli utslitt av samtalen. Når det koster så mye å kjenne seg til rette, er det forståelig å trenge en pause."
+      "suggestion": "Du kan være glad for invitasjonen og samtidig bli utslitt av å følge med i samtalen. Det at du trenger en pause, tar ikke bort at du satte pris på å bli invitert."
     },
     "dp_empathic-affirmation-validation_case-jason_12": {
       "text": "[Lavmælt sint] De snakket over meg hele tiden. De la sikkert ikke merke til det, men jeg var sint etterpå. Det føles smålig når jeg knapt sa noe uansett.",
-      "suggestion": "Det kan gjøre vondt å bli snakket over selv når det ikke er med vilje. Det er forståelig at du ble sint over å ikke få plass til å snakke; det gjør ikke sinnet smålig."
+      "suggestion": "Det kan gjøre vondt å bli snakket over, enten de la merke til det eller ikke. Sinnet over å ikke få plass til å snakke kan få plass her."
     },
     "dp_empathic-affirmation-validation_case-laura_11": {
       "text": "[Flatt, skamfullt] Jeg ble lettet da venninnen min avlyste. Så var jeg ensom hele kvelden. Jeg tenker stadig at et ordentlig menneske bare ville vært glad for at noen ville komme.",
-      "suggestion": "Du kan ønske selskap og samtidig bli lettet når presset ved et besøk forsvinner. Når nærhet kjennes vanskelig, er den konflikten forståelig. Den gjør deg ikke til en dårlig venninne."
+      "suggestion": "Lettelse da besøket ble avlyst og ensomhet etterpå kan begge være virkelige. Den blandingen fortjener forståelse fremfor en dom over om du er et ordentlig menneske."
     },
     "dp_empathic-affirmation-validation_case-laura_12": {
       "text": "[På vakt] Jeg ba eksen levere tilbake nøkkelen. Det var fornuftig. Likevel gråt jeg etterpå. Jeg vil ikke at du skal tro jeg egentlig vil ha alt tilbake.",
-      "suggestion": "Det kan være riktig å få nøkkelen tilbake og likevel kjenne et tap. Det er forståelig at du gråt; tårene trenger ikke bety at du vil tilbake til forholdet."
+      "suggestion": "Å be om nøkkelen tilbake kan være fornuftig og likevel kjennes som et tap. Tårene kan få plass uten å bli gjort til et ønske om å gå tilbake til forholdet."
     },
     "dp_empathic-affirmation-validation_case-carlos_11": {
       "text": "[Skamfull] Jeg ropte ikke denne gangen. Jeg gikk ut. Men jeg var fortsatt rasende, og tenker at det betyr at jeg ikke har endret meg i det hele tatt.",
@@ -6514,7 +6514,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-nina_11": {
       "text": "[Skyldbetynget] Jeg ville feire at jeg kom meg gjennom skoleåret. Alle trengte noe, så jeg sa det ikke var viktig. Det var viktig. Det høres så selvopptatt ut.",
-      "suggestion": "Når du har gitt så mye gjennom året, er det forståelig å ønske at innsatsen blir sett. Det er plass til din feiring også, ikke bare til andres behov."
+      "suggestion": "Det betydde noe for deg å komme deg gjennom skoleåret, og ønsket om å feire det er forståelig. Det er plass til ditt ønske selv om andre også trenger noe."
     },
     "dp_empathic-affirmation-validation_case-nina_12": {
       "text": "[Unnskyldende] Moren min ringte i den ene timen jeg hadde satt av til meg selv. Jeg svarte ikke. Lettelsen var deilig, og så følte jeg meg slem.",
@@ -6522,23 +6522,23 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-affirmation-validation_case-aisha_11": {
       "text": "[Sint, skamfull] Venninnen min trengte en rolig kveld. Jeg forsto det, og hatet likevel å bli holdt utenfor. Så hatet jeg meg selv for å gjøre hennes slitenhet til noe om meg.",
-      "suggestion": "Du kan forstå at hun trenger hvile og likevel kjenne smerten ved å være fra hverandre. Når avstand kan være så skremmende, er reaksjonen forståelig. Det gjør ikke henne ansvarlig for å fjerne den."
+      "suggestion": "Du kan forstå behovet hennes for en rolig kveld og likevel kjenne smerte over å være fra hverandre. Det er plass til de følelsene her, sammen med skammen over å ha dem."
     },
     "dp_empathic-affirmation-validation_case-aisha_12": {
       "text": "[På gråten] Det har vært stabilt i en uke, og jeg er redd for å glede meg over det. Hvis jeg slapper av og alt forsvinner, føler jeg meg dum som trodde det kunne vare.",
-      "suggestion": "Når nærhet så ofte har blitt brutt, kan det også kjennes risikabelt å glede seg over stabilitet. Forsiktigheten din er forståelig, selv om noe i deg vil ta inn den gode uken."
+      "suggestion": "Det er forståelig å være varsom med å glede seg over stabiliteten når du er redd for å føle deg dum hvis den tar slutt. Det er plass til både mulig glede og frykt."
     },
     "dp_empathic-affirmation-validation_case-david_11": {
       "text": "[Behersket, flau] Kritikken fra datteren min satt i lenger enn noe tilbakeslag i jobben. Jeg sier til meg selv at jeg burde være hevet over å trenge et barns godkjenning.",
-      "suggestion": "Det er forståelig at kritikken hennes gjør vondt: Hvordan hun ser deg, betyr noe fordi forholdet betyr noe. Å bli såret er ikke noe du må vokse fra eller heve deg over."
+      "suggestion": "Kritikken fra datteren din har gått sterkt inn på deg. Den smerten fortjener omsorg selv om en del av deg mener at du burde være hevet over å trenge godkjenningen hennes."
     },
     "dp_empathic-affirmation-validation_case-david_12": {
       "text": "[Bitter] Jeg misunner kollegaen som fikk rollen. Jeg kan gratulere ham og samtidig hate at han fikk den. Det føles nedverdigende å innrømme det.",
-      "suggestion": "Å miste en rolle du ønsket, kan vekke både misunnelse og skuffelse. Følelsene er forståelige; å erkjenne dem betyr ikke at de skal bestemme hvordan du behandler kollegaen."
+      "suggestion": "Å ikke få en rolle du ønsket kan vekke misunnelse. Det er plass til den følelsen selv om du gratulerer ham; å erkjenne misunnelsen bestemmer ikke hvordan du behandler ham."
     },
     "dp_empathic-affirmation-validation_case-marcus_11": {
       "text": "[Lavmælt, skamfull] En nabo hjalp meg å bære varene. Jeg var takknemlig. Så følte jeg meg svak. Før var det meg folk stolte på.",
-      "suggestion": "Når du har vært den andre stolte på, kan det kjennes uvant og sårbart å ta imot hjelp. Å være takknemlig for den gjør deg ikke svak."
+      "suggestion": "Når du har vært den andre stolte på, kan det kjennes sårbart å få hjelp med varene. Det er plass til takknemligheten og til følelsen av å være svak, uten at den følelsen blir en dom."
     },
     "dp_empathic-affirmation-validation_case-marcus_12": {
       "text": "[Flatt] Jeg lo av noe på radioen. Det føltes galt etterpå. Noen fikk aldri komme hjem. Hvorfor skal jeg få en god morgen?",

@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-10-v14",
+  "CONTENT_REVISION": "2026-12-10-v15",
   "CONTENT_UPDATED_AT": "2026-12-10",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v14",
+      "revision": "2026-12-10-v15",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2111,12 +2111,12 @@
       },
       "empathic-affirmation-validation": {
         "name": "Empatisk bekreftelse og validering",
-        "description": "Vis hvordan klientens følelser gir mening i situasjonen, slik at hen lettere kan akseptere og tillate opplevelsen.",
-        "summary": "Empatisk bekreftelse og validering formidler at klientens opplevelse er forståelig i sin sammenheng. Bli ved klientens side: Ut fra det som skjedde og det som var viktig, gir det mening å føle det slik. Hensikten er å gi følelsen plass, uten å argumentere den bort eller kreve videre utforskning.\n\nDette er særlig nyttig når klienten unnskylder, bagatelliserer eller holder en følelse tilbake, men skam er ingen forutsetning. Sinne etter en krenkelse, frykt i en truende situasjon, sorg, lettelse eller et behov som er på vei frem, kan også trenge bekreftelse. Knytt den til klientens konkrete situasjon fremfor generell ros eller utsagn om at alle ville følt det samme.\n\nValider opplevelsen uten å støtte skadelige handlinger eller bekrefte en nedvurdering av hele personen. En følelse av verdiløshet fortjener forståelse; den betyr ikke at personen er verdiløs. Følelsens rolle avhenger av sammenheng og rekkefølge: Skam kan være primær maladaptiv eller en sekundær reaksjon, og sinne kan være adaptiv selvbeskyttelse. Navnet på følelsen avgjør ikke rollen.",
+        "description": "Møt klientens følelser, behov eller grenser med aksept og støtte som passer situasjonen.",
+        "summary": "Empatisk bekreftelse og validering formidler at klientens opplevelse er forståelig i sin sammenheng. Bli ved klientens side: Ut fra det som skjedde og det som var viktig, gir det mening å føle det slik. Hensikten er å gi følelsen plass, uten å argumentere den bort eller kreve videre utforskning. Det kan være en kort, medfølende bekreftelse, aksept for blandede følelser eller respekt for et uttrykt behov eller en grense. En egen forklaring på hvorfor følelsen finnes, er ikke alltid nødvendig; ikke finn på en årsak for å gjøre den akseptabel.\n\nDette er særlig nyttig når klienten unnskylder, bagatelliserer eller holder en følelse tilbake, men skam er ingen forutsetning. Sinne etter en krenkelse, frykt i en truende situasjon, sorg, lettelse eller et behov som er på vei frem, kan også trenge bekreftelse. Knytt den til klientens konkrete situasjon fremfor generell ros eller utsagn om at alle ville følt det samme. Gi også flauheten eller skyldfølelsen plass, fremfor å kreve at den forsvinner før en annen følelse ønskes velkommen. Mot, takknemlighet, en dypere sårbar følelse eller en positiv omtolkning er ikke vilkår for omsorg.\n\nValider opplevelsen uten å støtte skadelige handlinger eller bekrefte en nedvurdering av hele personen. En følelse av verdiløshet fortjener forståelse; den betyr ikke at personen er verdiløs. Følelsens rolle avhenger av sammenheng og rekkefølge: Skam kan være primær maladaptiv eller en sekundær reaksjon, og sinne kan være adaptiv selvbeskyttelse. Navnet på følelsen avgjør ikke rollen. Bruk historien bare så langt den er kjent, og la et usikkert motiv eller en uklar betydning være åpen. Skill mellom følelse og ansvar når materialet kaller på det; en følelse alene krever ikke en moralsk advarsel. Respekter ønsker om privatliv, praktisk støtte og å stoppe. Aktuelle bekymringer for sikkerhet eller kontakt kan kreve en direkte første avklaring før mer validering.",
         "marker": "Klienten trenger aksept og støtte for en følelsesmessig opplevelse. Hen kan skamme seg, unnskylde, bagatellisere, se bort eller holde en fremvoksende følelse tilbake. Tydelig sorg, frykt, sinne eller lettelse kan også trenge validering uten tegn til skam.",
         "aim": "Hjelp klienten å oppleve følelsene som forståelige og tillatte. Skill mellom å akseptere en følelse og å støtte skadelig atferd.",
-        "practiceFocus": "Sett ord på hva som gjør akkurat denne følelsen forståelig her, og gi den plass uten å kreve endring.",
-        "commonMiss": "Å validere en skadelig handling, bruke generell ros eller forklare følelsen bort i stedet for å møte den."
+        "practiceFocus": "Gi en konkret, medfølende bekreftelse som passer klientens følelse, behov eller grense.",
+        "commonMiss": "Å gi generell ros, finne på en årsak til følelsen eller bruke validering til å unnskylde skade eller overstyre klientens grenser."
       },
       "exploratory-questions": {
         "name": "Utforskende spørsmål",
@@ -2258,12 +2258,12 @@
     },
     "empathic-affirmation-validation": {
       "name": "Empathic Affirmation and Validation",
-      "description": "Show how the client’s feelings make sense in their situation, helping them accept and allow the experience.",
-      "summary": "Empathic affirmation and validation communicate that the client’s experience is understandable in its particular context. Stay alongside them: given what happened and what mattered to them, it makes sense that they feel this way. The purpose is to help the feeling have a place, without arguing it away or requiring further exploration.\n\nThis is especially useful when a client apologizes, minimizes, or holds back a feeling, but shame is not required. Anger after a violation, fear in a threatening situation, grief, relief, and an emerging need can also call for affirmation. Keep the context specific instead of offering generic praise or saying everyone would react the same way.\n\nValidate the experience without endorsing harmful action or confirming a global self-judgment. A feeling of worthlessness deserves understanding; it does not establish that the person is worthless. An emotion’s role depends on its context and sequence: shame can be primary maladaptive or a secondary response, and anger can be adaptive self-protection. Do not assign its role from its name alone.",
+      "description": "Meet the client’s feelings, needs or limits with acceptance and support that fits the situation.",
+      "summary": "Empathic affirmation and validation communicate that the client’s experience is understandable in its particular context. Stay alongside them: given what happened and what mattered to them, it makes sense that they feel this way. The purpose is to help the feeling have a place, without arguing it away or requiring further exploration. This can be a short, compassionate acknowledgment, an acceptance of mixed feelings, or respect for a stated need or limit. A separate explanation of why the feeling exists is not always needed; do not invent a cause to make it acceptable.\n\nThis is especially useful when a client apologizes, minimizes, or holds back a feeling, but shame is not required. Anger after a violation, fear in a threatening situation, grief, relief, and an emerging need can also call for affirmation. Keep the context specific instead of offering generic praise or saying everyone would react the same way. Make room for the embarrassment or guilt too, rather than requiring it to disappear before another feeling can be welcomed. Bravery, gratitude, a deeper vulnerable feeling and a positive reframe are not conditions for care.\n\nValidate the experience without endorsing harmful action or confirming a global self-judgment. A feeling of worthlessness deserves understanding; it does not establish that the person is worthless. An emotion’s role depends on its context and sequence: shame can be primary maladaptive or a secondary response, and anger can be adaptive self-protection. Do not assign its role from its name alone. Use history only as far as it is established, and keep an uncertain motive or meaning open. Add a distinction about responsibility when the material calls for it; disclosing a feeling alone does not require a moral warning. Respect requests for privacy, practical support and stopping. Current safety or contact concerns can require a direct first clarification before further validation.",
       "marker": "The client needs acceptance and support for an emotional experience. They may feel ashamed of it, apologize, minimize, look away, or hold an emerging feeling back. Clear grief, fear, anger, or relief can also need contextual validation without a shame cue.",
       "aim": "Help the client experience their feelings as understandable and permitted, while distinguishing emotional acceptance from endorsement of harmful behavior.",
-      "practiceFocus": "Name what makes this feeling understandable here, and give it room without requiring it to change.",
-      "commonMiss": "Validating behavior instead of emotion, or sounding generic instead of linking the feeling to the client’s history or situation."
+      "practiceFocus": "Offer specific, compassionate acknowledgment that fits this client’s feeling, need or limit.",
+      "commonMiss": "Giving generic praise, inventing a reason for the feeling, or using validation to excuse harm or overrule the client’s limits."
     },
     "exploratory-questions": {
       "name": "Exploratory Questions",

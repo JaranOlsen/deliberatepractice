@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T13:58:31.216Z",
-  "revision": "2026-12-10-v14",
+  "generatedAt": "2026-12-10T16:56:24.375Z",
+  "revision": "2026-12-10-v15",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -237,11 +237,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Embarrassed] I asked my sister to stay for dinner because I didn't want another evening alone. I'm an adult. I shouldn't need someone just to get through a Tuesday.",
-            "response": "After losing the person you shared your evenings with, wanting company on an ordinary Tuesday is an understandable need, not something to be ashamed of."
+            "response": "After this breakup, an ordinary Tuesday can feel lonely. Wanting your sister’s company can have room here, along with the embarrassment about needing it."
           },
           "no": {
             "statement": "[Flau] Jeg ba søsteren min bli til middag fordi jeg ikke ville ha enda en kveld alene. Jeg er voksen. Jeg burde ikke trenge noen bare for å komme meg gjennom en tirsdag.",
-            "response": "Når du har mistet den du delte kveldene med, er det forståelig å ønske selskap på en helt vanlig tirsdag. Det er ikke noe å skamme seg over."
+            "response": "Etter dette bruddet kan en vanlig tirsdag kjennes ensom. Ønsket om søsterens selskap kan få plass her, sammen med flauheten over å trenge det."
           }
         },
         {
@@ -250,11 +250,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Guilty] I wanted to celebrate getting through the school year. Everyone needed something, so I said it didn't matter. It did matter. That sounds so self-centred.",
-            "response": "After giving so much through the year, wanting your effort to be noticed is understandable. There is room for your celebration as well as everyone else's needs."
+            "response": "Getting through the school year mattered to you, and wanting to celebrate that is understandable. There is room for your wish, even when others have needs too."
           },
           "no": {
             "statement": "[Skyldbetynget] Jeg ville feire at jeg kom meg gjennom skoleåret. Alle trengte noe, så jeg sa det ikke var viktig. Det var viktig. Det høres så selvopptatt ut.",
-            "response": "Når du har gitt så mye gjennom året, er det forståelig å ønske at innsatsen blir sett. Det er plass til din feiring også, ikke bare til andres behov."
+            "response": "Det betydde noe for deg å komme deg gjennom skoleåret, og ønsket om å feire det er forståelig. Det er plass til ditt ønske selv om andre også trenger noe."
           }
         }
       ]
@@ -286,11 +286,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Guilty] I hit a cyclist with my car last week. The road was slick, but he still broke his wrist and I cannot stop feeling guilty.",
-            "response": "Someone was hurt in an accident you were involved in, so your guilt is understandable. We can take that feeling seriously without deciding from it alone how much was your responsibility."
+            "response": "A cyclist was injured when you hit him with your car, and it is understandable to feel guilt about that harm. The feeling alone does not settle the full question of responsibility."
           },
           "no": {
             "statement": "[Skyldpreget] Jeg traff en syklist med bilen forrige uke. Veien var glatt, men han brakk likevel håndleddet, og jeg klarer ikke slutte å kjenne skyld.",
-            "response": "Noen ble skadet i en ulykke du var involvert i, så skyldfølelsen er forståelig. Vi kan ta den på alvor uten å bruke følelsen alene til å avgjøre hvor stort ansvaret ditt var."
+            "response": "En syklist ble skadet da du traff ham med bilen, og det er forståelig å kjenne skyld for den skaden. Følelsen alene avgjør ikke hele spørsmålet om ansvar."
           }
         }
       ]
@@ -309,11 +309,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Tense and guarded] Being touched, even kindly, startles me, and then I feel broken for reacting that way.",
-            "response": "When touch has not always felt safe, being startled by it is understandable, even if this person means well. The reaction deserves care rather than a judgment that you are broken."
+            "response": "Touch can feel startling even when it is kindly meant. We can give that reaction care without treating you as broken or requiring you to welcome the touch."
           },
           "no": {
             "statement": "[Anspent og på vakt] Berøring skremmer meg, selv når den er vennlig, og etterpå føler jeg meg ødelagt for å reagere sånn.",
-            "response": "Når berøring ikke alltid har vært trygg, er det forståelig å skvette, også når denne personen mener det godt. Reaksjonen fortjener omsorg fremfor en dom om at du er ødelagt."
+            "response": "Berøring kan få deg til å skvette selv når den er vennlig ment. Vi kan møte reaksjonen med omsorg uten å behandle deg som ødelagt eller kreve at du skal ønske berøringen velkommen."
           }
         },
         {

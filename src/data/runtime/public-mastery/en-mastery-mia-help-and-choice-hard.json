@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v14",
+  "revision": "2026-12-10-v15",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -42,8 +42,8 @@
       "criteriaTags": [
         "validate_context"
       ],
-      "bridge": "Another well-meant offer still brings hurt.",
-      "prompt": "Validate the hurt without deciding the helper was wrong.",
+      "bridge": "In another moment, Mia says Ella asked properly and she still felt hurt.",
+      "prompt": "Give the hurt room without deciding who was at fault.",
       "text": "[Ashamed] Ella asked properly. I still felt hurt. That makes me unfair, doesn’t it?",
       "suggestion": "Hurt can remain even when someone asks well. We don’t have to blame her to make room for it."
     },
