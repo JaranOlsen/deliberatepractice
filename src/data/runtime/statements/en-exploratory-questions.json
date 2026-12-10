@@ -3,7 +3,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -15,7 +15,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -27,19 +27,19 @@
     {
       "id": "dp_exploratory-questions_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Angry] I was angry he forgot my birthday, and then I felt silly for caring.",
-      "suggestion": "When you call yourself silly for caring, what feeling is underneath that?"
+      "suggestion": "What is it like to feel angry and then judge yourself for caring?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -51,19 +51,19 @@
     {
       "id": "dp_exploratory-questions_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] Sometimes I delete old photos and then look for them again ten minutes later.",
-      "suggestion": "When you cannot let the photos stay gone, what feeling comes up most strongly?"
+      "suggestion": "What do you notice as you picture looking for those photos again?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -75,67 +75,67 @@
     {
       "id": "dp_exploratory-questions_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Softly] I wake up and forget for a second that he is gone, and then it hits me all over again.",
-      "suggestion": "In that first moment of remembering, what feeling arrives before you explain it?"
+      "suggestion": "As you remember that he is gone, what do you notice in yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] I feel embarrassed that I am still this sad, like grief should have expired by now.",
-      "suggestion": "When the embarrassment says grief should be over, what sadness is still asking to be noticed?"
+      "suggestion": "What is it like to feel this sadness while also feeling it should be over?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] Seeing couples at the market makes me leave before I cry.",
-      "suggestion": "When you leave before the tears come, what feeling are you trying not to show?"
+      "suggestion": "What do you notice in the moment when you see those couples?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Softly] I cross the street to avoid the cafe we used to call ours.",
-      "suggestion": "When you picture that cafe, what feeling rises before you decide to cross the street?"
+      "suggestion": "What comes up for you as you picture that cafe?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[Unsure] I found a restaurant I wanted to try. I nearly booked a table, then closed the page. I can't quite tell what stopped me.",
-      "suggestion": "What happens inside as you imagine going there on your own?"
+      "suggestion": "What do you notice now as you remember closing the booking page?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -149,7 +149,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -161,7 +161,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -173,31 +173,31 @@
     {
       "id": "dp_exploratory-questions_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tense] My boss praised the team but not me, and I could not stop thinking about it.",
-      "suggestion": "When you replay not being named, what feeling keeps coming back?"
+      "suggestion": "As you remember hearing that praise for the team, what comes up for you?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] I scan meeting rooms for disrespect before I even know who has walked in.",
-      "suggestion": "When you are already scanning for disrespect, what feeling are you bracing for?"
+      "suggestion": "What is it like inside as you find yourself scanning the room for disrespect?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -209,7 +209,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -221,7 +221,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -233,55 +233,55 @@
     {
       "id": "dp_exploratory-questions_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Defensive] I slam doors at home so no one hears me say I was hurt.",
-      "suggestion": "Before the door slams, what feeling is there that is hard to say out loud?"
+      "suggestion": "As you put words to being hurt now, what do you notice in yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tense] Being told to calm down makes me explode before I hear anything else.",
-      "suggestion": "When those words hit, what feeling comes before the explosion?"
+      "suggestion": "As you recall being told to calm down, what happens inside?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] I hate feeling weak in front of people, like everyone can see I failed.",
-      "suggestion": "When 'weak' shows up in front of people, what feeling comes with being seen?"
+      "suggestion": "What is it like to feel weak in front of people?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[Tense] The report was accepted without any changes. I should have been pleased. Instead I spent the evening checking whether I'd missed something.",
-      "suggestion": "What do you notice in yourself when there is nothing left to correct?"
+      "suggestion": "As you remember checking the accepted report that evening, what do you notice in yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -295,7 +295,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -307,7 +307,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -319,7 +319,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -331,7 +331,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -343,19 +343,19 @@
     {
       "id": "dp_exploratory-questions_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] I keep my eyes on the table so people will not ask me anything.",
-      "suggestion": "When looking up feels risky, what feeling comes up around being seen?"
+      "suggestion": "What is it like to keep your eyes on the table so people will not ask you anything?"
     },
     {
       "id": "dp_exploratory-questions_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -367,19 +367,19 @@
     {
       "id": "dp_exploratory-questions_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] At parties I track the exit before I even know who is in the room.",
-      "suggestion": "When your attention goes to the exit, what feeling are you trying to get away from?"
+      "suggestion": "What do you notice in yourself when your attention goes to the exit?"
     },
     {
       "id": "dp_exploratory-questions_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -391,7 +391,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -403,19 +403,19 @@
     {
       "id": "dp_exploratory-questions_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] Sunday nights feel heavy, like everyone else has a life waiting for them.",
-      "suggestion": "When that Sunday heaviness arrives, what feeling comes with the thought of belonging?"
+      "suggestion": "What is that Sunday heaviness like for you?"
     },
     {
       "id": "dp_exploratory-questions_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -427,7 +427,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -441,7 +441,7 @@
     {
       "id": "dp_exploratory-questions_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -453,19 +453,19 @@
     {
       "id": "dp_exploratory-questions_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Fearful] The neighbors argued in the hallway, and I spent the rest of the night acting like it was nothing.",
-      "suggestion": "Just beneath the acting-like-nothing, what feeling is closest?"
+      "suggestion": "As you remember hearing that argument in the hallway, what do you notice in yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -477,31 +477,31 @@
     {
       "id": "dp_exploratory-questions_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Flat and guarded] Even gentle touch on my shoulder startles me before I can think who it is.",
-      "suggestion": "At the first startle, what do you feel before thought comes in?"
+      "suggestion": "What is it like for you when a gentle touch on the shoulder makes you startle?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Distant] At night I pour wine before I have decided whether I actually want it.",
-      "suggestion": "In the second before the wine, what are you moving away from?"
+      "suggestion": "What do you notice as you remember pouring the wine before deciding whether you wanted it?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -513,7 +513,7 @@
     {
       "id": "dp_exploratory-questions_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -525,55 +525,55 @@
     {
       "id": "dp_exploratory-questions_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Distant] Sometimes a song from when I was married comes on, and sadness shows up before I can turn it off.",
-      "suggestion": "Before you turn the sadness off, what is it asking for?"
+      "suggestion": "What is that sadness like as you remember hearing the song?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tense and guarded] I apologize for needing comfort, as if asking for it will get me in trouble.",
-      "suggestion": "When asking for comfort feels dangerous, what do you notice in yourself?"
+      "suggestion": "What is it like to need comfort and feel you might get in trouble for asking?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Flat and guarded] I skip anything with fighting and tell people I just do not like those movies.",
-      "suggestion": "Imagining the real reason spoken aloud, what feeling comes first?"
+      "suggestion": "What is it like for you to come across fighting in a film?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[Guarded] My friend sat beside me without asking questions. I didn't mind it as much as I expected. That's the bit I can't explain.",
-      "suggestion": "What was that quiet company like for you?"
+      "suggestion": "What was it like to have your friend beside you without being asked questions?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -587,7 +587,7 @@
     {
       "id": "dp_exploratory-questions_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -599,43 +599,43 @@
     {
       "id": "dp_exploratory-questions_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tense] After an argument, I keep thinking of what I should have said, even when I know it will make things worse.",
-      "suggestion": "While those replies keep coming, what are they trying to answer inside you?"
+      "suggestion": "As you recall those replies now, what do you notice in yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Fearful] If I back down, it feels like people will stop respecting me.",
-      "suggestion": "When respect feels at risk, what do you feel in the sharpest place?"
+      "suggestion": "What is it like to feel you could lose people’s respect if you back down?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] I keep seeing my boy flinch when I raised my voice, and I do not want to look straight at it.",
-      "suggestion": "Holding the image of his flinch for one second, what feeling comes up?"
+      "suggestion": "We do not have to return to that image. What is it like to tell me you do not want to look at it?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -647,7 +647,7 @@
     {
       "id": "dp_exploratory-questions_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -659,43 +659,43 @@
     {
       "id": "dp_exploratory-questions_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Defensive] My father used to say feelings make men useless, and I still hear that when my wife asks me to talk.",
-      "suggestion": "Hearing that old rule now, what do you feel toward yourself?"
+      "suggestion": "What comes up for you as you hear that old rule now?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Angry, clenching fists] When another man talks down to me, I cannot tell if I am angry or embarrassed.",
-      "suggestion": "As he talks down to you, what arrives first: anger, embarrassment, or something else?"
+      "suggestion": "What do you notice in that reaction, without needing to choose between anger and embarrassment?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] After an argument, I tell myself I am over it, but I stay keyed up for hours.",
-      "suggestion": "After the argument is over outside, what is still running inside?"
+      "suggestion": "What is it like to stay keyed up after you have told yourself you are over it?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -707,7 +707,7 @@
     {
       "id": "dp_exploratory-questions_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -719,7 +719,7 @@
     {
       "id": "dp_exploratory-questions_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -733,31 +733,31 @@
     {
       "id": "dp_exploratory-questions_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Tired] When I ask for help, guilt rushes in and I want to take it back.",
-      "suggestion": "As guilt rushes in, what does it tell you about yourself?"
+      "suggestion": "What is that rush of guilt like for you?"
     },
     {
       "id": "dp_exploratory-questions_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Guilty] I complain that no one helps, but I also redo things when they try.",
-      "suggestion": "When help comes in a way you cannot direct, what happens inside?"
+      "suggestion": "What do you notice when someone tries to help and you find yourself redoing it?"
     },
     {
       "id": "dp_exploratory-questions_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -769,7 +769,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -781,7 +781,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -793,7 +793,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -805,7 +805,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -817,31 +817,31 @@
     {
       "id": "dp_exploratory-questions_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Guilty] I dream of being taken care of and then feel selfish for wanting it.",
-      "suggestion": "Before the selfish voice arrives, what is it like to let someone care for you?"
+      "suggestion": "What is it like to imagine being cared for while also judging yourself for wanting it?"
     },
     {
       "id": "dp_exploratory-questions_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Torn] I say it is easier if I do it myself, then spend the evening angry that nobody helped.",
-      "suggestion": "Under the anger after doing it yourself, what feeling is there?"
+      "suggestion": "What is that anger like as you remember doing it yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -853,7 +853,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -865,7 +865,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -879,7 +879,7 @@
     {
       "id": "dp_exploratory-questions_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -891,31 +891,31 @@
     {
       "id": "dp_exploratory-questions_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Desperate] I go from please do not leave to leave me alone in seconds.",
-      "suggestion": "Just before it flips, what feeling is too painful to remain near?"
+      "suggestion": "What is it like as you notice yourself moving between wanting someone to stay and wanting to be left alone?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Desperate] I do not know what I feel today; everything is too much and also kind of blank.",
-      "suggestion": "When it is both too much and blank, what feeling is easiest to notice first?"
+      "suggestion": "What is that mix of too much and blank like for you right now?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -927,19 +927,19 @@
     {
       "id": "dp_exploratory-questions_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] When I talk about scratching, I want to make it sound casual so you will not overreact.",
-      "suggestion": "What feeling comes up as you try to make it sound casual?"
+      "suggestion": "Before we go further, what is happening with the scratching or urges to scratch right now?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -951,7 +951,7 @@
     {
       "id": "dp_exploratory-questions_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -963,69 +963,69 @@
     {
       "id": "dp_exploratory-questions_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Desperate] I test people after they get close to see whether they care enough to stay.",
-      "suggestion": "As you picture a test, what fear are you trying to answer inside?"
+      "suggestion": "When you picture testing whether someone will stay, what do you notice in yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] After I lash out, I hate myself so much I can barely stand being in my own skin.",
-      "suggestion": "When that self-hate hits, what feeling is hardest to stay near?"
+      "suggestion": "As you tell me about that self-hate, what is happening for you right now?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Panicked] At the end I say goodbye like it is fine, and then I leave angry for needing you.",
-      "suggestion": "What feeling is under the anger as you leave?"
+      "suggestion": "What is it like to feel angry about needing me when you leave?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[Guarded, then softer] I don't want to need your opinion. But when you said you hadn't decided for me, I felt worse, not better. I don't understand that.",
-      "suggestion": "What was hardest to hear in my saying I hadn't decided for you?"
+      "suggestion": "What was it like for you after I said I had not decided for you?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[Quickly, then pausing] I wanted to send another message, and I didn't. Everyone calls that progress. I'm still trying to work out what I was left feeling.",
-      "suggestion": "What do you notice in the feeling that stayed after you put the phone down?"
+      "suggestion": "As you remember not sending another message, what do you notice in yourself now?"
     }
   ],
   "case-david": [
     {
       "id": "dp_exploratory-questions_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1037,43 +1037,43 @@
     {
       "id": "dp_exploratory-questions_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Controlled] If I am not winning, I feel hollow, like there is nothing solid under me.",
-      "suggestion": "When winning is not there, what feeling comes with that hollowness?"
+      "suggestion": "What is that hollowness like for you?"
     },
     {
       "id": "dp_exploratory-questions_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Defensive] I start listing achievements when I feel judged by my wife.",
-      "suggestion": "What feeling are you trying not to show when you list achievements?"
+      "suggestion": "What is it like to feel judged by your wife as you start listing achievements?"
     },
     {
       "id": "dp_exploratory-questions_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Controlled] Praise from my boss feels good for a second, and then I start wondering what he wants.",
-      "suggestion": "As praise turns into suspicion, what feeling starts to move inside?"
+      "suggestion": "What is it like to feel good about the praise and then wonder what he wants?"
     },
     {
       "id": "dp_exploratory-questions_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1085,19 +1085,19 @@
     {
       "id": "dp_exploratory-questions_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Avoidant] When the talk gets emotional, I check my phone so I do not have to look exposed.",
-      "suggestion": "As you reach for the phone, what feeling are you moving away from?"
+      "suggestion": "What is it like to check your phone so you do not have to look exposed?"
     },
     {
       "id": "dp_exploratory-questions_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1109,31 +1109,31 @@
     {
       "id": "dp_exploratory-questions_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Distant] Since the affair, I cannot tell whether I feel guilty or just irritated that everyone keeps bringing it up.",
-      "suggestion": "When guilt and irritation sit that close, what do you notice inside?"
+      "suggestion": "What do you notice in yourself as you try to tell what you are feeling about the affair being brought up?"
     },
     {
       "id": "dp_exploratory-questions_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] I want someone to notice what I do without making me beg for credit.",
-      "suggestion": "When the credit does not come, what feeling comes up?"
+      "suggestion": "What is it like for you to want that recognition?"
     },
     {
       "id": "dp_exploratory-questions_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_exploratory-questions_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1157,7 +1157,7 @@
     {
       "id": "dp_exploratory-questions_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_exploratory-questions_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1183,19 +1183,19 @@
     {
       "id": "dp_exploratory-questions_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Hypervigilant] After nightmares, I do not know what is real enough to talk about and what I should leave alone.",
-      "suggestion": "As you decide what to leave alone, what happens inside?"
+      "suggestion": "What is it like not to know what to talk about and what to leave alone?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1207,31 +1207,31 @@
     {
       "id": "dp_exploratory-questions_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Low voice] After dark I cannot tell if the silence is peaceful or if it is closing in.",
-      "suggestion": "What happens inside as the silence shifts from peaceful to closing in?"
+      "suggestion": "As you picture that silence after dark, what do you notice in yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Low voice] I sit in the car after work because going upstairs means being alone with whatever is there.",
-      "suggestion": "What feeling is waiting when you picture opening the apartment door?"
+      "suggestion": "What comes up for you as you picture going upstairs?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_exploratory-questions_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1255,31 +1255,31 @@
     {
       "id": "dp_exploratory-questions_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Hypervigilant] Sudden sounds in the stairwell make me jump and then scan for danger.",
-      "suggestion": "Right after the jump, what feeling takes over?"
+      "suggestion": "As you recall the sudden sound and the startle, what do you notice now?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Quiet and guarded] I do not remember the last time I really laughed without checking myself.",
-      "suggestion": "As you say you cannot remember laughing, what feeling comes closest to the surface?"
+      "suggestion": "What is it like not to remember the last time you really laughed without checking yourself?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_exploratory-questions_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1303,7 +1303,7 @@
     {
       "id": "dp_exploratory-questions_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1317,7 +1317,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1329,7 +1329,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1341,19 +1341,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I say I’m fine when Emma asks. It comes out before I think.",
-      "suggestion": "What do you notice just before you tell her you’re fine?",
+      "suggestion": "What do you notice as you hear yourself saying you are fine?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1365,7 +1365,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1377,31 +1377,31 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Puzzled] I can manage breakfast. Dinner is different somehow.",
-      "suggestion": "What feels different about sitting down to dinner?",
+      "suggestion": "What feels different about dinner compared with breakfast?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] Hearing that song did something to me.",
-      "suggestion": "What did you notice when the song began?",
+      "suggestion": "What do you notice as you remember hearing that song?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1413,7 +1413,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1425,7 +1425,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1437,31 +1437,31 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] The house feels strange when I’ve had a nice day.",
-      "suggestion": "What feels strange about coming home after a nice day?",
+      "suggestion": "What feels strange about the house when you have had a nice day?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Pauses] I want something to be different, but I don’t know what.",
-      "suggestion": "If we take one ordinary evening, what would you want more room for?",
+      "suggestion": "When you say you want something to be different, what comes to mind, even if it is unclear?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1473,7 +1473,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1485,19 +1485,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] The relief and guilt seem tangled.",
-      "suggestion": "If we take the relief first, what were you relieved from?",
+      "suggestion": "If we stay with the relief for a moment, what is it like for you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1509,19 +1509,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Frowning] “Moving on” sounds wrong. I can’t say exactly why.",
-      "suggestion": "What do those words seem to ask you to leave behind?",
+      "suggestion": "What feels wrong about the words moving on?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1533,19 +1533,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Pauses] I felt angry at the photograph. Then I felt absurd.",
-      "suggestion": "Before judging it, what was the anger about in that moment?",
+      "suggestion": "What was it like to feel angry at the photograph and then find that absurd?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1557,7 +1557,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1569,7 +1569,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1581,19 +1581,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Thoughtful] The house feels both familiar and not mine.",
-      "suggestion": "What feels familiar, and what feels less yours now?",
+      "suggestion": "What is it like for the house to feel both familiar and not yours?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1605,19 +1605,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Firmly] It isn’t guilt, not quite. Don’t offer me another name yet.",
-      "suggestion": "What would you like me to understand about it before we look for a name?",
+      "suggestion": "What would you like me to understand about it, without giving it another name?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1629,7 +1629,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1641,7 +1641,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1653,7 +1653,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1665,19 +1665,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Hesitant] I’m not sure whether I miss her or the person I was with her.",
-      "suggestion": "What feels different between those two kinds of missing?",
+      "suggestion": "What is it like to be unsure what you are missing?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1689,7 +1689,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1701,7 +1701,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1713,7 +1713,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1725,7 +1725,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1737,13 +1737,13 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Uncertain] I’m not sure there is a feeling to uncover. I’m just tired.",
-      "suggestion": "What would be most useful with that tiredness today?",
+      "suggestion": "What would help with the tiredness today?",
       "difficulty": "hard"
     }
   ],
@@ -1751,7 +1751,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1763,19 +1763,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] Putting the pencil down feels different from stopping any other task.",
-      "suggestion": "What is different about stopping the drawing?",
+      "suggestion": "What feels different about putting the pencil down?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1787,7 +1787,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1799,19 +1799,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Hesitant] I want to ask Ella for something. I don’t know what.",
-      "suggestion": "What would you like to be different when she visits?",
+      "suggestion": "As you think of asking Ella for something, what comes to mind?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1823,7 +1823,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1835,7 +1835,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1847,7 +1847,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1859,7 +1859,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1871,7 +1871,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1883,7 +1883,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1895,43 +1895,43 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Hesitates] I said thank you, but something tightened between us.",
-      "suggestion": "What was happening for you as you thanked him?",
+      "suggestion": "What was happening for you as you said thank you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I didn’t want the offer to stop. Just... something about how it came.",
-      "suggestion": "What about the way he offered felt difficult?",
+      "suggestion": "What stood out to you about the way the offer came?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Half-smiles] I called the drawing “good enough” very quickly.",
-      "suggestion": "What was happening just before you called it good enough?",
+      "suggestion": "What is it like to hear yourself call the drawing good enough?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1943,31 +1943,31 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Reflective] I’m not sure whether I wanted company or help that evening.",
-      "suggestion": "What did you most want Alex to understand about that evening?",
+      "suggestion": "What do you notice as you remember that evening, without having to choose between company and help?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Uneasy] I feel guilty after a good day, which makes no sense.",
-      "suggestion": "What do you find yourself saying to yourself after a good day?",
+      "suggestion": "What is that guilt after a good day like for you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1979,19 +1979,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Pauses] I said I didn’t mind handing over the tour. I’m not sure I meant it.",
-      "suggestion": "What part of handing it over did you mind?",
+      "suggestion": "What do you notice as you wonder whether you meant that you did not mind?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2003,7 +2003,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2015,7 +2015,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2027,7 +2027,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2039,7 +2039,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2051,7 +2051,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2063,7 +2063,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2075,7 +2075,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2087,7 +2087,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2099,7 +2099,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2111,19 +2111,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Uneasy] I know what I wanted him to stop. I’m less sure what I wanted instead.",
-      "suggestion": "What would have felt different enough in that moment?",
+      "suggestion": "What comes to mind as you wonder what you wanted instead?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2135,19 +2135,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Half-smiles] It felt like being me, but I can’t give you an inspiring account of it.",
-      "suggestion": "What ordinary detail made it feel like being you?",
+      "suggestion": "How was it for you to feel like yourself?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2159,19 +2159,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] The praise bothered me, although some of it was true.",
-      "suggestion": "Which part felt right, and where did it stop fitting?",
+      "suggestion": "What was it like to receive praise that was partly true and still find it bothersome?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2185,7 +2185,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2197,7 +2197,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2209,31 +2209,31 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Thoughtful] The word “really” stayed with me.",
-      "suggestion": "What did that word add to the question for you?",
+      "suggestion": "What does that word bring up for you?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I didn’t want to look at my drawings.",
-      "suggestion": "What was it like to see them after that meeting?",
+      "suggestion": "What do you notice as you remember not wanting to look at your drawings?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2245,7 +2245,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2257,7 +2257,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2269,19 +2269,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I’m not sure what support I wanted from Adam.",
-      "suggestion": "What would have felt helpful when you came home?",
+      "suggestion": "What might have felt helpful from Adam, even if you are not sure yet?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2293,19 +2293,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Frowning] Speaking up feels risky.",
-      "suggestion": "What risk feels most important to you?",
+      "suggestion": "What feels risky about speaking up?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2317,7 +2317,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2329,31 +2329,31 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Hesitates] I was glad Max said something. Then I wanted to disappear.",
-      "suggestion": "What changed as he kept speaking?",
+      "suggestion": "What changed for you between being glad he spoke and wanting to disappear?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I know the words were wrong. I’m less sure why I couldn’t work afterwards.",
-      "suggestion": "What came up when you turned back to the drawings?",
+      "suggestion": "What do you notice as you remember being unable to work afterwards?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2365,7 +2365,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2377,19 +2377,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I said I didn’t need anything from Adam. That wasn’t quite true.",
-      "suggestion": "What did you want that was hard to ask for?",
+      "suggestion": "As you hear yourself say you did not need anything from Adam, what do you notice now?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2401,31 +2401,31 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Uneasy] I want to be heard, but not in that meeting.",
-      "suggestion": "What makes that meeting the wrong place for you?",
+      "suggestion": "What is it like to want to be heard while not wanting it to happen in that meeting?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Thoughtful] I liked being asked about the photographs more than I expected.",
-      "suggestion": "What was different about being asked that?",
+      "suggestion": "What was it like to be asked about the photographs?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2437,43 +2437,43 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Frowning] I want credit, but I get uneasy imagining the announcement.",
-      "suggestion": "Which part of the announcement feels uneasy?",
+      "suggestion": "What is that uneasiness like as you imagine the announcement?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I’m less angry with Lina, but I’m still explaining to her.",
-      "suggestion": "What do you hope the next explanation will give you?",
+      "suggestion": "What do you notice as you keep explaining to Lina?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Hesitant] Leaving the job is a thought, not a plan. It means something, though.",
-      "suggestion": "What does that thought offer you when it comes?",
+      "suggestion": "What does the thought of leaving the job mean to you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2485,7 +2485,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2497,19 +2497,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I thanked Max and then avoided him. I don’t have a tidy reason.",
-      "suggestion": "What do you remember wanting just after you thanked him?",
+      "suggestion": "What do you notice as you remember thanking him and later avoiding him?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2521,7 +2521,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2533,7 +2533,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2545,19 +2545,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Quietly] I wanted Ben’s response. Then I didn’t want to hear it.",
-      "suggestion": "What changed as the possibility of a response got closer?",
+      "suggestion": "What changed for you between wanting his response and not wanting to hear it?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2569,19 +2569,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Hesitant] Staying and leaving both feel wrong in different ways.",
-      "suggestion": "Which cost would you like us to understand first?",
+      "suggestion": "What would you like us to understand first about how staying and leaving feel wrong?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2593,7 +2593,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2605,7 +2605,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"

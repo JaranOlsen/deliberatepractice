@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Nora · Work and belonging",
   "orientation": "Twelve linked moments about exclusion, valued work and having a voice. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -56,7 +56,7 @@
         "explore_meaning"
       ],
       "bridge": "Nora corrects a phrase that misses her experience.",
-      "prompt": "Ask what her correction makes important to understand.",
+      "prompt": "Ask what the phrase misses while respecting her clear sense of belonging.",
       "text": "[Corrects] “Not belonging” isn’t quite it. I know I belong.",
       "suggestion": "What does that phrase miss about your experience?"
     },

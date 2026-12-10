@@ -38,9 +38,33 @@ export const SKILL_FEEDBACK = {
   }
 },
   'exploratory-questions': {
-    en: {selfCues: ["Did I ask one open question about the present experience?", "Did I leave time to sense an answer before speaking again?"], cues: ['Ask one open question about the immediate body, feeling or meaning.', 'Leave a pause for sensing; follow the answer rather than stacking questions.'], middle: 'Asks an inward-facing question, but narrows the answer, asks several questions at once or fills the pause.', high: 'Asks one simple, open question close to the client’s present experience and allows time to sense an answer.', target: 'Ask one question, then leave a full pause.'},
-    no: {selfCues: ["Stilte jeg ett åpent spørsmål om opplevelsen her og nå?", "Ga jeg tid til å kjenne etter et svar før jeg snakket igjen?"], cues: ['Still ett åpent spørsmål om kropp, følelse eller betydning her og nå.', 'Gi tid til å kjenne etter; følg svaret fremfor å legge flere spørsmål oppå.'], middle: 'Stiller et innoverrettet spørsmål, men begrenser svaret, stiller flere spørsmål samtidig eller fyller pausen.', high: 'Stiller ett enkelt, åpent spørsmål nær klientens opplevelse her og nå, og gir tid til å kjenne etter et svar.', target: 'Still ett spørsmål, og la pausen få plass.'}
+  "en": {
+    "selfCues": [
+      "Did my question fit the experience or focus this client made available?",
+      "Did I leave the answer open rather than supply a motive, feeling or cause?"
+    ],
+    "cues": [
+      "Ask one clear question close to the experience, wish, need or concrete moment.",
+      "Allow not knowing, correction and a change of focus; respect words-only work and limits."
+    ],
+    "middle": "Invites relevant exploration but narrows the answer, assumes a hidden feeling or event, or adds too many demands.",
+    "high": "Offers one fitting question with room for the client’s own answer. Wishes, practical priorities, uncertainty, a concrete clarification and words-only work can fully fit; a new feeling label or bodily focus is not required.",
+    "target": "Ask one fitting question and leave the answer open."
   },
+  "no": {
+    "selfCues": [
+      "Passet spørsmålet til opplevelsen eller fokuset klienten ga tilgang til?",
+      "Lot jeg svaret være åpent fremfor å legge inn et motiv, en følelse eller en årsak?"
+    ],
+    "cues": [
+      "Still ett tydelig spørsmål nær opplevelsen, ønsket, behovet eller det konkrete øyeblikket.",
+      "Gi rom for å ikke vite, korrigere og skifte fokus; respekter ord fremfor kropp og tydelige grenser."
+    ],
+    "middle": "Inviterer til relevant utforskning, men snevrer inn svaret, antar en skjult følelse eller hendelse, eller legger inn for mange krav.",
+    "high": "Stiller ett treffende spørsmål med rom for klientens eget svar. Ønsker, praktiske prioriteringer, usikkerhet, en konkret avklaring og bruk av ord kan passe fullt ut; et nytt følelsesnavn eller kroppslig fokus er ikke nødvendig.",
+    "target": "Still ett spørsmål som passer, og la svaret være åpent."
+  }
+},
   'providing-treatment-rationale': {
     en: {selfCues: ["Did I address the client’s concern before explaining emotion work?", "Did I explain the purpose when useful and respect the choice the client actually made?"], cues: ['Join the client’s concern before explaining the purpose of emotion work.', 'Use plain language about pacing, choice and the client’s own goal.'], middle: 'Explains emotion work accurately, but the explanation is generic or does not address this client’s concern.', high: 'Answers the concern the client actually raises. Explains purpose when asked, keeps benefits realistic and makes pacing clear when needed. A direct scope answer or honoring a clear refusal/practical priority can fully fit the next turn without another pitch.', target: 'Begin with their concern before explaining emotion work.'},
     no: {selfCues: ["Møtte jeg klientens bekymring før jeg forklarte emosjonsarbeidet?", "Forklarte jeg hensikten når det var nyttig, og respekterte jeg valget klienten faktisk tok?"], cues: ['Møt klientens bekymring før du forklarer hensikten med emosjonsarbeidet.', 'Bruk hverdagsspråk om tempo, valgfrihet og klientens eget mål.'], middle: 'Forklarer emosjonsarbeid på en relevant måte, men forklaringen er generell eller møter ikke denne klientens bekymring.', high: 'Møter det klienten faktisk spør om. Forklarer hensikten når det trengs, gir realistiske forventninger og tydeliggjør tempo ved behov. Et direkte svar om rammene eller å respektere et tydelig nei/praktisk ønske kan være et fullgodt neste svar uten en ny begrunnelse.', target: 'Møt bekymringen før jeg forklarer emosjonsarbeidet.'}

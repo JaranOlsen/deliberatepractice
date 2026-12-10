@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Marcus · Company with room to stop",
   "orientation": "Small, non-acute moments about distance, loneliness and choosing contact. No trauma detail or increase in feeling is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -59,7 +59,7 @@
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "bridge": "A wave is hard to name.",
+      "bridge": "Marcus describes numbness and a wave that seems to come from nowhere.",
       "prompt": "Ask one small question, leaving space for not knowing.",
       "text": "[Slow and flat] Most days I am numb and then a wave hits out of nowhere.",
       "suggestion": "As you describe that wave, what do you notice in yourself now?"

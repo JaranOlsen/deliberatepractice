@@ -111,6 +111,26 @@
   },
   {
     "priority": "critical",
+    "id": "dp_exploratory-questions_case-david_08",
+    "skillId": "exploratory-questions",
+    "caseId": "case-david",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "sexual_boundary"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_exploratory-questions_case-marcus_02",
+    "skillId": "exploratory-questions",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_self-disclosure_case-aisha_03",
     "skillId": "self-disclosure",
     "caseId": "case-aisha",

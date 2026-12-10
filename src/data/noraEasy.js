@@ -44,14 +44,14 @@ export const NORA_EASY={
  'exploratory-questions':[
   ['[Puzzled] I went quiet afterwards. I don’t quite know why.','What do you remember from the moment the quiet came?','[Undrende] Jeg ble stille etterpå. Jeg vet ikke helt hvorfor.','Hva husker du fra øyeblikket stillheten kom?'],
   ['[Unsure] Something about Max helping didn’t feel right.','What about the help felt wrong to you?','[Usikker] Noe ved hjelpen fra Max kjentes ikke riktig.','Hva ved hjelpen kjentes feil for deg?'],
-  ['[Thoughtful] The word “really” stayed with me.','What did that word add to the question for you?','[Ettertenksom] Ordet «egentlig» ble med meg.','Hva la det ordet til spørsmålet for deg?'],
-  ['[Quietly] I didn’t want to look at my drawings.','What was it like to see them after that meeting?','[Lavt] Jeg ville ikke se på tegningene mine.','Hvordan var det å se dem etter det møtet?'],
+  ['[Thoughtful] The word “really” stayed with me.','What does that word bring up for you?','[Ettertenksom] Ordet «egentlig» ble med meg.','Hva vekker det ordet i deg?'],
+  ['[Quietly] I didn’t want to look at my drawings.','What do you notice as you remember not wanting to look at your drawings?','[Lavt] Jeg ville ikke se på tegningene mine.','Hva merker du når du husker at du ikke ville se på tegningene dine?'],
   ['[Hesitant] I want Ben to understand something. I don’t know how to say it.','What would you most want him to understand?','[Nølende] Jeg vil at Ben forstår noe. Jeg vet ikke hvordan jeg skal si det.','Hva ville du mest at han forstod?'],
   ['[Reflective] Lina listened differently.','What felt different in how she listened?','[Ettertenksom] Lina lyttet på en annen måte.','Hva kjentes annerledes i måten hun lyttet på?'],
   ['[Uncertain] I keep calling myself oversensitive.','What are you judging yourself for when you use that word?','[Usikker] Jeg kaller meg stadig overfølsom.','Hva dømmer du deg selv for når du bruker det ordet?'],
-  ['[Quietly] I’m not sure what support I wanted from Adam.','What would have felt helpful when you came home?','[Lavt] Jeg vet ikke hvilken støtte jeg ønsket fra Adam.','Hva ville kjentes hjelpsomt da du kom hjem?'],
+  ['[Quietly] I’m not sure what support I wanted from Adam.','What might have felt helpful from Adam, even if you are not sure yet?','[Lavt] Jeg vet ikke hvilken støtte jeg ønsket fra Adam.','Hva kunne vært til hjelp fra Adam, selv om du ikke er sikker ennå?'],
   ['[Thoughtful] I liked talking about the photographs. It mattered somehow.','What mattered about that conversation?','[Ettertenksom] Jeg likte å snakke om bildene. Det betydde noe på et vis.','Hva betydde noe ved den samtalen?'],
-  ['[Frowning] Speaking up feels risky.','What risk feels most important to you?','[Rynker pannen] Å si fra kjennes risikabelt.','Hvilken risiko betyr mest for deg?'],
+  ['[Frowning] Speaking up feels risky.','What feels risky about speaking up?','[Rynker pannen] Å si fra kjennes risikabelt.','Hva kjennes risikabelt ved å si fra?'],
   ['[Hesitant] I want to belong there, but not like this.','What would belonging look like on terms you could accept?','[Nølende] Jeg vil høre til der, men ikke slik.','Hvordan ville tilhørighet se ut på premisser du kunne godta?'],
   ['[Unsure] I can’t tell what I need today.','Which part of the day would you like us to understand first?','[Usikker] Jeg vet ikke hva jeg trenger i dag.','Hvilken del av dagen vil du at vi forstår først?']
  ],

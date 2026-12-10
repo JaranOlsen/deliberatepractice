@@ -3,7 +3,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -15,7 +15,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -27,19 +27,19 @@
     {
       "id": "dp_exploratory-questions_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Sint] Jeg ble sint for at han glemte bursdagen min, og så følte jeg meg teit som brydde meg.",
-      "suggestion": "Når du kaller deg selv teit for å bry deg, hvilken følelse ligger under det?"
+      "suggestion": "Hvordan er det å bli sint og så dømme deg selv for å bry deg?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -51,91 +51,91 @@
     {
       "id": "dp_exploratory-questions_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Panisk] Noen ganger sletter jeg gamle bilder og leter etter dem igjen ti minutter senere.",
-      "suggestion": "Når du ikke klarer å la bildene være borte, hvilken følelse kommer sterkest?"
+      "suggestion": "Hva merker du når du ser for deg at du leter etter de bildene igjen?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Når noen er snille mot meg, vet jeg plutselig ikke hva jeg skal gjøre med det.",
-      "suggestion": "Hva kjenner du når noen er vennlige mot deg og du ikke vet hvordan du skal ta imot det?"
+      "suggestion": "Når noen er snille mot deg og du blir usikker på hva du skal gjøre, hva merker du i deg?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Jeg våkner og glemmer et sekund at han er borte, og så treffer det meg på nytt.",
-      "suggestion": "I det første øyeblikket der du husker, hvilken følelse kommer før du forklarer den?"
+      "suggestion": "Hva merker du i deg når du husker at han er borte?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Jeg blir flau over at jeg fortsatt er så trist, som om sorgen burde hatt utløpsdato.",
-      "suggestion": "Når flauheten sier at sorgen burde vært over, hvilken tristhet ber fortsatt om å bli lagt merke til?"
+      "suggestion": "Hvordan er det å kjenne denne tristheten og samtidig føle at den burde vært over?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Når jeg ser par på butikken, går jeg før jeg begynner å gråte.",
-      "suggestion": "Når du går før tårene kommer, hvilken følelse prøver du å ikke vise?"
+      "suggestion": "Hva merker du i øyeblikket når du ser de parene?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Jeg går over gaten for å slippe å passere kafeen vi pleide å kalle vår.",
-      "suggestion": "Når du ser for deg den kafeen, hvilken følelse kommer før du bestemmer deg for å gå over gaten?"
+      "suggestion": "Hva vekkes i deg når du ser for deg den kafeen?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[Usikker] Jeg fant en restaurant jeg ville prøve. Jeg holdt på å bestille bord, men lukket siden. Jeg vet ikke helt hva som stoppet meg.",
-      "suggestion": "Hva skjer i deg når du ser for deg å gå dit alene?"
+      "suggestion": "Hva merker du nå når du husker at du lukket bestillingssiden?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -149,7 +149,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -161,7 +161,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -173,31 +173,31 @@
     {
       "id": "dp_exploratory-questions_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Sjefen roste teamet, men ikke meg, og jeg klarte ikke å slutte å tenke på det.",
-      "suggestion": "Når du spiller om igjen at du ikke ble nevnt, hvilken følelse kommer tilbake?"
+      "suggestion": "Hva vekkes i deg når du husker rosen til teamet?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Jeg speider etter tegn på respektløshet i møterommet før jeg engang vet hvem som har kommet inn.",
-      "suggestion": "Når du allerede speider etter respektløshet, hvilken følelse forbereder du deg på?"
+      "suggestion": "Hvordan kjennes det i deg når du merker at du speider etter respektløshet i rommet?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -209,7 +209,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -221,7 +221,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -233,55 +233,55 @@
     {
       "id": "dp_exploratory-questions_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Defensiv] Jeg smeller med dører hjemme så ingen hører meg si at jeg ble såret.",
-      "suggestion": "Før døren smeller, hvilken følelse er der som er vanskelig å si høyt?"
+      "suggestion": "Hva merker du i deg når du nå setter ord på at du ble såret?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Når noen ber meg roe meg ned, eksploderer jeg før jeg hører noe mer.",
-      "suggestion": "Når de ordene treffer, hvilken følelse kommer før eksplosjonen?"
+      "suggestion": "Hva skjer i deg når du husker at noen ba deg roe deg ned?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Jeg hater å føle meg svak foran folk, som om alle kan se at jeg mislyktes.",
-      "suggestion": "Når «svak» dukker opp foran folk, hvilken følelse kommer med det å bli sett?"
+      "suggestion": "Hvordan kjennes det å føle seg svak foran andre?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[Anspent] Rapporten ble godkjent uten endringer. Jeg burde vært fornøyd. I stedet brukte jeg kvelden på å sjekke om jeg hadde oversett noe.",
-      "suggestion": "Hva merker du i deg når det ikke er noe igjen å rette?"
+      "suggestion": "Hva merker du i deg når du husker at du sjekket den godkjente rapporten den kvelden?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -295,7 +295,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -307,7 +307,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -319,7 +319,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -331,7 +331,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -343,19 +343,19 @@
     {
       "id": "dp_exploratory-questions_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Jeg holder blikket på bordet så folk ikke skal spørre meg om noe.",
-      "suggestion": "Når det kjennes risikabelt å se opp, hvilken følelse kommer rundt det å bli sett?"
+      "suggestion": "Hvordan er det å holde blikket på bordet så folk ikke skal spørre deg om noe?"
     },
     {
       "id": "dp_exploratory-questions_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -367,19 +367,19 @@
     {
       "id": "dp_exploratory-questions_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Stille] På fester følger jeg med på utgangen før jeg engang vet hvem som er i rommet.",
-      "suggestion": "Når oppmerksomheten går mot utgangen, hvilken følelse prøver du å komme unna?"
+      "suggestion": "Hva merker du i deg når oppmerksomheten går mot utgangen?"
     },
     {
       "id": "dp_exploratory-questions_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -391,7 +391,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -403,19 +403,19 @@
     {
       "id": "dp_exploratory-questions_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Stille] Søndagskveldene kjennes tunge, som om alle andre har et liv som venter på dem.",
-      "suggestion": "Når søndagstyngden kommer, hvilken følelse kommer med tanken på tilhørighet?"
+      "suggestion": "Hvordan kjennes den tyngden på søndagskvelden for deg?"
     },
     {
       "id": "dp_exploratory-questions_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -427,7 +427,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -441,31 +441,31 @@
     {
       "id": "dp_exploratory-questions_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke vite om jeg er trist eller bare nummen.",
-      "suggestion": "Hvordan kjennes det å være så avflatet akkurat nå?"
+      "suggestion": "Hvordan kjennes den dempede følelsen i deg akkurat nå?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Redd] Naboene kranglet i gangen, og jeg brukte resten av kvelden på å late som det ikke var noe.",
-      "suggestion": "Rett under det å late som ingenting, hvilken følelse ligger nærmest?"
+      "suggestion": "Hva merker du i deg når du husker krangelen i gangen?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -477,31 +477,31 @@
     {
       "id": "dp_exploratory-questions_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Flatt og på vakt] Selv mild berøring på skulderen får meg til å skvette før jeg rekker å tenke hvem det er.",
-      "suggestion": "Ved det første skvettet, hva kjenner du før tanken rekker inn?"
+      "suggestion": "Hvordan kjennes det for deg når en lett berøring på skulderen får deg til å skvette?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Fjern] Om kvelden heller jeg opp vin før jeg har bestemt meg for om jeg egentlig vil ha det.",
-      "suggestion": "I sekundet før vinen, hva er du på vei bort fra?"
+      "suggestion": "Hva merker du når du husker at du helte opp vin før du hadde bestemt deg for om du ville ha den?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -513,67 +513,67 @@
     {
       "id": "dp_exploratory-questions_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Langsomt og flatt] Gode nyheter lander flatt, og jeg skjønner ikke hvorfor jeg ikke klarer å glede meg.",
-      "suggestion": "Når gode nyheter lander flatt, hvordan er flatheten fra innsiden?"
+      "suggestion": "Hvordan opplever du det at gode nyheter kjennes så flate?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Fjern] Noen ganger kommer det en sang fra da jeg var gift, og tristheten dukker opp før jeg rekker å slå den av.",
-      "suggestion": "Før du slår av tristheten, hva ber den om?"
+      "suggestion": "Hvordan kjennes den tristheten når du husker at du hørte sangen?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og på vakt] Jeg sier unnskyld for at jeg trenger trøst, som om det er noe jeg kan få kjeft for.",
-      "suggestion": "Idet det å be om trøst kjennes farlig, hva merker du i deg selv?"
+      "suggestion": "Hvordan er det å trenge trøst og føle at du kan få kjeft for å be om det?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Flatt og på vakt] Jeg hopper over alt med krangling og slåssing og sier til folk at jeg bare ikke liker slike filmer.",
-      "suggestion": "Når du ser for deg å si den egentlige grunnen høyt, hvilken følelse kommer først?"
+      "suggestion": "Hvordan er det for deg å komme over krangling eller slåssing i en film?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[På vakt] Venninnen min satt ved siden av meg uten å stille spørsmål. Det var ikke så ubehagelig som jeg hadde ventet. Det er det jeg ikke klarer å forklare.",
-      "suggestion": "Hvordan var det for deg å ha det stille selskapet?"
+      "suggestion": "Hvordan var det å ha venninnen din ved siden av deg uten at hun stilte spørsmål?"
     },
     {
       "id": "dp_exploratory-questions_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -587,7 +587,7 @@
     {
       "id": "dp_exploratory-questions_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -599,43 +599,43 @@
     {
       "id": "dp_exploratory-questions_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Etter en krangel går jeg og tenker på hva jeg burde ha sagt, selv når jeg vet at det bare gjør ting verre.",
-      "suggestion": "Mens svarene fortsetter å komme, hva prøver de å svare på inni deg?"
+      "suggestion": "Hva merker du i deg nå når du tenker på de svarene?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Redd] Hvis jeg trekker meg, føles det som om folk slutter å respektere meg.",
-      "suggestion": "Når respekt kjennes truet, hva kjenner du på det skarpeste stedet?"
+      "suggestion": "Hvordan er det å føle at du kan miste folks respekt hvis du trekker deg?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Jeg ser stadig for meg at gutten min rykket til da jeg hevet stemmen, og jeg vil ikke se rett på det.",
-      "suggestion": "Når du holder bildet av at han rykket til i ett sekund, hvilken følelse kommer opp?"
+      "suggestion": "Vi trenger ikke gå tilbake til det bildet. Hvordan er det å si til meg at du ikke vil se på det?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -647,7 +647,7 @@
     {
       "id": "dp_exploratory-questions_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -659,55 +659,55 @@
     {
       "id": "dp_exploratory-questions_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Defensiv] Faren min pleide å si at følelser gjør menn ubrukelige, og jeg hører det fortsatt når kona mi ber meg snakke.",
-      "suggestion": "Når du hører den gamle regelen nå, hva kjenner du mot deg selv?"
+      "suggestion": "Hva vekkes i deg når du hører den gamle regelen nå?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Sint, med knyttede never] Når en annen mann snakker ned til meg, vet jeg ikke om jeg blir sint eller flau.",
-      "suggestion": "Idet han snakker ned til deg, hva kommer først: sinne, flauhet eller noe annet?"
+      "suggestion": "Hva merker du i den reaksjonen, uten at du trenger å velge mellom sinne og flauhet?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Etter en krangel sier jeg til meg selv at jeg er ferdig med det, men jeg er fortsatt helt påskrudd i timevis.",
-      "suggestion": "Etter at krangelen er over på utsiden, hva går fortsatt inni deg?"
+      "suggestion": "Hvordan er det å fortsatt være så påskrudd etter at du har sagt til deg selv at du er ferdig med det?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Sårbar] Det jeg vil mest, er at familien min skal føle seg trygg med meg.",
-      "suggestion": "Med ordet trygg, hva skjer i deg rundt det ønsket?"
+      "suggestion": "Når du sier at du vil at familien skal føle seg trygg med deg, hva kjenner du i deg?"
     },
     {
       "id": "dp_exploratory-questions_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -719,7 +719,7 @@
     {
       "id": "dp_exploratory-questions_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -733,31 +733,31 @@
     {
       "id": "dp_exploratory-questions_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "text": "[Sliten] Når jeg ber om hjelp, skyller skyld inn og jeg vil ta det tilbake.",
-      "suggestion": "Når skyldfølelsen skyller inn, hva forteller den deg om deg selv?"
+      "text": "[Sliten] Når jeg ber om hjelp, kommer skyldfølelsen skyllende, og jeg vil ta det tilbake.",
+      "suggestion": "Hvordan kjennes det for deg når skyldfølelsen skyller inn?"
     },
     {
       "id": "dp_exploratory-questions_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Skyldpreget] Jeg klager over at ingen hjelper, men jeg gjør også ting om igjen når de prøver.",
-      "suggestion": "Når hjelpen kommer på en måte du ikke kan styre, hva skjer inni deg?"
+      "suggestion": "Hva merker du når noen prøver å hjelpe og du tar deg i å gjøre det om igjen?"
     },
     {
       "id": "dp_exploratory-questions_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -769,7 +769,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -781,7 +781,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -793,7 +793,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -805,7 +805,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -817,31 +817,31 @@
     {
       "id": "dp_exploratory-questions_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Skyldpreget] Jeg drømmer om å bli tatt vare på og føler meg så egoistisk fordi jeg vil det.",
-      "suggestion": "Før egoist-stemmen kommer, hvordan er det å la noen ta vare på deg?"
+      "suggestion": "Hvordan er det å se for deg å bli tatt vare på når du samtidig dømmer deg selv for å ønske det?"
     },
     {
       "id": "dp_exploratory-questions_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Splittet] Jeg sier at det er enklere om jeg gjør det selv, og så bruker jeg kvelden på å være sint for at ingen hjalp.",
-      "suggestion": "Under sinnet etter å ha gjort det selv, hvilken følelse ligger der?"
+      "suggestion": "Hvordan kjennes det sinnet når du husker at du gjorde det selv?"
     },
     {
       "id": "dp_exploratory-questions_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -853,7 +853,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -865,7 +865,7 @@
     {
       "id": "dp_exploratory-questions_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -879,7 +879,7 @@
     {
       "id": "dp_exploratory-questions_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -891,31 +891,31 @@
     {
       "id": "dp_exploratory-questions_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Desperat] Jeg går fra «ikke forlat meg» til «la meg være i fred» på sekunder.",
-      "suggestion": "Rett før det snur, hvilken følelse er for vond å holde seg nær?"
+      "suggestion": "Hvordan er det når du merker at du veksler mellom å ville at noen skal bli, og å ville være i fred?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Desperat] Jeg vet ikke hva jeg føler i dag; alt er for mye og samtidig litt blankt.",
-      "suggestion": "Når det både er for mye og blankt, hvilken følelse er lettest å merke først?"
+      "suggestion": "Hvordan kjennes det for deg akkurat nå at det er både for mye og litt blankt?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -927,19 +927,19 @@
     {
       "id": "dp_exploratory-questions_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "text": "[Panisk] Når jeg snakker om kloring, vil jeg få det til å høres tilfeldig ut så du ikke overreagerer.",
-      "suggestion": "Hvilken følelse kommer opp når du prøver å få det til å høres tilfeldig ut?"
+      "text": "[Panisk] Jeg vil høres avslappet ut når jeg snakker om kloringen, så du ikke overreagerer.",
+      "suggestion": "Før vi går videre, hvordan er det med kloringen eller trangen til å klore akkurat nå?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -951,7 +951,7 @@
     {
       "id": "dp_exploratory-questions_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -963,69 +963,69 @@
     {
       "id": "dp_exploratory-questions_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Desperat] Jeg tester folk etter at de kommer nær, for å se om de bryr seg nok til å bli.",
-      "suggestion": "Når du ser for deg en test, hvilken frykt prøver du å besvare inni deg?"
+      "suggestion": "Hva merker du i deg når du ser for deg at du tester om noen vil bli?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Etter at jeg eksploderer, hater jeg meg selv så mye at jeg nesten ikke holder ut å være i min egen kropp.",
-      "suggestion": "Når selvhatet treffer, hvilken følelse er vanskeligst å være nær?"
+      "suggestion": "Hva skjer i deg akkurat nå når du forteller meg om det selvhatet?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Panisk] På slutten sier jeg ha det som om alt er greit, og så går jeg herfra sint for at jeg trenger deg.",
-      "suggestion": "Hvilken følelse ligger under sinnet når du går?"
+      "suggestion": "Hvordan er det å være sint for at du trenger meg når du går herfra?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[På vakt, så mykere] Jeg vil ikke være avhengig av meningen din. Men da du sa du ikke hadde bestemt for meg, fikk jeg det verre, ikke bedre. Jeg forstår ikke det.",
-      "suggestion": "Hva var vanskeligst å høre i at jeg ikke hadde bestemt for deg?"
+      "suggestion": "Hvordan var det for deg etter at jeg sa at jeg ikke hadde bestemt for deg?"
     },
     {
       "id": "dp_exploratory-questions_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "case_matrix_expansion"
       ],
       "text": "[Fort, så med en pause] Jeg ville sende enda en melding, men lot være. Alle kaller det framgang. Jeg prøver fortsatt å finne ut hva jeg satt igjen med.",
-      "suggestion": "Hva merker du i følelsen som ble igjen da du la fra deg mobilen?"
+      "suggestion": "Hva merker du i deg nå når du husker at du lot være å sende enda en melding?"
     }
   ],
   "case-david": [
     {
       "id": "dp_exploratory-questions_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1037,43 +1037,43 @@
     {
       "id": "dp_exploratory-questions_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Kontrollert] Hvis jeg ikke vinner, føler jeg meg hul, som om det ikke er noe fast under meg.",
-      "suggestion": "Når seieren ikke er der, hvilken følelse følger med den tomheten?"
+      "suggestion": "Hvordan kjennes den tomheten for deg?"
     },
     {
       "id": "dp_exploratory-questions_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Defensiv] Jeg begynner å ramse opp prestasjoner når jeg føler meg dømt av kona mi.",
-      "suggestion": "Hvilken følelse prøver du å ikke vise når du ramser opp prestasjoner?"
+      "suggestion": "Hvordan er det å føle seg dømt av kona når du begynner å ramse opp prestasjoner?"
     },
     {
       "id": "dp_exploratory-questions_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Kontrollert] Ros fra sjefen føles godt i et sekund, og så begynner jeg å lure på hva han vil.",
-      "suggestion": "Når ros går over i mistenksomhet, hvilken følelse begynner å bevege seg inni deg?"
+      "suggestion": "Hvordan er det å kjenne at rosen gjør godt og så begynne å lure på hva han vil?"
     },
     {
       "id": "dp_exploratory-questions_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1085,19 +1085,19 @@
     {
       "id": "dp_exploratory-questions_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Unnvikende] Når samtalen blir følelsesladet, sjekker jeg telefonen så jeg slipper å se blottstilt ut.",
-      "suggestion": "Når du strekker deg etter telefonen, hvilken følelse beveger du deg bort fra?"
+      "suggestion": "Hvordan er det å sjekke telefonen for å slippe å virke blottstilt?"
     },
     {
       "id": "dp_exploratory-questions_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1109,31 +1109,31 @@
     {
       "id": "dp_exploratory-questions_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Fjern] Siden affæren klarer jeg ikke vite om jeg føler skyld, eller bare irritasjon over at alle stadig tar det opp.",
-      "suggestion": "Når skyld og irritasjon ligger så tett, hva legger du merke til inni deg?"
+      "suggestion": "Hva merker du i deg når du prøver å finne ut hva du føler rundt at affæren blir tatt opp?"
     },
     {
       "id": "dp_exploratory-questions_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Jeg vil at noen skal legge merke til det jeg gjør uten at jeg må tigge om anerkjennelse.",
-      "suggestion": "Når anerkjennelsen ikke kommer, hvilken følelse kommer opp?"
+      "suggestion": "Hvordan er det for deg å ønske den anerkjennelsen?"
     },
     {
       "id": "dp_exploratory-questions_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_exploratory-questions_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1157,7 +1157,7 @@
     {
       "id": "dp_exploratory-questions_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_exploratory-questions_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1183,19 +1183,19 @@
     {
       "id": "dp_exploratory-questions_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Hyperårvåken] Etter mareritt vet jeg ikke hva som er virkelig nok til å snakke om, og hva jeg bør la ligge.",
-      "suggestion": "Mens du avgjør hva du skal la ligge, hva skjer inni deg?"
+      "suggestion": "Hvordan er det å ikke vite hva du skal snakke om, og hva du skal la ligge?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1207,31 +1207,31 @@
     {
       "id": "dp_exploratory-questions_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Lav stemme] Etter mørkets frembrudd vet jeg ikke om stillheten er fredelig eller om den lukker seg rundt meg.",
-      "suggestion": "Hva skjer inni deg når stillheten går fra fredelig til å lukke seg rundt deg?"
+      "suggestion": "Hva merker du i deg når du ser for deg den stillheten etter at det har blitt mørkt?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Lav stemme] Jeg sitter i bilen etter jobb fordi det å gå opp betyr å være alene med det som er der.",
-      "suggestion": "Hvilken følelse venter når du ser for deg å åpne døra til leiligheten?"
+      "suggestion": "Hva vekkes i deg når du ser for deg å gå opp?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_exploratory-questions_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1255,31 +1255,31 @@
     {
       "id": "dp_exploratory-questions_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Hyperårvåken] Plutselige lyder i trappeoppgangen får meg til å skvette, og så speider jeg etter fare.",
-      "suggestion": "Rett etter at du skvetter, hvilken følelse tar over?"
+      "suggestion": "Hva merker du nå når du husker den plutselige lyden og at du skvatt?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Stille og på vakt] Jeg husker ikke sist jeg lo ordentlig uten å stoppe meg selv.",
-      "suggestion": "Når du sier at du ikke husker sist du lo ordentlig, hvilken følelse kommer nærmest overflaten?"
+      "suggestion": "Hvordan er det å ikke huske sist du lo ordentlig uten å stoppe deg selv?"
     },
     {
       "id": "dp_exploratory-questions_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_exploratory-questions_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1303,7 +1303,7 @@
     {
       "id": "dp_exploratory-questions_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -1317,7 +1317,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1329,7 +1329,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1341,19 +1341,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg sier at det går fint når Emma spør. Det kommer før jeg rekker å tenke.",
-      "suggestion": "Hva merker du rett før du sier at det går fint?",
+      "suggestion": "Hva merker du når du hører deg selv si at det går fint?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1365,7 +1365,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1377,31 +1377,31 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Undrende] Frokosten klarer jeg. Middagen er annerledes på et vis.",
-      "suggestion": "Hva kjennes annerledes med å sette seg til middag?",
+      "suggestion": "Hva kjennes annerledes ved middag enn ved frokost?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Det gjorde noe med meg å høre den sangen.",
-      "suggestion": "Hva la du merke til da sangen begynte?",
+      "suggestion": "Hva merker du når du husker at du hørte den sangen?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1413,7 +1413,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1425,7 +1425,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1437,31 +1437,31 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Huset kjennes rart når jeg har hatt en fin dag.",
-      "suggestion": "Hva kjennes rart med å komme hjem etter en fin dag?",
+      "suggestion": "Hva kjennes rart med huset når du har hatt en fin dag?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Tar en pause] Jeg vil at noe skal være annerledes, men jeg vet ikke hva.",
-      "suggestion": "Hvis vi tar én vanlig kveld, hva ville du ønske mer plass til?",
+      "suggestion": "Når du sier at du vil at noe skal være annerledes, hva dukker opp, selv om det er uklart?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1473,7 +1473,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1485,19 +1485,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Lettelsen og skylden virker viklet inn i hverandre.",
-      "suggestion": "Hvis vi tar lettelsen først, hva var du lettet over å slippe?",
+      "suggestion": "Hvis vi blir ved lettelsen et øyeblikk, hvordan kjennes den for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1509,19 +1509,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Rynker pannen] «Å gå videre» høres feil ut. Jeg kan ikke helt si hvorfor.",
-      "suggestion": "Hva virker det som om de ordene ber deg legge igjen?",
+      "suggestion": "Hva kjennes feil med ordene «å gå videre»?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1533,19 +1533,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Tar en pause] Jeg var sint på bildet. Så syntes jeg det var helt tullete.",
-      "suggestion": "Før du dømmer det, hva handlet sinnet om i det øyeblikket?",
+      "suggestion": "Hvordan var det å være sint på bildet og så synes at det var helt tullete?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1557,7 +1557,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1569,7 +1569,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1581,19 +1581,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Ettertenksomt] Huset kjennes både kjent og ikke mitt.",
-      "suggestion": "Hva kjennes kjent, og hva kjennes mindre ditt nå?",
+      "suggestion": "Hvordan er det at huset kjennes både kjent og ikke ditt?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1605,19 +1605,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Bestemt] Det er ikke skyld, ikke helt. Ikke gi meg et nytt navn ennå.",
-      "suggestion": "Hva vil du at jeg forstår om det før vi leter etter et navn?",
+      "suggestion": "Hva vil du at jeg skal forstå om det, uten at jeg gir det et nytt navn?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1629,7 +1629,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1641,7 +1641,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1653,7 +1653,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1665,19 +1665,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Nølende] Jeg vet ikke om jeg savner henne eller den jeg var sammen med henne.",
-      "suggestion": "Hva kjennes forskjellig mellom de to formene for savn?",
+      "suggestion": "Hvordan er det å være usikker på hva du savner?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1689,7 +1689,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1701,7 +1701,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1713,7 +1713,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1725,7 +1725,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1737,13 +1737,13 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Usikkert] Jeg vet ikke om det finnes en følelse å avdekke. Jeg er bare sliten.",
-      "suggestion": "Hva ville være mest nyttig med den slitenheten i dag?",
+      "suggestion": "Hva ville vært til hjelp med slitenheten i dag?",
       "difficulty": "hard"
     }
   ],
@@ -1751,7 +1751,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1763,19 +1763,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Å legge fra meg blyanten kjennes annerledes enn å stoppe andre oppgaver.",
-      "suggestion": "Hva er annerledes ved å avslutte tegningen?",
+      "suggestion": "Hva kjennes annerledes ved å legge fra deg blyanten?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1787,7 +1787,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1799,19 +1799,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Nølende] Jeg vil be Ella om noe. Jeg vet ikke hva.",
-      "suggestion": "Hva skulle du ønske var annerledes når hun kommer på besøk?",
+      "suggestion": "Hva dukker opp når du tenker på å be Ella om noe?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1823,7 +1823,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1835,7 +1835,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1847,7 +1847,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1859,7 +1859,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1871,7 +1871,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1883,7 +1883,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1895,43 +1895,43 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Nøler] Jeg sa takk, men noe strammet seg mellom oss.",
-      "suggestion": "Hva skjedde for deg mens du takket ham?",
+      "suggestion": "Hva skjedde for deg mens du sa takk?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg ville ikke at tilbudet skulle slutte. Bare ... noe ved måten det kom på.",
-      "suggestion": "Hva ved måten han tilbød seg på, kjentes vanskelig?",
+      "suggestion": "Hva la du merke til ved måten tilbudet kom på?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Smiler svakt] Jeg kalte tegningen «god nok» veldig fort.",
-      "suggestion": "Hva skjedde rett før du kalte den god nok?",
+      "suggestion": "Hvordan er det å høre deg selv kalle tegningen god nok?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1943,31 +1943,31 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Ettertenksom] Jeg vet ikke om jeg ønsket selskap eller hjelp den kvelden.",
-      "suggestion": "Hva ville du mest at Alex skulle forstå om den kvelden?",
+      "suggestion": "Hva merker du når du husker den kvelden, uten at du trenger å velge mellom selskap og hjelp?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Urolig] Jeg får skyldfølelse etter en god dag, og det gir ingen mening.",
-      "suggestion": "Hva tar du deg i å si til deg selv etter en god dag?",
+      "suggestion": "Hvordan kjennes den skyldfølelsen etter en god dag for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1979,19 +1979,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Tar en pause] Jeg sa at jeg ikke hadde noe imot å gi fra meg omvisningen. Jeg vet ikke om jeg mente det.",
-      "suggestion": "Hvilken del av å gi den fra deg hadde du noe imot?",
+      "suggestion": "Hva merker du når du lurer på om du mente at du ikke hadde noe imot det?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2003,7 +2003,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2015,7 +2015,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2027,7 +2027,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2039,7 +2039,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2051,7 +2051,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2063,7 +2063,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2075,7 +2075,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2087,7 +2087,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2099,7 +2099,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2111,19 +2111,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Urolig] Jeg vet hva jeg ville at han sluttet med. Jeg er mindre sikker på hva jeg ville ha i stedet.",
-      "suggestion": "Hva ville ha gjort øyeblikket annerledes nok?",
+      "suggestion": "Hva dukker opp når du lurer på hva du ønsket i stedet?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2135,19 +2135,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Smiler svakt] Det kjentes som å være meg, men jeg kan ikke gi deg en inspirerende fortelling om det.",
-      "suggestion": "Hvilken vanlig detalj gjorde at det kjentes som å være deg?",
+      "suggestion": "Hvordan var det for deg å kjenne deg som deg selv?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2159,19 +2159,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Rosen plaget meg, selv om noe av den var sant.",
-      "suggestion": "Hvilken del stemte, og hvor sluttet den å passe?",
+      "suggestion": "Hvordan var det å få ros som delvis stemte, og likevel kjenne at den plaget deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2185,7 +2185,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2197,7 +2197,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2209,31 +2209,31 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Ettertenksom] Ordet «egentlig» ble med meg.",
-      "suggestion": "Hva la det ordet til spørsmålet for deg?",
+      "suggestion": "Hva vekker det ordet i deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg ville ikke se på tegningene mine.",
-      "suggestion": "Hvordan var det å se dem etter det møtet?",
+      "suggestion": "Hva merker du når du husker at du ikke ville se på tegningene dine?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2245,7 +2245,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2257,7 +2257,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2269,19 +2269,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg vet ikke hvilken støtte jeg ønsket fra Adam.",
-      "suggestion": "Hva ville kjentes hjelpsomt da du kom hjem?",
+      "suggestion": "Hva kunne vært til hjelp fra Adam, selv om du ikke er sikker ennå?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2293,19 +2293,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Rynker pannen] Å si fra kjennes risikabelt.",
-      "suggestion": "Hvilken risiko betyr mest for deg?",
+      "suggestion": "Hva kjennes risikabelt ved å si fra?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2317,7 +2317,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2329,31 +2329,31 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Nøler] Jeg var glad Max sa noe. Så ville jeg forsvinne.",
-      "suggestion": "Hva endret seg mens han fortsatte å snakke?",
+      "suggestion": "Hva endret seg for deg mellom å være glad for at han sa noe, og å ville forsvinne?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg vet at ordene var feil. Jeg vet mindre om hvorfor jeg ikke kunne jobbe etterpå.",
-      "suggestion": "Hva kom frem da du vendte tilbake til tegningene?",
+      "suggestion": "Hva merker du når du husker at du ikke kunne jobbe etterpå?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2365,7 +2365,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2377,19 +2377,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg sa at jeg ikke trengte noe fra Adam. Det var ikke helt sant.",
-      "suggestion": "Hva ønsket du som var vanskelig å be om?",
+      "suggestion": "Hva merker du nå når du hører deg selv si at du ikke trengte noe fra Adam?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2401,31 +2401,31 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Urolig] Jeg vil bli hørt, men ikke i det møtet.",
-      "suggestion": "Hva gjør det møtet til feil sted for deg?",
+      "suggestion": "Hvordan er det å ville bli hørt og samtidig ikke ønske at det skjer i det møtet?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Ettertenksom] Jeg likte å bli spurt om bildene mer enn ventet.",
-      "suggestion": "Hva var annerledes ved å bli spurt om det?",
+      "suggestion": "Hvordan var det å bli spurt om bildene?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2437,43 +2437,43 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Rynker pannen] Jeg vil ha æren, men blir urolig når jeg ser for meg kunngjøringen.",
-      "suggestion": "Hvilken del av kunngjøringen gjør deg urolig?",
+      "suggestion": "Hvordan kjennes uroen når du ser for deg kunngjøringen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg er mindre sint på Lina, men forklarer fortsatt til henne.",
-      "suggestion": "Hva håper du den neste forklaringen gir deg?",
+      "suggestion": "Hva merker du i deg når du fortsetter å forklare for Lina?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Nølende] Å slutte er en tanke, ikke en plan. Men den betyr noe.",
-      "suggestion": "Hva gir den tanken deg når den kommer?",
+      "suggestion": "Hva betyr tanken om å slutte for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2485,31 +2485,31 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Retter] «Å ikke høre til» er ikke helt det. Jeg vet at jeg hører til.",
-      "suggestion": "Hva mangler det uttrykket om opplevelsen din?",
+      "suggestion": "Hva er det ved opplevelsen din som det uttrykket ikke fanger?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg takket Max og unngikk ham etterpå. Jeg har ingen ryddig grunn.",
-      "suggestion": "Hva husker du at du ønsket rett etter at du takket ham?",
+      "suggestion": "Hva merker du når du husker at du takket ham og senere unngikk ham?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2521,7 +2521,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2533,7 +2533,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2545,19 +2545,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg ønsket svaret fra Ben. Så ville jeg ikke høre det.",
-      "suggestion": "Hva endret seg da muligheten for et svar kom nærmere?",
+      "suggestion": "Hva endret seg for deg mellom å ønske svaret hans og å ikke ville høre det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2569,19 +2569,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Nølende] Å bli og å slutte kjennes begge feil på ulike måter.",
-      "suggestion": "Hvilken kostnad vil du at vi forstår først?",
+      "suggestion": "Hva vil du at vi først skal forstå om at både det å bli og det å slutte kjennes feil?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2593,7 +2593,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -2605,7 +2605,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"

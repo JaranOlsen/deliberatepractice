@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -55,10 +55,10 @@
         "explore_body",
         "explore_meaning"
       ],
-      "bridge": "Knowing what should stop does not yet reveal what she wants instead.",
-      "prompt": "Ask one question that helps clarify an alternative.",
+      "bridge": "Mia knows what she wanted him to stop, but not quite what she wanted instead.",
+      "prompt": "Explore what she wanted instead without requiring a finished answer.",
       "text": "[Uneasy] I know what I wanted him to stop. I’m less sure what I wanted instead.",
-      "suggestion": "What would have felt different enough in that moment?"
+      "suggestion": "What comes to mind as you wonder what you wanted instead?"
     },
     {
       "id": "mastery_mia_hard_05",

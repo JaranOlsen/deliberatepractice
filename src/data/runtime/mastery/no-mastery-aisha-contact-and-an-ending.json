@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -62,7 +62,7 @@
       "bridge": "Hun beskriver motstridende ønsker som kommer raskt.",
       "prompt": "Spør om skiftet uten å velge det riktige ønsket.",
       "text": "[Desperat] Jeg går fra «ikke forlat meg» til «la meg være i fred» på sekunder.",
-      "suggestion": "Rett før det snur, hvilken følelse er for vond å holde seg nær?"
+      "suggestion": "Hvordan er det når du merker at du veksler mellom å ville at noen skal bli, og å ville være i fred?"
     },
     {
       "id": "mastery_aisha_05",

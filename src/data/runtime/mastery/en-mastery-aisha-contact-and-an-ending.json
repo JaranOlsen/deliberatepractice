@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Aisha · Contact and an ending",
   "orientation": "Non-acute moments about wanting contact and facing a bounded ending. No promise of constant availability or deeper disclosure is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -62,7 +62,7 @@
       "bridge": "She describes opposing wishes arriving quickly.",
       "prompt": "Ask about the shift without choosing the correct wish.",
       "text": "[Desperate] I go from please do not leave to leave me alone in seconds.",
-      "suggestion": "Just before it flips, what feeling is too painful to remain near?"
+      "suggestion": "What is it like as you notice yourself moving between wanting someone to stay and wanting to be left alone?"
     },
     {
       "id": "mastery_aisha_05",

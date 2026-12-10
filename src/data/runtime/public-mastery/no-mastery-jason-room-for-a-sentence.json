@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -59,7 +59,7 @@
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "bridge": "Jason husker ansiktene som ventet.",
+      "bridge": "Jason husker følelsen av at alle ventet.",
       "prompt": "Still ett lite, åpent spørsmål.",
       "text": "[Stille] Når det er min tur til å snakke, mister jeg setningen, og det virker som om alle venter.",
       "suggestion": "Når det virker som om alle venter, hvilken følelse dukker opp?"

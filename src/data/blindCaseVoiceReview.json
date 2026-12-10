@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T16:56:24.375Z",
-  "revision": "2026-12-10-v15",
+  "generatedAt": "2026-12-10T22:12:42.302Z",
+  "revision": "2026-12-10-v16",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -345,11 +345,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Tired] When I ask for help, guilt rushes in and I want to take it back.",
-            "response": "As guilt rushes in, what does it tell you about yourself?"
+            "response": "What is that rush of guilt like for you?"
           },
           "no": {
-            "statement": "[Sliten] Når jeg ber om hjelp, skyller skyld inn og jeg vil ta det tilbake.",
-            "response": "Når skyldfølelsen skyller inn, hva forteller den deg om deg selv?"
+            "statement": "[Sliten] Når jeg ber om hjelp, kommer skyldfølelsen skyllende, og jeg vil ta det tilbake.",
+            "response": "Hvordan kjennes det for deg når skyldfølelsen skyller inn?"
           }
         },
         {
@@ -430,11 +430,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Guarded] My friend sat beside me without asking questions. I didn't mind it as much as I expected. That's the bit I can't explain.",
-            "response": "What was that quiet company like for you?"
+            "response": "What was it like to have your friend beside you without being asked questions?"
           },
           "no": {
             "statement": "[På vakt] Venninnen min satt ved siden av meg uten å stille spørsmål. Det var ikke så ubehagelig som jeg hadde ventet. Det er det jeg ikke klarer å forklare.",
-            "response": "Hvordan var det for deg å ha det stille selskapet?"
+            "response": "Hvordan var det å ha venninnen din ved siden av deg uten at hun stilte spørsmål?"
           }
         }
       ]

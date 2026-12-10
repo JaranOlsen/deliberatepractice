@@ -18,8 +18,8 @@ export const AI_ANCHORS = {
     1: 'Does not invite exploration of the present experience; dismisses, advises, interrogates or changes the subject.',
     2: 'Attempts exploration but directs the answer, asks for explanation rather than experience, or stacks several questions.',
     3: 'Asks an inward-facing question, but narrows the answer or asks several questions at once.',
-    4: 'Asks one open question about the immediate feeling, body or meaning with only minor complexity or distance from the moment.',
-    5: 'Asks one simple, fitting, open question close to the client’s present experience, allowing their own answer rather than supplying it.'
+    4: "Asks one fitting question about the client’s experience, meaning, wish or need, or a relevant concrete moment, with only minor complexity or imprecision.",
+    5: "Offers one clear, fitting question to explore the client’s experience, meaning, wish or need, or clarify the concrete moment needed for that exploration. Leaves room for uncertainty, mixed or ordinary positive experience and correction, without supplying a motive, hidden feeling or unreported event. A feeling label, bodily focus, precise before-action emotion or new insight is not required. A short acknowledgment before the question, a collaborative choice of focus, words-only work, or an indicated first safety/contact clarification can fully fit the turn. Respect a clear limit by pausing or changing focus when called for; do not demand another inward question. Written words do not establish an actual pause, client impact or a complete assessment."
   },
   'empathic-affirmation-validation': {
     1: 'Dismisses, shames or argues with the feeling, or endorses harmful action as validation.',

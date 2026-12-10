@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T16:56:24.375Z",
-  "revision": "2026-12-10-v15",
+  "generatedAt": "2026-12-10T22:12:42.302Z",
+  "revision": "2026-12-10-v16",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -164,7 +164,7 @@
           },
           "no": {
             "statement": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke vite om jeg er trist eller bare nummen.",
-            "response": "Hvordan kjennes det å være så avflatet akkurat nå?"
+            "response": "Hvordan kjennes den dempede følelsen i deg akkurat nå?"
           }
         },
         {
