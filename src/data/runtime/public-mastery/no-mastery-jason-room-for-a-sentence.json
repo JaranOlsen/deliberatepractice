@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -146,7 +146,7 @@
       "bridge": "En annen dag rommer å bli husket på jobb.",
       "prompt": "Speil det gode øyeblikket uten å gjøre det større.",
       "text": "[Glad] En på jobben husket noe jeg fortalte forrige uke. Jeg ble glad for at personen husket meg. Det gjorde dagen lettere.",
-      "suggestion": "Det gjorde deg glad å bli husket, og du kjente deg litt mer til rette."
+      "suggestion": "Det gjorde deg glad å bli husket, og dagen kjentes lettere."
     },
     {
       "id": "mastery_jason_11",

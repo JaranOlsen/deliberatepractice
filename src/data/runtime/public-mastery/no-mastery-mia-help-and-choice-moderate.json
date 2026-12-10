@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -20,7 +20,7 @@
       "bridge": "Hjelp fra Alex vekker takknemlighet og en tapt mulighet til å svare.",
       "prompt": "Speil begge betydningene av hjelpen.",
       "text": "[Smiler svakt] Alex mener det godt. Jeg er takknemlig helt til han begynner å svare for meg.",
-      "suggestion": "Du ønsker omsorgen hans, og mister noe viktig når ditt eget svar blir erstattet."
+      "suggestion": "Du setter pris på omsorgen hans, og det slutter å kjennes godt når han begynner å svare for deg."
     },
     {
       "id": "mastery_mia_moderate_02",
@@ -134,10 +134,10 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Et annet øyeblikk viser hva det koster at tilbudene stopper helt.",
-      "prompt": "Speil valget hun ønsket og hjelpen hun savner.",
+      "bridge": "Et annet øyeblikk handler om at Alex har sluttet å tilby hjelp.",
+      "prompt": "Speil endringen og følelsene hennes uten å bestemme hvilken hjelp hun ønsker nå.",
       "text": "[Sint, så skyldfull] Jeg ville at Alex lot plantene være. Nå tilbyr han seg ikke i det hele tatt.",
-      "suggestion": "Du ville få velge om den hjelpen, og savner nå at den blir tilbudt."
+      "suggestion": "Du ville at han skulle la plantene være, og nå får du dårlig samvittighet fordi han ikke tilbyr seg i det hele tatt."
     },
     {
       "id": "mastery_mia_moderate_11",

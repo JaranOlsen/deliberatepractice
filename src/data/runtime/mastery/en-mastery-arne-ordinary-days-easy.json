@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -134,10 +134,10 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Another moment brings the exhaustion of caregiving into view.",
+      "bridge": "Another moment concerns relief after the night-time listening ended.",
       "prompt": "Reflect the relief and guilt without deciding what they prove.",
       "text": "[Hesitant] I felt relieved not to listen for her at night anymore. Then I felt guilty.",
-      "suggestion": "The constant listening could stop, and guilt arrived alongside that relief."
+      "suggestion": "You felt relieved to no longer listen for her at night, then guilty about that relief."
     },
     {
       "id": "mastery_arne_easy_11",

@@ -3,7 +3,7 @@
     {
       "id": "dp_empathic-understanding_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -14,7 +14,7 @@
     {
       "id": "dp_empathic-understanding_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -25,7 +25,7 @@
     {
       "id": "dp_empathic-understanding_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -36,7 +36,7 @@
     {
       "id": "dp_empathic-understanding_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -47,18 +47,18 @@
     {
       "id": "dp_empathic-understanding_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Sad] Mornings are the worst. I wake up for one second before remembering he is gone, and then everything feels heavy.",
-      "suggestion": "The morning starts with that heavy remembering that he is gone."
+      "suggestion": "For a moment you forget, then remembering he is gone makes the morning feel so heavy."
     },
     {
       "id": "dp_empathic-understanding_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -69,29 +69,29 @@
     {
       "id": "dp_empathic-understanding_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Softly] I fill the day with errands and little tasks so I do not think, and then at night there is nothing left to distract me.",
-      "suggestion": "The busyness holds things off, and the loneliness catches up at night."
+      "suggestion": "You try to keep the thoughts away through the day, and the nights sound harder without anything left to distract you."
     },
     {
       "id": "dp_empathic-understanding_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] When friends ask how I am, I make a joke or change the subject because I do not want to be the heavy one again.",
-      "suggestion": "You hide the heaviness so you do not become the heavy one again."
+      "suggestion": "You worry about being a burden to your friends again, so you joke or change the subject."
     },
     {
       "id": "dp_empathic-understanding_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -102,18 +102,18 @@
     {
       "id": "dp_empathic-understanding_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Softly] Part of me keeps going over conversations, trying to find the moment he decided I was not worth staying with.",
-      "suggestion": "You keep searching for the moment he stopped wanting to stay."
+      "suggestion": "You keep searching those conversations, with the painful feeling that you were not worth staying for."
     },
     {
       "id": "dp_empathic-understanding_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "case_matrix_expansion"
@@ -124,7 +124,7 @@
     {
       "id": "dp_empathic-understanding_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "case_matrix_expansion"
@@ -137,7 +137,7 @@
     {
       "id": "dp_empathic-understanding_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -148,7 +148,7 @@
     {
       "id": "dp_empathic-understanding_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -159,7 +159,7 @@
     {
       "id": "dp_empathic-understanding_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -170,7 +170,7 @@
     {
       "id": "dp_empathic-understanding_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -181,7 +181,7 @@
     {
       "id": "dp_empathic-understanding_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -192,7 +192,7 @@
     {
       "id": "dp_empathic-understanding_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -203,18 +203,18 @@
     {
       "id": "dp_empathic-understanding_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Firm] My wife's tone changes a little, and I am already bracing before I know what she is actually trying to say.",
-      "suggestion": "Her tone makes you brace before you even know what she means."
+      "suggestion": "At a small change in her tone, you are already bracing, before you know what she means."
     },
     {
       "id": "dp_empathic-understanding_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -225,29 +225,29 @@
     {
       "id": "dp_empathic-understanding_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Tense] I tell myself I am only holding people to a standard, but underneath that I feel accused and cornered.",
-      "suggestion": "You call it holding standards, and underneath you feel accused."
+      "suggestion": "You tell yourself you are holding people to a standard, while feeling accused and cornered."
     },
     {
       "id": "dp_empathic-understanding_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] At night I replay what I said to my wife, especially the look on her face, and I feel awful.",
-      "suggestion": "At night you replay her face and feel awful about what happened."
+      "suggestion": "At night, you replay what you said and the look on her face, feeling ashamed."
     },
     {
       "id": "dp_empathic-understanding_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "case_matrix_expansion"
@@ -258,7 +258,7 @@
     {
       "id": "dp_empathic-understanding_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "case_matrix_expansion"
@@ -271,7 +271,7 @@
     {
       "id": "dp_empathic-understanding_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -282,7 +282,7 @@
     {
       "id": "dp_empathic-understanding_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -293,7 +293,7 @@
     {
       "id": "dp_empathic-understanding_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -304,29 +304,29 @@
     {
       "id": "dp_empathic-understanding_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] When someone compliments my work, I smile, but inside I wait for them to realize they were wrong.",
-      "suggestion": "The compliment does not land, and you expect it to be taken back."
+      "suggestion": "Even as you smile at the compliment, you are waiting for them to decide they were wrong about your work."
     },
     {
       "id": "dp_empathic-understanding_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] I rewrote a simple text six times today because every version sounded weird once I looked at it.",
-      "suggestion": "Even a simple text turns into anxiety and second-guessing."
+      "suggestion": "You feel so unsure of how the message will come across that none of the versions seems right."
     },
     {
       "id": "dp_empathic-understanding_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -337,7 +337,7 @@
     {
       "id": "dp_empathic-understanding_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -348,18 +348,18 @@
     {
       "id": "dp_empathic-understanding_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] In groups I go quiet so fast, and then I feel outside the circle even before anyone has left me out.",
-      "suggestion": "You go quiet and feel outside the group before anyone has said anything."
+      "suggestion": "You go quiet so quickly, and feel outside the group before anyone has actually left you out."
     },
     {
       "id": "dp_empathic-understanding_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
@@ -370,18 +370,18 @@
     {
       "id": "dp_empathic-understanding_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] Sunday nights are hard because I realize no one is expecting to hear from me before the week starts again.",
-      "suggestion": "Sunday nights leave you painfully aware that no one is waiting to hear from you."
+      "suggestion": "Sunday nights feel lonely, with that sense that no one is expecting to hear from you."
     },
     {
       "id": "dp_empathic-understanding_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "case_matrix_expansion"
@@ -392,20 +392,20 @@
     {
       "id": "dp_empathic-understanding_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling",
         "case_matrix_expansion"
       ],
       "text": "[Pleased] Someone at work remembered something I'd told them last week. I felt glad they remembered me. It made the day easier.",
-      "suggestion": "Being remembered made you feel glad and helped you feel a little more at ease."
+      "suggestion": "It made you glad to be remembered, and the day felt easier."
     }
   ],
   "case-arne": [
     {
       "id": "dp_empathic-understanding_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -416,7 +416,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -427,7 +427,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -438,7 +438,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -449,7 +449,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -460,7 +460,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -471,18 +471,18 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Hesitant] I felt relieved not to listen for her at night anymore. Then I felt guilty.",
-      "suggestion": "The constant listening could stop, and guilt arrived alongside that relief.",
+      "suggestion": "You felt relieved to no longer listen for her at night, then guilty about that relief.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -493,7 +493,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -504,7 +504,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -515,7 +515,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -526,7 +526,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -537,7 +537,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -548,29 +548,29 @@
     {
       "id": "dp_empathic-understanding_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Briskly] I fixed the gate. Good job, really. Then I had nowhere to put the good feeling.",
-      "suggestion": "There was satisfaction in the work, and loneliness where sharing it with her used to be.",
+      "suggestion": "You felt pleased with the job, then as if that good feeling had nowhere to go.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Looks down] I want Emma to visit, but I spend the visit telling her I’m managing.",
-      "suggestion": "You want her close, and showing you’re managing makes it hard to let her see that need.",
+      "suggestion": "You want her company, yet spend the visit talking about how you are managing.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -581,29 +581,29 @@
     {
       "id": "dp_empathic-understanding_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] Tom’s jokes helped. Then I felt I’d left Eva out of the afternoon.",
-      "suggestion": "Enjoying Tom’s company felt good, then seemed to put your connection with Eva at risk.",
+      "suggestion": "Tom’s jokes helped, then you felt as though Eva had been left out of the afternoon.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Careful] I don’t miss those hospital nights. I miss her. I need that understood.",
-      "suggestion": "You miss Eva, while you don’t want those exhausting nights back. You want room for that distinction.",
+      "suggestion": "You miss Eva, not those hospital nights, and you want me to hear the difference.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -614,18 +614,18 @@
     {
       "id": "dp_empathic-understanding_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Hesitant] A day without thinking about her would frighten me. I also wish for one.",
-      "suggestion": "You want some ease, and worry that ease might mean losing something of her.",
+      "suggestion": "You both wish for a day without thinking about her and feel frightened by the thought of it.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -636,7 +636,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -647,7 +647,7 @@
     {
       "id": "dp_empathic-understanding_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -658,84 +658,84 @@
     {
       "id": "dp_empathic-understanding_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] Sometimes the sadness is easier than deciding what I want now.",
-      "suggestion": "Sadness is familiar; figuring out what you want in this changed life feels uncertain too.",
+      "suggestion": "Sometimes staying with sadness feels easier than deciding what you want now.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Firmly] The quiet was good. Don’t turn that into wanting her gone.",
-      "suggestion": "The quiet gave you something you needed. That is different from wanting Eva gone, and you need the distinction heard.",
+      "suggestion": "Liking the quiet is different from wanting Eva gone. You want that distinction understood.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Watchful] I moved the coat, then put it back. It felt wrong there. I can’t tell you why.",
-      "suggestion": "Something felt wrong about moving it, though the meaning isn’t clear yet. We can leave that open.",
+      "suggestion": "It felt wrong in the new place, and you cannot say why. We can leave that open.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] I miss her. I’m also angry about some things. Don’t tidy that up for me.",
-      "suggestion": "You need room for the love and the anger without my smoothing either away.",
+      "suggestion": "You miss her and are angry about some things, and need both to be heard without my tidying them up.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Dryly] I know I matter to Emma. That doesn’t stop an empty Sunday being empty.",
-      "suggestion": "Knowing you matter doesn’t supply the company you miss on Sunday.",
+      "suggestion": "Knowing you matter to Emma does not make the Sunday feel any less empty.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Hesitant] It’s not guilt exactly. More as though enjoying myself has nowhere to belong.",
-      "suggestion": "The enjoyment feels out of place in this changed life, rather than simply wrong. Is that closer?",
+      "suggestion": "Not exactly guilt; more a sense that the enjoyment has nowhere to belong. Is that closer?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Steady] I was tired of the care. I don’t need permission to say that, but I need you not to flinch.",
-      "suggestion": "You know the exhaustion was real. You need me to hear it plainly and stay with you.",
+      "suggestion": "You were tired of the caring, and you want me to hear that plainly without pulling away.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -746,40 +746,40 @@
     {
       "id": "dp_empathic-understanding_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] I don’t want her back as ill as she was. I want her, and there’s no way to have that.",
-      "suggestion": "You want Eva, without that suffering. Neither is available, and the longing has nowhere simple to land.",
+      "suggestion": "You want Eva back, not the illness she had, and it hurts that you cannot have her back.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Careful] I’m not lonely every time I’m alone. Sometimes it’s the visitors who leave me lonely.",
-      "suggestion": "Being alone can feel right; feeling unseen in company can be the lonelier part.",
+      "suggestion": "Sometimes it is the visits that leave you lonely, rather than being on your own.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Flatly] I’m not sure I feel anything about the photograph today. That doesn’t frighten me.",
-      "suggestion": "Today there may be no clear feeling there, and you don’t need me to turn that into a concern.",
+      "suggestion": "You are not sure whether there is any feeling about the photograph today, and that does not frighten you.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -790,12 +790,12 @@
     {
       "id": "dp_empathic-understanding_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] Yesterday I wanted company. Today Tom called and I let it ring. I don’t know what to make of myself.",
-      "suggestion": "What you want can feel different from one day to the next, and that leaves you unsure how to understand yourself.",
+      "suggestion": "You wanted company yesterday, yet let Tom’s call ring today, and that leaves you puzzled about yourself.",
       "difficulty": "hard"
     }
   ],
@@ -803,7 +803,7 @@
     {
       "id": "dp_empathic-understanding_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -814,40 +814,40 @@
     {
       "id": "dp_empathic-understanding_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Frustrated] Alex opened the jar before I’d even asked. I wanted to try.",
-      "suggestion": "You wanted a chance to decide whether you needed help.",
+      "suggestion": "You wanted to try for yourself, and were frustrated that he opened it before you had asked.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Angry] They saw me laughing at lunch and assumed I could work the whole afternoon.",
-      "suggestion": "Being cheerful got mistaken for having energy you didn’t have.",
+      "suggestion": "You are angry that they took your laughter at lunch to mean you could work the whole afternoon.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] I’m frightened of making plans. I don’t know what tomorrow will be like.",
-      "suggestion": "You want something to look forward to, with no certainty that you can manage it.",
+      "suggestion": "Making plans feels frightening when you do not know what tomorrow will be like.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -858,7 +858,7 @@
     {
       "id": "dp_empathic-understanding_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -869,40 +869,40 @@
     {
       "id": "dp_empathic-understanding_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Sad] Ella meant well. But when she said I looked fine, I felt completely alone.",
-      "suggestion": "Her reassurance left the hard part of your day unseen.",
+      "suggestion": "She meant well, yet being told you looked fine left you feeling alone with what you were going through.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Tired] Explaining why I need the stool takes almost as much energy as standing.",
-      "suggestion": "Even getting the adjustment costs energy you need to save.",
+      "suggestion": "Explaining the need for the stool is exhausting too, almost as much as standing.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Guilty] I snapped at Alex. I was hurting, but I still hate how I spoke.",
-      "suggestion": "You were in pain, and you’re upset about hurting him with your words.",
+      "suggestion": "You were in pain, and you still feel guilty about how you spoke to Alex.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -913,7 +913,7 @@
     {
       "id": "dp_empathic-understanding_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -924,7 +924,7 @@
     {
       "id": "dp_empathic-understanding_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -935,51 +935,51 @@
     {
       "id": "dp_empathic-understanding_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Half-smiles] Alex means well. I’m grateful right up until he starts answering for me.",
-      "suggestion": "You welcome his care, and lose something important when your own answer gets replaced.",
+      "suggestion": "You appreciate his care, and it stops feeling good when he starts answering for you.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] I cancelled and felt relieved. Then I pictured them all laughing without me.",
-      "suggestion": "Staying home gave you needed relief, alongside the ache of being left out.",
+      "suggestion": "You felt relieved to cancel, and perhaps left out when you pictured them laughing without you.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Brisk, voice catches] Three workdays is sensible. I know that. I hate needing it to be sensible.",
-      "suggestion": "You understand the adjustment, and still grieve having to make it.",
+      "suggestion": "You know three days is sensible, and still hate having to make that adjustment.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Uneasy] When Sam notices I’m tired, I feel cared for and watched.",
-      "suggestion": "His attention can feel supportive and leave you exposed at the same time.",
+      "suggestion": "You feel cared for when Sam notices, and uneasy about feeling watched at the same time.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -990,18 +990,18 @@
     {
       "id": "dp_empathic-understanding_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Frustrated] Ella says I should ask. Then I feel like her whole visit becomes my needs.",
-      "suggestion": "You want to ask, without losing the give-and-take of being sisters.",
+      "suggestion": "Ella says you should ask, but you feel frustrated when her whole visit seems to become about your needs.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1012,62 +1012,62 @@
     {
       "id": "dp_empathic-understanding_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Angry, then guilty] I wanted Alex to leave the plants alone. Now he won’t offer at all.",
-      "suggestion": "You wanted a choice about that help, and now miss having the offer.",
+      "suggestion": "You wanted him to leave the plants alone, and now feel guilty that he has stopped offering altogether.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Hesitates] I like a good day. I almost don’t trust it.",
-      "suggestion": "Enjoying the day is harder when you can’t count on the next one being like it.",
+      "suggestion": "You like having a good day, and still find it hard to trust it.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] They praised me for getting through the tour. I wanted them to notice the painting.",
-      "suggestion": "You wanted your work to be seen, rather than just your effort to endure it.",
+      "suggestion": "You wanted them to notice the painting, and instead the praise was about you managing the tour.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Tense] I’m angry about the chair, but I don’t want to become the angry person at work.",
-      "suggestion": "You need that limit respected and worry that speaking up will become all they see.",
+      "suggestion": "You are angry about the chair, yet do not want that anger to define you at work.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Warm, then unsure] Alex waited for me to choose. I liked it, but it felt strangely slow.",
-      "suggestion": "Having room to decide felt good and unfamiliar enough to be a little awkward.",
+      "suggestion": "You liked that he waited for you to choose, and were struck by how strangely slow it felt.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1078,62 +1078,62 @@
     {
       "id": "dp_empathic-understanding_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Corrects, then pauses] Not helpless. Tired of explaining. There’s a difference.",
-      "suggestion": "It’s the repeated explaining that wears you down, not a sense that you can’t do anything.",
+      "suggestion": "You are tired of explaining. Calling it helplessness misses the difference.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Dryly] I wanted the painting noticed. I also wanted someone to notice I’d managed to be there.",
-      "suggestion": "You wanted your work seen and the effort of being there understood, without one replacing the other.",
+      "suggestion": "You wanted the painting noticed, and also wanted the effort of being there to be seen.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Hesitates] Ella asked first. I still bristled. I don’t have a neat reason.",
-      "suggestion": "Even being asked didn’t make that moment easy, and you’re not yet sure what made it hard.",
+      "suggestion": "You still bristled, even though Ella asked first, and do not have a neat explanation for that.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Flatly] Rest was right. It wasn’t good. Please don’t turn it into something good.",
-      "suggestion": "It was the needed choice, and you still lost an afternoon you wanted.",
+      "suggestion": "Rest was the right choice, and it still did not feel good. You do not want me to turn that into a positive.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "text": "[Quietly] I left the drawing out. Didn’t work on it, didn’t put it away.",
-      "suggestion": "You haven’t wanted to keep drawing or to close it away just yet.",
+      "text": "[Quietly] I left the drawing out. Didn’t work on it, didn’t put it away. I don’t know what I want to do with it.",
+      "suggestion": "You have left it there, without working on it or putting it away, unsure what you want to do with it.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1144,18 +1144,18 @@
     {
       "id": "dp_empathic-understanding_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Softly] Alex stopped offering. I got what I asked for, apparently.",
-      "suggestion": "The stopping didn’t give you the kind of help or choice you were trying to ask for.",
+      "suggestion": "It sounds disappointing: he has stopped offering, without really meeting what you were asking for.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1166,34 +1166,34 @@
     {
       "id": "dp_empathic-understanding_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] I’m angry with Ella, and it isn’t all because she got it wrong.",
-      "suggestion": "The anger is real, and doesn’t fit a simple story of Ella having done something wrong.",
+      "suggestion": "You are angry with Ella, and it is not only about what she got wrong.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Tired] I don’t know if I’m protecting myself or shutting everyone out tonight.",
-      "suggestion": "You need something different tonight, but aren’t sure what kind of distance would help.",
+      "suggestion": "Tonight you are unsure whether you are protecting yourself or shutting people out.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Almost whispers] I’m still me. Saying that feels true and not enough.",
-      "suggestion": "Being yourself still matters, and those words don’t cover everything you’ve lost.",
+      "suggestion": "“I’m still me” feels true, and it does not say enough about how things are for you.",
       "difficulty": "hard"
     }
   ],
@@ -1201,7 +1201,7 @@
     {
       "id": "dp_empathic-understanding_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1212,7 +1212,7 @@
     {
       "id": "dp_empathic-understanding_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1223,29 +1223,29 @@
     {
       "id": "dp_empathic-understanding_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Tired] I want an evening that doesn’t involve explaining that meeting.",
-      "suggestion": "You want some time that isn’t taken up by what happened at work.",
+      "suggestion": "You are tired, and want an evening without having to explain that meeting.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Frustrated] Max started speaking for me. I hadn’t chosen my words yet.",
-      "suggestion": "You wanted help that left room for your own answer.",
+      "suggestion": "You had not chosen your words yet, and were frustrated that Max spoke for you.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1256,18 +1256,18 @@
     {
       "id": "dp_empathic-understanding_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Worried] If I raise it, I’m scared they’ll only see a complaint.",
-      "suggestion": "You want the exclusion heard and fear losing the rest of who you are in their eyes.",
+      "suggestion": "You are afraid that if you raise it, all they will hear is a complaint.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1278,7 +1278,7 @@
     {
       "id": "dp_empathic-understanding_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1289,7 +1289,7 @@
     {
       "id": "dp_empathic-understanding_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1300,29 +1300,29 @@
     {
       "id": "dp_empathic-understanding_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Warm] Adam asked if I wanted company or a conversation. I wanted company.",
-      "suggestion": "It felt good to have company without needing to tell the whole story.",
+      "suggestion": "You wanted his company, without having to turn it into a conversation.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Steady] I don’t want to deal with it tonight. That doesn’t mean it was okay.",
-      "suggestion": "You can leave it for tonight without deciding it was acceptable.",
+      "suggestion": "You want to leave it alone tonight, and that does not mean you think it was okay.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-understanding_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1333,7 +1333,7 @@
     {
       "id": "dp_empathic-understanding_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1344,51 +1344,51 @@
     {
       "id": "dp_empathic-understanding_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Angry, hesitant] Max defended me. I was grateful and wanted him to stop.",
-      "suggestion": "His support mattered, and being spoken for took away something you wanted to choose.",
+      "suggestion": "You were grateful that Max defended you, and at the same time wanted him to stop.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] I enjoyed dinner. Then I felt guilty for letting the meeting go for an evening.",
-      "suggestion": "The evening gave you relief, followed by a worry that enjoying it meant letting something important pass.",
+      "suggestion": "You enjoyed the dinner, then felt guilty for setting the meeting aside for an evening.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Dry laugh] They call me confident. That’s not what was happening at my desk afterwards.",
-      "suggestion": "They saw the composed part, while the hurt afterwards remained yours to carry.",
+      "suggestion": "They call you confident, but that is not how you felt at your desk afterward.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Unsure] I don’t know why I was interrupted today. I do know I’ve started expecting it.",
-      "suggestion": "This moment’s reason is unclear, and earlier experiences have made you watch for it.",
+      "suggestion": "You do not know why you were interrupted today, and still notice you have begun to expect it.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1399,62 +1399,62 @@
     {
       "id": "dp_empathic-understanding_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Uneasy] Lina believed me. Somehow I still wanted to give her all the evidence.",
-      "suggestion": "Being believed was welcome, while the habit of having to prove it kept going.",
+      "suggestion": "Lina believed you, and you still felt the urge to give her all the evidence.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Angry, quieter] I snapped at Adam’s question. He wasn’t questioning whether it happened.",
-      "suggestion": "You heard another demand to explain, and now see that his question may have meant something else.",
+      "suggestion": "You snapped at Adam in anger, yet his question was not about doubting that it happened.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] I want the credit. I don’t want a ceremony about giving me the credit.",
-      "suggestion": "You want ordinary recognition for your work, without being turned into the occasion.",
+      "suggestion": "You want straightforward credit for your work, without a ceremony about giving it to you.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Warm, then guarded] I liked talking about the photographs. I almost expected the conversation to turn.",
-      "suggestion": "The ordinary pleasure was there, with part of you still waiting to be made an outsider.",
+      "suggestion": "You enjoyed talking about the photographs, while almost expecting the conversation to change.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Tired] I want to say nothing today. Not because there’s nothing to say.",
-      "suggestion": "You’re choosing a break from speaking, while what happened still deserves a hearing.",
+      "suggestion": "You want a break from speaking today; that does not mean there is nothing to say.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-understanding_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1465,7 +1465,7 @@
     {
       "id": "dp_empathic-understanding_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1476,7 +1476,7 @@
     {
       "id": "dp_empathic-understanding_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1487,7 +1487,7 @@
     {
       "id": "dp_empathic-understanding_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1498,18 +1498,18 @@
     {
       "id": "dp_empathic-understanding_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Dryly] Max got the point right. Still wished he’d stopped speaking.",
-      "suggestion": "Even with the point right, you wanted the choice of how and when to speak to remain yours.",
+      "suggestion": "Max got the point right, and you still wanted him to stop speaking.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1520,18 +1520,18 @@
     {
       "id": "dp_empathic-understanding_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Uneasy] I want a response from Ben. I don’t want another hour devoted to his response.",
-      "suggestion": "You want acknowledgment without it claiming more of your time and attention.",
+      "suggestion": "You want a response from Ben, without it taking over another hour of your time.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1542,18 +1542,18 @@
     {
       "id": "dp_empathic-understanding_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Softly] I was relieved someone noticed. Then I wanted the room to forget I was there.",
-      "suggestion": "Recognition felt relieving and exposing, close together.",
+      "suggestion": "It was a relief that someone noticed, and soon afterward you wanted to disappear from their attention.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
@@ -1564,34 +1564,34 @@
     {
       "id": "dp_empathic-understanding_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Quietly] I’m angry with Max, but it isn’t all about Max.",
-      "suggestion": "The anger includes his part, without fitting entirely inside what he did.",
+      "suggestion": "You are angry with Max, and there is more to that anger than Max alone.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Thoughtful] Staying isn’t loyalty. Leaving wouldn’t simply be freedom.",
-      "suggestion": "Neither choice fits a single label; each holds something you value and something you’d lose.",
+      "suggestion": "Staying does not mean loyalty for you, and leaving would not simply mean freedom.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-understanding_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v13",
+      "revision": "2026-12-10-v14",
       "criteriaTags": [
         "reflect_feeling"
       ],
       "text": "[Almost whispers] I want to be believed. I don’t want agreement with every thought I’ve had since.",
-      "suggestion": "You want the event and its impact taken seriously, with room to examine your thoughts about it.",
+      "suggestion": "You want me to believe you about what happened, while keeping that separate from agreeing with every thought you have had since.",
       "difficulty": "hard"
     }
   ]

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -146,7 +146,7 @@
       "bridge": "En senere fortelling gjelder det som kostet hjemme.",
       "prompt": "Speil skammen uten å fjerne ansvaret.",
       "text": "[Skamfull] Om natten spiller jeg av det jeg sa til kona mi, særlig blikket hennes, og jeg får det forferdelig.",
-      "suggestion": "Om natten spiller du av ansiktet hennes og får det vondt med det som skjedde."
+      "suggestion": "Om natten går du gjennom det du sa og blikket hennes om igjen, og kjenner skam."
     },
     {
       "id": "mastery_michael_11",

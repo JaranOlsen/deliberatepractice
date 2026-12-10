@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Jason · Room for a sentence",
   "orientation": "Small moments about speaking, being seen and wanting company. Pauses and corrections can be useful responses. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -146,7 +146,7 @@
       "bridge": "Another day includes being remembered at work.",
       "prompt": "Reflect that good moment at its actual size.",
       "text": "[Pleased] Someone at work remembered something I'd told them last week. I felt glad they remembered me. It made the day easier.",
-      "suggestion": "Being remembered made you feel glad and helped you feel a little more at ease."
+      "suggestion": "It made you glad to be remembered, and the day felt easier."
     },
     {
       "id": "mastery_jason_11",

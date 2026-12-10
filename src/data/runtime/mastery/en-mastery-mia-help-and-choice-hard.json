@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -134,10 +134,10 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Another moment shows that stopping all offers missed the request.",
-      "prompt": "Reflect what the stopping failed to give her.",
+      "bridge": "Another moment concerns Alex no longer offering.",
+      "prompt": "Reflect the mismatch she points to without supplying the request for her.",
       "text": "[Softly] Alex stopped offering. I got what I asked for, apparently.",
-      "suggestion": "The stopping didn’t give you the kind of help or choice you were trying to ask for."
+      "suggestion": "It sounds disappointing: he has stopped offering, without really meeting what you were asking for."
     },
     {
       "id": "mastery_mia_hard_11",

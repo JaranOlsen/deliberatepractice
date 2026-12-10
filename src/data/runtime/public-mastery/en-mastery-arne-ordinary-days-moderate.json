@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -134,10 +134,10 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "In another moment, an enjoyable walk brings fear of leaving Eva out.",
-      "prompt": "Hear the enjoyment and its difficult meaning.",
+      "bridge": "In another moment, Tom’s jokes help, followed by the feeling that Eva was left out.",
+      "prompt": "Reflect the helpful moment and the feeling that follows it.",
       "text": "[Quietly] Tom’s jokes helped. Then I felt I’d left Eva out of the afternoon.",
-      "suggestion": "Enjoying Tom’s company felt good, then seemed to put your connection with Eva at risk."
+      "suggestion": "Tom’s jokes helped, then you felt as though Eva had been left out of the afternoon."
     },
     {
       "id": "mastery_arne_moderate_11",

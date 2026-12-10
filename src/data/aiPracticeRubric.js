@@ -10,9 +10,9 @@ export const AI_ANCHORS = {
   'empathic-understanding': {
     1: 'Does not reflect the expressed experience; offers advice, dismissal, blame or an unrelated response.',
     2: 'Attempts a relevant reflection but materially misses the feeling or substitutes an unsupported interpretation.',
-    3: 'Reflects a relevant feeling, but misses part of its meaning or adds an interpretation the client has not expressed.',
+    3: 'Reflects a relevant experience, but materially misses available feeling or personal meaning, or adds an unsupported interpretation.',
     4: 'Reflects both feeling and meaning accurately and concisely, with only a small loss of specificity or room for correction.',
-    5: 'Offers a concise, precise reflection of feeling and felt meaning, staying close to the client and leaving room for correction.'
+    5: 'Offers a concise, precise reflection of the feeling, wish, uncertainty or felt meaning available in this moment, including close implicit meaning, with room for correction. The client’s own words, an accurate paraphrase, or a brief understanding check can fully fit. Do not require a feeling label, hidden cause, new insight or added question when the reflection already conveys their experience. Accept correction and update the understanding without requiring a further interpretation.'
   },
   'exploratory-questions': {
     1: 'Does not invite exploration of the present experience; dismisses, advises, interrogates or changes the subject.',

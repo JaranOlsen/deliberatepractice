@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -20,7 +20,7 @@
       "bridge": "Leo begynner med å be om en tydelig forskjell.",
       "prompt": "Hør lettelsen på hans premisser; unngå tolkningen han avviser.",
       "text": "[Bestemt] Stillheten var god. Ikke gjør det til at jeg ønsket henne bort.",
-      "suggestion": "Stillheten ga deg noe du trengte. Det er noe annet enn å ønske Eva bort, og du trenger at forskjellen blir hørt."
+      "suggestion": "Å like stillheten er noe annet enn å ønske Eva bort. Du vil at jeg skal forstå den forskjellen."
     },
     {
       "id": "mastery_arne_hard_02",
