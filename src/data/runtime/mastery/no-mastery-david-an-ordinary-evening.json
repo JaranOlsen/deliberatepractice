@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -59,7 +59,7 @@
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "bridge": "Han merker at kritikk blir igjen etter at han avfeier den.",
+      "bridge": "Kommentaren blir sittende hos David selv om han vil avfeie henne.",
       "prompt": "Spør om den personlige virkningen.",
       "text": "[Kontrollert] Når hun kaller meg kald, vil jeg avfeie henne, men det blir sittende i meg etterpå.",
       "suggestion": "Hvilken følelse er der når det blir sittende i deg etterpå?"

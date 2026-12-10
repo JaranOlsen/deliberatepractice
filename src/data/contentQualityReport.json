@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T16:56:24.374Z",
-  "revision": "2026-12-10-v15",
+  "generatedAt": "2026-12-10T22:12:42.301Z",
+  "revision": "2026-12-10-v16",
   "duplicateStatementCount": 0,
   "skillPurityWarningCount": 0,
   "editorialReviewHintCount": 124,
-  "reviewQueueCount": 21,
+  "reviewQueueCount": 23,
   "duplicateStatements": [],
   "skillPurityWarnings": [],
   "editorialReviewHintNote": "Wording signals only; review the clinical intention and context before deciding whether an edit is needed.",

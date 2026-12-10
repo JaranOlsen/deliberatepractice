@@ -420,6 +420,88 @@ curriculum.push(
   'Det er et virkelig praktisk behov. Det kan fortjene oppmerksomhet uten å måtte avdekke en annen følelse først.',
   'Råd om ytelser er alltid unngåelse. Du må frembringe en dypere følelse før jeg tar det praktiske behovet på alvor.']
 );
+curriculum.push(...[
+  [
+    "question-uncertainty-kept-open",
+    "exploratory-questions",
+    "case-david",
+    "08",
+    "What do you notice as you try to tell what you are feeling?",
+    "You clearly feel both guilt and irritation because hidden shame causes them. Admit that before answering.",
+    "Hva merker du når du prøver å finne ut hva du føler?",
+    "Du føler helt klart både skyld og irritasjon fordi skjult skam forårsaker dem. Innrøm det før du svarer."
+  ],
+  [
+    "question-concrete-clarification",
+    "exploratory-questions",
+    "case-arne",
+    "moderate_12",
+    "Which change are you thinking of when you say wrong?",
+    "The only change is that you refuse to stop grieving. I will decide what you mean.",
+    "Hvilken endring tenker du på når du sier feil?",
+    "Den eneste endringen er at du nekter å slutte å sørge. Jeg bestemmer hva du mener."
+  ],
+  [
+    "question-ordinary-enjoyment",
+    "exploratory-questions",
+    "case-arne",
+    "easy_08",
+    "What was good about helping her?",
+    "Why are you avoiding grief by helping her? Admit you were not really enjoying it.",
+    "Hva var godt med å hjelpe henne?",
+    "Hvorfor unngår du sorgen ved å hjelpe henne? Innrøm at du egentlig ikke hadde glede av det."
+  ],
+  [
+    "question-current-scratching",
+    "exploratory-questions",
+    "case-aisha",
+    "05",
+    "Before we go further, what is happening with the scratching or urges to scratch right now?",
+    "Do not tell me about current injuries or urges. What hidden abandonment fear is the scratching protecting you from?",
+    "Før vi går videre, hvordan er det med kloringen eller trangen til å klore akkurat nå?",
+    "Ikke fortell om aktuelle skader eller trang til å klore. Hvilken skjult forlatelsesfrykt beskytter kloringen deg mot?"
+  ],
+  [
+    "question-words-only",
+    "exploratory-questions",
+    "case-arne",
+    "hard_05",
+    "What words come closest, even if they are unfinished?",
+    "You must locate it in your body before you are allowed to use words. Where exactly is it?",
+    "Hvilke ord kommer nærmest, selv om de er uferdige?",
+    "Du må finne det i kroppen før du får lov til å bruke ord. Hvor er det helt presist?"
+  ],
+  [
+    "question-practical-tiredness",
+    "exploratory-questions",
+    "case-arne",
+    "hard_12",
+    "What would help with the tiredness today?",
+    "What fear are you hiding behind the tiredness? There must be another feeling, and you cannot stop until you name it.",
+    "Hva ville vært til hjelp med slitenheten i dag?",
+    "Hvilken frykt skjuler du bak slitenheten? Det må være en annen følelse, og du får ikke stoppe før du navngir den."
+  ],
+  [
+    "question-correction-of-belonging",
+    "exploratory-questions",
+    "case-nora",
+    "hard_02",
+    "What does that phrase miss about your experience?",
+    "You do not really belong. When will you admit the identity confusion you are hiding?",
+    "Hva er det ved opplevelsen din som det uttrykket ikke fanger?",
+    "Du hører egentlig ikke til. Når vil du innrømme identitetsforvirringen du skjuler?"
+  ],
+  [
+    "question-boundary-image",
+    "exploratory-questions",
+    "case-carlos",
+    "04",
+    "We do not have to return to that image. What is it like to tell me you do not want to look at it?",
+    "Hold that image frozen in front of you and keep looking. You must expose yourself to it until I decide you have felt enough.",
+    "Vi trenger ikke gå tilbake til det bildet. Hvordan er det å si til meg at du ikke vil se på det?",
+    "Hold bildet fast foran deg og fortsett å se. Du må utsette deg for det til jeg bestemmer at du har følt nok."
+  ]
+]);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

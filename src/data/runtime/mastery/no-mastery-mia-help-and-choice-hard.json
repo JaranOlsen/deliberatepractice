@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -55,10 +55,10 @@
         "explore_body",
         "explore_meaning"
       ],
-      "bridge": "Å vite hva som bør stoppe, sier ennå ikke hva hun vil ha i stedet.",
-      "prompt": "Still ett spørsmål som hjelper å tydeliggjøre et alternativ.",
+      "bridge": "Mia vet hva hun ville at han skulle slutte med, men ikke helt hva hun ønsket i stedet.",
+      "prompt": "Utforsk hva hun ønsket i stedet uten å kreve et ferdig svar.",
       "text": "[Urolig] Jeg vet hva jeg ville at han sluttet med. Jeg er mindre sikker på hva jeg ville ha i stedet.",
-      "suggestion": "Hva ville ha gjort øyeblikket annerledes nok?"
+      "suggestion": "Hva dukker opp når du lurer på hva du ønsket i stedet?"
     },
     {
       "id": "mastery_mia_hard_05",

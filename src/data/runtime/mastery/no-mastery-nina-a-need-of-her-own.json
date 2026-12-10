@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Nina · Et eget behov",
   "orientation": "Øyeblikk om utmattelse, bitterhet og å be om omsorg mens dårlig samvittighet er der. Et tydeligere ønske trenger ikke bli en umiddelbar livsendring. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -59,10 +59,10 @@
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "bridge": "En bønn om hjelp følges raskt av dårlig samvittighet.",
+      "bridge": "En forespørsel om hjelp følges raskt av skyldfølelse.",
       "prompt": "Spør om den umiddelbare endringen.",
-      "text": "[Sliten] Når jeg ber om hjelp, skyller skyld inn og jeg vil ta det tilbake.",
-      "suggestion": "Når skyldfølelsen skyller inn, hva forteller den deg om deg selv?"
+      "text": "[Sliten] Når jeg ber om hjelp, kommer skyldfølelsen skyllende, og jeg vil ta det tilbake.",
+      "suggestion": "Hvordan kjennes det for deg når skyldfølelsen skyller inn?"
     },
     {
       "id": "mastery_nina_05",

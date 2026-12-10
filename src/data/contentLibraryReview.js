@@ -3395,5 +3395,480 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-affirmation-validation",
     "reviewFocus": "Take the explicit panic and wish for relief seriously without adding an unnecessary dismissal/proving frame. Scratching sleeves is not established skin injury or proof of an immediate emergency. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-sara_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Explore the stated anger/self-judgment sequence without requiring a hidden feeling underneath. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-sara_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Looking for deleted pictures does not establish inability to leave them deleted or a strongest feeling. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-sara_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Keep the Norwegian uncertainty about what to do rather than decide that receiving kindness is the specific difficulty. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-sara_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not add an explanation phase or require a pre-explanation feeling. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-sara_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Allow sadness and embarrassment together without declaring a part of sadness is asking to be noticed. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-sara_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Leaving before tears does not by itself establish an intention to conceal a particular feeling. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not prescribe an emotional sequence before the decision to cross the street. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-sara_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The uncompleted restaurant booking does not establish that she planned to go alone. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-michael_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Not being individually praised does not necessarily mean he was not named. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-michael_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Explore the stated scanning without assigning a protective bracing function or anticipated feeling. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-michael_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The hurt is available, but its exact timing before the slam is not. Follow the present saying without endorsing door slamming. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-michael_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not require a distinct feeling before the explosion or assume the metaphor establishes current physical violence. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-michael_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Keep weakness as his felt experience rather than establish that others actually see a failure. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-michael_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Acceptance of the report does not prove there was nothing left to correct. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-jason_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Follow the stated intention without adding that looking up itself feels risky. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-jason_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Tracking an exit does not establish trying to escape a particular feeling. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Explore the heaviness without introducing belonging as a thought he has expressed. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Keep muted experience open between sadness and numbness rather than replace it with the more clinical flattened label. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not locate a hidden feeling beneath acting as if nothing happened. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Explore the actual startle without demanding access to a precise pre-thought instant. Final checking keeps this as a reported pattern rather than implying a particular remembered touch. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Pouring wine does not establish avoidance or what she is moving away from; do not endorse alcohol as regulation. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Use a natural Norwegian question about the actual flat experience, without diagnosing it or assigning its cause. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "She turns off the song, not necessarily her sadness; do not infer that the sadness is asking for a particular need. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Preserve the stated anticipated trouble/scolding rather than broaden it to actual danger. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not presume a hidden real reason behind her stated film preference or require its disclosure. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-laura_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Not asking questions does not establish complete silence; keep the actual kind of company open. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-carlos_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Repeated imagined replies do not establish an inner purpose they are trying to answer. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Remove an invented sharpest place and keep the anticipated loss of respect subjective. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-carlos_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Respect not wanting to look at the flinch rather than instructing even a one-second exposure; invite only the permitted present edge. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-carlos_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The old rule may evoke many responses; do not restrict the answer to feeling toward himself. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-carlos_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Keep uncertainty and possible mixed feeling open rather than require a first emotion or a forced choice. Clenched fists alone do not establish an imminent assault. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-carlos_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Keep the actual lingering activation without the vague assertion that something is still running inside. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-carlos_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Use natural Norwegian while exploring the stated wish; do not declare the family already safe. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nina_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Guilt does not necessarily contain a global message about herself; explore its actual quality. Use natural Norwegian for the guilt arriving. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Redoing work does not establish an inability to direct the help or a controlling motive. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nina_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Keep imagined care distinct from care actually received; allow self-judgment alongside the wish rather than bypassing it with a before phase. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not require a hidden feeling under the stated anger. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-aisha_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not supply an unbearable feeling or avoidance mechanism before the relational switch. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-aisha_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Permit blankness and uncertainty rather than require a first identifiable feeling. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-aisha_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Clarify the current scratching/urges before deeper exploration without promising no reaction, assuming injury, or treating this first question as a complete assessment. Correct casual versus random in the Norwegian marker. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-aisha_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The stated relational test need not be an attempt to answer a particular fear. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-aisha_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Stay with the actual self-hate and present experience rather than demand another hardest feeling beneath it. Intensity alone does not establish current harm. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-aisha_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not require a hidden feeling under anger; the stated anger and need are legitimate exploration content. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-aisha_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The worsening experience need not be a particular part of the therapist’s words being hardest to hear. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-aisha_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Not sending does not establish putting down a phone; keep the unknown remaining feeling open without a progress verdict. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-david_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The stated hollowness can be explored without adding another feeling to it. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-david_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Listing achievements does not establish an intention to conceal a particular feeling. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-david_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Wondering about the boss’s wish need not become established suspicion; preserve the client’s stated sequence. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-david_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Keep avoiding the appearance of exposure distinct from moving away from an inner feeling or reaching for a phone. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-david_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Uncertainty between guilt and irritation does not establish that both are present and close together. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-david_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Wanting recognition does not establish that it has not arrived. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-marcus_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "He has not decided what to leave alone; follow the actual uncertainty without requiring nightmare disclosure. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-marcus_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not turn uncertainty between peaceful and closing-in silence into an established temporal shift. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-marcus_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not assert a feeling is waiting in the apartment or require him to already know it. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-marcus_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Remove the assumption that a distinct feeling takes over after the startle. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-marcus_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Preserve the qualification about checking himself; he did not say he cannot remember laughing at all. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "An automatic response does not imply access to a distinct moment just before it. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The difference may concern preparing food or another part of dinner, not necessarily sitting down to eat. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The impact of hearing the song need not have occurred at its beginning. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "A nice day does not establish a return-home sequence; he may already have been at home. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_easy_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not restrict the change to an evening or presume wanting more room rather than something less or different. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Relief need not be defined only as freedom from something; explore without supplying its cause or erasing guilt. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not assume that the objection is specifically about being asked to leave something behind. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Keep anger and the subsequent judgment together rather than require judging to pause before the anger can be explored. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Use one clear focus on the stated contrast rather than two separately answered questions. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Respect the correction without making a later search for a new label the assumed goal. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Uncertainty between possible descriptions need not establish two distinct known kinds of missing that he can compare. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-arne_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Use a plain collaborative question about actual tiredness rather than require a hidden feeling or awkward wording about its usefulness. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Putting the pencil down can be a pause; do not make it finishing the drawing, particularly in Norwegian. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_easy_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The wished-for request does not establish a visit or a change she wants during visits. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not assign a gender or specific recipient that the marker does not identify. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not assign the offerer’s gender or require the unclear feature to be named difficult. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Explore the actual quick evaluation without requiring a distinct event just before it. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not assign Alex as the person present or a message she wanted him to understand; allow uncertainty and mixed wishes. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Guilt need not be a verbal self-message; explore its actual experience. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not decide that she minded a specific part or that the tour was actually handed over; uncertainty about her statement is enough. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Remove an unreported enough criterion; she may not yet know the desired alternative. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "No particular ordinary detail or causal explanation is needed before the felt selfhood can be explored. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-mia_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "True praise need not feel right; use one focus instead of requiring a liked part and a point where fit ended. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The word really does not establish that it appeared in a question rather than another kind of statement. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not invent a meeting, assume she actually looked at the drawings, or instruct her to view them now. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The need for Adam’s support does not establish coming home or a definite known wish. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_easy_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Explore the felt risk without presuming several known risks or requiring a most-important ranking. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The reported emotional sequence does not establish that Max continued speaking. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Work need not mean returning to drawings; do not invent a specific activity or attempted return. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "A partly untrue no-need statement does not establish that asking was difficult; keep the actual need uncertain. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Respect the specific venue limit without recasting the meeting as objectively wrong or requiring a justification for the limit. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Liking it more than expected need not mean the question itself differed from other questions. Ordinary positive experience can stay ordinary. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The whole imagined announcement may feel uneasy; do not require a known particular part. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Continuing to explain does not establish a hoped-for result or a planned next explanation. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "The thought’s meaning need not be a benefit it offers; keep thought distinct from an action plan. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Use natural Norwegian while receiving the correction, without making her own belonging uncertain. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not supply an identifiable wish at an exact moment after thanks; behavior does not establish what she wanted. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Do not invent a response becoming closer; explore only the reported change. Independent clinical approval remains pending."
+  },
+  "dp_exploratory-questions_case-nora_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-exploratory-questions",
+    "reviewFocus": "Feeling wrong need not mean an objective cost; let her choose the starting point without deciding either job outcome. Independent clinical approval remains pending."
   }
 };

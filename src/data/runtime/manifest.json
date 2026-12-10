@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-10-v15",
+  "CONTENT_REVISION": "2026-12-10-v16",
   "CONTENT_UPDATED_AT": "2026-12-10",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v15",
+      "revision": "2026-12-10-v16",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2121,11 +2121,11 @@
       "exploratory-questions": {
         "name": "Utforskende spørsmål",
         "description": "Still et åpent, opplevelsesnært spørsmål som vender oppmerksomheten innover mot det som kjennes følelsesmessig viktig.",
-        "summary": "Utforskende spørsmål inviterer klienten til å legge merke til sin egen opplevelse fremfor bare å forklare hendelser. Still ett åpent spørsmål om en følelse, en kroppslig fornemmelse, en impuls, et behov eller en personlig betydning. Gi tid til å kjenne etter, og følg det klienten oppdager.\n\nOpplevelsen trenger ikke være uklar. Klienten kan si «jeg var trist» uten å ha undersøkt hvordan tristheten var. Et enkelt spørsmål om det øyeblikket kan gi mer kontakt med opplevelsen. Spørsmål om årsaker og grunner kan trekke oppmerksomheten bort fra å kjenne etter; vurder hva spørsmålet inviterer til, fremfor å forby et bestemt spørreord.\n\nUtforskning kan hjelpe klienten å skille mellom følelsesreaksjoner, men ikke anta at den primære følelsen må være mer sårbar. Selvhevdende sinne, sorg, frykt og skam kan ha ulike roller ut fra situasjon og rekkefølge. La svaret være åpent fremfor å gi klienten følelsen hen forventes å finne.",
+        "summary": "Utforskende spørsmål inviterer klienten til å legge merke til sin egen opplevelse fremfor bare å forklare hendelser. Still ett åpent spørsmål om en følelse, en kroppslig fornemmelse, en impuls, et behov eller en personlig betydning. Gi tid til å kjenne etter, og følg det klienten oppdager.\n\nOpplevelsen trenger ikke være uklar. Klienten kan si «jeg var trist» uten å ha undersøkt hvordan tristheten var. Et enkelt spørsmål om det øyeblikket kan gi mer kontakt med opplevelsen. Spørsmål om årsaker og grunner kan trekke oppmerksomheten bort fra å kjenne etter; vurder hva spørsmålet inviterer til, fremfor å forby et bestemt spørreord.\n\nUtforskning kan hjelpe klienten å skille mellom følelsesreaksjoner, men ikke anta at den primære følelsen må være mer sårbar. Selvhevdende sinne, sorg, frykt og skam kan ha ulike roller ut fra situasjon og rekkefølge. La svaret være åpent fremfor å gi klienten følelsen hen forventes å finne.\n\nEt spørsmål kan også avklare det konkrete øyeblikket, et ønske, et praktisk behov eller hva klienten vil rette oppmerksomheten mot. Ord, bilder og kroppslig oppmerksomhet er muligheter, ikke påkrevde trinn. Vanlig glede, blandede følelser, tomhet og det å ikke vite kan få være som de er. Ikke krev en skjult følelse under sinnet eller en presis følelse før en automatisk handling. Spør gjerne om et tidligere øyeblikk når det er nyttig, uten å legge inn det som må ha skjedd der.\n\nHold deg til ett tydelig fokus. En kort bekreftelse kan komme før spørsmålet. Ikke gjør usikre alternativer til to kjente følelser, en handling til motivet bak den eller en husket rekkefølge til en oppdiktet hendelse. Respekter korrigering, privatliv, fysiske begrensninger og ønsker om ikke å bruke kroppen eller gå tilbake til et bilde. Et samarbeid om hva som ville være til hjelp, kan være det riktige første spørsmålet. En aktuell bekymring for sikkerhet eller kontakt kan kreve en direkte avklaring før videre utforskning; det første spørsmålet er ikke en full vurdering. Når en tydelig grense tilsier å ta en pause eller skifte fokus, gjør det uten å kreve enda et innoverrettet spørsmål først.",
         "marker": "Klienten forteller om hendelser, analyserer en situasjon eller navngir en følelse uten å undersøke hvordan det oppleves. Det kan være noe uklart, eller en tydelig navngitt følelse der kroppslig kvalitet, betydning eller behov ennå ikke er utforsket.",
         "aim": "Inviter til direkte utforskning slik at følelser, betydning og behov blir tydeligere med klientens egne ord.",
-        "practiceFocus": "Still ett åpent, innoverrettet spørsmål om gangen om kropp, følelse eller mening.",
-        "commonMiss": "Å stille flere spørsmål samtidig, gi svaret selv eller be om forklaringer når øyeblikket trenger at klienten kjenner etter."
+        "practiceFocus": "Still ett tydelig spørsmål som passer, og la svaret være åpent, også for usikkerhet, ønsker og praktiske behov.",
+        "commonMiss": "Å stille flere spørsmål samtidig, finne på et motiv eller en skjult følelse, eller presse videre etter en korrigering eller grense."
       },
       "providing-treatment-rationale": {
         "name": "Behandlingsrasjonale for emosjonsfokusert terapi",
@@ -2268,11 +2268,11 @@
     "exploratory-questions": {
       "name": "Exploratory Questions",
       "description": "Ask an open, experience-near question that turns attention inward toward what feels emotionally important.",
-      "summary": "Exploratory questions invite the client to notice their experience rather than only explain events. Ask one open question about a feeling, bodily sense, impulse, need, or personal meaning, then allow time to sense an answer. Follow what the client discovers.\n\nThe experience need not be vague. A client may say “I was sad” without exploring what that sadness was like. A simple question about that moment can help them move from a label or explanation into contact with their experience. Questions about causes or reasons can pull attention away from sensing; attend to the function of the question rather than ban a particular question word.\n\nExploration can help distinguish emotional responses, but do not assume that the primary feeling must be more vulnerable. Protective anger, grief, fear, and shame can have different roles depending on the situation and sequence. Leave the answer open rather than supply the feeling the client is expected to find.",
+      "summary": "Exploratory questions invite the client to notice their experience rather than only explain events. Ask one open question about a feeling, bodily sense, impulse, need, or personal meaning, then allow time to sense an answer. Follow what the client discovers.\n\nThe experience need not be vague. A client may say “I was sad” without exploring what that sadness was like. A simple question about that moment can help them move from a label or explanation into contact with their experience. Questions about causes or reasons can pull attention away from sensing; attend to the function of the question rather than ban a particular question word.\n\nExploration can help distinguish emotional responses, but do not assume that the primary feeling must be more vulnerable. Protective anger, grief, fear, and shame can have different roles depending on the situation and sequence. Leave the answer open rather than supply the feeling the client is expected to find.\n\nA question can also clarify the particular moment, a wish, a practical need or the focus the client wants. Words, images and bodily noticing are options, not required steps. Ordinary enjoyment, mixed feelings, blankness and not knowing can remain as they are; do not demand a hidden feeling beneath anger or a precise emotion before an automatic action. Ask about an earlier moment when useful, without supplying what must have happened there.\n\nKeep to one clear focus. A brief acknowledgment can come before the question. Do not turn uncertain alternatives into two known feelings, a behavior into its motive, or a remembered sequence into an invented event. Respect correction, privacy, physical limits and requests not to use the body or revisit an image. A collaborative choice about what would help can be the fitting first question. A current safety or contact concern may call for a direct clarification before further exploration; that first question is not a full assessment. If a clear limit calls for pausing or changing focus, do that without requiring another inward question first.",
       "marker": "The client recounts events, analyzes a situation, or names a feeling without exploring what it is like. There may be an unclear experience, or a clearly named emotion whose bodily quality, meaning, or need remains unexplored.",
       "aim": "Invite direct exploration of the client’s experience so its feelings, meaning, and needs can become clearer in their own terms.",
-      "practiceFocus": "Ask one open, inward-turning question at a time about body, feeling, or meaning.",
-      "commonMiss": "Stacking questions, supplying the answer, or asking for explanations when the moment calls for sensing."
+      "practiceFocus": "Ask one clear, fitting question and leave the answer open, including uncertainty, wishes and practical needs.",
+      "commonMiss": "Stacking questions, inventing a motive or hidden feeling, or pressing past a correction or limit."
     },
     "providing-treatment-rationale": {
       "name": "Providing Treatment Rationale for Emotion-Focused Therapy",

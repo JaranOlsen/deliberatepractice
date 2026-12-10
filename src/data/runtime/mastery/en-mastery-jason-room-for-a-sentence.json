@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Jason · Room for a sentence",
   "orientation": "Small moments about speaking, being seen and wanting company. Pauses and corrections can be useful responses. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -59,7 +59,7 @@
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "bridge": "Jason recalls the waiting faces.",
+      "bridge": "Jason recalls feeling that everyone was waiting.",
       "prompt": "Ask one small open question.",
       "text": "[Quietly] When it is my turn to speak, I lose the sentence and everyone seems to be waiting.",
       "suggestion": "When everyone seems to be waiting, what feeling shows up?"

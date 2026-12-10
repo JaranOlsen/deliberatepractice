@@ -44,10 +44,10 @@ export const MIA_EASY = {
  ],
  'exploratory-questions':[
   ['[Puzzled] Something happens when Alex reaches for the bag.','What do you notice in that moment?','[Undrende] Det skjer noe når Alex strekker seg etter vesken.','Hva legger du merke til i det øyeblikket?'],
-  ['[Quietly] Putting the pencil down feels different from stopping any other task.','What is different about stopping the drawing?','[Lavt] Å legge fra meg blyanten kjennes annerledes enn å stoppe andre oppgaver.','Hva er annerledes ved å avslutte tegningen?'],
+  ['[Quietly] Putting the pencil down feels different from stopping any other task.','What feels different about putting the pencil down?','[Lavt] Å legge fra meg blyanten kjennes annerledes enn å stoppe andre oppgaver.','Hva kjennes annerledes ved å legge fra deg blyanten?'],
   ['[Unsure] I can’t quite say why “you look well” bothers me.','What do you hear in those words?','[Usikker] Jeg klarer ikke helt å si hvorfor «du ser frisk ut» plager meg.','Hva hører du i de ordene?'],
   ['[Thoughtful] Sam’s question stayed with me all evening.','What about his question stayed with you?','[Ettertenksom] Spørsmålet fra Sam fulgte meg hele kvelden.','Hva ved spørsmålet hans ble med deg videre?'],
-  ['[Hesitant] I want to ask Ella for something. I don’t know what.','What would you like to be different when she visits?','[Nølende] Jeg vil be Ella om noe. Jeg vet ikke hva.','Hva skulle du ønske var annerledes når hun kommer på besøk?'],
+  ['[Hesitant] I want to ask Ella for something. I don’t know what.','As you think of asking Ella for something, what comes to mind?','[Nølende] Jeg vil be Ella om noe. Jeg vet ikke hva.','Hva dukker opp når du tenker på å be Ella om noe?'],
   ['[Confused] I was relieved to cancel, but it wasn’t only relief.','What else was there with the relief?','[Forvirret] Jeg var lettet over å avlyse, men det var ikke bare lettelse.','Hva mer var der sammen med lettelsen?'],
   ['[Pauses] I didn’t like how the meeting ended.','Which part of the ending stands out to you?','[Tar en pause] Jeg likte ikke hvordan møtet sluttet.','Hvilken del av avslutningen legger du særlig merke til?'],
   ['[Unsure] I feel odd accepting help with the plants.','What feels odd about accepting that help?','[Usikker] Det kjennes rart å ta imot hjelp med plantene.','Hva kjennes rart ved å ta imot den hjelpen?'],

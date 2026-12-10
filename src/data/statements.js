@@ -1374,7 +1374,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Angry] I was angry he forgot my birthday, and then I felt silly for caring.",
-        "suggestion": "When you call yourself silly for caring, what feeling is underneath that?"
+        "suggestion": "What is it like to feel angry and then judge yourself for caring?"
       },
       {
         "text": "[Softly] I want to ask him why he stopped trying, but I keep telling myself it is pointless.",
@@ -1382,7 +1382,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Panicked] Sometimes I delete old photos and then look for them again ten minutes later.",
-        "suggestion": "When you cannot let the photos stay gone, what feeling comes up most strongly?"
+        "suggestion": "What do you notice as you picture looking for those photos again?"
       },
       {
         "text": "[Embarrassed] When someone is kind to me, I suddenly do not know what to do with it.",
@@ -1390,23 +1390,23 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] I wake up and forget for a second that he is gone, and then it hits me all over again.",
-        "suggestion": "In that first moment of remembering, what feeling arrives before you explain it?"
+        "suggestion": "As you remember that he is gone, what do you notice in yourself?"
       },
       {
         "text": "[Tearful] I feel embarrassed that I am still this sad, like grief should have expired by now.",
-        "suggestion": "When the embarrassment says grief should be over, what sadness is still asking to be noticed?"
+        "suggestion": "What is it like to feel this sadness while also feeling it should be over?"
       },
       {
         "text": "[Tearful] Seeing couples at the market makes me leave before I cry.",
-        "suggestion": "When you leave before the tears come, what feeling are you trying not to show?"
+        "suggestion": "What do you notice in the moment when you see those couples?"
       },
       {
         "text": "[Softly] I cross the street to avoid the cafe we used to call ours.",
-        "suggestion": "When you picture that cafe, what feeling rises before you decide to cross the street?"
+        "suggestion": "What comes up for you as you picture that cafe?"
       },
       {
         "text": "[Unsure] I found a restaurant I wanted to try. I nearly booked a table, then closed the page. I can't quite tell what stopped me.",
-        "suggestion": "What happens inside as you imagine going there on your own?"
+        "suggestion": "What do you notice now as you remember closing the booking page?"
       },
       {
         "text": "[Quietly] I was sad when I came home. I know it was sadness. I have said that a lot, but I have not really stopped with what that moment was like.",
@@ -1424,11 +1424,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] My boss praised the team but not me, and I could not stop thinking about it.",
-        "suggestion": "When you replay not being named, what feeling keeps coming back?"
+        "suggestion": "As you remember hearing that praise for the team, what comes up for you?"
       },
       {
         "text": "[Tense and angry] I scan meeting rooms for disrespect before I even know who has walked in.",
-        "suggestion": "When you are already scanning for disrespect, what feeling are you bracing for?"
+        "suggestion": "What is it like inside as you find yourself scanning the room for disrespect?"
       },
       {
         "text": "[Defensive] When I apologize to my wife, it feels like I have handed her the win.",
@@ -1444,19 +1444,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] I slam doors at home so no one hears me say I was hurt.",
-        "suggestion": "Before the door slams, what feeling is there that is hard to say out loud?"
+        "suggestion": "As you put words to being hurt now, what do you notice in yourself?"
       },
       {
         "text": "[Tense] Being told to calm down makes me explode before I hear anything else.",
-        "suggestion": "When those words hit, what feeling comes before the explosion?"
+        "suggestion": "As you recall being told to calm down, what happens inside?"
       },
       {
         "text": "[Ashamed] I hate feeling weak in front of people, like everyone can see I failed.",
-        "suggestion": "When 'weak' shows up in front of people, what feeling comes with being seen?"
+        "suggestion": "What is it like to feel weak in front of people?"
       },
       {
         "text": "[Tense] The report was accepted without any changes. I should have been pleased. Instead I spent the evening checking whether I'd missed something.",
-        "suggestion": "What do you notice in yourself when there is nothing left to correct?"
+        "suggestion": "As you remember checking the accepted report that evening, what do you notice in yourself?"
       },
       {
         "text": "[Hesitant] My son wanted me to sit with him, not help him fix anything. I stayed, but I didn't really know what to do.",
@@ -1482,7 +1482,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] I keep my eyes on the table so people will not ask me anything.",
-        "suggestion": "When looking up feels risky, what feeling comes up around being seen?"
+        "suggestion": "What is it like to keep your eyes on the table so people will not ask you anything?"
       },
       {
         "text": "[Anxious] After meetings I replay one sentence for hours and feel my face heat up.",
@@ -1490,7 +1490,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quietly] At parties I track the exit before I even know who is in the room.",
-        "suggestion": "When your attention goes to the exit, what feeling are you trying to get away from?"
+        "suggestion": "What do you notice in yourself when your attention goes to the exit?"
       },
       {
         "text": "[Hesitant] Someone smiled at me in the hallway, and I could not tell if it was friendly or awkward.",
@@ -1502,7 +1502,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quietly] Sunday nights feel heavy, like everyone else has a life waiting for them.",
-        "suggestion": "When that Sunday heaviness arrives, what feeling comes with the thought of belonging?"
+        "suggestion": "What is that Sunday heaviness like for you?"
       },
       {
         "text": "[Uncertain] A colleague saved me a seat. I felt something, but then I was too busy trying to sit down normally to notice it.",
@@ -1520,7 +1520,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Fearful] The neighbors argued in the hallway, and I spent the rest of the night acting like it was nothing.",
-        "suggestion": "Just beneath the acting-like-nothing, what feeling is closest?"
+        "suggestion": "As you remember hearing that argument in the hallway, what do you notice in yourself?"
       },
       {
         "text": "[Tense and guarded] When someone is kind to me, I get suspicious and then feel bad for being suspicious.",
@@ -1528,11 +1528,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat and guarded] Even gentle touch on my shoulder startles me before I can think who it is.",
-        "suggestion": "At the first startle, what do you feel before thought comes in?"
+        "suggestion": "What is it like for you when a gentle touch on the shoulder makes you startle?"
       },
       {
         "text": "[Distant] At night I pour wine before I have decided whether I actually want it.",
-        "suggestion": "In the second before the wine, what are you moving away from?"
+        "suggestion": "What do you notice as you remember pouring the wine before deciding whether you wanted it?"
       },
       {
         "text": "[Tense and guarded] I wake up already planning how to get through the day without needing anyone.",
@@ -1544,19 +1544,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Distant] Sometimes a song from when I was married comes on, and sadness shows up before I can turn it off.",
-        "suggestion": "Before you turn the sadness off, what is it asking for?"
+        "suggestion": "What is that sadness like as you remember hearing the song?"
       },
       {
         "text": "[Tense and guarded] I apologize for needing comfort, as if asking for it will get me in trouble.",
-        "suggestion": "When asking for comfort feels dangerous, what do you notice in yourself?"
+        "suggestion": "What is it like to need comfort and feel you might get in trouble for asking?"
       },
       {
         "text": "[Flat and guarded] I skip anything with fighting and tell people I just do not like those movies.",
-        "suggestion": "Imagining the real reason spoken aloud, what feeling comes first?"
+        "suggestion": "What is it like for you to come across fighting in a film?"
       },
       {
         "text": "[Guarded] My friend sat beside me without asking questions. I didn't mind it as much as I expected. That's the bit I can't explain.",
-        "suggestion": "What was that quiet company like for you?"
+        "suggestion": "What was it like to have your friend beside you without being asked questions?"
       },
       {
         "text": "[Flat] I sorted the last of his things. It was just a practical job. But afterwards I couldn't settle, even though everything was finally tidy.",
@@ -1570,15 +1570,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] After an argument, I keep thinking of what I should have said, even when I know it will make things worse.",
-        "suggestion": "While those replies keep coming, what are they trying to answer inside you?"
+        "suggestion": "As you recall those replies now, what do you notice in yourself?"
       },
       {
         "text": "[Fearful] If I back down, it feels like people will stop respecting me.",
-        "suggestion": "When respect feels at risk, what do you feel in the sharpest place?"
+        "suggestion": "What is it like to feel you could lose people’s respect if you back down?"
       },
       {
         "text": "[Ashamed] I keep seeing my boy flinch when I raised my voice, and I do not want to look straight at it.",
-        "suggestion": "Holding the image of his flinch for one second, what feeling comes up?"
+        "suggestion": "We do not have to return to that image. What is it like to tell me you do not want to look at it?"
       },
       {
         "text": "[Mistrustful] When the house gets quiet after a fight, I get more tense than when we were yelling.",
@@ -1590,15 +1590,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] My father used to say feelings make men useless, and I still hear that when my wife asks me to talk.",
-        "suggestion": "Hearing that old rule now, what do you feel toward yourself?"
+        "suggestion": "What comes up for you as you hear that old rule now?"
       },
       {
         "text": "[Angry, clenching fists] When another man talks down to me, I cannot tell if I am angry or embarrassed.",
-        "suggestion": "As he talks down to you, what arrives first: anger, embarrassment, or something else?"
+        "suggestion": "What do you notice in that reaction, without needing to choose between anger and embarrassment?"
       },
       {
         "text": "[Tense and angry] After an argument, I tell myself I am over it, but I stay keyed up for hours.",
-        "suggestion": "After the argument is over outside, what is still running inside?"
+        "suggestion": "What is it like to stay keyed up after you have told yourself you are over it?"
       },
       {
         "text": "[Vulnerable] What I want most is for my family to feel safe with me.",
@@ -1616,11 +1616,11 @@ export const STATEMENT_SETS = {
     "case-nina": [
       {
         "text": "[Tired] When I ask for help, guilt rushes in and I want to take it back.",
-        "suggestion": "As guilt rushes in, what does it tell you about yourself?"
+        "suggestion": "What is that rush of guilt like for you?"
       },
       {
         "text": "[Guilty] I complain that no one helps, but I also redo things when they try.",
-        "suggestion": "When help comes in a way you cannot direct, what happens inside?"
+        "suggestion": "What do you notice when someone tries to help and you find yourself redoing it?"
       },
       {
         "text": "[Torn] When I say no, I explain so much that I almost take it back.",
@@ -1644,11 +1644,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Guilty] I dream of being taken care of and then feel selfish for wanting it.",
-        "suggestion": "Before the selfish voice arrives, what is it like to let someone care for you?"
+        "suggestion": "What is it like to imagine being cared for while also judging yourself for wanting it?"
       },
       {
         "text": "[Torn] I say it is easier if I do it myself, then spend the evening angry that nobody helped.",
-        "suggestion": "Under the anger after doing it yourself, what feeling is there?"
+        "suggestion": "What is that anger like as you remember doing it yourself?"
       },
       {
         "text": "[Tired] I crash on the sofa at night after holding everyone together all day.",
@@ -1670,11 +1670,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] I go from please do not leave to leave me alone in seconds.",
-        "suggestion": "Just before it flips, what feeling is too painful to remain near?"
+        "suggestion": "What is it like as you notice yourself moving between wanting someone to stay and wanting to be left alone?"
       },
       {
         "text": "[Desperate] I do not know what I feel today; everything is too much and also kind of blank.",
-        "suggestion": "When it is both too much and blank, what feeling is easiest to notice first?"
+        "suggestion": "What is that mix of too much and blank like for you right now?"
       },
       {
         "text": "[Desperate] When you look down to write notes, I start wondering what you are really thinking about me.",
@@ -1682,7 +1682,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Panicked] When I talk about scratching, I want to make it sound casual so you will not overreact.",
-        "suggestion": "What feeling comes up as you try to make it sound casual?"
+        "suggestion": "Before we go further, what is happening with the scratching or urges to scratch right now?"
       },
       {
         "text": "[Desperate] If you cancel a session, I do not want to come back and be dropped twice.",
@@ -1694,23 +1694,23 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] I test people after they get close to see whether they care enough to stay.",
-        "suggestion": "As you picture a test, what fear are you trying to answer inside?"
+        "suggestion": "When you picture testing whether someone will stay, what do you notice in yourself?"
       },
       {
         "text": "[Ashamed] After I lash out, I hate myself so much I can barely stand being in my own skin.",
-        "suggestion": "When that self-hate hits, what feeling is hardest to stay near?"
+        "suggestion": "As you tell me about that self-hate, what is happening for you right now?"
       },
       {
         "text": "[Panicked] At the end I say goodbye like it is fine, and then I leave angry for needing you.",
-        "suggestion": "What feeling is under the anger as you leave?"
+        "suggestion": "What is it like to feel angry about needing me when you leave?"
       },
       {
         "text": "[Guarded, then softer] I don't want to need your opinion. But when you said you hadn't decided for me, I felt worse, not better. I don't understand that.",
-        "suggestion": "What was hardest to hear in my saying I hadn't decided for you?"
+        "suggestion": "What was it like for you after I said I had not decided for you?"
       },
       {
         "text": "[Quickly, then pausing] I wanted to send another message, and I didn't. Everyone calls that progress. I'm still trying to work out what I was left feeling.",
-        "suggestion": "What do you notice in the feeling that stayed after you put the phone down?"
+        "suggestion": "As you remember not sending another message, what do you notice in yourself now?"
       }
     ],
     "case-david": [
@@ -1720,15 +1720,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Controlled] If I am not winning, I feel hollow, like there is nothing solid under me.",
-        "suggestion": "When winning is not there, what feeling comes with that hollowness?"
+        "suggestion": "What is that hollowness like for you?"
       },
       {
         "text": "[Defensive] I start listing achievements when I feel judged by my wife.",
-        "suggestion": "What feeling are you trying not to show when you list achievements?"
+        "suggestion": "What is it like to feel judged by your wife as you start listing achievements?"
       },
       {
         "text": "[Controlled] Praise from my boss feels good for a second, and then I start wondering what he wants.",
-        "suggestion": "As praise turns into suspicion, what feeling starts to move inside?"
+        "suggestion": "What is it like to feel good about the praise and then wonder what he wants?"
       },
       {
         "text": "[Dismissive] Admitting I am wrong makes my face burn like everyone can see through me.",
@@ -1736,7 +1736,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Avoidant] When the talk gets emotional, I check my phone so I do not have to look exposed.",
-        "suggestion": "As you reach for the phone, what feeling are you moving away from?"
+        "suggestion": "What is it like to check your phone so you do not have to look exposed?"
       },
       {
         "text": "[Controlled] When the kids push back at dinner, I hear myself sounding like my father.",
@@ -1744,11 +1744,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Distant] Since the affair, I cannot tell whether I feel guilty or just irritated that everyone keeps bringing it up.",
-        "suggestion": "When guilt and irritation sit that close, what do you notice inside?"
+        "suggestion": "What do you notice in yourself as you try to tell what you are feeling about the affair being brought up?"
       },
       {
         "text": "[Embarrassed] I want someone to notice what I do without making me beg for credit.",
-        "suggestion": "When the credit does not come, what feeling comes up?"
+        "suggestion": "What is it like for you to want that recognition?"
       },
       {
         "text": "[Wounded but sharp] I hate being ordinary at work in front of everyone, like it means I have disappeared.",
@@ -1770,7 +1770,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hypervigilant] After nightmares, I do not know what is real enough to talk about and what I should leave alone.",
-        "suggestion": "As you decide what to leave alone, what happens inside?"
+        "suggestion": "What is it like not to know what to talk about and what to leave alone?"
       },
       {
         "text": "[Quiet and guarded] In the grocery store I stay near exits because the aisles feel too closed in.",
@@ -1778,11 +1778,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Low voice] After dark I cannot tell if the silence is peaceful or if it is closing in.",
-        "suggestion": "What happens inside as the silence shifts from peaceful to closing in?"
+        "suggestion": "As you picture that silence after dark, what do you notice in yourself?"
       },
       {
         "text": "[Low voice] I sit in the car after work because going upstairs means being alone with whatever is there.",
-        "suggestion": "What feeling is waiting when you picture opening the apartment door?"
+        "suggestion": "What comes up for you as you picture going upstairs?"
       },
       {
         "text": "[Quiet and guarded] I keep the lights low and ignore calls so the world stays far away.",
@@ -1794,11 +1794,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hypervigilant] Sudden sounds in the stairwell make me jump and then scan for danger.",
-        "suggestion": "Right after the jump, what feeling takes over?"
+        "suggestion": "As you recall the sudden sound and the startle, what do you notice now?"
       },
       {
         "text": "[Quiet and guarded] I do not remember the last time I really laughed without checking myself.",
-        "suggestion": "As you say you cannot remember laughing, what feeling comes closest to the surface?"
+        "suggestion": "What is it like not to remember the last time you really laughed without checking yourself?"
       },
       {
         "text": "[Flat] I tell myself I am better off alone because closeness always costs something.",

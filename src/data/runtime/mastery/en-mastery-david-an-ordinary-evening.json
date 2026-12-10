@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "David · An ordinary evening",
   "orientation": "Linked moments about being valued without an exceptional performance. Corrections and a practical direction can be legitimate choices. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -59,7 +59,7 @@
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "bridge": "He notices a criticism staying after he dismisses it.",
+      "bridge": "The comment stays with David, despite his wish to dismiss her.",
       "prompt": "Ask about its personal impact.",
       "text": "[Controlled] When she calls me cold, I want to dismiss her, but it stays with me later.",
       "suggestion": "What feeling is there when it stays with you later?"

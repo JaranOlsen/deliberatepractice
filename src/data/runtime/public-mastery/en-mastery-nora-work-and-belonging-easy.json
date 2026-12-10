@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v15",
+  "revision": "2026-12-10-v16",
   "title": "Nora · Work and belonging",
   "orientation": "Twelve linked moments about exclusion, valued work and having a voice. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -55,10 +55,10 @@
         "explore_body",
         "explore_meaning"
       ],
-      "bridge": "Nora recalls returning to the drawings after the meeting.",
+      "bridge": "Nora recalls not wanting to look at her drawings.",
       "prompt": "Ask one open question about that unclear experience.",
       "text": "[Quietly] I didn’t want to look at my drawings.",
-      "suggestion": "What was it like to see them after that meeting?"
+      "suggestion": "What do you notice as you remember not wanting to look at your drawings?"
     },
     {
       "id": "mastery_nora_easy_05",
