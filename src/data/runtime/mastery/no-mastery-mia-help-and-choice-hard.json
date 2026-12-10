@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v11",
+  "revision": "2026-12-10-v12",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -68,10 +68,10 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "I et annet øyeblikk kjennes rom til å velge både varmt og ubehagelig.",
-      "prompt": "Undersøk ubehaget uten å oppheve varmen.",
+      "bridge": "I et annet øyeblikk kjenner hun seg nær Alex, før hun vil skynde på ham.",
+      "prompt": "Følg endringen uten å bestemme hva som forårsaket den.",
       "text": "[Varm, urolig] Jeg kjente meg nær Alex da han ventet. Så ville jeg få ham til å skynde seg.",
-      "suggestion": "Hva ble ubehagelig da du fikk den plassen til å velge?"
+      "suggestion": "Du kjente deg nær ham da han ventet, og så ville du skynde på ham. Hva merker du i den endringen?"
     },
     {
       "id": "mastery_mia_hard_06",

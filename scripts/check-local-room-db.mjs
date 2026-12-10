@@ -57,7 +57,7 @@ try {
       assert.deepEqual(actual?.entries,bank.statements.filter(item=>item.difficultyTier===level).map(({id,criteriaTags})=>({id,criteriaTags})),`Current catalog drift: ${skill}/${caseId}/${level}`);
     }
   }
-  for(const revision of ['2026-10-04-v4','2026-12-07-v5','2026-12-08-v6','2026-12-08-v7','2026-12-09-v8','2026-12-09-v9','2026-12-09-v10'])
+  for(const revision of ['2026-10-04-v4','2026-12-07-v5','2026-12-08-v6','2026-12-08-v7','2026-12-09-v8','2026-12-09-v9','2026-12-09-v10','2026-12-10-v11'])
     assert.ok((await db.query('select count(*)::int as total from dp_private.exercise_catalog where revision=$1',[revision])).rows[0].total>0,`Historical mastery catalog ${revision} must remain available`);
   for(const [caseId,skills,levels] of [['case-arne',ARNE_SKILLS,ARNE_LEVELS],['case-mia',MIA_SKILLS,MIA_LEVELS],['case-nora',NORA_SKILLS,NORA_LEVELS],...Object.entries(FOCUSING_BANKS).map(([caseId,levels])=>[caseId,[FOCUSING_SKILL_ID],Object.keys(levels)]),...Object.entries(FIXED_CASE_EXTENSION_BANKS).map(([caseId,banks])=>[caseId,Object.keys(banks),[BASE_PRACTICE[Object.keys(banks)[0]].cases[caseId].difficulty]])])for(const skill of skills)for(const level of levels) {
     const row=(await db.query('select entries from dp_private.focused_level_catalog where skill_id=$1 and difficulty=$2 and case_id=$3 and revision=$4',[skill,level,caseId,BASE_PRACTICE[skill].cases[caseId].statements[0].revision])).rows[0];
