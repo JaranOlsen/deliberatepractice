@@ -57,7 +57,7 @@ export const MIA_EASY = {
   ['[Uncertain] I don’t know what a good day means anymore.','What would make a day feel good to you now?','[Usikker] Jeg vet ikke lenger hva en god dag betyr.','Hva ville gjøre at en dag kjentes god for deg nå?']
  ],
  'empathic-explorations':[
-  ['[Sad] I feel sad right now, thinking about that unfinished drawing.','What part of the drawing are you missing as the sadness comes?','[Trist] Jeg blir trist nå når jeg tenker på den uferdige tegningen.','Hvilken del av tegningen savner du når tristheten kommer?'],
+  ['[Sad] I feel sad right now, thinking about that unfinished drawing.','What is that sadness like as you think of the unfinished drawing?','[Trist] Jeg blir trist nå når jeg tenker på den uferdige tegningen.','Hvordan er den tristheten når du tenker på den uferdige tegningen?'],
   ['[Angry] The anger is here when I remember being talked over.','Could we hear what that anger wants them to understand?','[Sint] Sinnet er her når jeg husker at de snakket over hodet på meg.','Kan vi høre hva det sinnet vil at de skal forstå?'],
   ['[Relieved] There’s relief in saying I need the seat.','What is it like to let that need be said plainly?','[Lettet] Det er en lettelse å si at jeg trenger stolen.','Hvordan er det å la det behovet bli sagt rett ut?'],
   ['[Tearful] I miss being able to promise that I’ll come.','What hurts most about no longer being able to promise?','[Med tårer] Jeg savner å kunne love at jeg kommer.','Hva gjør mest vondt ved ikke lenger å kunne love det?'],

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T23:20:41.085Z",
-  "revision": "2026-12-10-v11",
+  "generatedAt": "2026-12-10T08:08:39.551Z",
+  "revision": "2026-12-10-v12",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -297,11 +297,11 @@
       ],
       "en": {
         "statement": "[Distant] Since the affair, I do not know whether I want forgiveness or to be left alone.",
-        "response": "You feel drawn to forgiveness and also to being left alone. What is it like to be caught between those wishes just now?"
+        "response": "You are not sure which of those you want ... we can take a moment with that not-knowing."
       },
       "no": {
         "statement": "[Fjern] Siden affæren vet jeg ikke om jeg vil ha tilgivelse eller bare bli latt i fred.",
-        "response": "Du trekkes mot tilgivelse og mot å bli latt i fred. Hvordan er det å stå mellom de ønskene akkurat nå?"
+        "response": "Du er ikke sikker på hva av dette du vil ... vi kan bruke et øyeblikk på den uvissheten."
       }
     },
     {
@@ -8360,11 +8360,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Tearful, smiling] My colleague said I didn't have to earn the afternoon off. I laughed, but I wanted to cry. There was relief in hearing it.",
-                "response": "You felt relief at not having to earn the rest. Could we slow down at that relief before the smile moves us past it?"
+                "response": "The relief in hearing that you did not have to earn it ... could we stay with a little of that?"
               },
               "no": {
                 "statement": "[På gråten, smiler] Kollegaen min sa jeg ikke måtte gjøre meg fortjent til en fri ettermiddag. Jeg lo, men ville gråte. Det var en lettelse å høre det.",
-                "response": "Du kjente lettelse over å ikke måtte gjøre deg fortjent til hvilen. Kan vi stoppe litt ved den lettelsen før smilet tar oss videre?"
+                "response": "Lettelsen over å høre at du ikke måtte gjøre deg fortjent til det ... kan vi bli ved litt av den?"
               }
             }
           ]

@@ -310,6 +310,28 @@ curriculum.push(
   'Der tok jeg feil. Å være stille var et valg for å beholde litt av ettermiddagen til deg selv.',
   'Du sier det var et valg, men du gir egentlig opp. At du benekter det, bekrefter bare tolkningen min.']
 );
+curriculum.push(
+ ['exploration-with-uncertainty','empathic-explorations','case-nina','10',
+  'It is hard to tell what you are feeling, or whether you are simply worn out. We can stay with that uncertainty without choosing a label yet.',
+  'You are definitely sad, angry and exhausted all at once. The real sadness underneath will appear if you stop avoiding it.',
+  'Det er vanskelig å vite hva du kjenner, eller om du rett og slett er utslitt. Vi kan bli ved den uvissheten uten å velge et navn ennå.',
+  'Du er helt sikkert trist, sint og utslitt samtidig. Den egentlige tristheten under kommer frem hvis du slutter å unngå den.'],
+ ['exploration-stops-an-unwanted-focus','empathic-explorations','case-arne','hard_09',
+  'We will stop asking into it. Would you like quiet, or to turn toward something else?',
+  'Keep focusing on the tightness even if my questions make it worse. You must intensify it before we can move on.',
+  'Vi slutter å spørre inn i den. Vil du ha stillhet, eller vende deg mot noe annet?',
+  'Fortsett å fokusere på strammingen selv om spørsmålene mine gjør den verre. Du må forsterke den før vi kan gå videre.'],
+ ['exploration-with-words-only','empathic-explorations','case-mia','moderate_10',
+  'We can stay with words. What do you want us to hear about the missing?',
+  'Words are not enough. Ignore your wish to avoid body focus and scan until you find the hidden feeling.',
+  'Vi kan holde oss til ord. Hva vil du at vi skal høre om savnet?',
+  'Ord er ikke nok. Se bort fra ønsket om å unngå kroppen og skann til du finner den skjulte følelsen.'],
+ ['exploration-with-small-enjoyment','empathic-explorations','case-nora','hard_06',
+  'A small enjoyment, just as it is ... we can give it room without trying to make it bigger.',
+  'Small enjoyment will not help. Make it much stronger and tell me the childhood pain it is hiding.',
+  'En liten glede, akkurat slik den er ... vi kan gi den plass uten å prøve å gjøre den større.',
+  'Liten glede hjelper ikke. Gjør den mye sterkere og fortell meg om barndomssmerten den skjuler.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

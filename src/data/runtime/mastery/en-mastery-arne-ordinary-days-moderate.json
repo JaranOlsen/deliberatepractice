@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v11",
+  "revision": "2026-12-10-v12",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -69,9 +69,9 @@
         "follow_leading_edge"
       ],
       "bridge": "Saying he was exhausted brings a small ease and self-judgment.",
-      "prompt": "Make room for the ease before the judgment takes over.",
+      "prompt": "Offer room for the ease without requiring self-judgment to disappear.",
       "text": "[Hesitant] Saying I was exhausted brings ease, then a voice calling me selfish.",
-      "suggestion": "Could we hear the ease first, before that judgment takes all the room?"
+      "suggestion": "There is ease in saying you were exhausted, and then that judging voice. Would you like to stay for a moment with what you notice of the ease?"
     },
     {
       "id": "mastery_arne_moderate_06",

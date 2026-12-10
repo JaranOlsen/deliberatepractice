@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-10-v11",
+  "CONTENT_REVISION": "2026-12-10-v12",
   "CONTENT_UPDATED_AT": "2026-12-10",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v11",
+      "revision": "2026-12-10-v12",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2139,7 +2139,7 @@
       "empathic-explorations": {
         "name": "Empatisk utforskning",
         "description": "Bli ved det som er i ferd med å komme frem, og hjelp klienten å oppdage mer av følelsen og betydningen i det.",
-        "summary": "Empatisk utforskning følger det som er i ferd med å ta form i klientens ord, uttrykk eller kroppslige fornemmelse. Noe kan være tydelig, annet bare svakt anet. Dere leter sammen etter ord som passer, uten å bestemme på forhånd hva som må ligge under.\n\nEn undrende speiling, gjentakelse av et viktig uttrykk, «det er noe ved …» eller «en del av deg …» kan invitere til å oppdage mer. En speiling fulgt av lyttende stillhet kan være nok; utforskning krever ikke et nytt spørsmål. Bruk delspråk bare når det passer klienten, uten å påføre en modell om at hen består av bestemte deler.\n\nFølg klientens tempo, også ved korrigering, pause eller ønske om å stoppe. Utforskning følger en opplevelse som folder seg ut; gjetning foreslår en bestemt følelse eller betydning som ennå ikke er uttalt. Responsene kan overlappe. Forskjellen ligger i hovedhensikten, ikke i en regel om at utforskning bare gjelder det som allerede er helt bevisst.",
+        "summary": "Empatisk utforskning følger det som er i ferd med å ta form i klientens ord, uttrykk eller kroppslige fornemmelse. Noe kan være tydelig, annet bare svakt anet. Dere leter sammen etter ord som passer, uten å bestemme på forhånd hva som må ligge under.\n\nEn undrende speiling, gjentakelse av et viktig uttrykk, «det er noe ved …» eller «en del av deg …» kan invitere til å oppdage mer. En speiling fulgt av lyttende stillhet kan være nok; utforskning krever ikke et nytt spørsmål. Bruk delspråk bare når det passer klienten, uten å påføre en modell om at hen består av bestemte deler.\n\nFølg klientens tempo, også ved korrigering, pause eller ønske om å stoppe. Utforskning følger en opplevelse som folder seg ut; gjetning foreslår en bestemt følelse eller betydning som ennå ikke er uttalt. Responsene kan overlappe. Forskjellen ligger i hovedhensikten, ikke i en regel om at utforskning bare gjelder det som allerede er helt bevisst.\n\nEn uklar opplevelse trenger ikke få et følelsesnavn før den kan utforskes. Ord kan være nok; oppmerksomhet mot kroppen, en sterkere følelse, detaljert gjenfortelling eller en nyttig handling er valgfritt. Respekter ønsker om å ta pause eller stoppe. Hvis sikkerhet eller kontakt trenger oppmerksomhet, la det styre neste svar fremfor å presse frem mer følelse.",
         "marker": "Klienten er i kontakt med en følelsesmessig viktig opplevelse som det er mer å oppdage i. Et ord, en pause, et uttrykk eller en kroppslig fornemmelse peker mot mening som er på vei frem, men ennå ikke fullt uttrykt.",
         "aim": "Hjelp det som kommer frem å folde seg ut til tydeligere følelse og personlig forståelse, uten å gi et forhåndsbestemt svar.",
         "practiceFocus": "Bli ved det som kommer frem. Tilby en undrende speiling eller en liten invitasjon, og gi rom.",
@@ -2286,7 +2286,7 @@
     "empathic-explorations": {
       "name": "Empathic Explorations",
       "description": "Stay with what is beginning to emerge and help the client discover more of its feeling and meaning.",
-      "summary": "Empathic exploration follows the emerging meaning in the client’s words, expression, or bodily sense. Some of it may be clear and some only faintly sensed. You search together for words that fit, without deciding in advance what must be underneath.\n\nA wondering reflection, a repeated poignant phrase, “something about…”, or “part of you…” can leave an open invitation to discover more. A reflection followed by receptive silence can be enough; exploration does not require another question. Use parts language only when it fits the client, without imposing a model of separate parts.\n\nSupport the client’s pace, including a correction, a pause, or a choice to stop. Exploration follows an unfolding experience; conjecture offers a particular guess about an unstated feeling or meaning. These response modes can overlap. The distinction is their main intention, not a rule that exploration is limited to what is already fully conscious.",
+      "summary": "Empathic exploration follows the emerging meaning in the client’s words, expression, or bodily sense. Some of it may be clear and some only faintly sensed. You search together for words that fit, without deciding in advance what must be underneath.\n\nA wondering reflection, a repeated poignant phrase, “something about…”, or “part of you…” can leave an open invitation to discover more. A reflection followed by receptive silence can be enough; exploration does not require another question. Use parts language only when it fits the client, without imposing a model of separate parts.\n\nSupport the client’s pace, including a correction, a pause, or a choice to stop. Exploration follows an unfolding experience; conjecture offers a particular guess about an unstated feeling or meaning. These response modes can overlap. The distinction is their main intention, not a rule that exploration is limited to what is already fully conscious.\n\nAn uncertain experience does not need an emotion label before it can be explored. Words can be enough; body focus, a stronger feeling, a detailed retelling or a useful action are optional. Respect requests to pause or stop. If safety or contact needs attention, let that guide the next response rather than press for further feeling.",
       "marker": "The client is in contact with an emotionally important experience, with more to discover in it. A word, pause, expression, or bodily sense suggests meaning that is emerging but not yet fully expressed.",
       "aim": "Help emerging experience unfold into fuller feeling and personally meaningful understanding, without supplying a predetermined answer.",
       "practiceFocus": "Stay with what is emerging. Offer a wondering reflection or one small invitation, then leave room.",

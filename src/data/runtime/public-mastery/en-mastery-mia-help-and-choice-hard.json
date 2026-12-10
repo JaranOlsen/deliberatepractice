@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v11",
+  "revision": "2026-12-10-v12",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -68,10 +68,10 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "In another moment, room to choose feels warm and uncomfortable.",
-      "prompt": "Explore the discomfort without undoing the warmth.",
+      "bridge": "In another moment, closeness is followed by wanting to hurry Alex.",
+      "prompt": "Follow the change without deciding what caused it.",
       "text": "[Warm, uneasy] I felt close to Alex when he waited. Then I wanted to hurry him.",
-      "suggestion": "What became uncomfortable as you had that space to choose?"
+      "suggestion": "You felt close when he waited, and then wanted to hurry him. What do you notice in that change?"
     },
     {
       "id": "mastery_mia_hard_06",

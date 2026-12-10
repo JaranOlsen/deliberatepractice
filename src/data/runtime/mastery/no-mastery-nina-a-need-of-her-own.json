@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v11",
+  "revision": "2026-12-10-v12",
   "title": "Nina · Et eget behov",
   "orientation": "Øyeblikk om utmattelse, bitterhet og å be om omsorg mens dårlig samvittighet er der. Et tydeligere ønske trenger ikke bli en umiddelbar livsendring. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -73,10 +73,10 @@
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "bridge": "Et annet øyeblikk gjelder aktivitet som tar plassen til bitterhet.",
+      "bridge": "Et annet øyeblikk gjelder å holde seg i aktivitet for å slippe bitterhet.",
       "prompt": "Undersøk det nære uten å kreve en konfrontasjon.",
       "text": "[Skyldpreget] Jeg bretter klær og svarer på meldinger så jeg slipper å kjenne bitterhet.",
-      "suggestion": "Å holde deg i gang gjør at bitterheten ikke får plass. Det kan hjelpe å stoppe ved øyeblikket der det å stanse ville gjort den hørbar."
+      "suggestion": "Du bretter klær og svarer på meldinger og prøver å slippe å kjenne bitterheten. Vi kan merke akkurat det du allerede kjenner ved det."
     },
     {
       "id": "mastery_nina_06",
