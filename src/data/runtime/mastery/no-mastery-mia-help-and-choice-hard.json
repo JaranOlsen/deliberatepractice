@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -134,10 +134,10 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Et annet øyeblikk viser at å stoppe alle tilbud bommet på forespørselen.",
-      "prompt": "Speil det stoppet ikke ga henne.",
+      "bridge": "Et annet øyeblikk handler om at Alex ikke lenger tilbyr seg.",
+      "prompt": "Speil det som ikke traff, uten å bestemme hva forespørselen hennes var.",
       "text": "[Mykt] Alex sluttet å tilby seg. Jeg fikk visst det jeg ba om.",
-      "suggestion": "At tilbudene stoppet, ga deg ikke den hjelpen eller valgfriheten du prøvde å be om."
+      "suggestion": "Det høres skuffende ut: Han har sluttet å tilby seg, uten at det ser ut til å treffe det du ba om."
     },
     {
       "id": "mastery_mia_hard_11",

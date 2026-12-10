@@ -478,7 +478,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Sad] Mornings are the worst. I wake up for one second before remembering he is gone, and then everything feels heavy.",
-        "suggestion": "The morning starts with that heavy remembering that he is gone."
+        "suggestion": "For a moment you forget, then remembering he is gone makes the morning feel so heavy."
       },
       {
         "text": "[Tearful] My friends keep saying time helps, and I know they mean well, but I feel embarrassed that I am still crying this easily.",
@@ -486,11 +486,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] I fill the day with errands and little tasks so I do not think, and then at night there is nothing left to distract me.",
-        "suggestion": "The busyness holds things off, and the loneliness catches up at night."
+        "suggestion": "You try to keep the thoughts away through the day, and the nights sound harder without anything left to distract you."
       },
       {
         "text": "[Embarrassed] When friends ask how I am, I make a joke or change the subject because I do not want to be the heavy one again.",
-        "suggestion": "You hide the heaviness so you do not become the heavy one again."
+        "suggestion": "You worry about being a burden to your friends again, so you joke or change the subject."
       },
       {
         "text": "[Tearful] I passed a couple holding hands outside the grocery store, and it felt like everyone else got picked for a life I lost.",
@@ -498,7 +498,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] Part of me keeps going over conversations, trying to find the moment he decided I was not worth staying with.",
-        "suggestion": "You keep searching for the moment he stopped wanting to stay."
+        "suggestion": "You keep searching those conversations, with the painful feeling that you were not worth staying for."
       },
       {
         "text": "[Sad] I still set out two plates sometimes. Then I put one back before I sit down. Dinner is the loneliest part of the day.",
@@ -536,7 +536,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Firm] My wife's tone changes a little, and I am already bracing before I know what she is actually trying to say.",
-        "suggestion": "Her tone makes you brace before you even know what she means."
+        "suggestion": "At a small change in her tone, you are already bracing, before you know what she means."
       },
       {
         "text": "[Tense and ashamed] I know I should apologize, but the second I do, it feels like I am handing her proof that I am weak.",
@@ -544,11 +544,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] I tell myself I am only holding people to a standard, but underneath that I feel accused and cornered.",
-        "suggestion": "You call it holding standards, and underneath you feel accused."
+        "suggestion": "You tell yourself you are holding people to a standard, while feeling accused and cornered."
       },
       {
         "text": "[Ashamed] At night I replay what I said to my wife, especially the look on her face, and I feel awful.",
-        "suggestion": "At night you replay her face and feel awful about what happened."
+        "suggestion": "At night, you replay what you said and the look on her face, feeling ashamed."
       },
       {
         "text": "[Frustrated] The deadline changed again. I spent the whole weekend finishing the report, and now it's as if that effort didn't count.",
@@ -574,11 +574,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quietly] When someone compliments my work, I smile, but inside I wait for them to realize they were wrong.",
-        "suggestion": "The compliment does not land, and you expect it to be taken back."
+        "suggestion": "Even as you smile at the compliment, you are waiting for them to decide they were wrong about your work."
       },
       {
         "text": "[Hesitant] I rewrote a simple text six times today because every version sounded weird once I looked at it.",
-        "suggestion": "Even a simple text turns into anxiety and second-guessing."
+        "suggestion": "You feel so unsure of how the message will come across that none of the versions seems right."
       },
       {
         "text": "[Anxious] I eat lunch at my desk because walking into the break room feels like stepping onto a stage.",
@@ -590,7 +590,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] In groups I go quiet so fast, and then I feel outside the circle even before anyone has left me out.",
-        "suggestion": "You go quiet and feel outside the group before anyone has said anything."
+        "suggestion": "You go quiet so quickly, and feel outside the group before anyone has actually left you out."
       },
       {
         "text": "[Trembling] When I had to introduce myself today, my hands shook, and I wanted the floor to open up.",
@@ -598,7 +598,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tearful] Sunday nights are hard because I realize no one is expecting to hear from me before the week starts again.",
-        "suggestion": "Sunday nights leave you painfully aware that no one is waiting to hear from you."
+        "suggestion": "Sunday nights feel lonely, with that sense that no one is expecting to hear from you."
       },
       {
         "text": "[Worried] There's a team lunch tomorrow. I'm already thinking about where to sit and whether anyone will talk to me.",
@@ -606,7 +606,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Pleased] Someone at work remembered something I'd told them last week. I felt glad they remembered me. It made the day easier.",
-        "suggestion": "Being remembered made you feel glad and helped you feel a little more at ease."
+        "suggestion": "It made you glad to be remembered, and the day felt easier."
       }
     ],
     "case-laura": [
@@ -616,19 +616,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worried] Since the divorce, I sit with the bills after work and keep adding the numbers again, wondering if I can keep the house or if I am pretending.",
-        "suggestion": "Sitting with the bills brings the worry that the house may be slipping out of reach."
+        "suggestion": "You keep going over the bills, worried you may not be able to keep the house."
       },
       {
         "text": "[Tense and guarded] When someone is kind to me, even in a small way, I notice myself stepping back before I know whether I actually want the kindness.",
-        "suggestion": "Small kindness reaches you, and you step back into guardedness before you know whether you want it."
+        "suggestion": "You notice yourself stepping back from kindness, before you know whether you want to receive it."
       },
       {
         "text": "[Confused] I have been feeling depressed again, but nothing dramatic happened this week. Work was normal, the kids are fine, and I still feel like something dropped out from under me.",
-        "suggestion": "Everything looks normal on the outside, and inside you feel depressed, confused, and dropped down."
+        "suggestion": "The week has seemed ordinary, yet you feel depressed again, as if the ground has given way beneath you."
       },
       {
         "text": "[Slow and flat] I tell myself I want closeness, and then when someone actually asks me to come over or stay longer, I go blank and start planning how to leave.",
-        "suggestion": "You long for closeness, and when it gets close enough to touch, you go blank and look for distance."
+        "suggestion": "You tell yourself you want closeness, but when someone invites you nearer, you go blank and start looking for a way out."
       },
       {
         "text": "[Sad] A friend stopped inviting me over after I cancelled too many times. Part of me is relieved not to explain myself, but I also feel sad when I see her with other people.",
@@ -636,7 +636,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat and guarded] I wake up tense before I even open my eyes, listening for whether something is wrong in the house, even though I live alone now.",
-        "suggestion": "You wake already braced, listening for trouble in an empty house."
+        "suggestion": "You wake already tense and listening for something wrong, even though you live alone now."
       },
       {
         "text": "[Fearful] I avoid movies with fighting because one raised voice can make me feel scared before I can remind myself it is only a scene.",
@@ -644,7 +644,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tired] I keep trying to be normal at work, smiling and checking on everyone, but by the end of a shift I sit in the car because I am too worn out to drive home.",
-        "suggestion": "Holding the normal face and caring for everyone leaves you too worn out to go home."
+        "suggestion": "You work so hard to seem normal and care for others, and by the end of the shift you are too worn out to drive home."
       },
       {
         "text": "[Confused] I am not sure what I should talk about here. I could talk about sleep, the divorce, work, or my childhood, but mostly I just know I do not feel like myself.",
@@ -652,11 +652,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat, with a sigh] The bill came addressed to both of us again. I know it's a mistake. I'm still tired of being reminded, and then feeling nothing when I think I should be upset.",
-        "suggestion": "You're worn down by the reminder, and troubled that the sadness you expect isn't there."
+        "suggestion": "The reminders wear you down, and it bothers you that you feel nothing when you think you should be upset."
       },
       {
         "text": "[Quiet] A friend offered to come over. I wanted company, then felt uneasy about having someone in my flat. I said no and regretted it all evening.",
-        "suggestion": "You wanted her company, but letting her into your space felt uneasy, and afterwards you regretted being alone."
+        "suggestion": "You wanted company and felt uneasy about having someone in your flat, then regretted saying no."
       }
     ],
     "case-carlos": [
@@ -666,7 +666,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Ashamed] I hate remembering the moment my son watched me slam that door. He went quiet so fast, and now I keep seeing his face when I try to sleep.",
-        "suggestion": "Your son's quiet face after the door slammed stays with you as shame."
+        "suggestion": "When you try to sleep, you keep seeing your son’s face after you slammed the door, and feel ashamed."
       },
       {
         "text": "[Angry] My brother promised to help with the kids and then disappeared again. I had counted on him, and when he did not answer, I was furious.",
@@ -674,11 +674,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worried] I am worried that if I lose one more job over my temper, my family will not recover. I keep doing the math in my head and seeing everything fall apart.",
-        "suggestion": "One more blowup at work feels like it could make everything fall apart for your family."
+        "suggestion": "You are worried that losing another job over your temper could be more than your family can recover from."
       },
       {
         "text": "[Ashamed] After I blow up, everyone gets quiet and careful around me. That silence makes me feel like I have become exactly the man I said I would never be.",
-        "suggestion": "Their careful silence after you blow up leaves you ashamed of the man you seem to become."
+        "suggestion": "Their careful silence leaves you ashamed, feeling you have become the man you never wanted to be."
       },
       {
         "text": "[Tense] When things get calm after a fight, I feel nervous instead of relaxed. I start waiting for the next thing someone is going to say.",
@@ -690,11 +690,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Confused] I know yelling scares my family, but in the moment it feels like the only way anyone hears me. Then afterward I hate that I used the one thing that makes them back away.",
-        "suggestion": "In the moment yelling feels like being heard, and afterward it hurts that it pushes them away."
+        "suggestion": "In the moment, yelling seems the only way to be heard; afterward you hate that it frightens them and makes them pull away."
       },
       {
         "text": "[Angry, clenching fists] I punch walls instead of people, and part of me thinks that should count for something. But I hate that it still scares them.",
-        "suggestion": "The wall feels like holding back from worse, and it still hurts that it scares them."
+        "suggestion": "You hate that it scares them. Are you feeling close to hitting something or hurting anyone right now?"
       },
       {
         "text": "[Ashamed] I want my family to feel safe with me. When they still flinch at my voice, it feels like proof that I have already damaged something.",
@@ -706,7 +706,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Low voice] My daughter went quiet when I came into the kitchen. I hadn't even said anything. That hurt more than another argument would have.",
-        "suggestion": "It hurts that your presence alone made her go quiet."
+        "suggestion": "She went quiet as you came in, and that hurt, before you had even said a word."
       }
     ],
     "case-nina": [
@@ -716,11 +716,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worried] The car repair bill came, and I do not know how we are going to make it through the month. I keep moving money around in my head and feeling more overwhelmed.",
-        "suggestion": "The repair bill leaves you moving numbers around and feeling more overwhelmed about the month."
+        "suggestion": "You keep trying to make the money stretch through the month, and feel increasingly overwhelmed."
       },
       {
         "text": "[Torn] When I say no, my stomach knots while I picture everyone disappointed. Then I start explaining so much that the no almost disappears.",
-        "suggestion": "Saying no knots your stomach, and all the explaining nearly erases the no."
+        "suggestion": "The thought of disappointing everyone knots your stomach, and all the explaining nearly erases your “no.”"
       },
       {
         "text": "[Sad] My sister forgot my birthday again, and I keep telling myself it should not matter because she is busy. But I was waiting for the message all day.",
@@ -732,7 +732,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Confused] I have been more depressed lately, but the boys are fine and work is fine, so I feel silly saying it. I keep thinking I should be grateful, not crying in the bathroom.",
-        "suggestion": "Things look fine from the outside, while you feel confused, depressed, and alone with the tears."
+        "suggestion": "You feel depressed and find yourself crying, yet think you should be grateful because the boys and work seem fine."
       },
       {
         "text": "[Ashamed] I explode sometimes, usually over something small, and then I feel awful for becoming the angry one after trying so hard to be patient.",
@@ -744,11 +744,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Angry] A friend cancelled lunch at the last minute, and I texted that it was completely fine. Then I felt angry for the rest of the afternoon.",
-        "suggestion": "You sent the fine reply and then carried the anger and disappointment by yourself."
+        "suggestion": "Having lunch cancelled at the last minute left you angry, even though you told her it was fine."
       },
       {
         "text": "[Tired] I do not know what to talk about today. There are too many small things, and I was hoping you could help me find where to start.",
-        "suggestion": "You feel tired and unsure where to begin with so many small things piled together."
+        "suggestion": "You are tired and unsure where to start, and were hoping we could find a starting point together."
       },
       {
         "text": "[Weary] I helped everyone else get ready for the holiday. By the time we left, I didn't care where we were going. I just wanted nobody to need me for a day.",
@@ -766,7 +766,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Panicked] When a text does not come, my chest locks and I cannot breathe. I keep checking even though I know checking will not make it arrive, and each empty screen makes it worse.",
-        "suggestion": "The unanswered text locks your chest, and every empty check makes the panic worse."
+        "suggestion": "Not hearing back feels terrifying, and you keep checking even as it gets worse. Is the difficulty breathing happening right now?"
       },
       {
         "text": "[Desperate] I hear myself begging 'don't leave,' and then suddenly I am yelling like I hate them. Afterward I cannot explain how I went from needing them so badly to attacking them.",
@@ -774,15 +774,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Confused] I do not know what to talk about today; I woke up feeling wrong, checked my phone too many times, and cannot tell if I am sad or angry.",
-        "suggestion": "You are unsure where to begin with a wrong feeling that will not sort into sad or angry."
+        "suggestion": "Something feels wrong today, but it is hard to say whether you are sad or angry, or where to start."
       },
       {
         "text": "[Worried] I am trying not to scratch, but when the panic gets that loud, my hands start moving before I have words for what is happening.",
-        "suggestion": "The panic outruns words and moves into your hands while you are trying not to scratch."
+        "suggestion": "You are trying not to scratch, even when panic is hard to put into words. Are you scratching or feeling an urge to scratch right now?"
       },
       {
         "text": "[Desperate] If someone cancels, I want to quit before they can leave again. Part of me knows they may have a real reason, but another part is already packing up and disappearing first.",
-        "suggestion": "A cancellation feels like being left again, and part of you wants to disappear first."
+        "suggestion": "Part of you knows there may be a real reason, and another part feels left again and wants to disappear first."
       },
       {
         "text": "[Ashamed] I hate myself after I blow up, even when I was terrified first; I keep replaying what I said and feeling disgusting.",
@@ -790,7 +790,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Ashamed] I test people to see if they care, and then I hate myself for needing proof; reassurance does not last very long.",
-        "suggestion": "You need proof that people care, and then shame comes when the reassurance fades so quickly."
+        "suggestion": "You look for proof that people care, then hate yourself for needing it, and the reassurance does not last."
       },
       {
         "text": "[Desperate] When a session ends, the room tilts and I feel dizzy and left; I know the hour is over, but my body does not know that.",
@@ -820,15 +820,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] When I feel criticized, I start listing everything I have achieved, because otherwise I feel exposed and ridiculous.",
-        "suggestion": "Criticism leaves you feeling exposed, and achievements rush in to cover that feeling."
+        "suggestion": "When you feel criticized, you list your achievements because otherwise you feel exposed and ridiculous."
       },
       {
         "text": "[Controlled] Praise feels good, then it leaks out; by the next day I need more proof that I still matter.",
-        "suggestion": "Praise feels good for a moment, then drains away and leaves you needing proof again."
+        "suggestion": "Praise feels good, but by the next day you need more proof that you matter."
       },
       {
         "text": "[Dismissive] When I admit I am wrong, I feel stripped down and small, so I argue even when part of me knows I caused damage.",
-        "suggestion": "Admitting you are wrong leaves you stripped down and small, even when part of you knows there was damage."
+        "suggestion": "You feel stripped down and small when you admit being wrong, and keep arguing even while part of you knows you caused harm."
       },
       {
         "text": "[Wounded but sharp] When my kids cry, I get impatient, and then I hate how hard I sound when I see them pull away.",
@@ -840,15 +840,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worried] I have been drinking more after work because it is the only time I stop feeling anxious and stop hearing my wife's disappointment in my head.",
-        "suggestion": "Drinking quiets the anxiety and your wife's disappointment for a while."
+        "suggestion": "Drinking more worries you, even as it feels like your only break from anxiety and thoughts of your wife’s disappointment."
       },
       {
         "text": "[Confused] I do not know what we should talk about this week; if I choose, I will probably choose the thing that makes me look least exposed.",
-        "suggestion": "Choosing what to talk about feels risky, with the pull to choose the least exposed version."
+        "suggestion": "You are unsure where to start, and expect you would choose what leaves you least exposed."
       },
       {
         "text": "[Wounded but sharp] If I am just ordinary at something, I feel like I disappear; I would rather not try than be average in front of people.",
-        "suggestion": "Being ordinary feels like disappearing, and being average in front of people feels unbearable."
+        "suggestion": "Being ordinary feels like disappearing, so you would rather not try than be seen as average."
       },
       {
         "text": "[Controlled, bitter] They still ask my advice, but they gave the lead role to someone else. I can look gracious. Privately, I feel humiliated every time they praise him.",
@@ -874,11 +874,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Slow and flat] I avoid people because it feels safer than explaining why I disappear, and then I sit alone and feel worse.",
-        "suggestion": "Avoiding people feels safer than explaining yourself, and then the aloneness gets worse."
+        "suggestion": "Keeping away feels safer than explaining yourself, but when you are alone you feel worse."
       },
       {
         "text": "[Worried] I have been drinking after work so I can sleep, and now I am worried I cannot sleep without it. I hate that something I do not trust has started to feel necessary.",
-        "suggestion": "Alcohol has started to feel necessary for sleep, and you hate feeling dependent on it."
+        "suggestion": "You worry you cannot sleep without alcohol, and hate that it feels necessary when you do not trust it."
       },
       {
         "text": "[Quiet and guarded] When something good happens, it feels far away, like it belongs to someone else; I know what expression I am supposed to have.",
@@ -886,15 +886,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat] A door slam can throw me back before I know where I am; afterward I feel embarrassed that a normal sound did that.",
-        "suggestion": "A sudden door slam throws you back before you can place yourself, and afterward you feel embarrassed."
+        "suggestion": "A door slam can leave you unsure where you are, then embarrassed that an ordinary sound affected you that way."
       },
       {
         "text": "[Sad] A friend from the unit stopped calling, and I keep telling myself I did not want to talk anyway. But I still check the phone, and the silence bothers me.",
-        "suggestion": "You tell yourself you did not want contact, and still the silence bothers you."
+        "suggestion": "You tell yourself you did not want to talk, yet you still check your phone and the silence bothers you."
       },
       {
         "text": "[Hopeless] Some nights I think nobody would notice if I did not wake up; I do not plan anything, I just feel that invisible.",
-        "suggestion": "Those nights you feel so invisible that not waking up seems like it would pass unnoticed."
+        "suggestion": "Those nights you feel painfully invisible. Are you wishing you would not wake up, or having thoughts of ending your life, now?"
       },
       {
         "text": "[Scared] I want to let people in, but every time someone gets close, I start looking for the exit. Then I end up alone again and hate that too.",
@@ -902,7 +902,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat] I remember his birthday every year. Don't call anyone. I miss him, but speaking about him feels worse than keeping quiet.",
-        "suggestion": "You miss him and carry the date alone because speaking about him feels even harder."
+        "suggestion": "You remember his birthday and miss him, but talking about him feels harder than keeping quiet."
       },
       {
         "text": "[Guarded] I want to sleep without checking the door. When I don't check, I feel careless. When I do, I feel trapped in the same routine.",

@@ -5,7 +5,7 @@ import {EXTENSION_CRITERIA} from './skillExtensions.js';
 // Linked practice moments, not a simulated conversation that guesses the learner's reply.
 const paths={
  easy:[
-  ['empathic-understanding',1,'Mia begins with a moment of help from Alex.','Mia begynner med et øyeblikk av hjelp fra Alex.','Reflect the choice she wanted.','Speil valget hun ønsket.'],
+  ['empathic-understanding',1,'Mia begins with a moment of help from Alex.','Mia begynner med et øyeblikk av hjelp fra Alex.','Reflect her frustration and wish to try for herself.','Speil frustrasjonen og ønsket om å prøve selv.'],
   ['providing-treatment-rationale',4,'She asks what working on a request could offer.','Hun spør hva det kan gi å jobbe med en forespørsel.','Explain a small, practical use of exploration.','Forklar en liten, praktisk nytte av utforskning.'],
   ['empathic-affirmation-validation',3,'Another moment brings care and a wish to be asked together.','Et annet øyeblikk rommer omsorg og ønsket om å bli spurt.','Validate both without asking her to choose between them.','Valider begge uten å be henne velge mellom dem.'],
   ['exploratory-questions',0,'The conversation returns to Alex reaching for a bag.','Samtalen vender tilbake til at Alex strekker seg etter en veske.','Ask one open question about the unclear experience.','Still ett åpent spørsmål om den uklare opplevelsen.'],
@@ -28,7 +28,7 @@ const paths={
   ['empathic-evocations',0,'She describes being behind the helpful action.','Hun beskriver å være bak den hjelpsomme handlingen.','Bring her description closer without enlarging it.','Gjør beskrivelsen nærere uten å gjøre den større.'],
   ['empathic-refocusing',1,'A wish for a say shifts toward excusing Alex.','Et ønske om å få bestemme går over til å unnskylde Alex.','Keep his care in view while inviting a return to her experience.','Behold omsorgen hans i bildet mens du inviterer tilbake til opplevelsen hennes.'],
   ['staying-in-contact-intense-affect',1,'A later moment is angry and tearful, with Mia still present.','Et senere øyeblikk er sint og tårefylt, mens Mia fortsatt er til stede.','Listen for what she wants heard without speeding up.','Lytt etter det hun vil ha hørt uten å øke tempoet.'],
-  ['empathic-understanding',7,'Another moment shows the cost of the offers stopping altogether.','Et annet øyeblikk viser hva det koster at tilbudene stopper helt.','Reflect the choice she wanted and the help she misses.','Speil valget hun ønsket og hjelpen hun savner.'],
+  ['empathic-understanding',7,'Another moment concerns Alex stopping the offers of help.','Et annet øyeblikk handler om at Alex har sluttet å tilby hjelp.','Reflect the change and her feelings without deciding what help she wants now.','Speil endringen og følelsene hennes uten å bestemme hvilken hjelp hun ønsker nå.'],
   ['consolidating-emotional-change',6,'Mia finds a distinction within the help she wants.','Mia finner en forskjell i hjelpen hun ønsker.','Explore what her new words make clearer.','Undersøk hva de nye ordene tydeliggjør.'],
   ['closing-after-emotional-work',1,'Time is nearly over; using the words remains her choice.','Tiden er snart ute; om ordene skal brukes, er fortsatt hennes valg.','End without turning the request into homework.','Avslutt uten å gjøre forespørselen til en hjemmeoppgave.']
  ],
@@ -42,7 +42,7 @@ const paths={
   ['empathic-evocations',11,'She describes the pause before her own answer.','Hun beskriver pausen før hennes eget svar.','Offer a close image and check whether it fits.','Tilby ett nært bilde og undersøk om det passer.'],
   ['empathic-refocusing',6,'A real practical request takes priority over returning to hurt.','En konkret forespørsel får prioritet foran å vende tilbake til det såre.','Respect her chosen direction.','Respekter retningen hun har valgt.'],
   ['staying-in-contact-intense-affect',7,'A later shaken moment needs some contact, but no new question.','Et senere rystet øyeblikk trenger noe kontakt, men ikke et nytt spørsmål.','Find a few plain words of company.','Finn noen få vanlige ord som gir selskap.'],
-  ['empathic-understanding',7,'Another moment shows that stopping all offers missed the request.','Et annet øyeblikk viser at å stoppe alle tilbud bommet på forespørselen.','Reflect what the stopping failed to give her.','Speil det stoppet ikke ga henne.'],
+  ['empathic-understanding',7,'Another moment concerns Alex no longer offering.','Et annet øyeblikk handler om at Alex ikke lenger tilbyr seg.','Reflect the mismatch she points to without supplying the request for her.','Speil det som ikke traff, uten å bestemme hva forespørselen hennes var.'],
   ['consolidating-emotional-change',1,'Mia finds words that fit only part of the experience.','Mia finner ord som passer til bare en del av opplevelsen.','Hold the useful distinction and what remains unfinished.','Behold den nyttige forskjellen og det som fortsatt er uferdig.'],
   ['closing-after-emotional-work',0,'The hour is ending, with no obligation to act on the words today.','Timen slutter, uten plikt til å bruke ordene i dag.','End without adding a plan she is not ready for.','Avslutt uten å legge til en plan hun ikke er klar for.']
  ]

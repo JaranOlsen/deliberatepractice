@@ -902,7 +902,7 @@ export const LANGUAGE_OVERRIDES = {
     "empathic-understanding": {
       "name": "Empatisk forståelse",
       "description": "Tilby presise, følelsesnære ord for klientens opplevelse, slik at hen kjenner seg forstått og kan sette flere ord på det som skjer inni seg.",
-      "summary": "Empatisk forståelse formidler at du er med klienten og forsøker å forstå hens indre verden. Speil følelsen og hva situasjonen betyr for klienten, med en dybde og intensitet som passer det hen uttrykker. Det er mer enn å gjenta fakta eller navngi en følelse. Ordene dine hjelper klienten å kjenne igjen og uttrykke sin egen opplevelse.\n\nHovedhensikten er å formidle forståelse. Opplevelsen kan naturlig fordypes når klienten kjenner seg møtt, men du trenger ikke legge et utforskende spørsmål til hver speiling. Hold deg nær det klienten uttrykker, og gi rom for korrigering. Unngå råd, årsaksforklaringer eller beroligelse som tar plassen til opplevelsen.\n\nDette er en gjennomgående terapeutisk holdning, ved smerte og usikkerhet så vel som lettelse og glede. Hvis klienten gjentar en fortelling, kan du undersøke om det er noe viktig du ennå ikke har forstått. Gjentakelse alene forteller ikke hvorfor det skjer. Følg klientens respons fremfor å anta at speilingen traff.",
+      "summary": "Empatisk forståelse formidler at du er med klienten og forsøker å forstå hens indre verden. Speil følelsen og hva situasjonen betyr for klienten, med en dybde og intensitet som passer det hen uttrykker. Det er mer enn å gjenta fakta eller navngi en følelse. Ordene dine hjelper klienten å kjenne igjen og uttrykke sin egen opplevelse. En nær, underforstått betydning kan passe; du trenger ikke legge til en skjult årsak eller et følelsesnavn når klienten er usikker eller kjenner lite.\n\nHovedhensikten er å formidle forståelse. Opplevelsen kan naturlig fordypes når klienten kjenner seg møtt, men du trenger ikke legge et utforskende spørsmål til hver speiling. Hold deg nær det klienten uttrykker, og gi rom for korrigering. Unngå råd, årsaksforklaringer eller beroligelse som tar plassen til opplevelsen. Speil frykt eller selvfordømmelse som klientens opplevelse, fremfor å bekrefte den som et faktum. En handling forteller ikke i seg selv hva klienten ønsket. Ta imot korrigering og juster forståelsen; en kort sjekk av om det treffer, er valgfri.\n\nDette er en gjennomgående terapeutisk holdning, ved smerte og usikkerhet så vel som lettelse og glede. Hvis klienten gjentar en fortelling, kan du undersøke om det er noe viktig du ennå ikke har forstått. Gjentakelse alene forteller ikke hvorfor det skjer. Følg klientens respons fremfor å anta at speilingen traff. La ønsker om praktisk hjelp, stille selskap eller privatliv styre det som skjer videre. En aktuell bekymring for sikkerhet eller kontakt kan kreve en direkte første sjekk før mer speiling.",
       "marker": "Klienten deler en opplevelse og trenger å kjenne seg hørt og forstått. En søkende eller gjentatt fortelling kan invitere til å undersøke om du har fått tak i den følelsesmessige betydningen, uten å anta at gjentakelse betyr manglende forståelse.",
       "aim": "Formidle presis, varm forståelse og hjelpe klienten å sette ord på hva opplevelsen betyr for hen.",
       "practiceFocus": "Speil følelsen og dens personlige betydning med ord klienten kan kjenne igjen og korrigere.",
@@ -2386,7 +2386,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-sara_05": {
       "text": "[Trist] Morgenene er verst. Jeg våkner i ett sekund før jeg husker at han er borte, og så blir alt tungt.",
-      "suggestion": "Morgenen starter med den tunge påminnelsen om at han er borte."
+      "suggestion": "Et øyeblikk glemmer du det, og så gjør påminnelsen om at han er borte morgenen så tung."
     },
     "dp_empathic-understanding_case-sara_06": {
       "text": "[På gråten] Vennene mine sier at tid hjelper, og jeg vet at de mener det godt, men jeg blir flau over at jeg fortsatt gråter så lett.",
@@ -2394,11 +2394,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-sara_07": {
       "text": "[Lavmælt] Jeg fyller dagen med ærender og småting så jeg slipper å tenke, og så er det ingenting igjen som kan avlede meg om kvelden.",
-      "suggestion": "Travelheten holder det unna, og ensomheten tar deg igjen om kvelden."
+      "suggestion": "Du prøver å holde tankene på avstand gjennom dagen, og kveldene høres tyngre ut uten noe å avlede deg med."
     },
     "dp_empathic-understanding_case-sara_08": {
       "text": "[Flau] Når venner spør hvordan jeg har det, lager jeg en vits eller bytter tema fordi jeg ikke vil være den tunge igjen.",
-      "suggestion": "Du skjuler tyngden så du ikke blir den tunge igjen."
+      "suggestion": "Du er redd for å bli en belastning for vennene dine igjen, så du tuller eller bytter tema."
     },
     "dp_empathic-understanding_case-sara_09": {
       "text": "[På gråten] Jeg gikk forbi et par som holdt hender utenfor butikken, og det kjentes som om alle andre var valgt til et liv jeg mistet.",
@@ -2406,7 +2406,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-sara_10": {
       "text": "[Lavmælt] En del av meg går gjennom samtaler om igjen og prøver å finne øyeblikket der han bestemte seg for at jeg ikke var verdt å bli hos.",
-      "suggestion": "Du leter fortsatt etter øyeblikket der han sluttet å ville bli."
+      "suggestion": "Du leter videre i de samtalene, med den vonde følelsen av at du ikke var verdt å bli hos."
     },
     "dp_empathic-understanding_case-michael_01": {
       "text": "[Fast] Jeg brukte hele formiddagen på å rydde opp i andres feil på jobb, og ved lunsj var jeg lei av at alle trengte meg til å fikse ting.",
@@ -2434,7 +2434,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-michael_07": {
       "text": "[Fast] Tonefallet til kona mi endrer seg litt, og jeg er allerede i forsvar før jeg vet hva hun egentlig prøver å si.",
-      "suggestion": "Tonefallet hennes får deg i forsvar før du vet hva hun mener."
+      "suggestion": "Når tonefallet hennes endrer seg litt, er du allerede på vakt, før du vet hva hun mener."
     },
     "dp_empathic-understanding_case-michael_08": {
       "text": "[Anspent og skamfull] Jeg vet at jeg burde si unnskyld, men med én gang jeg gjør det, kjennes det som å gi henne bevis på at jeg er svak.",
@@ -2442,11 +2442,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-michael_09": {
       "text": "[Anspent] Jeg sier til meg selv at jeg bare holder folk til en standard, men under det føler jeg meg anklaget og presset opp i et hjørne.",
-      "suggestion": "Du kaller det å holde standarden, og under det føler du deg anklaget."
+      "suggestion": "Du tenker at du bare stiller krav, samtidig som du føler deg anklaget og presset opp i et hjørne."
     },
     "dp_empathic-understanding_case-michael_10": {
       "text": "[Skamfull] Om natten spiller jeg av det jeg sa til kona mi, særlig blikket hennes, og jeg får det forferdelig.",
-      "suggestion": "Om natten spiller du av ansiktet hennes og får det vondt med det som skjedde."
+      "suggestion": "Om natten går du gjennom det du sa og blikket hennes om igjen, og kjenner skam."
     },
     "dp_empathic-understanding_case-jason_01": {
       "text": "[Stille] Jeg er lei av å sitte i møter med hjertet i halsen mens alle andre virker normale.",
@@ -2462,11 +2462,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-jason_04": {
       "text": "[Stille] Når noen skryter av arbeidet mitt, smiler jeg, men inni meg venter jeg på at de skal skjønne at de tok feil.",
-      "suggestion": "Komplimentet lander ikke, og du forventer at det blir tatt tilbake."
+      "suggestion": "Selv mens du smiler til rosen, venter du på at de skal finne ut at de tok feil om arbeidet ditt."
     },
     "dp_empathic-understanding_case-jason_05": {
       "text": "[Nølende] Jeg skrev om en enkel melding seks ganger i dag, fordi hver versjon hørtes rar ut når jeg så på den.",
-      "suggestion": "Selv en enkel melding blir til angst og tvil."
+      "suggestion": "Du er så usikker på hvordan meldingen vil bli oppfattet at ingen av versjonene kjennes riktige."
     },
     "dp_empathic-understanding_case-jason_06": {
       "text": "[Engstelig] Jeg spiser lunsj ved pulten fordi det å gå inn på pauserommet kjennes som å gå ut på en scene.",
@@ -2478,7 +2478,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-jason_08": {
       "text": "[Nølende] I grupper blir jeg stille så fort, og så føler jeg meg utenfor sirkelen før noen egentlig har holdt meg utenfor.",
-      "suggestion": "Du blir stille og føler deg utenfor gruppa før noen har sagt noe."
+      "suggestion": "Du blir så fort stille og føler deg utenfor gruppa før noen egentlig har holdt deg utenfor."
     },
     "dp_empathic-understanding_case-jason_09": {
       "text": "[Skjelvende] Da jeg måtte presentere meg i dag, skalv hendene mine, og jeg ville at gulvet skulle åpne seg.",
@@ -2486,7 +2486,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-jason_10": {
       "text": "[På gråten] Søndagskveldene er vanskelige fordi jeg skjønner at ingen venter på å høre fra meg før uka begynner igjen.",
-      "suggestion": "Søndagskveldene gjør deg smertefullt klar over at ingen venter på å høre fra deg."
+      "suggestion": "Søndagskveldene kjennes ensomme, med den følelsen av at ingen venter på å høre fra deg."
     },
     "dp_empathic-understanding_case-laura_01": {
       "text": "[Langsomt og flatt] Jeg kan komme meg gjennom en hel vakt på sykehuset, snakke med pasienter, svare på meldingene fra barna mine, og likevel føle at jeg ser alt sammen på avstand.",
@@ -2494,19 +2494,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-laura_02": {
       "text": "[Bekymret] Etter skilsmissen sitter jeg med regningene etter jobb og legger sammen tallene igjen og igjen, og lurer på om jeg kan beholde huset eller om jeg bare later som.",
-      "suggestion": "Å sitte med regningene vekker frykten for at huset kanskje glipper."
+      "suggestion": "Du går gjennom regningene igjen og igjen, bekymret for at du kanskje ikke kan beholde huset."
     },
     "dp_empathic-understanding_case-laura_03": {
       "text": "[Anspent og på vakt] Når noen er vennlige mot meg, selv på en liten måte, merker jeg at jeg trekker meg unna før jeg vet om jeg egentlig vil ta imot vennligheten.",
-      "suggestion": "Liten vennlighet når deg, og du trekker deg tilbake i vaktsomhet før du vet om du vil ta den imot."
+      "suggestion": "Du merker at du trekker deg unna vennlighet før du vet om du vil ta den imot."
     },
     "dp_empathic-understanding_case-laura_04": {
       "text": "[Forvirret] Jeg har kjent meg deprimert igjen, men det skjedde ikke noe dramatisk denne uken. Jobben var normal, barna har det greit, og likevel kjennes det som om noe har falt bort under meg.",
-      "suggestion": "Alt ser normalt ut utenfra, og inni deg kjenner du deg deprimert, forvirret og som om noe har falt ned."
+      "suggestion": "Uken har vært vanlig, og likevel er du deprimert igjen, som om grunnen under deg har gitt etter."
     },
     "dp_empathic-understanding_case-laura_05": {
       "text": "[Langsomt og flatt] Jeg sier til meg selv at jeg vil ha nærhet, og så, når noen faktisk spør om jeg vil komme innom eller bli litt lenger, blir jeg blank og begynner å planlegge hvordan jeg kan gå.",
-      "suggestion": "Du lengter etter nærhet, og når den kommer nær nok til å merkes, blir du blank og leter etter avstand."
+      "suggestion": "Du sier til deg selv at du vil ha nærhet, men når noen inviterer deg inn eller ber deg bli, blir du blank og begynner å lete etter en vei ut."
     },
     "dp_empathic-understanding_case-laura_06": {
       "text": "[Trist] En venninne sluttet å invitere meg etter at jeg avlyste for mange ganger. En del av meg er lettet over å slippe å forklare meg, men jeg blir også trist når jeg ser henne med andre.",
@@ -2514,7 +2514,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-laura_07": {
       "text": "[Flatt og på vakt] Jeg våkner anspent før jeg engang åpner øynene, og lytter etter om noe er galt i huset, selv om jeg bor alene nå.",
-      "suggestion": "Du våkner allerede anspent og lytter etter fare i et tomt hus."
+      "suggestion": "Du våkner allerede anspent og lytter etter om noe er galt, selv om du bor alene nå."
     },
     "dp_empathic-understanding_case-laura_08": {
       "text": "[Redd] Jeg unngår filmer med krangling og slåssing fordi én hevet stemme kan gjøre meg redd før jeg rekker å minne meg selv på at det bare er en scene.",
@@ -2522,7 +2522,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-laura_09": {
       "text": "[Sliten] Jeg prøver å være normal på jobb, smile og passe på alle, men ved slutten av en vakt sitter jeg i bilen fordi jeg er for utslitt til å kjøre hjem.",
-      "suggestion": "Å holde normalfasaden og ta vare på alle gjør deg for utslitt til å dra hjem."
+      "suggestion": "Du prøver så hardt å virke som om alt er normalt og ta vare på andre, og etter vakten er du for utslitt til å kjøre hjem."
     },
     "dp_empathic-understanding_case-laura_10": {
       "text": "[Forvirret] Jeg vet ikke helt hva jeg burde snakke om her. Jeg kunne snakket om søvn, skilsmissen, jobb eller barndommen, men mest av alt vet jeg bare at jeg ikke føler meg som meg selv.",
@@ -2534,7 +2534,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-carlos_02": {
       "text": "[Skamfull] Jeg hater å huske øyeblikket da sønnen min så meg smelle igjen den døra. Han ble så fort stille, og nå ser jeg ansiktet hans for meg når jeg prøver å sove.",
-      "suggestion": "Det stille ansiktet til sønnen din etter at døren smalt, blir værende i deg som skam."
+      "suggestion": "Når du prøver å sove, ser du stadig for deg ansiktet til sønnen din etter at du smalt igjen døra, og kjenner skam."
     },
     "dp_empathic-understanding_case-carlos_03": {
       "text": "[Sint] Broren min lovet å hjelpe med barna og forsvant igjen. Jeg hadde regnet med ham, og da han ikke svarte, ble jeg rasende.",
@@ -2542,15 +2542,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-carlos_04": {
       "text": "[Bekymret] Jeg er redd for at hvis jeg mister én jobb til på grunn av temperamentet mitt, kommer familien min ikke til å komme seg igjen. Jeg gjør regnestykket i hodet og ser alt falle fra hverandre.",
-      "suggestion": "Ett utbrudd til på jobb kjennes som noe som kan få alt til å falle fra hverandre for familien din."
+      "suggestion": "Du er bekymret for at det å miste enda en jobb på grunn av temperamentet ditt kan bli mer enn familien klarer å komme seg etter."
     },
     "dp_empathic-understanding_case-carlos_05": {
       "text": "[Skamfull] Etter at jeg eksploderer, blir alle stille og forsiktige rundt meg. Den stillheten får meg til å føle at jeg har blitt akkurat den mannen jeg sa jeg aldri skulle bli.",
-      "suggestion": "Den forsiktige stillheten etter at du eksploderer, gjør deg skamfull over mannen du virker som du blir."
+      "suggestion": "Stillheten og forsiktigheten deres vekker skam, og du føler at du har blitt den mannen du aldri ville bli."
     },
     "dp_empathic-understanding_case-carlos_06": {
       "text": "[Anspent] Når ting blir rolige etter en krangel, blir jeg nervøs i stedet for avslappet. Jeg begynner å vente på det neste noen kommer til å si.",
-      "suggestion": "Selv når krangelen er over, er du anspent og venter på hva noen skal si neste gang."
+      "suggestion": "Selv når krangelen er over, er du anspent og venter på det neste noen skal si."
     },
     "dp_empathic-understanding_case-carlos_07": {
       "text": "[Trist] Faren min er død, og jeg blir fortsatt sint over at han aldri sa at han var stolt av meg. Det høres dumt ut å ønske seg det nå, men det går fortsatt inn på meg.",
@@ -2558,11 +2558,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-carlos_08": {
       "text": "[Forvirret] Jeg vet at ropingen skremmer familien min, men i øyeblikket føles det som den eneste måten noen hører meg på. Etterpå hater jeg at jeg brukte det ene som får dem til å trekke seg unna.",
-      "suggestion": "I øyeblikket kjennes roping som å bli hørt, og etterpå gjør det vondt at det skyver dem unna."
+      "suggestion": "I øyeblikket virker roping som den eneste måten å bli hørt på; etterpå hater du at det skremmer dem og får dem til å trekke seg unna."
     },
     "dp_empathic-understanding_case-carlos_09": {
       "text": "[Sint, med knyttede never] Jeg slår i vegger i stedet for folk, og en del av meg tenker at det burde telle for noe. Men jeg hater at det fortsatt skremmer dem.",
-      "suggestion": "Veggen kjennes som å holde igjen fra noe verre, og det gjør fortsatt vondt at den skremmer dem."
+      "suggestion": "Du hater at det skremmer dem. Kjenner du at du kan komme til å slå i noe eller skade noen akkurat nå?"
     },
     "dp_empathic-understanding_case-carlos_10": {
       "text": "[Skamfull] Jeg vil at familien min skal føle seg trygg med meg. Når de fortsatt skvetter av stemmen min, kjennes det som bevis på at jeg allerede har ødelagt noe.",
@@ -2574,11 +2574,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-nina_02": {
       "text": "[Bekymret] Regningen for bilreparasjonen kom, og jeg vet ikke hvordan vi skal klare oss gjennom måneden. Jeg flytter penger rundt i hodet og blir bare mer overveldet.",
-      "suggestion": "Reparasjonsregningen får deg til å flytte tall rundt og kjenne deg enda mer overveldet over måneden."
+      "suggestion": "Du prøver å få pengene til å strekke til ut måneden, og kjenner deg stadig mer overveldet."
     },
     "dp_empathic-understanding_case-nina_03": {
       "text": "[Splittet] Når jeg sier nei, knyter magen seg mens jeg ser for meg at alle blir skuffet. Så begynner jeg å forklare så mye at neiet nesten forsvinner.",
-      "suggestion": "Å si nei knyter magen, og alle forklaringene visker nesten ut neiet."
+      "suggestion": "Tanken på at alle blir skuffet får magen til å knyte seg, og alle forklaringene visker nesten ut neiet ditt."
     },
     "dp_empathic-understanding_case-nina_04": {
       "text": "[Trist] Søsteren min glemte bursdagen min igjen, og jeg fortsetter å si til meg selv at det ikke burde bety noe fordi hun er travel. Men jeg ventet på meldingen hele dagen.",
@@ -2590,7 +2590,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-nina_06": {
       "text": "[Forvirret] Jeg har vært mer deprimert i det siste, men guttene har det bra og jobben går greit, så jeg føler meg dum som sier det. Jeg tenker hele tiden at jeg burde være takknemlig, ikke gråte på badet.",
-      "suggestion": "Ting ser greie ut fra utsiden, mens du kjenner deg forvirret, deprimert og alene med tårene."
+      "suggestion": "Du kjenner deg deprimert og gråter, men synes du burde være takknemlig når guttene har det bra og jobben går greit."
     },
     "dp_empathic-understanding_case-nina_07": {
       "text": "[Skamfull] Noen ganger eksploderer jeg, vanligvis over noe lite, og så føler jeg meg forferdelig for å bli den sinte etter å ha prøvd så hardt å være tålmodig.",
@@ -2602,11 +2602,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-nina_09": {
       "text": "[Sint] En venninne avlyste lunsj i siste liten, og jeg skrev at det gikk helt fint. Så var jeg sint resten av ettermiddagen.",
-      "suggestion": "Du sendte meldingen om at det gikk helt fint, og bar så på sinnet og skuffelsen alene."
+      "suggestion": "Du skrev at det gikk helt fint, men avlysningen i siste liten gjorde deg sint."
     },
     "dp_empathic-understanding_case-nina_10": {
       "text": "[Sliten] Jeg vet ikke hva jeg skal snakke om i dag. Det er for mange små ting, og jeg håpet du kunne hjelpe meg å finne hvor jeg skal begynne.",
-      "suggestion": "Du er sliten og usikker på hvor du skal begynne med så mange småting stablet oppå hverandre."
+      "suggestion": "Du er sliten og usikker på hvor du skal begynne, og håpet vi kunne finne et sted å starte sammen."
     },
     "dp_empathic-understanding_case-aisha_01": {
       "text": "[Panisk] Hvis du ser bort mens jeg snakker, selv bare for å sjekke et notat, får jeg panikk for at du mister interessen. Da begynner jeg å snakke fortere, legge til detaljer, hva som helst for å holde deg hos meg.",
@@ -2614,7 +2614,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-aisha_02": {
       "text": "[Panisk] Når en melding ikke kommer, låser brystet seg, og jeg får ikke puste. Jeg sjekker igjen og igjen selv om jeg vet at det ikke får svaret til å komme, og hver tom skjerm gjør det verre.",
-      "suggestion": "Den ubesvarte meldingen låser brystet, og hver tom sjekk gjør panikken verre."
+      "suggestion": "Det er skremmende å ikke få svar, og du fortsetter å sjekke selv om det blir verre. Har du vansker med å puste akkurat nå?"
     },
     "dp_empathic-understanding_case-aisha_03": {
       "text": "[Desperat] Jeg hører meg selv trygle «ikke gå», og så roper jeg plutselig som om jeg hater dem. Etterpå klarer jeg ikke å forklare hvordan jeg gikk fra å trenge dem så intenst til å angripe dem.",
@@ -2622,15 +2622,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-aisha_04": {
       "text": "[Forvirret] Jeg vet ikke hva jeg skal snakke om i dag; jeg våknet og kjente meg feil, sjekket telefonen altfor mange ganger, og klarer ikke si om jeg er trist eller sint.",
-      "suggestion": "Du er usikker på hvor du skal begynne med en feil følelse som ikke lar seg sortere i trist eller sint."
+      "suggestion": "Noe kjennes galt i dag, men det er vanskelig å vite om du er trist eller sint, eller hvor du skal begynne."
     },
     "dp_empathic-understanding_case-aisha_05": {
       "text": "[Bekymret] Jeg prøver å la være å klore, men når panikken blir så sterk, begynner hendene å bevege seg før jeg har ord for det som skjer.",
-      "suggestion": "Panikken løper foran ordene og ut i hendene dine mens du prøver å la være å klore."
+      "suggestion": "Du prøver å la være å klore deg, selv når det er vanskelig å sette ord på panikken. Klorer du deg, eller har du trang til det, akkurat nå?"
     },
     "dp_empathic-understanding_case-aisha_06": {
       "text": "[Desperat] Hvis noen avlyser, vil jeg gi opp før de kan forlate meg igjen. En del av meg vet at de kan ha en ordentlig grunn, men en annen del har allerede pakket sammen og forsvunnet først.",
-      "suggestion": "En avlysning kjennes som å bli forlatt igjen, og en del av deg vil forsvinne først."
+      "suggestion": "En del av deg vet at det kan finnes en ordentlig grunn, og en annen del føler seg forlatt igjen og vil forsvinne først."
     },
     "dp_empathic-understanding_case-aisha_07": {
       "text": "[Skamfull] Jeg hater meg selv etter at jeg eksploderer, selv om jeg var livredd først; jeg spiller av det jeg sa om og om igjen og kjenner meg ekkel.",
@@ -2638,7 +2638,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-aisha_08": {
       "text": "[Skamfull] Jeg tester folk for å se om de bryr seg, og så hater jeg meg selv for å trenge bevis; beroligelsen varer ikke særlig lenge.",
-      "suggestion": "Du trenger bevis på at folk bryr seg, og så kommer skammen når beroligelsen falmer så fort."
+      "suggestion": "Du leter etter bevis på at folk bryr seg, så hater du deg selv for å trenge det, og beroligelsen varer ikke lenge."
     },
     "dp_empathic-understanding_case-aisha_09": {
       "text": "[Desperat] Når en time slutter, tipper rommet, og jeg blir svimmel og forlatt; jeg vet at timen er over, men kroppen min vet ikke det.",
@@ -2650,23 +2650,23 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-david_01": {
       "text": "[Kontrollert] Når kona mi kaller meg kald, stritter jeg imot fordi det høres for nært sannheten ut. Så blir jeg sint på henne for å legge merke til akkurat det jeg prøver å ikke se.",
-      "suggestion": "Å bli kalt kald kjennes vondt fordi det er så nær sannheten, og du blir sint for at hun ser det du prøver å unngå å se selv."
+      "suggestion": "Å bli kalt kald kjennes vondt nært sannheten for deg, og du blir sint for at hun legger merke til det du prøver å ikke se."
     },
     "dp_empathic-understanding_case-david_02": {
       "text": "[Frustrert] Jeg vet at faren min var umulig å tilfredsstille, men å vite det endrer ikke hvor verdiløs jeg føler meg når jeg ser for meg ansiktet hans.",
-      "suggestion": "Du vet at han var umulig å tilfredsstille, og likevel vekker det å se for deg ansiktet hans verdiløshet."
+      "suggestion": "Du vet at det var umulig å gjøre ham fornøyd, og likevel føler du deg verdiløs når du ser for deg ansiktet hans."
     },
     "dp_empathic-understanding_case-david_03": {
       "text": "[Defensiv] Når jeg føler meg kritisert, begynner jeg å ramse opp alt jeg har fått til, for ellers føler jeg meg blottlagt og latterlig.",
-      "suggestion": "Kritikk får deg til å kjenne deg blottlagt, og prestasjonene strømmer inn for å dekke over den følelsen."
+      "suggestion": "Når du føler deg kritisert, ramser du opp prestasjonene dine fordi du ellers kjenner deg blottlagt og latterlig."
     },
     "dp_empathic-understanding_case-david_04": {
       "text": "[Kontrollert] Ros føles godt, så renner det ut igjen; neste dag trenger jeg mer bevis på at jeg fortsatt betyr noe.",
-      "suggestion": "Ros føles godt et øyeblikk, så renner den bort og etterlater deg med behov for bevis igjen."
+      "suggestion": "Ros føles godt, men neste dag trenger du nye bevis på at du betyr noe."
     },
     "dp_empathic-understanding_case-david_05": {
       "text": "[Avvisende] Når jeg innrømmer at jeg tar feil, føler jeg meg ribbet og liten, så jeg argumenterer selv når en del av meg vet at jeg gjorde skade.",
-      "suggestion": "Å innrømme feil gjør deg ribbet og liten, selv når en del av deg vet at det ble skade."
+      "suggestion": "Du føler deg ribbet og liten når du innrømmer feil, og fortsetter å argumentere selv om en del av deg vet at du gjorde skade."
     },
     "dp_empathic-understanding_case-david_06": {
       "text": "[Såret, men skarp] Når barna mine gråter, blir jeg utålmodig, og så hater jeg hvor hard jeg høres ut når jeg ser dem trekke seg unna.",
@@ -2678,15 +2678,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-david_08": {
       "text": "[Bekymret] Jeg har drukket mer etter jobb fordi det er den eneste gangen jeg slutter å kjenne angst og slutter å høre skuffelsen til kona mi i hodet.",
-      "suggestion": "Drikkingen demper angsten og skuffelsen til kona di en stund."
+      "suggestion": "Du er bekymret for at du drikker mer, selv om det kjennes som den eneste pausen fra angsten og tankene på konas skuffelse."
     },
     "dp_empathic-understanding_case-david_09": {
       "text": "[Forvirret] Jeg vet ikke hva vi burde snakke om denne uken; hvis jeg velger, kommer jeg nok til å velge det som får meg til å se minst blottlagt ut.",
-      "suggestion": "Å velge hva dere skal snakke om kjennes risikabelt, med et drag mot å velge den minst blottlagte versjonen."
+      "suggestion": "Du er usikker på hvor du skal begynne, og regner med at du ville velge det som gjør deg minst blottlagt."
     },
     "dp_empathic-understanding_case-david_10": {
       "text": "[Såret, men skarp] Hvis jeg bare er ordinær i noe, føles det som om jeg forsvinner; jeg vil heller la være å prøve enn å være middels foran folk.",
-      "suggestion": "Å være ordinær kjennes som å forsvinne, og det å være middels foran folk kjennes uutholdelig."
+      "suggestion": "Å være ordinær kjennes som å forsvinne, så du vil heller la være å prøve enn å være middels foran andre."
     },
     "dp_empathic-understanding_case-marcus_01": {
       "text": "[Langsomt og flatt] De fleste dager fullfører jeg rutinene og kjenner nesten ingenting bak ansiktet. Folk snakker til meg, og jeg svarer litt forsinket, som om ordene må reise for langt.",
@@ -2702,11 +2702,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-marcus_04": {
       "text": "[Langsomt og flatt] Jeg unngår folk fordi det føles tryggere enn å forklare hvorfor jeg forsvinner, og så sitter jeg alene og får det verre.",
-      "suggestion": "Å unngå folk kjennes tryggere enn å forklare deg, og så blir alenetilstanden verre."
+      "suggestion": "Å holde deg unna folk kjennes tryggere enn å forklare deg, men når du sitter alene får du det verre."
     },
     "dp_empathic-understanding_case-marcus_05": {
       "text": "[Bekymret] Jeg har drukket etter jobb for å få sove, og nå er jeg bekymret for at jeg ikke får sove uten. Jeg hater at noe jeg ikke stoler på, har begynt å kjennes nødvendig.",
-      "suggestion": "Alkohol har begynt å kjennes nødvendig for søvn, og du hater å være avhengig av det."
+      "suggestion": "Du er bekymret for at du ikke får sove uten alkohol, og hater at det kjennes nødvendig når du ikke stoler på det."
     },
     "dp_empathic-understanding_case-marcus_06": {
       "text": "[Stille og på vakt] Når noe godt skjer, kjennes det langt borte, som om det tilhører noen andre; jeg vet hvilket uttrykk jeg skal ha.",
@@ -2714,19 +2714,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-marcus_07": {
       "text": "[Flatt] Et dørsmell kan kaste meg tilbake før jeg vet hvor jeg er; etterpå blir jeg flau over at en vanlig lyd gjorde det.",
-      "suggestion": "Et plutselig dørsmell kaster deg tilbake før du rekker å plassere deg, og etterpå blir du flau."
+      "suggestion": "Et dørsmell kan gjøre deg usikker på hvor du er, og etterpå blir du flau over at en vanlig lyd kan gjøre det."
     },
     "dp_empathic-understanding_case-marcus_08": {
       "text": "[Trist] En venn fra avdelingen sluttet å ringe, og jeg sier til meg selv at jeg ikke ville snakke uansett. Men jeg sjekker fortsatt telefonen, og stillheten plager meg.",
-      "suggestion": "Du sier til deg selv at du ikke ville ha kontakt, og likevel plager stillheten deg."
+      "suggestion": "Du sier til deg selv at du ikke ville snakke, og likevel sjekker du telefonen og plages av stillheten."
     },
     "dp_empathic-understanding_case-marcus_09": {
       "text": "[Håpløs] Noen netter tenker jeg at ingen ville lagt merke til det om jeg ikke våknet; jeg planlegger ikke noe, jeg føler meg bare så usynlig.",
-      "suggestion": "De nettene føler du deg så usynlig at det å ikke våkne virker som noe som ville passert ubemerket."
+      "suggestion": "Du kjenner deg så usynlig de nettene. Har du et ønske om ikke å våkne, eller tanker om å ta livet ditt, akkurat nå?"
     },
     "dp_empathic-understanding_case-marcus_10": {
       "text": "[Redd] Jeg vil slippe folk inn, men hver gang noen kommer nær, begynner jeg å se etter utgangen. Så ender jeg alene igjen og hater det også.",
-      "suggestion": "Du vil ha nærhet, frykten sender deg mot utgangen, og så gjør alenetilstanden også vondt."
+      "suggestion": "Du vil ha nærhet, men blir redd og ser etter en vei ut. Så gjør det også vondt å ende alene igjen."
     },
     "dp_empathic-affirmation-validation_case-sara_01": {
       "text": "[Lavmælt] Før jeg legger meg, sjekker jeg kontoene hans på sosiale medier selv om det knuser meg.",
@@ -6410,7 +6410,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-michael_11": {
       "text": "[Frustrert] Fristen ble flyttet igjen. Jeg brukte hele helgen på å bli ferdig med rapporten, og nå virker det som om den innsatsen ikke teller.",
-      "suggestion": "Du er frustrert over at du ga fra deg helgen, og at innsatsen din virker verdiløs."
+      "suggestion": "Du er frustrert over at du brukte hele helgen, og at innsatsen din ikke ser ut til å telle."
     },
     "dp_empathic-understanding_case-michael_12": {
       "text": "[Skuffet] Sønnen min spurte onkelen om å bli med på skolearrangementet, ikke meg. Jeg vet at jeg har vært opptatt. Det gjorde likevel vondt å ikke bli spurt.",
@@ -6422,15 +6422,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-jason_12": {
       "text": "[Glad] En på jobben husket noe jeg fortalte forrige uke. Jeg ble glad for at personen husket meg. Det gjorde dagen lettere.",
-      "suggestion": "Det gjorde deg glad å bli husket, og du kjente deg litt mer til rette."
+      "suggestion": "Det gjorde deg glad å bli husket, og dagen kjentes lettere."
     },
     "dp_empathic-understanding_case-laura_11": {
       "text": "[Flatt, med et sukk] Regningen kom adressert til oss begge igjen. Jeg vet at det er en feil. Jeg blir likevel lei av påminnelsene, og av å ikke føle noe når jeg synes jeg burde bli lei meg.",
-      "suggestion": "Du er sliten av påminnelsen og urolig over at tristheten du forventer, ikke er der."
+      "suggestion": "Påminnelsene sliter på deg, og det er vanskelig at du ikke føler noe når du synes du burde bli lei deg."
     },
     "dp_empathic-understanding_case-laura_12": {
       "text": "[Lavmælt] En venninne tilbød seg å komme innom. Jeg ville ha selskap, men ble urolig ved tanken på å ha noen i leiligheten. Jeg sa nei og angret hele kvelden.",
-      "suggestion": "Du ønsket selskapet hennes, men ble urolig av å slippe henne inn. Etterpå angret du på at du ble alene."
+      "suggestion": "Du ønsket selskap og ble urolig ved tanken på å ha noen i leiligheten, og så angret du på at du sa nei."
     },
     "dp_empathic-understanding_case-carlos_11": {
       "text": "[Sint, så roligere] Han endret planen for laget mitt uten å spørre. Jeg ble sint. Etterpå var jeg flau over at gutta så hvor lett han fikk meg til å reagere.",
@@ -6438,7 +6438,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-carlos_12": {
       "text": "[Lavmælt] Datteren min ble stille da jeg kom inn på kjøkkenet. Jeg hadde ikke sagt noe engang. Det gjorde mer vondt enn enda en krangel ville gjort.",
-      "suggestion": "Det gjør vondt at det var nok at du kom inn for at hun skulle bli stille."
+      "suggestion": "Det gjør vondt at hun ble stille da du kom inn, før du engang hadde sagt noe."
     },
     "dp_empathic-understanding_case-nina_11": {
       "text": "[Sliten] Jeg hjalp alle de andre med å bli klare til ferien. Da vi dro, brydde jeg meg ikke lenger om hvor vi skulle. Jeg ville bare at ingen skulle trenge meg en dag.",
@@ -6466,7 +6466,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-understanding_case-marcus_11": {
       "text": "[Flatt] Jeg husker fødselsdagen hans hvert år. Ringer ingen. Jeg savner ham, men å snakke om ham føles verre enn å tie.",
-      "suggestion": "Du savner ham og bærer datoen alene fordi det kjennes enda tyngre å snakke om ham."
+      "suggestion": "Du husker fødselsdagen hans og savner ham, men å snakke om ham kjennes verre enn å være stille."
     },
     "dp_empathic-understanding_case-marcus_12": {
       "text": "[På vakt] Jeg vil kunne sove uten å sjekke døra. Hvis jeg ikke sjekker, føler jeg meg uforsiktig. Hvis jeg gjør det, føler jeg meg fanget i den samme rutinen.",

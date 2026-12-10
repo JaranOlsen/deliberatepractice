@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Michael · Before the outburst",
   "orientation": "Linked moments about correction, shame and taking responsibility without condemning yourself. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -146,7 +146,7 @@
       "bridge": "A later account concerns the cost at home.",
       "prompt": "Reflect his shame without removing responsibility.",
       "text": "[Ashamed] At night I replay what I said to my wife, especially the look on her face, and I feel awful.",
-      "suggestion": "At night you replay her face and feel awful about what happened."
+      "suggestion": "At night, you replay what you said and the look on her face, feeling ashamed."
     },
     {
       "id": "mastery_michael_11",

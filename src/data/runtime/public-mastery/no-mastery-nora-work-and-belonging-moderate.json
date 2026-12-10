@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -20,7 +20,7 @@
       "bridge": "Viktig arbeid og belastningen ved å bevise tilhørighet kommer sammen.",
       "prompt": "Speil begge uten å redusere jobben til problemet.",
       "text": "[Smiler svakt] Jeg elsker arbeidet. Jeg hater å øve på å bevise at jeg hører til før møtet.",
-      "suggestion": "Du vil gjøre arbeid du liker uten å forberede et forsvar for plassen din der."
+      "suggestion": "Du vil gjøre arbeidet du elsker, uten å måtte forberede et forsvar for plassen din der."
     },
     {
       "id": "mastery_nora_moderate_02",
@@ -137,7 +137,7 @@
       "bridge": "Et annet øyeblikk gir et valg om å la temaet ligge i dag.",
       "prompt": "Speil pausen uten å gjøre hendelsen mindre viktig.",
       "text": "[Sliten] Jeg vil ikke si noe i dag. Ikke fordi det ikke er noe å si.",
-      "suggestion": "Du velger en pause fra å snakke, mens det som skjedde fortsatt fortjener å bli hørt."
+      "suggestion": "Du vil ha en pause fra å snakke i dag; det betyr ikke at det ikke er noe å si."
     },
     {
       "id": "mastery_nora_moderate_11",

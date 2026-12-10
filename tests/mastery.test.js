@@ -47,7 +47,7 @@ test('mastery history weights practiced items, separates sources, shows partial 
 });
 
 test('revised curriculum does not resume earlier rooms or mastery paths as equivalent content',()=>{
- for(const revision of ['2026-10-04-v3','2026-10-04-v4','2026-12-07-v5','2026-12-08-v6','2026-12-08-v7','2026-12-09-v8','2026-12-09-v9','2026-12-09-v10','2026-12-10-v11','2026-12-10-v12']){
+ for(const revision of ['2026-10-04-v3','2026-10-04-v4','2026-12-07-v5','2026-12-08-v6','2026-12-08-v7','2026-12-09-v8','2026-12-09-v9','2026-12-09-v10','2026-12-10-v11','2026-12-10-v12','2026-12-10-v13']){
   assert.equal(FOCUSED_CONTENT_COMPATIBILITY[revision],undefined);
   assert.equal(read('manifest.json').FOCUSED_CONTENT_COMPATIBILITY[revision],undefined);
   assert.equal(validateMasterySession({...saved,revision},catalog),false);

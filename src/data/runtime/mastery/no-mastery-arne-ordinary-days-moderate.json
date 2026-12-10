@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -134,10 +134,10 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "I et annet øyeblikk vekker en hyggelig tur frykt for å holde Eva utenfor.",
-      "prompt": "Hør gleden og den vanskelige betydningen den får.",
+      "bridge": "I et annet øyeblikk hjelper spøkene til Tom, før følelsen av at Eva ble holdt utenfor kommer.",
+      "prompt": "Speil det hjelpsomme øyeblikket og følelsen som følger.",
       "text": "[Lavt] Spøkene til Tom hjalp. Så følte jeg at jeg hadde holdt Eva utenfor ettermiddagen.",
-      "suggestion": "Det var godt å være med Tom, og så virket det som om gleden truet tilknytningen til Eva."
+      "suggestion": "Spøkene til Tom hjalp, og så kjentes det som om Eva var blitt holdt utenfor ettermiddagen."
     },
     {
       "id": "mastery_arne_moderate_11",

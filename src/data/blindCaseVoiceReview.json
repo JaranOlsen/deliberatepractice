@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T11:40:42.159Z",
-  "revision": "2026-12-10-v13",
+  "generatedAt": "2026-12-10T13:58:31.216Z",
+  "revision": "2026-12-10-v14",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -129,11 +129,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Confused] I have been more depressed lately, but the boys are fine and work is fine, so I feel silly saying it. I keep thinking I should be grateful, not crying in the bathroom.",
-            "response": "Things look fine from the outside, while you feel confused, depressed, and alone with the tears."
+            "response": "You feel depressed and find yourself crying, yet think you should be grateful because the boys and work seem fine."
           },
           "no": {
             "statement": "[Forvirret] Jeg har vært mer deprimert i det siste, men guttene har det bra og jobben går greit, så jeg føler meg dum som sier det. Jeg tenker hele tiden at jeg burde være takknemlig, ikke gråte på badet.",
-            "response": "Ting ser greie ut fra utsiden, mens du kjenner deg forvirret, deprimert og alene med tårene."
+            "response": "Du kjenner deg deprimert og gråter, men synes du burde være takknemlig når guttene har det bra og jobben går greit."
           }
         },
         {
@@ -169,7 +169,7 @@
           },
           "no": {
             "statement": "[Frustrert] Fristen ble flyttet igjen. Jeg brukte hele helgen på å bli ferdig med rapporten, og nå virker det som om den innsatsen ikke teller.",
-            "response": "Du er frustrert over at du ga fra deg helgen, og at innsatsen din virker verdiløs."
+            "response": "Du er frustrert over at du brukte hele helgen, og at innsatsen din ikke ser ut til å telle."
           }
         },
         {

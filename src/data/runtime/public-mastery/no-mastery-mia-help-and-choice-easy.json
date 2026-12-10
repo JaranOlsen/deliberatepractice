@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -18,9 +18,9 @@
         "reflect_feeling"
       ],
       "bridge": "Mia begynner med et øyeblikk av hjelp fra Alex.",
-      "prompt": "Speil valget hun ønsket.",
+      "prompt": "Speil frustrasjonen og ønsket om å prøve selv.",
       "text": "[Frustrert] Alex åpnet glasset før jeg hadde spurt. Jeg ville prøve selv.",
-      "suggestion": "Du ville få bestemme om du trengte hjelp."
+      "suggestion": "Du ville prøve selv, og ble frustrert over at han åpnet glasset før du hadde spurt."
     },
     {
       "id": "mastery_mia_easy_02",

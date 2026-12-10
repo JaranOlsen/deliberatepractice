@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -146,7 +146,7 @@
       "bridge": "Et annet øyeblikk setter ord på ønsket om selskap og en utvei.",
       "prompt": "Speil begge uten å velge nærhet for ham.",
       "text": "[Redd] Jeg vil slippe folk inn, men hver gang noen kommer nær, begynner jeg å se etter utgangen. Så ender jeg alene igjen og hater det også.",
-      "suggestion": "Du vil ha nærhet, frykten sender deg mot utgangen, og så gjør alenetilstanden også vondt."
+      "suggestion": "Du vil ha nærhet, men blir redd og ser etter en vei ut. Så gjør det også vondt å ende alene igjen."
     },
     {
       "id": "mastery_marcus_11",

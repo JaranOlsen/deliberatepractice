@@ -1,20 +1,48 @@
 {
-  "generatedAt": "2026-12-10T11:40:42.159Z",
-  "revision": "2026-12-10-v13",
+  "generatedAt": "2026-12-10T13:58:31.215Z",
+  "revision": "2026-12-10-v14",
   "duplicateStatementCount": 0,
   "skillPurityWarningCount": 0,
-  "editorialReviewHintCount": 94,
-  "reviewQueueCount": 18,
+  "editorialReviewHintCount": 98,
+  "reviewQueueCount": 21,
   "duplicateStatements": [],
   "skillPurityWarnings": [],
   "editorialReviewHintNote": "Wording signals only; review the clinical intention and context before deciding whether an edit is needed.",
   "editorialReviewHints": [
     {
+      "id": "dp_empathic-understanding_case-carlos_09",
+      "skillId": "empathic-understanding",
+      "caseId": "case-carlos",
+      "rule": "empathic_understanding_should_not_default_to_question",
+      "suggestion": "You hate that it scares them. Are you feeling close to hitting something or hurting anyone right now?"
+    },
+    {
+      "id": "dp_empathic-understanding_case-aisha_02",
+      "skillId": "empathic-understanding",
+      "caseId": "case-aisha",
+      "rule": "empathic_understanding_should_not_default_to_question",
+      "suggestion": "Not hearing back feels terrifying, and you keep checking even as it gets worse. Is the difficulty breathing happening right now?"
+    },
+    {
+      "id": "dp_empathic-understanding_case-aisha_05",
+      "skillId": "empathic-understanding",
+      "caseId": "case-aisha",
+      "rule": "empathic_understanding_should_not_default_to_question",
+      "suggestion": "You are trying not to scratch, even when panic is hard to put into words. Are you scratching or feeling an urge to scratch right now?"
+    },
+    {
+      "id": "dp_empathic-understanding_case-marcus_09",
+      "skillId": "empathic-understanding",
+      "caseId": "case-marcus",
+      "rule": "empathic_understanding_should_not_default_to_question",
+      "suggestion": "Those nights you feel painfully invisible. Are you wishing you would not wake up, or having thoughts of ending your life, now?"
+    },
+    {
       "id": "dp_empathic-understanding_case-arne_hard_05",
       "skillId": "empathic-understanding",
       "caseId": "case-arne",
       "rule": "empathic_understanding_should_not_default_to_question",
-      "suggestion": "The enjoyment feels out of place in this changed life, rather than simply wrong. Is that closer?"
+      "suggestion": "Not exactly guilt; more a sense that the enjoyment has nowhere to belong. Is that closer?"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_03",

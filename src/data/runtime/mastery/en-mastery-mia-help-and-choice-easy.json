@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v13",
+  "revision": "2026-12-10-v14",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -18,9 +18,9 @@
         "reflect_feeling"
       ],
       "bridge": "Mia begins with a moment of help from Alex.",
-      "prompt": "Reflect the choice she wanted.",
+      "prompt": "Reflect her frustration and wish to try for herself.",
       "text": "[Frustrated] Alex opened the jar before I’d even asked. I wanted to try.",
-      "suggestion": "You wanted a chance to decide whether you needed help."
+      "suggestion": "You wanted to try for yourself, and were frustrated that he opened it before you had asked."
     },
     {
       "id": "mastery_mia_easy_02",

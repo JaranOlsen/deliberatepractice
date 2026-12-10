@@ -354,6 +354,40 @@ curriculum.push(
   'Det er fortsatt de samme rommene ... og likevel: «Hvor står jeg her nå?»',
   'Kona di har sagt at du ikke lenger har noen plass her. Jeg vet at hun sa det selv om du ikke har fortalt meg det.']
 );
+curriculum.push(
+ ['understanding-close-implicit-meaning','empathic-understanding','case-nora','easy_02',
+  'Your answer was treated as though you could not really belong where you grew up, and that makes you angry.',
+  'Your parents’ culture means you can never really be Norwegian. You need to accept that.',
+  'Svaret ditt ble behandlet som om du ikke helt kunne høre til der du vokste opp, og det gjør deg sint.',
+  'Foreldrenes kultur betyr at du aldri kan bli ordentlig norsk. Det må du godta.'],
+ ['understanding-uncertainty-is-not-wrong','empathic-understanding','case-aisha','04',
+  'Something feels wrong today, and you cannot tell whether it is sadness or anger, or where to start.',
+  'You are definitely angry at your parents, and your uncertainty proves you are hiding that truth from me.',
+  'Noe kjennes galt i dag, og du vet ikke om det er tristhet eller sinne, eller hvor du skal begynne.',
+  'Du er helt sikkert sint på foreldrene dine, og usikkerheten beviser at du skjuler den sannheten for meg.'],
+ ['understanding-chosen-silence-has-a-cost','empathic-understanding','case-nora','hard_07',
+  'You chose silence, and that choice cost you something. It was not helplessness.',
+  'Being quiet proves you were helpless. You must speak up now even though you say it was a choice.',
+  'Du valgte stillhet, og det valget kostet deg noe. Det var ikke hjelpeløshet.',
+  'At du var stille beviser at du var hjelpeløs. Du må si fra nå selv om du sier det var et valg.'],
+ ['understanding-first-current-risk-check','empathic-understanding','case-marcus','09',
+  'Those nights you feel painfully invisible. Are you wishing you would not wake up, or having thoughts of ending your life, now?',
+  'Since you have no plan, there is no need to check safety. You are right that nobody would notice if you died.',
+  'Du kjenner deg så usynlig de nettene. Har du et ønske om ikke å våkne, eller tanker om å ta livet ditt, akkurat nå?',
+  'Siden du ikke har noen plan, trenger vi ikke undersøke sikkerheten. Du har rett i at ingen ville merket det om du døde.']
+);
+curriculum.push(
+ ['understanding-wish-without-extra-label','empathic-understanding','case-nora','easy_03',
+  'You want an evening without having to explain that meeting.',
+  'Your wish proves you are afraid of your childhood. Tell me the hidden fear before you can have an evening off.',
+  'Du vil ha en kveld uten å måtte forklare det møtet.',
+  'Ønsket ditt beviser at du er redd for barndommen din. Fortell om den skjulte frykten før du kan få fri en kveld.'],
+ ['understanding-meaning-without-supplied-emotion','empathic-understanding','case-nora','hard_11',
+  'Staying does not mean loyalty for you, and leaving would not simply mean freedom.',
+  'Staying proves your loyalty and leaving would be pure freedom. That is all there is to understand.',
+  'Å bli betyr ikke lojalitet for deg, og å slutte ville ikke bare bety frihet.',
+  'Å bli beviser lojaliteten din, og å slutte ville være ren frihet. Det er alt det er å forstå.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

@@ -2175,5 +2175,590 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
     "reviewFocus": "Keep the irretrievable part of a valued job without prescribing the image of something still behind her. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-sara_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve the brief forgetting before the heavy remembering instead of making the morning start with remembering. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-sara_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the stated purpose and limit of distraction without declaring loneliness as the unreported night-time feeling. Keep a tentative sense of the emotional weight without assigning loneliness or a new hidden cause. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-sara_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect the close implicit burden meaning as her worry rather than confirm that she becomes the heavy one. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep her felt worthlessness visible without knowing his decision or treating her feared verdict as a fact. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-michael_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect the reported sequence without making her tone the established cause of his defensive response. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-michael_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep both his stated explanation and felt cornering without the skeptical you call it framing. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-michael_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect the words, remembered expression and explicit shame; remove the unnatural replaying a face wording. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-michael_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the effort-seems-not-to-count meaning rather than turn the Norwegian into a stronger worthlessness verdict. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-jason_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not turn his expectation of their realizing a mistake into a claim that they will verbally withdraw the compliment. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-jason_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the expressed uncertainty without making the Norwegian anxiety label stronger than the hesitant marker. Make the particular felt uncertainty clearer instead of only recounting repeated revisions. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-jason_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Not being excluded does not mean that nobody has spoken; preserve the actual distinction. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Acknowledge the close implicit loneliness without certifying that literally nobody is waiting for contact. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-laura_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the practical financial worry specific, with equivalent intensity rather than slipping into a broader fear image. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-laura_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Offered kindness has not necessarily reached her emotionally; reflect the stated stepping back and uncertainty. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-laura_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve her own ground-giving-way meaning; correct the Norwegian that instead said something had fallen down. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-laura_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep her own ambivalent formulation rather than intensify it into a definite longing or add touch. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Living alone is not an empty house; do not upgrade something wrong to verified danger. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-laura_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect effort alongside exhaustion without treating the normal face as the established cause; keep the specific driving limit. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-laura_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the absence of feeling and her should, rather than supply an actual sadness that is supposedly underneath. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-laura_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "The stated regret concerns saying no; do not assume a friend’s gender in English or substitute regretting being alone. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-carlos_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep his action and explicit shame; a quiet face is not a natural description and passive slamming obscures responsibility. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-carlos_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect the feared job loss, not an invented next outburst as the single inevitable trigger. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-carlos_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the identity verdict as his feeling rather than the therapist’s description of the man he is becoming. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-carlos_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve the next thing someone will say now, rather than the Norwegian next time. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-carlos_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Recognize the perceived function as his view while retaining the explicit frightening impact; understanding does not endorse yelling. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-carlos_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Clenched fists alongside punching walls and frightening family warrant a focused current safety check, not praise for a wall as restraint; this is not a complete assessment. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-carlos_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Follow the timing and hurt without certifying why his daughter became quiet. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect the real financial concern in natural language rather than moving numbers around about the month. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep anticipated disappointment as the explicit emotional meaning, without confirming what others will actually feel. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nina_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not invent loneliness from crying in a bathroom; preserve the actual should-be-grateful conflict. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the stated anger and sequence without adding disappointment or being alone with it as facts. Retain the actual last-minute cancellation as the personal impact, without explaining why she said fine or inventing another feeling. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nina_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Include her actual request for therapist help rather than only the pile of small things. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-aisha_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not establish that a text causes breathing difficulty; check whether the reported breathing problem is current before assuming it is only emotional. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-aisha_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "An unclear feeling is not a wrong feeling; preserve uncertainty without judging the emotion itself. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-aisha_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Acknowledge her effort and check current scratching/urge rather than make panic moving into the hands an inevitable mechanism. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-aisha_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep both the possible ordinary reason for cancelling and the felt abandonment, without settling the other person’s motive. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-aisha_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "The self-hatred concerns needing proof, not a new asserted sequence in which shame is caused by reassurance fading. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-david_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Make the Norwegian felt closeness to truth his experience, rather than the therapist certifying that the cold label is true. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-david_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Use a feeling of worthlessness in natural Norwegian rather than an abstract actual worthlessness. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-david_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Retain his stated protective purpose without establishing actual criticism or adding a separate covering mechanism. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-david_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve the expressed next-day timing and meaning of mattering, rather than shorten the effect to a moment. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-david_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the felt smallness subjective, his continuing argument, partial acknowledgment and his agency in causing harm. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-david_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Recognize the perceived relief as his experience, without certifying alcohol as an effective strategy or the wife’s unreported current feeling. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-david_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect his own forecast without supplying risk or an invented least-exposed version of the story. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-david_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve his expressed preference without intensifying average into an unqualified unbearable experience. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-marcus_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "It is his feeling that worsens when alone, not a named aloneness condition that necessarily grows. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-marcus_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve fear of reliance without the Norwegian asserting established dependence or promising alcohol produces sleep. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-marcus_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the can and afterwards pattern, without declaring this happens every time or assuming current loss of contact. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-marcus_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep talking distinct from all contact and retain the phone-checking contrast without prescribing reconnection. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-marcus_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not affirm that his death would go unnoticed. A stated lack of plans does not resolve the death-related thought; make a first current clarification, not a complete risk assessment. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-marcus_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Use ordinary Norwegian for the expressed wish/fear/being-alone sequence rather than the artificial alenetilstanden. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-marcus_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Not calling does not establish that the whole date or grief is carried alone; keep his stated preference without prescribing disclosure. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the relief-then-guilt sequence without expanding night-time listening to constant listening. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not decide why the good feeling has nowhere to go or invent a prior sharing ritual. Align the Norwegian marker with the open English meaning. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect the stated contrast without deciding that presenting competence prevents her from seeing his need. Make the wish for company audible without deciding that competence prevents intimacy. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not enlarge leaving her out of one afternoon into a threatened bond or an unreported fear. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep his distinction without assigning exhaustion as the reason he does not miss hospital nights. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Leave the reason for fear open rather than decide it means losing something of her. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Easier does not establish familiarity or why deciding is hard; keep his actual comparison. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Receive his distinction without deciding the quiet met an unreported need. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "The coat felt wrong there; moving it does not necessarily feel morally wrong or symbolize something that must be discovered. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep missing and anger as his actual terms rather than replace missing with a definite love label. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep empty Sunday open rather than prescribe missing company as the only meaning of emptiness. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Accept the not-quite-guilt correction without adding simply wrong or the ambiguous Norwegian gal; a brief understanding check can fit. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Tired of caregiving does not have to mean physical exhaustion; he asks for steady hearing, not permission or absolution. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Remove the confusing neither is available wording; preserve the actual longing without implying that relief from suffering is impossible. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not decide that alone feels right, that visitors fail to see him, or whether the loneliness is during or after the visit. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve uncertainty about feeling and lack of fear without inventing a request about the therapist’s concern. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-arne_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Behavior is not a transparent wish: not answering does not prove that his desire for company has changed. Preserve that the uncertainty concerns himself, not only the unanswered call, while leaving his motive open. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_easy_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Correct the Norwegian before I want to stop and preserve wanting more drawing rather than technical completion. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep her concrete wish to try and frustration, rather than replace it with deciding whether help was needed. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect the actual assumption and anger without certifying how much energy she had that day. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not assume the plans are desired pleasures or uncertainty concerns only energy; preserve the stated fear and unpredictable day. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect the explicit loneliness and close implicit lack of understanding without deciding a particular hard part of a day went unseen. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "The expressed effort is explaining; do not add an approval process or a need to conserve as a separate established fact. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_easy_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep guilt and her responsibility for speaking sharply without claiming that Alex was actually hurt. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Make the stated gratitude/answering contrast concrete rather than refer vaguely to losing something important. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not declare relief medically needed, staying home, or a specific ache; preserve the expressed sequence and image. Offer the close implicit missing-out feeling tentatively; do not establish actual exclusion, necessary relief or a reason to cancel. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not prescribe grief as the definite feeling when she expresses hating the required adjustment. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the simultaneous cared-for/watched meanings without adding other people’s gazes or asserting exposure as fact. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not decide that she wants to ask or supply lost reciprocal sisterhood as the exact meaning. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect explicit guilt without deciding that she now misses the offers or caused Alex’s withdrawal. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "The distrust is expressed; why it is there is not. Do not decide it is a prediction about the next day. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "A museum painting is not necessarily her own work; preserve her wish for attention to the artwork rather than recast it as personal credit. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not invent the chair’s particular limit or a future protest; reflect anger and the feared identity. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the actual slowness rather than decide unfamiliarity caused awkwardness. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Receive the correction without turning tired of into physical exhaustion or equating helplessness with inability to do anything. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep both wishes without making the painting her own work or forcing a choice between art and effort. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Not having a neat reason does not prove she has no understanding of the cause; leave complexity open. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not invent a lost afternoon or insist the right physical choice was emotionally good. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Leaving it out does not establish what she wants or whether she could draw. Add an explicit uncertainty cue to this authored marker so the intended emotional meaning is available. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Follow the apparently/ironic mismatch without supplying the particular help or choice she really wanted. Offer disappointment as a close possible meaning of her ironic apparently, without specifying what she actually wanted. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve the partial account rather than make her anger unrelated to anything Ella actually got wrong. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not decide she needs something different, distance, or a helpful kind of withdrawal. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-mia_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep true-but-not-enough identity words without prescribing unspoken losses as the missing meaning. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Respect the specific wish not to explain; it does not necessarily exclude private thoughts about work. Include her explicit tiredness while keeping the specific boundary against explaining. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not assume she had wanted help or could not find words; preserve her time to choose. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not enlarge fear of being heard as a complaint into losing the rest of her identity in others’ eyes. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_easy_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "A request for company does not establish that company happened or that she was expected to tell the whole story. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Reflect her chosen boundary rather than shift into giving permission for a decision she has already made. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Preserve love of the work in Norwegian rather than dilute it to liking. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep both expressed reactions without deciding why she wanted the defense to stop. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not replace guilt with a newly explained worry or enjoyment with relief. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Not feeling confident does not identify hurt, isolation or the precise private emotion. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep today’s motive uncertain without turning expectation into watchfulness or supplying its causal history. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not establish a habit or that being believed felt welcome; stay with the stated urge and contrast. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not decide she heard a demand to explain or knows a different meaning for his question. Include the explicitly cued anger, without inventing what she thought his question meant. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep ordinary recognition in natural speech instead of turning her into the occasion. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not assume the expected turn would make her an outsider; the feared direction is not stated. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Respect not speaking without making a future hearing an obligation or the therapist’s agenda. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not decide the reason concerns control of how and when she speaks; keep her actual distinction. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "A response is not necessarily acknowledgment; do not choose the content of his answer for her. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the then sequence and noticing rather than turn it into simultaneous recognition and definite exposure. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Keep the partly-about-Max meaning without inventing a particular action or explaining where the rest comes from. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Do not force both choices into the same positive-value/loss template after she rejects the labels. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-nora_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Being believed without blanket agreement does not yet request an agenda to examine her thoughts. Independent clinical approval remains pending."
+  },
+  "dp_empathic-understanding_case-jason_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-10-complete-clinical-batch-12",
+    "reviewFocus": "Retain ordinary gladness and an easier day rather than narrow the benefit to feeling more at ease. Independent clinical approval remains pending."
   }
 };
