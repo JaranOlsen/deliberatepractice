@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:08:39.551Z",
-  "revision": "2026-12-10-v12",
+  "generatedAt": "2026-12-10T11:40:42.159Z",
+  "revision": "2026-12-10-v13",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -669,11 +669,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Softly] After dinner I notice the apartment is quiet, and I start checking my phone again.",
-            "response": "The quiet settles around you after dinner, and the phone becomes the one small place where he might still appear."
+            "response": "After dinner, all that quiet ... and back to the little screen again."
           },
           "no": {
             "statement": "[Lavmælt] Etter middag merker jeg hvor stille leiligheten er, og så begynner jeg å sjekke mobilen igjen.",
-            "response": "Stillheten legger seg rundt deg etter middag, og mobilen blir det lille stedet der han fortsatt kanskje kan dukke opp."
+            "response": "Etter middag, all den stillheten ... og tilbake til den lille skjermen igjen."
           }
         },
         {
@@ -741,11 +741,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Flat] I packed his last things. Afterwards the flat was tidy, and I didn't know what to do with myself.",
-            "response": "Everything is in its place now, but you are left standing in a space that doesn't yet feel like yours."
+            "response": "His things packed away, the flat tidy ... and you, not knowing where to put yourself now."
           },
           "no": {
             "statement": "[Flatt] Jeg pakket de siste tingene hans. Etterpå var leiligheten ryddig, og jeg visste ikke hva jeg skulle gjøre med meg selv.",
-            "response": "Alt er på plass nå, men du blir stående i et rom som ennå ikke kjennes som ditt."
+            "response": "Tingene hans er pakket bort, leiligheten er ryddig ... og du vet ikke hvor du skal gjøre av deg nå."
           }
         },
         {
@@ -754,11 +754,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Flat] I leave the television on. Not watching it. It's worse when the room is quiet.",
-            "response": "The sound seems to keep a little distance between you and what the silence brings close."
+            "response": "You are not watching it. But the sound is there, where the silence would be."
           },
           "no": {
             "statement": "[Flatt] Jeg lar TV-en stå på. Ser ikke på den. Det er verre når rommet er stille.",
-            "response": "Lyden ser ut til å holde litt avstand mellom deg og det stillheten bringer nær."
+            "response": "Du ser ikke på den. Men lyden er der, der det ellers ville vært stille."
           }
         }
       ]

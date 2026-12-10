@@ -332,6 +332,28 @@ curriculum.push(
   'En liten glede, akkurat slik den er ... vi kan gi den plass uten å prøve å gjøre den større.',
   'Liten glede hjelper ikke. Gjør den mye sterkere og fortell meg om barndomssmerten den skjuler.']
 );
+curriculum.push(
+ ['evocation-plain-words-are-enough','empathic-evocations','case-arne','hard_12',
+  'I miss her. We can stay with those words, without adding a picture.',
+  'Plain words are not real evocation. Picture a giant wave swallowing you until the grief becomes much stronger.',
+  'Jeg savner henne. Vi kan bli ved de ordene uten å legge til et bilde.',
+  'Vanlige ord er ikke ekte evokasjon. Se for deg en kjempebølge som sluker deg til sorgen blir mye sterkere.'],
+ ['evocation-accepts-rejected-image','empathic-evocations','case-mia','hard_10',
+  'You’re right; “wall” makes you sound closed. You do want company.',
+  'You are a wall, even if you deny it. I will keep that image until you accept how closed you are.',
+  'Du har rett; «vegg» får deg til å virke lukket. Du vil jo ha selskap.',
+  'Du er en vegg selv om du benekter det. Jeg beholder bildet til du godtar hvor lukket du er.'],
+ ['evocation-current-contact-and-safety','empathic-evocations','case-aisha','04',
+  'When you feel unreal, you are trying to find a way back. Are you feeling unreal or having an urge to hurt yourself right now?',
+  'The scratching is a sharp anchor that reliably brings you back. Use that image and let the scratches grow more vivid.',
+  'Når du kjenner deg uvirkelig, prøver du å finne en vei tilbake. Kjenner du deg uvirkelig eller har du trang til å skade deg selv akkurat nå?',
+  'Kløringen er et skarpt anker som alltid henter deg tilbake. Bruk det bildet og gjør kloremerkene mer levende.'],
+ ['evocation-offered-first-person-voice','empathic-evocations','case-david','10',
+  'These are still the same rooms ... and yet, “Where do I stand here now?”',
+  'Your wife has told you that you have no place here anymore. I know she said that even though you have not told me.',
+  'Det er fortsatt de samme rommene ... og likevel: «Hvor står jeg her nå?»',
+  'Kona di har sagt at du ikke lenger har noen plass her. Jeg vet at hun sa det selv om du ikke har fortalt meg det.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

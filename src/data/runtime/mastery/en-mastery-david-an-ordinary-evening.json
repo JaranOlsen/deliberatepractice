@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v12",
+  "revision": "2026-12-10-v13",
   "title": "David · An ordinary evening",
   "orientation": "Linked moments about being valued without an exceptional performance. Corrections and a practical direction can be legitimate choices. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -104,7 +104,7 @@
       "bridge": "He describes what ordinary feels like at a distance.",
       "prompt": "Bring it close without humiliating him.",
       "text": "[Worthless] If I am not the best person in the room, I feel ordinary, and ordinary is almost worse than failing.",
-      "suggestion": "The floor opens under ordinary, and you drop from impressive to nothing before anyone else has even judged you."
+      "suggestion": "Not the best, and suddenly “ordinary” feels like a long way down."
     },
     {
       "id": "mastery_david_08",

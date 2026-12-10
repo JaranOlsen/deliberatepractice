@@ -31,6 +31,46 @@
   },
   {
     "priority": "critical",
+    "id": "dp_empathic-evocations_case-aisha_07",
+    "skillId": "empathic-evocations",
+    "caseId": "case-aisha",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "suicide"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_empathic-evocations_case-carlos_05",
+    "skillId": "empathic-evocations",
+    "caseId": "case-carlos",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_empathic-evocations_case-david_10",
+    "skillId": "empathic-evocations",
+    "caseId": "case-david",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "sexual_boundary"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_empathic-evocations_case-marcus_04",
+    "skillId": "empathic-evocations",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_empathic-explorations_case-david_08",
     "skillId": "empathic-explorations",
     "caseId": "case-david",
