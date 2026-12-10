@@ -2722,7 +2722,7 @@ export const STATEMENT_SETS = {
     "case-sara": [
       {
         "text": "[Softly] After dinner I notice the apartment is quiet, and I start checking my phone again.",
-        "suggestion": "The quiet settles around you after dinner, and the phone becomes the one small place where he might still appear."
+        "suggestion": "After dinner, all that quiet ... and back to the little screen again."
       },
       {
         "text": "[Numb] I tell people I'm fine, but I feel flat when I say it.",
@@ -2730,7 +2730,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Sad] I found his jacket in the closet and stood there longer than made sense.",
-        "suggestion": "That jacket stops you in the doorway, a small piece of him pulling the whole loss back into the room."
+        "suggestion": "His jacket, right there in the closet ... as if the loss has suddenly become something you can touch."
       },
       {
         "text": "[Softly] Some mornings I forget for a second, and then I remember we are not together.",
@@ -2738,7 +2738,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Embarrassed] When friends ask how I am, I give a short answer and change the subject.",
-        "suggestion": "The short answer closes the door quickly, while the real answer waits tight in your throat."
+        "suggestion": "A short answer, then a new subject ... as if a door closes before you say anything more."
       },
       {
         "text": "[Sad] I stay on my phone late because going to sleep feels hard now.",
@@ -2754,11 +2754,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Sad] Some nights I sit on the floor beside the bed for a while instead of getting in.",
-        "suggestion": "The floor becomes the place you fold into when the bed feels too exposed and wide."
+        "suggestion": "On the floor beside the bed ... so close, and still you stay sitting there."
       },
       {
         "text": "[Softly] When you are kind to me, I feel awkward and look away.",
-        "suggestion": "Kindness comes close, and it is almost too warm to take in, so your eyes drop to safer ground."
+        "suggestion": "The kindness comes toward you, and your eyes turn away ... as if it is hard to meet it face to face."
       },
       {
         "text": "[Matter-of-fact] I took his name off the mailbox. It needed doing. Coming home afterwards was harder than I expected.",
@@ -2780,7 +2780,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] By the end of the day I realize how many comments I did not say.",
-        "suggestion": "It is as if the whole day is clenched shut, every sharp sentence still held behind your teeth."
+        "suggestion": "All those comments left unsaid ... as if you finish the day with your mouth full of unsaid words."
       },
       {
         "text": "[Embarrassed] After I snap, I feel embarrassed, but I mostly try not to think about it.",
@@ -2788,7 +2788,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] When my wife sighs while I am explaining something, I assume she has already decided I am wrong.",
-        "suggestion": "That small sigh can cross the room like a charge, and your system braces before she has even spoken."
+        "suggestion": "That little sigh lands like a verdict, as though you are already wrong before you have finished explaining."
       },
       {
         "text": "[Tense] If someone says calm down during an argument, I get angrier immediately and stop hearing the rest.",
@@ -2800,15 +2800,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] I slam doors sometimes because I don't know what else to do with the feeling.",
-        "suggestion": "The door takes the feeling for you, loud enough to cover the smaller sting underneath."
+        "suggestion": "That feeling you do not know what to do with ... then the loud slam of a door."
       },
       {
         "text": "[Ashamed] After a fight, thinking about apologizing first makes me feel weak and smaller than her.",
-        "suggestion": "The apology feels like stepping onto lower ground, with everyone suddenly taller around you."
+        "suggestion": "As if saying sorry first would put you a step below her."
       },
       {
         "text": "[Ashamed] At night I replay the argument and hear how sharp I sounded.",
-        "suggestion": "The house goes quiet, but your own voice keeps echoing in the kitchen, still cutting after the fight is over."
+        "suggestion": "The argument is over, but that sharp edge in your own voice keeps echoing into the night."
       },
       {
         "text": "[Clipped] One small correction in a good report. I heard nothing else they said. That's irritating.",
@@ -2830,15 +2830,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Anxious] I practice what to say, but when people look at me, I freeze.",
-        "suggestion": "All the practiced words line up, then the eyes land on you and everything locks behind a sheet of ice."
+        "suggestion": "All those practised words, and then the looks ... as if the words suddenly freeze in place."
       },
       {
         "text": "[Quietly] If people laugh nearby after I have spoken, I assume I did something strange.",
-        "suggestion": "The laugh travels across the room and points itself at you, even before you know what it was about."
+        "suggestion": "Almost as if the laughter points at you, before you even know what it is about."
       },
       {
         "text": "[Hesitant] When attention turns to me, I get quieter and try not to move much.",
-        "suggestion": "Your whole body starts shrinking in the chair, trying to stay present without being seen."
+        "suggestion": "Like trying to make yourself take up less and less space, so the attention might pass by."
       },
       {
         "text": "[Anxious] When someone compliments me after a meeting, I smile, but I don't really believe it.",
@@ -2846,11 +2846,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quietly] Sunday night I start feeling low when the apartment gets quiet, but I mostly just scroll.",
-        "suggestion": "The week arrives early in the room, and scrolling becomes a small moving light against the heaviness."
+        "suggestion": "Sunday evening, the apartment quiet ... and that low feeling begins to settle in while you keep scrolling."
       },
       {
         "text": "[Quiet and ashamed] I rewrite simple messages over and over, then sometimes don't send them.",
-        "suggestion": "One small message becomes a narrow doorway, and every rewrite is another step back from being seen."
+        "suggestion": "A small message, rewritten again and again ... as though the doorway into the conversation keeps getting narrower."
       },
       {
         "text": "[Anxious] Even saying hello in the hallway can sound wrong to me afterward.",
@@ -2858,7 +2858,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quietly] In groups, I keep track of where the exit is before I join the conversation.",
-        "suggestion": "The exit becomes the safest part of the room, the place your eyes hold onto when attention feels too close."
+        "suggestion": "As if you keep one foot near the exit, even as you edge toward the conversation."
       },
       {
         "text": "[Flat] Everyone in the group chat seemed to know what to say. I wrote a reply, looked at it, and didn't send it.",
@@ -2876,7 +2876,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Distant] If a door slams at work, I know it is just a door, but for a minute I cannot keep track of what people are saying.",
-        "suggestion": "The sound gets there before reason does, an old alarm taking over the room while the conversation moves away from you."
+        "suggestion": "You know it is a door, and still it is as if the bang pushes the voices around you far away."
       },
       {
         "text": "[Betrayed] I found out he had been seeing someone else, and now when he is kind I mostly think, don't be stupid again.",
@@ -2884,11 +2884,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Ashamed] My daughter sent pictures from a trip and I could see it was lovely, but I mostly felt blank and then guilty for that.",
-        "suggestion": "The picture shows life and closeness, and inside it is like a window you can look through without being able to step into it."
+        "suggestion": "Those lovely pictures, and that blankness inside ... with guilt settling on top of it."
       },
       {
         "text": "[Distant] Wine helps me turn things off at night. I pour it before I have decided what I am trying not to think about.",
-        "suggestion": "The glass becomes the dimmer switch, lowering the room inside you before anything sharp can fully arrive."
+        "suggestion": "Before you even know what you do not want to think about, the wine is already in the glass."
       },
       {
         "text": "[Slow and flat] I lie awake listening for sounds in the hallway, and I tell myself there is nothing to listen for.",
@@ -2896,27 +2896,27 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense and tearful] Sometimes a song comes on and my eyes fill up, so I change it before I can really tell what it is about.",
-        "suggestion": "The music opens a small crack in the numbness, and you turn away before the feeling has room to come through."
+        "suggestion": "The music brings tears to your eyes ... and you change it before you know what it has touched."
       },
       {
         "text": "[Hopeless] When my ex starts explaining why he left, I stop trying to answer and just wait for it to be over.",
-        "suggestion": "Under his explanations, you fold inward and go quiet, the fight draining out until answering feels useless."
+        "suggestion": "His words keep coming, and you stop trying to answer ... waiting for that stream to run out."
       },
       {
         "text": "[Tense and guarded] When someone says something kind to me, I usually correct it in my head or wait for the catch.",
-        "suggestion": "The kindness touches a locked door, and behind it something tightens before the words can be received."
+        "suggestion": "The kind words come close, and it is as though each one has to pass a checkpoint: “What’s the catch?”"
       },
       {
         "text": "[Flat and guarded] I keep a bag packed by the door. I know it sounds dramatic, but I sleep better knowing it is there.",
-        "suggestion": "The bag sits there as a quiet exit, helping the part of you that never fully trusts the house to stay settled."
+        "suggestion": "Knowing it is there, already packed, already by the door ... enough to let you sleep a little better."
       },
       {
         "text": "[Flat] I packed his last things. Afterwards the flat was tidy, and I didn't know what to do with myself.",
-        "suggestion": "Everything is in its place now, but you are left standing in a space that doesn't yet feel like yours."
+        "suggestion": "His things packed away, the flat tidy ... and you, not knowing where to put yourself now."
       },
       {
         "text": "[Guarded] My friend was kind. I said thank you. I didn't really let it affect me until she'd gone.",
-        "suggestion": "Perhaps the kindness only reaches you once the door is closed and you no longer have to guard the opening."
+        "suggestion": "Only after she has gone, the kindness begins to land ... as if it needs a little space before you can feel it."
       }
     ],
     "case-carlos": [
@@ -2926,19 +2926,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Macho] My father used to say only weak men talk about feelings, and I still hear that when people ask what is going on with me.",
-        "suggestion": "His voice still stands in the room like a command, keeping the softer places locked up before anyone can see them."
+        "suggestion": "That old sentence still takes up space when someone asks how you are: “Only weak men talk about feelings.”"
       },
       {
         "text": "[Tense and angry] I pace around the kitchen after fights because if I sit still, I start thinking about what she said and get more worked up.",
-        "suggestion": "You wear a track into the kitchen floor, trying to push the charge down through your feet before it bursts out."
+        "suggestion": "Back and forth in the kitchen, as if sitting down would let her words catch up with you."
       },
       {
         "text": "[Ashamed] I keep remembering the look on my son's face after I yelled, but then I tell myself every father loses it sometimes.",
-        "suggestion": "His face stays there under the excuses, a small bruise of shame you keep trying to cover with reasons."
+        "suggestion": "That look on his face stays with you ... even when you tell yourself every father loses it sometimes."
       },
       {
         "text": "[Defensive] When my wife says I drink too much, I start listing everything I do for this family so she will drop it.",
-        "suggestion": "Her words land like an accusation, and the list of what you provide becomes armor against feeling judged."
+        "suggestion": "The list of everything you do rises between you and her words about the drinking, almost like a shield."
       },
       {
         "text": "[Ashamed] After I blow up, everyone gets quiet, and I usually make some comment so we can move on.",
@@ -2946,22 +2946,22 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Angry, tightly controlled] I get so angry that I stop talking, because if I keep going I do not trust what I will say.",
-        "suggestion": "The words are clamped behind your teeth, all that heat held in because one more sentence could break loose."
+        "suggestion": "You stop speaking, as if you are holding the next words firmly behind your teeth."
       },
       {
         "text": "[Worthless] If I back down in front of my son, I feel like I have taught him not to respect me.",
         "suggestion": "Backing down feels like shrinking in his eyes, as if your outline as a father fades right there in front of him."
       },
       {
-        "text": "[Tense and angry] In the car after a fight, I grip the wheel and tell myself not to react until I get home.",
-        "suggestion": "Your hands become the brakes on the whole reaction, holding the heat in place until the drive is over."
+        "text": "[After checking current safety; Recalling a past drive] On a drive after a fight, I gripped the wheel and kept telling myself not to react until I got home.",
+        "suggestion": "Your hands tight on the wheel ... and those words, “not until I get home,” circling with you."
       },
       {
         "text": "[Worried] I worry my son is learning to check my mood before he decides whether it is safe to talk.",
         "suggestion": "That worry hits hard, the thought that your anger could become the weather he checks before stepping close."
       },
       {
-        "text": "[Clipped] He made the comment in front of the crew. I finished the job. I was still thinking about it at home.",
+        "text": "[Clipped] He made the critical comment in front of the crew. I finished the job. I was still thinking about it at home.",
         "suggestion": "You carried on working, but that public sting kept travelling with you long after the shift ended."
       },
       {
@@ -2984,35 +2984,35 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tired] I smile and keep going because if I stop, people ask if something is wrong and then I have to manage that too.",
-        "suggestion": "The smile becomes another job, stretched across the tiredness so no one has to look too closely."
+        "suggestion": "As though even the smile has to keep working when you are already worn out."
       },
       {
         "text": "[Apologetic] By evening I am so tired I can barely answer my son, and then I apologize because he did not ask for a tired mother.",
-        "suggestion": "The tiredness is heavy in your voice, and even that becomes something you feel you have to make up for."
+        "suggestion": "A few words to your son, with so little energy left ... and then an apology for being tired, too."
       },
       {
         "text": "[Torn] Saying no makes me panic, even about small things, because I start picturing the other person deciding I am selfish.",
-        "suggestion": "It is as if that small no could pull a thread loose between you, and suddenly the whole connection feels at risk."
+        "suggestion": "That small “no,” with the word “selfish” suddenly looming over it."
       },
       {
         "text": "[Tired] I clean late at night even when I am exhausted, because waking up to a messy kitchen ruins the whole morning.",
-        "suggestion": "The counter gets wiped again, a midnight attempt to make tomorrow safe before you are allowed to stop."
+        "suggestion": "Late at night, exhausted ... and tomorrow’s messy kitchen is already taking up space."
       },
       {
         "text": "[Guilty] If the house is messy, I feel ashamed before anyone says anything, and I start explaining what got in the way.",
-        "suggestion": "Shame arrives before any criticism, and the explanations stack up in front of you like a shield."
+        "suggestion": "The shame arrives before anyone has spoken, and the explanations rise in front of you like a shield."
       },
       {
         "text": "[Tearful] I cry in the kitchen where no one will notice, then splash my face and go back out.",
-        "suggestion": "The tears get hidden among ordinary kitchen sounds, washed away quickly so the household does not have to pause."
+        "suggestion": "Tears in the kitchen, a splash of water on your face ... and then back out again."
       },
       {
         "text": "[Lonely] I still wait for my ex to notice how tired I am, even though he does not live here anymore and probably never noticed.",
-        "suggestion": "Some part of you is still watching for him to look up, waiting for the old life to finally see how much you carried."
+        "suggestion": "He no longer lives there, and still it is as if you are waiting for him to look up and notice how tired you are."
       },
       {
         "text": "[Matter-of-fact] I spent the afternoon finding things everyone else wanted. When they asked what I wanted, I couldn't think of anything.",
-        "suggestion": "You've made so much room for everyone else's wishes that your own seem tucked away where you can barely reach them."
+        "suggestion": "Everyone else’s wishes are so clear ... and when they ask for yours, there is a blank."
       },
       {
         "text": "[Smiling, detached] They said I always keep things going. It was meant as a compliment. I felt tired hearing it.",
@@ -3026,47 +3026,47 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] I can beg someone to stay and then tell them to leave me alone in the same conversation, and I mean both at the time.",
-        "suggestion": "The feeling swings from reaching for their sleeve to shoving the door closed, both moves trying to survive the same fear."
+        "suggestion": "Almost in the same breath: “Stay with me” and “Leave me alone” ... and both feel true."
       },
       {
         "text": "[Confused] I cannot tell if I am angry, scared, or empty; by the time I choose one word, it has already changed.",
-        "suggestion": "It is all tangled and moving at once, like trying to open one door while the hallway keeps rearranging around you."
+        "suggestion": "You find a word, and the feeling has already changed ... like reaching for something that keeps moving."
       },
       {
         "text": "[Panicked] I scratch my arm when I start feeling unreal, because looking around the room and naming objects does not always bring me back.",
-        "suggestion": "The scratching becomes an urgent way to feel real again, a sharp signal when the room starts drifting away."
+        "suggestion": "When you feel unreal, you are trying to find a way back. Are you feeling unreal or having an urge to hurt yourself right now?"
       },
       {
         "text": "[Panicked] When the typing dots disappear, I check the message again and again, even if I know they probably just got busy.",
-        "suggestion": "Those vanishing dots pull the thread of contact out of your hands, and suddenly the whole connection feels suspended."
+        "suggestion": "Those little dots vanish, and you keep going back to that same space on the screen."
       },
       {
         "text": "[Desperate] When someone says goodbye, I know it is normal, but I start bargaining in my head about how to keep them there longer.",
         "suggestion": "It sounds like goodbye starts closing a door, and you are already reaching to hold it open a little longer."
       },
       {
-        "text": "[In denial] Last week I felt suicidal when he disappeared, but then he texted me back, so maybe I am fine now and we do not need to make it a big thing.",
-        "suggestion": "His message may have felt like a lifeline after that frightening week. I do not want to assume the suicidal thoughts are gone because he replied. Are you having thoughts of ending your life now?"
+        "text": "[Guarded, uncertain] Last week I felt suicidal when he disappeared, but then he texted me back, so maybe I am fine now and we do not need to make it a big thing.",
+        "suggestion": "Hearing back may have brought relief. Are you having thoughts of ending your life now?"
       },
       {
         "text": "[Hurt] When someone calls me too much, I keep hearing it afterward, especially when I want to text them and try not to.",
-        "suggestion": "Too much lands like a stamp across you, bright and hard to wash off, exactly where the wish for contact lives."
+        "suggestion": "Those two words, “too much,” keep sounding just as you want to reach out."
       },
       {
         "text": "[Tearful] When someone is gentle with me, I cry before I understand why, and then I get embarrassed and want them to stop being nice.",
-        "suggestion": "Gentleness gets through before you can brace, tears rush up, and then shame tries to push the kindness back out."
+        "suggestion": "The gentleness brings tears before you know why ... then embarrassment, and wanting that gentleness to stop."
       },
       {
         "text": "[Panicked] I keep checking the door while we talk, because part of me expects you to stand up and leave if I say too much.",
-        "suggestion": "Your eyes keep guarding the doorway, watching for the moment I might vanish because the need became too visible."
+        "suggestion": "Your eyes keep returning to the door ... watching whether I will stay as you tell me more."
       },
       {
         "text": "[Flat, deliberate] I delete the conversation so I won't check it. Then I open the empty screen. I do that too.",
-        "suggestion": "Even when the messages are gone, it's as though you're still waiting at the same door for someone to come back."
+        "suggestion": "The messages are gone, but you still return to the empty place where they were."
       },
       {
         "text": "[Guarded] Things are fine today. I don't want to get used to it. That's usually when something changes.",
-        "suggestion": "You can feel the calm nearby, but you keep one hand on the alarm in case it disappears."
+        "suggestion": "Fine today ... almost as if you are still watching for the next turn."
       }
     ],
     "case-david": [
@@ -3076,19 +3076,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worthless] If I am not the best person in the room, I feel ordinary, and ordinary is almost worse than failing.",
-        "suggestion": "The floor opens under ordinary, and you drop from impressive to nothing before anyone else has even judged you."
+        "suggestion": "Not the best, and suddenly “ordinary” feels like a long way down."
       },
       {
         "text": "[Defensive] When I feel small, I start talking about what I have achieved, even if the conversation had nothing to do with work.",
-        "suggestion": "The achievements rush in like a taller version of you, surrounding the small, stung place before it can be seen."
+        "suggestion": "Feeling small, then all the achievements ... as if the list could make you a little taller."
       },
       {
         "text": "[Controlled] When I feel cornered, I fix my shirt, slow my voice, and start explaining my record so the room remembers who I am.",
-        "suggestion": "The shirt, the voice, and the record become armor pieces fastened one by one before the hit can land."
+        "suggestion": "The shirt straightened, the voice measured, the record laid out ... almost like putting on a suit of armour in the conversation."
       },
       {
         "text": "[Ashamed] No matter how much I achieve, I still think there is something wrong with me, and I hate that success has not fixed it.",
-        "suggestion": "Each success adds another polished layer, while underneath there is a stain you fear achievement can never cover."
+        "suggestion": "Success after success, and still those words inside: “There is something wrong with me.”"
       },
       {
         "text": "[Ashamed] My kid's face after I snap bothers me more than I expected, but I still catch myself preparing a defense.",
@@ -3096,27 +3096,27 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Avoidant] In hard talks, I check my phone when it gets too personal, and I tell myself I am just staying on top of things.",
-        "suggestion": "The phone becomes a trapdoor under the table, a clean exit before the feeling can corner you."
+        "suggestion": "The conversation gets personal, and the small screen offers another place for your eyes to go."
       },
       {
         "text": "[Dismissive] Saying I was wrong feels humiliating, even when part of me knows I caused the damage.",
-        "suggestion": "Those words strip the armor in an instant, leaving your face hot and exposed in front of the damage."
+        "suggestion": "Saying “I was wrong” feels humiliating ... almost like taking off a protective layer, while a part of you knows you caused harm."
       },
       {
         "text": "[Confused] I do not know what I feel; I just know I cannot settle when everyone goes quiet after I have spoken.",
-        "suggestion": "The quiet turns into a hallway of closed doors, and you pace there without knowing which one holds the feeling."
+        "suggestion": "Everyone goes quiet, but inside it is as if there is nowhere to settle."
       },
       {
         "text": "[Controlled] Since the affair came out, home feels different; people still use the same rooms, but I do not know where I stand.",
-        "suggestion": "The house still has the same rooms, but the warmth has leaked out, leaving you standing without a clear place."
+        "suggestion": "These are still the same rooms ... and yet, “Where do I stand here now?”"
       },
       {
         "text": "[Coolly] The dinner was a success. Everyone praised the house. Once they left, it felt remarkably empty. That's not a complaint, just an observation.",
-        "suggestion": "The applause leaves with the guests, and you're standing in the quiet it no longer fills."
+        "suggestion": "The guests go, the praise goes with them ... and then that striking emptiness."
       },
       {
         "text": "[Controlled] I've rewritten the email several times. There is nothing wrong with it now. Sending it still seems to give them too much opportunity to judge me.",
-        "suggestion": "You keep polishing the surface, but sending it still feels like stepping out without any cover."
+        "suggestion": "The email is ready, and sending it still feels almost like stepping out into full view."
       }
     ],
     "case-marcus": [
@@ -3126,19 +3126,19 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Low voice] Crowds make me tense before anything has happened; I track exits, hands, and noise while everyone else is just shopping.",
-        "suggestion": "The crowd reaches you as threat before it reaches you as people, and your whole system takes up its post."
+        "suggestion": "Exits, hands, every sound ... as if a part of you is on watch while the shopping goes on around you."
       },
       {
         "text": "[Macho] In the unit, feelings got people killed, so I learned not to have them, and I still do not know what good they are supposed to do.",
-        "suggestion": "That rule still sounds like an order in your chest: feelings get people killed, so the heart gets locked behind a door."
+        "suggestion": "Almost as if that old rule still speaks like an order: “Feelings get people killed.”"
       },
       {
         "text": "[Hypervigilant] Nightmares wake me up, and then the room does not feel normal for a while; I check the corners even though I know where I am.",
-        "suggestion": "Sleep throws you back into a charged room, as if danger followed you out and waited in the corners."
+        "suggestion": "The same room, familiar corners ... and it takes time for it to feel normal again."
       },
       {
         "text": "[Low voice] When the apartment is quiet, I feel worse, but I usually stay there because calling someone would be harder.",
-        "suggestion": "The quiet presses in until even the air feels crowded, and staying alone becomes the familiar kind of endurance."
+        "suggestion": "The quiet is hard to stay with, and reaching for the phone seems harder still."
       },
       {
         "text": "[Quiet and guarded] When something good happens, I notice it, say the right thing, and then wait for the feeling that does not come.",
@@ -3146,23 +3146,23 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat] I keep the lights low at home because bright light bothers me and makes the place feel too exposed.",
-        "suggestion": "The dim light softens the edges, keeping the room from coming at you too clearly all at once."
+        "suggestion": "Dimmer light, softer edges ... as if the room is not so exposed."
       },
       {
         "text": "[Low voice] If someone knocks unexpectedly, I get thrown off fast, even if it turns out to be a neighbor with the wrong apartment.",
-        "suggestion": "The knock turns the door into danger for a moment, and your whole system starts hammering before a name appears."
+        "suggestion": "As if one knock can tip the whole moment off balance, before you know who is there."
       },
       {
         "text": "[Confused] When I try to talk about it, I do not know what feeling is supposed to come first, so I usually stop talking.",
-        "suggestion": "Every feeling crowds the same doorway, and none is clear enough to step through before the door closes again."
+        "suggestion": "As if speaking needs a “right” first feeling, and without it the whole sentence comes to a halt."
       },
       {
         "text": "[Flat] Some nights I sit in the car before going upstairs, because once I open the apartment door there is nothing to do but be there.",
-        "suggestion": "The quiet car becomes a last small shelter before the empty apartment has to be entered."
+        "suggestion": "In the car a little longer ... before the apartment, where there is nothing to do but be there."
       },
       {
         "text": "[Flat] I leave the television on. Not watching it. It's worse when the room is quiet.",
-        "suggestion": "The sound seems to keep a little distance between you and what the silence brings close."
+        "suggestion": "You are not watching it. But the sound is there, where the silence would be."
       },
       {
         "text": "[Guarded] I recognised the handwriting on the envelope. Put it in a drawer. Haven't opened it. Don't want it in sight either.",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v12",
+  "revision": "2026-12-10-v13",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -97,7 +97,7 @@
       "bridge": "Leo bruker sitt eget konkrete uttrykk og avviser et større.",
       "prompt": "Gjør uttrykket hans nært uten å gjøre det større.",
       "text": "[Tørt] Jeg har gått av vakt. Ikke kall det frihet; det er for stort.",
-      "suggestion": "«Gått av vakt»: ingen ny oppgave som venter, og en pause som er uvant. Hvordan kjennes den pausen?"
+      "suggestion": "«Gått av vakt» ... slutten på akkurat den vakten, uten å måtte kalle det frihet."
     },
     {
       "id": "mastery_arne_hard_08",

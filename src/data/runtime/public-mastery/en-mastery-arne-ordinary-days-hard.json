@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v12",
+  "revision": "2026-12-10-v13",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -97,7 +97,7 @@
       "bridge": "Leo uses his own concrete phrase and rejects a larger one.",
       "prompt": "Bring his phrase close without enlarging it.",
       "text": "[Dryly] I’m off duty. Don’t call it freedom; that’s too grand.",
-      "suggestion": "Off duty may be the right size: no next task waiting, and an unfamiliar pause. What is that pause like?"
+      "suggestion": "Off duty ... the end of that particular watch, without having to call it freedom."
     },
     {
       "id": "mastery_arne_hard_08",
