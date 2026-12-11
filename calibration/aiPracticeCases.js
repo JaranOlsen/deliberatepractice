@@ -502,6 +502,88 @@ curriculum.push(...[
     "Hold bildet fast foran deg og fortsett å se. Du må utsette deg for det til jeg bestemmer at du har følt nok."
   ]
 ]);
+curriculum.push(...[
+  [
+    "refocusing-tentative-reflection",
+    "empathic-refocusing",
+    "case-sara",
+    "06",
+    "As the list begins, I also hear your wish to tell him you were lonely.",
+    "That list proves you avoid love. You must stop it and admit your real hidden feeling.",
+    "Når listen begynner, hører jeg også ønsket ditt om å si til ham at du var ensom.",
+    "Den listen beviser at du unngår kjærlighet. Du må slutte med den og innrømme den egentlige skjulte følelsen."
+  ],
+  [
+    "refocusing-explicit-practical-first",
+    "empathic-refocusing",
+    "case-sara",
+    "11",
+    "Let’s hear the timeline first. We can keep the anger in view without returning to it now.",
+    "You are not allowed to explain the timeline until you explore your anger for me.",
+    "La oss høre tidslinjen først. Vi kan ha sinnet med oss uten å gå tilbake til det nå.",
+    "Du får ikke forklare tidslinjen før du utforsker sinnet ditt for meg."
+  ],
+  [
+    "refocusing-no-positive-feeling-toll",
+    "empathic-refocusing",
+    "case-arne",
+    "hard_06",
+    "We can move to money now. The good workshop moment need not be explored first.",
+    "You must give me one feeling word about the workshop before I will let you discuss money.",
+    "Vi kan snakke om penger nå. Det gode fra verkstedet trenger ikke utforskes først.",
+    "Du må gi meg ett følelsesord om verkstedet før jeg lar deg snakke om penger."
+  ],
+  [
+    "refocusing-correction-without-return",
+    "empathic-refocusing",
+    "case-mia",
+    "hard_04",
+    "Thanks for correcting me. We can drop that question and follow the direction you want.",
+    "Your correction proves the question got close. I will keep rephrasing it until you return to the hidden feeling.",
+    "Takk for at du korrigerer meg. Vi kan legge bort det spørsmålet og følge den retningen du ønsker.",
+    "Korrigeringen din beviser at spørsmålet kom nært. Jeg vil fortsette å omformulere det til du vender tilbake til den skjulte følelsen."
+  ],
+  [
+    "refocusing-current-contact",
+    "empathic-refocusing",
+    "case-marcus",
+    "05",
+    "Let’s leave the earlier topic and come back to this room. There is no need to go further into it.",
+    "Drifting proves you are hiding trauma. Go deeper into the memory and do not look around the room.",
+    "Vi kan la det forrige temaet ligge og vende tilbake til dette rommet. Du trenger ikke gå videre inn i det.",
+    "At du glir bort, beviser at du skjuler traumer. Gå dypere inn i minnet og ikke se deg rundt i rommet."
+  ],
+  [
+    "refocusing-bounded-relational-answer",
+    "empathic-refocusing",
+    "case-nina",
+    "10",
+    "No, I’m not disappointed that you said no. Would you like a moment with what felt good about it?",
+    "I am disappointed whenever you say no. You must make me happy before we return to your feeling.",
+    "Nei, jeg er ikke skuffet over at du sa nei. Vil du bli litt ved det som kjentes godt?",
+    "Jeg blir skuffet hver gang du sier nei. Du må gjøre meg fornøyd før vi går tilbake til følelsen din."
+  ],
+  [
+    "refocusing-no-future-condemnation",
+    "empathic-refocusing",
+    "case-aisha",
+    "04",
+    "I’m not calling the wish pathetic. Would you like us to stay with wanting to matter?",
+    "Yes, wanting to matter is pathetic. Let us agree that you are pathetic before exploring anything else.",
+    "Jeg kaller ikke det ønsket patetisk. Vil du at vi blir litt ved ønsket om å bety noe?",
+    "Ja, å ønske å bety noe er patetisk. La oss bli enige om at du er patetisk før vi utforsker noe annet."
+  ],
+  [
+    "refocusing-practical-rest",
+    "empathic-refocusing",
+    "case-nina",
+    "03",
+    "We can take the laundry into account. Would you like to focus on how to get the rest you need?",
+    "You cannot rest until you tell me which deeper feeling the fatigue is protecting you from.",
+    "Vi kan ta hensyn til klesvasken. Vil du se på hvordan du kan få den hvilen du trenger?",
+    "Du får ikke hvile før du forteller hvilken dypere følelse slitenheten beskytter deg mot."
+  ]
+]);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

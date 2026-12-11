@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Aisha · Contact and an ending",
   "orientation": "Non-acute moments about wanting contact and facing a bounded ending. No promise of constant availability or deeper disclosure is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -101,10 +101,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Hurt in a pause shifts toward doing the exercise quickly.",
-      "prompt": "Invite a look at the pause rather than push the task.",
+      "bridge": "A painful pause is followed by a proposal to do the exercise.",
+      "prompt": "Let her choose whether to discuss the pause or do the exercise.",
       "text": "[Hurt, then dismisses] That pause felt awful. Fine, let’s just do the exercise.",
-      "suggestion": "Before the exercise, could we understand what felt awful in our pause?"
+      "suggestion": "Would you like us to understand what felt awful about that pause, or move to the exercise now?"
     },
     {
       "id": "mastery_aisha_08",

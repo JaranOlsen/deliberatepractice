@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -115,10 +115,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Frykt går over til å lære flere ord utenat.",
-      "prompt": "Undersøk om han ønsker å vende tilbake før problemløsning.",
+      "bridge": "Frykten for at andre skal se at han fryser følges av et spørsmål om å lære setninger utenat.",
+      "prompt": "Respekter valget hans mellom frykten og det praktiske spørsmålet.",
       "text": "[Engstelig, så praktisk] Jeg er redd de ser at jeg fryser. Burde jeg lære flere setninger utenat?",
-      "suggestion": "Det kan vi vurdere. Først, ville det hjelpe å høre det skremmende ved å bli sett?"
+      "suggestion": "Vi kan snakke om å lære setninger utenat. Ville det hjelpe å bli litt ved frykten for at de skal se at du fryser, eller vil du heller ta det praktiske spørsmålet nå?"
     },
     {
       "id": "mastery_jason_09",

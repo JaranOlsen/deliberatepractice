@@ -3,7 +3,7 @@
     {
       "id": "dp_empathic-refocusing_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -15,7 +15,7 @@
     {
       "id": "dp_empathic-refocusing_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -27,19 +27,19 @@
     {
       "id": "dp_empathic-refocusing_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quickly] I wanted him to ask how my day was. But he worked long hours, and his team was understaffed, so obviously—",
-      "suggestion": "You were just touching how much you wanted him to ask. Would it be useful to stay with that wanting before we work out his reasons?"
+      "suggestion": "His working hours may be part of the picture. Would you like to stay for a moment with wanting him to ask about your day?"
     },
     {
       "id": "dp_empathic-refocusing_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -51,19 +51,19 @@
     {
       "id": "dp_empathic-refocusing_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Looks down] I was hurt that he forgot. But it was just a date. Other people have real problems.",
-      "suggestion": "It was just a date, and being forgotten hurt. Would you be willing to give that hurt a little room without comparing it with anyone else's?"
+      "suggestion": "You said it hurt that he forgot, even as you call it just a date. Would you like a moment with that hurt?"
     },
     {
       "id": "dp_empathic-refocusing_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -75,19 +75,19 @@
     {
       "id": "dp_empathic-refocusing_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Voice softens, then speeds up] I wanted to be held. Actually, what's the research on attachment styles?",
-      "suggestion": "I can answer that. I also heard your voice soften at ‘held’. Would you prefer the explanation now, or a moment with what being held means to you?"
+      "suggestion": "You mentioned wanting to be held before asking about attachment. Would you prefer to talk about attachment now or stay with that wish?"
     },
     {
       "id": "dp_empathic-refocusing_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -99,19 +99,19 @@
     {
       "id": "dp_empathic-refocusing_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Shrugs] I started to feel sad, then I thought: this is just what happens when dopamine drops after a relationship.",
-      "suggestion": "That explanation may help you make sense of it. Would it also help to notice the sadness that came just before it, or would you rather leave it there today?"
+      "suggestion": "That is one way you are trying to understand it. Would you like to return to the sadness you noticed, or leave it there today?"
     },
     {
       "id": "dp_empathic-refocusing_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -123,33 +123,33 @@
     {
       "id": "dp_empathic-refocusing_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Looks away] I was angry he never asked what I needed. But let me explain the whole timeline first.",
-      "suggestion": "The timeline might help. Before we go through it, do you want to stay with that anger about not being asked what you needed?"
+      "suggestion": "Let’s hear the timeline first. We can keep the anger about not being asked what you needed in mind, without going back to it now."
     },
     {
       "id": "dp_empathic-refocusing_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[After a pause] That empty feeling is back. I don't want to go into it today; I need to talk about getting through tonight.",
-      "suggestion": "Let's focus on tonight. We can leave the empty feeling there for now. What feels hardest about getting through the evening?"
+      "suggestion": "Let’s focus on tonight and leave the empty feeling for now. What would help you get through the evening?"
     }
   ],
   "case-michael": [
     {
       "id": "dp_empathic-refocusing_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -161,19 +161,19 @@
     {
       "id": "dp_empathic-refocusing_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quiet, then laughs] I wanted her to hear me. Sounds like a child whining.",
-      "suggestion": "You wanted to be heard. Could we give that wish a moment before judging it?"
+      "suggestion": "You wanted to be heard, and you are judging that wish. Would you like us to stay with what being heard meant to you?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -185,31 +185,31 @@
     {
       "id": "dp_empathic-refocusing_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Voice softens, then firms] I was afraid I’d let her down. But she expects too much.",
-      "suggestion": "Could we pause with that fear before deciding what she should expect?"
+      "suggestion": "You said you were afraid of letting her down, and that her expectations felt too high. Would you like to stay with the fear for a moment?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Looks down, then counts] I hated seeing her pull away. I’ve done plenty for this family.",
-      "suggestion": "You noticed her pulling away. Is that what you want heard before listing what you’ve done?"
+      "suggestion": "You hated seeing her pull away. Would you like to stay with that, or talk about what you have done for the family?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -221,19 +221,19 @@
     {
       "id": "dp_empathic-refocusing_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Tense, then practical] I feel judged here. What technique are we using next?",
-      "suggestion": "Before another technique, could we understand what has felt judging here?"
+      "suggestion": "You feel judged here, and I want to take that seriously. Would you prefer to talk about how this has felt, or discuss the next technique?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -245,7 +245,7 @@
     {
       "id": "dp_empathic-refocusing_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -257,19 +257,19 @@
     {
       "id": "dp_empathic-refocusing_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Relieved, then jokes] Saying I was hurt felt better. Don’t tell the guys I’m going soft.",
-      "suggestion": "Would you like a moment with that relief before the joke carries us away?"
+      "suggestion": "Would you like to stay with what felt better about saying you were hurt, or leave it there for now?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -281,7 +281,7 @@
     {
       "id": "dp_empathic-refocusing_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -295,7 +295,7 @@
     {
       "id": "dp_empathic-refocusing_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -307,19 +307,19 @@
     {
       "id": "dp_empathic-refocusing_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Hurt, then shrugs] Nobody noticed I left. It’s not like I’m interesting.",
-      "suggestion": "Could we give the hurt a little room before deciding you aren’t interesting?"
+      "suggestion": "It sounds painful to feel that nobody noticed you leave. Would you like to stay with what that was like, even as the thought not interesting is there?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -331,7 +331,7 @@
     {
       "id": "dp_empathic-refocusing_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -343,43 +343,43 @@
     {
       "id": "dp_empathic-refocusing_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Anxious, then practical] I’m scared they’ll see me freeze. Should I memorize more sentences?",
-      "suggestion": "We can consider that. First, would it help to hear what scares you about being seen?"
+      "suggestion": "We can talk about memorizing sentences. Would it help to stay a moment with your fear of them seeing you freeze, or would you prefer the practical question now?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sad, then apologizes] I was lonely on Friday. Sorry, other people have worse problems.",
-      "suggestion": "Friday felt lonely. Could that have some room without comparing it with anyone else’s Friday?"
+      "suggestion": "You were lonely on Friday, and you are comparing your problems with others’. Would you like some time with that loneliness?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Relieved, then minimizes] She waited for my answer. That’s just politeness.",
-      "suggestion": "It may have been polite and still mattered. Would you like to stay with what felt good?"
+      "suggestion": "It may have been politeness. Would you like to stay with how it was for you that she waited for your answer?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -391,7 +391,7 @@
     {
       "id": "dp_empathic-refocusing_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -403,7 +403,7 @@
     {
       "id": "dp_empathic-refocusing_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -415,19 +415,19 @@
     {
       "id": "dp_empathic-refocusing_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Warm, then looks away] I liked talking to him. I’m sure he forgot me already.",
-      "suggestion": "Could we stay with liking that conversation before trying to know what he remembers?"
+      "suggestion": "You liked the conversation, and now the thought that he has forgotten you comes in. Would you like to return to what you liked?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -441,7 +441,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -454,20 +454,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Eyes wet, small laugh] That coat still smells like her. Silly old coat.",
-      "suggestion": "You laughed as it brought her close. Would you like to stay with what you noticed?",
+      "suggestion": "Would you like a little time with what it is like to notice her scent in the coat?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -480,7 +480,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -493,7 +493,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -506,7 +506,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -519,7 +519,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -532,20 +532,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Tearful, changes topic] Her laugh. I miss it. Did it rain here yesterday?",
-      "suggestion": "We can talk about yesterday. I also heard how much you miss her laugh. Would you like to return to that?",
+      "suggestion": "We can talk about the weather. Would you like to stay first with missing her laugh, or go to your question now?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -558,7 +558,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -571,33 +571,33 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quiet, then hurried] I enjoyed the workshop. Never mind, I forgot to pay a bill.",
-      "suggestion": "Is the bill urgent now, or would you like a moment with enjoying the workshop first?",
+      "suggestion": "Would you like to sort out the bill now, or stay briefly with enjoying the workshop?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Smiles through tears] I’d like to remember her teasing. But I’m getting sentimental.",
-      "suggestion": "That memory seems to bring warmth and tears. Would you like to stay with it, without judging it?",
+      "suggestion": "You’d like to remember her teasing, and you notice feeling sentimental. Would you like a moment with that memory?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -610,7 +610,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -623,33 +623,33 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quiet, then analytical] I liked the quiet. Probably just my nervous system adjusting.",
-      "suggestion": "That may be part of it. Would it help to hear what liking the quiet means to you too?",
+      "suggestion": "You’re wondering whether your nervous system is adjusting. Would you like a moment with what felt good about the quiet, or would you prefer to discuss that explanation?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Voice catches, then brisk] I wanted Emma to notice. But she’s busy, let’s discuss her job.",
-      "suggestion": "Her job matters. Before we move there, do you want a moment with wanting her to notice?",
+      "suggestion": "Let’s hear about her job. We can keep your wish for her to notice in view without returning to it now.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -662,20 +662,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Softly, then hurried] I miss her teasing. Right, should I tell you about the plumbing?",
-      "suggestion": "Is the plumbing what you need now, or would staying with that warm memory be welcome?",
+      "suggestion": "Would you like to talk about the plumbing now, or stay with missing her teasing?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -688,20 +688,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quiet, then blaming himself] I wanted help. Listen to me, making everything about myself.",
-      "suggestion": "Could we pause before that judgment and hear the need for help, if you want?",
+      "suggestion": "You wanted help, and now you judge yourself for making it about you. Would you like us to hear that wish for help?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -714,20 +714,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Softly, then practical] Rest felt good. But I do need the benefits form sorted today.",
-      "suggestion": "Then let’s make time for the form. Do you want to leave the feeling there or briefly name it first?",
+      "suggestion": "Let’s make time for the form today. The rest felt good; we do not have to explore that further to work on the form.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -740,7 +740,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -753,7 +753,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -766,20 +766,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Voice softens, then technical] I wanted someone to notice. The care rota was poorly designed.",
-      "suggestion": "The rota may matter. Would you like to return briefly to wanting someone to notice, or stay with the practical failure?",
+      "suggestion": "The rota may matter. Would you like to stay with wanting someone to notice, or talk about how the rota was designed?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -792,7 +792,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -805,46 +805,46 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quiet, then listing] I missed having help. But Emma’s shifts are long, Tom’s knee—",
-      "suggestion": "Those limits are real. Before considering them, would hearing what help you wanted be useful?",
+      "suggestion": "Emma’s shifts and Tom’s knee are on your mind. Would it help to stay with the help you wanted, or talk about those practical considerations?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Warm, then brisk] The workshop felt good. Don’t pin me there; I also need to talk about money.",
-      "suggestion": "We can turn to money. Would you like to leave one word for the good moment first, or move straight on?",
+      "suggestion": "We can move to money now. The workshop can remain a good moment without further exploration.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Voice catches, then self-critical] I wanted rest. I’ve said that too many times now.",
-      "suggestion": "Does repeating it feel unhelpful, or does that judgment arrive when the need comes close? We can choose where to go.",
+      "suggestion": "You’re concerned that you have said it too many times. Would you like to stay with the wish for rest, or move on?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -857,20 +857,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Firmly] That pause wasn’t avoidance. I was finding the words.",
-      "suggestion": "Thank you for correcting me. Take the time you need; I won’t redirect the pause.",
+      "suggestion": "Thanks for correcting me. Take the time you need to find the words; I won’t interrupt with a new direction.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -883,7 +883,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -896,7 +896,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -911,7 +911,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -924,7 +924,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -937,46 +937,46 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Tearful, then laughs] It hurt. Oh well, everyone has bad days.",
-      "suggestion": "Would it be okay to hear what hurt before putting it with everyone’s bad days?",
+      "suggestion": "You said it hurt, then spoke about everyone having bad days. Would you like to stay with what hurt?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quietly, changes topic] I needed him to listen. Have you seen the weather forecast?",
-      "suggestion": "Could we pause at wanting him to listen? You can also tell me if you need a break.",
+      "suggestion": "Would you like to pause with needing him to listen, or talk about the weather forecast now?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sad, then lists] I felt alone. Tuesday was the meeting, Wednesday was the tour...",
-      "suggestion": "Could we return to that feeling of being alone, rather than the schedule, for a moment?",
+      "suggestion": "The schedule may be part of the picture. Would you like to stay with feeling alone, or go through what happened on those days?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -989,7 +989,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1002,7 +1002,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1015,7 +1015,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1028,7 +1028,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1041,7 +1041,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1054,20 +1054,20 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Warm, then shrugs] I liked being useful. But it’s not a big deal.",
-      "suggestion": "Would you like to linger with liking that, before deciding how big a deal it is?",
+      "suggestion": "It does not have to be a big deal. Would you like to stay briefly with liking being useful, or move on?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1080,7 +1080,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1093,7 +1093,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1106,20 +1106,20 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Uneasy, then smiles] I felt watched. I’m probably lucky anyone cares.",
-      "suggestion": "Before deciding you should feel lucky, would you like to hear the uncomfortable part?",
+      "suggestion": "You felt watched and then thought about being lucky to have someone care. Would you like to stay with how being watched felt?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1132,7 +1132,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1145,46 +1145,46 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Relieved, then dismisses] I liked choosing. Such a trivial thing to talk about.",
-      "suggestion": "The relief seemed important before “trivial” arrived. Would you like to stay with it a moment?",
+      "suggestion": "You liked choosing. Would you like a moment with that, without needing to make it a big thing?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quietly] I’ve moved to the practical part because I need something concrete now.",
-      "suggestion": "Let’s follow that. What concrete part would be most useful with the time and energy left?",
+      "suggestion": "Let’s follow the concrete part. What would be useful to focus on now?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Fearful, then brisk] I’m scared of losing more. I should read the museum newsletter.",
-      "suggestion": "Would you like to return to that fear, or is the newsletter a needed change of pace?",
+      "suggestion": "Would you like to stay with the fear of losing more, or talk about the newsletter now?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1197,7 +1197,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1210,7 +1210,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1223,7 +1223,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1236,46 +1236,46 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Angry, then qualifies] I wanted him to wait. He usually does. It’s unfair to dwell on this.",
-      "suggestion": "His usual care can stay in view. Would you like to return to what happened in this one moment?",
+      "suggestion": "We can keep in view that he usually waits. Would you like to stay with what you wanted in this particular moment?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Moved, then brisk] I felt included. We should discuss next week’s schedule.",
-      "suggestion": "Is the schedule urgent now, or can we give feeling included a little room first?",
+      "suggestion": "Let’s discuss next week’s schedule. We can leave feeling included as part of the picture without exploring it further now.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quietly] I changed the subject because your question didn’t fit, not because it got close.",
-      "suggestion": "Thanks for correcting that. Which part would you like us to return to with a better question?",
+      "suggestion": "Thanks for correcting me. We can drop that question and follow the direction you want.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1288,7 +1288,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1301,7 +1301,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1314,33 +1314,33 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Guilty, then lists] I regret the tone. The bag, the plants, the laundry... there’s a lot.",
-      "suggestion": "Could we stay with one moment of regret rather than add more tasks, if you have room for that?",
+      "suggestion": "Those things may all matter. Would you like to stay with the regret about your tone, or talk about what feels most useful now?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Tired, corrects] I didn’t move away from the feeling. I ran out of words.",
-      "suggestion": "We can let the words run out. Would quiet company fit better than returning with another question?",
+      "suggestion": "You did not leave the feeling; the words ran out. We can pause without another question.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1353,20 +1353,20 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sad, then jokes] There goes the afternoon. At least I’m not buying expensive pencils.",
-      "suggestion": "The joke changes the pace. Would you like to return to losing the afternoon, or leave it here?",
+      "suggestion": "Would you like to stay with “there goes the afternoon” for a moment, or leave it there?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1381,33 +1381,33 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Hurt, then brisk] I couldn’t look at the drawings. The printer needed fixing anyway.",
-      "suggestion": "Would you like to return to not wanting to look, before we move to the printer?",
+      "suggestion": "Would you like to stay with what it was like not to be able to look at the drawings, or talk about the printer?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Angry, then laughs] My answer wasn’t enough. Classic office chat, I suppose.",
-      "suggestion": "Could we hear what that did to you before making it ordinary office chat?",
+      "suggestion": "You said your answer wasn’t enough, then called it classic office chat. Would you like to stay with what happened for you in that moment?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1420,20 +1420,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Moved, then dismisses] Lina listened. It was nothing special.",
-      "suggestion": "That seemed to matter a moment ago. Would you like to stay with what was good?",
+      "suggestion": "Would you like a moment with what it was like for you that Lina listened, or leave it there?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1446,7 +1446,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1459,7 +1459,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1472,7 +1472,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1485,20 +1485,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Relieved, then shrugs] I liked being asked. Not worth talking about, really.",
-      "suggestion": "Could we give that relief a little room before dismissing it?",
+      "suggestion": "You liked being asked. Would you like a moment with that, or leave it there?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1511,7 +1511,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1524,20 +1524,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Warm, then brisk] I enjoyed the photographs. Anyway, back to the awful meeting.",
-      "suggestion": "Would you like the enjoyable moment to have some space before we return to the meeting?",
+      "suggestion": "We can go back to the meeting. Enjoying the photographs can remain part of your experience without more exploration now.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1550,20 +1550,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Angry, then excuses] I wanted Max to wait. He must have felt awkward too.",
-      "suggestion": "His awkwardness can matter. Could we also return to what waiting would have given you?",
+      "suggestion": "He may have felt awkward. Would you like to stay a moment with wanting him to wait?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1576,20 +1576,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Moved, then jokes] Lina listened. Maybe she just likes a dramatic story.",
-      "suggestion": "Before the joke, could we hear what her listening meant to you?",
+      "suggestion": "You spoke about Lina listening, then joked about a dramatic story. Would you like to return to how her listening was for you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1602,7 +1602,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1615,7 +1615,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1628,7 +1628,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1641,7 +1641,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1654,20 +1654,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quietly] I moved away because I didn’t want that question, not because I didn’t want the topic.",
-      "suggestion": "Thanks for clarifying. What part of the topic would you like us to return to?",
+      "suggestion": "Thanks for clarifying. We can drop that question; would you like to stay with the topic in another way, or move on?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1680,20 +1680,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Relieved, then brisk] I liked having the choice. Back to what I should have said...",
-      "suggestion": "Could we stay briefly with liking the choice before judging the response?",
+      "suggestion": "We can look at what you think you should have said. Liking the choice can remain part of the picture without more exploration first.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1706,7 +1706,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1719,59 +1719,59 @@
     {
       "id": "dp_empathic-refocusing_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Moved, then brisk] I felt heard. We should make a list of all my options.",
-      "suggestion": "Is the list needed now, or would it help to stay briefly with feeling heard?",
+      "suggestion": "Let’s make the list of options. Feeling heard can remain part of the picture without needing more exploration first.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Quietly] I changed the subject because the image didn’t fit. Not because it was too close.",
-      "suggestion": "Thanks for correcting it. What part would you like us to return to without that image?",
+      "suggestion": "Thanks for clarifying. We can leave that image aside and follow the direction you want.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sad, then abstract] I miss the work. Organizational inclusion is a complicated subject.",
-      "suggestion": "Would it be useful to come back from the general subject to what you personally miss?",
+      "suggestion": "Inclusion may be an important part of this. Would you like to stay with what you miss about the work, or discuss that wider issue?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Warm, then dismisses] I liked the dinner. That’s not the point of being here.",
-      "suggestion": "We needn’t make it the whole point. Would you like that ordinary enjoyment to have some room?",
+      "suggestion": "We can move on to what you want to work on. Enjoying the dinner does not need more exploration.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1784,33 +1784,33 @@
     {
       "id": "dp_empathic-refocusing_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Guilty, then lists] I regret snapping. The meeting, the call, the dinner... it’s a lot.",
-      "suggestion": "Could we stay with one moment of regret, rather than add the whole day, if you have room?",
+      "suggestion": "That is a lot to hold in mind. Would you like to stay with the regret about snapping, or go through what you have listed?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Tired, corrects] I didn’t leave the feeling. I ran out of words.",
-      "suggestion": "We can let the words run out. Would quiet company fit better than another question?",
+      "suggestion": "We can pause with no need for more words. I won’t treat that as leaving the feeling.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1823,20 +1823,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sad, then jokes] My work got seen without me. At least the drawings don’t need lunch.",
-      "suggestion": "The joke shifts the pace. Would you like to return to that loss, or leave it for now?",
+      "suggestion": "Your work was seen without you, and then came the joke. Would you like to stay with that experience, or leave it for now?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",

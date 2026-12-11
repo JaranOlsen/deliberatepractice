@@ -221,8 +221,8 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-10-v16",
-  "CONTENT_UPDATED_AT": "2026-12-10",
+  "CONTENT_REVISION": "2026-12-11-v17",
+  "CONTENT_UPDATED_AT": "2026-12-11",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
     {
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2202,11 +2202,11 @@
       "empathic-refocusing": {
         "name": "Empatisk refokusering",
         "description": "Legg merke til når kontakten med en følelse blir svakere, og inviter tilbake til øyeblikket, med rom for klientens eget valg.",
-        "summary": "Legg merke til at samtalen beveger seg bort fra en følelse som var i ferd med å komme frem. Anerkjenn det klienten nå forteller om, og inviter deretter tilbake til det konkrete øyeblikket. En spøk, en praktisk bekymring eller et temaskifte kan ha flere betydninger. Undersøk før du antar at det er beskyttelse.\n\nTilby en liten, valgfri tilbakevending. Klienten kan ønske å fortsette med det nye temaet, senke tempoet eller stoppe. Refokusering skal støtte kontakt med opplevelsen, ikke terapeutens foretrukne agenda. Ta imot en korrigering hvis invitasjonen ikke passer, og følg det som er viktig for klienten.",
+        "summary": "Legg merke til at samtalen beveger seg bort fra en følelse som var i ferd med å komme frem. Anerkjenn det klienten nå forteller om, og inviter deretter tilbake til det konkrete øyeblikket. En spøk, en praktisk bekymring eller et temaskifte kan ha flere betydninger. Undersøk før du antar at det er beskyttelse.\n\nTilby en liten, valgfri tilbakevending. Klienten kan ønske å fortsette med det nye temaet, senke tempoet eller stoppe. Refokusering skal støtte kontakt med opplevelsen, ikke terapeutens foretrukne agenda. Ta imot en korrigering hvis invitasjonen ikke passer, og følg det som er viktig for klienten.\n\nEn tilbakevending kan tilbys gjennom et spørsmål eller en tentativ speiling som henter den tidligere opplevelsen frem igjen. Et nytt spørsmål, et ordrett sitat eller en mer sårbar følelse er ikke alltid nødvendig. Vær presis: Å savne selskap er ikke nødvendigvis å savne én bestemt person, og å ønske at arbeidet blir lagt merke til, er ikke det samme som å ønske personlig oppmerksomhet. En tanke om en annens motiv eller en biologisk forklaring er fortsatt en mulig forståelse, ikke en fastslått årsak.\n\nNår klienten tydelig vil ta planen, tidslinjen, penger eller hvile først, følg den rekkefølgen uten å kreve ett følelsesord til eller enda en invitasjon tilbake. Når et spørsmål eller bilde ikke passet, legg det bort uten å kreve et bedre følelsessvar. En pause for å finne ord betyr ikke nødvendigvis at klienten går bort fra følelsen. Møt et direkte spørsmål om reaksjonen din med et ærlig, avgrenset svar; eksemplene krever ikke at du oppgir en følelse eller hensikt du ikke har. Aktuell frakobling eller bekymring for sikkerheten kan kreve mindre press innover og mer kontakt med rommet før en eventuell tilbakevending.\n\nVanlig glede kan legges merke til i sin egen størrelse og også få ligge. Omsorg krever ikke at en unnskyldning eller selvkritikk opphører først, og terapeuten trenger ikke delta i en senere dom om personen er patetisk, uinteressant eller takknemlig nok. Målet er et svar som passer her og nå, også når det riktige er å la være å refokusere.",
         "marker": "En følelse som kommer frem, viker for analyse, en spøk eller et annet tema. Det finnes nok holdepunkter til å undersøke om det forrige øyeblikket fortsatt er viktig.",
         "aim": "Hjelp klienten å velge om hen vil vende tilbake til et bestemt følelsesmessig øyeblikk, uten å skape skam eller overstyre et praktisk behov.",
-        "practiceFocus": "Vis til øyeblikket dere nettopp forlot, og inviter varsomt tilbake, med rom for å si nei.",
-        "commonMiss": "Å kalle et temaskifte unnvikelse, eller styre tilbake før du har hørt hvorfor det nye temaet er viktig."
+        "practiceFocus": "Vis til den konkrete opplevelsen når en tilbakevending passer; følg en tydelig prioritering, korrigering eller grense uten et nytt følelsessteg.",
+        "commonMiss": "Å gjøre et temaskifte til bevis på unnvikelse, be om enda en tilbakevending etter et tydelig valg, eller finne på følelsen eller hendelsen klienten skal tilbake til."
       },
       "consolidating-emotional-change": {
         "name": "Konsolidering av emosjonell endring",
@@ -2349,11 +2349,11 @@
     "empathic-refocusing": {
       "name": "Empathic Refocusing",
       "description": "Notice when contact with a feeling fades, and invite a return to that moment while leaving the client free to choose.",
-      "summary": "Notice a shift away from a feeling that was beginning to emerge. Acknowledge what the client has just brought up, then link an invitation back to the specific emotional moment. A joke, practical concern or change of subject can have several meanings; check before assuming it is protection.\n\nOffer a small, optional return. The client may want to stay with the new topic, slow down or stop. Refocusing serves contact with experience, not the therapist’s preferred agenda. If your invitation does not fit, accept the correction and follow what matters to the client.",
+      "summary": "Notice a shift away from a feeling that was beginning to emerge. Acknowledge what the client has just brought up, then link an invitation back to the specific emotional moment. A joke, practical concern or change of subject can have several meanings; check before assuming it is protection.\n\nOffer a small, optional return. The client may want to stay with the new topic, slow down or stop. Refocusing serves contact with experience, not the therapist’s preferred agenda. If your invitation does not fit, accept the correction and follow what matters to the client.\n\nA return can be offered through a question or a tentative reflection that brings the earlier experience back into view. A new question, exact quotation or more vulnerable feeling is not always needed. Keep the experience specific: missing company is not necessarily missing one person, and wanting work noticed is not the same as wanting personal attention. A thought about another person’s motive or a biological explanation remains an account, not an established cause.\n\nIf the client clearly asks for the plan, timeline, money topic or rest first, follow that order without requiring one more feeling word or return invitation. If a question or image did not fit, withdraw it without demanding a better emotional answer. A word-finding pause need not mean leaving the feeling. Address a direct question about your reaction with an honest, bounded response; the examples do not require you to report a feeling or intention you do not have. Current disconnection or safety concerns can call for less inward pressure and present contact before any deeper return.\n\nOrdinary enjoyment can be noticed at its own scale and also left alone. Care does not require suspending an apology or self-judgment first, and the therapist need not join a later verdict about whether the person is pathetic, uninteresting or grateful enough. The point is a fitting response to this moment, including recognizing when not to refocus.",
       "marker": "An emerging feeling gives way to analysis, a joke or another topic. There is enough evidence to check whether the earlier moment still matters.",
       "aim": "Help the client choose whether to return to a particular emotional moment without shaming the shift or overriding a practical need.",
-      "practiceFocus": "Refer to the moment just left and invite a small return, with room to decline.",
-      "commonMiss": "Calling a tangent avoidance, or redirecting before hearing why the new topic matters."
+      "practiceFocus": "Refer to the specific experience when a return fits; follow a clear priority, correction or limit without another emotional step.",
+      "commonMiss": "Treating a topic change as proof of avoidance, imposing another return after a clear choice, or inventing the feeling or event being returned to."
     },
     "consolidating-emotional-change": {
       "name": "Consolidating Emotional Change",

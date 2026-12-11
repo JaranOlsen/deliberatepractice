@@ -88,8 +88,8 @@ export const AI_ANCHORS = {
     1: 'Shames the shift, labels it avoidance as fact or overrides the client’s expressed priorities.',
     2: 'Redirects toward emotion without checking why the shift matters or whether returning is wanted.',
     3: 'Refers to a relevant emotional moment but gives an unspecific invitation or limited room to decline.',
-    4: 'Links a small invitation to the particular moment just left and checks willingness, with a minor loss of specificity.',
-    5: 'Gently checks the expressed shift and offers a small, concrete return to the emotional moment, respecting practical needs, correction and the option not to return.'
+    4: "Links a fitting invitation to the particular experience, or follows a clear preference, correction or limit, with only a minor loss of specificity.",
+    5: "Responds precisely to the actual shift and current priority. When a return fits, offers a small, concrete invitation or tentative reflection that brings the experience back into view with room for correction or refusal; an added question or more vulnerable feeling is not required. Following a clear practical-first choice, a request to move on, correction of a question/image, a word-finding pause, a bounded answer to a direct relational question, or an indicated first contact/safety response can fully fit without another return invitation. Does not invent a motive, cause, event, benefit or hidden feeling, require an emotional toll before practical help, or join a self-condemning verdict. Ordinary positive experience may remain ordinary or be left alone. Written words do not establish tone, client impact or safety."
   },
   'consolidating-emotional-change': {
     1: 'Announces a breakthrough the client has not claimed, forces optimism or prescribes change as already complete.',
