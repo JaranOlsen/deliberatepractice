@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -108,10 +108,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Et ønske om å få bestemme går over til å unnskylde Alex.",
-      "prompt": "Behold omsorgen hans i bildet mens du inviterer tilbake til opplevelsen hennes.",
-      "text": "[Sint, så unnskylder] Jeg ville få bestemme. Men Alex hadde en travel dag, så glem det.",
-      "suggestion": "Dagen hans kan også bety noe. Vil du gå tilbake til hva det betydde å få bestemme der?"
+      "bridge": "Et ønske om et ord med i laget følges av at hun nevner den travle dagen til Alex.",
+      "prompt": "Ha den travle dagen hans med i bildet, og undersøk om hun vil bli ved ønsket om et ord med i laget.",
+      "text": "[Sint, så unnskyldende] Jeg ville ha et ord med i laget. Men Alex hadde en travel dag, så glem det.",
+      "suggestion": "Dagen hans kan også bety noe. Vil du bli litt ved hva det betydde å ha et ord med i laget der?"
     },
     {
       "id": "mastery_mia_moderate_09",

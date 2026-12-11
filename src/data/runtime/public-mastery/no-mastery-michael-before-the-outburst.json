@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -115,7 +115,7 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Et sårt øyeblikk går raskt over til å fullføre en oppgave.",
+      "bridge": "Følelsen av å være liten følges av at han nevner regnearket han fikset.",
       "prompt": "Inviter litt tilbake med rom for å si nei.",
       "text": "[Såret, så raskt] Jeg følte meg liten da hun rettet meg. Uansett, jeg fikset regnearket.",
       "suggestion": "Vil du bli litt ved følelsen av å være liten før vi går til regnearket?"

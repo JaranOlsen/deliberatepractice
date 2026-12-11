@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -116,9 +116,9 @@
         "respect_choice"
       ],
       "bridge": "Et sårt øyeblikk går over til å utfordre ideen om fremgang.",
-      "prompt": "Inviter tilbake fremfor å forsvare din definisjon av fremgang.",
+      "prompt": "Møt bekymringen om fremgang og tilby en tilbakevending uten å insistere.",
       "text": "[Såret, så skarp] Jeg følte meg vanlig. Det er vel din idé om fremgang.",
-      "suggestion": "Før vi definerer fremgang: Kan vi forstå det vonde ved å være vanlig her?"
+      "suggestion": "Jeg vil ikke bestemme for deg hva som teller som fremgang. Ville det hjelpe å se på hvordan det var å føle seg vanlig?"
     },
     {
       "id": "mastery_david_09",

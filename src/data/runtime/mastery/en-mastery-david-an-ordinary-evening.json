@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "David · An ordinary evening",
   "orientation": "Linked moments about being valued without an exceptional performance. Corrections and a practical direction can be legitimate choices. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -116,9 +116,9 @@
         "respect_choice"
       ],
       "bridge": "A hurt moment shifts into challenging the idea of progress.",
-      "prompt": "Invite a return rather than defend your definition of progress.",
+      "prompt": "Address the concern about progress and offer a return without insisting.",
       "text": "[Hurt, then sharp] I felt ordinary. That’s your idea of progress, presumably.",
-      "suggestion": "Before defining progress, could we understand what felt painful about ordinary here?"
+      "suggestion": "I don’t want to decide for you what counts as progress. Would it help to look at what feeling ordinary was like?"
     },
     {
       "id": "mastery_david_09",

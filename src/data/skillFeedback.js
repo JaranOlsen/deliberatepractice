@@ -105,9 +105,33 @@ Object.assign(SKILL_FEEDBACK, {
   no: {cues: ['Støtt klientens egen beskrivelse av hele den uklare opplevelsen.', 'Følg undersøkelsen, korrigeringen eller valget om å stoppe; ikke krev endring.'], selfCues: ['Hjalp jeg klienten å kjenne eller beskrive hele opplevelsen med egne ord?', 'Fulgte jeg det som passet, også en korrigering eller et valg om å stoppe?'], middle: 'Gir en relevant invitasjon innover, men bestemmer betydningen, legger flere instrukser oppå hverandre eller overser klientens undersøkelse av hva som passer.', high: 'Tilbyr ett passende neste steg i klientens egen fornemmelse, beskrivelse eller undersøkelse, med tid til usikkerhet og frihet til å justere, beholde ord privat eller stoppe.', target: 'La klienten avgjøre hvilke ord som passer.'}
  },
  'empathic-refocusing': {
-  en: {cues: ['Refer to the specific emotional moment just left.', 'Check whether a return is wanted; respect practical needs and refusal.'], selfCues: ['Did I link my invitation to the moment just left?', 'Did I check fit and respect the client’s choice?'], middle: 'Invites a relevant return but assumes avoidance or gives too little room to decline.', high: 'Checks the shift warmly and invites a small, specific return while respecting a correction, practical need or refusal.', target: 'Check before redirecting.'},
-  no: {cues: ['Vis til det konkrete følelsesmessige øyeblikket dere forlot.', 'Undersøk om klienten vil tilbake; respekter praktiske behov og et nei.'], selfCues: ['Knyttet jeg invitasjonen til øyeblikket vi forlot?', 'Undersøkte jeg om den passet, og respekterte jeg klientens valg?'], middle: 'Inviterer relevant tilbake, men antar unnvikelse eller gir for lite rom for å si nei.', high: 'Undersøker skiftet varmt og inviterer konkret og varsomt tilbake, samtidig som en korrigering, et praktisk behov eller et nei respekteres.', target: 'Undersøk før jeg styrer tilbake.'}
- },
+  "en": {
+    "cues": [
+      "Link an optional return or tentative reflection to the actual experience, without assigning a protective motive.",
+      "Follow a clear priority, correction or limit without another emotional step first."
+    ],
+    "selfCues": [
+      "Did I preserve the specific experience and the client’s current choice?",
+      "Did I let a no, practical-first request or correction be enough?"
+    ],
+    "middle": "Finds an earlier experience but assumes its cause or presses for a return despite the client’s stated direction.",
+    "high": "Offers a fitting specific return or tentative reflection when welcome, or follows the client’s clear priority, correction, contact need or limit. A renewed question, deeper feeling or extra feeling word is not required.",
+    "target": "Check the shift and follow what fits now."
+  },
+  "no": {
+    "cues": [
+      "Knytt en valgfri tilbakevending eller tentativ speiling til den faktiske opplevelsen, uten å tillegge et beskyttende motiv.",
+      "Følg en tydelig prioritering, korrigering eller grense uten et nytt følelsessteg først."
+    ],
+    "selfCues": [
+      "Bevarte jeg den konkrete opplevelsen og klientens valg nå?",
+      "Lot jeg et nei, et praktisk behov først eller en korrigering være nok?"
+    ],
+    "middle": "Finner en tidligere opplevelse, men antar årsaken eller presser på for en tilbakevending til tross for klientens valgte retning.",
+    "high": "Tilbyr en konkret tilbakevending eller tentativ speiling når det passer, eller følger klientens tydelige prioritering, korrigering, behov for kontakt eller grense. Et nytt spørsmål, en dypere følelse eller ett følelsesord til er ikke nødvendig.",
+    "target": "Undersøk skiftet og følg det som passer nå."
+  }
+},
  'consolidating-emotional-change': {
    en: {"cues": ["Help the client recognize their own change, its then/now contrast, or their contribution.", "Connect it to the shared difficulty or how to carry it forward when useful, without forced optimism."], "selfCues": ["Did I reflect only the change the client noticed?", "Did I leave room for uncertainty and their own next step?"], "middle": "Recognizes a shift but enlarges it or moves too quickly to advice.", "high": "Helps the client name and sense their own change, with room for remaining pain and a freely chosen way to carry it forward.", "target": "Use their words for the shift."},
    no: {"cues": ["Hjelp klienten å kjenne igjen egen endring, forskjellen fra før eller sitt eget bidrag.", "Knytt den til vanskene dere arbeider med eller hvordan den kan tas med videre når det hjelper, uten påtvunget optimisme."], "selfCues": ["Speilet jeg bare den endringen klienten merket?", "Ga jeg rom for usikkerhet og klientens eget neste steg?"], "middle": "Gjenkjenner en endring, men gjør den større eller går for raskt til råd.", "high": "Hjelper klienten å sette ord på og kjenne sin egen endring, med plass til det som fortsatt gjør vondt og en selvvalgt måte å ta endringen med seg på.", "target": "Bruk klientens ord for endringen."}

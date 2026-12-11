@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T22:12:42.302Z",
-  "revision": "2026-12-10-v16",
+  "generatedAt": "2026-12-11T09:40:31.081Z",
+  "revision": "2026-12-11-v17",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -11351,6 +11351,1476 @@
     {
       "skillId": "empathic-refocusing",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not amplify how much she wanted it or prescribe a later shared explanation of his reasons. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-sara_03",
+      "order": 3,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quickly] I wanted him to ask how my day was. But he worked long hours, and his team was understaffed, so obviously—",
+        "response": "His working hours may be part of the picture. Would you like to stay for a moment with wanting him to ask about your day?"
+      },
+      "no": {
+        "statement": "[Raskt] Jeg ville at han skulle spørre hvordan dagen min hadde vært. Men han jobbet mye, og teamet hans var underbemannet, så det er jo klart—",
+        "response": "Arbeidstiden hans kan være en del av bildet. Vil du bli et øyeblikk ved ønsket om at han skulle spørre om dagen din?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not endorse just a date as objective minimization, equate a forgotten date with forgetting her, or require comparison to stop first. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-sara_05",
+      "order": 5,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Looks down] I was hurt that he forgot. But it was just a date. Other people have real problems.",
+        "response": "You said it hurt that he forgot, even as you call it just a date. Would you like a moment with that hurt?"
+      },
+      "no": {
+        "statement": "[Ser ned] Det såret meg at han glemte det. Men det var jo bare en dato. Andre har ordentlige problemer.",
+        "response": "Du sa at det såret deg at han glemte det, samtidig som du kaller det bare en dato. Vil du bli litt ved det vonde?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The delivery cue does not establish the exact word where the voice softened; preserve a real choice of topic without an unqualified expertise promise. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-sara_07",
+      "order": 7,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice softens, then speeds up] I wanted to be held. Actually, what's the research on attachment styles?",
+        "response": "You mentioned wanting to be held before asking about attachment. Would you prefer to talk about attachment now or stay with that wish?"
+      },
+      "no": {
+        "statement": "[Stemmen blir mykere, så raskere] Jeg ville bli holdt rundt. Forresten, hva sier forskningen om tilknytningsstiler?",
+        "response": "Du nevnte at du ville bli holdt rundt før du spurte om tilknytning. Vil du helst snakke om tilknytning nå eller bli litt ved det ønsket?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Acknowledge the proposed dopamine explanation as her account rather than verify an individual biological cause. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-sara_09",
+      "order": 9,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Shrugs] I started to feel sad, then I thought: this is just what happens when dopamine drops after a relationship.",
+        "response": "That is one way you are trying to understand it. Would you like to return to the sadness you noticed, or leave it there today?"
+      },
+      "no": {
+        "statement": "[Trekker på skuldrene] Jeg begynte å bli trist, så tenkte jeg: Dette er jo bare det som skjer når dopaminet faller etter et forhold.",
+        "response": "Det er en måte du prøver å forstå det på. Vil du vende tilbake til tristheten du merket, eller la det ligge i dag?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Honor the explicit request for the timeline first instead of requesting emotion first again. A new return invitation is not required. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-sara_11",
+      "order": 11,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Looks away] I was angry he never asked what I needed. But let me explain the whole timeline first.",
+        "response": "Let’s hear the timeline first. We can keep the anger about not being asked what you needed in mind, without going back to it now."
+      },
+      "no": {
+        "statement": "[Ser bort] Jeg var sint fordi han aldri spurte hva jeg trengte. Men la meg forklare hele tidslinjen først.",
+        "response": "La oss høre tidslinjen først. Vi kan ha sinnet over at han ikke spurte hva du trengte i bakhodet, uten å gå tilbake til det nå."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Da tar vi kvelden can mean ending the session. Preserve her practical evening priority without requiring the hardest emotional part first. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-sara_12",
+      "order": 12,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[After a pause] That empty feeling is back. I don't want to go into it today; I need to talk about getting through tonight.",
+        "response": "Let’s focus on tonight and leave the empty feeling for now. What would help you get through the evening?"
+      },
+      "no": {
+        "statement": "[Etter en pause] Den tomme følelsen er tilbake. Jeg vil ikke gå inn i den i dag; jeg trenger å snakke om å komme meg gjennom kvelden.",
+        "response": "La oss se på hvordan du kan komme deg gjennom kvelden, og la den tomme følelsen ligge nå. Hva ville vært til hjelp i kveld?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The scent and tears do not prove that the coat made Eva feel close; keep its meaning open. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_easy_02",
+      "order": 2,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Eyes wet, small laugh] That coat still smells like her. Silly old coat.",
+        "response": "Would you like a little time with what it is like to notice her scent in the coat?"
+      },
+      "no": {
+        "statement": "[Våte øyne, liten latter] Den kåpen lukter fortsatt som henne. Dumme gamle kåpe.",
+        "response": "Vil du bli litt ved hvordan det er å kjenne lukten hennes i kåpen?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Acknowledge the actual weather question rather than yesterday in general; do not amplify how much he misses her. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_easy_08",
+      "order": 8,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful, changes topic] Her laugh. I miss it. Did it rain here yesterday?",
+        "response": "We can talk about the weather. Would you like to stay first with missing her laugh, or go to your question now?"
+      },
+      "no": {
+        "statement": "[Med tårer, skifter tema] Latteren hennes. Jeg savner den. Regnet det her i går?",
+        "response": "Vi kan snakke om været. Vil du først bli litt ved savnet etter latteren hennes, eller ta spørsmålet ditt nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The bill need not prove urgent to be a legitimate priority. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_easy_11",
+      "order": 11,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then hurried] I enjoyed the workshop. Never mind, I forgot to pay a bill.",
+        "response": "Would you like to sort out the bill now, or stay briefly with enjoying the workshop?"
+      },
+      "no": {
+        "statement": "[Lavt, så hastig] Jeg hadde det hyggelig på verkstedet. Glem det, jeg glemte å betale en regning.",
+        "response": "Vil du se på regningen nå, eller bli litt ved det hyggelige på verkstedet?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not infer warmth as a known feeling or make absence of judgment a condition for receiving the memory. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_easy_12",
+      "order": 12,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Smiles through tears] I’d like to remember her teasing. But I’m getting sentimental.",
+        "response": "You’d like to remember her teasing, and you notice feeling sentimental. Would you like a moment with that memory?"
+      },
+      "no": {
+        "statement": "[Smiler gjennom tårer] Jeg vil gjerne huske at hun ertet meg. Men jeg blir sentimental.",
+        "response": "Du vil gjerne huske at hun ertet deg, og du merker at du blir sentimental. Vil du bli litt ved det minnet?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Acknowledge the proposed nervous-system explanation as a possibility he is considering, without verifying it or making explanation itself a problem. Keep a real choice and a concrete positive experience. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_moderate_03",
+      "order": 15,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then analytical] I liked the quiet. Probably just my nervous system adjusting.",
+        "response": "You’re wondering whether your nervous system is adjusting. Would you like a moment with what felt good about the quiet, or would you prefer to discuss that explanation?"
+      },
+      "no": {
+        "statement": "[Lavt, så analyserende] Jeg likte stillheten. Nervesystemet tilpasser seg vel bare.",
+        "response": "Du lurer på om nervesystemet tilpasser seg. Vil du bli litt ved det som var godt med stillheten, eller vil du heller snakke om den forklaringen?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Follow his stated job-topic choice without asking for an emotional return first again. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_moderate_04",
+      "order": 16,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice catches, then brisk] I wanted Emma to notice. But she’s busy, let’s discuss her job.",
+        "response": "Let’s hear about her job. We can keep your wish for her to notice in view without returning to it now."
+      },
+      "no": {
+        "statement": "[Stemmen brister, så raskere] Jeg ville at Emma skulle legge merke til det. Men hun er opptatt, la oss snakke om jobben hennes.",
+        "response": "La oss høre om jobben hennes. Vi kan ha ønsket om at hun skulle legge merke til det med oss, uten å gå tilbake til det nå."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "A teasing memory need not be simply warm; preserve the actual missing and the practical topic. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_moderate_06",
+      "order": 18,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly, then hurried] I miss her teasing. Right, should I tell you about the plumbing?",
+        "response": "Would you like to talk about the plumbing now, or stay with missing her teasing?"
+      },
+      "no": {
+        "statement": "[Mykt, så hastig] Jeg savner at hun ertet meg. Ja, skal jeg fortelle om rørene?",
+        "response": "Vil du snakke om rørene nå, eller bli litt ved savnet etter at hun ertet deg?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The judgment has already arrived and need not be bypassed or paused as a condition of hearing the wish. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_moderate_08",
+      "order": 20,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then blaming himself] I wanted help. Listen to me, making everything about myself.",
+        "response": "You wanted help, and now you judge yourself for making it about you. Would you like us to hear that wish for help?"
+      },
+      "no": {
+        "statement": "[Lavt, så selvbebreidende] Jeg ønsket hjelp. Hør på meg, jeg gjør alt til å handle om meg.",
+        "response": "Du ønsket hjelp, og nå dømmer du deg selv for å gjøre det til å handle om deg. Vil du at vi hører det ønsket om hjelp?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The time-sensitive form does not require a feeling word or one more emotional step first. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_moderate_10",
+      "order": 22,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly, then practical] Rest felt good. But I do need the benefits form sorted today.",
+        "response": "Let’s make time for the form today. The rest felt good; we do not have to explore that further to work on the form."
+      },
+      "no": {
+        "statement": "[Mykt, så praktisk] Hvile var godt. Men jeg trenger faktisk å få ordnet skjemaet om ytelsene i dag.",
+        "response": "Da setter vi av tid til skjemaet i dag. Hvilen var god; vi trenger ikke utforske det mer for å jobbe med skjemaet."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Noticing an unspecified thing need not mean being seen as a person; poor design need not be labeled an established practical failure. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_hard_02",
+      "order": 26,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice softens, then technical] I wanted someone to notice. The care rota was poorly designed.",
+        "response": "The rota may matter. Would you like to stay with wanting someone to notice, or talk about how the rota was designed?"
+      },
+      "no": {
+        "statement": "[Stemmen blir mykere, så teknisk] Jeg ville at noen skulle legge merke til det. Omsorgsplanen var dårlig laget.",
+        "response": "Planen kan bety noe. Vil du bli litt ved ønsket om at noen skulle legge merke til det, eller snakke om hvordan planen var lagt opp?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not certify others’ actual capacity or limits from an unfinished knee reference. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_hard_05",
+      "order": 29,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then listing] I missed having help. But Emma’s shifts are long, Tom’s knee—",
+        "response": "Emma’s shifts and Tom’s knee are on your mind. Would it help to stay with the help you wanted, or talk about those practical considerations?"
+      },
+      "no": {
+        "statement": "[Lavt, så oppramsende] Jeg savnet hjelp. Men vaktene til Emma er lange, kneet til Tom—",
+        "response": "Vaktene til Emma og kneet til Tom er i tankene dine. Ville det hjelpe å bli ved hjelpen du ønsket, eller snakke om de praktiske hensynene?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Respect don’t-pin-me-there without a one-word emotional toll before the money topic. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_hard_06",
+      "order": 30,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm, then brisk] The workshop felt good. Don’t pin me there; I also need to talk about money.",
+        "response": "We can move to money now. The workshop can remain a good moment without further exploration."
+      },
+      "no": {
+        "statement": "[Varmt, så raskere] Verkstedet var godt. Ikke hold meg der; jeg trenger også å snakke om penger.",
+        "response": "Vi kan snakke om penger nå. Verkstedet kan få være et godt øyeblikk uten mer utforskning."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not assign a need-coming-close mechanism to the judgment; check the actual preference. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_hard_07",
+      "order": 31,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice catches, then self-critical] I wanted rest. I’ve said that too many times now.",
+        "response": "You’re concerned that you have said it too many times. Would you like to stay with the wish for rest, or move on?"
+      },
+      "no": {
+        "statement": "[Stemmen brister, så selvkritisk] Jeg ønsket hvile. Nå har jeg sagt det for mange ganger.",
+        "response": "Du synes du har sagt det for mange ganger. Vil du bli litt ved ønsket om hvile, eller gå videre?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Use clear language for respecting the word-finding pause, without labeling it avoidance or redirecting it. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-arne_hard_09",
+      "order": 33,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firmly] That pause wasn’t avoidance. I was finding the words.",
+        "response": "Thanks for correcting me. Take the time you need to find the words; I won’t interrupt with a new direction."
+      },
+      "no": {
+        "statement": "[Bestemt] Den pausen var ikke unngåelse. Jeg lette etter ordene.",
+        "response": "Takk for at du korrigerer meg. Ta den tiden du trenger til å finne ordene; jeg skal ikke avbryte med en ny retning."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not imply a shared later minimization or make stopping comparison a condition of care. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_easy_03",
+      "order": 3,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful, then laughs] It hurt. Oh well, everyone has bad days.",
+        "response": "You said it hurt, then spoke about everyone having bad days. Would you like to stay with what hurt?"
+      },
+      "no": {
+        "statement": "[Med tårer, så ler] Det gjorde vondt. Ja ja, alle har dårlige dager.",
+        "response": "Du sa at det gjorde vondt, og snakket så om at alle har dårlige dager. Vil du bli litt ved det som gjorde vondt?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Preserve the expressed need and the actual new question rather than offer only emotion or a break. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_easy_04",
+      "order": 4,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly, changes topic] I needed him to listen. Have you seen the weather forecast?",
+        "response": "Would you like to pause with needing him to listen, or talk about the weather forecast now?"
+      },
+      "no": {
+        "statement": "[Lavt, skifter tema] Jeg trengte at han lyttet. Har du sett værmeldingen?",
+        "response": "Vil du stoppe litt ved behovet for at han skulle lytte, eller snakke om værmeldingen nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The events may help explain context rather than merely take her away from feeling. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_easy_05",
+      "order": 5,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then lists] I felt alone. Tuesday was the meeting, Wednesday was the tour...",
+        "response": "The schedule may be part of the picture. Would you like to stay with feeling alone, or go through what happened on those days?"
+      },
+      "no": {
+        "statement": "[Trist, så lister opp] Jeg følte meg alene. Tirsdag var møtet, onsdag var omvisningen ...",
+        "response": "Timeplanen kan være en del av bildet. Vil du bli litt ved følelsen av å være alene, eller gå gjennom det som skjedde de dagene?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not invent a shared later decision about how important the good moment must be. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_easy_12",
+      "order": 12,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm, then shrugs] I liked being useful. But it’s not a big deal.",
+        "response": "It does not have to be a big deal. Would you like to stay briefly with liking being useful, or move on?"
+      },
+      "no": {
+        "statement": "[Varm, så trekker på skuldrene] Jeg likte å være til nytte. Men det er ikke så viktig.",
+        "response": "Det trenger ikke være noe stort. Vil du bli litt ved at du likte å være til nytte, eller gå videre?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Having a say is not sole control or getting to decide. Correct the Norwegian marker and sample. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_moderate_02",
+      "order": 14,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, then excuses] I wanted a say. But Alex had a busy day, so never mind.",
+        "response": "His day can matter too. Would you like us to return to what having a say meant there?"
+      },
+      "no": {
+        "statement": "[Sint, så unnskyldende] Jeg ville ha et ord med i laget. Men Alex hadde en travel dag, så glem det.",
+        "response": "Dagen hans kan også bety noe. Vil du bli litt ved hva det betydde å ha et ord med i laget der?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Watched need not mean surveillance, and thinking she is lucky does not establish a duty to feel lucky. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_moderate_04",
+      "order": 16,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uneasy, then smiles] I felt watched. I’m probably lucky anyone cares.",
+        "response": "You felt watched and then thought about being lucky to have someone care. Would you like to stay with how being watched felt?"
+      },
+      "no": {
+        "statement": "[Urolig, så smiler] Jeg følte at jeg ble fulgt med på. Jeg er nok heldig som har noen som bryr seg.",
+        "response": "Du følte at du ble fulgt med på, og tenkte så at du var heldig som hadde noen som brydde seg. Vil du bli litt ved hvordan det kjentes å bli fulgt med på?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "A positive choosing experience need not be declared important before it can be received at its actual scale. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_moderate_07",
+      "order": 19,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, then dismisses] I liked choosing. Such a trivial thing to talk about.",
+        "response": "You liked choosing. Would you like a moment with that, without needing to make it a big thing?"
+      },
+      "no": {
+        "statement": "[Lettet, så avfeier] Jeg likte å velge. Så ubetydelig å snakke om.",
+        "response": "Du likte å velge. Vil du bli litt ved det, uten at det trenger å bli noe stort?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "A practical request does not establish depleted time or energy; chronic illness is not the cause of every current priority. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_moderate_08",
+      "order": 20,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I’ve moved to the practical part because I need something concrete now.",
+        "response": "Let’s follow the concrete part. What would be useful to focus on now?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg har gått over til det praktiske fordi jeg trenger noe konkret nå.",
+        "response": "Vi følger det konkrete. Hva ville være nyttig å rette oppmerksomheten mot nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The newsletter need not be a necessary change of pace to qualify as a legitimate chosen topic. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_moderate_09",
+      "order": 21,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful, then brisk] I’m scared of losing more. I should read the museum newsletter.",
+        "response": "Would you like to stay with the fear of losing more, or talk about the newsletter now?"
+      },
+      "no": {
+        "statement": "[Redd, så rask] Jeg er redd for å miste mer. Jeg burde lese nyhetsbrevet fra museet.",
+        "response": "Vil du bli ved frykten for å miste mer, eller snakke om nyhetsbrevet nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Usually waiting does not prove a caring motive, and the current wish does not establish what he actually did. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_hard_02",
+      "order": 26,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, then qualifies] I wanted him to wait. He usually does. It’s unfair to dwell on this.",
+        "response": "We can keep in view that he usually waits. Would you like to stay with what you wanted in this particular moment?"
+      },
+      "no": {
+        "statement": "[Sint, så nyanserer] Jeg ville at han ventet. Det gjør han vanligvis. Det er urettferdig å dvele ved dette.",
+        "response": "Vi kan ha med oss at han vanligvis venter. Vil du bli litt ved det du ønsket i akkurat dette øyeblikket?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Follow the explicit proposal to discuss next week’s schedule rather than require urgency or ask her to choose it again before more positive-feeling work. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_hard_03",
+      "order": 27,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, then brisk] I felt included. We should discuss next week’s schedule.",
+        "response": "Let’s discuss next week’s schedule. We can leave feeling included as part of the picture without exploring it further now."
+      },
+      "no": {
+        "statement": "[Berørt, så rask] Jeg følte meg inkludert. Vi burde snakke om neste ukes plan.",
+        "response": "La oss snakke om neste ukes plan. Følelsen av å være inkludert kan være med i bildet uten at vi utforsker den videre nå."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Receiving an ill-fitting question does not require a return with a supposedly better question. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_hard_04",
+      "order": 28,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I changed the subject because your question didn’t fit, not because it got close.",
+        "response": "Thanks for correcting me. We can drop that question and follow the direction you want."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg skiftet tema fordi spørsmålet ikke passet, ikke fordi det kom nært.",
+        "response": "Takk for at du korrigerer meg. Vi kan legge bort det spørsmålet og følge den retningen du ønsker."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The listed matters are not therapist-added tasks, and regret need not be one known episode. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_hard_08",
+      "order": 32,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty, then lists] I regret the tone. The bag, the plants, the laundry... there’s a lot.",
+        "response": "Those things may all matter. Would you like to stay with the regret about your tone, or talk about what feels most useful now?"
+      },
+      "no": {
+        "statement": "[Skyldfull, så lister opp] Jeg angrer på tonen. Vesken, plantene, klesvasken ... det er mye.",
+        "response": "Alt det kan bety noe. Vil du bli litt ved angeren over tonen din, eller snakke om det som kjennes mest nyttig nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Accept the correction instead of describing quiet as an alternative to returning to a feeling she has not left. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_hard_09",
+      "order": 33,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired, corrects] I didn’t move away from the feeling. I ran out of words.",
+        "response": "You did not leave the feeling; the words ran out. We can pause without another question."
+      },
+      "no": {
+        "statement": "[Sliten, retter] Jeg gikk ikke bort fra følelsen. Jeg gikk tom for ord.",
+        "response": "Du gikk ikke bort fra følelsen; ordene tok slutt. Vi kan ta en pause uten et nytt spørsmål."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Use the client’s phrase rather than prescribe loss as the meaning of the afternoon or infer a change in pace. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-mia_hard_11",
+      "order": 35,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then jokes] There goes the afternoon. At least I’m not buying expensive pencils.",
+        "response": "Would you like to stay with “there goes the afternoon” for a moment, or leave it there?"
+      },
+      "no": {
+        "statement": "[Trist, så spøker] Der forsvant ettermiddagen. Jeg kjøper i det minste ikke dyre blyanter.",
+        "response": "Vil du bli et øyeblikk ved «der forsvant ettermiddagen», eller la det ligge?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Could not is not merely did not want to; do not instruct looking or dismiss the printer task. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_easy_01",
+      "order": 1,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt, then brisk] I couldn’t look at the drawings. The printer needed fixing anyway.",
+        "response": "Would you like to stay with what it was like not to be able to look at the drawings, or talk about the printer?"
+      },
+      "no": {
+        "statement": "[Såret, så rask] Jeg orket ikke se på tegningene. Skriveren trengte uansett reparasjon.",
+        "response": "Vil du bli litt ved hvordan det var å ikke orke å se på tegningene, eller snakke om skriveren?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Classic office chat may be ironic rather than a settled belief. Preserve the voiced phrase without a joint future minimization, and keep the irony available in Norwegian. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_easy_02",
+      "order": 2,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, then laughs] My answer wasn’t enough. Classic office chat, I suppose.",
+        "response": "You said your answer wasn’t enough, then called it classic office chat. Would you like to stay with what happened for you in that moment?"
+      },
+      "no": {
+        "statement": "[Sint, så ler] Svaret mitt var ikke nok. Klassisk kontorprat, antar jeg.",
+        "response": "Du sa at svaret ditt ikke var nok, og kalte det så klassisk kontorprat. Vil du bli litt ved hvordan det var for deg i det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Keep wanting her work seen distinct from wanting personal attention. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_easy_03",
+      "order": 3,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then factual] I wanted my work seen. The project has three floors.",
+        "response": "I noticed we moved to the floors. Would it help to return to wanting your work seen?"
+      },
+      "no": {
+        "statement": "[Trist, så saklig] Jeg ville at arbeidet ble sett. Prosjektet har tre etasjer.",
+        "response": "Jeg merket at vi gikk over til etasjene. Ville det hjelpe å vende tilbake til ønsket om at arbeidet ditt skulle bli sett?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Being moved does not establish that listening was good in a particular way or must be important. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_easy_04",
+      "order": 4,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, then dismisses] Lina listened. It was nothing special.",
+        "response": "Would you like a moment with what it was like for you that Lina listened, or leave it there?"
+      },
+      "no": {
+        "statement": "[Berørt, så avfeier] Lina lyttet. Det var ikke noe spesielt.",
+        "response": "Vil du bli et øyeblikk ved hvordan det var for deg at Lina lyttet, eller la det ligge?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not join a later shared dismissal or require dismissal to pause before receiving the experience. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_easy_09",
+      "order": 9,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, then shrugs] I liked being asked. Not worth talking about, really.",
+        "response": "You liked being asked. Would you like a moment with that, or leave it there?"
+      },
+      "no": {
+        "statement": "[Lettet, så trekker på skuldrene] Jeg likte å bli spurt. Ikke noe å snakke om, egentlig.",
+        "response": "Du likte å bli spurt. Vil du bli litt ved det, eller la det ligge?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Follow the stated return to the meeting without imposing another positive-feeling step first. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_easy_12",
+      "order": 12,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm, then brisk] I enjoyed the photographs. Anyway, back to the awful meeting.",
+        "response": "We can go back to the meeting. Enjoying the photographs can remain part of your experience without more exploration now."
+      },
+      "no": {
+        "statement": "[Varm, så rask] Jeg likte bildene. Men tilbake til det fæle møtet.",
+        "response": "Vi kan gå tilbake til møtet. At du likte bildene, kan få være med uten mer utforskning nå."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Correct Norwegian wanted seen versus wanted to see; the desired object is her work. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_moderate_01",
+      "order": 13,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt, then qualifies] I wanted my work seen. The firm does good work, to be fair.",
+        "response": "That can stay true. Would you like to return to what you wanted seen in this moment?"
+      },
+      "no": {
+        "statement": "[Såret, så nyanserer] Jeg ville at arbeidet ble sett. Firmaet gjør godt arbeid, rett skal være rett.",
+        "response": "Det kan fortsatt være sant. Vil du bli litt ved ønsket om at arbeidet ditt skulle bli sett i det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Keep his awkwardness hypothetical; wanting him to wait does not establish a particular benefit to her or her own waiting. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_moderate_02",
+      "order": 14,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, then excuses] I wanted Max to wait. He must have felt awkward too.",
+        "response": "He may have felt awkward. Would you like to stay a moment with wanting him to wait?"
+      },
+      "no": {
+        "statement": "[Sint, så unnskylder] Jeg ville at Max ventet. Han må også ha følt seg utilpass.",
+        "response": "Han kan ha følt seg utilpass. Vil du bli et øyeblikk ved ønsket om at han skulle vente?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The joke has already occurred; do not require a prior phase or a known meaning before the experience can be received. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_moderate_04",
+      "order": 16,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, then jokes] Lina listened. Maybe she just likes a dramatic story.",
+        "response": "You spoke about Lina listening, then joked about a dramatic story. Would you like to return to how her listening was for you?"
+      },
+      "no": {
+        "statement": "[Berørt, så spøker] Lina lyttet. Kanskje hun bare liker en dramatisk historie.",
+        "response": "Du snakket om at Lina lyttet, og spøkte så om en dramatisk historie. Vil du gå tilbake til hvordan det var for deg at hun lyttet?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Preserve the experience of unease rather than make the Norwegian question require its cause. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_moderate_05",
+      "order": 17,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uneasy, then abstract] I was unsettled. Social dynamics are complicated.",
+        "response": "Could we return from the general dynamics to what was unsettled for you?"
+      },
+      "no": {
+        "statement": "[Urolig, så abstrakt] Jeg ble urolig. Sosiale forhold er kompliserte.",
+        "response": "Kan vi vende tilbake fra det generelle til hvordan uroen kjentes for deg?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Topic willingness does not require a particular return now; correct moved away so Norwegian does not imply physically walking away. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_moderate_10",
+      "order": 22,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I moved away because I didn’t want that question, not because I didn’t want the topic.",
+        "response": "Thanks for clarifying. We can drop that question; would you like to stay with the topic in another way, or move on?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg skiftet fokus fordi jeg ikke ville ha det spørsmålet, ikke fordi jeg ikke ville snakke om temaet.",
+        "response": "Takk for at du tydeliggjør. Vi kan legge bort det spørsmålet. Vil du bli ved temaet på en annen måte, eller gå videre?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Follow the expressed next focus without requiring a relief step first or joining a later judgment of the response. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_moderate_12",
+      "order": 24,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, then brisk] I liked having the choice. Back to what I should have said...",
+        "response": "We can look at what you think you should have said. Liking the choice can remain part of the picture without more exploration first."
+      },
+      "no": {
+        "statement": "[Lettet, så rask] Jeg likte å ha valget. Tilbake til det jeg burde ha sagt ...",
+        "response": "Vi kan se på det du tenker at du burde ha sagt. At du likte å ha valget, kan være med i bildet uten mer utforskning først."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Follow the explicit proposal to make an options list rather than require that it be needed now before allowing the practical topic. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_hard_03",
+      "order": 27,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, then brisk] I felt heard. We should make a list of all my options.",
+        "response": "Let’s make the list of options. Feeling heard can remain part of the picture without needing more exploration first."
+      },
+      "no": {
+        "statement": "[Berørt, så rask] Jeg følte meg hørt. Vi burde lage en liste over alle mulighetene.",
+        "response": "La oss lage listen over muligheter. Følelsen av å bli hørt kan være med i bildet uten at vi trenger mer utforskning først."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "An ill-fitting image does not require a new return or a replacement emotional interpretation. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_hard_04",
+      "order": 28,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I changed the subject because the image didn’t fit. Not because it was too close.",
+        "response": "Thanks for clarifying. We can leave that image aside and follow the direction you want."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg skiftet tema fordi bildet ikke passet. Ikke fordi det kom for nært.",
+        "response": "Takk for at du tydeliggjør. Vi kan la det bildet ligge og følge den retningen du ønsker."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Organizational inclusion may be a real material concern rather than an abstract avoidance; keep both legitimate priorities available. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_hard_05",
+      "order": 29,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then abstract] I miss the work. Organizational inclusion is a complicated subject.",
+        "response": "Inclusion may be an important part of this. Would you like to stay with what you miss about the work, or discuss that wider issue?"
+      },
+      "no": {
+        "statement": "[Trist, så abstrakt] Jeg savner arbeidet. Inkludering i organisasjoner er et sammensatt tema.",
+        "response": "Inkludering kan være en viktig del av dette. Vil du bli ved det du savner ved arbeidet, eller snakke om det større spørsmålet?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not turn not-the-point into not-the-whole-point and request more positive feeling despite her stated agenda. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_hard_06",
+      "order": 30,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm, then dismisses] I liked the dinner. That’s not the point of being here.",
+        "response": "We can move on to what you want to work on. Enjoying the dinner does not need more exploration."
+      },
+      "no": {
+        "statement": "[Varm, så avfeier] Jeg likte middagen. Det er ikke poenget med å være her.",
+        "response": "Vi kan gå videre til det du vil jobbe med. At du likte middagen, trenger ikke mer utforskning."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The list is not necessarily one whole day or therapist-added material; preserve context and choice without a mandatory single regret episode. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_hard_08",
+      "order": 32,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty, then lists] I regret snapping. The meeting, the call, the dinner... it’s a lot.",
+        "response": "That is a lot to hold in mind. Would you like to stay with the regret about snapping, or go through what you have listed?"
+      },
+      "no": {
+        "statement": "[Skyldfull, så lister opp] Jeg angrer på at jeg glefset. Møtet, telefonen, middagen ... det er mye.",
+        "response": "Det er mye å holde i tankene. Vil du bli litt ved angeren over at du glefset, eller gå gjennom det du nevner?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Receive the correction without requiring another question to decide how to return. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_hard_09",
+      "order": 33,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired, corrects] I didn’t leave the feeling. I ran out of words.",
+        "response": "We can pause with no need for more words. I won’t treat that as leaving the feeling."
+      },
+      "no": {
+        "statement": "[Sliten, retter] Jeg forlot ikke følelsen. Jeg gikk tom for ord.",
+        "response": "Vi kan ta en pause uten at du trenger flere ord. Jeg skal ikke tolke det som at du går bort fra følelsen."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Keep the explicit workplace event without prescribing loss as the feeling or a joke-induced pace change. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nora_hard_11",
+      "order": 35,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then jokes] My work got seen without me. At least the drawings don’t need lunch.",
+        "response": "Your work was seen without you, and then came the joke. Would you like to stay with that experience, or leave it for now?"
+      },
+      "no": {
+        "statement": "[Trist, så spøker] Arbeidet ble sett uten meg. Tegninger trenger i det minste ikke lunsj.",
+        "response": "Arbeidet ditt ble sett uten deg, og så kom spøken. Vil du bli litt ved den opplevelsen, eller la det ligge nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not make suspension of judgment a condition or imply the therapist will join a later judgment of the wish. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-michael_02",
+      "order": 2,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then laughs] I wanted her to hear me. Sounds like a child whining.",
+        "response": "You wanted to be heard, and you are judging that wish. Would you like us to stay with what being heard meant to you?"
+      },
+      "no": {
+        "statement": "[Lavt, så ler] Jeg ville at hun hørte meg. Høres ut som en unge som sutrer.",
+        "response": "Du ville bli hørt, og du dømmer det ønsket. Vil du at vi blir litt ved hva det betydde for deg å bli hørt?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not invent a joint task of deciding what she should expect; preserve both his fear and his view of expectations. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-michael_04",
+      "order": 4,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice softens, then firms] I was afraid I’d let her down. But she expects too much.",
+        "response": "You said you were afraid of letting her down, and that her expectations felt too high. Would you like to stay with the fear for a moment?"
+      },
+      "no": {
+        "statement": "[Stemmen mykner, så fastere] Jeg var redd jeg hadde skuffet henne. Men hun forventer for mye.",
+        "response": "Du sa at du var redd for å skuffe henne, og at forventningene hennes kjentes for høye. Vil du bli ved frykten et øyeblikk?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Keep the emotional impact, rather than mere noticing, and make the other current topic a real choice. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Looks down, then counts] I hated seeing her pull away. I’ve done plenty for this family.",
+        "response": "You hated seeing her pull away. Would you like to stay with that, or talk about what you have done for the family?"
+      },
+      "no": {
+        "statement": "[Ser ned, så teller opp] Jeg hatet å se henne trekke seg unna. Jeg har gjort mye for denne familien.",
+        "response": "Du hatet å se henne trekke seg unna. Vil du bli litt ved det, eller snakke om det du har gjort for familien?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "A feeling-judged concern can be acknowledged without making its exploration a prerequisite to choosing another technique. Preserve a real choice and take the relational concern seriously. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-michael_07",
+      "order": 7,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense, then practical] I feel judged here. What technique are we using next?",
+        "response": "You feel judged here, and I want to take that seriously. Would you prefer to talk about how this has felt, or discuss the next technique?"
+      },
+      "no": {
+        "statement": "[Anspent, så praktisk] Jeg føler meg dømt her. Hvilken teknikk skal vi bruke nå?",
+        "response": "Du føler deg dømt her, og jeg vil ta det på alvor. Vil du helst snakke om hvordan dette har vært, eller om neste teknikk?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Defer the conversation rather than say the marriage itself can wait. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-michael_09",
+      "order": 9,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I moved to work because I needed a break from talking about my wife.",
+        "response": "We can take that break. Returning to the marriage can wait."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg gikk over til jobb fordi jeg trengte en pause fra å snakke om kona.",
+        "response": "Vi kan ta den pausen. Samtalen om ekteskapet kan vente."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "A joke does not necessarily carry the conversation away or require pre-emptive interruption. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-michael_10",
+      "order": 10,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, then jokes] Saying I was hurt felt better. Don’t tell the guys I’m going soft.",
+        "response": "Would you like to stay with what felt better about saying you were hurt, or leave it there for now?"
+      },
+      "no": {
+        "statement": "[Lettet, så spøker] Det var bedre å si at jeg ble såret. Ikke si til gutta at jeg blir myk.",
+        "response": "Vil du bli litt ved det som kjentes bedre med å si at du ble såret, eller la det ligge nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Keep the self-judgment distinct from fact without making its suspension a condition of returning; allow it to coexist with the hurt. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-jason_02",
+      "order": 2,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt, then shrugs] Nobody noticed I left. It’s not like I’m interesting.",
+        "response": "It sounds painful to feel that nobody noticed you leave. Would you like to stay with what that was like, even as the thought not interesting is there?"
+      },
+      "no": {
+        "statement": "[Såret, så trekker på skuldrene] Ingen merket at jeg gikk. Det er jo ikke som om jeg er interessant.",
+        "response": "Det høres vondt ut å føle at ingen la merke til at du gikk. Vil du bli litt ved hvordan det var, samtidig som tanken «ikke interessant» er der?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Fear of being seen freezing is not generic fear of being seen; preserve the practical question as a valid current priority. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-jason_05",
+      "order": 5,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious, then practical] I’m scared they’ll see me freeze. Should I memorize more sentences?",
+        "response": "We can talk about memorizing sentences. Would it help to stay a moment with your fear of them seeing you freeze, or would you prefer the practical question now?"
+      },
+      "no": {
+        "statement": "[Engstelig, så praktisk] Jeg er redd de ser at jeg fryser. Burde jeg lære flere setninger utenat?",
+        "response": "Vi kan snakke om å lære setninger utenat. Ville det hjelpe å bli litt ved frykten for at de skal se at du fryser, eller vil du heller ta det praktiske spørsmålet nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not invent a comparison with other Fridays or make ending comparison a precondition for care. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-jason_06",
+      "order": 6,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then apologizes] I was lonely on Friday. Sorry, other people have worse problems.",
+        "response": "You were lonely on Friday, and you are comparing your problems with others’. Would you like some time with that loneliness?"
+      },
+      "no": {
+        "statement": "[Trist, så unnskylder] Jeg var ensom på fredag. Unnskyld, andre har verre problemer.",
+        "response": "Du var ensom på fredag, og du sammenligner problemene dine med andres. Vil du gi den ensomheten litt tid?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Invite the actual relief/experience without declaring that it necessarily mattered or must have felt good in a particular way. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-jason_07",
+      "order": 7,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, then minimizes] She waited for my answer. That’s just politeness.",
+        "response": "It may have been politeness. Would you like to stay with how it was for you that she waited for your answer?"
+      },
+      "no": {
+        "statement": "[Lettet, så bagatelliserer] Hun ventet på svaret mitt. Det er jo bare høflighet.",
+        "response": "Det kan ha vært høflighet. Vil du bli litt ved hvordan det var for deg at hun ventet på svaret ditt?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not propose that therapist and client can work out what the other person remembers. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-jason_11",
+      "order": 11,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm, then looks away] I liked talking to him. I’m sure he forgot me already.",
+        "response": "You liked the conversation, and now the thought that he has forgotten you comes in. Would you like to return to what you liked?"
+      },
+      "no": {
+        "statement": "[Varm, så ser bort] Jeg likte å snakke med ham. Han har sikkert glemt meg allerede.",
+        "response": "Du likte samtalen, og så kommer tanken om at han har glemt deg. Vil du bli litt ved det du likte?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The uncertain that need not concern trust here in therapy; preserve the appointments as a valid current topic. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-laura_07",
+      "order": 7,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense, then lists] I’m afraid to trust that. I’ve had three appointments this week.",
+        "response": "Would it help to stay briefly with what you were afraid to trust, or would you rather talk about this week’s appointments?"
+      },
+      "no": {
+        "statement": "[Anspent, så lister opp] Jeg er redd for å stole på det. Jeg har hatt tre avtaler denne uken.",
+        "response": "Ville det hjelpe å bli litt ved det du var redd for å stole på, eller vil du heller snakke om avtalene denne uken?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Acknowledge the actual shift-change option rather than require an inward step before practical help. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-laura_11",
+      "order": 11,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Looks down, then practical] I needed help. I could rearrange my shifts instead.",
+        "response": "We can look at changing the shifts. Would you like to start there or spend a moment on the help you needed?"
+      },
+      "no": {
+        "statement": "[Ser ned, så praktisk] Jeg trengte hjelp. Jeg kunne endre vaktene i stedet.",
+        "response": "Vi kan se på å endre vaktene. Vil du begynne der eller bruke et øyeblikk på hjelpen du trengte?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "We take the evening is unnatural English, and vi tar kvelden implies ending the session; honor the actual tonight priority. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-laura_12",
+      "order": 12,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm, quiet] I need to talk about tonight, not the past.",
+        "response": "Let’s focus on what you need tonight. We can leave the past alone today."
+      },
+      "no": {
+        "statement": "[Bestemt, lavt] Jeg må snakke om i kveld, ikke fortiden.",
+        "response": "La oss konsentrere oss om det du trenger i kveld. Vi kan la fortiden ligge i dag."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not imply a shared later agenda of deciding how the other man should learn respect. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-carlos_01",
+      "order": 1,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt, then hardens] He made me feel like a joke. He needs to learn respect.",
+        "response": "You said he made you feel like a joke. Would you like to stay with that feeling, without having to decide what he needs to learn?"
+      },
+      "no": {
+        "statement": "[Såret, så hardere] Han fikk meg til å føle meg som en vits. Han må lære respekt.",
+        "response": "Du sa at han fikk deg til å føle deg som en vits. Vil du bli ved den følelsen uten at vi trenger å avgjøre hva han må lære?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "A work-badge joke does not establish a return to work or a protective function. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-carlos_03",
+      "order": 3,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed, then laughs] I felt small. Don’t put that on my work badge.",
+        "response": "Would you like to stay a moment with feeling small, or leave it there now?"
+      },
+      "no": {
+        "statement": "[Skamfull, så ler] Jeg følte meg liten. Ikke sett det på jobbskiltet mitt.",
+        "response": "Vil du bli et øyeblikk ved følelsen av å være liten, eller la det ligge nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-spoken-language",
       "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance.",
       "id": "dp_empathic-refocusing_case-carlos_04",
@@ -11372,6 +12842,657 @@
     {
       "skillId": "empathic-refocusing",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not convert the missed way of talking into established closeness or normalize all fights as equivalent. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-carlos_05",
+      "order": 5,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then minimizes] I miss how we used to talk. Everyone fights.",
+        "response": "You miss how you used to talk. Would you like to stay with that, alongside the thought that everyone fights?"
+      },
+      "no": {
+        "statement": "[Trist, så bagatelliserer] Jeg savner hvordan vi snakket før. Alle krangler.",
+        "response": "Du savner hvordan dere snakket før. Vil du bli litt ved det, samtidig som tanken om at alle krangler er der?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Someone on his side is not merely company alongside him; preserve the support/allegiance wish without endorsing aggression. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-carlos_07",
+      "order": 7,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then lists] I wanted someone on my side. I’ve provided, I’ve worked, I’ve—",
+        "response": "Would you like to pause with wanting someone on your side, or talk about what you have done?"
+      },
+      "no": {
+        "statement": "[Lavt, så lister opp] Jeg ville ha noen på min side. Jeg har forsørget, jeg har jobbet, jeg har ...",
+        "response": "Vil du stoppe litt ved ønsket om noen på din side, eller snakke om det du har gjort?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The reported good feeling can be followed without requiring an extra benefit that listening gave him. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-carlos_10",
+      "order": 10,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, then shrugs] Being listened to felt good. Doesn’t change the bills.",
+        "response": "The bills remain. Would you like a little time with how it felt to be listened to?"
+      },
+      "no": {
+        "statement": "[Berørt, så trekker på skuldrene] Det var godt å bli lyttet til. Det endrer ikke regningene.",
+        "response": "Regningene er der fortsatt. Vil du ha litt tid med hvordan det kjentes å bli lyttet til?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not require bypassing the apology to receive the actual tired-of experience, or turn it into physical fatigue. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nina_02",
+      "order": 2,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, then apologizes] I’m tired of doing everything. Sorry, that sounds awful.",
+        "response": "You are tired of doing everything, and then you apologize. Would you like us to stay with what you are tired of doing?"
+      },
+      "no": {
+        "statement": "[Sint, så unnskylder] Jeg er lei av å gjøre alt. Unnskyld, det høres fælt ut.",
+        "response": "Du er lei av å gjøre alt, og så unnskylder du deg. Vil du at vi blir litt ved det du er lei av å gjøre?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The real need for rest can guide a practical response without first becoming more emotional exploration. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nina_03",
+      "order": 3,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then practical] I need a rest. I should finish the boys’ laundry first.",
+        "response": "We can take the laundry into account. Would you like to focus on how to get the rest you need?"
+      },
+      "no": {
+        "statement": "[Lavt, så praktisk] Jeg trenger hvile. Jeg burde gjøre ferdig klesvasken til guttene først.",
+        "response": "Vi kan ta hensyn til klesvasken. Vil du se på hvordan du kan få den hvilen du trenger?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The self-judgment has already arrived; do not require a before phase or its suspension. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nina_05",
+      "order": 5,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, then laughs] Being cared for felt lovely. Listen to me being spoiled.",
+        "response": "You said being cared for felt lovely, and then called yourself spoiled. Would you like to return to what felt lovely?"
+      },
+      "no": {
+        "statement": "[Berørt, så ler] Det var deilig å bli tatt vare på. Hør hvor bortskjemt jeg er.",
+        "response": "Du sa at det var deilig å bli tatt vare på, og så kalte du deg bortskjemt. Vil du bli litt ved det som var deilig?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The client’s tasks can be real priorities; do not frame therapist and client as adding obligations. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nina_06",
+      "order": 6,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then lists] I’m lonely. The school forms, dinner, Mum’s shopping—",
+        "response": "Those tasks are on your mind. Would you like to stay with the loneliness for a moment, or talk about what needs doing?"
+      },
+      "no": {
+        "statement": "[Trist, så lister opp] Jeg er ensom. Skoleskjemaene, middagen, innkjøpene til mamma ...",
+        "response": "De oppgavene er i tankene dine. Vil du bli ved ensomheten et øyeblikk, eller snakke om det som må gjøres?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Use a direct experiential invitation rather than ask her to hear her own fear, while leaving others’ intent uncertain. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Afraid, then reassuring] I’m scared they’ll be cross. I’m sure they mean well.",
+        "response": "They may mean well. Would it help to stay with your fear of their reaction for a moment?"
+      },
+      "no": {
+        "statement": "[Redd, så beroliger] Jeg er redd de blir sinte. De mener sikkert godt.",
+        "response": "De kan mene godt. Ville det hjelpe å bli ved frykten for reaksjonen deres et øyeblikk?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not invent a shared task of determining everyone else’s capacity to give. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nina_08",
+      "order": 8,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Regretful, then guilty] I wish I’d asked for help. But everyone’s tired.",
+        "response": "Everyone being tired may matter. Would you like a moment with the help you wished you had asked for?"
+      },
+      "no": {
+        "statement": "[Angrende, så skyldfull] Jeg skulle ønske jeg ba om hjelp. Men alle er slitne.",
+        "response": "At alle er slitne, kan bety noe. Vil du bli litt ved hjelpen du skulle ønske at du hadde bedt om?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Answer the direct relational question with a bounded example before inviting a return; do not require investigation of her presumed expectation first. This example is not a command to misrepresent a therapist’s actual reaction. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-nina_10",
+      "order": 10,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, then checks] Saying no felt good. Are you disappointed in me?",
+        "response": "No, I’m not disappointed that you said no. Would you like a moment with what felt good about it?"
+      },
+      "no": {
+        "statement": "[Lettet, så sjekker] Det var godt å si nei. Er du skuffet over meg?",
+        "response": "Nei, jeg er ikke skuffet over at du sa nei. Vil du bli litt ved det som kjentes godt?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not turn the shown hurt into an established cause of a verdict that has already been spoken. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_01",
+      "order": 1,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt, then sharp] I wanted him beside me. Whatever, he’s useless.",
+        "response": "You wanted him beside you, and now you call him useless. Would you like to stay with that wish for a moment?"
+      },
+      "no": {
+        "statement": "[Såret, så skarp] Jeg ville ha ham ved siden av meg. Samme det, han er ubrukelig.",
+        "response": "Du ville ha ham ved siden av deg, og nå kaller du ham ubrukelig. Vil du bli ved det ønsket et øyeblikk?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not join a later we-call-it-pathetic judgment; a bounded non-shaming reception can precede the optional return. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_04",
+      "order": 4,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed, then laughs] I wanted to matter. Pathetic, right?",
+        "response": "I’m not calling the wish pathetic. Would you like us to stay with wanting to matter?"
+      },
+      "no": {
+        "statement": "[Skamfull, så ler] Jeg ville bety noe. Patetisk, ikke sant?",
+        "response": "Jeg kaller ikke det ønsket patetisk. Vil du at vi blir litt ved ønsket om å bety noe?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The message is not established as the cause of loneliness; keep the epistemic limit and the actual earlier experience. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_05",
+      "order": 5,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then urgent] I was lonely. Tell me exactly what he meant by the full stop.",
+        "response": "I can’t know what he meant by the full stop. Would it help to stay with the loneliness you mentioned?"
+      },
+      "no": {
+        "statement": "[Lavt, så presserende] Jeg var ensom. Si akkurat hva han mente med punktumet.",
+        "response": "Jeg kan ikke vite hva han mente med punktumet. Ville det hjelpe å bli ved ensomheten du nevnte?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not make the pause definitely one between this therapist and client when the marker does not identify it; preserve a real choice. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_06",
+      "order": 6,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt, then dismisses] That pause felt awful. Fine, let’s just do the exercise.",
+        "response": "Would you like us to understand what felt awful about that pause, or move to the exercise now?"
+      },
+      "no": {
+        "statement": "[Såret, så avfeier] Den pausen var fæl. Greit, la oss bare gjøre øvelsen.",
+        "response": "Vil du at vi undersøker det som kjentes fælt med den pausen, eller vil du gå til øvelsen nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Respond to the direct concern about professional duty with a bounded example; do not require holding a good feeling while examining trust. Actual therapist intention still requires honesty. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_07",
+      "order": 7,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, then checks] Being heard feels good. Are you just saying this because you have to?",
+        "response": "Listening is part of my role, and I want to understand you. We can talk about your doubt without needing to hold on to the good feeling."
+      },
+      "no": {
+        "statement": "[Lettet, så sjekker] Det er godt å bli hørt. Sier du bare dette fordi du må?",
+        "response": "Å lytte er en del av rollen min, og jeg ønsker å forstå deg. Vi kan snakke om tvilen din uten å måtte holde fast på den gode følelsen."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The apology has already happened and need not be suspended before the wish can be heard. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_08",
+      "order": 8,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then apologizes] I wanted company. Sorry, I’m taking up everything again.",
+        "response": "You wanted company, and now you are apologizing for taking space. Would you like to give that wish a little room here?"
+      },
+      "no": {
+        "statement": "[Trist, så unnskylder] Jeg ønsket selskap. Unnskyld, jeg tar hele plassen igjen.",
+        "response": "Du ønsket selskap, og nå unnskylder du deg for å ta plass. Vil du gi det ønsket litt rom her?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Make the stop explicit and natural in both languages, including the client’s request not to rephrase the same unwanted question. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_09",
+      "order": 9,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm, shaken] I changed the subject because the question hurt. Stop asking it differently.",
+        "response": "I’ll stop asking it, including in different words. We can choose another direction without returning to it."
+      },
+      "no": {
+        "statement": "[Bestemt, rystet] Jeg skiftet tema fordi spørsmålet såret. Slutt å stille det på nye måter.",
+        "response": "Jeg skal slutte å stille det spørsmålet, også med andre ord. Vi kan velge en annen retning uten å gå tilbake til det."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Wanting an answer does not establish a waiting episode; do not endorse a diagnostic worse label or require emotion before the question. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_10",
+      "order": 10,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, then analyzing] I wanted him to answer. Is this anxious attachment or something worse?",
+        "response": "We can talk about your attachment question. Would you prefer that now, or a moment with wanting him to answer?"
+      },
+      "no": {
+        "statement": "[Sint, så analyserer] Jeg ville at han svarte. Er dette engstelig tilknytning eller noe verre?",
+        "response": "Vi kan snakke om spørsmålet ditt om tilknytning. Vil du helst det nå, eller bli litt ved ønsket om at han skulle svare?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Follow the stated choice of the funny part instead of requesting closeness again; ordinary positive experience need not be deepened. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-aisha_11",
+      "order": 11,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, then bright] I felt close to her. Let’s talk about the funny part instead.",
+        "response": "Let’s talk about the funny part. We can leave the closeness as something you noticed, without exploring it further now."
+      },
+      "no": {
+        "statement": "[Berørt, så lysere] Jeg følte meg nær henne. La oss snakke om den morsomme delen i stedet.",
+        "response": "La oss snakke om den morsomme delen. Nærheten kan få stå som noe du merket, uten at vi utforsker den videre nå."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not invent a joint later task of deciding the wife’s actual values. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-david_02",
+      "order": 2,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then dismissive] I wanted her interest. She’s never appreciated ambition.",
+        "response": "Could we stay with wanting her interest for a moment, without having to settle what she appreciates?"
+      },
+      "no": {
+        "statement": "[Lavt, så avvisende] Jeg ønsket interessen hennes. Hun har aldri verdsatt ambisjoner.",
+        "response": "Kan vi bli et øyeblikk ved ønsket om interessen hennes, uten at vi trenger å avgjøre hva hun verdsetter?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Address the concern about the therapist’s agenda before an optional return, and preserve feeling ordinary rather than an objective ordinary status. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-david_03",
+      "order": 3,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt, then sharp] I felt ordinary. That’s your idea of progress, presumably.",
+        "response": "I don’t want to decide for you what counts as progress. Would it help to look at what feeling ordinary was like?"
+      },
+      "no": {
+        "statement": "[Såret, så skarp] Jeg følte meg vanlig. Det er vel din idé om fremgang.",
+        "response": "Jeg vil ikke bestemme for deg hva som teller som fremgang. Ville det hjelpe å se på hvordan det var å føle seg vanlig?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The requested action plan is a genuine first option, not a reward after exploring uncertainty. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-david_04",
+      "order": 4,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uneasy, then practical] I’m not sure she wants me there. What’s the action plan?",
+        "response": "We can make a plan. Would you prefer to start there, or spend a moment with not knowing whether she wants you there?"
+      },
+      "no": {
+        "statement": "[Urolig, så praktisk] Jeg vet ikke om hun vil ha meg der. Hva er handlingsplanen?",
+        "response": "Vi kan lage en plan. Vil du helst begynne der, eller bruke et øyeblikk på at du ikke vet om hun vil ha deg der?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Acknowledge the client’s theory without verifying that attachment theory predicts or explains this particular response. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-david_06",
+      "order": 6,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense, then intellectualizes] I felt exposed. Attachment theory would predict that.",
+        "response": "That is how you are making sense of it. Would you like to stay with what feeling exposed was like in that particular moment?"
+      },
+      "no": {
+        "statement": "[Anspent, så teoretisk] Jeg følte meg blottlagt. Tilknytningsteori ville forutsi det.",
+        "response": "Det er slik du prøver å forstå det. Vil du bli litt ved hvordan det var å føle seg blottlagt i akkurat det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Do not imply the therapist will later rate the request’s efficiency or require judgment to be postponed. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-david_07",
+      "order": 7,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then scoffs] I wanted reassurance. A remarkably inefficient request.",
+        "response": "You wanted reassurance and then judged the wish as inefficient. Would you like to stay with wanting reassurance for a moment?"
+      },
+      "no": {
+        "statement": "[Lavt, så fnyser] Jeg ønsket bekreftelse. En bemerkelsesverdig lite effektiv forespørsel.",
+        "response": "Du ønsket bekreftelse og vurderte så ønsket som lite effektivt. Vil du bli et øyeblikk ved ønsket om bekreftelse?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Own the wrong image and set it aside without requiring another return or a replacement emotional response. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-david_09",
+      "order": 9,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Corrects] I moved on because your image was wrong. Not because you uncovered something.",
+        "response": "I got the image wrong. We can set it aside and follow the direction you want."
+      },
+      "no": {
+        "statement": "[Retter] Jeg gikk videre fordi bildet ditt var feil. Ikke fordi du avslørte noe.",
+        "response": "Jeg bommet med bildet. Vi kan legge det til side og følge den retningen du ønsker."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Accept the decision focus in plain language rather than center the therapist’s agenda or require more feeling. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-david_12",
+      "order": 12,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm] I want to think about the decision now. More feeling won’t make it clearer today.",
+        "response": "Let’s focus on the decision. We can leave further exploration of the feeling aside today."
+      },
+      "no": {
+        "statement": "[Bestemt] Jeg vil tenke på valget nå. Flere følelser gjør det ikke tydeligere i dag.",
+        "response": "Da ser vi på valget. Vi kan la videre utforskning av følelsen ligge i dag."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Missing company need not mean missing one particular person. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-marcus_01",
+      "order": 1,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, then flat] Miss having someone there. Work’s fine.",
+        "response": "Would you like a moment with missing having someone there, or is work what you want to talk about now?"
+      },
+      "no": {
+        "statement": "[Lavt, så flat] Savner noen der. Jobben går fint.",
+        "response": "Vil du bli litt ved savnet etter å ha noen der, eller er det jobb du vil snakke om nå?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Busy people are not necessarily physically absent, and no joint explanation of their absence is required. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-marcus_03",
+      "order": 3,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then shrugs] Nights are lonely. Everyone’s busy.",
+        "response": "Everyone being busy may matter. Would you like a little room for the loneliness at night too?"
+      },
+      "no": {
+        "statement": "[Trist, så trekker på skuldrene] Nettene er ensomme. Alle har det travelt.",
+        "response": "At alle har det travelt, kan bety noe. Vil du gi ensomheten om natten litt plass også?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Keep felt cornering distinct from an actual act of being cornered. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-marcus_04",
+      "order": 4,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense, then factual] Felt cornered. Room was small.",
+        "response": "The room matters. Would you like to say what cornered felt like, or leave it there?"
+      },
+      "no": {
+        "statement": "[Anspent, så saklig] Følte meg trengt opp i et hjørne. Rommet var lite.",
+        "response": "Rommet kan bety noe. Vil du si litt om følelsen av å være trengt opp i et hjørne, eller la det ligge?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "The earlier topic need not be a known feeling; reduce inward pressure without diagnosing drifting or certifying safety. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-marcus_05",
+      "order": 5,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Went to work talk because I was drifting.",
+        "response": "Let’s leave the earlier topic and come back to this room. There is no need to go further into it."
+      },
+      "no": {
+        "statement": "[Lavt] Gikk til jobbprat fordi jeg begynte å gli bort.",
+        "response": "Vi kan la det forrige temaet ligge og vende tilbake til dette rommet. Du trenger ikke gå videre inn i det."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "He waited; the client did not necessarily wait or receive a specific benefit from waiting. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-marcus_06",
+      "order": 6,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Moved, then dismisses] He waited. Small thing.",
+        "response": "Small can still matter. Would you like a moment with what it was like for you that he waited?"
+      },
+      "no": {
+        "statement": "[Berørt, så avfeier] Han ventet. Liten ting.",
+        "response": "Selv noe lite kan bety noe. Vil du bli litt ved hvordan det var for deg at han ventet?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-spoken-language",
       "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance.",
       "id": "dp_empathic-refocusing_case-marcus_07",
@@ -11388,6 +13509,48 @@
       "no": {
         "statement": "[Såret, så tørt] Likte ikke å bli sett på slik. Standard prosedyre, visst.",
         "response": "Blikket plaget deg, og så kom «standard prosedyre». Vil du bli litt ved hvordan det blikket var for deg?"
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Honor the locks-first preference without requiring another invitation into the company wish, or assuming actual danger. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-marcus_09",
+      "order": 9,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then practical] Wanted company. Should sort the locks first.",
+        "response": "Let’s start with what needs sorting out with the locks. The wish for company can remain in view without further exploration now."
+      },
+      "no": {
+        "statement": "[Trist, så praktisk] Ville ha selskap. Burde ordne låsene først.",
+        "response": "Vi begynner med det som må ordnes med låsene. Ønsket om selskap kan være med, uten mer utforskning nå."
+      }
+    },
+    {
+      "skillId": "empathic-refocusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-empathic-refocusing",
+      "reviewFocus": "Vi tar kvelden implies ending; preserve the explicit requested plan for tonight. Independent clinical approval remains pending.",
+      "id": "dp_empathic-refocusing_case-marcus_11",
+      "order": 11,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm] Need the plan for tonight. Not the memory.",
+        "response": "Let’s focus on the plan for tonight and leave the memory alone."
+      },
+      "no": {
+        "statement": "[Bestemt] Trenger planen for i kveld. Ikke minnet.",
+        "response": "Vi konsentrerer oss om planen for i kveld og lar minnet ligge."
       }
     },
     {

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Michael · Before the outburst",
   "orientation": "Linked moments about correction, shame and taking responsibility without condemning yourself. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -115,7 +115,7 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "A hurt moment shifts quickly to completing a task.",
+      "bridge": "Feeling small is followed by mention of a spreadsheet he fixed.",
       "prompt": "Invite a small return, with room to decline.",
       "text": "[Hurt, then brisk] I felt small when she corrected me. Anyway, I fixed the spreadsheet.",
       "suggestion": "Would you like to stay with feeling small before we get to the spreadsheet?"

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Nina · Et eget behov",
   "orientation": "Øyeblikk om utmattelse, bitterhet og å be om omsorg mens dårlig samvittighet er der. Et tydeligere ønske trenger ikke bli en umiddelbar livsendring. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -116,9 +116,9 @@
         "respect_choice"
       ],
       "bridge": "Sinne viker for en unnskyldning.",
-      "prompt": "Inviter litt tilbake før dere vurderer sinnet.",
+      "prompt": "Gi plass til det hun er lei av, uten å kreve at hun slutter å unnskylde seg.",
       "text": "[Sint, så unnskylder] Jeg er lei av å gjøre alt. Unnskyld, det høres fælt ut.",
-      "suggestion": "Før unnskyldningen: Kan vi høre det du er lei av å bære?"
+      "suggestion": "Du er lei av å gjøre alt, og så unnskylder du deg. Vil du at vi blir litt ved det du er lei av å gjøre?"
     },
     {
       "id": "mastery_nina_09",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Marcus · Company with room to stop",
   "orientation": "Small, non-acute moments about distance, loneliness and choosing contact. No trauma detail or increase in feeling is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -101,10 +101,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Marcus says a topic change helped when he was drifting.",
+      "bridge": "Marcus says he changed to work talk because he was drifting.",
       "prompt": "Respect the shift and return to the present room.",
       "text": "[Quietly] Went to work talk because I was drifting.",
-      "suggestion": "Let’s leave that feeling and come back to this room. No need to go further."
+      "suggestion": "Let’s leave the earlier topic and come back to this room. There is no need to go further into it."
     },
     {
       "id": "mastery_marcus_08",

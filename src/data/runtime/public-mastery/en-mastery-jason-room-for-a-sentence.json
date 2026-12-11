@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Jason · Room for a sentence",
   "orientation": "Small moments about speaking, being seen and wanting company. Pauses and corrections can be useful responses. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -115,10 +115,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Fear shifts toward memorizing more words.",
-      "prompt": "Check whether he wants a return before problem-solving.",
+      "bridge": "Fear of being seen freezing is followed by a question about memorizing sentences.",
+      "prompt": "Respect his choice between the fear and the practical question.",
       "text": "[Anxious, then practical] I’m scared they’ll see me freeze. Should I memorize more sentences?",
-      "suggestion": "We can consider that. First, would it help to hear what scares you about being seen?"
+      "suggestion": "We can talk about memorizing sentences. Would it help to stay a moment with your fear of them seeing you freeze, or would you prefer the practical question now?"
     },
     {
       "id": "mastery_jason_09",

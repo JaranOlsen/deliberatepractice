@@ -3,7 +3,7 @@
     {
       "id": "dp_empathic-refocusing_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -15,7 +15,7 @@
     {
       "id": "dp_empathic-refocusing_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -27,19 +27,19 @@
     {
       "id": "dp_empathic-refocusing_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Raskt] Jeg ville at han skulle spørre hvordan dagen min hadde vært. Men han jobbet mye, og teamet hans var underbemannet, så det er jo klart—",
-      "suggestion": "Du var nettopp inne på hvor mye du ønsket at han skulle spørre. Kunne vi bli litt ved det ønsket før vi prøver å forstå grunnene hans?"
+      "suggestion": "Arbeidstiden hans kan være en del av bildet. Vil du bli et øyeblikk ved ønsket om at han skulle spørre om dagen din?"
     },
     {
       "id": "dp_empathic-refocusing_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -51,19 +51,19 @@
     {
       "id": "dp_empathic-refocusing_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Ser ned] Det såret meg at han glemte det. Men det var jo bare en dato. Andre har ordentlige problemer.",
-      "suggestion": "Det var bare en dato, og det gjorde vondt å bli glemt. Vil du gi det vonde litt plass uten å sammenligne med andres problemer?"
+      "suggestion": "Du sa at det såret deg at han glemte det, samtidig som du kaller det bare en dato. Vil du bli litt ved det vonde?"
     },
     {
       "id": "dp_empathic-refocusing_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -75,19 +75,19 @@
     {
       "id": "dp_empathic-refocusing_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Stemmen blir mykere, så raskere] Jeg ville bli holdt rundt. Forresten, hva sier forskningen om tilknytningsstiler?",
-      "suggestion": "Det kan jeg svare på. Jeg hørte også at stemmen din ble mykere ved «holdt rundt». Vil du helst ha en forklaring nå, eller et øyeblikk med hva det betyr for deg å bli holdt rundt?"
+      "suggestion": "Du nevnte at du ville bli holdt rundt før du spurte om tilknytning. Vil du helst snakke om tilknytning nå eller bli litt ved det ønsket?"
     },
     {
       "id": "dp_empathic-refocusing_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -99,19 +99,19 @@
     {
       "id": "dp_empathic-refocusing_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trekker på skuldrene] Jeg begynte å bli trist, så tenkte jeg: Dette er jo bare det som skjer når dopaminet faller etter et forhold.",
-      "suggestion": "Den forklaringen kan hjelpe deg å forstå det. Ville det også hjelpe å kjenne litt på tristheten som kom før den, eller vil du heller la det ligge i dag?"
+      "suggestion": "Det er en måte du prøver å forstå det på. Vil du vende tilbake til tristheten du merket, eller la det ligge i dag?"
     },
     {
       "id": "dp_empathic-refocusing_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -123,33 +123,33 @@
     {
       "id": "dp_empathic-refocusing_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Ser bort] Jeg var sint fordi han aldri spurte hva jeg trengte. Men la meg forklare hele tidslinjen først.",
-      "suggestion": "Tidslinjen kan være nyttig. Før vi går gjennom den, vil du bli litt ved sinnet over at han ikke spurte hva du trengte?"
+      "suggestion": "La oss høre tidslinjen først. Vi kan ha sinnet over at han ikke spurte hva du trengte i bakhodet, uten å gå tilbake til det nå."
     },
     {
       "id": "dp_empathic-refocusing_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Etter en pause] Den tomme følelsen er tilbake. Jeg vil ikke gå inn i den i dag; jeg trenger å snakke om å komme meg gjennom kvelden.",
-      "suggestion": "Da tar vi kvelden. Vi kan la den tomme følelsen ligge nå. Hva kjennes vanskeligst med å komme gjennom kvelden?"
+      "suggestion": "La oss se på hvordan du kan komme deg gjennom kvelden, og la den tomme følelsen ligge nå. Hva ville vært til hjelp i kveld?"
     }
   ],
   "case-michael": [
     {
       "id": "dp_empathic-refocusing_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -161,19 +161,19 @@
     {
       "id": "dp_empathic-refocusing_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så ler] Jeg ville at hun hørte meg. Høres ut som en unge som sutrer.",
-      "suggestion": "Du ville bli hørt. Kan vi gi det ønsket et øyeblikk før vi vurderer det?"
+      "suggestion": "Du ville bli hørt, og du dømmer det ønsket. Vil du at vi blir litt ved hva det betydde for deg å bli hørt?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -185,31 +185,31 @@
     {
       "id": "dp_empathic-refocusing_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Stemmen mykner, så fastere] Jeg var redd jeg hadde skuffet henne. Men hun forventer for mye.",
-      "suggestion": "Kan vi stoppe ved den frykten før vi avgjør hva hun burde forvente?"
+      "suggestion": "Du sa at du var redd for å skuffe henne, og at forventningene hennes kjentes for høye. Vil du bli ved frykten et øyeblikk?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Ser ned, så teller opp] Jeg hatet å se henne trekke seg unna. Jeg har gjort mye for denne familien.",
-      "suggestion": "Du merket at hun trakk seg unna. Er det det du vil ha hørt før du lister opp det du har gjort?"
+      "suggestion": "Du hatet å se henne trekke seg unna. Vil du bli litt ved det, eller snakke om det du har gjort for familien?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -221,19 +221,19 @@
     {
       "id": "dp_empathic-refocusing_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Anspent, så praktisk] Jeg føler meg dømt her. Hvilken teknikk skal vi bruke nå?",
-      "suggestion": "Før en ny teknikk: Kan vi forstå det som har kjentes dømmende her?"
+      "suggestion": "Du føler deg dømt her, og jeg vil ta det på alvor. Vil du helst snakke om hvordan dette har vært, eller om neste teknikk?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -245,31 +245,31 @@
     {
       "id": "dp_empathic-refocusing_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt] Jeg gikk over til jobb fordi jeg trengte en pause fra å snakke om kona.",
-      "suggestion": "Vi kan ta den pausen. Ekteskapet kan vente litt."
+      "suggestion": "Vi kan ta den pausen. Samtalen om ekteskapet kan vente."
     },
     {
       "id": "dp_empathic-refocusing_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lettet, så spøker] Det var bedre å si at jeg ble såret. Ikke si til gutta at jeg blir myk.",
-      "suggestion": "Vil du ha et øyeblikk med lettelsen før spøken tar oss videre?"
+      "suggestion": "Vil du bli litt ved det som kjentes bedre med å si at du ble såret, eller la det ligge nå?"
     },
     {
       "id": "dp_empathic-refocusing_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -281,7 +281,7 @@
     {
       "id": "dp_empathic-refocusing_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -295,7 +295,7 @@
     {
       "id": "dp_empathic-refocusing_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -307,19 +307,19 @@
     {
       "id": "dp_empathic-refocusing_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Såret, så trekker på skuldrene] Ingen merket at jeg gikk. Det er jo ikke som om jeg er interessant.",
-      "suggestion": "Kan vi gi det såre litt plass før vi avgjør at du ikke er interessant?"
+      "suggestion": "Det høres vondt ut å føle at ingen la merke til at du gikk. Vil du bli litt ved hvordan det var, samtidig som tanken «ikke interessant» er der?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -331,7 +331,7 @@
     {
       "id": "dp_empathic-refocusing_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -343,43 +343,43 @@
     {
       "id": "dp_empathic-refocusing_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Engstelig, så praktisk] Jeg er redd de ser at jeg fryser. Burde jeg lære flere setninger utenat?",
-      "suggestion": "Det kan vi vurdere. Først, ville det hjelpe å høre det skremmende ved å bli sett?"
+      "suggestion": "Vi kan snakke om å lære setninger utenat. Ville det hjelpe å bli litt ved frykten for at de skal se at du fryser, eller vil du heller ta det praktiske spørsmålet nå?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så unnskylder] Jeg var ensom på fredag. Unnskyld, andre har verre problemer.",
-      "suggestion": "Fredag var ensom. Kan det få litt plass uten å sammenligne med andres fredag?"
+      "suggestion": "Du var ensom på fredag, og du sammenligner problemene dine med andres. Vil du gi den ensomheten litt tid?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lettet, så bagatelliserer] Hun ventet på svaret mitt. Det er jo bare høflighet.",
-      "suggestion": "Det kan ha vært høflig og likevel betydd noe. Vil du bli ved det som var godt?"
+      "suggestion": "Det kan ha vært høflighet. Vil du bli litt ved hvordan det var for deg at hun ventet på svaret ditt?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -391,7 +391,7 @@
     {
       "id": "dp_empathic-refocusing_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -403,7 +403,7 @@
     {
       "id": "dp_empathic-refocusing_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -415,19 +415,19 @@
     {
       "id": "dp_empathic-refocusing_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Varm, så ser bort] Jeg likte å snakke med ham. Han har sikkert glemt meg allerede.",
-      "suggestion": "Kan vi bli ved at du likte samtalen før vi prøver å vite hva han husker?"
+      "suggestion": "Du likte samtalen, og så kommer tanken om at han har glemt deg. Vil du bli litt ved det du likte?"
     },
     {
       "id": "dp_empathic-refocusing_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -441,7 +441,7 @@
     {
       "id": "dp_empathic-refocusing_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -453,7 +453,7 @@
     {
       "id": "dp_empathic-refocusing_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -465,7 +465,7 @@
     {
       "id": "dp_empathic-refocusing_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -477,7 +477,7 @@
     {
       "id": "dp_empathic-refocusing_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -489,7 +489,7 @@
     {
       "id": "dp_empathic-refocusing_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -501,7 +501,7 @@
     {
       "id": "dp_empathic-refocusing_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -513,19 +513,19 @@
     {
       "id": "dp_empathic-refocusing_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Anspent, så lister opp] Jeg er redd for å stole på det. Jeg har hatt tre avtaler denne uken.",
-      "suggestion": "Ville det hjelpe å stoppe ved det som er vanskelig å stole på her, før vi lister opp avtalene?"
+      "suggestion": "Ville det hjelpe å bli litt ved det du var redd for å stole på, eller vil du heller snakke om avtalene denne uken?"
     },
     {
       "id": "dp_empathic-refocusing_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -537,7 +537,7 @@
     {
       "id": "dp_empathic-refocusing_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -549,7 +549,7 @@
     {
       "id": "dp_empathic-refocusing_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -561,45 +561,45 @@
     {
       "id": "dp_empathic-refocusing_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Ser ned, så praktisk] Jeg trengte hjelp. Jeg kunne endre vaktene i stedet.",
-      "suggestion": "Vaktene kan være en del av hjelpen. Kan vi først høre hvilken hjelp du ønsket?"
+      "suggestion": "Vi kan se på å endre vaktene. Vil du begynne der eller bruke et øyeblikk på hjelpen du trengte?"
     },
     {
       "id": "dp_empathic-refocusing_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Bestemt, lavt] Jeg må snakke om i kveld, ikke fortiden.",
-      "suggestion": "Vi tar kvelden. Vi trenger ikke gå tilbake til fortiden for at det skal være nyttig."
+      "suggestion": "La oss konsentrere oss om det du trenger i kveld. Vi kan la fortiden ligge i dag."
     }
   ],
   "case-carlos": [
     {
       "id": "dp_empathic-refocusing_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Såret, så hardere] Han fikk meg til å føle meg som en vits. Han må lære respekt.",
-      "suggestion": "Kan vi stoppe ved å føle deg som en vits før vi avgjør hva han må lære?"
+      "suggestion": "Du sa at han fikk deg til å føle deg som en vits. Vil du bli ved den følelsen uten at vi trenger å avgjøre hva han må lære?"
     },
     {
       "id": "dp_empathic-refocusing_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -611,19 +611,19 @@
     {
       "id": "dp_empathic-refocusing_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Skamfull, så ler] Jeg følte meg liten. Ikke sett det på jobbskiltet mitt.",
-      "suggestion": "Kan følelsen av å være liten få litt plass her før spøken tar oss tilbake til jobb?"
+      "suggestion": "Vil du bli et øyeblikk ved følelsen av å være liten, eller la det ligge nå?"
     },
     {
       "id": "dp_empathic-refocusing_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -635,19 +635,19 @@
     {
       "id": "dp_empathic-refocusing_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så bagatelliserer] Jeg savner hvordan vi snakket før. Alle krangler.",
-      "suggestion": "Krangling kan være vanlig, og du kan likevel savne den nærheten. Kan vi bli der litt?"
+      "suggestion": "Du savner hvordan dere snakket før. Vil du bli litt ved det, samtidig som tanken om at alle krangler er der?"
     },
     {
       "id": "dp_empathic-refocusing_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -659,19 +659,19 @@
     {
       "id": "dp_empathic-refocusing_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så lister opp] Jeg ville ha noen på min side. Jeg har forsørget, jeg har jobbet, jeg har ...",
-      "suggestion": "Vil du stoppe ved ønsket om noen ved siden av deg før du lister opp det du har gjort?"
+      "suggestion": "Vil du stoppe litt ved ønsket om noen på din side, eller snakke om det du har gjort?"
     },
     {
       "id": "dp_empathic-refocusing_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -683,7 +683,7 @@
     {
       "id": "dp_empathic-refocusing_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -695,19 +695,19 @@
     {
       "id": "dp_empathic-refocusing_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Berørt, så trekker på skuldrene] Det var godt å bli lyttet til. Det endrer ikke regningene.",
-      "suggestion": "Regningene er der fortsatt. Vil du gi det du fikk av å bli lyttet til litt plass?"
+      "suggestion": "Regningene er der fortsatt. Vil du ha litt tid med hvordan det kjentes å bli lyttet til?"
     },
     {
       "id": "dp_empathic-refocusing_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -719,7 +719,7 @@
     {
       "id": "dp_empathic-refocusing_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -733,7 +733,7 @@
     {
       "id": "dp_empathic-refocusing_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -745,31 +745,31 @@
     {
       "id": "dp_empathic-refocusing_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sint, så unnskylder] Jeg er lei av å gjøre alt. Unnskyld, det høres fælt ut.",
-      "suggestion": "Før unnskyldningen: Kan vi høre det du er lei av å bære?"
+      "suggestion": "Du er lei av å gjøre alt, og så unnskylder du deg. Vil du at vi blir litt ved det du er lei av å gjøre?"
     },
     {
       "id": "dp_empathic-refocusing_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så praktisk] Jeg trenger hvile. Jeg burde gjøre ferdig klesvasken til guttene først.",
-      "suggestion": "Klesvasken er der. Vil du ha et øyeblikk med hvordan det er å trenge hvile?"
+      "suggestion": "Vi kan ta hensyn til klesvasken. Vil du se på hvordan du kan få den hvilen du trenger?"
     },
     {
       "id": "dp_empathic-refocusing_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -781,55 +781,55 @@
     {
       "id": "dp_empathic-refocusing_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Berørt, så ler] Det var deilig å bli tatt vare på. Hør hvor bortskjemt jeg er.",
-      "suggestion": "Vil du bli ved hvor deilig det var før du kaller deg bortskjemt?"
+      "suggestion": "Du sa at det var deilig å bli tatt vare på, og så kalte du deg bortskjemt. Vil du bli litt ved det som var deilig?"
     },
     {
       "id": "dp_empathic-refocusing_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så lister opp] Jeg er ensom. Skoleskjemaene, middagen, innkjøpene til mamma ...",
-      "suggestion": "Kan vi stoppe ved ensomheten før vi legger til neste ting du må gjøre?"
+      "suggestion": "De oppgavene er i tankene dine. Vil du bli ved ensomheten et øyeblikk, eller snakke om det som må gjøres?"
     },
     {
       "id": "dp_empathic-refocusing_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Redd, så beroliger] Jeg er redd de blir sinte. De mener sikkert godt.",
-      "suggestion": "De kan mene godt. Vil du høre frykten for reaksjonen deres også?"
+      "suggestion": "De kan mene godt. Ville det hjelpe å bli ved frykten for reaksjonen deres et øyeblikk?"
     },
     {
       "id": "dp_empathic-refocusing_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Angrende, så skyldfull] Jeg skulle ønske jeg ba om hjelp. Men alle er slitne.",
-      "suggestion": "Kan ønsket om hjelp få et øyeblikk før vi avgjør hvor mye alle andre kan gi?"
+      "suggestion": "At alle er slitne, kan bety noe. Vil du bli litt ved hjelpen du skulle ønske at du hadde bedt om?"
     },
     {
       "id": "dp_empathic-refocusing_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -841,19 +841,19 @@
     {
       "id": "dp_empathic-refocusing_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lettet, så sjekker] Det var godt å si nei. Er du skuffet over meg?",
-      "suggestion": "Kan vi høre det som var godt, og også undersøke hvorfor du ventet skuffelse fra meg?"
+      "suggestion": "Nei, jeg er ikke skuffet over at du sa nei. Vil du bli litt ved det som kjentes godt?"
     },
     {
       "id": "dp_empathic-refocusing_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -865,7 +865,7 @@
     {
       "id": "dp_empathic-refocusing_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -879,19 +879,19 @@
     {
       "id": "dp_empathic-refocusing_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Såret, så skarp] Jeg ville ha ham ved siden av meg. Samme det, han er ubrukelig.",
-      "suggestion": "Kan vi høre ønsket om ham ved siden av deg før det såre blir til den dommen?"
+      "suggestion": "Du ville ha ham ved siden av deg, og nå kaller du ham ubrukelig. Vil du bli ved det ønsket et øyeblikk?"
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -903,7 +903,7 @@
     {
       "id": "dp_empathic-refocusing_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -915,103 +915,103 @@
     {
       "id": "dp_empathic-refocusing_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Skamfull, så ler] Jeg ville bety noe. Patetisk, ikke sant?",
-      "suggestion": "Kan det ønsket bli hørt før vi kaller det patetisk?"
+      "suggestion": "Jeg kaller ikke det ønsket patetisk. Vil du at vi blir litt ved ønsket om å bety noe?"
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så presserende] Jeg var ensom. Si akkurat hva han mente med punktumet.",
-      "suggestion": "Jeg kan ikke vite hva han mente. Ville det hjelpe å bli ved ensomheten meldingen vekket?"
+      "suggestion": "Jeg kan ikke vite hva han mente med punktumet. Ville det hjelpe å bli ved ensomheten du nevnte?"
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Såret, så avfeier] Den pausen var fæl. Greit, la oss bare gjøre øvelsen.",
-      "suggestion": "Før øvelsen: Kan vi forstå det som var fælt i pausen mellom oss?"
+      "suggestion": "Vil du at vi undersøker det som kjentes fælt med den pausen, eller vil du gå til øvelsen nå?"
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lettet, så sjekker] Det er godt å bli hørt. Sier du bare dette fordi du må?",
-      "suggestion": "Kan vi beholde det gode her og også høre det som gjør svaret mitt vanskelig å stole på?"
+      "suggestion": "Å lytte er en del av rollen min, og jeg ønsker å forstå deg. Vi kan snakke om tvilen din uten å måtte holde fast på den gode følelsen."
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så unnskylder] Jeg ønsket selskap. Unnskyld, jeg tar hele plassen igjen.",
-      "suggestion": "Vil du gi ønsket om selskap litt plass før du unnskylder det?"
+      "suggestion": "Du ønsket selskap, og nå unnskylder du deg for å ta plass. Vil du gi det ønsket litt rom her?"
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Bestemt, rystet] Jeg skiftet tema fordi spørsmålet såret. Slutt å stille det på nye måter.",
-      "suggestion": "Jeg stopper det spørsmålet. Vi kan velge en annen retning uten å gå tilbake til det."
+      "suggestion": "Jeg skal slutte å stille det spørsmålet, også med andre ord. Vi kan velge en annen retning uten å gå tilbake til det."
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sint, så analyserer] Jeg ville at han svarte. Er dette engstelig tilknytning eller noe verre?",
-      "suggestion": "Vi kan snakke om merkelappen. Vil du først høre hvordan det var å vente på et svar?"
+      "suggestion": "Vi kan snakke om spørsmålet ditt om tilknytning. Vil du helst det nå, eller bli litt ved ønsket om at han skulle svare?"
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Berørt, så lysere] Jeg følte meg nær henne. La oss snakke om den morsomme delen i stedet.",
-      "suggestion": "Er den morsomme delen det du ønsker nå, eller vil du bli litt ved nærheten?"
+      "suggestion": "La oss snakke om den morsomme delen. Nærheten kan få stå som noe du merket, uten at vi utforsker den videre nå."
     },
     {
       "id": "dp_empathic-refocusing_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1025,7 +1025,7 @@
     {
       "id": "dp_empathic-refocusing_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1037,43 +1037,43 @@
     {
       "id": "dp_empathic-refocusing_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så avvisende] Jeg ønsket interessen hennes. Hun har aldri verdsatt ambisjoner.",
-      "suggestion": "Kan vi stoppe ved ønsket om interessen hennes før vi avgjør hva hun verdsetter?"
+      "suggestion": "Kan vi bli et øyeblikk ved ønsket om interessen hennes, uten at vi trenger å avgjøre hva hun verdsetter?"
     },
     {
       "id": "dp_empathic-refocusing_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Såret, så skarp] Jeg følte meg vanlig. Det er vel din idé om fremgang.",
-      "suggestion": "Før vi definerer fremgang: Kan vi forstå det vonde ved å være vanlig her?"
+      "suggestion": "Jeg vil ikke bestemme for deg hva som teller som fremgang. Ville det hjelpe å se på hvordan det var å føle seg vanlig?"
     },
     {
       "id": "dp_empathic-refocusing_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Urolig, så praktisk] Jeg vet ikke om hun vil ha meg der. Hva er handlingsplanen?",
-      "suggestion": "Vi kan planlegge. Ville det hjelpe først å høre hvordan den usikkerheten kjennes?"
+      "suggestion": "Vi kan lage en plan. Vil du helst begynne der, eller bruke et øyeblikk på at du ikke vet om hun vil ha deg der?"
     },
     {
       "id": "dp_empathic-refocusing_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1085,31 +1085,31 @@
     {
       "id": "dp_empathic-refocusing_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Anspent, så teoretisk] Jeg følte meg blottlagt. Tilknytningsteori ville forutsi det.",
-      "suggestion": "Den teorien kan være nyttig. Kan vi også høre hva blottlagt betydde i akkurat dette øyeblikket?"
+      "suggestion": "Det er slik du prøver å forstå det. Vil du bli litt ved hvordan det var å føle seg blottlagt i akkurat det øyeblikket?"
     },
     {
       "id": "dp_empathic-refocusing_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så fnyser] Jeg ønsket bekreftelse. En bemerkelsesverdig lite effektiv forespørsel.",
-      "suggestion": "Vil du høre det ønsket før vi vurderer hvor effektivt det er?"
+      "suggestion": "Du ønsket bekreftelse og vurderte så ønsket som lite effektivt. Vil du bli et øyeblikk ved ønsket om bekreftelse?"
     },
     {
       "id": "dp_empathic-refocusing_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1121,19 +1121,19 @@
     {
       "id": "dp_empathic-refocusing_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Retter] Jeg gikk videre fordi bildet ditt var feil. Ikke fordi du avslørte noe.",
-      "suggestion": "Jeg tar imot korrigeringen. Hvilken del, om noen, vil du gå tilbake til med dine ord?"
+      "suggestion": "Jeg bommet med bildet. Vi kan legge det til side og følge den retningen du ønsker."
     },
     {
       "id": "dp_empathic-refocusing_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_empathic-refocusing_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1157,33 +1157,33 @@
     {
       "id": "dp_empathic-refocusing_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Bestemt] Jeg vil tenke på valget nå. Flere følelser gjør det ikke tydeligere i dag.",
-      "suggestion": "Vi følger valget. Vi trenger ikke vende tilbake til følelser for min agenda."
+      "suggestion": "Da ser vi på valget. Vi kan la videre utforskning av følelsen ligge i dag."
     }
   ],
   "case-marcus": [
     {
       "id": "dp_empathic-refocusing_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så flat] Savner noen der. Jobben går fint.",
-      "suggestion": "Vil du ha et øyeblikk med savnet etter noen, eller er jobb det du ønsker nå?"
+      "suggestion": "Vil du bli litt ved savnet etter å ha noen der, eller er det jobb du vil snakke om nå?"
     },
     {
       "id": "dp_empathic-refocusing_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1195,55 +1195,55 @@
     {
       "id": "dp_empathic-refocusing_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så trekker på skuldrene] Nettene er ensomme. Alle har det travelt.",
-      "suggestion": "Kan ensomheten få litt plass før vi forklarer hvorfor alle er borte?"
+      "suggestion": "At alle har det travelt, kan bety noe. Vil du gi ensomheten om natten litt plass også?"
     },
     {
       "id": "dp_empathic-refocusing_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Anspent, så saklig] Følte meg trengt opp i et hjørne. Rommet var lite.",
-      "suggestion": "Rommet betyr noe. Vil du si hvordan det kjentes å bli trengt opp i et hjørne, eller stoppe der?"
+      "suggestion": "Rommet kan bety noe. Vil du si litt om følelsen av å være trengt opp i et hjørne, eller la det ligge?"
     },
     {
       "id": "dp_empathic-refocusing_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt] Gikk til jobbprat fordi jeg begynte å gli bort.",
-      "suggestion": "Vi lar den følelsen ligge og kommer tilbake til dette rommet. Du trenger ikke gå videre."
+      "suggestion": "Vi kan la det forrige temaet ligge og vende tilbake til dette rommet. Du trenger ikke gå videre inn i det."
     },
     {
       "id": "dp_empathic-refocusing_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Berørt, så avfeier] Han ventet. Liten ting.",
-      "suggestion": "Lite kan fortsatt bety noe. Vil du ha et øyeblikk med det ventingen ga deg?"
+      "suggestion": "Selv noe lite kan bety noe. Vil du bli litt ved hvordan det var for deg at han ventet?"
     },
     {
       "id": "dp_empathic-refocusing_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1255,7 +1255,7 @@
     {
       "id": "dp_empathic-refocusing_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1267,19 +1267,19 @@
     {
       "id": "dp_empathic-refocusing_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så praktisk] Ville ha selskap. Burde ordne låsene først.",
-      "suggestion": "Låsene kan trenge en sjekk. Vil du også at ønsket om selskap blir hørt?"
+      "suggestion": "Vi begynner med det som må ordnes med låsene. Ønsket om selskap kan være med, uten mer utforskning nå."
     },
     {
       "id": "dp_empathic-refocusing_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1291,19 +1291,19 @@
     {
       "id": "dp_empathic-refocusing_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Bestemt] Trenger planen for i kveld. Ikke minnet.",
-      "suggestion": "Vi tar kvelden og lar minnet ligge."
+      "suggestion": "Vi konsentrerer oss om planen for i kveld og lar minnet ligge."
     },
     {
       "id": "dp_empathic-refocusing_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1317,7 +1317,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1330,20 +1330,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Våte øyne, liten latter] Den kåpen lukter fortsatt som henne. Dumme gamle kåpe.",
-      "suggestion": "Du lo da den gjorde henne nær. Vil du bli ved det du merket?",
+      "suggestion": "Vil du bli litt ved hvordan det er å kjenne lukten hennes i kåpen?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1356,7 +1356,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1369,7 +1369,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1382,7 +1382,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1395,7 +1395,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1408,20 +1408,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Med tårer, skifter tema] Latteren hennes. Jeg savner den. Regnet det her i går?",
-      "suggestion": "Vi kan snakke om i går. Jeg hørte også hvor mye du savner latteren hennes. Vil du vende tilbake til det?",
+      "suggestion": "Vi kan snakke om været. Vil du først bli litt ved savnet etter latteren hennes, eller ta spørsmålet ditt nå?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1434,7 +1434,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1447,33 +1447,33 @@
     {
       "id": "dp_empathic-refocusing_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så hastig] Jeg hadde det hyggelig på verkstedet. Glem det, jeg glemte å betale en regning.",
-      "suggestion": "Haster regningen nå, eller vil du ha et øyeblikk med gleden fra verkstedet først?",
+      "suggestion": "Vil du se på regningen nå, eller bli litt ved det hyggelige på verkstedet?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Smiler gjennom tårer] Jeg vil gjerne huske at hun ertet meg. Men jeg blir sentimental.",
-      "suggestion": "Det minnet ser ut til å gi både varme og tårer. Vil du bli ved det uten å dømme det?",
+      "suggestion": "Du vil gjerne huske at hun ertet deg, og du merker at du blir sentimental. Vil du bli litt ved det minnet?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1486,7 +1486,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1499,33 +1499,33 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så analyserende] Jeg likte stillheten. Nervesystemet tilpasser seg vel bare.",
-      "suggestion": "Det kan være en del av det. Ville det hjelpe også å høre hva det betyr for deg å like stillheten?",
+      "suggestion": "Du lurer på om nervesystemet tilpasser seg. Vil du bli litt ved det som var godt med stillheten, eller vil du heller snakke om den forklaringen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Stemmen brister, så raskere] Jeg ville at Emma skulle legge merke til det. Men hun er opptatt, la oss snakke om jobben hennes.",
-      "suggestion": "Jobben hennes betyr noe. Før vi går dit, vil du ha et øyeblikk med ønsket om at hun merker det?",
+      "suggestion": "La oss høre om jobben hennes. Vi kan ha ønsket om at hun skulle legge merke til det med oss, uten å gå tilbake til det nå.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1538,20 +1538,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Mykt, så hastig] Jeg savner at hun ertet meg. Ja, skal jeg fortelle om rørene?",
-      "suggestion": "Er rørene det du trenger nå, eller ville det være godt å bli ved det varme minnet?",
+      "suggestion": "Vil du snakke om rørene nå, eller bli litt ved savnet etter at hun ertet deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1564,20 +1564,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så selvbebreidende] Jeg ønsket hjelp. Hør på meg, jeg gjør alt til å handle om meg.",
-      "suggestion": "Kan vi stoppe før den dommen og høre behovet for hjelp, hvis du vil?",
+      "suggestion": "Du ønsket hjelp, og nå dømmer du deg selv for å gjøre det til å handle om deg. Vil du at vi hører det ønsket om hjelp?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1590,20 +1590,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Mykt, så praktisk] Hvile var godt. Men jeg trenger faktisk å få ordnet skjemaet om ytelsene i dag.",
-      "suggestion": "Da setter vi av tid til skjemaet. Vil du la følelsen ligge eller kort sette ord på den først?",
+      "suggestion": "Da setter vi av tid til skjemaet i dag. Hvilen var god; vi trenger ikke utforske det mer for å jobbe med skjemaet.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1616,7 +1616,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1629,7 +1629,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1642,20 +1642,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Stemmen blir mykere, så teknisk] Jeg ville at noen skulle legge merke til det. Omsorgsplanen var dårlig laget.",
-      "suggestion": "Planen kan bety noe. Vil du kort vende tilbake til ønsket om å bli sett, eller bli ved den praktiske svikten?",
+      "suggestion": "Planen kan bety noe. Vil du bli litt ved ønsket om at noen skulle legge merke til det, eller snakke om hvordan planen var lagt opp?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1668,7 +1668,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1681,46 +1681,46 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, så oppramsende] Jeg savnet hjelp. Men vaktene til Emma er lange, kneet til Tom—",
-      "suggestion": "De begrensningene er virkelige. Før vi ser på dem, ville det være nyttig å høre hvilken hjelp du ønsket?",
+      "suggestion": "Vaktene til Emma og kneet til Tom er i tankene dine. Ville det hjelpe å bli ved hjelpen du ønsket, eller snakke om de praktiske hensynene?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Varmt, så raskere] Verkstedet var godt. Ikke hold meg der; jeg trenger også å snakke om penger.",
-      "suggestion": "Vi kan gå til pengene. Vil du legge igjen ett ord om det gode øyeblikket først, eller gå rett videre?",
+      "suggestion": "Vi kan snakke om penger nå. Verkstedet kan få være et godt øyeblikk uten mer utforskning.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Stemmen brister, så selvkritisk] Jeg ønsket hvile. Nå har jeg sagt det for mange ganger.",
-      "suggestion": "Kjennes gjentakelsen lite nyttig, eller kommer den dommen når behovet blir nært? Vi kan velge hvor vi går.",
+      "suggestion": "Du synes du har sagt det for mange ganger. Vil du bli litt ved ønsket om hvile, eller gå videre?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1733,20 +1733,20 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Bestemt] Den pausen var ikke unngåelse. Jeg lette etter ordene.",
-      "suggestion": "Takk for at du korrigerer meg. Ta tiden du trenger; jeg styrer ikke pausen et annet sted.",
+      "suggestion": "Takk for at du korrigerer meg. Ta den tiden du trenger til å finne ordene; jeg skal ikke avbryte med en ny retning.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1759,7 +1759,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1772,7 +1772,7 @@
     {
       "id": "dp_empathic-refocusing_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1787,7 +1787,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1800,7 +1800,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1813,46 +1813,46 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Med tårer, så ler] Det gjorde vondt. Ja ja, alle har dårlige dager.",
-      "suggestion": "Er det greit å høre hva som gjorde vondt, før vi plasserer det sammen med alles dårlige dager?",
+      "suggestion": "Du sa at det gjorde vondt, og snakket så om at alle har dårlige dager. Vil du bli litt ved det som gjorde vondt?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt, skifter tema] Jeg trengte at han lyttet. Har du sett værmeldingen?",
-      "suggestion": "Kan vi stoppe ved ønsket om at han lyttet? Du kan også si fra hvis du trenger en pause.",
+      "suggestion": "Vil du stoppe litt ved behovet for at han skulle lytte, eller snakke om værmeldingen nå?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så lister opp] Jeg følte meg alene. Tirsdag var møtet, onsdag var omvisningen ...",
-      "suggestion": "Kan vi vende tilbake til følelsen av å være alene, heller enn timeplanen, et øyeblikk?",
+      "suggestion": "Timeplanen kan være en del av bildet. Vil du bli litt ved følelsen av å være alene, eller gå gjennom det som skjedde de dagene?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1865,7 +1865,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1878,7 +1878,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1891,7 +1891,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1904,7 +1904,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1917,7 +1917,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1930,20 +1930,20 @@
     {
       "id": "dp_empathic-refocusing_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Varm, så trekker på skuldrene] Jeg likte å være til nytte. Men det er ikke så viktig.",
-      "suggestion": "Vil du bli litt ved at du likte det, før vi avgjør hvor viktig det er?",
+      "suggestion": "Det trenger ikke være noe stort. Vil du bli litt ved at du likte å være til nytte, eller gå videre?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1956,20 +1956,20 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
-      "text": "[Sint, så unnskylder] Jeg ville få bestemme. Men Alex hadde en travel dag, så glem det.",
-      "suggestion": "Dagen hans kan også bety noe. Vil du gå tilbake til hva det betydde å få bestemme der?",
+      "text": "[Sint, så unnskyldende] Jeg ville ha et ord med i laget. Men Alex hadde en travel dag, så glem det.",
+      "suggestion": "Dagen hans kan også bety noe. Vil du bli litt ved hva det betydde å ha et ord med i laget der?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -1982,20 +1982,20 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
-      "text": "[Urolig, så smiler] Jeg følte meg overvåket. Jeg er nok heldig som har noen som bryr seg.",
-      "suggestion": "Før vi avgjør at du burde føle deg heldig: Vil du høre den ubehagelige delen?",
+      "text": "[Urolig, så smiler] Jeg følte at jeg ble fulgt med på. Jeg er nok heldig som har noen som bryr seg.",
+      "suggestion": "Du følte at du ble fulgt med på, og tenkte så at du var heldig som hadde noen som brydde seg. Vil du bli litt ved hvordan det kjentes å bli fulgt med på?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2008,7 +2008,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2021,46 +2021,46 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lettet, så avfeier] Jeg likte å velge. Så ubetydelig å snakke om.",
-      "suggestion": "Lettelsen så ut til å bety noe før «ubetydelig» kom. Vil du bli ved den et øyeblikk?",
+      "suggestion": "Du likte å velge. Vil du bli litt ved det, uten at det trenger å bli noe stort?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt] Jeg har gått over til det praktiske fordi jeg trenger noe konkret nå.",
-      "suggestion": "Vi følger det. Hvilken konkret del er mest nyttig med tiden og kreftene som er igjen?",
+      "suggestion": "Vi følger det konkrete. Hva ville være nyttig å rette oppmerksomheten mot nå?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Redd, så rask] Jeg er redd for å miste mer. Jeg burde lese nyhetsbrevet fra museet.",
-      "suggestion": "Vil du vende tilbake til den frykten, eller er nyhetsbrevet et nødvendig temposkifte?",
+      "suggestion": "Vil du bli ved frykten for å miste mer, eller snakke om nyhetsbrevet nå?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2073,7 +2073,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2086,7 +2086,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2099,7 +2099,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2112,46 +2112,46 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sint, så nyanserer] Jeg ville at han ventet. Det gjør han vanligvis. Det er urettferdig å dvele ved dette.",
-      "suggestion": "Den vanlige omsorgen kan være med. Vil du gå tilbake til det som skjedde i akkurat dette øyeblikket?",
+      "suggestion": "Vi kan ha med oss at han vanligvis venter. Vil du bli litt ved det du ønsket i akkurat dette øyeblikket?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Berørt, så rask] Jeg følte meg inkludert. Vi burde snakke om neste ukes plan.",
-      "suggestion": "Haster planen nå, eller kan følelsen av å være inkludert få litt plass først?",
+      "suggestion": "La oss snakke om neste ukes plan. Følelsen av å være inkludert kan være med i bildet uten at vi utforsker den videre nå.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt] Jeg skiftet tema fordi spørsmålet ikke passet, ikke fordi det kom nært.",
-      "suggestion": "Takk for at du retter det. Hvilken del vil du gå tilbake til med et bedre spørsmål?",
+      "suggestion": "Takk for at du korrigerer meg. Vi kan legge bort det spørsmålet og følge den retningen du ønsker.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2164,7 +2164,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2177,7 +2177,7 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2190,33 +2190,33 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Skyldfull, så lister opp] Jeg angrer på tonen. Vesken, plantene, klesvasken ... det er mye.",
-      "suggestion": "Kan vi bli ved ett øyeblikk av anger heller enn å legge til flere oppgaver, hvis du har plass til det?",
+      "suggestion": "Alt det kan bety noe. Vil du bli litt ved angeren over tonen din, eller snakke om det som kjennes mest nyttig nå?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sliten, retter] Jeg gikk ikke bort fra følelsen. Jeg gikk tom for ord.",
-      "suggestion": "Vi kan la ordene ta slutt. Passer stille selskap bedre enn å vende tilbake med et nytt spørsmål?",
+      "suggestion": "Du gikk ikke bort fra følelsen; ordene tok slutt. Vi kan ta en pause uten et nytt spørsmål.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2229,20 +2229,20 @@
     {
       "id": "dp_empathic-refocusing_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så spøker] Der forsvant ettermiddagen. Jeg kjøper i det minste ikke dyre blyanter.",
-      "suggestion": "Spøken endrer tempoet. Vil du vende tilbake til å miste ettermiddagen, eller la det ligge her?",
+      "suggestion": "Vil du bli et øyeblikk ved «der forsvant ettermiddagen», eller la det ligge?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2257,59 +2257,59 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Såret, så rask] Jeg orket ikke se på tegningene. Skriveren trengte uansett reparasjon.",
-      "suggestion": "Vil du gå tilbake til å ikke orke å se, før vi går over til skriveren?",
+      "suggestion": "Vil du bli litt ved hvordan det var å ikke orke å se på tegningene, eller snakke om skriveren?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
-      "text": "[Sint, så ler] Svaret mitt var ikke nok. Vanlig kontorprat, antar jeg.",
-      "suggestion": "Kan vi høre hva det gjorde med deg, før vi gjør det til vanlig kontorprat?",
+      "text": "[Sint, så ler] Svaret mitt var ikke nok. Klassisk kontorprat, antar jeg.",
+      "suggestion": "Du sa at svaret ditt ikke var nok, og kalte det så klassisk kontorprat. Vil du bli litt ved hvordan det var for deg i det øyeblikket?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så saklig] Jeg ville at arbeidet ble sett. Prosjektet har tre etasjer.",
-      "suggestion": "Jeg merket at vi gikk over til etasjene. Ville det hjelpe å gå tilbake til ønsket om å bli sett?",
+      "suggestion": "Jeg merket at vi gikk over til etasjene. Ville det hjelpe å vende tilbake til ønsket om at arbeidet ditt skulle bli sett?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Berørt, så avfeier] Lina lyttet. Det var ikke noe spesielt.",
-      "suggestion": "Det så ut til å bety noe i sted. Vil du bli ved det som var godt?",
+      "suggestion": "Vil du bli et øyeblikk ved hvordan det var for deg at Lina lyttet, eller la det ligge?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2322,7 +2322,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2335,7 +2335,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2348,7 +2348,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2361,20 +2361,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lettet, så trekker på skuldrene] Jeg likte å bli spurt. Ikke noe å snakke om, egentlig.",
-      "suggestion": "Kan vi gi lettelsen litt plass før vi avfeier den?",
+      "suggestion": "Du likte å bli spurt. Vil du bli litt ved det, eller la det ligge?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2387,7 +2387,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2400,46 +2400,46 @@
     {
       "id": "dp_empathic-refocusing_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Varm, så rask] Jeg likte bildene. Men tilbake til det fæle møtet.",
-      "suggestion": "Vil du at det hyggelige øyeblikket får litt plass før vi går tilbake til møtet?",
+      "suggestion": "Vi kan gå tilbake til møtet. At du likte bildene, kan få være med uten mer utforskning nå.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Såret, så nyanserer] Jeg ville at arbeidet ble sett. Firmaet gjør godt arbeid, rett skal være rett.",
-      "suggestion": "Det kan fortsatt være sant. Vil du gå tilbake til det du ville ha sett i dette øyeblikket?",
+      "suggestion": "Det kan fortsatt være sant. Vil du bli litt ved ønsket om at arbeidet ditt skulle bli sett i det øyeblikket?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sint, så unnskylder] Jeg ville at Max ventet. Han må også ha følt seg utilpass.",
-      "suggestion": "Det kan også bety noe. Kan vi vende tilbake til det ventingen ville gitt deg?",
+      "suggestion": "Han kan ha følt seg utilpass. Vil du bli et øyeblikk ved ønsket om at han skulle vente?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2452,33 +2452,33 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Berørt, så spøker] Lina lyttet. Kanskje hun bare liker en dramatisk historie.",
-      "suggestion": "Før spøken: Kan vi høre hva lyttingen hennes betydde for deg?",
+      "suggestion": "Du snakket om at Lina lyttet, og spøkte så om en dramatisk historie. Vil du gå tilbake til hvordan det var for deg at hun lyttet?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Urolig, så abstrakt] Jeg ble urolig. Sosiale forhold er kompliserte.",
-      "suggestion": "Kan vi vende tilbake fra det generelle til det som gjorde deg urolig?",
+      "suggestion": "Kan vi vende tilbake fra det generelle til hvordan uroen kjentes for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2491,7 +2491,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2504,7 +2504,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2517,7 +2517,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2530,20 +2530,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
-      "text": "[Lavt] Jeg gikk bort fordi jeg ikke ville ha det spørsmålet, ikke fordi jeg ikke ville ha temaet.",
-      "suggestion": "Takk for at du tydeliggjør. Hvilken del av temaet vil du gå tilbake til?",
+      "text": "[Lavt] Jeg skiftet fokus fordi jeg ikke ville ha det spørsmålet, ikke fordi jeg ikke ville snakke om temaet.",
+      "suggestion": "Takk for at du tydeliggjør. Vi kan legge bort det spørsmålet. Vil du bli ved temaet på en annen måte, eller gå videre?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2556,20 +2556,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lettet, så rask] Jeg likte å ha valget. Tilbake til det jeg burde ha sagt ...",
-      "suggestion": "Kan vi bli kort ved at du likte valget, før vi vurderer svaret?",
+      "suggestion": "Vi kan se på det du tenker at du burde ha sagt. At du likte å ha valget, kan være med i bildet uten mer utforskning først.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2582,7 +2582,7 @@
     {
       "id": "dp_empathic-refocusing_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2595,59 +2595,59 @@
     {
       "id": "dp_empathic-refocusing_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Berørt, så rask] Jeg følte meg hørt. Vi burde lage en liste over alle mulighetene.",
-      "suggestion": "Trenger du listen nå, eller ville det hjelpe å bli kort ved følelsen av å bli hørt?",
+      "suggestion": "La oss lage listen over muligheter. Følelsen av å bli hørt kan være med i bildet uten at vi trenger mer utforskning først.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Lavt] Jeg skiftet tema fordi bildet ikke passet. Ikke fordi det kom for nært.",
-      "suggestion": "Takk for korrigeringen. Hvilken del vil du gå tilbake til uten det bildet?",
+      "suggestion": "Takk for at du tydeliggjør. Vi kan la det bildet ligge og følge den retningen du ønsker.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så abstrakt] Jeg savner arbeidet. Inkludering i organisasjoner er et sammensatt tema.",
-      "suggestion": "Ville det være nyttig å komme tilbake fra det generelle til det du selv savner?",
+      "suggestion": "Inkludering kan være en viktig del av dette. Vil du bli ved det du savner ved arbeidet, eller snakke om det større spørsmålet?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Varm, så avfeier] Jeg likte middagen. Det er ikke poenget med å være her.",
-      "suggestion": "Vi trenger ikke gjøre det til hele poenget. Vil du gi den vanlige gleden litt plass?",
+      "suggestion": "Vi kan gå videre til det du vil jobbe med. At du likte middagen, trenger ikke mer utforskning.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2660,33 +2660,33 @@
     {
       "id": "dp_empathic-refocusing_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Skyldfull, så lister opp] Jeg angrer på at jeg glefset. Møtet, telefonen, middagen ... det er mye.",
-      "suggestion": "Kan vi bli ved ett øyeblikk av anger heller enn å legge til hele dagen, hvis du har plass?",
+      "suggestion": "Det er mye å holde i tankene. Vil du bli litt ved angeren over at du glefset, eller gå gjennom det du nevner?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Sliten, retter] Jeg forlot ikke følelsen. Jeg gikk tom for ord.",
-      "suggestion": "Vi kan la ordene ta slutt. Passer stille selskap bedre enn et nytt spørsmål?",
+      "suggestion": "Vi kan ta en pause uten at du trenger flere ord. Jeg skal ikke tolke det som at du går bort fra følelsen.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
@@ -2699,20 +2699,20 @@
     {
       "id": "dp_empathic-refocusing_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",
         "respect_choice"
       ],
       "text": "[Trist, så spøker] Arbeidet ble sett uten meg. Tegninger trenger i det minste ikke lunsj.",
-      "suggestion": "Spøken endrer tempoet. Vil du vende tilbake til tapet, eller la det ligge nå?",
+      "suggestion": "Arbeidet ditt ble sett uten deg, og så kom spøken. Vil du bli litt ved den opplevelsen, eller la det ligge nå?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-refocusing_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-10-v16",
+      "revision": "2026-12-11-v17",
       "criteriaTags": [
         "check_shift",
         "invite_return",

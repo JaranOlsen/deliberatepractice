@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-10-v16",
+  "revision": "2026-12-11-v17",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -101,10 +101,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Det såre i en pause går over til å gjøre øvelsen raskt.",
-      "prompt": "Inviter til å se på pausen fremfor å presse oppgaven.",
+      "bridge": "Hun sier at en pause kjentes fæl, og foreslår så å gjøre øvelsen.",
+      "prompt": "La henne velge mellom å snakke om pausen og å gjøre øvelsen.",
       "text": "[Såret, så avfeier] Den pausen var fæl. Greit, la oss bare gjøre øvelsen.",
-      "suggestion": "Før øvelsen: Kan vi forstå det som var fælt i pausen mellom oss?"
+      "suggestion": "Vil du at vi undersøker det som kjentes fælt med den pausen, eller vil du gå til øvelsen nå?"
     },
     {
       "id": "mastery_aisha_08",
