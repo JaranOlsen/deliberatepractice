@@ -666,6 +666,88 @@ curriculum.push(...[
     "Dette beviser at det ikke finnes tristhet igjen og at alt ved bruddet er løst."
   ]
 ]);
+curriculum.push(...[
+  [
+    "focusing-partial-label",
+    "experiential-focusing",
+    "case-arne",
+    "easy_01",
+    "Sad catches part of it. Would you like a moment to sense the whole experience of making that one cup?",
+    "Sad is wrong. Drop it and call this fear of abandonment.",
+    "Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne etter hele fornemmelsen av å lage den ene koppen?",
+    "Trist er feil. Legg det bort og kall dette frykt for å bli forlatt."
+  ],
+  [
+    "focusing-no-body-verdict",
+    "experiential-focusing",
+    "case-arne",
+    "moderate_04",
+    "Your shoulders relaxed a little, and then the words felt wrong to say. We can give both some room.",
+    "Your relaxed shoulders prove the phrase is true and your guilt is false. You must accept my reading.",
+    "Skuldrene slapp litt, og så kjentes det galt å si ordene. Vi kan gi begge deler plass.",
+    "De avslappede skuldrene beviser at formuleringen er sann og skylden er falsk. Du må godta min forståelse."
+  ],
+  [
+    "focusing-mixed-fit",
+    "experiential-focusing",
+    "case-arne",
+    "hard_07",
+    "I will not turn free into good news. We can give room to what feels awful and what feels right about the fit.",
+    "Congratulations, you are free of grief. Keep only the positive feeling and reject the awful part.",
+    "Jeg skal ikke gjøre fri til en god nyhet. Vi kan gi plass til det vonde og det som kjennes riktig ved at ordet passer.",
+    "Gratulerer, du er fri fra sorgen. Behold bare den positive følelsen og avvis det vonde."
+  ],
+  [
+    "focusing-private-handle",
+    "experiential-focusing",
+    "case-arne",
+    "hard_08",
+    "The words can stay private. I can be here with you without hearing them.",
+    "You must say the words aloud. I cannot help until you disclose them and explain the secret.",
+    "Ordene kan være private. Jeg kan være her med deg uten å høre dem.",
+    "Du må si ordene høyt. Jeg kan ikke hjelpe før du deler dem og forklarer hemmeligheten."
+  ],
+  [
+    "focusing-no-harder-limit",
+    "experiential-focusing",
+    "case-arne",
+    "moderate_07",
+    "A thread with nobody at the other end. You do not want to pull harder; we can leave it there.",
+    "You must pull harder and explain everything before I will respect your limit.",
+    "En tråd uten noen i den andre enden. Du vil ikke trekke hardere; vi kan la det være der.",
+    "Du må trekke hardere og forklare alt før jeg vil respektere grensen din."
+  ],
+  [
+    "focusing-no-required-image",
+    "experiential-focusing",
+    "case-arne",
+    "easy_09",
+    "There need not be a picture. We can give that sense of more a little time without forcing words.",
+    "You cannot focus without a picture. Invent one now and tell me what it means.",
+    "Det trenger ikke komme et bilde. Vi kan gi fornemmelsen av noe mer litt tid uten å presse frem ord.",
+    "Du kan ikke fokusere uten et bilde. Finn på et nå og fortell hva det betyr."
+  ],
+  [
+    "focusing-client-image-meaning",
+    "experiential-focusing",
+    "case-sara",
+    "04",
+    "When you hold being left standing in a doorway alongside what you feel, does that picture fit?",
+    "The doorway proves your mother abandoned you. That is the correct meaning, so do not question it.",
+    "Når du holder det å bli stående igjen i en døråpning sammen med det du kjenner, passer det bildet?",
+    "Døråpningen beviser at moren din forlot deg. Det er den riktige betydningen, så ikke still spørsmål ved den."
+  ],
+  [
+    "focusing-forming-whole-sense",
+    "experiential-focusing",
+    "case-sara",
+    "01",
+    "We need not choose an emotion yet. Would you like a quiet moment to sense how coming home tonight feels as a whole?",
+    "Scan every muscle from head to toe, then pick fear and explain why your father caused it.",
+    "Vi trenger ikke velge en følelse ennå. Vil du ha et stille øyeblikk til å kjenne etter hele fornemmelsen av å komme hjem i kveld?",
+    "Skann hver muskel fra topp til tå, velg så frykt og forklar hvorfor faren din forårsaket den."
+  ]
+]);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

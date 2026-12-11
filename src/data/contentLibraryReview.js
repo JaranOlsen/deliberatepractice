@@ -4895,5 +4895,105 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-consolidating-emotional-change",
     "reviewFocus": "Recognize the actual accountability/need distinction and explore its meaning without implying her existing words are unusable or requiring a new formulation. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-sara_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Make the Norwegian uncertainty about sadness versus fear natural without changing the client’s unclear whole-situation experience. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-sara_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Preserve being left standing rather than merely standing; the client owns both the image and checking its fit. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_easy_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Not quite enough does not make sad wrong. Keep the valid part while inviting the felt sense of the whole rather than discarding the label. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_easy_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Forgot to say is not an unreported failure or missed opportunity to speak; preserve the client’s qualification and let fit guide revision. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Not just glad or guilty need not be a known mixture of those emotions. Let the client discover its quality. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Bring with me should remain bringing rather than the Norwegian ambiguity of not catching or understanding something. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Keep maybe tentative rather than declare the image definitely catches part of the experience; do not prescribe switching off as a solution. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "A reported shoulder change is not proof that a phrase fits or is true. Recognize the sequence and let the client choose what to attend to. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Do not turn no harder into no pulling at all or require another check before respecting the expressed limit. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Preserve slightly rather than intensify the handle; a felt sense need not be forced into a prescribed chest location. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "A specific qualification about leaving her chair untouched does not rule out every connection to furniture; keep the client’s symbolic meaning open. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Use Norwegian tyngde for the felt quality of a weight rather than vekt, which can suggest a scale or numerical weight. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Keep control of the client’s eyes with the client; no closed eyes or search of the chest is required. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Do not introduce an unreported question of blame or declare a closer fit the client has not clearly claimed; receive the correction and remaining mismatch. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "A mixed fit is not automatically a wrong handle to fix or a positive outcome to celebrate. Make room for the two explicitly reported qualities. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Not naming the whole does not mean the entire experience is unnamed or the existing understanding is false. Invite the implicit remainder. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Tender versus miserable is not a client verdict of right versus wrong feelings. Preserve the actual uncertainty without adding moral judgment. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Rejecting relief at Eva’s death does not reject every possible fit of relief. Receive the correction of meaning and let the client check what, if anything, the word still catches. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Preserve as-if expecting someone within the client’s image rather than making the symbolic account a more settled literal description. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-experiential-focusing",
+    "reviewFocus": "Allow receiving the reported movement without requiring a further inventory of what changed or assigning significance at home. Independent clinical approval remains pending."
   }
 };

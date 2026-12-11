@@ -1,82 +1,92 @@
 # Experiential focusing: bilingual review packet
 
-Draft content, pending independent EFT-instructor and Norwegian-language review. Original practice examples; not certified anchors or a full focusing task. Read each item as a separate practice moment, not as a continuous client narrative.
+Current authored content after editorial pass clinical-017 (2026-12-11), pending independent EFT-instructor and Norwegian-language review. These are single-response practice moments, not certified anchors, a transcript or a complete focusing task. This packet follows the current canonical data.
 
-Sources: [Gendlin’s introduction](https://focusing.org/gendlin/docs/gol_2234.html), [imagery and focusing](https://focusing.org/gendlin/docs/gol_2148.html), and [isEFT training curriculum](https://www.iseft.org/page-18299). The sources inform the target; our cases, examples and rating anchors are original.
+Sources: [Gendlin’s introduction](https://focusing.org/gendlin/docs/gol_2234.html), [imagery and focusing](https://focusing.org/gendlin/docs/gol_2148.html), and [isEFT training standards](https://www.iseft.org/page-18299). Sources inform the target; our cases, examples and scoring anchors are original.
 
-Review the distinction from exploratory questions, evocations and conjectures: bodily sensing of the situation as a whole, client-owned description, and checking fit. A single item may practise only one movement. A refusal, correction, lack of words or lack of change is not a failed client response.
+Scope remains four banks: Sara Easy and Leo Easy/Moderate/Hard, twelve moments each. Other cases have not yet been authored for focusing; this is not a judgment about applicability. No focusing mastery scenes are authored. Leo keeps stable case-arne IDs; Eva is his deceased wife, Emma his daughter and Tom his friend. Difficulty changes the response demand, not his history or diagnosis.
 
-Check case consistency, speakability, permission and timing. Leo’s deceased wife is Eva; Emma is his daughter and Tom his friend. His higher levels change the practice demand, not the history or diagnosis. Sara stays Easy. The other cases are unauthored for focusing, not judged unsuitable.
+Check the bodily felt meaning of the whole situation, client-owned words/images and resonance rather than a generic body scan or supplied interpretation. Each item can practise one movement. A fitting reflection, quiet, correction or honored stop may be enough; a relevant invitation remains legitimate. A refusal, mismatch or lack of shift is not a failed client response.
 
 ## English guide
 
 **name:** Experiential Focusing
 
-**description:** Help an unclear sense of a situation find words that fit.
+**description:** Help the client make room for an unclear felt sense of a situation, find their own words or images, and check what fits.
 
 **summary:** Begin where the client has a sense of something but cannot quite say what it is. With their agreement, make room for a bodily sense of the whole situation as it is experienced now, rather than explain it or immediately choose an emotion label. A word, phrase or image may emerge; it belongs to the client. Help them check it against what they sense and revise it when it does not fit. Silence, uncertainty and a correction are useful parts of the work.
 
 These items practise one next response at different moments in focusing, not a complete task. Match your invitation to the moment: making room, finding a description, checking its fit or receiving what emerges. Avoid a body scan, a series of instructions or an interpretation of what the sensation must mean. Eyes can stay open; inward attention can be declined. Do not require a bodily shift, insight or relief. When the client asks to stop, respect that choice rather than turn the refusal into more inward work.
 
+A felt sense is the bodily felt meaning of a whole situation and may take time to form. It is not automatically a particular physical sensation or a familiar emotion label. Keep a word that is partly right while sensing what it leaves out. A shoulder movement alone does not let the therapist decide that a phrase fits; follow the client’s own checking. A mixed fit can remain mixed rather than require a nicer word.
+
+A short reflection of the client’s words, quiet company, accepting private words or honoring a clear limit can fully fit without another question or instruction. A relevant invitation can also fit without a special permission formula. Preserve the difference between “not harder” and “not at all”, and between an unnamed remainder and a wholly unnamed experience. Do not introduce a blame story, an interpretation of an image or a judgment of right and wrong feelings. A felt shift may emerge and can be received; it is not a result the client owes the therapist.
+
 **marker:** The client senses something about a whole situation that is not yet clear, or is searching for a description that feels right.
 
 **aim:** Support the client’s own sensing and description, allowing uncertainty, corrections and choice.
 
-**practiceFocus:** Offer one manageable next step and let the client check what fits.
+**practiceFocus:** Follow one fitting movement in the client’s sensing, description or checking; a reflection or honoring a limit can be enough.
 
 **commonMiss:** Naming the feeling for the client, or treating a body question as a complete focusing intervention.
 
-**Observer cues:** Support the client’s own description of the whole unclear experience. Follow their checking, correction or choice to stop; do not require a shift.
+**cues:** Support the client’s own felt sense of the whole situation, description and checking of fit. Follow partial fit, mixed qualities, corrections and limits without requiring a shift or a new question.
 
-**Self-assessment:** Did I help the client sense or describe the whole experience in their own terms? Did I follow what fitted, including a correction or a choice to stop?
+**selfCues:** Did I preserve what fitted, what did not and what was still unclear? Did I follow the client’s actual limit, including privacy or stopping?
 
-**3 — Adequate in parts:** Offers a relevant inward invitation, but supplies the meaning, stacks instructions or misses the client’s checking of fit.
+**middle:** Offers a relevant response but partly misses the whole unclear experience, narrows a mixed fit or assumes what a bodily change means.
 
-**5 — Skillfully demonstrated:** Offers one fitting next step in the client’s own sensing, naming or checking, with time for uncertainty and freedom to revise, keep words private or stop.
+**high:** Follows one fitting movement in sensing, describing, checking or receiving. A reflection, quiet company, private checking or an honored limit can be enough without a new question, imposed meaning or required shift.
 
-**Next practice target:** Let the client decide which words fit.
+**target:** Let the client’s own sensing guide what fits.
 
 ## Norsk veiledning
 
-**name:** Opplevelsesbasert fokusering
+**name:** Fokusering
 
-**description:** Hjelp en uklar fornemmelse av en situasjon å få ord som passer.
+**description:** Hjelp klienten å gi plass til en uklar kroppslig fornemmelse av en situasjon, finne egne ord eller bilder og undersøke hva som passer.
 
 **summary:** Begynn der klienten aner noe, men ikke helt kan si hva det er. Med klientens samtykke kan dere gi plass til en kroppslig fornemmelse av hele situasjonen slik den oppleves nå, fremfor å forklare den eller straks velge et følelsesord. Et ord, en formulering eller et bilde kan komme frem. Det er klientens beskrivelse. Hjelp hen å undersøke om den stemmer med fornemmelsen, og justere den når den ikke passer. Stillhet, usikkerhet og en korrigering er nyttige deler av arbeidet.
 
 Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en fullstendig prosess. Tilpass invitasjonen: gi plass, finne en beskrivelse, undersøke om den passer, eller ta imot det som kommer frem. Unngå kroppsskanning, en rekke instrukser eller en tolkning av hva fornemmelsen må bety. Øynene kan være åpne, og klienten kan si nei til å vende oppmerksomheten innover. Ikke krev kroppslig endring, innsikt eller lettelse. Når klienten vil stoppe, respekter valget fremfor å gjøre avslaget til mer innoverrettet arbeid.
 
+En felt sense er den kroppslig kjente betydningen av en hel situasjon og kan trenge tid til å ta form. Den er ikke automatisk en bestemt fysisk sansning eller et kjent følelsesord. Behold et ord som delvis stemmer, mens klienten kjenner etter det ordet ikke fanger. En bevegelse i skuldrene lar ikke terapeuten fastslå at en formulering passer; følg klientens egen undersøkelse. Et ord kan passe på en sammensatt måte uten at det må erstattes av et penere ord.
+
+En kort speiling av klientens ord, stille selskap, å la ord være private eller å følge en tydelig grense kan være nok uten et nytt spørsmål eller en instruks. En relevant invitasjon kan også passe uten en bestemt samtykkeformulering. Bevar forskjellen mellom «ikke hardere» og «ikke i det hele tatt», og mellom noe som mangler ord og en helt ordløs opplevelse. Ikke legg til en forklaring om skyld, en tolkning av et bilde eller en vurdering av riktige og gale følelser. En kroppslig opplevd endring kan komme og tas imot; den er ikke et resultat klienten skylder terapeuten.
+
 **marker:** Klienten aner noe ved hele situasjonen som ennå er uklart, eller leter etter en beskrivelse som kjennes riktig.
 
 **aim:** Støtt klientens egen fornemmelse og beskrivelse, med plass til usikkerhet, korrigeringer og valg.
 
-**practiceFocus:** Tilby ett håndterlig neste steg, og la klienten undersøke hva som passer.
+**practiceFocus:** Følg én passende bevegelse i klientens fornemmelse, beskrivelse eller undersøkelse; en speiling eller det å følge en grense kan være nok.
 
 **commonMiss:** Å bestemme følelsen for klienten, eller behandle et spørsmål om kroppen som en fullstendig fokuseringsintervensjon.
 
-**Observer cues:** Støtt klientens egen beskrivelse av hele den uklare opplevelsen. Følg undersøkelsen, korrigeringen eller valget om å stoppe; ikke krev endring.
+**cases:** [object Object]
 
-**Self-assessment:** Hjalp jeg klienten å kjenne eller beskrive hele opplevelsen med egne ord? Fulgte jeg det som passet, også en korrigering eller et valg om å stoppe?
+**cues:** Støtt klientens egen fornemmelse av hele situasjonen, beskrivelse og undersøkelse av hva som passer. Følg delvis samsvar, sammensatte kvaliteter, korrigeringer og grenser uten å kreve en endring eller et nytt spørsmål.
 
-**3 — Adequate in parts:** Gir en relevant invitasjon innover, men bestemmer betydningen, legger flere instrukser oppå hverandre eller overser klientens undersøkelse av hva som passer.
+**selfCues:** Bevarte jeg det som stemte, det som ikke stemte, og det som fortsatt var uklart? Fulgte jeg klientens faktiske grense, også privatliv eller det å stoppe?
 
-**5 — Skillfully demonstrated:** Tilbyr ett passende neste steg i klientens egen fornemmelse, beskrivelse eller undersøkelse, med tid til usikkerhet og frihet til å justere, beholde ord privat eller stoppe.
+**middle:** Gir et relevant svar, men mister delvis den hele, uklare opplevelsen, forenkler et sammensatt samsvar eller antar hva en kroppslig endring betyr.
 
-**Next practice target:** La klienten avgjøre hvilke ord som passer.
+**high:** Følger én passende bevegelse i å kjenne etter, beskrive, undersøke eller ta imot. En speiling, stille selskap, privat undersøkelse eller det å følge en grense kan være nok uten et nytt spørsmål, en påført betydning eller krav om endring.
+
+**target:** La klientens egen fornemmelse vise hva som passer.
 
 ## Sara — easy
 
-### 1. dp_experiential-focusing_case-sara_01
+### dp_experiential-focusing_case-sara_01
 
 **EN client:** [Searching] When I think about coming home tonight, there's something there. I can't tell whether it's sad or scared.
 
 **EN example:** We don't have to choose a label yet. Would you like a quiet moment to sense how the whole idea of coming home tonight feels in your body?
 
-**NO klient:** [Leter etter ord] Når jeg tenker på å komme hjem i kveld, er det noe der. Jeg vet ikke om det er trist eller redd.
+**NO klient:** [Leter etter ord] Når jeg tenker på å komme hjem i kveld, er det noe der. Jeg vet ikke om det er tristhet eller frykt.
 
 **NO eksempel:** Vi trenger ikke velge et følelsesord ennå. Vil du ha et stille øyeblikk til å kjenne hvordan hele tanken på å komme hjem i kveld kjennes i kroppen?
 
-### 2. dp_experiential-focusing_case-sara_02
+### dp_experiential-focusing_case-sara_02
 
 **EN client:** [Pauses] I can explain why I check my phone. But when I put it down, there's something I don't have words for. I feel it before I start explaining.
 
@@ -86,7 +96,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Hvis du vil, kan vi la forklaringen ligge litt og gi plass til det ordløse ved å legge fra deg mobilen. Ta deg tid. Ordene trenger ikke komme med en gang.
 
-### 3. dp_experiential-focusing_case-sara_03
+### dp_experiential-focusing_case-sara_03
 
 **EN client:** [Looking down] 'Lonely' is close, but it doesn't quite catch what evenings are like. There's more to it.
 
@@ -96,17 +106,17 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Ensom fanger noe av det. Når du kjenner etter hvordan hele kvelden oppleves, er det et annet ord eller bilde som kommer nærmere?
 
-### 4. dp_experiential-focusing_case-sara_04
+### dp_experiential-focusing_case-sara_04
 
 **EN client:** [Tentative] It's like being left standing in a doorway. I don't know why that picture came.
 
-**EN example:** We don't need to explain the picture yet. When you set 'standing in a doorway' alongside what you feel, does it fit, or does some part of it need changing?
+**EN example:** We don't need to explain the picture yet. When you set 'being left standing in a doorway' alongside what you feel, does it fit, or is there something you would change?
 
 **NO klient:** [Forsiktig] Det er som å bli stående igjen i en døråpning. Jeg vet ikke hvorfor det bildet kom.
 
-**NO eksempel:** Vi trenger ikke forklare bildet ennå. Når du holder «å stå igjen i en døråpning» sammen med det du kjenner, passer det, eller er det noe som må endres?
+**NO eksempel:** Vi trenger ikke forklare bildet ennå. Når du holder «å bli stående igjen i en døråpning» sammen med det du kjenner, passer det, eller er det noe du vil endre?
 
-### 5. dp_experiential-focusing_case-sara_05
+### dp_experiential-focusing_case-sara_05
 
 **EN client:** [Correcting herself] Not empty. More like everything is waiting, and I can't settle anywhere.
 
@@ -116,7 +126,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Venting, uten noe sted å finne ro. Ta et øyeblikk med den beskrivelsen og kjenn om den fanger fornemmelsen, eller om ordene dine vil endre seg igjen.
 
-### 6. dp_experiential-focusing_case-sara_06
+### dp_experiential-focusing_case-sara_06
 
 **EN client:** [Quiet] When I say 'waiting,' I notice a little drop inside. That word seems right.
 
@@ -126,7 +136,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** «Venter» ser ut til å passe. Vi kan gi det litt plass uten å skynde oss å forklare det. Er det noe ved den ventingen som begynner å bli tydeligere?
 
-### 7. dp_experiential-focusing_case-sara_07
+### dp_experiential-focusing_case-sara_07
 
 **EN client:** [Hesitant] I keep trying words, but none of them feel right. I'm not doing this very well.
 
@@ -136,7 +146,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Det er ikke feil å ikke ha funnet ordet ennå. Hvis det kjennes greit, kan vi bli litt ved den ordløse fornemmelsen uten å kreve at den blir tydelig.
 
-### 8. dp_experiential-focusing_case-sara_08
+### dp_experiential-focusing_case-sara_08
 
 **EN client:** [Thinking aloud] I have a sense of it when I say 'the whole breakup,' but when I try to describe it, I start explaining what happened.
 
@@ -146,7 +156,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Vil du ta en pause fra hendelsesforløpet og vende tilbake til fornemmelsen av hele bruddet? Du kan vente på noen ord som beskriver den, fremfor å forklare den.
 
-### 9. dp_experiential-focusing_case-sara_09
+### dp_experiential-focusing_case-sara_09
 
 **EN client:** [Small frown] 'Shut out' sounds right in my head. But when I sit with it, it's not quite what I feel.
 
@@ -156,17 +166,17 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** La oss ta den forskjellen på alvor. Du kan la «utestengt» ligge og kjenne etter igjen. Vi trenger ikke finne et nytt ord med en gang.
 
-### 10. dp_experiential-focusing_case-sara_10
+### dp_experiential-focusing_case-sara_10
 
 **EN client:** [Reflective] A room with the light still on. That's closer than 'abandoned.' It feels like I'm still expecting someone.
 
-**EN example:** A room with the light still on, still expecting someone. Does that whole picture fit what you sense now, or is there something you would adjust?
+**EN example:** A room with the light still on, as if you are still expecting someone. Does that picture fit what you sense now, or is there something you would adjust?
 
 **NO klient:** [Ettertenksom] Et rom der lyset fortsatt er på. Det er nærmere enn «forlatt». Det kjennes som om jeg fortsatt venter noen.
 
-**NO eksempel:** Et rom der lyset fortsatt er på, der du fortsatt venter noen. Passer hele det bildet med det du kjenner nå, eller er det noe du vil justere?
+**NO eksempel:** Et rom der lyset fortsatt er på, som om du fortsatt venter noen. Passer det bildet med det du kjenner nå, eller er det noe du vil justere?
 
-### 11. dp_experiential-focusing_case-sara_11
+### dp_experiential-focusing_case-sara_11
 
 **EN client:** [Softly] It's changed a little. The waiting is still there, but now I can feel how tired I am of it.
 
@@ -176,7 +186,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Noe ved det har endret seg, og slitenheten er tydeligere. Skal vi gi litt plass til hvordan ventingen kjennes nå, uten at den må forsvinne?
 
-### 12. dp_experiential-focusing_case-sara_12
+### dp_experiential-focusing_case-sara_12
 
 **EN client:** [Quiet, looking up] I don't have an answer. But 'trying to stay ready for him' is what comes, and it feels more like me than 'needy.'
 
@@ -188,17 +198,17 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 ## Leo — easy
 
-### 1. dp_experiential-focusing_case-arne_easy_01
+### dp_experiential-focusing_case-arne_easy_01
 
 **EN client:** [Pauses] Making one cup of coffee. There's a feeling to that whole little job, but 'sad' isn't quite enough.
 
-**EN example:** Would you like a moment to sense how making that one cup feels in your body as a whole experience? We can leave 'sad' aside and see if your own description comes.
+**EN example:** Sad catches part of it. Would you like a moment to sense the whole experience of making that one cup, and see what further words, if any, fit?
 
 **NO klient:** [Tar en pause] Å lage én kopp kaffe. Det er en følelse ved hele den lille oppgaven, men «trist» er ikke helt nok.
 
-**NO eksempel:** Vil du ha et øyeblikk til å kjenne etter den kroppslige fornemmelsen av hele den lille oppgaven med å lage én kopp? Vi kan la «trist» ligge og se om din egen beskrivelse kommer.
+**NO eksempel:** Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne etter hele fornemmelsen av å lage den ene koppen og se om flere ord passer?
 
-### 2. dp_experiential-focusing_case-arne_easy_02
+### dp_experiential-focusing_case-arne_easy_02
 
 **EN client:** [Thoughtful] I call the house quiet. That's true, but there's something about the quiet I haven't caught.
 
@@ -208,7 +218,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Du aner at «stille» ikke fanger alt. Hvis du vil, kan du ta litt tid med hele fornemmelsen av huset og kjenne hva som beskriver den bedre.
 
-### 3. dp_experiential-focusing_case-arne_easy_03
+### dp_experiential-focusing_case-arne_easy_03
 
 **EN client:** [Searching] It's like a job with no one to tell when it's done. That's the nearest I can get.
 
@@ -218,7 +228,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** En jobb uten noen å fortelle det til når den er gjort. Når du sier det, stemmer det med det du kjenner, eller er det noe som ikke er helt riktig?
 
-### 4. dp_experiential-focusing_case-arne_easy_04
+### dp_experiential-focusing_case-arne_easy_04
 
 **EN client:** [Quiet] 'Missing her' is right. But today it has a different feel from yesterday, and I don't know the difference yet.
 
@@ -228,27 +238,27 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Vi trenger ikke vite det ennå. Vil du gi plass til hvordan savnet etter Eva kjennes i dag, og la et ord eller bilde komme, hvis det kommer noe?
 
-### 5. dp_experiential-focusing_case-arne_easy_05
+### dp_experiential-focusing_case-arne_easy_05
 
 **EN client:** [Small nod] 'Unfinished sentence.' That seems closer. I'm not talking about something I forgot to say to her, though.
 
-**EN example:** An unfinished sentence, without meaning something you failed to say. Take a moment to check that description against the feeling; you can change it if it starts to suggest the wrong thing.
+**EN example:** An unfinished sentence, without meaning something you forgot to say to her. Take a moment to check that description against the feeling; it can change if it no longer fits.
 
 **NO klient:** [Nikker litt] «En uferdig setning.» Det virker nærmere. Men jeg mener ikke noe jeg glemte å si til henne.
 
-**NO eksempel:** En uferdig setning, uten at det betyr noe du ikke fikk sagt. Ta et øyeblikk og undersøk om beskrivelsen passer med fornemmelsen. Du kan endre den hvis den begynner å antyde noe feil.
+**NO eksempel:** En uferdig setning, uten at det betyr noe du glemte å si til henne. Ta et øyeblikk og undersøk om beskrivelsen passer med fornemmelsen. Den kan endres hvis den ikke lenger passer.
 
-### 6. dp_experiential-focusing_case-arne_easy_06
+### dp_experiential-focusing_case-arne_easy_06
 
 **EN client:** [Looking aside] When I think of going to the workshop tomorrow, I get something that isn't just glad or guilty. I'd like to know what it is.
 
-**EN example:** We can give that mixed sense some time. As you hold the whole prospect of going tomorrow, what description, if any, begins to fit?
+**EN example:** We can give that not-yet-clear sense some time. As you hold the whole prospect of going tomorrow, what description, if any, begins to fit?
 
 **NO klient:** [Ser til siden] Når jeg tenker på å dra på verkstedet i morgen, kjenner jeg noe som ikke bare er glede eller skyld. Jeg vil gjerne vite hva det er.
 
-**NO eksempel:** Vi kan gi den blandede fornemmelsen litt tid. Når du kjenner på hele tanken om å dra dit i morgen, er det noen beskrivelse som begynner å passe?
+**NO eksempel:** Vi kan gi den ennå uklare fornemmelsen litt tid. Når du kjenner på hele tanken om å dra dit i morgen, er det noen beskrivelse som begynner å passe?
 
-### 7. dp_experiential-focusing_case-arne_easy_07
+### dp_experiential-focusing_case-arne_easy_07
 
 **EN client:** [Reflective] A foot on the doorstep. Not leaving the house exactly. That's just the picture I get.
 
@@ -258,17 +268,17 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** En fot på dørstokken. Skal vi bli litt ved bildet ditt og undersøke hva som passer, uten å bestemme hva det betyr?
 
-### 8. dp_experiential-focusing_case-arne_easy_08
+### dp_experiential-focusing_case-arne_easy_08
 
 **EN client:** [Correcting] 'Heavy' isn't right for seeing Emma on Sunday. More like there's something I can't quite bring with me.
 
 **EN example:** Heavy wasn't the right word. Take your time with 'something I can't quite bring with me' and see whether that comes closer to the whole feeling of seeing Emma.
 
-**NO klient:** [Korrigerer] «Tungt» stemmer ikke med å se Emma på søndag. Mer som om det er noe jeg ikke helt får med meg.
+**NO klient:** [Korrigerer] «Tungt» stemmer ikke med å se Emma på søndag. Mer som om det er noe jeg ikke helt får tatt med meg.
 
-**NO eksempel:** Tungt var ikke riktig ord. Ta deg tid med «noe jeg ikke helt får med meg», og kjenn om det kommer nærmere hele fornemmelsen av å se Emma.
+**NO eksempel:** Tungt var ikke riktig ord. Ta deg tid med «noe jeg ikke helt får tatt med meg», og kjenn om det kommer nærmere hele fornemmelsen av å se Emma.
 
-### 9. dp_experiential-focusing_case-arne_easy_09
+### dp_experiential-focusing_case-arne_easy_09
 
 **EN client:** [Quiet] I don't get a picture. Just a sense that there's more here than the story I keep telling.
 
@@ -278,7 +288,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Du trenger ikke få et bilde. Hvis du vil, kan vi gi plass til den fornemmelsen av noe mer, uten at du må gjøre den til en historie eller et følelsesord ennå.
 
-### 10. dp_experiential-focusing_case-arne_easy_10
+### dp_experiential-focusing_case-arne_easy_10
 
 **EN client:** [Slowly] 'Nothing to report.' When I say that, something in me recognizes it. It's not quite the same as being alone.
 
@@ -288,7 +298,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** «Ingenting å fortelle» kjennes gjenkjennelig, og annerledes enn å være alene. Vil du gi de ordene et øyeblikk og kjenne hva de fanger?
 
-### 11. dp_experiential-focusing_case-arne_easy_11
+### dp_experiential-focusing_case-arne_easy_11
 
 **EN client:** [Small sigh] It hasn't gone away. But I think 'nobody to turn to with the small things' fits better now.
 
@@ -298,7 +308,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Ingen å vende seg til med de små tingene. Vi kan la det være beskrivelsen din foreløpig og kjenne hvordan den stemmer, uten at følelsen må forsvinne.
 
-### 12. dp_experiential-focusing_case-arne_easy_12
+### dp_experiential-focusing_case-arne_easy_12
 
 **EN client:** [Gentle voice] I get a little warmth when I say 'our ordinary life.' There's sadness there too. I'd like a moment with that.
 
@@ -310,7 +320,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 ## Leo — moderate
 
-### 1. dp_experiential-focusing_case-arne_moderate_01
+### dp_experiential-focusing_case-arne_moderate_01
 
 **EN client:** [Considering] Going out with Tom was good. Coming back was good too, in a different way. I can feel both in me. There's a whole tangle there I can't sort into feelings.
 
@@ -320,37 +330,37 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Vi trenger ikke sortere den ennå. Vil du ha et øyeblikk med hele opplevelsen av turen og det å komme hjem, og kjenne om en beskrivelse begynner å komme?
 
-### 2. dp_experiential-focusing_case-arne_moderate_02
+### dp_experiential-focusing_case-arne_moderate_02
 
 **EN client:** [Frowning] I said 'relief,' but now that sounds as if I'm relieved Eva died. That's not what I was trying to say.
 
-**EN example:** Then let's put 'relief' aside. As you return to what you were trying to describe, is there a word of your own that fits without saying something you don't mean?
+**EN example:** You do not mean relief that Eva died. As you sense what you were trying to describe, does “relief” still catch any of it?
 
 **NO klient:** [Rynker pannen] Jeg sa «lettelse», men nå høres det ut som om jeg er lettet over at Eva døde. Det var ikke det jeg prøvde å si.
 
-**NO eksempel:** Da lar vi «lettelse» ligge. Når du vender tilbake til det du prøvde å beskrive, er det et ord du selv finner som passer uten å si noe du ikke mener?
+**NO eksempel:** Du mener ikke lettelse over at Eva døde. Når du kjenner etter det du prøvde å beskrive, fanger «lettelse» fortsatt noe av det?
 
-### 3. dp_experiential-focusing_case-arne_moderate_03
+### dp_experiential-focusing_case-arne_moderate_03
 
 **EN client:** [Hesitates] An engine still running after the work is done. Maybe. But that makes it sound like I just need switching off.
 
-**EN example:** The image catches something, and misses something. You can stay with the sense itself and let the image change; it doesn't have to imply a solution.
+**EN example:** Something about the image may fit, but it also suggests “just switching off”. We can let the image change as you check it against the sense itself.
 
 **NO klient:** [Nøler] En motor som fortsatt går etter at arbeidet er ferdig. Kanskje. Men det høres ut som om jeg bare trenger å slås av.
 
-**NO eksempel:** Bildet fanger noe og bommer på noe. Du kan bli ved selve fornemmelsen og la bildet endre seg. Det trenger ikke antyde en løsning.
+**NO eksempel:** Noe ved bildet passer kanskje, men det antyder også «bare å slås av». Vi kan la bildet endre seg mens du undersøker om det passer med selve fornemmelsen.
 
-### 4. dp_experiential-focusing_case-arne_moderate_04
+### dp_experiential-focusing_case-arne_moderate_04
 
 **EN client:** [Pauses] My shoulders relax a bit when I say 'not on duty.' But then I feel wrong for saying it.
 
-**EN example:** 'Not on duty' fits something, and there's also that sense of wrongness. Which of those would you like to give space to first, without having to settle the other?
+**EN example:** Your shoulders relaxed a little with those words, and then saying them felt wrong. Which part would you like to give space to first, without having to settle the other?
 
 **NO klient:** [Tar en pause] Skuldrene slipper litt når jeg sier «ikke på vakt». Men så kjennes det galt å si det.
 
-**NO eksempel:** «Ikke på vakt» passer med noe, og samtidig er det en fornemmelse av at det er galt. Hvilken av dem vil du gi plass til først, uten at vi må ordne den andre?
+**NO eksempel:** Skuldrene slapp litt med de ordene, og så kjentes det galt å si dem. Hvilken del vil du gi plass til først, uten at vi må ordne den andre?
 
-### 5. dp_experiential-focusing_case-arne_moderate_05
+### dp_experiential-focusing_case-arne_moderate_05
 
 **EN client:** [Dry laugh] I can give you a very sensible account of why Sundays are difficult. It doesn't get anywhere near the actual Sunday.
 
@@ -360,7 +370,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Vil du legge den fornuftige forklaringen litt til side og kjenne hvordan hele søndagen oppleves i deg? Vi kan vente på ord som kommer derfra, fremfor fra forklaringen.
 
-### 6. dp_experiential-focusing_case-arne_moderate_06
+### dp_experiential-focusing_case-arne_moderate_06
 
 **EN client:** [Searching] 'Borrowed time' came into my head about the workshop. But when I check, that's an old phrase, not what this actually feels like.
 
@@ -370,27 +380,27 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Du merket at formuleringen ikke stemte. La den ligge foreløpig og gi hele opplevelsen av å være på verkstedet et øyeblikk til. En kjent formulering trenger ikke gi svaret.
 
-### 7. dp_experiential-focusing_case-arne_moderate_07
+### dp_experiential-focusing_case-arne_moderate_07
 
 **EN client:** [Quietly] A loose thread. No, not loose. A thread with nobody at the other end. I don't want to pull it any harder.
 
-**EN example:** A thread with nobody at the other end is closer, and you don't want to pull. We can leave it just as you've found it and check whether that feels like enough for now.
+**EN example:** “A thread with nobody at the other end.” You do not want to pull any harder. We can leave it there without asking for more.
 
 **NO klient:** [Lavt] En løs tråd. Nei, ikke løs. En tråd uten noen i den andre enden. Jeg vil ikke trekke hardere i den.
 
-**NO eksempel:** En tråd uten noen i den andre enden er nærmere, og du vil ikke trekke. Vi kan la den være slik du har funnet den, og kjenne om det er nok foreløpig.
+**NO eksempel:** «En tråd uten noen i den andre enden.» Du vil ikke trekke hardere. Vi kan la det være der uten å be om mer.
 
-### 8. dp_experiential-focusing_case-arne_moderate_08
+### dp_experiential-focusing_case-arne_moderate_08
 
 **EN client:** [Reflective] I was trying to find something in my chest. But the whole thing is more like being slightly out of step with the day.
 
-**EN example:** We don't have to locate it in your chest. Does 'out of step with the day' fit the experience as a whole, or does it need another word?
+**EN example:** We don't have to locate it in your chest. Does 'slightly out of step with the day' fit the experience as a whole, or is there something you would change?
 
 **NO klient:** [Ettertenksom] Jeg prøvde å finne noe i brystet. Men det hele er mer som å være litt i utakt med dagen.
 
-**NO eksempel:** Vi trenger ikke finne det i brystet. Passer «i utakt med dagen» med hele opplevelsen, eller trenger du et annet ord?
+**NO eksempel:** Vi trenger ikke finne det i brystet. Passer «litt i utakt med dagen» med hele opplevelsen, eller er det noe du vil endre?
 
-### 9. dp_experiential-focusing_case-arne_moderate_09
+### dp_experiential-focusing_case-arne_moderate_09
 
 **EN client:** [Uncertain] 'Permission' isn't right. Eva didn't keep me from doing things. I'm trying to catch the feeling when I enjoy myself now.
 
@@ -400,17 +410,17 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** La oss la «tillatelse» ligge. Det antyder noe som ikke passer med livet ditt med Eva. Hvis du vil, kan du vende tilbake til hele øyeblikket av å ha det hyggelig nå og kjenne hva som beskriver det bedre.
 
-### 10. dp_experiential-focusing_case-arne_moderate_10
+### dp_experiential-focusing_case-arne_moderate_10
 
 **EN client:** [Slowly] 'A place kept for her.' That feels closer. But it's not about leaving her chair untouched; I've moved the furniture.
 
-**EN example:** A place kept for her, without it being about the furniture. Take a moment with your phrase and see what in the whole feeling it captures.
+**EN example:** A place kept for her, without meaning that her chair must stay untouched. Take a moment with your phrase and see what in the whole feeling it captures.
 
 **NO klient:** [Langsomt] «En plass som holdes av til henne.» Det kjennes nærmere. Men det handler ikke om å la stolen hennes stå urørt. Jeg har flyttet på møblene.
 
-**NO eksempel:** En plass som holdes av til henne, uten at det handler om møblene. Ta et øyeblikk med formuleringen din og kjenn hva den fanger i hele fornemmelsen.
+**NO eksempel:** En plass som holdes av til henne, uten at det betyr at stolen hennes må stå urørt. Ta et øyeblikk med formuleringen din og kjenn hva den fanger i hele fornemmelsen.
 
-### 11. dp_experiential-focusing_case-arne_moderate_11
+### dp_experiential-focusing_case-arne_moderate_11
 
 **EN client:** [Looking up] Something eased when I found the phrase, but now it's gone fuzzy again. I can't produce it twice on demand.
 
@@ -420,7 +430,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Du trenger ikke gjenskape det. Vi kan kjenne etter hva som er der nå, og la beskrivelsen endre seg, fremfor å prøve å komme tilbake til et bestemt resultat.
 
-### 12. dp_experiential-focusing_case-arne_moderate_12
+### dp_experiential-focusing_case-arne_moderate_12
 
 **EN client:** [Steady] 'Living a day that doesn't have her in it.' That fits today. It doesn't explain everything, and I don't want it to.
 
@@ -432,37 +442,37 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 ## Leo — hard
 
-### 1. dp_experiential-focusing_case-arne_hard_01
+### dp_experiential-focusing_case-arne_hard_01
 
 **EN client:** [Guarded] If I say it feels like a weight, you'll call it grief. I'm trying to find out what it is, not have you name it for me.
 
 **EN example:** I won't turn your description into a label. If you want to continue, we can stay with the whole sense you are trying to find and let you decide which words fit.
 
-**NO klient:** [Avventende] Hvis jeg sier at det kjennes som en vekt, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.
+**NO klient:** [Avventende] Hvis jeg sier at det kjennes som en tyngde, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.
 
 **NO eksempel:** Jeg skal ikke gjøre beskrivelsen din til en merkelapp. Hvis du vil fortsette, kan vi bli ved hele fornemmelsen du prøver å få tak i, og la deg avgjøre hvilke ord som passer.
 
-### 2. dp_experiential-focusing_case-arne_hard_02
+### dp_experiential-focusing_case-arne_hard_02
 
 **EN client:** [Firmly] I don't want to close my eyes or search my chest. I do want to understand this odd feeling when the phone rings and it isn't Eva.
 
-**EN example:** We can keep your eyes open and leave your chest out of it. Would it suit you to take a moment with the whole experience of that ring, and see what words come without forcing them?
+**EN example:** Your eyes can stay open, and we can leave your chest out of it. Would it suit you to take a moment with the whole experience of that ring, and see what words come without forcing them?
 
 **NO klient:** [Bestemt] Jeg vil ikke lukke øynene eller lete i brystet. Jeg vil forstå denne rare følelsen når telefonen ringer og det ikke er Eva.
 
 **NO eksempel:** Du kan ha øynene åpne, og vi lar brystet være. Vil det passe å ta et øyeblikk med hele opplevelsen av den ringingen og kjenne hvilke ord som kommer, uten å presse dem frem?
 
-### 3. dp_experiential-focusing_case-arne_hard_03
+### dp_experiential-focusing_case-arne_hard_03
 
 **EN client:** [Correcting] Not an empty chair. I was the one left standing while everyone else got back to their lives. But even that isn't quite it.
 
-**EN example:** Let's leave the empty chair behind. Your own 'left standing' comes closer but isn't exact yet; we can make room for what it still misses without deciding who was at fault.
+**EN example:** Let's leave the empty chair behind. Your own 'left standing' is not quite it either. We can give what it still misses some time.
 
 **NO klient:** [Korrigerer] Ikke en tom stol. Det var jeg som ble stående igjen mens alle andre gikk tilbake til livene sine. Men selv det er ikke helt riktig.
 
-**NO eksempel:** La oss legge den tomme stolen bort. Ditt eget «å bli stående igjen» er nærmere, men ikke helt riktig ennå. Vi kan gi plass til det som fortsatt mangler, uten å bestemme hvem som hadde skylden.
+**NO eksempel:** La oss legge den tomme stolen bort. Ditt eget «å bli stående igjen» er heller ikke helt riktig ennå. Vi kan gi det som fortsatt mangler litt tid.
 
-### 4. dp_experiential-focusing_case-arne_hard_04
+### dp_experiential-focusing_case-arne_hard_04
 
 **EN client:** [Wry] 'Keeping a place for her' sounds touching. I can almost see you liking it. It doesn't fit what I feel today.
 
@@ -472,7 +482,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Da beholder vi det ikke fordi det høres rørende ut. Det du kjenner i dag, er viktigere enn formuleringen. Vi kan gi det et øyeblikk uten å måtte finne en ny, fin beskrivelse.
 
-### 5. dp_experiential-focusing_case-arne_hard_05
+### dp_experiential-focusing_case-arne_hard_05
 
 **EN client:** [Quiet, deliberate] Something about that final year feels stuck. Not because I need to say goodbye. Please don't take me there.
 
@@ -482,7 +492,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Vi skal ikke gjøre dette til en avskjed. Hvis du vil utforske den fastlåste fornemmelsen, kan vi la hele det siste året få være der på en avstand som passer deg, og vente på din egen beskrivelse.
 
-### 6. dp_experiential-focusing_case-arne_hard_06
+### dp_experiential-focusing_case-arne_hard_06
 
 **EN client:** [Impatient] You're waiting for something to soften. I'm not softening. I have an unclear feeling, and that's all I've got.
 
@@ -492,17 +502,17 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Ingenting må mykne. Vi kan gi den uklare følelsen plass akkurat slik den er, hvis du fortsatt vil, uten at en endring er noe du skylder meg.
 
-### 7. dp_experiential-focusing_case-arne_hard_07
+### dp_experiential-focusing_case-arne_hard_07
 
 **EN client:** [Searching, tense] 'Free' is the word that came. Don't congratulate me. When I check it, there's something awful about the fit, and something right.
 
-**EN example:** I won't turn 'free' into good news. Would you like to stay with the whole mixed sense and see whether the word needs changing, without having to defend either part?
+**EN example:** I won’t turn “free” into good news. Would you like a moment to sense how that word fits, with both what feels awful and what feels right?
 
 **NO klient:** [Leter etter ord, anspent] «Fri» var ordet som kom. Ikke gratuler meg. Når jeg kjenner etter, er det noe vondt ved at det passer, og noe riktig.
 
-**NO eksempel:** Jeg skal ikke gjøre «fri» til en god nyhet. Vil du bli ved hele den blandede fornemmelsen og kjenne om ordet trenger å endres, uten å måtte forsvare noen av delene?
+**NO eksempel:** Jeg skal ikke gjøre «fri» til en god nyhet. Vil du ha et øyeblikk til å kjenne hvordan ordet passer, med både det vonde og det som kjennes riktig?
 
-### 8. dp_experiential-focusing_case-arne_hard_08
+### dp_experiential-focusing_case-arne_hard_08
 
 **EN client:** [Level voice] I can sense it, but I don't want to tell you the words yet. It's not a secret. They just don't feel ready to leave my mouth.
 
@@ -512,7 +522,7 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Du kan beholde dem for deg selv. Hvis du vil, kan du ta deg tid til å kjenne om de stemmer med fornemmelsen, uten å si dem høyt. Jeg trenger ikke ordene for å være her med deg.
 
-### 9. dp_experiential-focusing_case-arne_hard_09
+### dp_experiential-focusing_case-arne_hard_09
 
 **EN client:** [Firm] No more looking inward today. I've found a phrase that fits, and I want to stop before it becomes another job to do properly.
 
@@ -522,33 +532,32 @@ Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en 
 
 **NO eksempel:** Vi stopper det innoverrettede arbeidet her. Formuleringen kan få være din, uten mer undersøkelse eller et bedre resultat du må gi meg.
 
-### 10. dp_experiential-focusing_case-arne_hard_10
+### dp_experiential-focusing_case-arne_hard_10
 
 **EN client:** [Dryly] I know the clever answer: love and exhaustion can both be true. I believe that. But it hasn't named the whole thing I carry from those months.
 
-**EN example:** The explanation can be true and still leave that whole experience unnamed. Would you like to put the answer aside for a moment and see what description comes from sensing those months as they are for you now?
+**EN example:** Those words can be true without naming the whole of what you carry. Would you like to sense what remains unnamed and see whether a description comes?
 
 **NO klient:** [Tørt] Jeg vet det kloke svaret: Kjærlighet og slitenhet kan begge være sanne. Jeg tror på det. Men det har ikke satt ord på alt jeg bærer med meg fra de månedene.
 
-**NO eksempel:** Forklaringen kan være sann og likevel la hele den opplevelsen stå uten ord. Vil du legge svaret litt til side og kjenne hvilken beskrivelse som kommer fra å være med de månedene slik de oppleves for deg nå?
+**NO eksempel:** De ordene kan være sanne uten å sette ord på alt du bærer med deg. Vil du kjenne etter det som fortsatt mangler ord, og se om en beskrivelse kommer?
 
-### 11. dp_experiential-focusing_case-arne_hard_11
+### dp_experiential-focusing_case-arne_hard_11
 
 **EN client:** [Slowly] 'Still listening for her.' That catches it. And now I don't know whether it's tender or miserable, and I don't want to have to choose.
 
-**EN example:** You don't have to choose. We can leave a moment for the whole feel of 'still listening for her,' with whatever is there, without dividing it into the right feeling and the wrong one.
+**EN example:** You don't have to choose between tender and miserable. We can give the whole feel of 'still listening for her' a quiet moment without sorting it into one feeling.
 
 **NO klient:** [Langsomt] «Å fortsatt lytte etter henne.» Det fanger det. Og nå vet jeg ikke om det er ømt eller vondt, og jeg vil ikke måtte velge.
 
-**NO eksempel:** Du trenger ikke velge. Vi kan gi et øyeblikk til hele fornemmelsen av «å fortsatt lytte etter henne», med det som er der, uten å dele det i riktig og feil følelse.
+**NO eksempel:** Du trenger ikke velge mellom ømt og vondt. Vi kan gi hele fornemmelsen av «å fortsatt lytte etter henne» et stille øyeblikk uten å sortere den til én følelse.
 
-### 12. dp_experiential-focusing_case-arne_hard_12
+### dp_experiential-focusing_case-arne_hard_12
 
 **EN client:** [Steady, a little wary] Something moved when I said that. Don't make it a turning point. It might be different when I go home.
 
-**EN example:** We won't call it a turning point. If you'd like, we can give this moment a little space and let you check what has changed, without deciding what it will mean at home.
+**EN example:** We won't call it a turning point. If you'd like, we can give this moment a little space without deciding what it will mean at home.
 
 **NO klient:** [Stødig, litt avventende] Noe beveget seg da jeg sa det. Ikke gjør det til et vendepunkt. Det kan være annerledes når jeg kommer hjem.
 
-**NO eksempel:** Vi skal ikke kalle det et vendepunkt. Hvis du vil, kan vi gi dette øyeblikket litt plass og la deg kjenne hva som har endret seg, uten å bestemme hva det vil bety hjemme.
-
+**NO eksempel:** Vi skal ikke kalle det et vendepunkt. Hvis du vil, kan vi gi dette øyeblikket litt plass uten å bestemme hva det vil bety hjemme.

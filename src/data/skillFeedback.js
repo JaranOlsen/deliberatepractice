@@ -101,9 +101,33 @@ export const SKILL_FEEDBACK = {
 
 Object.assign(SKILL_FEEDBACK, {
  'experiential-focusing': {
-  en: {cues: ['Support the client’s own description of the whole unclear experience.', 'Follow their checking, correction or choice to stop; do not require a shift.'], selfCues: ['Did I help the client sense or describe the whole experience in their own terms?', 'Did I follow what fitted, including a correction or a choice to stop?'], middle: 'Offers a relevant inward invitation, but supplies the meaning, stacks instructions or misses the client’s checking of fit.', high: 'Offers one fitting next step in the client’s own sensing, naming or checking, with time for uncertainty and freedom to revise, keep words private or stop.', target: 'Let the client decide which words fit.'},
-  no: {cues: ['Støtt klientens egen beskrivelse av hele den uklare opplevelsen.', 'Følg undersøkelsen, korrigeringen eller valget om å stoppe; ikke krev endring.'], selfCues: ['Hjalp jeg klienten å kjenne eller beskrive hele opplevelsen med egne ord?', 'Fulgte jeg det som passet, også en korrigering eller et valg om å stoppe?'], middle: 'Gir en relevant invitasjon innover, men bestemmer betydningen, legger flere instrukser oppå hverandre eller overser klientens undersøkelse av hva som passer.', high: 'Tilbyr ett passende neste steg i klientens egen fornemmelse, beskrivelse eller undersøkelse, med tid til usikkerhet og frihet til å justere, beholde ord privat eller stoppe.', target: 'La klienten avgjøre hvilke ord som passer.'}
- },
+  "en": {
+    "cues": [
+      "Support the client’s own felt sense of the whole situation, description and checking of fit.",
+      "Follow partial fit, mixed qualities, corrections and limits without requiring a shift or a new question."
+    ],
+    "selfCues": [
+      "Did I preserve what fitted, what did not and what was still unclear?",
+      "Did I follow the client’s actual limit, including privacy or stopping?"
+    ],
+    "middle": "Offers a relevant response but partly misses the whole unclear experience, narrows a mixed fit or assumes what a bodily change means.",
+    "high": "Follows one fitting movement in sensing, describing, checking or receiving. A reflection, quiet company, private checking or an honored limit can be enough without a new question, imposed meaning or required shift.",
+    "target": "Let the client’s own sensing guide what fits."
+  },
+  "no": {
+    "cues": [
+      "Støtt klientens egen fornemmelse av hele situasjonen, beskrivelse og undersøkelse av hva som passer.",
+      "Følg delvis samsvar, sammensatte kvaliteter, korrigeringer og grenser uten å kreve en endring eller et nytt spørsmål."
+    ],
+    "selfCues": [
+      "Bevarte jeg det som stemte, det som ikke stemte, og det som fortsatt var uklart?",
+      "Fulgte jeg klientens faktiske grense, også privatliv eller det å stoppe?"
+    ],
+    "middle": "Gir et relevant svar, men mister delvis den hele, uklare opplevelsen, forenkler et sammensatt samsvar eller antar hva en kroppslig endring betyr.",
+    "high": "Følger én passende bevegelse i å kjenne etter, beskrive, undersøke eller ta imot. En speiling, stille selskap, privat undersøkelse eller det å følge en grense kan være nok uten et nytt spørsmål, en påført betydning eller krav om endring.",
+    "target": "La klientens egen fornemmelse vise hva som passer."
+  }
+},
  'empathic-refocusing': {
   "en": {
     "cues": [

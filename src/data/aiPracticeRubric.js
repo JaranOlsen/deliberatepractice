@@ -109,7 +109,7 @@ export const AI_ANCHORS = {
     1: 'Supplies the meaning of the felt sense, demands a shift or overrides the client’s choice to stop.',
     2: 'Invites inward attention but stacks directions, imposes a label or misses the client’s correction of fit.',
     3: 'Offers a relevant sensing or naming step, but only partly follows the whole unclear experience or the client’s checking.',
-    4: 'Offers one fitting step in the client’s sensing, naming or checking, with a small loss of specificity or choice.',
-    5: 'Supports the client’s own description of the whole unclear experience with one fitting invitation, following their checking or correction and allowing uncertainty, private words or stopping. Does not require bodily access or an emotional shift.'
+    4: "Follows the client’s actual sensing, description, checking or limit, with a small loss of specificity or choice.",
+    5: "Offers a precise, fitting response to this moment in sensing the whole situation, finding a handle, checking its fit or receiving what emerges. A short reflection, quiet company, accepting private words, correction or an expressed limit can fully fit without another question, inward instruction or check. Relevant invitations can also fit without a required permission formula; do not treat an invitation as a demand solely because the client has not requested it. Preserve partial fit, tentative words, mixed qualities and the exact limit expressed. A bodily movement does not let the therapist decide a phrase fits, and a known emotion need not be discarded because it is incomplete. Do not impose an interpretation, blame, a replacement image, a shift or every movement of a complete task. Bodily meaning of the whole situation distinguishes focusing from a generic body scan; do not demand a chest location, closed eyes, bodily access, a picture, disclosure, relief or a positive outcome in this next turn."
   }
 };

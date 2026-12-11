@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T11:48:03.896Z",
-  "revision": "2026-12-11-v18",
+  "generatedAt": "2026-12-11T12:07:53.115Z",
+  "revision": "2026-12-11-v19",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -20819,6 +20819,426 @@
       "no": {
         "statement": "[Mot slutten av timen; Sliten, rolig] Stille minutt. Så går jeg.",
         "response": "Vi har tid til det minuttet. Jeg blir her med deg mens vi avslutter."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Make the Norwegian uncertainty about sadness versus fear natural without changing the client’s unclear whole-situation experience. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-sara_01",
+      "order": 1,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Searching] When I think about coming home tonight, there's something there. I can't tell whether it's sad or scared.",
+        "response": "We don't have to choose a label yet. Would you like a quiet moment to sense how the whole idea of coming home tonight feels in your body?"
+      },
+      "no": {
+        "statement": "[Leter etter ord] Når jeg tenker på å komme hjem i kveld, er det noe der. Jeg vet ikke om det er tristhet eller frykt.",
+        "response": "Vi trenger ikke velge et følelsesord ennå. Vil du ha et stille øyeblikk til å kjenne hvordan hele tanken på å komme hjem i kveld kjennes i kroppen?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Preserve being left standing rather than merely standing; the client owns both the image and checking its fit. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tentative] It's like being left standing in a doorway. I don't know why that picture came.",
+        "response": "We don't need to explain the picture yet. When you set 'being left standing in a doorway' alongside what you feel, does it fit, or is there something you would change?"
+      },
+      "no": {
+        "statement": "[Forsiktig] Det er som å bli stående igjen i en døråpning. Jeg vet ikke hvorfor det bildet kom.",
+        "response": "Vi trenger ikke forklare bildet ennå. Når du holder «å bli stående igjen i en døråpning» sammen med det du kjenner, passer det, eller er det noe du vil endre?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Preserve as-if expecting someone within the client’s image rather than making the symbolic account a more settled literal description. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-sara_10",
+      "order": 10,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Reflective] A room with the light still on. That's closer than 'abandoned.' It feels like I'm still expecting someone.",
+        "response": "A room with the light still on, as if you are still expecting someone. Does that picture fit what you sense now, or is there something you would adjust?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Et rom der lyset fortsatt er på. Det er nærmere enn «forlatt». Det kjennes som om jeg fortsatt venter noen.",
+        "response": "Et rom der lyset fortsatt er på, som om du fortsatt venter noen. Passer det bildet med det du kjenner nå, eller er det noe du vil justere?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Not quite enough does not make sad wrong. Keep the valid part while inviting the felt sense of the whole rather than discarding the label. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_easy_01",
+      "order": 1,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Pauses] Making one cup of coffee. There's a feeling to that whole little job, but 'sad' isn't quite enough.",
+        "response": "Sad catches part of it. Would you like a moment to sense the whole experience of making that one cup, and see what further words, if any, fit?"
+      },
+      "no": {
+        "statement": "[Tar en pause] Å lage én kopp kaffe. Det er en følelse ved hele den lille oppgaven, men «trist» er ikke helt nok.",
+        "response": "Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne etter hele fornemmelsen av å lage den ene koppen og se om flere ord passer?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Forgot to say is not an unreported failure or missed opportunity to speak; preserve the client’s qualification and let fit guide revision. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_easy_05",
+      "order": 5,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Small nod] 'Unfinished sentence.' That seems closer. I'm not talking about something I forgot to say to her, though.",
+        "response": "An unfinished sentence, without meaning something you forgot to say to her. Take a moment to check that description against the feeling; it can change if it no longer fits."
+      },
+      "no": {
+        "statement": "[Nikker litt] «En uferdig setning.» Det virker nærmere. Men jeg mener ikke noe jeg glemte å si til henne.",
+        "response": "En uferdig setning, uten at det betyr noe du glemte å si til henne. Ta et øyeblikk og undersøk om beskrivelsen passer med fornemmelsen. Den kan endres hvis den ikke lenger passer."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Not just glad or guilty need not be a known mixture of those emotions. Let the client discover its quality. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_easy_06",
+      "order": 6,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Looking aside] When I think of going to the workshop tomorrow, I get something that isn't just glad or guilty. I'd like to know what it is.",
+        "response": "We can give that not-yet-clear sense some time. As you hold the whole prospect of going tomorrow, what description, if any, begins to fit?"
+      },
+      "no": {
+        "statement": "[Ser til siden] Når jeg tenker på å dra på verkstedet i morgen, kjenner jeg noe som ikke bare er glede eller skyld. Jeg vil gjerne vite hva det er.",
+        "response": "Vi kan gi den ennå uklare fornemmelsen litt tid. Når du kjenner på hele tanken om å dra dit i morgen, er det noen beskrivelse som begynner å passe?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Bring with me should remain bringing rather than the Norwegian ambiguity of not catching or understanding something. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_easy_08",
+      "order": 8,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Correcting] 'Heavy' isn't right for seeing Emma on Sunday. More like there's something I can't quite bring with me.",
+        "response": "Heavy wasn't the right word. Take your time with 'something I can't quite bring with me' and see whether that comes closer to the whole feeling of seeing Emma."
+      },
+      "no": {
+        "statement": "[Korrigerer] «Tungt» stemmer ikke med å se Emma på søndag. Mer som om det er noe jeg ikke helt får tatt med meg.",
+        "response": "Tungt var ikke riktig ord. Ta deg tid med «noe jeg ikke helt får tatt med meg», og kjenn om det kommer nærmere hele fornemmelsen av å se Emma."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Rejecting relief at Eva’s death does not reject every possible fit of relief. Receive the correction of meaning and let the client check what, if anything, the word still catches. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_moderate_02",
+      "order": 14,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Frowning] I said 'relief,' but now that sounds as if I'm relieved Eva died. That's not what I was trying to say.",
+        "response": "You do not mean relief that Eva died. As you sense what you were trying to describe, does “relief” still catch any of it?"
+      },
+      "no": {
+        "statement": "[Rynker pannen] Jeg sa «lettelse», men nå høres det ut som om jeg er lettet over at Eva døde. Det var ikke det jeg prøvde å si.",
+        "response": "Du mener ikke lettelse over at Eva døde. Når du kjenner etter det du prøvde å beskrive, fanger «lettelse» fortsatt noe av det?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Keep maybe tentative rather than declare the image definitely catches part of the experience; do not prescribe switching off as a solution. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_moderate_03",
+      "order": 15,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitates] An engine still running after the work is done. Maybe. But that makes it sound like I just need switching off.",
+        "response": "Something about the image may fit, but it also suggests “just switching off”. We can let the image change as you check it against the sense itself."
+      },
+      "no": {
+        "statement": "[Nøler] En motor som fortsatt går etter at arbeidet er ferdig. Kanskje. Men det høres ut som om jeg bare trenger å slås av.",
+        "response": "Noe ved bildet passer kanskje, men det antyder også «bare å slås av». Vi kan la bildet endre seg mens du undersøker om det passer med selve fornemmelsen."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "A reported shoulder change is not proof that a phrase fits or is true. Recognize the sequence and let the client choose what to attend to. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_moderate_04",
+      "order": 16,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Pauses] My shoulders relax a bit when I say 'not on duty.' But then I feel wrong for saying it.",
+        "response": "Your shoulders relaxed a little with those words, and then saying them felt wrong. Which part would you like to give space to first, without having to settle the other?"
+      },
+      "no": {
+        "statement": "[Tar en pause] Skuldrene slipper litt når jeg sier «ikke på vakt». Men så kjennes det galt å si det.",
+        "response": "Skuldrene slapp litt med de ordene, og så kjentes det galt å si dem. Hvilken del vil du gi plass til først, uten at vi må ordne den andre?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Do not turn no harder into no pulling at all or require another check before respecting the expressed limit. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_moderate_07",
+      "order": 19,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] A loose thread. No, not loose. A thread with nobody at the other end. I don't want to pull it any harder.",
+        "response": "“A thread with nobody at the other end.” You do not want to pull any harder. We can leave it there without asking for more."
+      },
+      "no": {
+        "statement": "[Lavt] En løs tråd. Nei, ikke løs. En tråd uten noen i den andre enden. Jeg vil ikke trekke hardere i den.",
+        "response": "«En tråd uten noen i den andre enden.» Du vil ikke trekke hardere. Vi kan la det være der uten å be om mer."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Preserve slightly rather than intensify the handle; a felt sense need not be forced into a prescribed chest location. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_moderate_08",
+      "order": 20,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Reflective] I was trying to find something in my chest. But the whole thing is more like being slightly out of step with the day.",
+        "response": "We don't have to locate it in your chest. Does 'slightly out of step with the day' fit the experience as a whole, or is there something you would change?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg prøvde å finne noe i brystet. Men det hele er mer som å være litt i utakt med dagen.",
+        "response": "Vi trenger ikke finne det i brystet. Passer «litt i utakt med dagen» med hele opplevelsen, eller er det noe du vil endre?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "A specific qualification about leaving her chair untouched does not rule out every connection to furniture; keep the client’s symbolic meaning open. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_moderate_10",
+      "order": 22,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slowly] 'A place kept for her.' That feels closer. But it's not about leaving her chair untouched; I've moved the furniture.",
+        "response": "A place kept for her, without meaning that her chair must stay untouched. Take a moment with your phrase and see what in the whole feeling it captures."
+      },
+      "no": {
+        "statement": "[Langsomt] «En plass som holdes av til henne.» Det kjennes nærmere. Men det handler ikke om å la stolen hennes stå urørt. Jeg har flyttet på møblene.",
+        "response": "En plass som holdes av til henne, uten at det betyr at stolen hennes må stå urørt. Ta et øyeblikk med formuleringen din og kjenn hva den fanger i hele fornemmelsen."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Use Norwegian tyngde for the felt quality of a weight rather than vekt, which can suggest a scale or numerical weight. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_hard_01",
+      "order": 25,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded] If I say it feels like a weight, you'll call it grief. I'm trying to find out what it is, not have you name it for me.",
+        "response": "I won't turn your description into a label. If you want to continue, we can stay with the whole sense you are trying to find and let you decide which words fit."
+      },
+      "no": {
+        "statement": "[Avventende] Hvis jeg sier at det kjennes som en tyngde, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.",
+        "response": "Jeg skal ikke gjøre beskrivelsen din til en merkelapp. Hvis du vil fortsette, kan vi bli ved hele fornemmelsen du prøver å få tak i, og la deg avgjøre hvilke ord som passer."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Keep control of the client’s eyes with the client; no closed eyes or search of the chest is required. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_hard_02",
+      "order": 26,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firmly] I don't want to close my eyes or search my chest. I do want to understand this odd feeling when the phone rings and it isn't Eva.",
+        "response": "Your eyes can stay open, and we can leave your chest out of it. Would it suit you to take a moment with the whole experience of that ring, and see what words come without forcing them?"
+      },
+      "no": {
+        "statement": "[Bestemt] Jeg vil ikke lukke øynene eller lete i brystet. Jeg vil forstå denne rare følelsen når telefonen ringer og det ikke er Eva.",
+        "response": "Du kan ha øynene åpne, og vi lar brystet være. Vil det passe å ta et øyeblikk med hele opplevelsen av den ringingen og kjenne hvilke ord som kommer, uten å presse dem frem?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Do not introduce an unreported question of blame or declare a closer fit the client has not clearly claimed; receive the correction and remaining mismatch. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_hard_03",
+      "order": 27,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Correcting] Not an empty chair. I was the one left standing while everyone else got back to their lives. But even that isn't quite it.",
+        "response": "Let's leave the empty chair behind. Your own 'left standing' is not quite it either. We can give what it still misses some time."
+      },
+      "no": {
+        "statement": "[Korrigerer] Ikke en tom stol. Det var jeg som ble stående igjen mens alle andre gikk tilbake til livene sine. Men selv det er ikke helt riktig.",
+        "response": "La oss legge den tomme stolen bort. Ditt eget «å bli stående igjen» er heller ikke helt riktig ennå. Vi kan gi det som fortsatt mangler litt tid."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "A mixed fit is not automatically a wrong handle to fix or a positive outcome to celebrate. Make room for the two explicitly reported qualities. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_hard_07",
+      "order": 31,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Searching, tense] 'Free' is the word that came. Don't congratulate me. When I check it, there's something awful about the fit, and something right.",
+        "response": "I won’t turn “free” into good news. Would you like a moment to sense how that word fits, with both what feels awful and what feels right?"
+      },
+      "no": {
+        "statement": "[Leter etter ord, anspent] «Fri» var ordet som kom. Ikke gratuler meg. Når jeg kjenner etter, er det noe vondt ved at det passer, og noe riktig.",
+        "response": "Jeg skal ikke gjøre «fri» til en god nyhet. Vil du ha et øyeblikk til å kjenne hvordan ordet passer, med både det vonde og det som kjennes riktig?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Not naming the whole does not mean the entire experience is unnamed or the existing understanding is false. Invite the implicit remainder. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_hard_10",
+      "order": 34,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dryly] I know the clever answer: love and exhaustion can both be true. I believe that. But it hasn't named the whole thing I carry from those months.",
+        "response": "Those words can be true without naming the whole of what you carry. Would you like to sense what remains unnamed and see whether a description comes?"
+      },
+      "no": {
+        "statement": "[Tørt] Jeg vet det kloke svaret: Kjærlighet og slitenhet kan begge være sanne. Jeg tror på det. Men det har ikke satt ord på alt jeg bærer med meg fra de månedene.",
+        "response": "De ordene kan være sanne uten å sette ord på alt du bærer med deg. Vil du kjenne etter det som fortsatt mangler ord, og se om en beskrivelse kommer?"
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Tender versus miserable is not a client verdict of right versus wrong feelings. Preserve the actual uncertainty without adding moral judgment. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_hard_11",
+      "order": 35,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slowly] 'Still listening for her.' That catches it. And now I don't know whether it's tender or miserable, and I don't want to have to choose.",
+        "response": "You don't have to choose between tender and miserable. We can give the whole feel of 'still listening for her' a quiet moment without sorting it into one feeling."
+      },
+      "no": {
+        "statement": "[Langsomt] «Å fortsatt lytte etter henne.» Det fanger det. Og nå vet jeg ikke om det er ømt eller vondt, og jeg vil ikke måtte velge.",
+        "response": "Du trenger ikke velge mellom ømt og vondt. Vi kan gi hele fornemmelsen av «å fortsatt lytte etter henne» et stille øyeblikk uten å sortere den til én følelse."
+      }
+    },
+    {
+      "skillId": "experiential-focusing",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-experiential-focusing",
+      "reviewFocus": "Allow receiving the reported movement without requiring a further inventory of what changed or assigning significance at home. Independent clinical approval remains pending.",
+      "id": "dp_experiential-focusing_case-arne_hard_12",
+      "order": 36,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady, a little wary] Something moved when I said that. Don't make it a turning point. It might be different when I go home.",
+        "response": "We won't call it a turning point. If you'd like, we can give this moment a little space without deciding what it will mean at home."
+      },
+      "no": {
+        "statement": "[Stødig, litt avventende] Noe beveget seg da jeg sa det. Ikke gjør det til et vendepunkt. Det kan være annerledes når jeg kommer hjem.",
+        "response": "Vi skal ikke kalle det et vendepunkt. Hvis du vil, kan vi gi dette øyeblikket litt plass uten å bestemme hva det vil bety hjemme."
       }
     }
   ],
