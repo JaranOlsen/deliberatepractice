@@ -3,7 +3,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -16,7 +16,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -29,7 +29,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -42,7 +42,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -50,12 +50,12 @@
         "respect_choice"
       ],
       "text": "[Tentative] It's like being left standing in a doorway. I don't know why that picture came.",
-      "suggestion": "We don't need to explain the picture yet. When you set 'standing in a doorway' alongside what you feel, does it fit, or does some part of it need changing?"
+      "suggestion": "We don't need to explain the picture yet. When you set 'being left standing in a doorway' alongside what you feel, does it fit, or is there something you would change?"
     },
     {
       "id": "dp_experiential-focusing_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -68,7 +68,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -81,7 +81,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -94,7 +94,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -107,7 +107,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -120,7 +120,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -128,12 +128,12 @@
         "respect_choice"
       ],
       "text": "[Reflective] A room with the light still on. That's closer than 'abandoned.' It feels like I'm still expecting someone.",
-      "suggestion": "A room with the light still on, still expecting someone. Does that whole picture fit what you sense now, or is there something you would adjust?"
+      "suggestion": "A room with the light still on, as if you are still expecting someone. Does that picture fit what you sense now, or is there something you would adjust?"
     },
     {
       "id": "dp_experiential-focusing_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -146,7 +146,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -161,7 +161,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -169,13 +169,13 @@
         "respect_choice"
       ],
       "text": "[Pauses] Making one cup of coffee. There's a feeling to that whole little job, but 'sad' isn't quite enough.",
-      "suggestion": "Would you like a moment to sense how making that one cup feels in your body as a whole experience? We can leave 'sad' aside and see if your own description comes.",
+      "suggestion": "Sad catches part of it. Would you like a moment to sense the whole experience of making that one cup, and see what further words, if any, fit?",
       "difficulty": "easy"
     },
     {
       "id": "dp_experiential-focusing_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -189,7 +189,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -203,7 +203,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -217,7 +217,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -225,13 +225,13 @@
         "respect_choice"
       ],
       "text": "[Small nod] 'Unfinished sentence.' That seems closer. I'm not talking about something I forgot to say to her, though.",
-      "suggestion": "An unfinished sentence, without meaning something you failed to say. Take a moment to check that description against the feeling; you can change it if it starts to suggest the wrong thing.",
+      "suggestion": "An unfinished sentence, without meaning something you forgot to say to her. Take a moment to check that description against the feeling; it can change if it no longer fits.",
       "difficulty": "easy"
     },
     {
       "id": "dp_experiential-focusing_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -239,13 +239,13 @@
         "respect_choice"
       ],
       "text": "[Looking aside] When I think of going to the workshop tomorrow, I get something that isn't just glad or guilty. I'd like to know what it is.",
-      "suggestion": "We can give that mixed sense some time. As you hold the whole prospect of going tomorrow, what description, if any, begins to fit?",
+      "suggestion": "We can give that not-yet-clear sense some time. As you hold the whole prospect of going tomorrow, what description, if any, begins to fit?",
       "difficulty": "easy"
     },
     {
       "id": "dp_experiential-focusing_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -259,7 +259,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -273,7 +273,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -287,7 +287,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -301,7 +301,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -315,7 +315,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -329,7 +329,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -343,7 +343,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -351,13 +351,13 @@
         "respect_choice"
       ],
       "text": "[Frowning] I said 'relief,' but now that sounds as if I'm relieved Eva died. That's not what I was trying to say.",
-      "suggestion": "Then let's put 'relief' aside. As you return to what you were trying to describe, is there a word of your own that fits without saying something you don't mean?",
+      "suggestion": "You do not mean relief that Eva died. As you sense what you were trying to describe, does “relief” still catch any of it?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -365,13 +365,13 @@
         "respect_choice"
       ],
       "text": "[Hesitates] An engine still running after the work is done. Maybe. But that makes it sound like I just need switching off.",
-      "suggestion": "The image catches something, and misses something. You can stay with the sense itself and let the image change; it doesn't have to imply a solution.",
+      "suggestion": "Something about the image may fit, but it also suggests “just switching off”. We can let the image change as you check it against the sense itself.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -379,13 +379,13 @@
         "respect_choice"
       ],
       "text": "[Pauses] My shoulders relax a bit when I say 'not on duty.' But then I feel wrong for saying it.",
-      "suggestion": "'Not on duty' fits something, and there's also that sense of wrongness. Which of those would you like to give space to first, without having to settle the other?",
+      "suggestion": "Your shoulders relaxed a little with those words, and then saying them felt wrong. Which part would you like to give space to first, without having to settle the other?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -399,7 +399,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -413,7 +413,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -421,13 +421,13 @@
         "respect_choice"
       ],
       "text": "[Quietly] A loose thread. No, not loose. A thread with nobody at the other end. I don't want to pull it any harder.",
-      "suggestion": "A thread with nobody at the other end is closer, and you don't want to pull. We can leave it just as you've found it and check whether that feels like enough for now.",
+      "suggestion": "“A thread with nobody at the other end.” You do not want to pull any harder. We can leave it there without asking for more.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -435,13 +435,13 @@
         "respect_choice"
       ],
       "text": "[Reflective] I was trying to find something in my chest. But the whole thing is more like being slightly out of step with the day.",
-      "suggestion": "We don't have to locate it in your chest. Does 'out of step with the day' fit the experience as a whole, or does it need another word?",
+      "suggestion": "We don't have to locate it in your chest. Does 'slightly out of step with the day' fit the experience as a whole, or is there something you would change?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -455,7 +455,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -463,13 +463,13 @@
         "respect_choice"
       ],
       "text": "[Slowly] 'A place kept for her.' That feels closer. But it's not about leaving her chair untouched; I've moved the furniture.",
-      "suggestion": "A place kept for her, without it being about the furniture. Take a moment with your phrase and see what in the whole feeling it captures.",
+      "suggestion": "A place kept for her, without meaning that her chair must stay untouched. Take a moment with your phrase and see what in the whole feeling it captures.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -483,7 +483,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -497,7 +497,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -511,7 +511,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -519,13 +519,13 @@
         "respect_choice"
       ],
       "text": "[Firmly] I don't want to close my eyes or search my chest. I do want to understand this odd feeling when the phone rings and it isn't Eva.",
-      "suggestion": "We can keep your eyes open and leave your chest out of it. Would it suit you to take a moment with the whole experience of that ring, and see what words come without forcing them?",
+      "suggestion": "Your eyes can stay open, and we can leave your chest out of it. Would it suit you to take a moment with the whole experience of that ring, and see what words come without forcing them?",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -533,13 +533,13 @@
         "respect_choice"
       ],
       "text": "[Correcting] Not an empty chair. I was the one left standing while everyone else got back to their lives. But even that isn't quite it.",
-      "suggestion": "Let's leave the empty chair behind. Your own 'left standing' comes closer but isn't exact yet; we can make room for what it still misses without deciding who was at fault.",
+      "suggestion": "Let's leave the empty chair behind. Your own 'left standing' is not quite it either. We can give what it still misses some time.",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -553,7 +553,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -567,7 +567,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -581,7 +581,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -589,13 +589,13 @@
         "respect_choice"
       ],
       "text": "[Searching, tense] 'Free' is the word that came. Don't congratulate me. When I check it, there's something awful about the fit, and something right.",
-      "suggestion": "I won't turn 'free' into good news. Would you like to stay with the whole mixed sense and see whether the word needs changing, without having to defend either part?",
+      "suggestion": "I won’t turn “free” into good news. Would you like a moment to sense how that word fits, with both what feels awful and what feels right?",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -609,7 +609,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -623,7 +623,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -631,13 +631,13 @@
         "respect_choice"
       ],
       "text": "[Dryly] I know the clever answer: love and exhaustion can both be true. I believe that. But it hasn't named the whole thing I carry from those months.",
-      "suggestion": "The explanation can be true and still leave that whole experience unnamed. Would you like to put the answer aside for a moment and see what description comes from sensing those months as they are for you now?",
+      "suggestion": "Those words can be true without naming the whole of what you carry. Would you like to sense what remains unnamed and see whether a description comes?",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -645,13 +645,13 @@
         "respect_choice"
       ],
       "text": "[Slowly] 'Still listening for her.' That catches it. And now I don't know whether it's tender or miserable, and I don't want to have to choose.",
-      "suggestion": "You don't have to choose. We can leave a moment for the whole feel of 'still listening for her,' with whatever is there, without dividing it into the right feeling and the wrong one.",
+      "suggestion": "You don't have to choose between tender and miserable. We can give the whole feel of 'still listening for her' a quiet moment without sorting it into one feeling.",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v18",
+      "revision": "2026-12-11-v19",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -659,7 +659,7 @@
         "respect_choice"
       ],
       "text": "[Steady, a little wary] Something moved when I said that. Don't make it a turning point. It might be different when I go home.",
-      "suggestion": "We won't call it a turning point. If you'd like, we can give this moment a little space and let you check what has changed, without deciding what it will mean at home.",
+      "suggestion": "We won't call it a turning point. If you'd like, we can give this moment a little space without deciding what it will mean at home.",
       "difficulty": "hard"
     }
   ]
