@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Nora · Work and belonging",
   "orientation": "Twelve linked moments about exclusion, valued work and having a voice. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "Nora notices a clearer wish within the anger.",
       "prompt": "Help her name what she wants to keep.",
       "text": "[Quietly] The anger has a clearer point now: I want to present my own work.",
-      "suggestion": "What do you want to keep about that clearer wish?"
+      "suggestion": "The anger has a clearer point now: wanting to present your own work. What feels different about that clarity?"
     },
     {
       "id": "mastery_nora_easy_12",

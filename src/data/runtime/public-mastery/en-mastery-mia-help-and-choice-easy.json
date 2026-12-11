@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -148,10 +148,10 @@
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "bridge": "Mia notices words she wants to keep.",
-      "prompt": "Help her name what those words capture.",
+      "bridge": "Mia finds words that distinguish help with carrying from help with deciding.",
+      "prompt": "Recognize the distinction in the words she has found.",
       "text": "[Thoughtful] I found the words: I need help with carrying, not deciding.",
-      "suggestion": "Do those words capture what you want to keep from today?"
+      "suggestion": "You found words for the distinction: help with carrying, without handing over the deciding."
     },
     {
       "id": "mastery_mia_easy_12",

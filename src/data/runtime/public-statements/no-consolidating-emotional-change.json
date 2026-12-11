@@ -3,7 +3,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -15,7 +15,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -27,7 +27,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -39,43 +39,43 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Usikkert] Skuldrene mine sank da jeg sluttet å kalle meg patetisk. Det kommer sikkert tilbake i kveld.",
-      "suggestion": "Skuldrene dine sank da du sluttet å kalle deg patetisk. Det skjedde her, selv om kvelden er usikker; du trenger ikke holde fast i det hele tiden."
+      "suggestion": "Du merket en endring i skuldrene da du sluttet å bruke den merkelappen. Vi trenger ikke vite hvordan kvelden blir for å legge merke til det øyeblikket."
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Overrasket] Jeg sa at jeg trengte at han lyttet, og jeg unnskyldte meg ikke med en gang. Det kjentes annerledes.",
-      "suggestion": "Et øyeblikk kunne behovet ditt stå der uten en unnskyldning. Hva var annerledes med å la det få plass?"
+      "suggestion": "Du sa at du trengte at han lyttet, uten å unnskylde deg med en gang. Hva var annerledes med det øyeblikket?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg føler meg ikke klar for å date. Men når jeg sier det, høres det ikke ut som å gi opp lenger.",
-      "suggestion": "Å ikke være klar kjennes mer som å vite hvor du er, enn som å gi opp. Hva vil du ta med deg fra det?"
+      "suggestion": "Å si at du ikke er klar, høres ikke lenger ut som å gi opp. Hva er annerledes i hvordan du hører det nå?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -87,31 +87,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Med tårer] Jeg ønsker fortsatt at han skal komme tilbake. Jeg vil bare ikke forlate meg selv mens jeg venter.",
-      "suggestion": "Ønsket er fortsatt der, og du ønsker også å være på din egen side. Hva betyr «ikke forlate meg selv» for deg i kveld?"
+      "suggestion": "Ønsket om at han skal komme tilbake er fortsatt der, sammen med ønsket om å ikke forlate deg selv mens du venter. Hva betyr det for deg å ikke forlate deg selv?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksomt] Sinnet kjennes ikke slemt nå. Det forteller meg at det gjorde vondt å bli oversett.",
-      "suggestion": "Sinnet hjelper deg å kjenne igjen det vonde, fremfor å bevise at du er slem. Hva kjennes viktig med den endringen?"
+      "suggestion": "Sinnet kjennes ikke slemt nå; du hører det som et uttrykk for at det gjorde vondt å bli oversett. Hva kjennes annerledes med det?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -123,7 +123,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -135,33 +135,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sukker] Ingenting kjennes løst. Men jeg forstår litt bedre hvorfor kveldene er vanskelige.",
-      "suggestion": "Ingenting er løst, og kveldene gir litt mer mening. Hva har du forstått som du vil at vi skal ta vare på?"
+      "suggestion": "Ingenting kjennes løst, og du forstår kveldene litt bedre. Hva, om noe, vil du ta med deg fra den forståelsen?"
     }
   ],
   "case-michael": [
     {
       "id": "dp_consolidating-emotional-change_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Det var flaut å bli rettet. Det gjorde meg ikke ubrukelig.",
-      "suggestion": "Her merket du at det var flaut uten å gjøre det til en dom om at du var ubrukelig. Vi kan gi den forskjellen plass."
+      "suggestion": "Du syntes det var flaut å bli rettet, og du kan si at det ikke gjorde deg ubrukelig. Vi kan gi den forskjellen plass."
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -173,7 +173,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -185,7 +185,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -197,31 +197,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Nølende] Å be om et minutt hørtes bedre ut enn å beordre henne til å stoppe.",
-      "suggestion": "Hva fikk du sagt annerledes med den beskjeden?"
+      "suggestion": "Å be om et minutt høres bedre ut for deg enn å beordre henne til å stoppe. Hva høres bedre ut ved å be på den måten?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lettet] Jeg lot setningen stå uten å bevise at jeg hadde rett.",
-      "suggestion": "Hva hjalp deg å la ordene stå uten å måtte bevise at du hadde rett?"
+      "suggestion": "Du lot setningen stå uten å bevise at du hadde rett. Hva merker du ved at du gjorde det?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -233,7 +233,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -245,7 +245,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -257,19 +257,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Lavt] Pappas stemme er der fortsatt. Jeg trengte ikke bli med på den denne gangen.",
-      "suggestion": "Hva endret seg i hvordan du svarte den stemmen?"
+      "text": "[Lavt] Pappas stemme er der fortsatt. Jeg trengte ikke å stemme i denne gangen.",
+      "suggestion": "Du merket at pappas stemme kunne være der uten at du måtte stemme i. Hvordan er den forskjellen for deg?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -281,7 +281,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -295,31 +295,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Overrasket] Jeg stoppet, og du ventet fortsatt. Jeg trengte ikke fylle pausen.",
-      "suggestion": "Denne gangen tok du en pause og merket at jeg fortsatt lyttet. Du trengte ikke fylle stillheten."
+      "suggestion": "Du tok en pause, jeg ventet, og du merket at du ikke trengte å fylle den pausen."
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Å ville være med dem høres mindre dumt ut her.",
-      "suggestion": "Hva gjør det lettere å høre det ønsket her?"
+      "suggestion": "Ønsket om å bli med høres mindre dumt ut her. Hva er annerledes med hvordan du hører det ønsket?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -331,7 +331,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -343,7 +343,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -355,7 +355,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -367,19 +367,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Det såret å bli holdt utenfor. Det beviser ikke at jeg ikke hører til noe sted.",
-      "suggestion": "Hva hjelper deg å skille den vonde opplevelsen fra følelsen av at du ikke hører til noe sted?"
+      "suggestion": "Du kan kjenne at det såret å bli holdt utenfor uten å ta det som bevis på at du ikke hører til noe sted. Hvordan er det å merke den forskjellen?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -391,31 +391,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Nølende] Å be om et mindre spørsmål fungerte bedre enn å late som jeg visste.",
-      "suggestion": "Hva ga den beskjeden deg?"
+      "suggestion": "Hva fungerte bedre med å be om et mindre spørsmål?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg hørte hvor hard jeg var. Jeg trengte ikke svare meg selv slik.",
-      "suggestion": "Hvilke mildere ord kjentes troverdige, om så bare litt?"
+      "suggestion": "Du hørte hvor hard du var mot deg selv, og merket at du ikke måtte svare deg selv slik. Hvordan er det å ha den muligheten?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -427,7 +427,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -441,46 +441,46 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksomt] «Jeg ønsket selskap» høres mindre strengt ut enn «jeg er masete».",
-      "suggestion": "«Jeg ønsket selskap» lar deg høre ønsket uten det harde i «jeg er masete». Det er forskjellen i betydning du merket.",
+      "suggestion": "«Jeg ønsket selskap» høres mindre hardt ut for deg enn «jeg er masete».",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Mykt] Jeg kan si at jeg var sliten uten å ta bort kjærligheten.",
-      "suggestion": "Hvordan ville du si det med dine egne ord, så både kjærligheten og slitenheten får plass?",
+      "suggestion": "Du kan si at du var sliten uten å ta bort kjærligheten. Hva kjennes annerledes ved å kunne si begge deler?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Overrasket] Et øyeblikk har jeg ikke dårlig samvittighet for den latteren.",
-      "suggestion": "Kan vi legge merke til hva som gir rom for gleden akkurat nå?",
+      "suggestion": "Et øyeblikk hadde du ikke dårlig samvittighet for den latteren. Hvordan var det for deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -493,7 +493,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -506,7 +506,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -519,7 +519,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -532,7 +532,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -545,20 +545,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Usikkert] Dette er tydeligere her. Kvelden kan bli annerledes.",
-      "suggestion": "Vi trenger ikke love noe om kvelden. Hva har du forstått her som du vil ta med deg?",
+      "suggestion": "Noe er tydeligere her, selv om kvelden er usikker. Er det noe ved den tydeligheten du vil ta med deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -571,98 +571,98 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sukker] Ingenting er løst, men jeg er mindre sint på meg selv.",
-      "suggestion": "Hva hjalp deg å være litt mindre streng med deg selv?",
+      "suggestion": "Hva merker du ved å være mindre sint på deg selv?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg vil huske at hvile var et behov, ikke et svik.",
-      "suggestion": "Er «hvile var et behov» de ordene du vil ta med deg fra i dag?",
+      "suggestion": "Er «hvile var et behov, ikke et svik» ordene du vil ta med deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksomt] Jeg kan innrømme at stillheten var god. Jeg savner henne fortsatt i den.",
-      "suggestion": "Stillheten kunne være god, og du savnet fortsatt Eva i den. Du fant rom til å sette ord på begge deler uten at det ene opphevet det andre.",
+      "suggestion": "Du kan si at stillheten var god, og at du fortsatt savner Eva i den. Begge deler kan få være med i det du sier nå.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Nølende] «Sliten og glad i henne» passer. Jeg vet ikke om Emma ville forstått.",
-      "suggestion": "Det passer her. Kan vi gi dine ord plass før vi bestemmer hva du skal si til Emma?",
+      "suggestion": "Ordene passer for deg, samtidig som du er usikker på om Emma ville forstått. Vi kan legge merke til det uten å bestemme hva du skal si til henne.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Gleden på verkstedet trenger ikke bety å holde Eva utenfor. Det kjennes nytt.",
-      "suggestion": "Hva har hjulpet gleden og tilknytningen til henne å få plass ved siden av hverandre?",
+      "suggestion": "Du kan ha glede av verkstedet uten at det må bety at Eva holdes utenfor. Hva er nytt med den muligheten for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Mykt] Sinnet gir mer mening. Jeg liker det fortsatt ikke.",
-      "suggestion": "Å forstå det krever ikke at du liker det. Hva har du lært om det sinnet ba om?",
+      "suggestion": "Sinnet gir mer mening for deg, og du liker det fortsatt ikke. Hva forstår du annerledes ved det nå?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lite smil] Jeg ba om selskap uten å unnskylde meg. Det blir vanskeligere utenfor.",
-      "suggestion": "Hva var annerledes i den forespørselen her? Vi kan holde det lite nok til å kjenne igjen utenfor.",
+      "suggestion": "Du ba om selskap uten å unnskylde deg, samtidig som du regner med at det blir vanskeligere utenfor. Hvordan var den forespørselen for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -675,7 +675,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -688,20 +688,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sukker] Jeg er fortsatt ensom. Men å trenge noen høres ikke like flaut ut.",
-      "suggestion": "Ensomheten er igjen; dommen har blitt litt mildere. Hvordan ville du sette ord på forskjellen?",
+      "suggestion": "Du er fortsatt ensom, og å trenge noen høres ikke like flaut ut. Hvordan ville du beskrive den forskjellen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -714,7 +714,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -727,7 +727,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -740,7 +740,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -753,20 +753,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Bestemt] Jeg kan sette ord på lettelsen. Ikke gjør det til bevis på at jeg har akseptert døden hennes.",
-      "suggestion": "Du har funnet ord for lettelsen. Vi kan anerkjenne det uten å gjøre det til en dom over om du har akseptert Evas død.",
+      "suggestion": "Du kan sette ord på lettelsen uten å gjøre det til et bevis på at du har akseptert Evas død.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -779,20 +779,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Oppmerksom] Jeg ba om selskap her. Det betyr ikke at jeg kan gjøre det med Emma.",
-      "suggestion": "Her og med Emma er forskjellig. Hva viste denne forespørselen deg, uten at vi gjør den til et krav hjemme?",
+      "suggestion": "Du ba om selskap her. Vi trenger ikke ta det som bevis på at du kan be Emma om det samme.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -805,33 +805,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Tørt] En liten god ettermiddag. Ikke et vendepunkt.",
-      "suggestion": "En liten god ettermiddag. Hva betydde noe for deg den ettermiddagen, uten at vi gjør mer ut av den enn den var?",
+      "suggestion": "En liten, god ettermiddag, uten at vi trenger å kalle den et vendepunkt.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg kunne si nei uten å forklare alt. Det er nyttig, men jeg føler meg fortsatt klønete.",
-      "suggestion": "Det kjennes fortsatt uvant, og du merket at du kunne velge. Hvilken del av valget er nyttig å ta vare på?",
+      "suggestion": "Muligheten til å si nei uten å forklare alt kjennes nyttig, og du føler deg fortsatt klønete. Er det noe ved den muligheten du vil ta vare på?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -844,20 +844,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Usikkert] Ordene passet et minutt. Så hørtes de lånt ut igjen.",
-      "suggestion": "Kan vi merke hva som passet det minuttet, og la delen som høres lånt ut, være åpen?",
+      "suggestion": "De passet et minutt, og så hørtes de lånt ut igjen. Vi kan legge merke til begge øyeblikkene uten å bestemme at ordene må være riktige for deg.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -870,33 +870,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Oppmerksom] Jeg er fortsatt trist. Jeg føler bare ikke at jeg må forklare det til alle.",
-      "suggestion": "Tristheten blir igjen, med mer valgfrihet om å dele den. Hva kjennes viktig med det valget?",
+      "suggestion": "Tristheten er der fortsatt, men du føler ikke at du må forklare den til alle. Hva er annerledes med det for deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Nølende] Å velge kåpen nå kjennes annerledes enn å love for alltid.",
-      "suggestion": "Hva gjør «nå» mulig for deg?",
+      "text": "[Nølende] Å velge å beholde kåpen foreløpig kjennes annerledes enn å love for alltid.",
+      "suggestion": "Hva gjør «foreløpig» mulig for deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -911,20 +911,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Ettertenksom] Jeg kan si at jeg savner tegningen uten å kalle meg utakknemlig.",
-      "suggestion": "Savnet etter å tegne kan få plass uten å bli en dom om at du er utakknemlig. Det er det du begynner å legge merke til.",
+      "text": "[Ettertenksom] Jeg kan si at jeg savner å tegne uten å kalle meg utakknemlig.",
+      "suggestion": "Du kan si at du savner å tegne uten å kalle deg utakknemlig. Det er den forskjellen du setter ord på.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -937,7 +937,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -950,20 +950,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Lettet] Jeg kan være glad for at Alex hjelper, og ville bestemme selv.",
+      "text": "[Lettet] Jeg kan være glad for at Alex hjelper, og samtidig ville ha et ord med i laget.",
       "suggestion": "Hva hjalp deg å gi begge deler plass?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -976,20 +976,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg sa at jeg var sint, og vi trengte ikke gjøre det større.",
-      "suggestion": "Hva var hjelpsomt ved å gi sinnet akkurat så mye plass?",
+      "suggestion": "Du sa at du var sint, og vi trengte ikke gjøre det større. Hvordan var det for deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1002,98 +1002,98 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Mykt] Tristheten er her fortsatt, men jeg er mindre alene med den.",
-      "suggestion": "Hva ved samtalen hjalp deg å føle deg mindre alene?",
+      "suggestion": "Tristheten er her fortsatt, og du er mindre alene med den. Hvordan er den forskjellen for deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg fant ordene: Jeg trenger hjelp med å bære, ikke bestemme.",
-      "suggestion": "Fanger de ordene det du vil ta med deg fra i dag?",
+      "suggestion": "Du fant ord for forskjellen: hjelp med å bære, uten å overlate avgjørelsene til andre.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg la merke til et godt øyeblikk uten å bruke det til å benekte de vanskelige.",
-      "suggestion": "Hvordan fikk det gode øyeblikket plass sammen med de vanskelige?",
+      "suggestion": "Du la merke til et godt øyeblikk uten å bruke det til å benekte de vanskelige. Hva var annerledes med å ha begge deler med i bildet?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lettet] At vi stoppet da jeg ba om det, gjorde det lettere å si hva jeg trengte.",
-      "suggestion": "Hva vil du at vi skal huske om det tempoet neste gang?",
+      "suggestion": "At vi stoppet da du ba om det, gjorde det lettere å si hva du trengte. Det er den forskjellen du merket.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Stødig] Jeg trenger ikke forklare alt for at ønsket mitt skal telle.",
-      "suggestion": "Hva hjalp deg å kjenne at ønsket kunne stå for seg selv?",
+      "text": "[Stødig] Jeg trenger ikke forklare alt for at det jeg ber om skal telle.",
+      "suggestion": "Du trenger ikke forklare alt for at det du ber om skal telle. Hva er annerledes med å forstå det slik?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Ettertenksom] Jeg fant et ønske under sinnet. Jeg liker fortsatt ikke hvordan jeg sa det.",
-      "suggestion": "Ønsket er tydeligere nå, og du vil fortsatt se på hvordan du sa det. Å finne ønsket betyr ikke at du må være fornøyd med alt ved måten det kom frem på.",
+      "text": "[Ettertenksom] Jeg fant noe jeg ville be om under sinnet. Jeg liker fortsatt ikke hvordan jeg sa det.",
+      "suggestion": "Du fant noe du ville be om under sinnet, og liker fortsatt ikke hvordan du sa det. Å finne det du ville be om betyr ikke at du må være fornøyd med måten det kom frem på.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg kan trenge Alex og likevel ville at han venter på svaret mitt.",
-      "suggestion": "Hva hjalp deg å gi både behovet og svaret ditt plass?",
+      "suggestion": "Du kan trenge Alex og samtidig ville at han venter på svaret ditt. Hva er annerledes med å se begge deler sammen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1106,7 +1106,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1119,20 +1119,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Trist, roligere] Ingenting ved tegningen endret seg. Jeg sluttet å krangle med hvor mye jeg savner den.",
-      "suggestion": "Hva hjalp deg å høre savnet uten å måtte argumentere det bort?",
+      "suggestion": "Tegningen er ikke endret, og du sluttet å krangle med hvor mye du savner den. Hvordan er den forskjellen for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1158,20 +1158,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg er fortsatt usikker, men mindre sint på meg selv for å ikke vite.",
-      "suggestion": "Hva gjorde dommen over å ikke vite mildere?",
+      "suggestion": "Usikkerheten er der fortsatt, men du er mindre sint på deg selv for å ikke vite. Hva kjennes annerledes med det?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1184,20 +1184,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig] Jeg sa stopp før jeg var helt utslitt. Det kjentes annerledes.",
-      "suggestion": "Hva hjalp deg å merke og si fra om grensen tidligere?",
+      "suggestion": "Du sa stopp før du var helt utslitt. Hva kjentes annerledes med det øyeblikket?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1210,7 +1210,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1223,98 +1223,98 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg fant det jeg ville be om. Jeg har ikke funnet en vennlig måte å spørre på ennå.",
-      "suggestion": "Du fant det du ville be om. Hvordan du vil si det, er fortsatt uferdig; det ene steget trenger ikke fullføre det andre.",
+      "suggestion": "Du fant det du ville be om; å finne en vennlig måte å spørre på er fortsatt uferdig. Det ene steget trenger ikke fullføre det andre.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] «Vent på svaret mitt» passer. Det løser ikke det som skjer når jeg ikke har et.",
-      "suggestion": "Hvilken del fanger uttrykket, og hva må fortsatt være åpent?",
+      "suggestion": "«Vent på svaret mitt» passer, mens det som skjer når du ikke har et svar, fortsatt er uavklart.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Trist, stødigere] Jeg gjorde ikke ettermiddagen bedre. Jeg sluttet å kalle meg feil for å savne den.",
-      "suggestion": "Hva hjalp deg å skille det, uten å måtte gjøre tapet bedre?",
+      "suggestion": "Ettermiddagen ble ikke bedre, og du sluttet å kalle deg feil for å savne den. Hva var annerledes med det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lettet, forsiktig] Jeg følte meg trodd. Jeg er ikke plutselig klar for å fortelle alle alt.",
-      "suggestion": "Hva var hjelpsomt ved å bli trodd her, med den mengden du valgte å dele?",
+      "suggestion": "Du følte deg trodd uten at det gjorde deg klar til å fortelle alle alt. Vi kan legge merke til det uten å be om mer.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Varm, alvorlig] Jeg likte det øyeblikket på jobb. Ikke gjør det til bevis på at jeg kan gjøre mer.",
-      "suggestion": "Vi kan beholde det som det øyeblikket. Hva vil du huske om hvorfor det betydde noe?",
+      "suggestion": "Vi kan la det være et øyeblikk du likte på jobb, uten å ta det som bevis på at du kan gjøre mer.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig] Jeg kan ta ansvar for at jeg glefset uten å gi opp behovet bak.",
-      "suggestion": "Hvordan ville du si den forskjellen med ord du faktisk kan bruke?",
+      "suggestion": "Å ta ansvar for at du glefset trenger ikke bety å gi opp behovet bak. Hva er annerledes ved å kunne ha med begge deler?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Vi stoppet da jeg ba om det. Det var det som endret seg, ikke følelsen.",
-      "suggestion": "Hvilken forskjell gjorde det for deg at stoppet ble respektert?",
+      "suggestion": "Vi stoppet da du ba om det; selve følelsen endret seg ikke. Vi kan legge merke til stoppet uten å kreve en endring i følelsen.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1327,53 +1327,53 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Trist, rolig] Jeg kan la tegningen ligge fremme uten å gjøre det til et løfte om å bli ferdig.",
-      "suggestion": "Hva endret seg i hvordan du lot den uferdige tegningen være der?",
+      "suggestion": "Du kan la tegningen ligge fremme uten å gjøre det til et løfte om å bli ferdig. Hva er annerledes med den muligheten?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Usikker] Jeg vet ikke om dette er en endring. Det er mindre krangling inni meg et øyeblikk.",
-      "suggestion": "Kan vi sette ord på den lille forskjellen uten å bestemme hva den vil bli?",
+      "suggestion": "Vi trenger ikke kalle det en endring. Et øyeblikk er det mindre krangling inni deg.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg rettet deg, og du fikk meg ikke til å forklare til jeg var utslitt.",
-      "suggestion": "Hva vil du at vi beholder ved måten vi tok imot den korrigeringen på?",
+      "suggestion": "Du rettet meg uten at jeg presset deg til å forklare til du var utslitt. Hva vil du at jeg skal huske om det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig, sliten] Jeg vet hvilke ord jeg vil bruke. I dag klarer jeg kanskje bare halvparten.",
-      "suggestion": "Hvilke få ord ville romme det viktigste uten å kreve mer krefter av deg?",
+      "suggestion": "Du vet hvilke ord du vil bruke, og klarer kanskje bare noen av dem i dag. Vi kan ta imot det du klarer, uten å kreve hele versjonen.",
       "difficulty": "hard"
     }
   ],
@@ -1381,33 +1381,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig] Jeg kan si at det såret uten å måtte bevise at jeg vanligvis er omgjengelig.",
-      "suggestion": "Du kunne sette ord på det såre uten først å bevise at du er omgjengelig. Opplevelsen din fikk plass uten det ekstra forsvaret.",
+      "suggestion": "Du kan si at det såret uten først å måtte bevise at du vanligvis er omgjengelig.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Sinnet har et tydeligere poeng nå: Jeg vil presentere eget arbeid.",
-      "suggestion": "Hva vil du beholde ved det tydeligere ønsket?",
+      "suggestion": "Sinnet har et tydeligere poeng nå: ønsket om å presentere eget arbeid. Hva kjennes annerledes med den tydeligheten?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1420,33 +1420,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg kan velge ikke i kveld uten å si aldri.",
-      "suggestion": "Hva hjalp deg å kjenne forskjellen på de to valgene?",
+      "suggestion": "Du kan velge ikke i kveld uten at det betyr aldri. Hva er annerledes med å ha det alternativet?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Trist, roligere] Hendelsen har ikke endret seg. Jeg er mindre alene med den.",
-      "suggestion": "Hva hjalp deg å føle deg mindre alene her?",
+      "suggestion": "Hendelsen er uendret, og du er mindre alene med den. Hvordan er den forskjellen for deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1459,20 +1459,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig] Jeg trenger ikke svare for alle.",
-      "suggestion": "Hva endrer seg når din egen erfaring er nok å snakke fra?",
+      "suggestion": "Du trenger ikke svare for alle. Hva er annerledes med å ikke ha den plikten?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1485,20 +1485,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lettet] Jeg trengte ikke en perfekt forklaring for å bli hørt.",
-      "suggestion": "Hva betydde det å bli hørt uten den forklaringen?",
+      "suggestion": "Du trengte ikke en perfekt forklaring for å bli hørt. Hva var annerledes med det?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1511,7 +1511,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1524,46 +1524,46 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Varm] Bildene var bare bilder en stund. Det likte jeg.",
-      "suggestion": "Hva var godt ved å la den gleden være vanlig?",
+      "suggestion": "En stund var bildene bare bilder, og det likte du. Vi trenger ikke gjøre mer ut av det.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg kan elske arbeidet og protestere mot hvordan jeg ble behandlet.",
-      "suggestion": "Gleden over arbeidet og protesten mot behandlingen kan stå sammen. Vi kan beholde begge når vi prøver å forstå hva du ønsker av å arbeide der.",
+      "suggestion": "Du kan elske arbeidet og protestere mot hvordan du ble behandlet. Begge deler kan få plass i hvordan du forstår det som skjedde.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Stødig] Jeg fant en beskjed til Max som ikke avviser støtten.",
-      "suggestion": "Hva vil du beholde, og hva vil du endre, i den beskjeden?",
+      "text": "[Stødig] Jeg fant en måte å be Max om noe på som ikke avviser støtten hans.",
+      "suggestion": "Du fant en måte å be Max om noe på uten å avvise støtten hans. Hva vil du ta vare på ved den forskjellen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1576,46 +1576,46 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Trist, roligere] Jeg sluttet å argumentere for at det ikke burde ha såret. Det sårer fortsatt.",
-      "suggestion": "Hva endret seg da du sluttet å krangle med det såre?",
+      "suggestion": "Det sårer fortsatt, og du sluttet å argumentere for at det ikke burde ha såret. Hva er annerledes med det?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lettet, forsiktig] Å si ikke i kveld kjennes som å velge. Jeg vet ikke med i morgen.",
-      "suggestion": "Hva gjorde kveldens valg tydeligere, selv med morgendagen åpen?",
+      "suggestion": "Å si ikke i kveld kjennes som et valg, selv om morgendagen er åpen. Hva er annerledes med det for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Varm] Jeg beholdt den vanlige kvelden uten å bruke den til å benekte møtet.",
-      "suggestion": "Hvordan ga du begge deler plass?",
+      "suggestion": "Du beholdt den vanlige kvelden som en del av opplevelsen din uten å bruke den til å benekte det som skjedde i møtet.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1628,7 +1628,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1641,20 +1641,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig] Jeg kan ønske anerkjennelse uten å gjøre firmaets svar til min prestasjon.",
-      "suggestion": "Hva blir tydeligere om det som er ditt ansvar og det som er deres?",
+      "suggestion": "Du kan ønske anerkjennelse uten å gjøre firmaets svar til din prestasjon. Hva er annerledes med å holde de to tingene fra hverandre?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1667,20 +1667,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg fant en måte å be om selskap uten en ny full forklaring.",
-      "suggestion": "Hvilke få ord fanger selskapet du ønsker?",
+      "suggestion": "Du fant en måte å be om selskap på uten enda en full forklaring. Er det noe ved den måten å be på du vil ta vare på?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1693,33 +1693,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Jeg kan si det som skjedde uten å gjøre hvert ord mildere. Jeg er ikke klar for å si det til Ben.",
-      "suggestion": "Her kunne du sette ord på det som skjedde uten å gjøre hver del mildere. Den endringen krever ikke at du forteller Ben før du er klar.",
+      "suggestion": "Du kan si det som skjedde uten å gjøre hvert ord mildere. Det krever ikke at du forteller det til Ben før du er klar.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Ettertenksom] Jeg vil at Max venter på svaret. Jeg har ikke alltid et svar.",
-      "suggestion": "Hva fanger beskjeden, og hva trenger fortsatt plass til å være uavklart?",
+      "suggestion": "Du vil at Max skal vente på svaret ditt, og det at du ikke alltid har et svar, er fortsatt med i bildet.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1732,59 +1732,59 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lettet, forsiktig] Å bli trodd betydde noe. Det betyr ikke at jeg vil dele mer neste gang.",
-      "suggestion": "Hva var viktig ved å bli trodd uten å måtte fortelle mer?",
+      "suggestion": "Å bli trodd betydde noe, og det betyr ikke at du vil dele mer neste gang. Vi kan ha med begge deler.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Varm, alvorlig] Middagen var hyggelig. Ikke gjør den til bevis på bedring.",
-      "suggestion": "Vi kan beholde den som den kvelden. Hva vil du huske om hvorfor den betydde noe?",
+      "suggestion": "Vi kan legge merke til en hyggelig middag uten å ta den som bevis på bedring.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig] Jeg kan ta ansvar for at jeg glefset og fortsatt stå ved behovet for å bli hørt.",
-      "suggestion": "Hvordan ville du si den forskjellen med ord du kan bruke med Adam?",
+      "suggestion": "Du kan ta ansvar for at du glefset uten å gi opp behovet for å bli hørt. Begge deler kan stå.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Lavt] Vi stoppet da jeg ba om det. Endringen var i å ha et valg, ikke i å få det bedre.",
-      "suggestion": "Hvilken forskjell gjorde det respekterte valget?",
+      "suggestion": "Vi stoppet da du ba om det. Endringen du peker på er å ha et valg, ikke å få det bedre.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1797,53 +1797,53 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Trist, rolig] Jeg kan la tegningene ligge uten å love at jeg føler noe annet i morgen.",
-      "suggestion": "Hva endret seg i hvordan du lot det uferdige øyeblikket være?",
+      "suggestion": "Du kan la tegningene ligge uten å love en annen følelse i morgen. Hva er annerledes med den muligheten?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Usikker] Jeg vet ikke om det er en endring. Det er mindre forklaring inni meg et minutt.",
-      "suggestion": "Kan vi sette ord på den lille forskjellen uten å avgjøre hva den blir?",
+      "suggestion": "Vi trenger ikke avgjøre om vi skal kalle det en endring. Du merker mindre forklaring inni deg et øyeblikk.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "text": "[Lavt] Jeg rettet forklaringen om kultur. Du lot min egen betydning bli.",
+      "text": "[Lavt] Jeg rettet forklaringen om kultur. Du lot min egen forståelse av opplevelsen få stå.",
       "suggestion": "Hva vil du at vi husker om å gi den korrigeringen plass?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Stødig, sliten] Beskjeden er tydeligere. Jeg trenger kanskje færre ord når jeg faktisk bruker den.",
-      "suggestion": "Hvilke få ord rommer delen du mest vil ha hørt?",
+      "suggestion": "Beskjeden er tydeligere. Kanskje færre ord vil passe når du bruker den; du trenger ikke finne dem nå.",
       "difficulty": "hard"
     }
   ]

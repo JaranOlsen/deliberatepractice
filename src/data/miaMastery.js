@@ -15,7 +15,7 @@ const paths={
   ['empathic-refocusing',1,'A moment of anger shifts toward a detail about the bag.','Et øyeblikk av sinne går over til en detalj om vesken.','Check whether she wants to return to not being asked.','Undersøk om hun vil vende tilbake til å ikke bli spurt.'],
   ['staying-in-contact-intense-affect',1,'A later emotional moment needs a slower pace.','Et senere emosjonelt øyeblikk trenger et roligere tempo.','Stay in contact without pressing for more.','Behold kontakten uten å presse på for mer.'],
   ['empathic-understanding',11,'Another moment gives the request a clearer shape.','Et annet øyeblikk gir forespørselen en tydeligere form.','Reflect the help she wants and the choice she keeps.','Speil hjelpen hun ønsker og valget hun beholder.'],
-  ['consolidating-emotional-change',8,'Mia notices words she wants to keep.','Mia merker ord hun vil ta vare på.','Help her name what those words capture.','Hjelp henne å sette ord på det formuleringen fanger.'],
+  ['consolidating-emotional-change',8,"Mia finds words that distinguish help with carrying from help with deciding.","Mia finner ord som skiller hjelp med å bære fra hjelp med å bestemme.","Recognize the distinction in the words she has found.","Anerkjenn forskjellen i ordene hun har funnet."],
   ['closing-after-emotional-work',2,'The imagined session is nearly over.','Den tenkte timen er snart over.','Keep her chosen words and make room for leaving.','Ta vare på ordene hun valgte og gi plass til å gå.']
  ],
  moderate:[

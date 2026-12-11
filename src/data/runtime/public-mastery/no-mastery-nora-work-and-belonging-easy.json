@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "Nora merker et tydeligere ønske i sinnet.",
       "prompt": "Hjelp henne å sette ord på det hun vil ta vare på.",
       "text": "[Lavt] Sinnet har et tydeligere poeng nå: Jeg vil presentere eget arbeid.",
-      "suggestion": "Hva vil du beholde ved det tydeligere ønsket?"
+      "suggestion": "Sinnet har et tydeligere poeng nå: ønsket om å presentere eget arbeid. Hva kjennes annerledes med den tydeligheten?"
     },
     {
       "id": "mastery_nora_easy_12",

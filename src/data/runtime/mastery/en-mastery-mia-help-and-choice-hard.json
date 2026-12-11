@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "Mia finds words that fit only part of the experience.",
       "prompt": "Hold the useful distinction and what remains unfinished.",
       "text": "[Thoughtful] “Wait for my answer” fits. It doesn’t solve what happens when I don’t have one.",
-      "suggestion": "What part does that phrase capture, and what needs to remain open?"
+      "suggestion": "“Wait for my answer” fits, while what happens when you have no answer is still unresolved."
     },
     {
       "id": "mastery_mia_hard_12",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "David · An ordinary evening",
   "orientation": "Linked moments about being valued without an exceptional performance. Corrections and a practical direction can be legitimate choices. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -158,7 +158,7 @@
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "bridge": "He notices a wish for attention without grading his wife.",
+      "bridge": "He considers wanting attention without turning it into an evaluation of his wife.",
       "prompt": "Help him name that distinction without celebrating a breakthrough.",
       "text": "[Quietly] I could want her attention without making it her performance review.",
       "suggestion": "You could want her attention without giving her a performance review. The wish could be yours to name, rather than a measure of whether she was doing enough."

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "Leo names a small change in how enjoyment can belong.",
       "prompt": "Explore what shifted without promising it will last.",
       "text": "[Quietly] Enjoying the workshop needn’t mean leaving Eva out. That feels new.",
-      "suggestion": "What has helped enjoyment and your connection with her fit alongside each other?"
+      "suggestion": "You can enjoy the workshop without that having to mean leaving Eva out. What is new about that possibility for you?"
     },
     {
       "id": "mastery_arne_moderate_12",

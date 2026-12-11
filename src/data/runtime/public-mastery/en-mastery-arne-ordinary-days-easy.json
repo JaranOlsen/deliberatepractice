@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "Leo notices words that let love and tiredness coexist.",
       "prompt": "Help him name what he wants to keep.",
       "text": "[Softly] I can say I was tired without taking the love away.",
-      "suggestion": "How would you say that in your own words, so both the love and the tiredness have a place?"
+      "suggestion": "You can speak of being tired without taking away the love. What feels different about being able to say both?"
     },
     {
       "id": "mastery_arne_easy_12",

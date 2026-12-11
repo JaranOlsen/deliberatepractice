@@ -29,7 +29,7 @@ const paths={
   ['empathic-refocusing',0,"A wish to have her work seen sits alongside her view that the firm does good work.","Ønsket om å få arbeidet sett kommer sammen med at hun sier at firmaet gjør godt arbeid.",'Keep the good work in view while inviting a return.','Behold det gode arbeidet i bildet mens du inviterer tilbake.'],
   ['staying-in-contact-intense-affect',1,'A later emotional moment holds anger and hurt together.','Et senere emosjonelt øyeblikk rommer sinne og det såre sammen.','Listen for both and follow her pace.','Lytt etter begge og følg tempoet hennes.'],
   ['empathic-understanding',10,'Another moment brings a choice to leave the topic for today.','Et annet øyeblikk gir et valg om å la temaet ligge i dag.','Reflect the break without making the event less important.','Speil pausen uten å gjøre hendelsen mindre viktig.'],
-  ['consolidating-emotional-change',0,'Nora notices room for both valuing and objecting.','Nora merker plass til både å verdsette og protestere.','Explore the distinction she wants to carry forward.','Undersøk forskjellen hun vil ta med seg.'],
+  ['consolidating-emotional-change',0,'Nora notices room for both valuing and objecting.','Nora merker plass til både å verdsette og protestere.',"Help her recognize that both can belong.","Hjelp henne å kjenne igjen at begge deler kan få plass."],
   ['closing-after-emotional-work',2,'Time is nearly over, with the hurt still present.','Tiden er snart ute, med det såre fortsatt til stede.','End the hour without equating leaving with resolution.','Avslutt timen uten å gjøre det å gå til det samme som å ha løst noe.']
  ],
  hard:[

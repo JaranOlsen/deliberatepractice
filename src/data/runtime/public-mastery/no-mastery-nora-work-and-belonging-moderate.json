@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -149,9 +149,9 @@
         "avoid_forced_optimism"
       ],
       "bridge": "Nora merker plass til både å verdsette og protestere.",
-      "prompt": "Undersøk forskjellen hun vil ta med seg.",
+      "prompt": "Hjelp henne å kjenne igjen at begge deler kan få plass.",
       "text": "[Ettertenksom] Jeg kan elske arbeidet og protestere mot hvordan jeg ble behandlet.",
-      "suggestion": "Gleden over arbeidet og protesten mot behandlingen kan stå sammen. Vi kan beholde begge når vi prøver å forstå hva du ønsker av å arbeide der."
+      "suggestion": "Du kan elske arbeidet og protestere mot hvordan du ble behandlet. Begge deler kan få plass i hvordan du forstår det som skjedde."
     },
     {
       "id": "mastery_nora_moderate_12",

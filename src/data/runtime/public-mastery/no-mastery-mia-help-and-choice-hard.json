@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "Mia finner ord som passer til bare en del av opplevelsen.",
       "prompt": "Behold den nyttige forskjellen og det som fortsatt er uferdig.",
       "text": "[Ettertenksom] «Vent på svaret mitt» passer. Det løser ikke det som skjer når jeg ikke har et.",
-      "suggestion": "Hvilken del fanger uttrykket, og hva må fortsatt være åpent?"
+      "suggestion": "«Vent på svaret mitt» passer, mens det som skjer når du ikke har et svar, fortsatt er uavklart."
     },
     {
       "id": "mastery_mia_hard_12",

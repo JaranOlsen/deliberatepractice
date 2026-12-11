@@ -55,7 +55,7 @@ const paths={
    ['staying-in-contact-intense-affect',10,'A later moment holds wanting company and fearing that wish.','Et senere øyeblikk rommer ønsket om selskap og frykt for det ønsket.','Stay with a small amount without demanding explanation.','Bli ved litt uten å kreve en forklaring.'],
    ['alliance-repair',0,'Laura recalls a mismatch in an earlier therapy conversation.','Laura husker at terapeuten gikk for raskt frem i en tidligere samtale.','Acknowledge moving too fast and adjust the task together.','Anerkjenn at du gikk for raskt frem, og tilpass oppgaven sammen.'],
    ['empathic-understanding',11,'Another invitation brings both wanting and unease.','En annen invitasjon vekker både ønske og uro.','Reflect both without deciding whether she should accept.','Speil begge uten å bestemme om hun bør takke ja.'],
-   ['consolidating-emotional-change',3,'Laura notices what limited sharing made possible.','Laura merker hva det å dele litt gjorde mulig.','Help her name the value of choosing how much.','Hjelp henne å si hva det ga å velge hvor mye.'],
+   ['consolidating-emotional-change',3,"Laura notices that sharing a little was not followed by a request for the rest.","Laura merker at hun fortalte litt uten at terapeuten spurte etter resten.","Recognize that difference without asking for more disclosure.","Anerkjenn den forskjellen uten å be henne dele mer."],
    ['closing-after-emotional-work',3,'The imagined hour ends without a breakthrough claim.','Den tenkte timen slutter uten en påstand om gjennombrudd.','Agree what to keep and leave time to finish.','Bli enige om det dere beholder, og gi tid til å avslutte.']
   ]
  },
@@ -131,7 +131,7 @@ const paths={
    ['empathic-refocusing',2,'A hurt moment shifts into challenging the idea of progress.','Et sårt øyeblikk går over til å utfordre ideen om fremgang.',"Address the concern about progress and offer a return without insisting.","Møt bekymringen om fremgang og tilby en tilbakevending uten å insistere."],
    ['staying-in-contact-intense-affect',0,'A later moment catches the wish to hide his exposure.','Et senere øyeblikk fanger ønsket om å skjule at han er blottlagt.','Stay present without turning it into another performance.','Vær til stede uten å gjøre det til en ny prestasjon.'],
    ['alliance-repair',1,'David recalls a task mismatch in an earlier therapy conversation.','David husker en oppgave som ikke passet i en tidligere terapisamtale.','Acknowledge missing his request and negotiate direction.','Anerkjenn at du overså det han ba om, og avtal retningen.'],
-   ['consolidating-emotional-change',0,'He notices a wish for attention without grading his wife.','Han merker et ønske om oppmerksomhet uten å bedømme kona.','Help him name that distinction without celebrating a breakthrough.','Hjelp ham å si forskjellen uten å feire et gjennombrudd.'],
+   ['consolidating-emotional-change',0,"He considers wanting attention without turning it into an evaluation of his wife.","Han ser muligheten for å ønske oppmerksomhet uten å gjøre det til en vurdering av kona.",'Help him name that distinction without celebrating a breakthrough.','Hjelp ham å si forskjellen uten å feire et gjennombrudd.'],
    ['closing-after-emotional-work',0,'The hour ends before another interpretation is wanted.','Timen slutter før han ønsker en ny tolkning.','End plainly and preserve what he wants to revisit.','Avslutt enkelt og behold det han vil vende tilbake til.']
   ]
  },
