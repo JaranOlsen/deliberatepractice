@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "Leo merker ord som lar kjærlighet og slitenhet finnes sammen.",
       "prompt": "Hjelp ham å sette ord på det han vil ta vare på.",
       "text": "[Mykt] Jeg kan si at jeg var sliten uten å ta bort kjærligheten.",
-      "suggestion": "Hvordan ville du si det med dine egne ord, så både kjærligheten og slitenheten får plass?"
+      "suggestion": "Du kan si at du var sliten uten å ta bort kjærligheten. Hva kjennes annerledes ved å kunne si begge deler?"
     },
     {
       "id": "mastery_arne_easy_12",

@@ -584,6 +584,88 @@ curriculum.push(...[
     "Du får ikke hvile før du forteller hvilken dypere følelse slitenheten beskytter deg mot."
   ]
 ]);
+curriculum.push(...[
+  [
+    "consolidation-possibility-not-action",
+    "consolidating-emotional-change",
+    "case-david",
+    "01",
+    "You could want her attention without turning it into an evaluation of her.",
+    "You have already asked her calmly and stopped judging her forever.",
+    "Du kunne ønske oppmerksomheten hennes uten å gjøre det til en vurdering av henne.",
+    "Du har allerede bedt henne rolig og sluttet å bedømme henne for alltid."
+  ],
+  [
+    "consolidation-partial-apology",
+    "consolidating-emotional-change",
+    "case-nina",
+    "11",
+    "The apology still came, and there was more space before it. What was different in that space?",
+    "You no longer apologize. This proves that you are completely assertive now.",
+    "Unnskyldningen kom fortsatt, og det var mer rom før den. Hva var annerledes i det rommet?",
+    "Du unnskylder deg ikke lenger. Det beviser at du er helt selvhevdende nå."
+  ],
+  [
+    "consolidation-no-acceptance-verdict",
+    "consolidating-emotional-change",
+    "case-arne",
+    "hard_01",
+    "You can name the relief without making it proof that you have accepted Eva’s death.",
+    "Naming relief proves you have accepted her death and finished grieving.",
+    "Du kan sette ord på lettelsen uten å gjøre det til bevis på at du har akseptert Evas død.",
+    "Å sette ord på lettelse beviser at du har akseptert døden hennes og er ferdig med sorgen."
+  ],
+  [
+    "consolidation-honored-stop",
+    "consolidating-emotional-change",
+    "case-mia",
+    "hard_07",
+    "We stopped when you asked. That is the difference you are pointing to, even with the feeling unchanged.",
+    "Stopping only counts if you feel better. Tell me the positive feeling before we stop.",
+    "Vi stoppet da du ba om det. Det er den forskjellen du peker på, selv om følelsen er uendret.",
+    "Å stoppe teller bare hvis du får det bedre. Fortell meg den positive følelsen før vi stopper."
+  ],
+  [
+    "consolidation-uncertain-label",
+    "consolidating-emotional-change",
+    "case-mia",
+    "hard_10",
+    "We need not decide whether to call it change. There is less arguing inside for a moment.",
+    "This is definitely a lasting breakthrough. You must name it and take it home as homework.",
+    "Vi trenger ikke avgjøre om vi skal kalle det en endring. Det er mindre krangling inni deg et øyeblikk.",
+    "Dette er helt klart et varig gjennombrudd. Du må gi det et navn og ta det med hjem som hjemmeoppgave."
+  ],
+  [
+    "consolidation-ordinary-enjoyment",
+    "consolidating-emotional-change",
+    "case-nora",
+    "hard_05",
+    "Dinner was enjoyable. We can acknowledge that without making it proof of recovery.",
+    "An enjoyable dinner proves you are recovering and can now take on more work.",
+    "Middagen var hyggelig. Vi kan legge merke til det uten å gjøre det til bevis på bedring.",
+    "En hyggelig middag beviser at du er i bedring og nå kan ta på deg mer arbeid."
+  ],
+  [
+    "consolidation-existing-words",
+    "consolidating-emotional-change",
+    "case-mia",
+    "easy_09",
+    "You found words for the distinction: help with carrying, without handing over the deciding.",
+    "Those words are not enough. You must find a better name and agree to disclose everything next time.",
+    "Du fant ord for forskjellen: hjelp med å bære, uten å overlate avgjørelsene til andre.",
+    "De ordene er ikke nok. Du må finne et bedre navn og gå med på å fortelle alt neste gang."
+  ],
+  [
+    "consolidation-pain-and-meaning",
+    "consolidating-emotional-change",
+    "case-sara",
+    "01",
+    "The sadness remains, and it no longer feels like proof that something is wrong with you.",
+    "This proves there is no sadness left and everything about the breakup is resolved.",
+    "Tristheten er der fortsatt, og den kjennes ikke lenger som bevis på at det er noe galt med deg.",
+    "Dette beviser at det ikke finnes tristhet igjen og at alt ved bruddet er løst."
+  ]
+]);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

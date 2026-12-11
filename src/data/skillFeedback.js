@@ -133,9 +133,33 @@ Object.assign(SKILL_FEEDBACK, {
   }
 },
  'consolidating-emotional-change': {
-   en: {"cues": ["Help the client recognize their own change, its then/now contrast, or their contribution.", "Connect it to the shared difficulty or how to carry it forward when useful, without forced optimism."], "selfCues": ["Did I reflect only the change the client noticed?", "Did I leave room for uncertainty and their own next step?"], "middle": "Recognizes a shift but enlarges it or moves too quickly to advice.", "high": "Helps the client name and sense their own change, with room for remaining pain and a freely chosen way to carry it forward.", "target": "Use their words for the shift."},
-   no: {"cues": ["Hjelp klienten å kjenne igjen egen endring, forskjellen fra før eller sitt eget bidrag.", "Knytt den til vanskene dere arbeider med eller hvordan den kan tas med videre når det hjelper, uten påtvunget optimisme."], "selfCues": ["Speilet jeg bare den endringen klienten merket?", "Ga jeg rom for usikkerhet og klientens eget neste steg?"], "middle": "Gjenkjenner en endring, men gjør den større eller går for raskt til råd.", "high": "Hjelper klienten å sette ord på og kjenne sin egen endring, med plass til det som fortsatt gjør vondt og en selvvalgt måte å ta endringen med seg på.", "target": "Bruk klientens ord for endringen."}
- },
+  "en": {
+    "cues": [
+      "Recognize the actual difference without turning possibility into completed action or a small change into a general result.",
+      "Explore meaning, contribution or what to carry forward when useful; existing words or a concise reflection can be enough."
+    ],
+    "selfCues": [
+      "Did I preserve what changed, what did not, and for how long?",
+      "Did I respect the client’s words and limits without requiring a label or takeaway?"
+    ],
+    "middle": "Recognizes a difference but enlarges it, assigns a cause or achievement, or demands another formulation or next step.",
+    "high": "Recognizes a change at the client’s scale, including a changed choice with unchanged feeling. Allows pain, uncertainty, existing words and a choice not to name or carry anything further. Explores agency or shared meaning when useful without inventing either.",
+    "target": "Recognize the difference the client actually describes."
+  },
+  "no": {
+    "cues": [
+      "Anerkjenn den faktiske forskjellen uten å gjøre mulighet til utført handling eller en liten endring til et generelt resultat.",
+      "Undersøk betydning, eget bidrag eller hva klienten vil ta med videre når det er nyttig; ordene som er funnet, eller en kort speiling kan være nok."
+    ],
+    "selfCues": [
+      "Bevarte jeg det som endret seg, det som ikke gjorde det, og hvor lenge det varte?",
+      "Respekterte jeg klientens ord og grenser uten å kreve en merkelapp eller noe å ta med videre?"
+    ],
+    "middle": "Anerkjenner en forskjell, men gjør den større, tilskriver en årsak eller prestasjon, eller krever en ny formulering eller et neste steg.",
+    "high": "Anerkjenner endringen i den størrelsen klienten beskriver, også et endret valg med uendret følelse. Gir plass til smerte, usikkerhet, ordene som er funnet, og valget om ikke å sette flere ord på eller ta noe videre. Undersøker eget bidrag eller felles mening når det er nyttig, uten å finne på noen av delene.",
+    "target": "Anerkjenn forskjellen klienten faktisk beskriver."
+  }
+},
  'closing-after-emotional-work': {
    en: {"cues": ["Hear how the client is now and whether this is a task transition or the end of the hour.", "Reflect on meaning when time allows, or agree a manageable stopping point without requiring resolution."], "selfCues": ["Did I match the transition to the client and the time available?", "Did I allow unfinished feeling without forcing calm or insight?"], "middle": "Acknowledges a closing, but treats it only as session ending, rushes the transition, or imposes insight or calm.", "high": "Closes the working episode collaboratively: allows reflection and shared meaning when useful, or follows a fitting ending preference or transition need near the hour’s end, with honest boundaries and room for unfinished feeling. A fitting first step or following the client’s stated preference can be enough without another readiness question.", "target": "Match the closing to this moment and the time available."},
    no: {"cues": ["Undersøk hvordan klienten har det nå og om dere avrunder en oppgave eller selve timen.", "Reflekter over betydningen når det er tid, eller avtal et håndterbart sted å stoppe uten å kreve en løsning."], "selfCues": ["Tilpasset jeg overgangen til klienten og tiden vi hadde?", "Ga jeg plass til det uferdige uten å kreve ro eller innsikt?"], "middle": "Anerkjenner en avrunding, men behandler den bare som slutten på timen, skynder seg eller påfører innsikt eller ro.", "high": "Avrunder i samarbeid med klienten: gir rom for refleksjon og felles mening når det hjelper, eller følger et passende ønske eller behov i overgangen mot slutten av timen, med ærlige grenser og plass til det uferdige. Det kan være nok å ta et passende første steg eller følge klientens uttrykte ønske uten enda et spørsmål om hen er klar til å avslutte.", "target": "Tilpass avrundingen til øyeblikket og tiden vi har."}

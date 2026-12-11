@@ -3,7 +3,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -15,7 +15,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -27,7 +27,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -39,43 +39,43 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Uncertain] My shoulders dropped when I stopped calling myself pathetic. It'll probably be back tonight.",
-      "suggestion": "Your shoulders dropped when you stopped calling yourself pathetic. That happened here, even with tonight uncertain; you do not have to hold on to it perfectly."
+      "suggestion": "You noticed a change in your shoulders when you stopped using that label. We do not have to know what tonight will be like to acknowledge that moment."
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Surprised] I said I needed him to listen, and I didn't immediately apologize. That felt different.",
-      "suggestion": "For a moment, your need could stand without an apology. What was different about letting it be there?"
+      "suggestion": "You said you needed him to listen without immediately apologizing. What was different about that moment?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I don't feel ready to date. But saying that doesn't sound like giving up anymore.",
-      "suggestion": "Not being ready feels more like knowing where you are than giving up. What would you like to take from that?"
+      "suggestion": "Saying you are not ready no longer sounds like giving up. What is different in how you hear that now?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -87,31 +87,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Tearful] I still wish he'd come back. I just don't want to abandon myself while I wait.",
-      "suggestion": "The wish is still there, and there's also this wish to stay on your own side. What does ‘not abandon myself’ mean for you tonight?"
+      "suggestion": "The wish that he would return is still there, and so is wanting not to abandon yourself while you wait. What does not abandoning yourself mean to you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Reflective] The anger doesn't feel mean now. It's telling me that being ignored hurt.",
-      "suggestion": "Your anger is helping you recognize the hurt instead of proving you're mean. What feels important about that change?"
+      "suggestion": "Your anger does not feel mean now; you hear it as showing that being ignored hurt. What feels different about that?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -123,7 +123,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -135,33 +135,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sighs] Nothing feels fixed. But I understand a little better why the evenings are hard.",
-      "suggestion": "Nothing is fixed, and the evenings make a little more sense. What have you understood that you would like us to keep hold of?"
+      "suggestion": "Nothing feels fixed, and you understand the evenings a little better. What, if anything, would you like to keep from that understanding?"
     }
   ],
   "case-michael": [
     {
       "id": "dp_consolidating-emotional-change_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] Being corrected felt embarrassing. It didn’t actually make me useless.",
-      "suggestion": "Here you noticed the embarrassment without making it a verdict that you were useless. We can give that distinction a place."
+      "suggestion": "You felt embarrassed about being corrected, and you can say that it did not make you useless. We can give that distinction a place."
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -173,7 +173,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -185,7 +185,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -197,31 +197,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Hesitant] Asking for a minute sounded better than ordering her to stop.",
-      "suggestion": "What did that request let you say differently?"
+      "suggestion": "Asking for a minute sounds better to you than ordering her to stop. What sounds better about asking that way?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved] I let the sentence stand without proving I was right.",
-      "suggestion": "What helped you let the sentence stand without needing to prove you were right?"
+      "suggestion": "You let the sentence stand without proving you were right. What do you notice about having done that?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -233,7 +233,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -245,7 +245,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -257,19 +257,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] Dad’s voice is still there. I didn’t have to join in this time.",
-      "suggestion": "What changed in how you responded to that voice?"
+      "suggestion": "You noticed that Dad’s voice could be there without your having to join in. What is that difference like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -281,7 +281,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -295,31 +295,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Surprised] I paused, and you still waited. I didn’t have to fill it.",
-      "suggestion": "This time, you paused and found I was still listening. You did not have to fill the space."
+      "suggestion": "You paused, I waited, and you noticed you did not have to fill that pause."
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] Wanting to join them sounds less stupid here.",
-      "suggestion": "What makes that wish easier to hear here?"
+      "suggestion": "Wanting to join them sounds less stupid here. What is different about how you hear that wish?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -331,7 +331,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -343,7 +343,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -355,7 +355,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -367,19 +367,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] Being left out hurt. It doesn’t prove I belong nowhere.",
-      "suggestion": "What helps you separate that painful experience from not belonging anywhere?"
+      "suggestion": "You can recognize the hurt of being left out without taking it as proof that you belong nowhere. What is it like to notice that distinction?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -391,31 +391,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Hesitant] Asking for a smaller question worked better than pretending I knew.",
-      "suggestion": "What did that request give you?"
+      "suggestion": "What worked better about asking for a smaller question?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I heard how harsh I was being. I didn’t have to answer myself that way.",
-      "suggestion": "Which gentler words felt believable, even a little?"
+      "suggestion": "You heard the harshness and noticed you did not have to answer yourself that way. What is it like to have that possibility?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -427,7 +427,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -441,43 +441,43 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I said stop, and you stopped. I stayed in the room.",
-      "suggestion": "You said stop and were heard, and you stayed here. We can give that small difference a moment without asking you to share more."
+      "suggestion": "You said stop, I stopped, and you stayed in the room. We can acknowledge that moment without asking you to share more."
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Surprised] I noticed the chair again. The feeling didn’t disappear.",
-      "suggestion": "What changed when the chair and the feeling could both be here?"
+      "suggestion": "What was it like to notice the chair again while the feeling was still there?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] Needing company sounds less like being damaged.",
-      "suggestion": "Which words fit that need better now?"
+      "suggestion": "Needing company sounds less like being broken now. What feels different in hearing that need this way?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -489,43 +489,43 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] The blankness came. I could tell you instead of disappearing into it.",
-      "suggestion": "What helped you notice and say it?"
+      "suggestion": "You could tell me about the blankness rather than disappear into it. What feels different about having that possibility?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, steadier] I’m lonely. Saying that didn’t make me fall apart.",
-      "suggestion": "What was different about saying it this way?"
+      "suggestion": "You said you were lonely, and saying it did not make you fall apart. What was that experience like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I still don’t trust easily. I know better what felt too close.",
-      "suggestion": "What do you want us to remember about that distance?"
+      "suggestion": "Trust is still difficult, and you know better what felt too close. We can recognize that difference without calling it trust."
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -537,19 +537,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I didn’t make myself feel more. That was different.",
-      "suggestion": "What changed when more feeling wasn’t a requirement?"
+      "suggestion": "You did not make yourself feel more, and that was different. What was that difference like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -561,7 +561,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -573,21 +573,21 @@
     {
       "id": "dp_consolidating-emotional-change_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I can ask for quieter words. I don’t have to manage yours silently.",
-      "suggestion": "Which request would you like us to keep for another time?"
+      "suggestion": "You can ask me for gentler words; you do not have to handle mine in silence."
     }
   ],
   "case-carlos": [
     {
       "id": "dp_consolidating-emotional-change_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -599,7 +599,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -611,19 +611,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] Saying I needed a minute didn’t feel like surrender this time.",
-      "suggestion": "What made that request different from surrender?"
+      "suggestion": "What was different about saying you needed a minute this time?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -635,7 +635,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -647,19 +647,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Surprised] I said I felt small. You didn’t start talking down to me.",
-      "suggestion": "What was different about saying it and still feeling respected?"
+      "suggestion": "You said you felt small, and I did not start talking down to you. What was that like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -671,7 +671,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -683,7 +683,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -695,7 +695,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -707,7 +707,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -719,21 +719,21 @@
     {
       "id": "dp_consolidating-emotional-change_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] Respect sounds more like having a say than making everyone back down.",
-      "suggestion": "Which words capture the respect you want to practise asking for?"
+      "suggestion": "Respect sounds more like having a say than making others back down. What does that difference mean to you?"
     }
   ],
   "case-nina": [
     {
       "id": "dp_consolidating-emotional-change_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -745,43 +745,43 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved, guilty] I found a no that doesn’t sound like I stopped loving them.",
-      "suggestion": "What does that no protect while the love stays?"
+      "suggestion": "You found a way of saying no that does not sound like you stopped loving them. What is that like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Surprised] I asked you to listen. I didn’t immediately take it back.",
-      "suggestion": "What made it possible to let the request stand?"
+      "suggestion": "You asked me to listen, and you did not immediately take it back. What do you notice about that difference?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, calmer] Wanting care sounds different from wanting everyone to serve me.",
-      "suggestion": "The care you want is becoming clearer, and it does not have to mean making everyone serve you. We can keep that distinction in your words."
+      "suggestion": "Wanting care and wanting everyone to serve you sound different to you now. We can keep that distinction in your words."
     },
     {
       "id": "dp_consolidating-emotional-change_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -793,31 +793,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I heard anger without immediately calling myself cruel.",
-      "suggestion": "What did you hear in the anger before that judgment?"
+      "suggestion": "You heard the anger without immediately calling yourself cruel. What was that moment like?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Hesitant] Asking for one evening off sounds possible. I still feel guilty.",
-      "suggestion": "What makes the request clearer, even with the guilt here?"
+      "suggestion": "Asking for one evening off sounds possible now, even with guilt still there. What feels different about that possibility?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -829,7 +829,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -841,19 +841,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] A pause didn’t mean I was abandoning everyone.",
-      "suggestion": "What helped the pause become different from abandoning them?"
+      "suggestion": "A pause did not have to mean abandoning everyone. What was different about how you understood it?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -865,7 +865,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -879,7 +879,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -891,19 +891,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved, wary] You stopped the question. I didn’t have to get louder.",
-      "suggestion": "What was different about your first no being heard?"
+      "suggestion": "I stopped the question, and you noticed you did not have to get louder. What was different about that for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -915,31 +915,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, steadier] I can miss him without making the whole day a test of whether I matter.",
-      "suggestion": "For this moment, missing him did not have to decide whether you mattered. The missing is still here, with a different meaning."
+      "suggestion": "You can still miss him, while the whole day does not have to become a test of whether you matter."
     },
     {
       "id": "dp_consolidating-emotional-change_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Guarded] I said the pause scared me. You heard it without promising no pauses ever.",
-      "suggestion": "What was helpful in having the fear heard that way?"
+      "suggestion": "You told me the pause scared you, and I heard that without promising there would never be pauses. What was that like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -951,7 +951,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -963,7 +963,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -975,19 +975,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I corrected you and you stayed in the conversation.",
-      "suggestion": "What mattered about correcting me without losing the conversation?"
+      "suggestion": "You corrected me, and I stayed in the conversation. What was that like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -999,19 +999,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Shaken, present] I slowed the words. I still wanted you listening.",
-      "suggestion": "What did slowing give you while the wish to be heard stayed?"
+      "suggestion": "You slowed your words and still wanted me to listen. What, if anything, was different when you slowed down?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1025,7 +1025,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1037,19 +1037,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] An ordinary moment wasn’t necessarily an empty one.",
-      "suggestion": "What made that particular ordinary moment matter?"
+      "suggestion": "You are noticing that an ordinary moment is not necessarily empty. What, if anything, is different in how you understand it?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1061,7 +1061,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1073,19 +1073,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I wanted company. I didn’t need to call it exceptional.",
-      "suggestion": "What happens when that wish can stand without being exceptional?"
+      "suggestion": "You wanted company without needing to call it exceptional. What is different about not needing that description?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1097,81 +1097,81 @@
     {
       "id": "dp_consolidating-emotional-change_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved, wary] You accepted the correction. I didn’t have to defeat the whole conversation.",
-      "suggestion": "What changed when one correction was enough?"
+      "suggestion": "I accepted your correction, and you did not have to defeat the whole conversation. What was different about that?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I could feel embarrassed without deciding the hour was useless.",
-      "suggestion": "What helped you keep the embarrassment from deciding everything?"
+      "suggestion": "You could feel embarrassed without taking that as a verdict that the hour was useless. What was that distinction like?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] A request sounds clearer than another case against her.",
-      "suggestion": "Which few words make the request yours?"
+      "suggestion": "What is different about a request, as you hear it now?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Guarded] I don’t know if this is a change. I didn’t need to impress you for a minute.",
-      "suggestion": "Could we name that small difference without deciding how long it will last?"
+      "suggestion": "We do not have to decide whether to call it change. For a minute, you did not need to impress me."
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, composed] Missing her is still there. It sounds less like an indictment of me.",
-      "suggestion": "What words fit the missing without making it an indictment?"
+      "suggestion": "The missing is still there, and it sounds less like an indictment of you. What feels different in how you hear it?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I don’t need to leave with the most impressive conclusion.",
-      "suggestion": "What would be worth keeping without an impressive conclusion?"
+      "suggestion": "Is there anything you want to keep, without needing an impressive conclusion?"
     }
   ],
   "case-marcus": [
     {
       "id": "dp_consolidating-emotional-change_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1183,19 +1183,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] Could feel the chair. Still sad.",
-      "suggestion": "What changed with the chair here as well as the sadness?"
+      "suggestion": "You could feel the chair while still feeling sad. What was that like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1207,7 +1207,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1219,19 +1219,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I noticed myself going away. Could say it this time.",
-      "suggestion": "What helped you notice and tell me?"
+      "suggestion": "You noticed yourself going away, and could put that into words this time. What feels different about that possibility?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1243,31 +1243,31 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] A short visit sounds possible. Still don’t want questions.",
-      "suggestion": "What would make that visit fit the limits you want?"
+      "suggestion": "A short visit sounds possible, with your wish not to have questions still there. We can leave it at that for now."
     },
     {
       "id": "dp_consolidating-emotional-change_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, calm] Missing him stayed. Didn’t swallow the room.",
-      "suggestion": "What was different in how you held that missing here?"
+      "suggestion": "The missing stayed, without swallowing the room. What was different about that experience?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1279,19 +1279,19 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] Corrected you. Didn’t need to leave.",
-      "suggestion": "What made the correction possible without leaving?"
+      "suggestion": "You corrected me, and you did not need to leave. What is that difference like for you?"
     },
     {
       "id": "dp_consolidating-emotional-change_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1303,60 +1303,60 @@
     {
       "id": "dp_consolidating-emotional-change_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] Enough feeling. Could stop without wiping it out.",
-      "suggestion": "What helped stopping be different from wiping it out?"
+      "suggestion": "You could stop without wiping the feeling out. We can leave it there, without asking for more now."
     }
   ],
   "case-arne": [
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] “I wanted company” sounds less harsh than “I’m needy.”",
-      "suggestion": "“I wanted company” lets you hear the wish without the harshness of “I’m needy.” That is the difference in meaning you noticed.",
+      "suggestion": "You hear less harshness in “I wanted company” than in “I’m needy.”",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Softly] I can say I was tired without taking the love away.",
-      "suggestion": "How would you say that in your own words, so both the love and the tiredness have a place?",
+      "suggestion": "You can speak of being tired without taking away the love. What feels different about being able to say both?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Surprised] I don’t feel guilty about that laugh for a moment.",
-      "suggestion": "Could we notice what makes room for enjoying it just now?",
+      "suggestion": "For a moment, you did not feel guilty about that laugh. What was that like for you?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1369,7 +1369,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1382,7 +1382,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1395,7 +1395,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1408,7 +1408,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1421,20 +1421,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Uncertain] This is clearer here. Tonight might be different.",
-      "suggestion": "We don’t need to promise tonight. What have you understood here that you want to carry?",
+      "suggestion": "Something is clearer here, with tonight still uncertain. Is there anything about that clarity you would like to keep?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1447,98 +1447,98 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sighs] Nothing is solved, but I’m less cross with myself.",
-      "suggestion": "What helped you be a little less harsh with yourself?",
+      "suggestion": "What do you notice about being less cross with yourself?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I’d like to remember that rest was a need, not a betrayal.",
-      "suggestion": "Is “rest was a need” the phrase you want to take from today?",
+      "suggestion": "Would “rest was a need, not a betrayal” be the wording you want to keep?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I can admit the quiet was good. I still miss her in it.",
-      "suggestion": "The quiet could feel good, and you still missed Eva in it. You found room to name both without one cancelling the other.",
+      "suggestion": "You can acknowledge that the quiet was good and that you still miss Eva in it. Both can be in what you are saying now.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Hesitant] “Tired and loving” fits. I’m not sure Emma would understand.",
-      "suggestion": "It fits here. Could we give your wording room before deciding what to tell Emma?",
+      "suggestion": "The words fit for you, while you are unsure whether Emma would understand. We can acknowledge the fit without deciding what you will tell her.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] Enjoying the workshop needn’t mean leaving Eva out. That feels new.",
-      "suggestion": "What has helped enjoyment and your connection with her fit alongside each other?",
+      "suggestion": "You can enjoy the workshop without that having to mean leaving Eva out. What is new about that possibility for you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Softly] The anger makes more sense. I still don’t like it.",
-      "suggestion": "Understanding it doesn’t require liking it. What have you learned about what it was asking for?",
+      "suggestion": "The anger makes more sense to you, and you still do not like it. What do you understand differently about it now?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Half-smile] I asked for company without apologizing. It’ll be harder outside.",
-      "suggestion": "What was different in that request here? We can keep it small enough to recognize outside.",
+      "suggestion": "You asked for company without apologizing, while expecting it to be harder outside. What was that request like for you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1551,7 +1551,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1564,20 +1564,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sighs] I’m still lonely. But needing someone doesn’t sound as embarrassing.",
-      "suggestion": "The loneliness remains; the judgment has softened a little. How would you name that difference?",
+      "suggestion": "You are still lonely, and needing someone sounds less embarrassing. How would you describe that difference?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1590,7 +1590,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1603,7 +1603,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1616,7 +1616,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1629,20 +1629,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Firmly] I can name the relief. Don’t make that proof I’ve accepted her death.",
-      "suggestion": "You have found words for the relief. We can recognize that without making it a verdict about accepting Eva’s death.",
+      "suggestion": "You can name the relief without treating that as proof you have accepted Eva’s death.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1655,20 +1655,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Watchful] I asked for company here. It doesn’t mean I can do it with Emma.",
-      "suggestion": "Here and with Emma are different. What did this request show you, without turning it into a demand for home?",
+      "suggestion": "The request happened here. We do not have to take it as proof that you can make the same request to Emma.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1681,33 +1681,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Dryly] A small good afternoon. Not a turning point.",
-      "suggestion": "A small good afternoon. What mattered to you in that afternoon, without making it more than it was?",
+      "suggestion": "A small good afternoon, without needing to call it a turning point.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I could say no without explaining everything. That’s useful, but I still feel awkward.",
-      "suggestion": "The awkwardness stays, and you noticed a choice. What part of that choice feels useful to keep?",
+      "suggestion": "The possibility of saying no without explaining everything feels useful, and the awkwardness remains. Is there anything about that possibility you want to keep?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1720,20 +1720,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Uncertain] The words fit for a minute. Then they sounded borrowed again.",
-      "suggestion": "Could we notice what fit in that minute, and leave the borrowed-sounding part open?",
+      "suggestion": "They fit for a minute, then sounded borrowed again. We can acknowledge both moments without deciding the words must be right for you.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1746,20 +1746,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Watchful] I’m still sad. I just don’t feel obliged to explain it to everyone.",
-      "suggestion": "The sadness remains, with more choice about sharing it. What feels important about that choice?",
+      "suggestion": "The sadness remains, but you do not feel obliged to explain it to everyone. What is different about that for you?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1772,7 +1772,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1787,20 +1787,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I can say I miss drawing without calling myself ungrateful.",
-      "suggestion": "Missing drawing can have a place without becoming a verdict that you are ungrateful. That is what you are beginning to notice.",
+      "suggestion": "You can say you miss drawing without calling yourself ungrateful. That is the distinction you are naming.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1813,7 +1813,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1826,7 +1826,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1839,7 +1839,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1852,20 +1852,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Reflective] I said I was angry, and we didn’t have to make it bigger.",
-      "suggestion": "What was helpful about giving the anger that much room?",
+      "suggestion": "You said you were angry, and we did not have to make it bigger. What was that like for you?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1878,98 +1878,98 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Softly] The sadness is still here, but I’m less alone with it.",
-      "suggestion": "What about our conversation helped it feel less lonely?",
+      "suggestion": "The sadness is still here, and you feel less alone with it. What is that difference like for you?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I found the words: I need help with carrying, not deciding.",
-      "suggestion": "Do those words capture what you want to keep from today?",
+      "suggestion": "You found words for the distinction: help with carrying, without handing over the deciding.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I noticed a good moment without using it to deny the hard ones.",
-      "suggestion": "How did you make room for that good moment alongside the hard ones?",
+      "suggestion": "You noticed a good moment without using it to deny the hard ones. What was different about having both in view?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved] Stopping when I asked made it easier to say what I needed.",
-      "suggestion": "What do you want us to remember about that pace next time?",
+      "suggestion": "Stopping when you asked made it easier to say what you needed. That is the difference you noticed.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I don’t need to explain everything for my request to matter.",
-      "suggestion": "What helped you feel that your request could stand on its own?",
+      "suggestion": "You do not need to explain everything for your request to matter. What is different about understanding it that way?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Reflective] I found a request underneath the anger. I still don’t like how I said it.",
-      "suggestion": "The request is clearer now, and you still want to reconsider how you said it. Finding the wish does not require approving every part of the way it came out.",
+      "suggestion": "You found a request beneath the anger, and still do not like how you said it. Finding what you wanted to ask does not require approving how it came out.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I can need Alex and still want him to wait for my answer.",
-      "suggestion": "What helped you give both the need and your answer a place?",
+      "suggestion": "You can need Alex and still want him to wait for your answer. What is different about seeing both together?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1982,7 +1982,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -1995,20 +1995,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, calmer] Nothing about the drawing changed. I stopped arguing with how much I miss it.",
-      "suggestion": "What helped you hear the missing without having to argue it away?",
+      "suggestion": "The drawing has not changed, and you stopped arguing with how much you miss it. What is that difference like for you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2021,7 +2021,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2034,20 +2034,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I’m still uncertain, but I’m less cross with myself for not knowing.",
-      "suggestion": "What softened that judgment of not knowing?",
+      "suggestion": "Not knowing is still there, but you are less cross with yourself for it. What feels different about that?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2060,20 +2060,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I said stop before I was completely worn out. That felt different.",
-      "suggestion": "What helped you notice and say that limit earlier?",
+      "suggestion": "You said stop before you were completely worn out. What felt different about that moment?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2086,7 +2086,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2099,98 +2099,98 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I found what I wanted to ask. I haven’t found a kind way to ask it yet.",
-      "suggestion": "You found what you wanted to ask for. Finding how to say it is still unfinished; one step does not have to complete the other.",
+      "suggestion": "You found what you wanted to ask for; finding a kind way to ask is still unfinished. One does not have to complete the other.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] “Wait for my answer” fits. It doesn’t solve what happens when I don’t have one.",
-      "suggestion": "What part does that phrase capture, and what needs to remain open?",
+      "suggestion": "“Wait for my answer” fits, while what happens when you have no answer is still unresolved.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, steadier] I didn’t improve the afternoon. I stopped calling myself wrong for missing it.",
-      "suggestion": "What helped you make that distinction without having to improve the loss?",
+      "suggestion": "The afternoon was not made better, and you stopped calling yourself wrong for missing it. What was different about that?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved, cautious] I felt believed. I’m not suddenly ready to tell everybody everything.",
-      "suggestion": "What was helpful about being believed here, at the amount you chose to share?",
+      "suggestion": "You felt believed, without that making you ready to tell everybody everything. We can acknowledge that without asking for more.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Warm, serious] I liked that moment at work. Please don’t turn it into evidence that I can do more.",
-      "suggestion": "We can keep it as that moment. What do you want remembered about why it mattered?",
+      "suggestion": "We can leave it as a moment you liked at work, without taking it as evidence that you can do more.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I can own the snapping without giving up the need behind it.",
-      "suggestion": "How would you put that distinction in words you could actually use?",
+      "suggestion": "Taking responsibility for snapping need not mean giving up the need behind it. What is different about being able to hold both?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] We stopped when I asked. That’s the thing that changed, not the feeling.",
-      "suggestion": "What difference did having your stop respected make for you?",
+      "suggestion": "We stopped when you asked; the feeling itself did not change. We can recognize the stopping without requiring a change in feeling.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2203,53 +2203,53 @@
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, calm] I can leave the drawing out without making it a promise to finish.",
-      "suggestion": "What changed in how you let that unfinished drawing be there?",
+      "suggestion": "You can leave the drawing out without making it a promise to finish. What is different about that possibility?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Uncertain] I don’t know if this is a change. There’s less arguing inside for a moment.",
-      "suggestion": "Could we name that small difference without deciding what it will become?",
+      "suggestion": "We do not have to call it change. For a moment, there is less arguing inside.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I corrected you and you didn’t make me explain it until I was worn out.",
-      "suggestion": "What do you want us to keep about how we handled that correction?",
+      "suggestion": "You corrected me, and I did not make you keep explaining until you were worn out. What would you like me to remember about that?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady, tired] I know the words I want. Today I might only manage half of them.",
-      "suggestion": "Which few words would hold the essential part, without asking more energy from you?",
+      "suggestion": "You know the words you want, and may only manage some of them today. We can work with that without needing the full version.",
       "difficulty": "hard"
     }
   ],
@@ -2257,33 +2257,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I can say it hurt without having to prove I’m usually easygoing.",
-      "suggestion": "You could name the hurt without first proving you are easygoing. Your experience had a place without that extra defence.",
+      "suggestion": "You can say it hurt without first having to prove you are usually easygoing.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] The anger has a clearer point now: I want to present my own work.",
-      "suggestion": "What do you want to keep about that clearer wish?",
+      "suggestion": "The anger has a clearer point now: wanting to present your own work. What feels different about that clarity?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2296,33 +2296,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I can choose not tonight without saying never.",
-      "suggestion": "What helped those two choices feel different?",
+      "suggestion": "You can choose not tonight without that meaning never. What is different about having that option?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, calmer] The event hasn’t changed. I’m less alone with it.",
-      "suggestion": "What helped it feel less lonely here?",
+      "suggestion": "The event is unchanged, and you are less alone with it. What is that difference like for you?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2335,20 +2335,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I don’t have to answer for everybody.",
-      "suggestion": "What changes when your own experience is enough to speak from?",
+      "suggestion": "You do not have to answer for everybody. What is different about not having that obligation?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2361,20 +2361,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved] I didn’t need a perfect explanation to be heard.",
-      "suggestion": "What about being heard without that explanation mattered?",
+      "suggestion": "You did not need a perfect explanation to be heard. What was different about that?",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2387,7 +2387,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2400,46 +2400,46 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Warm] The photographs were just photographs for a while. I liked that.",
-      "suggestion": "What was good about letting that pleasure be ordinary?",
+      "suggestion": "For a while, the photographs were just photographs, and you liked that. We do not have to make it more than that.",
       "difficulty": "easy"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I can love the work and object to how I was treated.",
-      "suggestion": "Your love of the work and your objection to the treatment can stand together. We can keep both in how we understand what you want from working there.",
+      "suggestion": "You can love the work and object to how you were treated. Both can have a place in how you understand what happened.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I found a request for Max that doesn’t reject his support.",
-      "suggestion": "What do you want to keep, and what do you want changed, in that request?",
+      "suggestion": "You found a way to ask Max for something without rejecting his support. What do you want to keep about that distinction?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2452,46 +2452,46 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, calmer] I stopped arguing that it shouldn’t have hurt. It still hurts.",
-      "suggestion": "What changed when you stopped arguing with the hurt?",
+      "suggestion": "It still hurts, and you stopped arguing that it should not have hurt. What is different about that?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved, cautious] Saying not tonight feels like choosing. I don’t know about tomorrow.",
-      "suggestion": "What made tonight’s choice clearer, even with tomorrow open?",
+      "suggestion": "Saying not tonight feels like choosing, with tomorrow still open. What is different about that for you?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Warm] I kept the ordinary evening without using it to deny the meeting.",
-      "suggestion": "How did you make room for both?",
+      "suggestion": "You kept the ordinary evening as part of your experience without using it to deny what happened at the meeting.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2504,7 +2504,7 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2517,20 +2517,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I can want credit without making the firm’s response into my achievement.",
-      "suggestion": "What becomes clearer about what belongs to you and what belongs to them?",
+      "suggestion": "You can want credit without making the firm’s response your achievement. What is different about keeping those apart?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2543,20 +2543,20 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I found a way to ask for company without another full explanation.",
-      "suggestion": "Which few words capture the company you want?",
+      "suggestion": "You found a way to ask for company without another full explanation. Is there anything about that way of asking you want to keep?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2569,33 +2569,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] I can say what happened without softening every word. I’m not ready to tell Ben.",
-      "suggestion": "Here you could put what happened into words without softening every part. That change does not require you to tell Ben before you are ready.",
+      "suggestion": "You can say what happened without softening every word. That does not require you to tell Ben before you are ready.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Thoughtful] I want Max to wait for my answer. I don’t always have an answer.",
-      "suggestion": "What does that request capture, and what still needs room to remain undecided?",
+      "suggestion": "You want Max to wait for your answer, and not always having one is still part of the picture.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2608,59 +2608,59 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Relieved, cautious] Being believed mattered. It doesn’t mean I want more disclosure next time.",
-      "suggestion": "What do you want us to keep about being believed at the amount you chose to share?",
+      "suggestion": "Being believed mattered, and it does not mean you want to share more next time. We can keep both in mind.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Warm, serious] Dinner was enjoyable. Don’t turn it into proof that I’m recovering.",
-      "suggestion": "We can keep it as that evening. What would you like remembered about why it mattered?",
+      "suggestion": "We can acknowledge an enjoyable dinner without taking it as proof of recovery.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady] I can own the snapping and still stand by needing to be heard.",
-      "suggestion": "How would you put that distinction in words you could use with Adam?",
+      "suggestion": "You can take responsibility for snapping without giving up your need to be heard. Both can stand.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Quietly] We stopped when I asked. The change was in having a choice, not in feeling better.",
-      "suggestion": "What difference did that respected choice make?",
+      "suggestion": "We stopped when you asked. The change you are pointing to is having a choice, not feeling better.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2673,33 +2673,33 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Sad, calm] I can leave the drawings there without promising I’ll feel differently tomorrow.",
-      "suggestion": "What changed in how you let the unfinished moment remain?",
+      "suggestion": "You can leave the drawings there without promising a different feeling tomorrow. What is different about that possibility?",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Uncertain] I don’t know whether it’s a change. There’s less explaining inside me for a minute.",
-      "suggestion": "Could we name that small difference without deciding what it will become?",
+      "suggestion": "We do not have to decide whether to call it change. You notice less explaining inside for a minute.",
       "difficulty": "hard"
     },
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
@@ -2712,14 +2712,14 @@
     {
       "id": "dp_consolidating-emotional-change_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "criteriaTags": [
         "recognize_client_shift",
         "carry_meaning",
         "avoid_forced_optimism"
       ],
       "text": "[Steady, tired] The request is clearer. I might need fewer words when I actually use it.",
-      "suggestion": "Which few words hold the part you most want heard?",
+      "suggestion": "The request is clearer. Fewer words may fit when you use it; you do not have to find them now.",
       "difficulty": "hard"
     }
   ]

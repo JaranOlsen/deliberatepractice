@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "He can name relief while rejecting a larger claim about change.",
       "prompt": "Reflect the change he describes without making it larger.",
       "text": "[Firmly] I can name the relief. Don’t make that proof I’ve accepted her death.",
-      "suggestion": "You have found words for the relief. We can recognize that without making it a verdict about accepting Eva’s death."
+      "suggestion": "You can name the relief without treating that as proof you have accepted Eva’s death."
     },
     {
       "id": "mastery_arne_hard_12",

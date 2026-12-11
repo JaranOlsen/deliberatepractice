@@ -1173,8 +1173,8 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_consolidating-emotional-change_case-michael_06": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-precision",
-    "reviewFocus": "Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not proving himself right does not establish that the need to prove it was absent. Independent clinical approval remains pending."
   },
   "dp_empathic-evocations_case-sara_07": {
     "reviewStatus": "pending",
@@ -1198,13 +1198,13 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_consolidating-emotional-change_case-sara_04": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not locate the reported change in this room without evidence or decide exactly what the ambiguous it returning tonight means. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-michael_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not locate the reported event here without evidence; recognize the actual embarrassment-versus-worth distinction. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-michael_04": {
     "reviewStatus": "pending",
@@ -1213,8 +1213,8 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_consolidating-emotional-change_case-jason_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Waiting does not by itself prove continued listening or a particular interpersonal mechanism. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-jason_04": {
     "reviewStatus": "pending",
@@ -1223,8 +1223,8 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_consolidating-emotional-change_case-laura_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Preserve the actual sequence rather than infer a felt being-heard outcome or a new location. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-laura_04": {
     "reviewStatus": "pending",
@@ -1248,8 +1248,8 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_consolidating-emotional-change_case-nina_04": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "A distinction in meaning need not establish more detailed clarity about the particular care she wants. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-aisha_01": {
     "reviewStatus": "pending",
@@ -1258,8 +1258,8 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_consolidating-emotional-change_case-aisha_04": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Preserve the new possibility rather than certify that a whole day has already changed or assign a new meaning to the missing. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-david_01": {
     "reviewStatus": "pending",
@@ -1283,48 +1283,48 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_consolidating-emotional-change_case-arne_easy_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Less harshness is not a total absence of harshness or self-judgment. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-arne_moderate_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The missing remains present; do not turn it into a past-only feeling or assign a deliberate found-room mechanism. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-arne_hard_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Can name does not mean particular words have already been supplied; no acceptance milestone is inferred. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-mia_easy_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not assign a beginning stage or turn the activity of drawing into one particular drawing in Norwegian. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-mia_moderate_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not liking how she spoke does not establish a wish to reconsider it now; request is not merely a wish. The beneath-anger relation is client-reported, not a rule about all anger. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-mia_hard_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Preserve the specific unfinished kindness of the wording rather than imply she has no way at all to phrase it. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-nora_easy_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "A possible way to speak is not proof she already did so or that her experience was granted a place in an actual exchange. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-nora_moderate_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Loving work need not be the specific emotion of joy; preserve the Norwegian client’s stated love and objection. Independent clinical approval remains pending."
   },
   "dp_consolidating-emotional-change_case-nora_hard_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan."
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Can say does not establish that she already did it here, or complete readiness to tell Ben. Independent clinical approval remains pending."
   },
   "dp_self-disclosure_case-michael_03": {
     "reviewStatus": "pending",
@@ -4385,5 +4385,515 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
     "reviewFocus": "Follow the explicit proposal to make an options list rather than require that it be needed now before allowing the practical topic. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-sara_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "No immediate apology is not proof of a deliberate letting-the-need-be act or a permanent absence of apology. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-sara_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Less giving-up meaning does not establish a new knowing-where-you-are interpretation. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-sara_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Preserve a wish rather than an accomplished self-support stance, and do not restrict its meaning to an unreported tonight. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-sara_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Preserve the anger’s changed meaning now rather than a global character verdict or a claim about duration. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-sara_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Nothing feels fixed is not a therapist finding that nothing is fixed; remembering can remain optional. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-michael_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Sounding better does not establish an actual request made or what it let him say in a real exchange. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-michael_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not having to join a voice is not proof of an actual changed reply or a new gentle response; keep the option open and improve Norwegian join-in idiom. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-jason_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Less-stupid meaning need not be a known cause making the wish easier to hear; retain the actual contrast. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-jason_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Keep no-proof-of-not-belonging distinct from an actual current feeling or fact of belonging nowhere. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-jason_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Explore the reported worked-better contrast without requiring a separate benefit or changing request into a message in Norwegian. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not invent gentler words already used or believed from awareness of another possible response. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-laura_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Noticing a chair does not establish that it was under her or that a particular bodily grounding mechanism occurred. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-laura_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Could tell me is not proof of an actual prior communication or a known mechanism that made it happen. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-laura_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The act of saying it is known; a particular new way of saying it is not. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize the clearer knowledge of what felt too close alongside continuing difficulty trusting; avoid moving directly to a memory task or claiming improved trust. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-laura_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not making herself feel more does not establish that all external requirements or pressures had disappeared. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-laura_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize the available choice to ask for gentler words rather than requiring another formulation about what to remember; preserve can versus already asked. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Saying he needed a minute is not necessarily making a request, and feeling unlike surrender is not an objective verdict about surrender. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-carlos_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not being talked down to does not by itself establish that he felt respected. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-carlos_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Having a say is not merely being heard; the changed meaning does not establish a plan to practise asking for respect. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not invent a protective function for the no or assume it has already been said outside the session. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not immediately retracting is not proof of deliberately maintaining the request or never retracting later. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nina_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not assume a later judgment did occur or require the anger to carry a particular verbal message. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nina_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Possible is not the same as clearer, confident or an accomplished request; guilt can remain. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nina_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Keep the shift in meaning distinct from an objectively transformed pause or a known causal helper. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-aisha_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The stopped question does not establish that she gave a first no or that a particular request had already been heard. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-aisha_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Being heard without a promise need not have felt helpful; leave her actual experience open. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-aisha_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not require a positive importance or benefit from the reported continued conversation. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-aisha_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Slowing does not establish a benefit, improved regulation or less need for the therapist to listen. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-david_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not necessarily empty is not proof that a particular moment mattered or was positively meaningful. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-david_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not needing to call a wish exceptional does not establish that the wish objectively was unexceptional or actually stood without that description. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-david_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "One accepted correction does not establish that one correction was sufficient for every concern or that the whole interaction was resolved. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-david_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Keep the limited hour-useless meaning rather than generalize it to embarrassment deciding everything. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-david_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "A clearer-sounding request is not a completed personally owned message; correct request versus message in Norwegian. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-david_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Respect uncertainty about the change label rather than require a new name or assume it is only about duration. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-david_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Less indictment does not require a wholly non-indicting wording before the partial shift can be recognized. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-david_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not require a worthwhile takeaway after he releases the need for an impressive conclusion. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-marcus_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Feeling a chair does not identify its position under him or prove a particular grounding mechanism or benefit. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-marcus_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Could say it does not establish a completed communication to this therapist or a known causal helper. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-marcus_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Keep a possible visit prospective and respect the no-questions limit without assuming it refers only to the future visitor. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-marcus_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The client’s metaphor does not prove a deliberate holding skill or a known regulatory mechanism. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-marcus_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not needing to leave does not establish that he actually stayed or why the correction was possible. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-marcus_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Enough feeling can be a current limit; consolidate the distinction without asking another process question. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Absence of guilt about a laugh does not establish joy, enjoyment or its cause. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_easy_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Clarity need not be a completed cognitive understanding or a required takeaway. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Less self-directed anger need not be the same as less strictness or a known causal helper. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_easy_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Preserve both sides of the client’s chosen distinction rather than drop the not-betrayal meaning or invent today as its origin. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Fitting words do not establish a shared plan to tell Emma or require another naming step before addressing uncertainty. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "A new possibility need not mean enjoyment and felt connection have already been successfully integrated or have a known cause. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Understanding anger does not establish a particular need or message it was asking for. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not promise that keeping an experience small will make it recognizable or transferable outside. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Less embarrassment need not mean a self-judging verdict has softened; preserve the client’s actual feeling and natural Norwegian. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize the actual here/outside limit without demanding a lesson the request must have shown him. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Ordinary goodness need not yield another important takeaway before its actual scale can be acknowledged. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Awkward is not necessarily unfamiliar; preserve the useful possibility without proving a completed choice or requiring a takeaway. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The same words changed in felt fit over time; do not divide them into a good fitting part and a borrowed part. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not having to explain sadness is not necessarily a new choice about whether to disclose or share it at all. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "For now is provisional, not merely now as a time to act; preserve the contrast with promising forever. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Wanting a say is not wanting sole decision-making authority; preserve the Norwegian scope. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The limit on intensification does not establish a helpful effect or an exact ideal amount of emotional room. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not assign the conversation as the proven cause of less aloneness. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_easy_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The words need not originate today; check their fit without inventing a time or requiring outside action. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_easy_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Noticing both does not prove a deliberate make-room technique or a known mechanism. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Preserve stopping rather than merely pace, and recognize the easier expression of need the client explicitly links to it. No extra remembering task is necessary. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_easy_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "A request mattering is not necessarily an achieved feeling of standing alone; preserve request rather than an unexpressed wish in Norwegian. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The wish to have him wait does not establish that an answer was available, given or already made room for. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Arguing with the amount of missing need not mean trying to remove the missing altogether. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Reduced self-directed anger is not necessarily a softened global verdict or a known causal mechanism. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not assert she noticed or stated a limit earlier than in previous episodes when only before-complete-exhaustion is reported. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize the fitting phrase and its unresolved limit without requiring more naming or a decision about what must stay open. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not impose loss as the feeling or an improvement-of-loss task; preserve the actual afternoon and changed self-judgment. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not invent a here location, deliberate disclosure amount or a required helpful benefit; respect continued privacy. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Liking a work moment does not establish greater physical capacity or a further important why-to-remember task. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The respected stop can be the change without requiring another emotional benefit or a regulated state. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Can leave it out is not proof that she already did so or deliberately changed how she held an unfinished object. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Respect uncertainty about the change label without requiring a new name or a decision about future development. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Own the therapist’s part rather than say we both received the correction, and do not promise that no explanation will ever be needed. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not add a new word-selection task while promising that it takes no extra energy; respect the actual current limit. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Can choose does not establish that two actual choices felt different or have a known causal helper. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_easy_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Less aloneness need not be located here or caused by this conversation; the external event remains unchanged. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not representing everybody does not require personal disclosure or establish her own experience as the sole basis she wants to speak from. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_easy_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Not needing a perfect explanation does not mean no explanation was given or that a particular benefit mattered. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_easy_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Ordinary pleasure does not establish deliberate letting, a mechanism or an additional why-good explanation. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "A fitting request does not establish that she wants changes made to it; preserve request rather than a generic message. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Arguing that hurt should not have occurred is more specific than all forms of arguing with or resisting hurt. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "A sense of choosing is not the same as a clearer choice or certainty about tomorrow. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Preserve the already-experienced coexistence of an ordinary evening and the meeting, without turning it into a future possibility or requiring further formulation. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Keep achievement distinct from the firm’s response rather than translate the distinction into an unreported allocation of responsibilities. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The change concerns how much explanation is needed, not necessarily a clearer type of company or a completed outside request. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "A wish need not already be a formulated request or require a new decision about what must remain unresolved. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not infer a deliberately chosen disclosure amount or a prior no-more-details condition from a limit on next time. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Enjoyment does not prove recovery or require an additional important why-to-remember explanation. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize the already-articulated accountability/need distinction without requiring another formulation or assigning Adam as the recipient. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "The changed choice is already named; do not require an extra emotional benefit or another difference to prove the stopping mattered. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Do not turn possible leaving into an accomplished act or interpret it as holding an unfinished emotional moment. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Respect uncertainty about the change label and its brief scope without demanding a new name or a future prediction. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Own meaning in English is personal understanding of the experience, not her own importance; correct the misleading literal Norwegian. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-arne_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize love and tiredness together without asking him to repeat an own-words formulation he already gave. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-laura_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize the partial change in the meaning of needing company before exploring it; a new better formulation is not required. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize clearer wording and leave possible brevity for outside use as a possibility, without an immediate shortening task when tired. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-nora_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Anchor the invitation in the anger’s newly clearer point about presenting her own work, rather than an unspecified part of a wish to preserve. Independent clinical approval remains pending."
+  },
+  "dp_consolidating-emotional-change_case-mia_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-11-consolidating-emotional-change",
+    "reviewFocus": "Recognize the actual accountability/need distinction and explore its meaning without implying her existing words are unusable or requiring a new formulation. Independent clinical approval remains pending."
   }
 };

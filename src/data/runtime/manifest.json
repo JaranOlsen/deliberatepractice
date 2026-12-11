@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-11-v17",
+  "CONTENT_REVISION": "2026-12-11-v18",
   "CONTENT_UPDATED_AT": "2026-12-11",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v17",
+      "revision": "2026-12-11-v18",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2211,11 +2211,11 @@
       "consolidating-emotional-change": {
         "name": "Konsolidering av emosjonell endring",
         "description": "Hjelp klienten å kjenne igjen en endring i følelse eller betydning, finne egne ord for den og utforske hvordan den kan tas med videre.",
-        "summary": "Begynn med en endring klienten selv merker: en mildere holdning til seg selv, et tydeligere behov eller en ny betydning. Hjelp klienten å kjenne forskjellen mellom før og nå og legge merke til sitt eget bidrag til det som ble mulig. Ikke erklær et gjennombrudd eller krev en positiv følelse. Lettelse kan finnes sammen med sorg, tvil eller en praktisk situasjon som er uendret.\n\nHjelp klienten å finne egne ord for endringen og, når det passer, knytte den til vanskene dere arbeider med sammen. Undersøk hva hen vil huske eller prøve utenfor timen, uten å foreskrive hjemmeoppgaver eller love at endringen vil vare. En kort speiling kan hjelpe klienten å kjenne igjen endringen uten et nytt spørsmål. Utforskning oppdager mer av en opplevelse; konsolidering hjelper en endring i den å bli gjenkjennelig og mulig å bruke. Det kan skje under utforskning eller avrunding, når endringen viser seg.",
+        "summary": "Begynn med en endring klienten selv merker: en mildere holdning til seg selv, et tydeligere behov eller en ny betydning. Hjelp klienten å kjenne forskjellen mellom før og nå. Undersøk klientens eget bidrag eller hva som hjalp når det er nyttig, uten å fastslå en årsak eller tilskrive et bidrag klienten ikke har beskrevet. Lettelse kan finnes sammen med sorg, tvil eller en praktisk situasjon som er uendret.\n\nBli ved klientens egne ord, også ord hen allerede har funnet. En kort speiling kan hjelpe klienten å kjenne igjen forskjellen uten et nytt spørsmål. Knytt den til vanskene dere arbeider med, eller undersøk hva hen vil huske eller prøve når det er nyttig; verken en ny formulering eller noe å ta med videre er påkrevd. En relevant invitasjon til å utforske betydning, hva som hjalp eller hvordan noe kan huskes, kan likevel passe selv om klienten ikke har bedt om det; å invitere er forskjellig fra å kreve. Klienten kan si nei til flere ord, planlegging eller merkelappen «endring». At dere stopper når klienten ber om det, kan være forskjellen selv om følelsen er uendret.\n\nSkill mulighet fra utført handling: «Jeg kan spørre» betyr ikke «jeg spurte». Mindre hardhet er ikke fravær av hardhet, en senere unnskyldning er ikke ingen unnskyldning, og det å bli trodd betyr ikke at klienten er klar til å dele mer. Et hyggelig hverdagsøyeblikk beviser ikke bedring eller økt kapasitet. Bevar størrelsen og varigheten klienten beskriver, uten å finne på en mekanisme, et gjennombrudd eller varighet.\n\nUtforskning oppdager mer av en opplevelse; konsolidering hjelper en endring å bli gjenkjennelig og personlig meningsfull. Korte konsoliderende øyeblikk kan komme under utforskning eller avrunding. Den bredere konsolideringsfasen mot slutten av terapien ser også tilbake på endringsforløpet, eget bidrag, gjenværende vansker og fremtidige muligheter; alt dette hører ikke hjemme i hvert svar.",
         "marker": "Klienten merker en liten forskjell i følelse, betydning eller forholdet til seg selv, ofte sammen med tvil om den vil vare.",
         "aim": "Gjør den begynnende endringen gjenkjennelig og personlig meningsfull, uten å gjøre den større eller bestemme neste steg.",
-        "practiceFocus": "Bli ved endringen klienten beskriver; hjelp hen å finne egne ord å ta med seg.",
-        "commonMiss": "Å feire et gjennombrudd klienten ikke har beskrevet, eller skynde seg til råd."
+        "practiceFocus": "Anerkjenn forskjellen i den størrelsen klienten beskriver; klientens ord eller en kort speiling kan være nok.",
+        "commonMiss": "Å gjøre en mulighet til en prestasjon, overdrive en delvis endring eller kreve flere ord, optimisme eller noe å ta med videre."
       },
       "closing-after-emotional-work": {
         "name": "Avrunde en emosjonelt krevende prosess",
@@ -2358,11 +2358,11 @@
     "consolidating-emotional-change": {
       "name": "Consolidating Emotional Change",
       "description": "Help the client recognize a change in feeling or meaning, put it into their own words, and consider how to carry it forward.",
-      "summary": "Begin with a change the client actually notices: a softer stance toward themselves, a clearer need or a different meaning. Help them sense the difference between then and now and recognize their own part in what became possible. Do not announce a breakthrough or require a positive feeling. Relief can coexist with grief, doubt or an unchanged practical situation.\n\nHelp the client find their own words for the shift and connect it, when useful, to the difficulty you are working on together. Ask what they want to remember or try outside the session without prescribing homework or promising permanence. A concise reflection can help the client recognize the change without another question. Exploration discovers more of an experience; consolidation helps a change in it become recognizable and usable. It can happen during exploration or closing, whenever the change appears.",
+      "summary": "Begin with a change the client actually notices: a softer stance toward themselves, a clearer need or a different meaning. Help them sense the difference between then and now. Explore their contribution or what helped when useful, without assigning a cause or credit they have not claimed. Relief can coexist with grief, doubt or an unchanged practical situation.\n\nStay with the client’s own words, including words they have already found. A concise reflection can help them recognize the difference without another question. Connect it to the shared difficulty or ask what they want to remember or try when useful; neither a new formulation nor a takeaway is required. A relevant invitation to explore meaning, what helped or how to remember can still fit even when the client has not requested it; inviting is different from requiring. The client can decline more words, planning or the label “change”. Respecting a stop can be the difference even when the feeling is unchanged.\n\nKeep possibility distinct from completed action: “I can ask” does not mean “I asked”. Less harshness is not its disappearance, a later apology is not no apology, and feeling believed is not readiness to disclose more. Enjoying an ordinary moment does not prove recovery or greater capacity. Recognize the actual scale and duration without inventing a mechanism, breakthrough or permanence.\n\nExploration discovers more of an experience; consolidation helps a change become recognizable and personally meaningful. Brief consolidation can happen during exploration or closing. The broader consolidation phase late in therapy also reviews the course of change, agency, remaining difficulties and future possibilities; these do not all belong in every response.",
       "marker": "The client notices a small difference in feeling, meaning or how they relate to themselves, often alongside doubt about whether it will last.",
       "aim": "Make the emerging change recognizable and personally meaningful without enlarging it or prescribing what comes next.",
-      "practiceFocus": "Stay with the shift the client names; help them put it into words they can carry.",
-      "commonMiss": "Celebrating a breakthrough the client has not claimed, or rushing into advice."
+      "practiceFocus": "Recognize the difference at the client’s scale; their existing words or a concise reflection can be enough.",
+      "commonMiss": "Turning a possibility into an accomplishment, enlarging a partial change, or requiring more words, optimism or a takeaway."
     },
     "closing-after-emotional-work": {
       "name": "Closing an Emotional Process",

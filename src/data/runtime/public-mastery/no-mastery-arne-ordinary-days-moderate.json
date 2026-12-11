@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-11-v17",
+  "revision": "2026-12-11-v18",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -151,7 +151,7 @@
       "bridge": "Leo setter ord på en liten endring i hvordan gleden kan få plass.",
       "prompt": "Undersøk endringen uten å love at den vil vare.",
       "text": "[Lavt] Gleden på verkstedet trenger ikke bety å holde Eva utenfor. Det kjennes nytt.",
-      "suggestion": "Hva har hjulpet gleden og tilknytningen til henne å få plass ved siden av hverandre?"
+      "suggestion": "Du kan ha glede av verkstedet uten at det må bety at Eva holdes utenfor. Hva er nytt med den muligheten for deg?"
     },
     {
       "id": "mastery_arne_moderate_12",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T09:40:31.081Z",
-  "revision": "2026-12-11-v17",
+  "generatedAt": "2026-12-11T11:48:03.896Z",
+  "revision": "2026-12-11-v18",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -13577,8 +13577,8 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not locate the reported change in this room without evidence or decide exactly what the ambiguous it returning tonight means. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-sara_04",
       "order": 4,
       "caseId": "case-sara",
@@ -13588,18 +13588,123 @@
       "riskFlags": [],
       "en": {
         "statement": "[Uncertain] My shoulders dropped when I stopped calling myself pathetic. It'll probably be back tonight.",
-        "response": "Your shoulders dropped when you stopped calling yourself pathetic. That happened here, even with tonight uncertain; you do not have to hold on to it perfectly."
+        "response": "You noticed a change in your shoulders when you stopped using that label. We do not have to know what tonight will be like to acknowledge that moment."
       },
       "no": {
         "statement": "[Usikkert] Skuldrene mine sank da jeg sluttet å kalle meg patetisk. Det kommer sikkert tilbake i kveld.",
-        "response": "Skuldrene dine sank da du sluttet å kalle deg patetisk. Det skjedde her, selv om kvelden er usikker; du trenger ikke holde fast i det hele tiden."
+        "response": "Du merket en endring i skuldrene da du sluttet å bruke den merkelappen. Vi trenger ikke vite hvordan kvelden blir for å legge merke til det øyeblikket."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "No immediate apology is not proof of a deliberate letting-the-need-be act or a permanent absence of apology. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-sara_05",
+      "order": 5,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Surprised] I said I needed him to listen, and I didn't immediately apologize. That felt different.",
+        "response": "You said you needed him to listen without immediately apologizing. What was different about that moment?"
+      },
+      "no": {
+        "statement": "[Overrasket] Jeg sa at jeg trengte at han lyttet, og jeg unnskyldte meg ikke med en gang. Det kjentes annerledes.",
+        "response": "Du sa at du trengte at han lyttet, uten å unnskylde deg med en gang. Hva var annerledes med det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Less giving-up meaning does not establish a new knowing-where-you-are interpretation. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-sara_06",
+      "order": 6,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I don't feel ready to date. But saying that doesn't sound like giving up anymore.",
+        "response": "Saying you are not ready no longer sounds like giving up. What is different in how you hear that now?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg føler meg ikke klar for å date. Men når jeg sier det, høres det ikke ut som å gi opp lenger.",
+        "response": "Å si at du ikke er klar, høres ikke lenger ut som å gi opp. Hva er annerledes i hvordan du hører det nå?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Preserve a wish rather than an accomplished self-support stance, and do not restrict its meaning to an unreported tonight. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-sara_08",
+      "order": 8,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I still wish he'd come back. I just don't want to abandon myself while I wait.",
+        "response": "The wish that he would return is still there, and so is wanting not to abandon yourself while you wait. What does not abandoning yourself mean to you?"
+      },
+      "no": {
+        "statement": "[Med tårer] Jeg ønsker fortsatt at han skal komme tilbake. Jeg vil bare ikke forlate meg selv mens jeg venter.",
+        "response": "Ønsket om at han skal komme tilbake er fortsatt der, sammen med ønsket om å ikke forlate deg selv mens du venter. Hva betyr det for deg å ikke forlate deg selv?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Preserve the anger’s changed meaning now rather than a global character verdict or a claim about duration. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-sara_09",
+      "order": 9,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Reflective] The anger doesn't feel mean now. It's telling me that being ignored hurt.",
+        "response": "Your anger does not feel mean now; you hear it as showing that being ignored hurt. What feels different about that?"
+      },
+      "no": {
+        "statement": "[Ettertenksomt] Sinnet kjennes ikke slemt nå. Det forteller meg at det gjorde vondt å bli oversett.",
+        "response": "Sinnet kjennes ikke slemt nå; du hører det som et uttrykk for at det gjorde vondt å bli oversett. Hva kjennes annerledes med det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Nothing feels fixed is not a therapist finding that nothing is fixed; remembering can remain optional. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-sara_12",
+      "order": 12,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sighs] Nothing feels fixed. But I understand a little better why the evenings are hard.",
+        "response": "Nothing feels fixed, and you understand the evenings a little better. What, if anything, would you like to keep from that understanding?"
+      },
+      "no": {
+        "statement": "[Sukker] Ingenting kjennes løst. Men jeg forstår litt bedre hvorfor kveldene er vanskelige.",
+        "response": "Ingenting kjennes løst, og du forstår kveldene litt bedre. Hva, om noe, vil du ta med deg fra den forståelsen?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Less harshness is not a total absence of harshness or self-judgment. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-arne_easy_01",
       "order": 1,
       "caseId": "case-arne",
@@ -13609,18 +13714,123 @@
       "riskFlags": [],
       "en": {
         "statement": "[Thoughtful] “I wanted company” sounds less harsh than “I’m needy.”",
-        "response": "“I wanted company” lets you hear the wish without the harshness of “I’m needy.” That is the difference in meaning you noticed."
+        "response": "You hear less harshness in “I wanted company” than in “I’m needy.”"
       },
       "no": {
         "statement": "[Ettertenksomt] «Jeg ønsket selskap» høres mindre strengt ut enn «jeg er masete».",
-        "response": "«Jeg ønsket selskap» lar deg høre ønsket uten det harde i «jeg er masete». Det er forskjellen i betydning du merket."
+        "response": "«Jeg ønsket selskap» høres mindre hardt ut for deg enn «jeg er masete»."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize love and tiredness together without asking him to repeat an own-words formulation he already gave. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_easy_02",
+      "order": 2,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] I can say I was tired without taking the love away.",
+        "response": "You can speak of being tired without taking away the love. What feels different about being able to say both?"
+      },
+      "no": {
+        "statement": "[Mykt] Jeg kan si at jeg var sliten uten å ta bort kjærligheten.",
+        "response": "Du kan si at du var sliten uten å ta bort kjærligheten. Hva kjennes annerledes ved å kunne si begge deler?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Absence of guilt about a laugh does not establish joy, enjoyment or its cause. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_easy_03",
+      "order": 3,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Surprised] I don’t feel guilty about that laugh for a moment.",
+        "response": "For a moment, you did not feel guilty about that laugh. What was that like for you?"
+      },
+      "no": {
+        "statement": "[Overrasket] Et øyeblikk har jeg ikke dårlig samvittighet for den latteren.",
+        "response": "Et øyeblikk hadde du ikke dårlig samvittighet for den latteren. Hvordan var det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Clarity need not be a completed cognitive understanding or a required takeaway. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_easy_09",
+      "order": 9,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uncertain] This is clearer here. Tonight might be different.",
+        "response": "Something is clearer here, with tonight still uncertain. Is there anything about that clarity you would like to keep?"
+      },
+      "no": {
+        "statement": "[Usikkert] Dette er tydeligere her. Kvelden kan bli annerledes.",
+        "response": "Noe er tydeligere her, selv om kvelden er usikker. Er det noe ved den tydeligheten du vil ta med deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Less self-directed anger need not be the same as less strictness or a known causal helper. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_easy_11",
+      "order": 11,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sighs] Nothing is solved, but I’m less cross with myself.",
+        "response": "What do you notice about being less cross with yourself?"
+      },
+      "no": {
+        "statement": "[Sukker] Ingenting er løst, men jeg er mindre sint på meg selv.",
+        "response": "Hva merker du ved å være mindre sint på deg selv?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Preserve both sides of the client’s chosen distinction rather than drop the not-betrayal meaning or invent today as its origin. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_easy_12",
+      "order": 12,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I’d like to remember that rest was a need, not a betrayal.",
+        "response": "Would “rest was a need, not a betrayal” be the wording you want to keep?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vil huske at hvile var et behov, ikke et svik.",
+        "response": "Er «hvile var et behov, ikke et svik» ordene du vil ta med deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The missing remains present; do not turn it into a past-only feeling or assign a deliberate found-room mechanism. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-arne_moderate_01",
       "order": 13,
       "caseId": "case-arne",
@@ -13630,18 +13840,123 @@
       "riskFlags": [],
       "en": {
         "statement": "[Thoughtful] I can admit the quiet was good. I still miss her in it.",
-        "response": "The quiet could feel good, and you still missed Eva in it. You found room to name both without one cancelling the other."
+        "response": "You can acknowledge that the quiet was good and that you still miss Eva in it. Both can be in what you are saying now."
       },
       "no": {
         "statement": "[Ettertenksomt] Jeg kan innrømme at stillheten var god. Jeg savner henne fortsatt i den.",
-        "response": "Stillheten kunne være god, og du savnet fortsatt Eva i den. Du fant rom til å sette ord på begge deler uten at det ene opphevet det andre."
+        "response": "Du kan si at stillheten var god, og at du fortsatt savner Eva i den. Begge deler kan få være med i det du sier nå."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Fitting words do not establish a shared plan to tell Emma or require another naming step before addressing uncertainty. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_moderate_02",
+      "order": 14,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] “Tired and loving” fits. I’m not sure Emma would understand.",
+        "response": "The words fit for you, while you are unsure whether Emma would understand. We can acknowledge the fit without deciding what you will tell her."
+      },
+      "no": {
+        "statement": "[Nølende] «Sliten og glad i henne» passer. Jeg vet ikke om Emma ville forstått.",
+        "response": "Ordene passer for deg, samtidig som du er usikker på om Emma ville forstått. Vi kan legge merke til det uten å bestemme hva du skal si til henne."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "A new possibility need not mean enjoyment and felt connection have already been successfully integrated or have a known cause. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_moderate_03",
+      "order": 15,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Enjoying the workshop needn’t mean leaving Eva out. That feels new.",
+        "response": "You can enjoy the workshop without that having to mean leaving Eva out. What is new about that possibility for you?"
+      },
+      "no": {
+        "statement": "[Lavt] Gleden på verkstedet trenger ikke bety å holde Eva utenfor. Det kjennes nytt.",
+        "response": "Du kan ha glede av verkstedet uten at det må bety at Eva holdes utenfor. Hva er nytt med den muligheten for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Understanding anger does not establish a particular need or message it was asking for. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_moderate_04",
+      "order": 16,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] The anger makes more sense. I still don’t like it.",
+        "response": "The anger makes more sense to you, and you still do not like it. What do you understand differently about it now?"
+      },
+      "no": {
+        "statement": "[Mykt] Sinnet gir mer mening. Jeg liker det fortsatt ikke.",
+        "response": "Sinnet gir mer mening for deg, og du liker det fortsatt ikke. Hva forstår du annerledes ved det nå?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not promise that keeping an experience small will make it recognizable or transferable outside. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_moderate_05",
+      "order": 17,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Half-smile] I asked for company without apologizing. It’ll be harder outside.",
+        "response": "You asked for company without apologizing, while expecting it to be harder outside. What was that request like for you?"
+      },
+      "no": {
+        "statement": "[Lite smil] Jeg ba om selskap uten å unnskylde meg. Det blir vanskeligere utenfor.",
+        "response": "Du ba om selskap uten å unnskylde deg, samtidig som du regner med at det blir vanskeligere utenfor. Hvordan var den forespørselen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Less embarrassment need not mean a self-judging verdict has softened; preserve the client’s actual feeling and natural Norwegian. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_moderate_08",
+      "order": 20,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sighs] I’m still lonely. But needing someone doesn’t sound as embarrassing.",
+        "response": "You are still lonely, and needing someone sounds less embarrassing. How would you describe that difference?"
+      },
+      "no": {
+        "statement": "[Sukker] Jeg er fortsatt ensom. Men å trenge noen høres ikke like flaut ut.",
+        "response": "Du er fortsatt ensom, og å trenge noen høres ikke like flaut ut. Hvordan ville du beskrive den forskjellen?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Can name does not mean particular words have already been supplied; no acceptance milestone is inferred. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-arne_hard_01",
       "order": 25,
       "caseId": "case-arne",
@@ -13651,18 +13966,144 @@
       "riskFlags": [],
       "en": {
         "statement": "[Firmly] I can name the relief. Don’t make that proof I’ve accepted her death.",
-        "response": "You have found words for the relief. We can recognize that without making it a verdict about accepting Eva’s death."
+        "response": "You can name the relief without treating that as proof you have accepted Eva’s death."
       },
       "no": {
         "statement": "[Bestemt] Jeg kan sette ord på lettelsen. Ikke gjør det til bevis på at jeg har akseptert døden hennes.",
-        "response": "Du har funnet ord for lettelsen. Vi kan anerkjenne det uten å gjøre det til en dom over om du har akseptert Evas død."
+        "response": "Du kan sette ord på lettelsen uten å gjøre det til et bevis på at du har akseptert Evas død."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize the actual here/outside limit without demanding a lesson the request must have shown him. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_hard_03",
+      "order": 27,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Watchful] I asked for company here. It doesn’t mean I can do it with Emma.",
+        "response": "The request happened here. We do not have to take it as proof that you can make the same request to Emma."
+      },
+      "no": {
+        "statement": "[Oppmerksom] Jeg ba om selskap her. Det betyr ikke at jeg kan gjøre det med Emma.",
+        "response": "Du ba om selskap her. Vi trenger ikke ta det som bevis på at du kan be Emma om det samme."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Ordinary goodness need not yield another important takeaway before its actual scale can be acknowledged. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_hard_05",
+      "order": 29,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dryly] A small good afternoon. Not a turning point.",
+        "response": "A small good afternoon, without needing to call it a turning point."
+      },
+      "no": {
+        "statement": "[Tørt] En liten god ettermiddag. Ikke et vendepunkt.",
+        "response": "En liten, god ettermiddag, uten at vi trenger å kalle den et vendepunkt."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Awkward is not necessarily unfamiliar; preserve the useful possibility without proving a completed choice or requiring a takeaway. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_hard_06",
+      "order": 30,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I could say no without explaining everything. That’s useful, but I still feel awkward.",
+        "response": "The possibility of saying no without explaining everything feels useful, and the awkwardness remains. Is there anything about that possibility you want to keep?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg kunne si nei uten å forklare alt. Det er nyttig, men jeg føler meg fortsatt klønete.",
+        "response": "Muligheten til å si nei uten å forklare alt kjennes nyttig, og du føler deg fortsatt klønete. Er det noe ved den muligheten du vil ta vare på?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The same words changed in felt fit over time; do not divide them into a good fitting part and a borrowed part. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_hard_08",
+      "order": 32,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uncertain] The words fit for a minute. Then they sounded borrowed again.",
+        "response": "They fit for a minute, then sounded borrowed again. We can acknowledge both moments without deciding the words must be right for you."
+      },
+      "no": {
+        "statement": "[Usikkert] Ordene passet et minutt. Så hørtes de lånt ut igjen.",
+        "response": "De passet et minutt, og så hørtes de lånt ut igjen. Vi kan legge merke til begge øyeblikkene uten å bestemme at ordene må være riktige for deg."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not having to explain sadness is not necessarily a new choice about whether to disclose or share it at all. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_hard_10",
+      "order": 34,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Watchful] I’m still sad. I just don’t feel obliged to explain it to everyone.",
+        "response": "The sadness remains, but you do not feel obliged to explain it to everyone. What is different about that for you?"
+      },
+      "no": {
+        "statement": "[Oppmerksom] Jeg er fortsatt trist. Jeg føler bare ikke at jeg må forklare det til alle.",
+        "response": "Tristheten er der fortsatt, men du føler ikke at du må forklare den til alle. Hva er annerledes med det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "For now is provisional, not merely now as a time to act; preserve the contrast with promising forever. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-arne_hard_11",
+      "order": 35,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Choosing the coat for now feels different from promising forever.",
+        "response": "What does “for now” make possible for you?"
+      },
+      "no": {
+        "statement": "[Nølende] Å velge å beholde kåpen foreløpig kjennes annerledes enn å love for alltid.",
+        "response": "Hva gjør «foreløpig» mulig for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not assign a beginning stage or turn the activity of drawing into one particular drawing in Norwegian. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-mia_easy_01",
       "order": 1,
       "caseId": "case-mia",
@@ -13672,18 +14113,165 @@
       "riskFlags": [],
       "en": {
         "statement": "[Thoughtful] I can say I miss drawing without calling myself ungrateful.",
-        "response": "Missing drawing can have a place without becoming a verdict that you are ungrateful. That is what you are beginning to notice."
+        "response": "You can say you miss drawing without calling yourself ungrateful. That is the distinction you are naming."
       },
       "no": {
-        "statement": "[Ettertenksom] Jeg kan si at jeg savner tegningen uten å kalle meg utakknemlig.",
-        "response": "Savnet etter å tegne kan få plass uten å bli en dom om at du er utakknemlig. Det er det du begynner å legge merke til."
+        "statement": "[Ettertenksom] Jeg kan si at jeg savner å tegne uten å kalle meg utakknemlig.",
+        "response": "Du kan si at du savner å tegne uten å kalle deg utakknemlig. Det er den forskjellen du setter ord på."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Wanting a say is not wanting sole decision-making authority; preserve the Norwegian scope. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_easy_04",
+      "order": 4,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved] I can be glad Alex helps and want a say.",
+        "response": "What helped those two things fit together for you?"
+      },
+      "no": {
+        "statement": "[Lettet] Jeg kan være glad for at Alex hjelper, og samtidig ville ha et ord med i laget.",
+        "response": "Hva hjalp deg å gi begge deler plass?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The limit on intensification does not establish a helpful effect or an exact ideal amount of emotional room. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_easy_06",
+      "order": 6,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Reflective] I said I was angry, and we didn’t have to make it bigger.",
+        "response": "You said you were angry, and we did not have to make it bigger. What was that like for you?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg sa at jeg var sint, og vi trengte ikke gjøre det større.",
+        "response": "Du sa at du var sint, og vi trengte ikke gjøre det større. Hvordan var det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not assign the conversation as the proven cause of less aloneness. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_easy_08",
+      "order": 8,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] The sadness is still here, but I’m less alone with it.",
+        "response": "The sadness is still here, and you feel less alone with it. What is that difference like for you?"
+      },
+      "no": {
+        "statement": "[Mykt] Tristheten er her fortsatt, men jeg er mindre alene med den.",
+        "response": "Tristheten er her fortsatt, og du er mindre alene med den. Hvordan er den forskjellen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The words need not originate today; check their fit without inventing a time or requiring outside action. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_easy_09",
+      "order": 9,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] I found the words: I need help with carrying, not deciding.",
+        "response": "You found words for the distinction: help with carrying, without handing over the deciding."
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg fant ordene: Jeg trenger hjelp med å bære, ikke bestemme.",
+        "response": "Du fant ord for forskjellen: hjelp med å bære, uten å overlate avgjørelsene til andre."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Noticing both does not prove a deliberate make-room technique or a known mechanism. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_easy_10",
+      "order": 10,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I noticed a good moment without using it to deny the hard ones.",
+        "response": "You noticed a good moment without using it to deny the hard ones. What was different about having both in view?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg la merke til et godt øyeblikk uten å bruke det til å benekte de vanskelige.",
+        "response": "Du la merke til et godt øyeblikk uten å bruke det til å benekte de vanskelige. Hva var annerledes med å ha begge deler med i bildet?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Preserve stopping rather than merely pace, and recognize the easier expression of need the client explicitly links to it. No extra remembering task is necessary. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_easy_11",
+      "order": 11,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved] Stopping when I asked made it easier to say what I needed.",
+        "response": "Stopping when you asked made it easier to say what you needed. That is the difference you noticed."
+      },
+      "no": {
+        "statement": "[Lettet] At vi stoppet da jeg ba om det, gjorde det lettere å si hva jeg trengte.",
+        "response": "At vi stoppet da du ba om det, gjorde det lettere å si hva du trengte. Det er den forskjellen du merket."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "A request mattering is not necessarily an achieved feeling of standing alone; preserve request rather than an unexpressed wish in Norwegian. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_easy_12",
+      "order": 12,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] I don’t need to explain everything for my request to matter.",
+        "response": "You do not need to explain everything for your request to matter. What is different about understanding it that way?"
+      },
+      "no": {
+        "statement": "[Stødig] Jeg trenger ikke forklare alt for at det jeg ber om skal telle.",
+        "response": "Du trenger ikke forklare alt for at det du ber om skal telle. Hva er annerledes med å forstå det slik?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not liking how she spoke does not establish a wish to reconsider it now; request is not merely a wish. The beneath-anger relation is client-reported, not a rule about all anger. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-mia_moderate_01",
       "order": 13,
       "caseId": "case-mia",
@@ -13693,18 +14281,102 @@
       "riskFlags": [],
       "en": {
         "statement": "[Reflective] I found a request underneath the anger. I still don’t like how I said it.",
-        "response": "The request is clearer now, and you still want to reconsider how you said it. Finding the wish does not require approving every part of the way it came out."
+        "response": "You found a request beneath the anger, and still do not like how you said it. Finding what you wanted to ask does not require approving how it came out."
       },
       "no": {
-        "statement": "[Ettertenksom] Jeg fant et ønske under sinnet. Jeg liker fortsatt ikke hvordan jeg sa det.",
-        "response": "Ønsket er tydeligere nå, og du vil fortsatt se på hvordan du sa det. Å finne ønsket betyr ikke at du må være fornøyd med alt ved måten det kom frem på."
+        "statement": "[Ettertenksom] Jeg fant noe jeg ville be om under sinnet. Jeg liker fortsatt ikke hvordan jeg sa det.",
+        "response": "Du fant noe du ville be om under sinnet, og liker fortsatt ikke hvordan du sa det. Å finne det du ville be om betyr ikke at du må være fornøyd med måten det kom frem på."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The wish to have him wait does not establish that an answer was available, given or already made room for. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_moderate_02",
+      "order": 14,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I can need Alex and still want him to wait for my answer.",
+        "response": "You can need Alex and still want him to wait for your answer. What is different about seeing both together?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg kan trenge Alex og likevel ville at han venter på svaret mitt.",
+        "response": "Du kan trenge Alex og samtidig ville at han venter på svaret ditt. Hva er annerledes med å se begge deler sammen?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Arguing with the amount of missing need not mean trying to remove the missing altogether. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_moderate_05",
+      "order": 17,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, calmer] Nothing about the drawing changed. I stopped arguing with how much I miss it.",
+        "response": "The drawing has not changed, and you stopped arguing with how much you miss it. What is that difference like for you?"
+      },
+      "no": {
+        "statement": "[Trist, roligere] Ingenting ved tegningen endret seg. Jeg sluttet å krangle med hvor mye jeg savner den.",
+        "response": "Tegningen er ikke endret, og du sluttet å krangle med hvor mye du savner den. Hvordan er den forskjellen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Reduced self-directed anger is not necessarily a softened global verdict or a known causal mechanism. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_moderate_08",
+      "order": 20,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I’m still uncertain, but I’m less cross with myself for not knowing.",
+        "response": "Not knowing is still there, but you are less cross with yourself for it. What feels different about that?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg er fortsatt usikker, men mindre sint på meg selv for å ikke vite.",
+        "response": "Usikkerheten er der fortsatt, men du er mindre sint på deg selv for å ikke vite. Hva kjennes annerledes med det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not assert she noticed or stated a limit earlier than in previous episodes when only before-complete-exhaustion is reported. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_moderate_10",
+      "order": 22,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] I said stop before I was completely worn out. That felt different.",
+        "response": "You said stop before you were completely worn out. What felt different about that moment?"
+      },
+      "no": {
+        "statement": "[Stødig] Jeg sa stopp før jeg var helt utslitt. Det kjentes annerledes.",
+        "response": "Du sa stopp før du var helt utslitt. Hva kjentes annerledes med det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Preserve the specific unfinished kindness of the wording rather than imply she has no way at all to phrase it. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-mia_hard_01",
       "order": 25,
       "caseId": "case-mia",
@@ -13714,18 +14386,228 @@
       "riskFlags": [],
       "en": {
         "statement": "[Quietly] I found what I wanted to ask. I haven’t found a kind way to ask it yet.",
-        "response": "You found what you wanted to ask for. Finding how to say it is still unfinished; one step does not have to complete the other."
+        "response": "You found what you wanted to ask for; finding a kind way to ask is still unfinished. One does not have to complete the other."
       },
       "no": {
         "statement": "[Lavt] Jeg fant det jeg ville be om. Jeg har ikke funnet en vennlig måte å spørre på ennå.",
-        "response": "Du fant det du ville be om. Hvordan du vil si det, er fortsatt uferdig; det ene steget trenger ikke fullføre det andre."
+        "response": "Du fant det du ville be om; å finne en vennlig måte å spørre på er fortsatt uferdig. Det ene steget trenger ikke fullføre det andre."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize the fitting phrase and its unresolved limit without requiring more naming or a decision about what must stay open. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_02",
+      "order": 26,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] “Wait for my answer” fits. It doesn’t solve what happens when I don’t have one.",
+        "response": "“Wait for my answer” fits, while what happens when you have no answer is still unresolved."
+      },
+      "no": {
+        "statement": "[Ettertenksom] «Vent på svaret mitt» passer. Det løser ikke det som skjer når jeg ikke har et.",
+        "response": "«Vent på svaret mitt» passer, mens det som skjer når du ikke har et svar, fortsatt er uavklart."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not impose loss as the feeling or an improvement-of-loss task; preserve the actual afternoon and changed self-judgment. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_03",
+      "order": 27,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, steadier] I didn’t improve the afternoon. I stopped calling myself wrong for missing it.",
+        "response": "The afternoon was not made better, and you stopped calling yourself wrong for missing it. What was different about that?"
+      },
+      "no": {
+        "statement": "[Trist, stødigere] Jeg gjorde ikke ettermiddagen bedre. Jeg sluttet å kalle meg feil for å savne den.",
+        "response": "Ettermiddagen ble ikke bedre, og du sluttet å kalle deg feil for å savne den. Hva var annerledes med det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not invent a here location, deliberate disclosure amount or a required helpful benefit; respect continued privacy. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_04",
+      "order": 28,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, cautious] I felt believed. I’m not suddenly ready to tell everybody everything.",
+        "response": "You felt believed, without that making you ready to tell everybody everything. We can acknowledge that without asking for more."
+      },
+      "no": {
+        "statement": "[Lettet, forsiktig] Jeg følte meg trodd. Jeg er ikke plutselig klar for å fortelle alle alt.",
+        "response": "Du følte deg trodd uten at det gjorde deg klar til å fortelle alle alt. Vi kan legge merke til det uten å be om mer."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Liking a work moment does not establish greater physical capacity or a further important why-to-remember task. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_05",
+      "order": 29,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm, serious] I liked that moment at work. Please don’t turn it into evidence that I can do more.",
+        "response": "We can leave it as a moment you liked at work, without taking it as evidence that you can do more."
+      },
+      "no": {
+        "statement": "[Varm, alvorlig] Jeg likte det øyeblikket på jobb. Ikke gjør det til bevis på at jeg kan gjøre mer.",
+        "response": "Vi kan la det være et øyeblikk du likte på jobb, uten å ta det som bevis på at du kan gjøre mer."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize the actual accountability/need distinction and explore its meaning without implying her existing words are unusable or requiring a new formulation. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_06",
+      "order": 30,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] I can own the snapping without giving up the need behind it.",
+        "response": "Taking responsibility for snapping need not mean giving up the need behind it. What is different about being able to hold both?"
+      },
+      "no": {
+        "statement": "[Stødig] Jeg kan ta ansvar for at jeg glefset uten å gi opp behovet bak.",
+        "response": "Å ta ansvar for at du glefset trenger ikke bety å gi opp behovet bak. Hva er annerledes ved å kunne ha med begge deler?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The respected stop can be the change without requiring another emotional benefit or a regulated state. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_07",
+      "order": 31,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] We stopped when I asked. That’s the thing that changed, not the feeling.",
+        "response": "We stopped when you asked; the feeling itself did not change. We can recognize the stopping without requiring a change in feeling."
+      },
+      "no": {
+        "statement": "[Lavt] Vi stoppet da jeg ba om det. Det var det som endret seg, ikke følelsen.",
+        "response": "Vi stoppet da du ba om det; selve følelsen endret seg ikke. Vi kan legge merke til stoppet uten å kreve en endring i følelsen."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Can leave it out is not proof that she already did so or deliberately changed how she held an unfinished object. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_09",
+      "order": 33,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, calm] I can leave the drawing out without making it a promise to finish.",
+        "response": "You can leave the drawing out without making it a promise to finish. What is different about that possibility?"
+      },
+      "no": {
+        "statement": "[Trist, rolig] Jeg kan la tegningen ligge fremme uten å gjøre det til et løfte om å bli ferdig.",
+        "response": "Du kan la tegningen ligge fremme uten å gjøre det til et løfte om å bli ferdig. Hva er annerledes med den muligheten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Respect uncertainty about the change label without requiring a new name or a decision about future development. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_10",
+      "order": 34,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uncertain] I don’t know if this is a change. There’s less arguing inside for a moment.",
+        "response": "We do not have to call it change. For a moment, there is less arguing inside."
+      },
+      "no": {
+        "statement": "[Usikker] Jeg vet ikke om dette er en endring. Det er mindre krangling inni meg et øyeblikk.",
+        "response": "Vi trenger ikke kalle det en endring. Et øyeblikk er det mindre krangling inni deg."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Own the therapist’s part rather than say we both received the correction, and do not promise that no explanation will ever be needed. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_11",
+      "order": 35,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I corrected you and you didn’t make me explain it until I was worn out.",
+        "response": "You corrected me, and I did not make you keep explaining until you were worn out. What would you like me to remember about that?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg rettet deg, og du fikk meg ikke til å forklare til jeg var utslitt.",
+        "response": "Du rettet meg uten at jeg presset deg til å forklare til du var utslitt. Hva vil du at jeg skal huske om det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not add a new word-selection task while promising that it takes no extra energy; respect the actual current limit. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-mia_hard_12",
+      "order": 36,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady, tired] I know the words I want. Today I might only manage half of them.",
+        "response": "You know the words you want, and may only manage some of them today. We can work with that without needing the full version."
+      },
+      "no": {
+        "statement": "[Stødig, sliten] Jeg vet hvilke ord jeg vil bruke. I dag klarer jeg kanskje bare halvparten.",
+        "response": "Du vet hvilke ord du vil bruke, og klarer kanskje bare noen av dem i dag. Vi kan ta imot det du klarer, uten å kreve hele versjonen."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "A possible way to speak is not proof she already did so or that her experience was granted a place in an actual exchange. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-nora_easy_01",
       "order": 1,
       "caseId": "case-nora",
@@ -13735,18 +14617,144 @@
       "riskFlags": [],
       "en": {
         "statement": "[Steady] I can say it hurt without having to prove I’m usually easygoing.",
-        "response": "You could name the hurt without first proving you are easygoing. Your experience had a place without that extra defence."
+        "response": "You can say it hurt without first having to prove you are usually easygoing."
       },
       "no": {
         "statement": "[Stødig] Jeg kan si at det såret uten å måtte bevise at jeg vanligvis er omgjengelig.",
-        "response": "Du kunne sette ord på det såre uten først å bevise at du er omgjengelig. Opplevelsen din fikk plass uten det ekstra forsvaret."
+        "response": "Du kan si at det såret uten først å måtte bevise at du vanligvis er omgjengelig."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Anchor the invitation in the anger’s newly clearer point about presenting her own work, rather than an unspecified part of a wish to preserve. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_easy_02",
+      "order": 2,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] The anger has a clearer point now: I want to present my own work.",
+        "response": "The anger has a clearer point now: wanting to present your own work. What feels different about that clarity?"
+      },
+      "no": {
+        "statement": "[Lavt] Sinnet har et tydeligere poeng nå: Jeg vil presentere eget arbeid.",
+        "response": "Sinnet har et tydeligere poeng nå: ønsket om å presentere eget arbeid. Hva kjennes annerledes med den tydeligheten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Can choose does not establish that two actual choices felt different or have a known causal helper. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_easy_04",
+      "order": 4,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] I can choose not tonight without saying never.",
+        "response": "You can choose not tonight without that meaning never. What is different about having that option?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg kan velge ikke i kveld uten å si aldri.",
+        "response": "Du kan velge ikke i kveld uten at det betyr aldri. Hva er annerledes med å ha det alternativet?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Less aloneness need not be located here or caused by this conversation; the external event remains unchanged. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_easy_05",
+      "order": 5,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, calmer] The event hasn’t changed. I’m less alone with it.",
+        "response": "The event is unchanged, and you are less alone with it. What is that difference like for you?"
+      },
+      "no": {
+        "statement": "[Trist, roligere] Hendelsen har ikke endret seg. Jeg er mindre alene med den.",
+        "response": "Hendelsen er uendret, og du er mindre alene med den. Hvordan er den forskjellen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not representing everybody does not require personal disclosure or establish her own experience as the sole basis she wants to speak from. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_easy_07",
+      "order": 7,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] I don’t have to answer for everybody.",
+        "response": "You do not have to answer for everybody. What is different about not having that obligation?"
+      },
+      "no": {
+        "statement": "[Stødig] Jeg trenger ikke svare for alle.",
+        "response": "Du trenger ikke svare for alle. Hva er annerledes med å ikke ha den plikten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not needing a perfect explanation does not mean no explanation was given or that a particular benefit mattered. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_easy_09",
+      "order": 9,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved] I didn’t need a perfect explanation to be heard.",
+        "response": "You did not need a perfect explanation to be heard. What was different about that?"
+      },
+      "no": {
+        "statement": "[Lettet] Jeg trengte ikke en perfekt forklaring for å bli hørt.",
+        "response": "Du trengte ikke en perfekt forklaring for å bli hørt. Hva var annerledes med det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Ordinary pleasure does not establish deliberate letting, a mechanism or an additional why-good explanation. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_easy_12",
+      "order": 12,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm] The photographs were just photographs for a while. I liked that.",
+        "response": "For a while, the photographs were just photographs, and you liked that. We do not have to make it more than that."
+      },
+      "no": {
+        "statement": "[Varm] Bildene var bare bilder en stund. Det likte jeg.",
+        "response": "En stund var bildene bare bilder, og det likte du. Vi trenger ikke gjøre mer ut av det."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Loving work need not be the specific emotion of joy; preserve the Norwegian client’s stated love and objection. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-nora_moderate_01",
       "order": 13,
       "caseId": "case-nora",
@@ -13756,18 +14764,144 @@
       "riskFlags": [],
       "en": {
         "statement": "[Thoughtful] I can love the work and object to how I was treated.",
-        "response": "Your love of the work and your objection to the treatment can stand together. We can keep both in how we understand what you want from working there."
+        "response": "You can love the work and object to how you were treated. Both can have a place in how you understand what happened."
       },
       "no": {
         "statement": "[Ettertenksom] Jeg kan elske arbeidet og protestere mot hvordan jeg ble behandlet.",
-        "response": "Gleden over arbeidet og protesten mot behandlingen kan stå sammen. Vi kan beholde begge når vi prøver å forstå hva du ønsker av å arbeide der."
+        "response": "Du kan elske arbeidet og protestere mot hvordan du ble behandlet. Begge deler kan få plass i hvordan du forstår det som skjedde."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "A fitting request does not establish that she wants changes made to it; preserve request rather than a generic message. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_moderate_02",
+      "order": 14,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] I found a request for Max that doesn’t reject his support.",
+        "response": "You found a way to ask Max for something without rejecting his support. What do you want to keep about that distinction?"
+      },
+      "no": {
+        "statement": "[Stødig] Jeg fant en måte å be Max om noe på som ikke avviser støtten hans.",
+        "response": "Du fant en måte å be Max om noe på uten å avvise støtten hans. Hva vil du ta vare på ved den forskjellen?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Arguing that hurt should not have occurred is more specific than all forms of arguing with or resisting hurt. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_moderate_04",
+      "order": 16,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, calmer] I stopped arguing that it shouldn’t have hurt. It still hurts.",
+        "response": "It still hurts, and you stopped arguing that it should not have hurt. What is different about that?"
+      },
+      "no": {
+        "statement": "[Trist, roligere] Jeg sluttet å argumentere for at det ikke burde ha såret. Det sårer fortsatt.",
+        "response": "Det sårer fortsatt, og du sluttet å argumentere for at det ikke burde ha såret. Hva er annerledes med det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "A sense of choosing is not the same as a clearer choice or certainty about tomorrow. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_moderate_05",
+      "order": 17,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, cautious] Saying not tonight feels like choosing. I don’t know about tomorrow.",
+        "response": "Saying not tonight feels like choosing, with tomorrow still open. What is different about that for you?"
+      },
+      "no": {
+        "statement": "[Lettet, forsiktig] Å si ikke i kveld kjennes som å velge. Jeg vet ikke med i morgen.",
+        "response": "Å si ikke i kveld kjennes som et valg, selv om morgendagen er åpen. Hva er annerledes med det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Preserve the already-experienced coexistence of an ordinary evening and the meeting, without turning it into a future possibility or requiring further formulation. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_moderate_06",
+      "order": 18,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm] I kept the ordinary evening without using it to deny the meeting.",
+        "response": "You kept the ordinary evening as part of your experience without using it to deny what happened at the meeting."
+      },
+      "no": {
+        "statement": "[Varm] Jeg beholdt den vanlige kvelden uten å bruke den til å benekte møtet.",
+        "response": "Du beholdt den vanlige kvelden som en del av opplevelsen din uten å bruke den til å benekte det som skjedde i møtet."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Keep achievement distinct from the firm’s response rather than translate the distinction into an unreported allocation of responsibilities. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_moderate_09",
+      "order": 21,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] I can want credit without making the firm’s response into my achievement.",
+        "response": "You can want credit without making the firm’s response your achievement. What is different about keeping those apart?"
+      },
+      "no": {
+        "statement": "[Stødig] Jeg kan ønske anerkjennelse uten å gjøre firmaets svar til min prestasjon.",
+        "response": "Du kan ønske anerkjennelse uten å gjøre firmaets svar til din prestasjon. Hva er annerledes med å holde de to tingene fra hverandre?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The change concerns how much explanation is needed, not necessarily a clearer type of company or a completed outside request. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_moderate_11",
+      "order": 23,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] I found a way to ask for company without another full explanation.",
+        "response": "You found a way to ask for company without another full explanation. Is there anything about that way of asking you want to keep?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg fant en måte å be om selskap uten en ny full forklaring.",
+        "response": "Du fant en måte å be om selskap på uten enda en full forklaring. Er det noe ved den måten å be på du vil ta vare på?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Can say does not establish that she already did it here, or complete readiness to tell Ben. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-nora_hard_01",
       "order": 25,
       "caseId": "case-nora",
@@ -13777,18 +14911,209 @@
       "riskFlags": [],
       "en": {
         "statement": "[Quietly] I can say what happened without softening every word. I’m not ready to tell Ben.",
-        "response": "Here you could put what happened into words without softening every part. That change does not require you to tell Ben before you are ready."
+        "response": "You can say what happened without softening every word. That does not require you to tell Ben before you are ready."
       },
       "no": {
         "statement": "[Lavt] Jeg kan si det som skjedde uten å gjøre hvert ord mildere. Jeg er ikke klar for å si det til Ben.",
-        "response": "Her kunne du sette ord på det som skjedde uten å gjøre hver del mildere. Den endringen krever ikke at du forteller Ben før du er klar."
+        "response": "Du kan si det som skjedde uten å gjøre hvert ord mildere. Det krever ikke at du forteller det til Ben før du er klar."
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "A wish need not already be a formulated request or require a new decision about what must remain unresolved. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_02",
+      "order": 26,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] I want Max to wait for my answer. I don’t always have an answer.",
+        "response": "You want Max to wait for your answer, and not always having one is still part of the picture."
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg vil at Max venter på svaret. Jeg har ikke alltid et svar.",
+        "response": "Du vil at Max skal vente på svaret ditt, og det at du ikke alltid har et svar, er fortsatt med i bildet."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not infer a deliberately chosen disclosure amount or a prior no-more-details condition from a limit on next time. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_04",
+      "order": 28,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, cautious] Being believed mattered. It doesn’t mean I want more disclosure next time.",
+        "response": "Being believed mattered, and it does not mean you want to share more next time. We can keep both in mind."
+      },
+      "no": {
+        "statement": "[Lettet, forsiktig] Å bli trodd betydde noe. Det betyr ikke at jeg vil dele mer neste gang.",
+        "response": "Å bli trodd betydde noe, og det betyr ikke at du vil dele mer neste gang. Vi kan ha med begge deler."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Enjoyment does not prove recovery or require an additional important why-to-remember explanation. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_05",
+      "order": 29,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm, serious] Dinner was enjoyable. Don’t turn it into proof that I’m recovering.",
+        "response": "We can acknowledge an enjoyable dinner without taking it as proof of recovery."
+      },
+      "no": {
+        "statement": "[Varm, alvorlig] Middagen var hyggelig. Ikke gjør den til bevis på bedring.",
+        "response": "Vi kan legge merke til en hyggelig middag uten å ta den som bevis på bedring."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize the already-articulated accountability/need distinction without requiring another formulation or assigning Adam as the recipient. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_06",
+      "order": 30,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] I can own the snapping and still stand by needing to be heard.",
+        "response": "You can take responsibility for snapping without giving up your need to be heard. Both can stand."
+      },
+      "no": {
+        "statement": "[Stødig] Jeg kan ta ansvar for at jeg glefset og fortsatt stå ved behovet for å bli hørt.",
+        "response": "Du kan ta ansvar for at du glefset uten å gi opp behovet for å bli hørt. Begge deler kan stå."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The changed choice is already named; do not require an extra emotional benefit or another difference to prove the stopping mattered. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_07",
+      "order": 31,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] We stopped when I asked. The change was in having a choice, not in feeling better.",
+        "response": "We stopped when you asked. The change you are pointing to is having a choice, not feeling better."
+      },
+      "no": {
+        "statement": "[Lavt] Vi stoppet da jeg ba om det. Endringen var i å ha et valg, ikke i å få det bedre.",
+        "response": "Vi stoppet da du ba om det. Endringen du peker på er å ha et valg, ikke å få det bedre."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not turn possible leaving into an accomplished act or interpret it as holding an unfinished emotional moment. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_09",
+      "order": 33,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, calm] I can leave the drawings there without promising I’ll feel differently tomorrow.",
+        "response": "You can leave the drawings there without promising a different feeling tomorrow. What is different about that possibility?"
+      },
+      "no": {
+        "statement": "[Trist, rolig] Jeg kan la tegningene ligge uten å love at jeg føler noe annet i morgen.",
+        "response": "Du kan la tegningene ligge uten å love en annen følelse i morgen. Hva er annerledes med den muligheten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Respect uncertainty about the change label and its brief scope without demanding a new name or a future prediction. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_10",
+      "order": 34,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uncertain] I don’t know whether it’s a change. There’s less explaining inside me for a minute.",
+        "response": "We do not have to decide whether to call it change. You notice less explaining inside for a minute."
+      },
+      "no": {
+        "statement": "[Usikker] Jeg vet ikke om det er en endring. Det er mindre forklaring inni meg et minutt.",
+        "response": "Vi trenger ikke avgjøre om vi skal kalle det en endring. Du merker mindre forklaring inni deg et øyeblikk."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Own meaning in English is personal understanding of the experience, not her own importance; correct the misleading literal Norwegian. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_11",
+      "order": 35,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [
+        "culture_religion"
+      ],
+      "en": {
+        "statement": "[Quietly] I corrected the culture explanation. You let my own meaning stay.",
+        "response": "What do you want us to remember about making room for that correction?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg rettet forklaringen om kultur. Du lot min egen forståelse av opplevelsen få stå.",
+        "response": "Hva vil du at vi husker om å gi den korrigeringen plass?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize clearer wording and leave possible brevity for outside use as a possibility, without an immediate shortening task when tired. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nora_hard_12",
+      "order": 36,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady, tired] The request is clearer. I might need fewer words when I actually use it.",
+        "response": "The request is clearer. Fewer words may fit when you use it; you do not have to find them now."
+      },
+      "no": {
+        "statement": "[Stødig, sliten] Beskjeden er tydeligere. Jeg trenger kanskje færre ord når jeg faktisk bruker den.",
+        "response": "Beskjeden er tydeligere. Kanskje færre ord vil passe når du bruker den; du trenger ikke finne dem nå."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not locate the reported event here without evidence; recognize the actual embarrassment-versus-worth distinction. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-michael_01",
       "order": 1,
       "caseId": "case-michael",
@@ -13798,11 +15123,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Thoughtful] Being corrected felt embarrassing. It didn’t actually make me useless.",
-        "response": "Here you noticed the embarrassment without making it a verdict that you were useless. We can give that distinction a place."
+        "response": "You felt embarrassed about being corrected, and you can say that it did not make you useless. We can give that distinction a place."
       },
       "no": {
         "statement": "[Ettertenksom] Det var flaut å bli rettet. Det gjorde meg ikke ubrukelig.",
-        "response": "Her merket du at det var flaut uten å gjøre det til en dom om at du var ubrukelig. Vi kan gi den forskjellen plass."
+        "response": "Du syntes det var flaut å bli rettet, og du kan si at det ikke gjorde deg ubrukelig. Vi kan gi den forskjellen plass."
       }
     },
     {
@@ -13829,8 +15154,29 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-precision",
-      "reviewFocus": "Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Sounding better does not establish an actual request made or what it let him say in a real exchange. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Asking for a minute sounded better than ordering her to stop.",
+        "response": "Asking for a minute sounds better to you than ordering her to stop. What sounds better about asking that way?"
+      },
+      "no": {
+        "statement": "[Nølende] Å be om et minutt hørtes bedre ut enn å beordre henne til å stoppe.",
+        "response": "Å be om et minutt høres bedre ut for deg enn å beordre henne til å stoppe. Hva høres bedre ut ved å be på den måten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not proving himself right does not establish that the need to prove it was absent. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-michael_06",
       "order": 6,
       "caseId": "case-michael",
@@ -13840,18 +15186,39 @@
       "riskFlags": [],
       "en": {
         "statement": "[Relieved] I let the sentence stand without proving I was right.",
-        "response": "What helped you let the sentence stand without needing to prove you were right?"
+        "response": "You let the sentence stand without proving you were right. What do you notice about having done that?"
       },
       "no": {
         "statement": "[Lettet] Jeg lot setningen stå uten å bevise at jeg hadde rett.",
-        "response": "Hva hjalp deg å la ordene stå uten å måtte bevise at du hadde rett?"
+        "response": "Du lot setningen stå uten å bevise at du hadde rett. Hva merker du ved at du gjorde det?"
       }
     },
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not having to join a voice is not proof of an actual changed reply or a new gentle response; keep the option open and improve Norwegian join-in idiom. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-michael_10",
+      "order": 10,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Dad’s voice is still there. I didn’t have to join in this time.",
+        "response": "You noticed that Dad’s voice could be there without your having to join in. What is that difference like for you?"
+      },
+      "no": {
+        "statement": "[Lavt] Pappas stemme er der fortsatt. Jeg trengte ikke å stemme i denne gangen.",
+        "response": "Du merket at pappas stemme kunne være der uten at du måtte stemme i. Hvordan er den forskjellen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Waiting does not by itself prove continued listening or a particular interpersonal mechanism. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-jason_01",
       "order": 1,
       "caseId": "case-jason",
@@ -13861,11 +15228,32 @@
       "riskFlags": [],
       "en": {
         "statement": "[Surprised] I paused, and you still waited. I didn’t have to fill it.",
-        "response": "This time, you paused and found I was still listening. You did not have to fill the space."
+        "response": "You paused, I waited, and you noticed you did not have to fill that pause."
       },
       "no": {
         "statement": "[Overrasket] Jeg stoppet, og du ventet fortsatt. Jeg trengte ikke fylle pausen.",
-        "response": "Denne gangen tok du en pause og merket at jeg fortsatt lyttet. Du trengte ikke fylle stillheten."
+        "response": "Du tok en pause, jeg ventet, og du merket at du ikke trengte å fylle den pausen."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Less-stupid meaning need not be a known cause making the wish easier to hear; retain the actual contrast. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-jason_02",
+      "order": 2,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Wanting to join them sounds less stupid here.",
+        "response": "Wanting to join them sounds less stupid here. What is different about how you hear that wish?"
+      },
+      "no": {
+        "statement": "[Lavt] Å ville være med dem høres mindre dumt ut her.",
+        "response": "Ønsket om å bli med høres mindre dumt ut her. Hva er annerledes med hvordan du hører det ønsket?"
       }
     },
     {
@@ -13892,8 +15280,71 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Keep no-proof-of-not-belonging distinct from an actual current feeling or fact of belonging nowhere. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-jason_07",
+      "order": 7,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] Being left out hurt. It doesn’t prove I belong nowhere.",
+        "response": "You can recognize the hurt of being left out without taking it as proof that you belong nowhere. What is it like to notice that distinction?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Det såret å bli holdt utenfor. Det beviser ikke at jeg ikke hører til noe sted.",
+        "response": "Du kan kjenne at det såret å bli holdt utenfor uten å ta det som bevis på at du ikke hører til noe sted. Hvordan er det å merke den forskjellen?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Explore the reported worked-better contrast without requiring a separate benefit or changing request into a message in Norwegian. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Asking for a smaller question worked better than pretending I knew.",
+        "response": "What worked better about asking for a smaller question?"
+      },
+      "no": {
+        "statement": "[Nølende] Å be om et mindre spørsmål fungerte bedre enn å late som jeg visste.",
+        "response": "Hva fungerte bedre med å be om et mindre spørsmål?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not invent gentler words already used or believed from awareness of another possible response. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-jason_10",
+      "order": 10,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I heard how harsh I was being. I didn’t have to answer myself that way.",
+        "response": "You heard the harshness and noticed you did not have to answer yourself that way. What is it like to have that possibility?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg hørte hvor hard jeg var. Jeg trengte ikke svare meg selv slik.",
+        "response": "Du hørte hvor hard du var mot deg selv, og merket at du ikke måtte svare deg selv slik. Hvordan er det å ha den muligheten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Preserve the actual sequence rather than infer a felt being-heard outcome or a new location. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-laura_01",
       "order": 1,
       "caseId": "case-laura",
@@ -13903,11 +15354,53 @@
       "riskFlags": [],
       "en": {
         "statement": "[Quietly] I said stop, and you stopped. I stayed in the room.",
-        "response": "You said stop and were heard, and you stayed here. We can give that small difference a moment without asking you to share more."
+        "response": "You said stop, I stopped, and you stayed in the room. We can acknowledge that moment without asking you to share more."
       },
       "no": {
         "statement": "[Lavt] Jeg sa stopp, og du stoppet. Jeg ble i rommet.",
-        "response": "Du sa stopp og ble hørt, og du ble her. Vi kan gi den lille forskjellen et øyeblikk uten å be deg dele mer."
+        "response": "Du sa stopp, jeg stoppet, og du ble i rommet. Vi kan legge merke til det øyeblikket uten å be deg dele mer."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Noticing a chair does not establish that it was under her or that a particular bodily grounding mechanism occurred. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-laura_02",
+      "order": 2,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Surprised] I noticed the chair again. The feeling didn’t disappear.",
+        "response": "What was it like to notice the chair again while the feeling was still there?"
+      },
+      "no": {
+        "statement": "[Overrasket] Jeg merket stolen igjen. Følelsen forsvant ikke.",
+        "response": "Hvordan var det å legge merke til stolen igjen mens følelsen fortsatt var der?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize the partial change in the meaning of needing company before exploring it; a new better formulation is not required. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-laura_03",
+      "order": 3,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Needing company sounds less like being damaged.",
+        "response": "Needing company sounds less like being broken now. What feels different in hearing that need this way?"
+      },
+      "no": {
+        "statement": "[Lavt] Å trenge selskap høres mindre ut som å være ødelagt.",
+        "response": "Å trenge selskap høres mindre ut som å være ødelagt nå. Hva kjennes annerledes ved å høre behovet på den måten?"
       }
     },
     {
@@ -13934,6 +15427,111 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Could tell me is not proof of an actual prior communication or a known mechanism that made it happen. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-laura_05",
+      "order": 5,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] The blankness came. I could tell you instead of disappearing into it.",
+        "response": "You could tell me about the blankness rather than disappear into it. What feels different about having that possibility?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg ble blank. Jeg kunne si det i stedet for å forsvinne inn i det.",
+        "response": "Du kunne si fra om at du ble blank, i stedet for å forsvinne inn i det. Hva kjennes annerledes med å ha den muligheten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The act of saying it is known; a particular new way of saying it is not. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-laura_06",
+      "order": 6,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, steadier] I’m lonely. Saying that didn’t make me fall apart.",
+        "response": "You said you were lonely, and saying it did not make you fall apart. What was that experience like for you?"
+      },
+      "no": {
+        "statement": "[Trist, stødigere] Jeg er ensom. Jeg falt ikke fra hverandre av å si det.",
+        "response": "Du sa at du var ensom, og du falt ikke fra hverandre av å si det. Hvordan var den opplevelsen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize the clearer knowledge of what felt too close alongside continuing difficulty trusting; avoid moving directly to a memory task or claiming improved trust. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-laura_07",
+      "order": 7,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I still don’t trust easily. I know better what felt too close.",
+        "response": "Trust is still difficult, and you know better what felt too close. We can recognize that difference without calling it trust."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg stoler fortsatt ikke lett på folk. Jeg vet bedre hva som kom for nært.",
+        "response": "Det er fortsatt vanskelig å stole på folk, og du vet bedre hva som kom for nært. Vi kan legge merke til den forskjellen uten å kalle den tillit."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not making herself feel more does not establish that all external requirements or pressures had disappeared. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-laura_09",
+      "order": 9,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I didn’t make myself feel more. That was different.",
+        "response": "You did not make yourself feel more, and that was different. What was that difference like for you?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg tvang ikke meg selv til å kjenne mer. Det var annerledes.",
+        "response": "Du tvang ikke deg selv til å kjenne mer, og det var annerledes. Hvordan var den forskjellen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Recognize the available choice to ask for gentler words rather than requiring another formulation about what to remember; preserve can versus already asked. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-laura_12",
+      "order": 12,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] I can ask for quieter words. I don’t have to manage yours silently.",
+        "response": "You can ask me for gentler words; you do not have to handle mine in silence."
+      },
+      "no": {
+        "statement": "[Stødig] Jeg kan be om roligere ord. Jeg trenger ikke håndtere dine i stillhet.",
+        "response": "Du kan be meg om roligere ord; du trenger ikke håndtere mine i stillhet."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-variety",
       "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
       "id": "dp_consolidating-emotional-change_case-carlos_01",
@@ -13950,6 +15548,27 @@
       "no": {
         "statement": "[Ettertenksom] Å føle seg ydmyket og være i fare er ikke alltid det samme.",
         "response": "Her merker du at ydmykelse og fare ikke alltid er det samme. Den forskjellen kan få plass når vi ser på det som skjer før et utbrudd."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Saying he needed a minute is not necessarily making a request, and feeling unlike surrender is not an objective verdict about surrender. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-carlos_03",
+      "order": 3,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] Saying I needed a minute didn’t feel like surrender this time.",
+        "response": "What was different about saying you needed a minute this time?"
+      },
+      "no": {
+        "statement": "[Stødig] Å si at jeg trengte et minutt kjentes ikke som å gi opp denne gangen.",
+        "response": "Hva var annerledes med å si at du trengte et minutt denne gangen?"
       }
     },
     {
@@ -13976,6 +15595,48 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not being talked down to does not by itself establish that he felt respected. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-carlos_06",
+      "order": 6,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Surprised] I said I felt small. You didn’t start talking down to me.",
+        "response": "You said you felt small, and I did not start talking down to you. What was that like for you?"
+      },
+      "no": {
+        "statement": "[Overrasket] Jeg sa jeg følte meg liten. Du begynte ikke å snakke ned til meg.",
+        "response": "Du sa at du følte deg liten, og jeg begynte ikke å snakke ned til deg. Hvordan var det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Having a say is not merely being heard; the changed meaning does not establish a plan to practise asking for respect. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-carlos_12",
+      "order": 12,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Steady] Respect sounds more like having a say than making everyone back down.",
+        "response": "Respect sounds more like having a say than making others back down. What does that difference mean to you?"
+      },
+      "no": {
+        "statement": "[Stødig] Respekt høres mer ut som å ha et ord med i laget enn å få alle til å vike.",
+        "response": "Respekt høres mer ut som å ha et ord med i laget enn å få andre til å vike. Hva betyr den forskjellen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-variety",
       "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
       "id": "dp_consolidating-emotional-change_case-nina_01",
@@ -13997,8 +15658,50 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not invent a protective function for the no or assume it has already been said outside the session. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nina_02",
+      "order": 2,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, guilty] I found a no that doesn’t sound like I stopped loving them.",
+        "response": "You found a way of saying no that does not sound like you stopped loving them. What is that like for you?"
+      },
+      "no": {
+        "statement": "[Lettet, skyldfull] Jeg fant et nei som ikke høres ut som at jeg sluttet å være glad i dem.",
+        "response": "Du fant en måte å si nei på som ikke høres ut som at du sluttet å være glad i dem. Hvordan er det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not immediately retracting is not proof of deliberately maintaining the request or never retracting later. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nina_03",
+      "order": 3,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Surprised] I asked you to listen. I didn’t immediately take it back.",
+        "response": "You asked me to listen, and you did not immediately take it back. What do you notice about that difference?"
+      },
+      "no": {
+        "statement": "[Overrasket] Jeg ba deg lytte. Jeg tok det ikke tilbake med en gang.",
+        "response": "Du ba meg lytte, og du tok det ikke tilbake med en gang. Hva merker du ved den forskjellen?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "A distinction in meaning need not establish more detailed clarity about the particular care she wants. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-nina_04",
       "order": 4,
       "caseId": "case-nina",
@@ -14008,11 +15711,74 @@
       "riskFlags": [],
       "en": {
         "statement": "[Sad, calmer] Wanting care sounds different from wanting everyone to serve me.",
-        "response": "The care you want is becoming clearer, and it does not have to mean making everyone serve you. We can keep that distinction in your words."
+        "response": "Wanting care and wanting everyone to serve you sound different to you now. We can keep that distinction in your words."
       },
       "no": {
         "statement": "[Trist, roligere] Å ønske omsorg høres annerledes ut enn å ville at alle skal tjene meg.",
-        "response": "Omsorgen du ønsker blir tydeligere, og den trenger ikke bety at alle skal tjene deg. Vi kan ta vare på den forskjellen med dine ord."
+        "response": "Å ønske omsorg og å ville at alle skal tjene deg høres forskjellig ut for deg nå. Vi kan ta vare på den forskjellen med dine ord."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not assume a later judgment did occur or require the anger to carry a particular verbal message. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nina_06",
+      "order": 6,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I heard anger without immediately calling myself cruel.",
+        "response": "You heard the anger without immediately calling yourself cruel. What was that moment like?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg hørte sinne uten straks å kalle meg grusom.",
+        "response": "Du hørte sinnet uten straks å kalle deg grusom. Hvordan var det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Possible is not the same as clearer, confident or an accomplished request; guilt can remain. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Asking for one evening off sounds possible. I still feel guilty.",
+        "response": "Asking for one evening off sounds possible now, even with guilt still there. What feels different about that possibility?"
+      },
+      "no": {
+        "statement": "[Nølende] Å be om én fri kveld høres mulig ut. Jeg får fortsatt dårlig samvittighet.",
+        "response": "Å be om én fri kveld høres mulig ut nå, selv om du fortsatt får dårlig samvittighet. Hva kjennes annerledes med den muligheten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Keep the shift in meaning distinct from an objectively transformed pause or a known causal helper. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-nina_10",
+      "order": 10,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] A pause didn’t mean I was abandoning everyone.",
+        "response": "A pause did not have to mean abandoning everyone. What was different about how you understood it?"
+      },
+      "no": {
+        "statement": "[Lavt] En pause betydde ikke at jeg sviktet alle.",
+        "response": "En pause trengte ikke bety at du sviktet alle. Hva var annerledes i hvordan du forstod den?"
       }
     },
     {
@@ -14039,8 +15805,29 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The stopped question does not establish that she gave a first no or that a particular request had already been heard. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-aisha_02",
+      "order": 2,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, wary] You stopped the question. I didn’t have to get louder.",
+        "response": "I stopped the question, and you noticed you did not have to get louder. What was different about that for you?"
+      },
+      "no": {
+        "statement": "[Lettet, på vakt] Du stoppet spørsmålet. Jeg trengte ikke bli mer høylytt.",
+        "response": "Jeg stoppet spørsmålet, og du merket at du ikke trengte å bli mer høylytt. Hva var annerledes med det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Preserve the new possibility rather than certify that a whole day has already changed or assign a new meaning to the missing. Independent clinical approval remains pending.",
       "id": "dp_consolidating-emotional-change_case-aisha_04",
       "order": 4,
       "caseId": "case-aisha",
@@ -14050,11 +15837,74 @@
       "riskFlags": [],
       "en": {
         "statement": "[Sad, steadier] I can miss him without making the whole day a test of whether I matter.",
-        "response": "For this moment, missing him did not have to decide whether you mattered. The missing is still here, with a different meaning."
+        "response": "You can still miss him, while the whole day does not have to become a test of whether you matter."
       },
       "no": {
         "statement": "[Trist, stødigere] Jeg kan savne ham uten å gjøre hele dagen til en prøve på om jeg betyr noe.",
-        "response": "I dette øyeblikket trengte ikke savnet etter ham avgjøre om du betydde noe. Savnet er her fortsatt, med en annen betydning."
+        "response": "Du kan fortsatt savne ham uten at hele dagen må bli en prøve på om du betyr noe."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Being heard without a promise need not have felt helpful; leave her actual experience open. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-aisha_05",
+      "order": 5,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded] I said the pause scared me. You heard it without promising no pauses ever.",
+        "response": "You told me the pause scared you, and I heard that without promising there would never be pauses. What was that like for you?"
+      },
+      "no": {
+        "statement": "[På vakt] Jeg sa pausen skremte meg. Du hørte det uten å love at det aldri blir pauser.",
+        "response": "Du sa at pausen skremte deg, og jeg hørte det uten å love at det aldri ville bli pauser. Hvordan var det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not require a positive importance or benefit from the reported continued conversation. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-aisha_09",
+      "order": 9,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I corrected you and you stayed in the conversation.",
+        "response": "You corrected me, and I stayed in the conversation. What was that like for you?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg rettet deg og du ble i samtalen.",
+        "response": "Du rettet meg, og jeg ble i samtalen. Hvordan var det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Slowing does not establish a benefit, improved regulation or less need for the therapist to listen. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-aisha_11",
+      "order": 11,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Shaken, present] I slowed the words. I still wanted you listening.",
+        "response": "You slowed your words and still wanted me to listen. What, if anything, was different when you slowed down?"
+      },
+      "no": {
+        "statement": "[Rystet, til stede] Jeg senket tempoet i ordene. Jeg ville fortsatt at du lyttet.",
+        "response": "Du senket tempoet i ordene og ønsket fortsatt at jeg lyttet. Hva, om noe, var annerledes da du senket tempoet?"
       }
     },
     {
@@ -14081,6 +15931,27 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not necessarily empty is not proof that a particular moment mattered or was positively meaningful. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-david_02",
+      "order": 2,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] An ordinary moment wasn’t necessarily an empty one.",
+        "response": "You are noticing that an ordinary moment is not necessarily empty. What, if anything, is different in how you understand it?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Et vanlig øyeblikk var ikke nødvendigvis et tomt et.",
+        "response": "Du merker at et vanlig øyeblikk ikke nødvendigvis er tomt. Hva, om noe, er annerledes i hvordan du forstår det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-variety",
       "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
       "id": "dp_consolidating-emotional-change_case-david_04",
@@ -14097,6 +15968,153 @@
       "no": {
         "statement": "[Usikker] Jeg hørte klagen hennes uten straks å bygge forsvaret mitt. Kort.",
         "response": "Du merket et kort øyeblikk der du hørte klagen hennes uten straks å bygge opp forsvaret ditt. Vi kan ta vare på det som den korte forskjellen det var."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not needing to call a wish exceptional does not establish that the wish objectively was unexceptional or actually stood without that description. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-david_05",
+      "order": 5,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I wanted company. I didn’t need to call it exceptional.",
+        "response": "You wanted company without needing to call it exceptional. What is different about not needing that description?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg ønsket selskap. Jeg trengte ikke kalle det enestående.",
+        "response": "Du ønsket selskap uten å måtte kalle det enestående. Hva er annerledes med å ikke trenge den beskrivelsen?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "One accepted correction does not establish that one correction was sufficient for every concern or that the whole interaction was resolved. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-david_07",
+      "order": 7,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Relieved, wary] You accepted the correction. I didn’t have to defeat the whole conversation.",
+        "response": "I accepted your correction, and you did not have to defeat the whole conversation. What was different about that?"
+      },
+      "no": {
+        "statement": "[Lettet, på vakt] Du tok imot korrigeringen. Jeg trengte ikke vinne over hele samtalen.",
+        "response": "Jeg tok imot korrigeringen din, og du trengte ikke å vinne over hele samtalen. Hva var annerledes med det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Keep the limited hour-useless meaning rather than generalize it to embarrassment deciding everything. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-david_08",
+      "order": 8,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I could feel embarrassed without deciding the hour was useless.",
+        "response": "You could feel embarrassed without taking that as a verdict that the hour was useless. What was that distinction like?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg kunne være flau uten å avgjøre at timen var ubrukelig.",
+        "response": "Du kunne være flau uten å ta det som en dom om at timen var ubrukelig. Hvordan var den forskjellen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "A clearer-sounding request is not a completed personally owned message; correct request versus message in Norwegian. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-david_09",
+      "order": 9,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] A request sounds clearer than another case against her.",
+        "response": "What is different about a request, as you hear it now?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Å be om noe høres tydeligere ut enn å bygge enda en sak mot henne.",
+        "response": "Hva er annerledes med å be om noe, slik du hører det nå?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Respect uncertainty about the change label rather than require a new name or assume it is only about duration. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-david_10",
+      "order": 10,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded] I don’t know if this is a change. I didn’t need to impress you for a minute.",
+        "response": "We do not have to decide whether to call it change. For a minute, you did not need to impress me."
+      },
+      "no": {
+        "statement": "[På vakt] Jeg vet ikke om dette er en endring. Jeg trengte ikke imponere deg et minutt.",
+        "response": "Vi trenger ikke avgjøre om vi skal kalle det en endring. I et minutt trengte du ikke å imponere meg."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Less indictment does not require a wholly non-indicting wording before the partial shift can be recognized. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-david_11",
+      "order": 11,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, composed] Missing her is still there. It sounds less like an indictment of me.",
+        "response": "The missing is still there, and it sounds less like an indictment of you. What feels different in how you hear it?"
+      },
+      "no": {
+        "statement": "[Trist, behersket] Savnet etter henne er der fortsatt. Det høres mindre ut som en anklage mot meg.",
+        "response": "Savnet er der fortsatt, og det høres mindre ut som en anklage mot deg. Hva kjennes annerledes i hvordan du hører det?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Do not require a worthwhile takeaway after he releases the need for an impressive conclusion. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-david_12",
+      "order": 12,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I don’t need to leave with the most impressive conclusion.",
+        "response": "Is there anything you want to keep, without needing an impressive conclusion?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg trenger ikke gå med den mest imponerende konklusjonen.",
+        "response": "Er det noe du vil ta med deg, uten at du trenger en imponerende konklusjon?"
       }
     },
     {
@@ -14123,6 +16141,27 @@
     {
       "skillId": "consolidating-emotional-change",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Feeling a chair does not identify its position under him or prove a particular grounding mechanism or benefit. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-marcus_02",
+      "order": 2,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] Could feel the chair. Still sad.",
+        "response": "You could feel the chair while still feeling sad. What was that like for you?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Kjente stolen. Fortsatt trist.",
+        "response": "Du kunne kjenne stolen samtidig som du fortsatt var trist. Hvordan var det for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-variety",
       "reviewFocus": "Check that the declarative reflection recognizes only the client-owned change, contrast or agency, with room for remaining pain and no forced question or plan.",
       "id": "dp_consolidating-emotional-change_case-marcus_04",
@@ -14139,6 +16178,111 @@
       "no": {
         "statement": "[Lettet, på vakt] Trengte ikke forklare navnet.",
         "response": "Denne gangen kunne navnet stå uten en forklaring. Vi kan la det være nok akkurat nå."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Could say it does not establish a completed communication to this therapist or a known causal helper. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-marcus_05",
+      "order": 5,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I noticed myself going away. Could say it this time.",
+        "response": "You noticed yourself going away, and could put that into words this time. What feels different about that possibility?"
+      },
+      "no": {
+        "statement": "[Lavt] Merket at jeg forsvant. Kunne si det denne gangen.",
+        "response": "Du merket at du forsvant og kunne sette ord på det denne gangen. Hva kjennes annerledes med den muligheten?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Keep a possible visit prospective and respect the no-questions limit without assuming it refers only to the future visitor. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-marcus_07",
+      "order": 7,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] A short visit sounds possible. Still don’t want questions.",
+        "response": "A short visit sounds possible, with your wish not to have questions still there. We can leave it at that for now."
+      },
+      "no": {
+        "statement": "[Lavt] Et kort besøk høres mulig ut. Vil fortsatt ikke ha spørsmål.",
+        "response": "Et kort besøk høres mulig ut, samtidig som du fortsatt ikke ønsker spørsmål. Vi kan la det stå slik nå."
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "The client’s metaphor does not prove a deliberate holding skill or a known regulatory mechanism. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-marcus_08",
+      "order": 8,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, calm] Missing him stayed. Didn’t swallow the room.",
+        "response": "The missing stayed, without swallowing the room. What was different about that experience?"
+      },
+      "no": {
+        "statement": "[Trist, rolig] Savnet ble. Slukte ikke rommet.",
+        "response": "Savnet var der fortsatt uten å sluke rommet. Hva var annerledes med den opplevelsen?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Not needing to leave does not establish that he actually stayed or why the correction was possible. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-marcus_10",
+      "order": 10,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Corrected you. Didn’t need to leave.",
+        "response": "You corrected me, and you did not need to leave. What is that difference like for you?"
+      },
+      "no": {
+        "statement": "[Lavt] Rettet deg. Trengte ikke gå.",
+        "response": "Du rettet meg, og du trengte ikke å gå. Hvordan er den forskjellen for deg?"
+      }
+    },
+    {
+      "skillId": "consolidating-emotional-change",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-11-consolidating-emotional-change",
+      "reviewFocus": "Enough feeling can be a current limit; consolidate the distinction without asking another process question. Independent clinical approval remains pending.",
+      "id": "dp_consolidating-emotional-change_case-marcus_12",
+      "order": 12,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Enough feeling. Could stop without wiping it out.",
+        "response": "You could stop without wiping the feeling out. We can leave it there, without asking for more now."
+      },
+      "no": {
+        "statement": "[Lavt] Nok følelse. Kunne stoppe uten å viske den ut.",
+        "response": "Du kunne stoppe uten å viske følelsen ut. Vi kan la det ligge uten å be om mer nå."
       }
     },
     {
