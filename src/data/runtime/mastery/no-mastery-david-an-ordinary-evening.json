@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -172,7 +172,7 @@
         "match_closing_to_time",
         "respect_choice"
       ],
-      "bridge": "Timen slutter før han ønsker en ny tolkning.",
+      "bridge": "Timen slutter uten at han ønsker en ny tolkning nå.",
       "prompt": "Avslutt enkelt og behold det han vil vende tilbake til.",
       "text": "[Mot slutten av timen; Kontrollert] Vi er snart ferdige. Ikke legg til en stor tolkning nå.",
       "suggestion": "Vi kan avslutte uten den. Hva vil du beholde til en annen gang?"

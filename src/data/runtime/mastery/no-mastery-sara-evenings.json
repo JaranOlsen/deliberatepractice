@@ -3,7 +3,7 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "supportedLevels": [
     "easy"
   ],
@@ -151,9 +151,9 @@
         "respect_choice"
       ],
       "bridge": "Det er noen minutter igjen av den tenkte timen.",
-      "prompt": "Anerkjenn det som er igjen, og finn en håndterbar avslutning sammen.",
+      "prompt": "Anerkjenn det som er igjen, og avtal en håndterbar avslutning sammen.",
       "text": "[Ser på klokken, med tårer] Jeg vet at tiden snart er ute. Det går greit å gå, men jeg vil ikke skynde meg rett fra dette og inn i alt annet.",
-      "suggestion": "Vi har noen minutter til den overgangen. Vi kan la arbeidet ligge for i dag uten å legge bort tristheten. Hva ville hjelpe deg å gå i det tempoet du trenger?"
+      "suggestion": "Vi har noen minutter til den overgangen. Vi kan la arbeidet ligge for i dag uten å legge bort tristheten. Hva ville hjelpe deg å ta overgangen i det tempoet du trenger?"
     }
   ]
 }

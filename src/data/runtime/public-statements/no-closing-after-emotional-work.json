@@ -3,7 +3,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -15,7 +15,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -27,43 +27,43 @@
     {
       "id": "dp_closing-after-emotional-work_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lavt] Jeg vil ikke gå og late som jeg har det bra. Det har jeg ikke.",
-      "suggestion": "Du trenger ikke late som. Vi avslutter timen, ikke ber deg om å ha det bra. Kan vi stoppe litt ved hvordan du har det nå før du går?"
+      "suggestion": "Du trenger ikke late som. Timen tar slutt, men det betyr ikke at du må ha det bra. Kan vi stoppe litt ved hvordan du har det nå, før du går?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Snufser] Jeg må rett tilbake på jobb. Jeg vil ikke gå inn i et møte sånn.",
-      "suggestion": "La oss sette av litt tid til den overgangen. Hva ville hjelpe deg å bli klar nok for møtet, uten å måtte skyve alle følelsene bort?"
+      "suggestion": "La oss sette av litt tid til den overgangen. Hva ville hjelpe deg å kjenne deg klar nok for møtet, uten å måtte skyve alle følelsene bort?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Midt i timen, etter stolarbeid, med tjue minutter igjen] Jeg vil forlate stolene nå. Jeg er sliten, men vil gjerne forstå hvorfor det kjentes så annerledes å be om selskap der.",
-      "suggestion": "Da forlater vi stolene og tar et øyeblikk her. Hva var annerledes med å spørre der, og hvordan henger det sammen med de ensomme kveldene du ønsket hjelp med?"
+      "text": "[Midt i timen, etter stolarbeid, med tjue minutter igjen] Jeg vil avslutte stolarbeidet nå. Jeg er sliten, men vil gjerne forstå hvorfor det kjentes så annerledes å be om selskap der.",
+      "suggestion": "Da avslutter vi stolarbeidet og tar et øyeblikk her. Hva var annerledes med å be om selskap der, og hvordan henger det sammen med de ensomme kveldene du ønsket hjelp med?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -75,7 +75,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -87,19 +87,19 @@
     {
       "id": "dp_closing-after-emotional-work_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Midt i timen, etter en følelsesmessig samtale] Jeg vil ikke gå mer inn i det nå. Kan vi sitte stille før vi bestemmer hva vi gjør med resten av timen?",
-      "suggestion": "Ja. Vi kan la det arbeidet ligge her og sitte stille før vi bestemmer sammen hva vi gjør videre."
+      "text": "[Midt i timen, etter en følelsesmessig samtale] Jeg vil ikke gå mer inn i det nå. Kan vi sitte i stillhet før vi bestemmer hva vi gjør med resten av timen?",
+      "suggestion": "Ja. Vi kan la det arbeidet ligge her og sitte i stillhet før vi sammen bestemmer hva vi gjør videre."
     },
     {
       "id": "dp_closing-after-emotional-work_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -111,7 +111,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -123,7 +123,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -135,45 +135,45 @@
     {
       "id": "dp_closing-after-emotional-work_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lite sukk] Jeg føler meg ikke lettere, akkurat. Jeg er sliten og vil ta meg god tid hjem.",
-      "suggestion": "Sliten, heller enn lettere. Vi kan la det være stedet vi stopper i dag. Hva kan hjelpe deg å ta deg god tid på veien hjem?"
+      "suggestion": "Sliten, heller enn lettere. Vi kan la det være stedet vi stopper i dag. Hva vil det si for deg å ta deg god tid på veien hjem?"
     }
   ],
   "case-michael": [
     {
       "id": "dp_closing-after-emotional-work_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Midt i timen, etter emosjonelt arbeid; Sliten] Jeg har sagt nok om pappa i dag.",
-      "suggestion": "Vi kan la det arbeidet ligge her. Ta et øyeblikk før vi sammen finner ut hva resten av timen skal brukes til."
+      "suggestion": "Vi kan la det arbeidet ligge her. Ta et øyeblikk før vi sammen finner ut hva som ville være nyttig resten av timen."
     },
     {
       "id": "dp_closing-after-emotional-work_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Lavt] Jeg vil huske det om å bli såret, ikke gå med enda en forelesning.",
+      "text": "[Mot slutten av timen; Lavt] Jeg vil huske det om å bli såret, ikke gå herfra med enda en forelesning.",
       "suggestion": "Vi noterer det med dine ord og gir oss tid til å avslutte rolig."
     },
     {
       "id": "dp_closing-after-emotional-work_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -185,55 +185,55 @@
     {
       "id": "dp_closing-after-emotional-work_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Praktisk] Jeg vil ikke begynne hele samtalen med henne i kveld.",
+      "text": "[Mot slutten av timen; Praktisk] Jeg vil ikke sette i gang hele samtalen med henne i kveld.",
       "suggestion": "Vi trenger ikke gjøre den samtalen til en oppgave for i kveld. Hva kan hjelpe deg i overgangen hjem?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Stødig] Jeg vil komme tilbake til øyeblikket før jeg ropte.",
-      "suggestion": "Vi noterer det som startpunkt til neste gang uten å åpne det nå."
+      "suggestion": "Vi noterer det som startpunkt til neste gang, uten å gå inn i det igjen nå."
     },
     {
       "id": "dp_closing-after-emotional-work_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Urolig] Ikke send meg ut med beskjed om at alt er fikset.",
-      "suggestion": "Vi kaller det ikke fikset. Vi kan avslutte timen med arbeidet fortsatt uferdig."
+      "suggestion": "Vi kaller det ikke fikset. Vi kan avslutte timen selv om arbeidet fortsatt er uferdig."
     },
     {
       "id": "dp_closing-after-emotional-work_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Sliten] Jeg har et møte etter dette. Jeg trenger et minutt til å samle meg.",
-      "suggestion": "Vi bruker et minutt på det fremfor å åpne et nytt spørsmål."
+      "suggestion": "Vi bruker et minutt på det fremfor å ta opp et nytt spørsmål."
     },
     {
       "id": "dp_closing-after-emotional-work_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -245,19 +245,19 @@
     {
       "id": "dp_closing-after-emotional-work_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Lavt] Jeg vil ikke ha hjemmeoppgave om følelser denne uken.",
-      "suggestion": "Vi kan avslutte uten hjemmeoppgave. Er det noe du trenger før du går?"
+      "text": "[Mot slutten av timen; Lavt] Jeg vil ikke ha hjemmeoppgaver om følelsene mine denne uken.",
+      "suggestion": "Vi kan avslutte uten hjemmeoppgaver. Er det noe du trenger før du går?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -269,57 +269,57 @@
     {
       "id": "dp_closing-after-emotional-work_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Usikker] Jeg vet ikke om dagen hjalp. Jeg er lei av å finne det riktige svaret.",
+      "text": "[Mot slutten av timen; Usikker] Jeg vet ikke om timen i dag var til hjelp. Jeg er lei av å finne det riktige svaret.",
       "suggestion": "Vi kan la det spørsmålet stå åpent og bruke de siste minuttene uten et nytt svar å finne."
     },
     {
       "id": "dp_closing-after-emotional-work_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Roligere] Jeg er klar til å gå. Jeg vil at unnskyldningen er mine ord.",
-      "suggestion": "Den kan være din. Skal vi notere det viktige i den før vi avslutter?"
+      "text": "[Mot slutten av timen; Roligere] Jeg er klar til å gå. Jeg vil at unnskyldningen skal være med mine egne ord.",
+      "suggestion": "Den kan få være din. Skal vi notere hva som er viktig i den før vi avslutter?"
     }
   ],
   "case-jason": [
     {
       "id": "dp_closing-after-emotional-work_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Sliten, lavt] Jeg finner ikke en setning til i dag.",
-      "suggestion": "Du trenger ingen ny setning. Vi kan ta de siste minuttene rolig."
+      "suggestion": "Du trenger ingen ny setning. Vi kan bruke de siste minuttene i stillhet."
     },
     {
       "id": "dp_closing-after-emotional-work_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Bekymret] Må jeg forklare hva jeg lærte før jeg går?",
-      "suggestion": "Nei. Vi kan avslutte uten en prestasjon. Hvordan har du det nå?"
+      "suggestion": "Nei. Vi kan avslutte uten at du må prestere noe. Hvordan har du det nå?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -331,43 +331,43 @@
     {
       "id": "dp_closing-after-emotional-work_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Urolig] Jeg skal møte folk senere. Jeg vil ikke ha en stor ny øvelse nå.",
-      "suggestion": "Vi åpner ingen ny øvelse. Hva ville hjelpe med overgangen til det møtet?"
+      "suggestion": "Vi setter ikke i gang noen ny øvelse. Hva ville hjelpe med overgangen til det møtet?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Nølende] Jeg vil komme tilbake til invitasjonen neste gang.",
-      "suggestion": "Vi noterer det til neste gang uten å avgjøre i dag om du skal takke ja."
+      "suggestion": "Vi noterer det til neste gang uten å avgjøre i dag om du vil takke ja."
     },
     {
       "id": "dp_closing-after-emotional-work_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Sliten] Ikke gjør det å snakke med noen til hjemmeoppgaven min.",
-      "suggestion": "Vi kan la hjemmeoppgaven ligge. Er det noe du vil ta med deg fra i dag?"
+      "suggestion": "Vi kan la hjemmeoppgaver ligge. Er det noe fra i dag du vil ta med deg?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -379,7 +379,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -391,19 +391,19 @@
     {
       "id": "dp_closing-after-emotional-work_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Engstelig] Jeg vet ikke hva jeg skal si hvis noen spør om terapien.",
-      "suggestion": "Du velger hva du vil holde privat. Ville et kort svar hjelpe før du går?"
+      "suggestion": "Du kan velge hva du vil holde privat. Ville det hjelpe å finne et kort svar før du går?"
     },
     {
       "id": "dp_closing-after-emotional-work_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -415,7 +415,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -427,21 +427,21 @@
     {
       "id": "dp_closing-after-emotional-work_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Varm, sjenert] Jeg vil gå med den gode delen for en gangs skyld.",
-      "suggestion": "Hvilken del vil du beholde, uten at den må oppheve resten?"
+      "text": "[Mot slutten av timen; Varm, sjenert] Jeg vil gå herfra med den gode delen for en gangs skyld.",
+      "suggestion": "Hvilken del vil du ta vare på, uten at den må viske ut resten?"
     }
   ],
   "case-arne": [
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -454,7 +454,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -467,20 +467,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Nølende] Det er noe mer, men det trenger mer tid.",
-      "suggestion": "La oss notere hvor du vil begynne neste gang, fremfor å åpne det i hast nå.",
+      "suggestion": "La oss notere hvor du vil begynne neste gang, i stedet for å gå inn i det i hast nå.",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -493,7 +493,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -506,7 +506,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -519,20 +519,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Mykt] Tom møter meg utenfor. En tur ville være godt.",
+      "text": "[Mot slutten av timen; Mykt] Tom møter meg utenfor. Det ville vært godt med en tur.",
       "suggestion": "Det høres ut som overgangen du ønsker. Skal vi la arbeidet ligge her for i dag?",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -545,7 +545,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -558,20 +558,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Urolig] Jeg kan bli ensom igjen i kveld.",
-      "suggestion": "Det kan komme tilbake. I de siste minuttene, ville det hjelpe å se på hvilken støtte du ønsker i kveld?",
+      "suggestion": "Det kan komme tilbake. Ville det hjelpe å bruke de siste minuttene på å tenke gjennom hvilken støtte du ønsker i kveld?",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -584,7 +584,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -597,33 +597,33 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Med tårer, oppmerksom] Det går greit å gå, men ikke kall dette løst.",
+      "text": "[Mot slutten av timen; Med tårer, årvåken] Det går greit å gå, men ikke kall dette løst.",
       "suggestion": "Det er ikke løst. Vi avslutter timen og kan notere det du vil vende tilbake til.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Nølende] Jeg kom på noe mer. Det er bare fem minutter igjen, er det ikke?",
-      "suggestion": "Ja. Skal vi merke oss hvor vi kan begynne neste gang, fremfor å skynde oss inn i det i dag?",
+      "suggestion": "Ja. Skal vi notere hvor vi kan begynne neste gang, i stedet for å gå inn i det i hast i dag?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -636,7 +636,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -649,20 +649,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Usikkert] De ordene passer her. Jeg vil ikke love å bruke dem hjemme.",
-      "suggestion": "Ingen løfter trengs. Er det noe du vil ta med deg, eller vil du helst avslutte stille?",
+      "suggestion": "Det trenger du ikke love. Er det noe du vil ta med deg, eller vil du helst ha en stille avslutning?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -675,20 +675,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Midt i timen, etter emosjonelt arbeid; Forsiktig] Vi åpnet mye. Kan vi bare si hvor vi lar det ligge?",
-      "suggestion": "Ja. Vi kan sette et merke der vi stopper dette arbeidet nå, uten å åpne det igjen. Hva vil du at vi noterer før vi bestemmer hva vi gjør videre?",
+      "text": "[Midt i timen, etter emosjonelt arbeid; Forsiktig] Vi har vært inne på mye. Kan vi bare si hvor vi lar det ligge?",
+      "suggestion": "Ja. Vi kan markere hvor vi foreløpig stopper dette arbeidet, uten å gå inn i det igjen. Hva vil du at vi skal notere før vi bestemmer hva vi gjør videre?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -701,33 +701,33 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Nølende] Kan du minne meg om hva du hørte, uten en stor konklusjon?",
-      "suggestion": "Kort: Du elsket Eva, omsorgen slet deg ut, og du ønsker plass til begge deler. Hva passer, eller trenger å endres?",
+      "suggestion": "Kort: Du elsket Eva, omsorgsarbeidet slet deg ut, og du ønsker plass til begge deler. Hva passer, og er det noe som trenger å endres?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Urolig] Hvis kvelden blir vanskelig, kan jeg ikke ringe deg når jeg vil.",
-      "suggestion": "Det stemmer. I tiden som er igjen, skal vi se på støtte du faktisk kan få tak i i kveld?",
+      "suggestion": "Det stemmer. Skal vi bruke tiden som er igjen, til å se på hvilken støtte som faktisk er tilgjengelig for deg i kveld?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -740,7 +740,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -753,98 +753,98 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Bestemt] Vi kan avslutte timen. Ikke si at jeg går herfra med en bedre følelse.",
-      "suggestion": "Vi kan avslutte uten den påstanden. Hva trenger du i overgangen slik du faktisk har det?",
+      "text": "[Mot slutten av timen; Bestemt] Vi kan avslutte timen. Ikke si at jeg har det bedre når jeg går herfra.",
+      "suggestion": "Vi kan avslutte uten den påstanden. Hva trenger du for overgangen ut herfra, slik du faktisk har det nå?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Med tårer, våken] Det går greit å gå, men ikke å svare på et dypt spørsmål til først.",
+      "text": "[Mot slutten av timen; Med tårer, årvåken] Det går greit å gå, men ikke å svare på et dypt spørsmål til først.",
       "suggestion": "Ingen dypere spørsmål. Vi kan gi plass til et stille øyeblikk før du går.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Oppmerksom] Det er uferdig sinne. Ikke lag en ryddig oppsummering av det.",
-      "suggestion": "Vi kan notere «uferdig sinne» uten å rydde det opp. Er det nok som merke for neste gang?",
+      "text": "[Mot slutten av timen; Årvåken] Det er uferdig sinne. Ikke lag en ryddig oppsummering av det.",
+      "suggestion": "Vi kan notere «uferdig sinne» uten å få det til å høres ryddig ut. Er det et godt nok holdepunkt til neste gang?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lavt] Jeg er flau over det jeg sa. Ikke berolig meg med «det var modig».",
-      "suggestion": "Jeg bruker ikke den merkelappen. Ville en stille pause hjelpe før du går, eller er det noe enkelt du vil at jeg hører?",
+      "suggestion": "Jeg bruker ikke den merkelappen. Ville en stille pause hjelpe før du går, eller er det noe enkelt du vil at jeg skal høre?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Bestemt] Jeg trenger at vi stopper i tide. Mer prat er ikke alltid snillere.",
-      "suggestion": "Det er riktig å ta opp tiden. Vi stopper arbeidet nå og bruker øyeblikket som er igjen, til overgangen.",
+      "text": "[Mot slutten av timen; Bestemt] Jeg trenger at vi avslutter til avtalt tid. Det er ikke alltid mer omsorgsfullt å snakke mer.",
+      "suggestion": "Du har rett i å ta opp tiden. Vi stopper arbeidet nå og bruker øyeblikket som er igjen, til overgangen.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Nølende] Jeg tok opp noe viktig sent. Jeg vil ikke presse det inn i to minutter.",
-      "suggestion": "Vi presser det ikke inn. Hvilket kort merke ville hjelpe oss å vende tilbake neste gang?",
+      "suggestion": "Vi presser det ikke inn. Hvilke få ord ville hjelpe oss å vende tilbake til det neste gang?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Oppmerksom] Ikke planlegg kvelden min for meg. Jeg har ett praktisk spørsmål før jeg går.",
+      "text": "[Mot slutten av timen; Årvåken] Ikke planlegg kvelden min for meg. Jeg har ett praktisk spørsmål før jeg går.",
       "suggestion": "Kvelden er din. Hva er det praktiske spørsmålet vi kan ta i tiden som er igjen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -857,7 +857,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -870,7 +870,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -883,27 +883,27 @@
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Forsiktig] Hvis kvelden blir vanskelig, trenger jeg virkelige muligheter, ikke «ring når som helst».",
-      "suggestion": "Jeg kan ikke tilby samtaler uten grenser. I tiden som er igjen, la oss tydeliggjøre støtte du faktisk kan nå og vil bruke.",
+      "text": "[Mot slutten av timen; Forsiktig] Hvis kvelden blir vanskelig, trenger jeg reelle alternativer, ikke «ring når som helst».",
+      "suggestion": "Jeg kan ikke tilby at du kan ringe når som helst. La oss bruke tiden som er igjen, til å avklare hvilken støtte som er tilgjengelig for deg, og som du ønsker å bruke.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Stødig] Jeg går trist herfra. Jeg føler meg også hørt. La begge være sanne.",
-      "suggestion": "Begge kan være sanne. Vi kan stoppe her uten å be tristheten bli til noe annet.",
+      "text": "[Mot slutten av timen; Stødig] Jeg går trist herfra. Jeg føler meg også hørt. La begge deler få være sant.",
+      "suggestion": "Begge deler kan være sant. Vi kan stoppe her uten at tristheten må bli til noe annet.",
       "difficulty": "hard"
     }
   ],
@@ -911,7 +911,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -924,7 +924,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -937,59 +937,59 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Ettertenksom] Jeg vil huske de ordene til Alex.",
-      "suggestion": "Kan vi skrive ned ordene du valgte, og så se at du har det du trenger for å gå?",
+      "suggestion": "Kan vi skrive ned ordene du valgte, og så sjekke at du har det du trenger før du går?",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Med tårer, til stede] Det er fortsatt mye som rører seg i meg. Jeg er ikke klar til å gå rett ut.",
-      "suggestion": "Vi har noen minutter til å stoppe opp. Hva ville hjelpe deg å bli klar nok til å gå?",
+      "suggestion": "Vi har noen minutter til å stoppe opp. Hva ville hjelpe deg å kjenne deg klar nok til å gå?",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lavt] Det er mer om Ella, men det kan vente til en annen gang.",
-      "suggestion": "Vi kan notere Ella til neste gang og bruke de siste minuttene til å finne ro.",
+      "suggestion": "Vi kan notere Ella til neste gang og bruke de siste minuttene til å lande her.",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Praktisk] Før jeg går, vil jeg ha en plan for den slitsomme ettermiddagen.",
-      "suggestion": "Vi bruker minuttene som er igjen til å finne hvilken støtte eller hvile du faktisk kan få til.",
+      "suggestion": "Vi bruker minuttene som er igjen, til å finne ut hvilken støtte eller hvile det er realistisk for deg å få til.",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1002,7 +1002,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1015,33 +1015,33 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Usikker] Jeg vet ikke hva jeg tar med meg fra i dag ennå.",
-      "suggestion": "Du trenger ikke finne en lærdom. Vi kan se hvordan du har det før vi avslutter.",
+      "suggestion": "Du trenger ikke finne noe å ta med deg. Vi kan se hvordan du har det før vi avslutter.",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lavt] Jeg vil be Alex om selskap i kveld.",
-      "suggestion": "Hva ville være en overkommelig måte å spørre på? Vi har litt tid til å finne ordene dine.",
+      "suggestion": "Hva ville være en overkommelig måte å be om selskap på? Vi har litt tid til å finne ordene dine.",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1054,7 +1054,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1067,20 +1067,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Sliten, berørt] Dette betydde noe. Jeg vil ikke ha ett spørsmål til som åpner alt igjen.",
-      "suggestion": "Vi åpner ikke det arbeidet igjen nå. Hva kan hjelpe deg i overgangen ut av timen i tiden vi har igjen?",
+      "suggestion": "Vi går ikke inn i det arbeidet igjen nå. Hva kan hjelpe deg med overgangen ut herfra, innenfor tiden vi har igjen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1093,46 +1093,46 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Trist] Jeg kan stoppe for i dag uten å kalle tapet ferdig behandlet.",
-      "suggestion": "Ja. Vi kan notere hvor vi stoppet og gi plass til å gå med tapet fortsatt til stede.",
+      "suggestion": "Ja. Vi kan notere hvor vi stoppet og la tapet få være der også når du går herfra.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Bekymret] Jeg føler meg mer sårbar nå, og har en travel ettermiddag.",
-      "suggestion": "Vi har noen minutter til å tenke på en overkommelig overgang og støtte du kan få til.",
+      "text": "[Mot slutten av timen; Bekymret] Jeg føler meg mer blottlagt nå, og har en travel ettermiddag.",
+      "suggestion": "Vi har noen minutter igjen til å tenke gjennom en overkommelig overgang og eventuell støtte du kan få til.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Smiler svakt] Ikke få meg til å avslutte med noe positivt.",
-      "suggestion": "Du trenger ikke en positiv avslutning. Vi kan se hvor du er og hva du trenger før du går.",
+      "suggestion": "Du trenger ikke en positiv avslutning. Vi kan se på hvordan du har det og hva du trenger før du går.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1158,20 +1158,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Nølende] Jeg vil ha selskapet til Ella, men ikke en hel samtale om i dag.",
-      "suggestion": "Kan vi finne en kort forespørsel om det selskapet med tiden vi har igjen?",
+      "text": "[Mot slutten av timen; Nølende] Jeg vil gjerne ha selskap av Ella, men ikke en hel samtale om i dag.",
+      "suggestion": "Kan vi bruke tiden som er igjen, til å finne en kort måte å be om den typen selskap på?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1184,7 +1184,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1197,111 +1197,111 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Praktisk] Jeg vil at det å be om stolen er det siste vi jobber med.",
+      "text": "[Mot slutten av timen; Praktisk] Jeg vil at det å be om stolen skal være det siste vi jobber med.",
       "suggestion": "Vi bruker de siste minuttene på den forespørselen og lar dypere utforskning vente.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Med tårer, bestemt] Jeg trenger å avslutte nå. Det betyr ikke at dagen var feil.",
+      "text": "[Mot slutten av timen; Med tårer, bestemt] Jeg trenger å avslutte nå. Det betyr ikke at det vi gjorde i dag, var feil.",
       "suggestion": "Vi kan avslutte nå. Er det greit med en kort sjekk av hva du trenger før du går?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Sliten] Jeg har tydeligere ord. Jeg er ikke klar for en plan om å bruke dem.",
-      "suggestion": "Vi kan la dem være ord nå. Hva ville hjelpe deg å avslutte uten å legge til et nytt krav?",
+      "suggestion": "Vi kan la dem være ord foreløpig. Hva ville hjelpe deg å avslutte uten å legge til et nytt krav?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Trist, stødig] Ikke kall tristheten avklart fordi jeg kan gå med den.",
-      "suggestion": "Jeg skal ikke kalle den avklart. Vi kan avslutte timen og notere det du vil la stå åpent.",
+      "text": "[Mot slutten av timen; Trist, stødig] Ikke kall tristheten ferdig bearbeidet fordi jeg kan gå herfra med den.",
+      "suggestion": "Jeg skal ikke kalle den ferdig bearbeidet. Vi kan avslutte timen og notere det du vil la stå åpent.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Lavt] Det er mer. Jeg vet også at jeg har nådd mengden jeg klarer.",
-      "suggestion": "Vi kan respektere den mengden. Skal vi notere hvor vi kan vende tilbake, og så avslutte rolig?",
+      "text": "[Mot slutten av timen; Lavt] Det er mer. Jeg vet også at dette er så mye som jeg klarer nå.",
+      "suggestion": "Vi kan respektere den grensen. Skal vi notere hvor vi kan vende tilbake, og så ha en stille avslutning?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Urolig] Jeg vil ikke gå ut med oppgaven å berolige Alex om denne timen.",
-      "suggestion": "Kan vi i minuttene som er igjen finne en liten forespørsel som lar deg slippe å forklare hele timen?",
+      "text": "[Mot slutten av timen; Urolig] Jeg vil ikke gå herfra med oppgaven med å berolige Alex om denne timen.",
+      "suggestion": "Kan vi bruke minuttene som er igjen, til å finne en avgrenset forespørsel som lar deg slippe å forklare hele timen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Midt i timen, etter emosjonelt arbeid; Tørt] Ikke spør om den viktigste lærdommen. Jeg er tom for viktige ord.",
-      "suggestion": "Du trenger ikke finne en lærdom nå. Vi kan la det arbeidet ligge og hvile litt før vi sammen bestemmer hva resten av timen skal brukes til.",
+      "text": "[Midt i timen, etter emosjonelt arbeid; Tørt] Ikke spør hva som er det viktigste jeg tar med meg. Jeg er tom for viktige ord.",
+      "suggestion": "Du trenger ikke finne noe å ta med deg nå. Vi kan la det arbeidet ligge og hvile litt før vi sammen bestemmer hva resten av timen skal brukes til.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Med tårer, bestemt] Jeg vil stoppe nå. Ingen siste øvelse for å få stoppet til å kjennes riktig.",
-      "suggestion": "Vi stopper øvelsen her. Er én praktisk sjekk før du går greit?",
+      "text": "[Mot slutten av timen; Med tårer, bestemt] Jeg vil stoppe nå. Ingen siste øvelse for at det skal kjennes riktig å stoppe.",
+      "suggestion": "Vi stopper øvelsen her. Er det greit med én praktisk sjekk før du går?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1314,20 +1314,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lavt] Jeg tar med meg noe fra dette. Jeg kan ikke si hva ennå.",
-      "suggestion": "Du trenger ikke navngi det nå. Vi kan gi plass til å vende tilbake til det neste gang.",
+      "suggestion": "Du trenger ikke sette ord på det nå. Vi kan gi plass til å vende tilbake til det neste gang.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1340,33 +1340,33 @@
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Bekymret] Jeg åpnet mer enn ventet. Jeg vil ikke begynne en ny lang samtale utenfor.",
+      "text": "[Mot slutten av timen; Bekymret] Jeg åpnet for mer enn jeg hadde ventet. Jeg vil ikke begynne enda en lang samtale utenfor.",
       "suggestion": "Vi bruker minuttene som er igjen til å finne en overkommelig overgang og den støtten du faktisk ønsker.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Stødig] Jeg kan gå, men vil at neste gang begynner her, ikke fra starten igjen.",
+      "text": "[Mot slutten av timen; Stødig] Jeg kan gå, men vil at vi skal begynne her neste gang, ikke fra starten igjen.",
       "suggestion": "Vi kan notere dette utgangspunktet sammen. Hvilket kort uttrykk ville hjelpe oss å kjenne det igjen neste gang?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1381,7 +1381,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1394,7 +1394,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1407,7 +1407,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1420,46 +1420,46 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Med tårer, til stede] Jeg vil ikke gå rett ut ennå.",
-      "suggestion": "Vi har noen minutter til å stoppe opp. Hva ville hjelpe deg å bli klar nok til å gå?",
+      "suggestion": "Vi har noen minutter til å stoppe opp. Hva ville hjelpe deg å kjenne deg klar nok til å gå?",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Praktisk] Jeg vil tenke på støtte til i morgen før jeg går.",
-      "suggestion": "Vi bruker minuttene som er igjen til å finne støtten du ønsker og faktisk kan få til.",
+      "suggestion": "Vi bruker minuttene som er igjen, til å finne ut hvilken støtte du ønsker, og hva som er realistisk å få til.",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lavt] Jeg vil ha selskap i kveld uten å fortelle alt på nytt.",
-      "suggestion": "Hva kunne du si til Adam for å be om akkurat det selskapet du ønsker?",
+      "suggestion": "Hvilken kort forespørsel ville hjelpe Adam å forstå hva slags selskap du ønsker?",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1472,20 +1472,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Usikker] Jeg vet ikke hva jeg tar med meg fra dette ennå.",
-      "suggestion": "Du trenger ikke finne en lærdom. Vi kan se hvordan du har det før vi avslutter.",
+      "suggestion": "Du trenger ikke finne noe å ta med deg. Vi kan se hvordan du har det før vi avslutter.",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1498,7 +1498,7 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1511,20 +1511,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lavt] Det er mer, men jeg kan stoppe her i dag.",
-      "suggestion": "Vi kan notere dette stoppunktet og gi plass til å fortsette en annen gang.",
+      "suggestion": "Vi kan notere hvor vi stopper og la det være rom for å fortsette en annen gang.",
       "difficulty": "easy"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1537,59 +1537,59 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Sliten, berørt] Dette betydde noe. Jeg vil ikke at siste spørsmål åpner alt igjen.",
-      "suggestion": "Vi åpner ikke det arbeidet igjen nå. Vi kan bruke minuttene som er igjen til overgangen ut av timen.",
+      "text": "[Mot slutten av timen; Sliten, berørt] Dette betydde noe. Jeg vil ikke at det siste spørsmålet skal åpne alt igjen.",
+      "suggestion": "Vi går ikke inn i det arbeidet igjen nå. Vi kan bruke minuttene som er igjen, til overgangen ut herfra.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Lavt] Jeg har ord til Max. Jeg har ikke bestemt når jeg bruker dem.",
+      "text": "[Mot slutten av timen; Lavt] Jeg har ord til Max. Jeg har ikke bestemt når jeg vil bruke dem.",
       "suggestion": "Vi kan notere dem uten en frist. Hva trenger du før du går i dag?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Trist, stødig] Jeg kan gå med det såre. Ikke si at det betyr at det er avklart.",
-      "suggestion": "Vi kaller det ikke avklart. Vi kan avslutte timen og notere hvor vi fortsetter.",
+      "text": "[Mot slutten av timen; Trist, stødig] Jeg kan gå herfra med det såre. Ikke si at det betyr at det er ferdig bearbeidet.",
+      "suggestion": "Vi kaller det ikke ferdig bearbeidet. Vi kan avslutte timen og notere hvor vi kan fortsette.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Bekymret] Jeg er mer sårbar enn ventet, og har planer i kveld.",
+      "text": "[Mot slutten av timen; Bekymret] Jeg er mer blottlagt enn jeg hadde ventet, og har planer i kveld.",
       "suggestion": "Vi har noen minutter til å vurdere en overkommelig overgang og støtten du ønsker.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1602,33 +1602,33 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Sliten] Jeg vil ha et notat til neste gang, ikke hjemmeoppgave denne uken.",
-      "suggestion": "Vi kan notere hvor du vil begynne neste gang og la det være uten hjemmeoppgave.",
+      "suggestion": "Vi kan notere hvor du vil begynne neste gang og la det bli med det, uten hjemmeoppgaver.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Praktisk] Jeg vil avslutte med hva jeg skal be Adam om i kveld.",
-      "suggestion": "La oss bruke tiden vi har igjen på å finne dine ord for det du vil be ham om, uten å åpne hele historien.",
+      "suggestion": "La oss bruke tiden vi har igjen, på å formulere en kort forespørsel med dine egne ord, uten å gå inn i hele historien igjen.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1641,98 +1641,98 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Varm, alvorlig] Den gode kvelden kan være en del av dagen uten å være konklusjonen.",
+      "text": "[Mot slutten av timen; Varm, alvorlig] Den gode kvelden kan få plass her i dag uten å være konklusjonen.",
       "suggestion": "Vi kan beholde den sammen med resten. Er det noe du vil ha notert før vi avslutter?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Med tårer, bestemt] Jeg må avslutte. Jeg er ikke klar for å planlegge klagen nå.",
-      "suggestion": "Vi kan avslutte uten å planlegge den. Er en kort sjekk før du går greit?",
+      "text": "[Mot slutten av timen; Med tårer, bestemt] Jeg trenger å avslutte. Jeg er ikke klar for å planlegge klagen nå.",
+      "suggestion": "Vi kan avslutte uten å planlegge den. Er det greit med en kort sjekk før du går?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Ettertenksom] Jeg vil huske det som endret seg, ikke late som det alltid vil kjennes slik.",
-      "suggestion": "Kan vi notere det som endret seg med dine ord, uten å anta at det alltid vil kjennes slik?",
+      "suggestion": "Kan vi bruke dine egne ord til å notere det som endret seg, uten å anta at det alltid vil kjennes slik?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Sliten, rolig] Jeg kan stoppe her i dag, selv med valget uferdig.",
-      "suggestion": "Vi kan la valget være uferdig og gi de siste minuttene et roligere tempo.",
+      "text": "[Mot slutten av timen; Sliten, rolig] Jeg kan stoppe her i dag, selv om valget fortsatt er uavklart.",
+      "suggestion": "Vi kan la valget stå uavklart og gi de siste minuttene et roligere tempo.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Sliten] Ordene er tydeligere. Ikke gjør det å bruke dem til siste oppgave i dag.",
-      "suggestion": "Vi kan la dem være ord nå og avslutte uten den oppgaven.",
+      "suggestion": "Vi kan la dem være ord foreløpig og avslutte uten den oppgaven.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Trist, stødig] Jeg kan gå med dette. Det er ikke det samme som at det er avklart.",
-      "suggestion": "Vi kan avslutte timen uten å kalle det avklart. Hva vil du la stå åpent til neste gang?",
+      "text": "[Mot slutten av timen; Trist, stødig] Jeg kan gå herfra med dette. Det er ikke det samme som at det er løst.",
+      "suggestion": "Vi kan avslutte timen uten å kalle det løst. Hva vil du la stå åpent til neste gang?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
       "text": "[Mot slutten av timen; Lavt] Det er mer. Jeg har fortalt så mye jeg vil i dag.",
-      "suggestion": "Vi kan stoppe der. Skal vi notere hvor vi kan fortsette, og avslutte rolig?",
+      "suggestion": "Vi kan respektere hvor mye du vil dele. Skal vi notere hvor vi kan fortsette, og ha en stille avslutning?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1745,33 +1745,33 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Tørt] Jeg er tom for viktige ord. Ikke spør etter det viktigste.",
-      "suggestion": "Ingen oppsummering nødvendig. Vi kan avslutte enkelt og se om du trenger noe før du går.",
+      "text": "[Mot slutten av timen; Tørt] Jeg er tom for viktige ord. Ikke spør etter det viktigste ordet.",
+      "suggestion": "Vi trenger ingen oppsummering. Vi kan avslutte enkelt og se om du trenger noe før du går.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Med tårer, bestemt] Jeg vil stoppe nå. Ingen siste øvelse som får stoppet til å kjennes riktig.",
-      "suggestion": "Vi stopper øvelsen. Er én praktisk sjekk før du går greit?",
+      "text": "[Mot slutten av timen; Med tårer, bestemt] Jeg vil stoppe nå. Ingen siste øvelse for at det skal kjennes riktig å stoppe.",
+      "suggestion": "Vi stopper øvelsen. Er det greit med én praktisk sjekk før du går?",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1784,20 +1784,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Lavt] Jeg tar med meg noe fra dette. Jeg vet ikke navnet ennå.",
-      "suggestion": "Det trenger ikke et navn før vi avslutter. Vi kan gi plass til å vende tilbake.",
+      "text": "[Mot slutten av timen; Lavt] Jeg tar med meg noe fra dette. Jeg vet ikke hva det heter ennå.",
+      "suggestion": "Det trenger ikke ha et navn før vi avslutter. Vi kan gi rom for å vende tilbake til det.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1810,20 +1810,20 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Bekymret] Jeg åpnet mer enn ventet. Jeg vil ikke ha enda en lang samtale i kveld.",
-      "suggestion": "Vi bruker minuttene som er igjen til en overkommelig overgang og støtten du ønsker.",
+      "text": "[Mot slutten av timen; Bekymret] Jeg åpnet for mer enn jeg hadde ventet. Jeg vil ikke ha enda en lang samtale i kveld.",
+      "suggestion": "La oss bruke minuttene som er igjen, til å finne en overkommelig overgang og avklare hvilken støtte du ønsker.",
       "difficulty": "hard"
     },
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
@@ -1836,13 +1836,13 @@
     {
       "id": "dp_closing-after-emotional-work_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "criteriaTags": [
         "acknowledge_current_experience",
         "match_closing_to_time",
         "respect_choice"
       ],
-      "text": "[Mot slutten av timen; Sliten, usikker] Jeg er usikker på hjelpen. Jeg vet at jeg trenger en rolig avslutning.",
+      "text": "[Mot slutten av timen; Sliten, usikker] Jeg er usikker på om dette var til hjelp. Jeg vet at jeg trenger en rolig avslutning.",
       "suggestion": "Vi kan la spørsmålet om nytte stå åpent og gi avslutningen den roen du trenger.",
       "difficulty": "hard"
     }

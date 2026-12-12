@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -162,7 +162,7 @@
         "match_closing_to_time",
         "respect_choice"
       ],
-      "bridge": "Timen slutter med en korrigering hun vil ha husket.",
+      "bridge": "Timen slutter med en korrigering hun vil at terapeuten skal huske.",
       "prompt": "Behold ordene hennes som utgangspunkt til en annen gang.",
       "text": "[Mot slutten av timen; Ettertenksom] Husk korrigeringen min, ikke bare den første tolkningen.",
       "suggestion": "Vi noterer korrigeringen med dine ord. Hvilken formulering skal vi beholde til neste gang?"

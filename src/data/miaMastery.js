@@ -16,7 +16,7 @@ const paths={
   ['staying-in-contact-intense-affect',1,'A later emotional moment needs a slower pace.','Et senere emosjonelt øyeblikk trenger et roligere tempo.','Stay in contact without pressing for more.','Behold kontakten uten å presse på for mer.'],
   ['empathic-understanding',11,'Another moment gives the request a clearer shape.','Et annet øyeblikk gir forespørselen en tydeligere form.','Reflect the help she wants and the choice she keeps.','Speil hjelpen hun ønsker og valget hun beholder.'],
   ['consolidating-emotional-change',8,"Mia finds words that distinguish help with carrying from help with deciding.","Mia finner ord som skiller hjelp med å bære fra hjelp med å bestemme.","Recognize the distinction in the words she has found.","Anerkjenn forskjellen i ordene hun har funnet."],
-  ['closing-after-emotional-work',2,'The imagined session is nearly over.','Den tenkte timen er snart over.','Keep her chosen words and make room for leaving.','Ta vare på ordene hun valgte og gi plass til å gå.']
+  ['closing-after-emotional-work',2,'The imagined session is nearly over.','Den tenkte timen er snart over.','Keep her chosen words and make room for leaving.',"Ta vare på ordene hun valgte, og sett av tid til overgangen ut herfra."]
  ],
  moderate:[
   ['empathic-understanding',0,'Help from Alex brings gratitude and a lost chance to answer.','Hjelp fra Alex vekker takknemlighet og en tapt mulighet til å svare.','Reflect both meanings of the help.','Speil begge betydningene av hjelpen.'],

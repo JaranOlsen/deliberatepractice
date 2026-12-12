@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -163,9 +163,9 @@
         "respect_choice"
       ],
       "bridge": "Den tenkte timen er snart over.",
-      "prompt": "Ta vare på ordene hun valgte og gi plass til å gå.",
+      "prompt": "Ta vare på ordene hun valgte, og sett av tid til overgangen ut herfra.",
       "text": "[Mot slutten av timen; Ettertenksom] Jeg vil huske de ordene til Alex.",
-      "suggestion": "Kan vi skrive ned ordene du valgte, og så se at du har det du trenger for å gå?"
+      "suggestion": "Kan vi skrive ned ordene du valgte, og så sjekke at du har det du trenger før du går?"
     }
   ]
 }

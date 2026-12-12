@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-12-v22",
+  "CONTENT_REVISION": "2026-12-12-v23",
   "CONTENT_UPDATED_AT": "2026-12-12",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v22",
+      "revision": "2026-12-12-v23",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2218,13 +2218,13 @@
         "commonMiss": "Å fremstille en mulighet som noe som allerede har skjedd, overdrive en delvis endring eller kreve flere ord, optimisme eller noe å ta med videre."
       },
       "closing-after-emotional-work": {
-        "name": "Avrunde en emosjonelt krevende prosess",
-        "description": "Hjelp klienten å lande etter emosjonelt arbeid, undersøk hvordan hen har det nå, og finn en god overgang underveis i eller mot slutten av timen.",
-        "summary": "En avrunding kan komme etter stolarbeid eller et annet betydningsfullt emosjonelt øyeblikk mens dere fortsatt har tid, eller mot slutten av timen. Anerkjenn hvor dere har vært, og undersøk hvordan klienten har det nå. Gi plass til slitenhet, usikkerhet, tristhet og det som er uferdig. Å lande betyr ikke at følelsen må forsvinne.\n\nNår tiden og klientens tilstand tillater det, kan dere reflektere sammen over hva arbeidet betydde, og hvordan det henger sammen med vanskene klienten kom med. La dette bidra til den felles kasusforståelsen og hva dere arbeider videre med. En oppsummering eller et reflekterende spørsmål kan hjelpe; ikke påfør en forklaring eller start en ny intens oppgave.\n\nMot slutten av timen tar du tiden inn på en vennlig måte og finner et håndterbart sted å stoppe sammen med klienten. En kort anerkjennelse og en avtale om hva dere vender tilbake til, kan være nok; dere trenger ikke skape mening i alt nå. Når klienten allerede har sagt hvordan hen ønsker å avslutte, kan det være nok å følge det. Du trenger ikke stille et nytt spørsmål bare for å vise samarbeid. Undersøk om klienten er klar til å avslutte eller trenger støtte når situasjonen tilsier det. Vær ærlig om kontakt og tilgjengelighet. Akutte sikkerhetsbekymringer må møtes direkte; eksemplene erstatter ikke vurdering eller en sikkerhetsplan.",
+        "name": "Avrunde en emosjonell prosess",
+        "description": "Hjelp klienten å lande etter emosjonelt arbeid, undersøk hvordan hen har det nå, og bli enige om en passende overgang underveis i eller mot slutten av timen.",
+        "summary": "En avrunding kan komme etter stolarbeid eller en annen betydningsfull emosjonell arbeidssekvens mens dere fortsatt har tid, eller mot slutten av timen. Anerkjenn hvor dere har vært, og undersøk hvordan klienten har det nå. Gi plass til slitenhet, usikkerhet, tristhet og det som er uferdig. Å lande betyr ikke at følelsen må forsvinne.\n\nNår det er tid og klienten er klar for det, kan dere reflektere sammen over hva arbeidet betydde, og hvordan det henger sammen med vanskene klienten kom med. La dette bidra til den felles kasusforståelsen og hva dere arbeider videre med. En oppsummering eller et reflekterende spørsmål kan hjelpe; ikke påfør en forklaring eller start en ny intens oppgave.\n\nMot slutten av timen sier du vennlig fra om hvor mye tid som er igjen, og avtaler et håndterbart sted å stoppe sammen med klienten. En kort anerkjennelse og en avtale om hva dere vil vende tilbake til neste gang, kan være nok; en lengre utforskning av betydningen av arbeidet er ikke nødvendig. Når klienten allerede har sagt hvordan hen ønsker å avslutte, kan det være nok å følge det. Du trenger ikke stille et nytt spørsmål bare for å vise samarbeid. Undersøk om klienten er klar til å avslutte eller trenger støtte når situasjonen tilsier det. Vær ærlig om kontakt og tilgjengelighet. Akutte sikkerhetsbekymringer må møtes direkte; eksemplene erstatter ikke vurdering eller en sikkerhetsplan.",
         "marker": "En emosjonelt krevende eller betydningsfull arbeidssekvens trenger en overgang, underveis i eller mot slutten av timen. Klienten kan trenge å orientere seg, reflektere over det som skjedde, eller avtale hvor dere stopper med noe uferdig.",
-        "aim": "Støtt en overgang i samarbeid med klienten og nyttig meningsskaping innenfor tiden og overskuddet dere har, uten å kreve at noe er løst.",
+        "aim": "Støtt en overgang i samarbeid med klienten og nyttig meningsskaping, tilpasset tiden dere har og det klienten er klar for, uten å kreve at noe er løst.",
         "practiceFocus": "Undersøk hvordan klienten har det nå. Tilpass avrundingen til tiden dere har: reflekter sammen eller avtal hvor dere stopper.",
-        "commonMiss": "Å behandle all avrunding som slutten på timen, kreve innsikt eller ro, åpne mer smerte når tiden er ute eller love for mye kontakt."
+        "commonMiss": "Å behandle all avrunding som slutten på timen, kreve innsikt eller ro, gå inn i mer smertefullt stoff helt mot slutten av timen eller love for mye kontakt."
       },
       "experiential-focusing": {
         "name": "Fokusering",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -173,8 +173,8 @@
       ],
       "bridge": "Timen slutter med et vanlig godt øyeblikk i bildet.",
       "prompt": "Behold det gode uten å viske ut det vanskelige.",
-      "text": "[Mot slutten av timen; Varm, sjenert] Jeg vil gå med den gode delen for en gangs skyld.",
-      "suggestion": "Hvilken del vil du beholde, uten at den må oppheve resten?"
+      "text": "[Mot slutten av timen; Varm, sjenert] Jeg vil gå herfra med den gode delen for en gangs skyld.",
+      "suggestion": "Hvilken del vil du ta vare på, uten at den må viske ut resten?"
     }
   ]
 }

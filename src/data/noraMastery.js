@@ -30,7 +30,7 @@ const paths={
   ['staying-in-contact-intense-affect',1,'A later emotional moment holds anger and hurt together.','Et senere emosjonelt øyeblikk rommer sinne og det såre sammen.','Listen for both and follow her pace.','Lytt etter begge og følg tempoet hennes.'],
   ['empathic-understanding',10,'Another moment brings a choice to leave the topic for today.','Et annet øyeblikk gir et valg om å la temaet ligge i dag.','Reflect the break without making the event less important.','Speil pausen uten å gjøre hendelsen mindre viktig.'],
   ['consolidating-emotional-change',0,'Nora notices room for both valuing and objecting.','Nora merker plass til både å verdsette og protestere.',"Help her recognize that both can belong.","Hjelp henne å kjenne igjen at begge deler kan få plass."],
-  ['closing-after-emotional-work',2,'Time is nearly over, with the hurt still present.','Tiden er snart ute, med det såre fortsatt til stede.','End the hour without equating leaving with resolution.','Avslutt timen uten å gjøre det å gå til det samme som å ha løst noe.']
+  ['closing-after-emotional-work',2,'Time is nearly over, with the hurt still present.','Tiden er snart ute, med det såre fortsatt til stede.','End the hour without equating leaving with resolution.',"Avslutt timen uten å sette likhetstegn mellom å gå herfra og at noe er løst."]
  ],
  hard:[
   ['empathic-understanding',0,'Nora begins with plain facts and the habit of softening them.','Nora begynner med konkrete fakta og vanen med å gjøre dem mildere.','Reflect the exclusion without softening or enlarging it.','Speil utestengingen uten å gjøre den mildere eller større.'],
@@ -44,7 +44,7 @@ const paths={
   ['staying-in-contact-intense-affect',3,'A later shaken moment needs some contact without another question.','Et senere rystet øyeblikk trenger noe kontakt uten et nytt spørsmål.','Offer a few plain words of company.','Tilby noen få vanlige ord som gir selskap.'],
   ['empathic-understanding',2,'Another workplace moment is unclear without changing the earlier facts.','Et annet øyeblikk på jobb er uklart uten at de tidligere fakta endres.','Hold the uncertainty and the concrete exclusion separately.','Behold usikkerheten og den konkrete utestengingen hver for seg.'],
   ['consolidating-emotional-change',7,'Nora notices a distinction between this moment and the earlier ones.','Nora merker en forskjell mellom dette øyeblikket og de tidligere.','Help her name that small distinction without enlarging it.','Hjelp henne å sette ord på den lille forskjellen uten å gjøre den større.'],
-  ['closing-after-emotional-work',6,'The hour ends with a correction she wants remembered.','Timen slutter med en korrigering hun vil ha husket.','Keep her words as the starting point for another time.','Behold ordene hennes som utgangspunkt til en annen gang.']
+  ['closing-after-emotional-work',6,'The hour ends with a correction she wants remembered.',"Timen slutter med en korrigering hun vil at terapeuten skal huske.",'Keep her words as the starting point for another time.','Behold ordene hennes som utgangspunkt til en annen gang.']
  ]
 };
 export const NORA_MASTERY=Object.entries(paths).map(([level,path])=>({

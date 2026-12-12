@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -172,9 +172,9 @@
         "respect_choice"
       ],
       "bridge": "Den tenkte timen har noen minutter igjen.",
-      "prompt": "Nevn tiden tydelig og bli enige om hvordan den brukes.",
-      "text": "[Mot slutten av timen; Opprørt, til stede] Vi er snart ferdige. Jeg må høre det tydelig, ikke merke at du pakker sammen.",
-      "suggestion": "Vi har noen minutter igjen. Jeg er her i dem; vi finner ut hvordan vi vil bruke dem til avslutningen."
+      "prompt": "Si tydelig fra om tiden som er igjen, og bli enige om hvordan den brukes.",
+      "text": "[Mot slutten av timen; Opprørt, til stede] Vi er snart ferdige. Jeg trenger å høre det tydelig, ikke merke at du pakker sammen.",
+      "suggestion": "Vi har noen minutter igjen. Jeg er her med deg i de minuttene. La oss avtale hvordan vi bruker dem til å avslutte."
     }
   ]
 }

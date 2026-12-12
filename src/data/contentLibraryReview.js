@@ -14,17 +14,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-sara_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make ending the hour without requiring wellness natural Norwegian; do not turn the unfinished feeling into permission to infer readiness or safety. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-sara_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Keep feel ready enough as her subjective readiness, not a certified state of being ready; all feelings need not disappear. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-sara_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Leaving the chairs means ending this chair task while the session continues. Preserve asking for company as a request, not an unspecified information question, and retain the twenty-minute reflection space. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-sara_06": {
     "reviewStatus": "pending",
@@ -39,7 +45,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-sara_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Quiet sitting concerns a quiet interval, not a requirement to keep the body motionless or become calm. Preserve mid-session joint choice after the pause. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-sara_09": {
     "reviewStatus": "pending",
@@ -59,17 +67,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-sara_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Keep the Norwegian question about a manageable journey home, rather than inviting a new exploration of what the journey would feel like. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Keep the Norwegian question about a manageable journey home, rather than inviting a new exploration of what the journey would feel like. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "What going home slowly looks like asks for her own concrete meaning; do not substitute a question about helpful resources or conditions. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve the joint usefulness question for the remaining session, not only deciding what the time shall be used for. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make leaving with something idiomatic as gå herfra med, retaining the client’s lecture metaphor rather than adding an actual teaching task. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_03": {
     "reviewStatus": "pending",
@@ -79,22 +93,30 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-michael_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Respect the expressed wish not to start the conversation tonight instead of treating it as an undecided choice. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Respect the expressed wish not to start the conversation tonight instead of treating it as an undecided choice. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make starting the whole conversation natural Norwegian while preserving that it is not a task for tonight. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make reopening the emotional material a natural conversational expression, preserving the bookmark without restarting it near the boundary. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the allowance for unfinished work grammatical and speakable without declaring resolution or requiring it. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Use natural Norwegian for opening a new question, while following his stated minute-to-gather-himself preference. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_08": {
     "reviewStatus": "pending",
@@ -104,7 +126,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-michael_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve ownership of his feelings and homework as an uncounted category rather than one assignment; keep a fitting leaving-needs question optional. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_10": {
     "reviewStatus": "pending",
@@ -114,22 +138,30 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-michael_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Today refers to the therapy work, not necessarily the entire calendar day. Preserve uncertainty about benefit without requiring another answer. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the wish for an apology in his own words grammatical and retain ownership, not a therapist-authored apology or a requirement to apologize tonight. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-jason_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Quiet final minutes do not require a calm feeling or another sentence; make the quiet interval clear rather than suggest he must become rolig. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-jason_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Without a performance means no demand to perform, not literally without an accomplishment; keep the current-state question open. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-jason_03": {
     "reviewStatus": "pending",
@@ -139,17 +171,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-jason_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Opening an exercise means starting it, not physically opening something; follow the stated no-new-exercise preference. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-jason_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Whether he will accept remains an open choice, not a decision about whether he should accept. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-jason_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Do not imply a homework assignment already exists; leave homework as a category aside and keep any takeaway optional. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-jason_07": {
     "reviewStatus": "pending",
@@ -164,7 +202,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-jason_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve can choose as agency and clarify a possible short reply he could use, without demanding disclosure or certifying one reply as necessary. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-jason_10": {
     "reviewStatus": "pending",
@@ -179,7 +219,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-jason_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make leaving with the good part and not cancelling the rest natural, preserving mixed experience rather than requiring positivity to erase it. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-laura_01": {
     "reviewStatus": "pending",
@@ -189,17 +231,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-laura_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make opening past material idiomatic while retaining the explicit no-past-at-the-boundary limit and present-state focus. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-laura_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Pause rather than permanently stop the work, and preserve felt presence as her experience rather than an established objective condition. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-laura_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Today concerns the therapy hour, not the whole day; retain her explicit refusal of a breakthrough label. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-laura_05": {
     "reviewStatus": "pending",
@@ -209,7 +257,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-laura_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Space is personal room or time apart, not necessarily calm. Preserve loneliness without requiring it to be solved before either company or space. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-laura_07": {
     "reviewStatus": "pending",
@@ -234,7 +284,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-laura_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Slower ending concerns pace, not a requirement to become calmer; no answer about what helped or added time beyond the boundary is promised. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-laura_12": {
     "reviewStatus": "pending",
@@ -244,17 +296,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-carlos_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Keep stopping as his expressed need, with the remaining session still available, rather than an unexplained obligation. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-carlos_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make not opening the fear material further natural Norwegian, retaining a client-owned bookmark without restarting the work. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-carlos_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve responsibility without declaring that the client learned about hurt beneath the behavior. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve responsibility without declaring that the client learned about hurt beneath the behavior. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Excuse here is a bortforklaring, not an apology. Preserve accountability, distinguish this from the later apology examples, and do not reopen the whole story. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-carlos_04": {
     "reviewStatus": "pending",
@@ -269,7 +327,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-carlos_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make not opening the Dad topic idiomatic without implying that he must disclose more at the boundary. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-carlos_07": {
     "reviewStatus": "pending",
@@ -289,7 +349,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-carlos_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "The conversation’s outcome is future and unknown, not a present established course. Keep us open as in English rather than choose who he wants to talk with. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-carlos_11": {
     "reviewStatus": "pending",
@@ -309,7 +371,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nina_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Keep asking for rest as the client-owned request rather than a message or an instruction about rest. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Keep asking for rest as the client-owned request rather than a message or an instruction about rest. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Keep the rest request itself rather than reduce it to a general reminder about asking; no completed outside request or decision about when to use it is claimed. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_03": {
     "reviewStatus": "pending",
@@ -319,12 +383,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nina_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Replace the literal muntre-me-out/muntre-it-away calques with natural Norwegian, preserving her request not to cheer the sadness away. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make keeping her anger distinct from passing a verdict on Mum explicit and natural; the anger need not disappear for the session to end. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_06": {
     "reviewStatus": "pending",
@@ -334,17 +402,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nina_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Quiet sitting does not require bodily stillness or a calmer feeling; preserve the pickup transition and short quiet pause. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Replace Vi kan gå fra dagen with a natural end-of-session sentence; helpful homework is nyttig, not a helpful person, and even that homework remains declined. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve ownership of what she asked for even while guilt remains. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve ownership of what she asked for even while guilt remains. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "The request still expresses what she means; do not imply an outside request has already been made. Preserve guilt disappearing, not merely easing, as an unnecessary condition for ending. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_10": {
     "reviewStatus": "pending",
@@ -354,7 +428,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nina_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "A little quiet concerns reduced speech and silence, not an assurance of inner calm. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_12": {
     "reviewStatus": "pending",
@@ -364,17 +440,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-aisha_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Replace Jeg er her i dem with ordinary spoken Norwegian about presence during the remaining minutes. Preserve plainly naming the boundary, not an unbounded availability promise. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make using the remaining time for transition natural, rather than literally giving time to it; acknowledge difficulty without requiring it to be easy. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Keep the company part rather than only the label wish-for-company; the response records the company wanted without inventing that it was received. Being independent is not becoming independent, and no independence homework is required. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_04": {
     "reviewStatus": "pending",
@@ -384,7 +466,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-aisha_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Use natural Norwegian for opening another question. Here quiet is explicitly not absence-like silence; a few plain words preserve contact. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_06": {
     "reviewStatus": "pending",
@@ -394,17 +478,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-aisha_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "The time boundary limits what support can fit, not a demand that she physically leaves within a deadline regardless of need. Preserve both okay-to-leave and disliking the ending. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make reopening the pause material idiomatic while keeping it for next time rather than starting again at the boundary. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make gentle ending and leaving the room natural rather than make the ending an agent who is careful; preserve tears without requiring cheerfulness. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_10": {
     "reviewStatus": "pending",
@@ -414,12 +504,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-aisha_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Today’s minute is this particular experience, not a generic daily minute or a promise about the next appointment. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Check the real appointment time plainly rather than call it a factual hour; no invented appointment or unsupported availability is supplied. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-david_01": {
     "reviewStatus": "pending",
@@ -429,7 +523,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-david_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Keep the distinction between a client-owned request and a therapist prescription in ordinary Norwegian. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Keep the distinction between a client-owned request and a therapist prescription in ordinary Norwegian. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Restore can remain yours as permission and ownership rather than assert that he is already making the request; keep the formulation in his own words. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-david_03": {
     "reviewStatus": "pending",
@@ -439,7 +535,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-david_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Use natural Norwegian for not opening further material while retaining time for gathering himself before work. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-david_05": {
     "reviewStatus": "pending",
@@ -469,12 +567,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-david_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve uncertainty about meaning instead of changing it to uncertainty about what action to take. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve uncertainty about meaning instead of changing it to uncertainty about what action to take. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make understanding the good moment further idiomatic without requiring a conclusion or scheduling more exploration against his choice. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-david_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Clarify whether the concern is about the therapist’s handling of information or the client’s own sharing, rather than assuming the latter. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Clarify whether the concern is about the therapist’s handling of information or the client’s own sharing, rather than assuming the latter. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Ask about his privacy concern, not which details he wants private; retain a bounded clarification of information handling without an invented confidentiality guarantee or request to repeat the content. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-david_12": {
     "reviewStatus": "pending",
@@ -494,12 +596,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-marcus_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve a pause and felt presence, not an objective certification of readiness; gå herfra means leaving, not merely walking or treating a visual condition. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-marcus_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make telling the memory natural with fortelle om while retaining no disclosure requirement before leaving. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-marcus_05": {
     "reviewStatus": "pending",
@@ -514,12 +620,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-marcus_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Opening new material means taking up another topic, not a literal opening; retain the minute and no new material. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-marcus_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make leaving the session explicit rather than general walking; no sadness reduction is required. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-marcus_09": {
     "reviewStatus": "pending",
@@ -529,12 +639,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-marcus_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Disclose concerns telling material to someone, not generic sharing of any kind; no assignment to pass private material on is given. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-marcus_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Today refers to this therapy conversation, not necessarily his whole day. Preserve his leave-it-at-okay limit without requiring another meaning or declaring recovery. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-marcus_12": {
     "reviewStatus": "pending",
@@ -554,7 +668,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_easy_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make opening the topic hurriedly natural Norwegian while preserving the future bookmark and no reopening now. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_easy_04": {
     "reviewStatus": "pending",
@@ -574,7 +690,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_easy_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make a walk would be good natural spoken Norwegian, preserving the client’s own expectation without prescribing a walk or guaranteeing a benefit. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_easy_08": {
     "reviewStatus": "pending",
@@ -589,7 +707,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_easy_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the last-minutes support invitation natural and optional; loneliness returning remains possible rather than certain. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_easy_11": {
     "reviewStatus": "pending",
@@ -604,12 +724,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_moderate_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Watchful is alert monitoring rather than merely positive attentiveness; no hypervigilance diagnosis or safety conclusion is added. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_moderate_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make marking a next-time point and not rushing into the material natural Norwegian, preserving the actual five-minute boundary. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_moderate_03": {
     "reviewStatus": "pending",
@@ -624,7 +748,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_moderate_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make no-promise-needed speakable and preserve the optional quiet ending, without forcing a phrase or an outside performance. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_moderate_06": {
     "reviewStatus": "pending",
@@ -634,7 +760,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_moderate_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Use natural topic/work language and preserve for-now as provisional stopping, not a permanent ending of the task or the whole session. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_moderate_08": {
     "reviewStatus": "pending",
@@ -644,12 +772,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_moderate_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Care exhausted him refers to caregiving work, not necessarily loving Eva itself. Make the fit-or-correction question natural and do not require a change to the summary. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_moderate_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the time-bounded support invitation natural, with actual accessibility examined rather than promised or replaced by unlimited therapist calls. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_moderate_11": {
     "reviewStatus": "pending",
@@ -664,37 +796,51 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_hard_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "In a better place is a broader improved condition than simply having a better feeling. Preserve his rejection of an unclaimed improvement and make the actual-state transition question natural. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Alert means attentive and aware, not simply not asleep. Keep his stated ability to leave and no-more-deep-question boundary without a new assessment claim. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve watchful tone and the client’s unfinished-anger wording; a bookmark is a holdepunkt, not a literal mark, and no tidy account is imposed. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the optional wanting-the-therapist-to-hear clause natural while honoring the no-brave-label preference. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "On time is the agreed boundary, not merely in time before some deadline. Preserve kinder as caring and validate his act of naming the time rather than give an abstract rule. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Replace kort merke with a natural few-words bookmark; the important late topic is not squeezed into two minutes or required to be summarized neatly. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve watchful tone as årvåken rather than neutral attention, while leaving the evening and practical question client-owned. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_08": {
     "reviewStatus": "pending",
@@ -714,12 +860,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-arne_hard_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Real options are actual accessible alternatives. Clarify the anytime-call boundary rather than vague calls without limits; want to use is desire, not a prediction that he will use a service. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make both-can-be-true grammatical and avoid a literal command addressed to sadness; no emotional transformation is required for ending. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_easy_01": {
     "reviewStatus": "pending",
@@ -734,22 +884,30 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-mia_easy_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make checking what she needs explicit rather than implying it is already observed or established; keep the words client-chosen and writing collaborative. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_easy_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve ongoing emotional activation and unreadiness to leave without specifying an unexpressed emotion. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve ongoing emotional activation and unreadiness to leave without specifying an unexpressed emotion. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve felt readiness rather than certified readiness, with room for still being stirred up and time to pause. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_easy_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Settling is a transition process, not a requirement to achieve calm; keep the Ella bookmark without opening that material now. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_easy_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make identifying realistically arrangeable rest/support natural and keep real physical/practical needs, not a guaranteed outcome or a new inward task. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_easy_07": {
     "reviewStatus": "pending",
@@ -764,12 +922,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-mia_easy_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "A takeaway can be a remembered meaning or experience, not only a lesson/lærdom. No insight or formulation is required. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_easy_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Asking for company is a request, not an information question; keep a manageable formulation without asserting she has asked Alex already. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_easy_11": {
     "reviewStatus": "pending",
@@ -784,7 +946,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-mia_moderate_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Distinguish questions that reopen emotional work from the category of open-ended questions. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Distinguish questions that reopen emotional work from the category of open-ended questions. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make no-reopening and the time-bounded transition natural; a question about leaving is not another question that reopens the emotional material. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_moderate_02": {
     "reviewStatus": "pending",
@@ -794,17 +958,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-mia_moderate_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make room for leaving with the loss present natural without treating loss as resolved or making a safety/readiness certification. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_moderate_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve exposure rather than only general vulnerability, and keep remaining time and any arrangeable support explicit without requiring support she cannot arrange. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_moderate_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Where she is means her present state, not a demand for physical location or progress; keep no forced positive ending. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_moderate_06": {
     "reviewStatus": "pending",
@@ -819,7 +989,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-mia_moderate_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make Ella’s company and a brief request for that kind of company natural; do not require a whole account of today or interpret company as only a wish label. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_moderate_09": {
     "reviewStatus": "pending",
@@ -834,42 +1006,58 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-mia_moderate_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the stated final-work preference grammatical and prospective, without turning the request into already completed outside action. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_moderate_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Today was wrong concerns today’s therapy work, not the calendar day being wrong; preserve ending now without a negative verdict on the work. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "For now is provisional keeping-as-words, not a statement that a plan must immediately follow or an outside use already happened. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Settled sadness concerns emotional processing, not merely a cognitively clarified issue. Her ability to leave does not establish the sadness is dealt with. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Replace the literal mengden with ordinary spoken language about how much work she can manage now. Respect the current limit without implying a permanent capacity verdict. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make leaving with a job and the time-bounded request idiomatic. Small concerns a bounded request, not a physically small object; no reassurance duty or full account is assigned. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Takeaway is not only a lesson/lærdom; preserve the dry important-words voice and mid-session rest before a joint next-step choice. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make stopping-feel-right and the single optional practical check grammatical; do not impose an emotional exercise before allowing the stop. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_07": {
     "reviewStatus": "pending",
@@ -879,7 +1067,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-mia_hard_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Naming an emerging meaning is setting words to it, not giving it a proper name. No formulation or lesson is required now. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_09": {
     "reviewStatus": "pending",
@@ -889,12 +1079,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-mia_hard_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make opening more material natural without inventing its content, and retain another long conversation rather than an unrelated new activity. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the next-session starting preference grammatical without requiring retelling or claiming the work is complete. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_12": {
     "reviewStatus": "pending",
@@ -919,17 +1113,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_easy_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve felt readiness as her experience rather than certify she is ready; no tear reduction is required. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_easy_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make identifying desired and realistically arrangeable support natural, without presuming she can already arrange every support option. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_easy_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Make the desired bid for company explicit in natural Norwegian. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Make the desired bid for company explicit in natural Norwegian. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Restore the short-request scale and the purpose of helping Adam understand that kind of company; do not require retelling everything. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_easy_07": {
     "reviewStatus": "pending",
@@ -939,7 +1139,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_easy_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "A takeaway is broader than a lesson, and no new insight or positive conclusion is required before checking her current state. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_easy_09": {
     "reviewStatus": "pending",
@@ -954,7 +1156,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_easy_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make stopping point a natural phrase rather than the technical-looking stoppunkt; stopping today does not foreclose continuing later. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_easy_12": {
     "reviewStatus": "pending",
@@ -964,22 +1168,30 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_moderate_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Avoid the same misleading distinction between reopening questions and open-ended questions. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Avoid the same misleading distinction between reopening questions and open-ended questions. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the prospective last-question limit grammatical and the transition out of the session natural, rather than a literal exit from time. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve a future decision not yet made, rather than suggest an established habit of using the words; no deadline or delivered request is implied. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Settled hurt is not merely a clarified issue; preserve the distinction between leaving and completed emotional processing, with the next return still a possibility. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve feeling exposed rather than only general vulnerability; no particular outside risk or meaning of the plans is invented. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_05": {
     "reviewStatus": "pending",
@@ -989,12 +1201,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_moderate_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make leaving the bookmark without homework idiomatic; the note for next session is not another assigned task this week. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Retain the client’s request to Adam rather than an instruction or message. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Retain the client’s request to Adam rather than an instruction or message. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Restore the short-request scale and make formulation, not actual outside delivery, the last work; do not reopen the whole account. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_08": {
     "reviewStatus": "pending",
@@ -1004,37 +1220,51 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_moderate_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Today is the current therapy work where the good evening can have a place, not a claim it occurred as part of this calendar day; no positive conclusion is required. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Keep ending as her expressed need and make the optional brief check grammatical; no complaint-planning prerequisite is added. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Do not assign a small magnitude to a change whose magnitude the client has not described. Check both languages and the focused/mastery context."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Do not assign a small magnitude to a change whose magnitude the client has not described. Check both languages and the focused/mastery context.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make her words the wording of the note, not an accidental claim that the change was caused by her words. Preserve no promise of permanence. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "An unfinished decision is still open/uavklart, not literally an unfinished object; the quieter pace does not require her feeling to change. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "For now is a provisional choice to keep the clearer words as words, not a requirement to use them or create a plan at this ending. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Settled is resolved, not only cognitively clarified; leaving does not establish that the work or problem is solved. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Preserve her chosen amount to share, not a verdict on how much she is able to manage. The ending can be quiet without requiring more disclosure. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_04": {
     "reviewStatus": "pending",
@@ -1044,12 +1274,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_hard_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "The most important one refers to a word, not an unspecified most-important insight. Keep the dry voice and no required summary. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the purpose of a last exercise and optional single practical check natural; no emotional step is imposed to earn stopping. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_07": {
     "reviewStatus": "pending",
@@ -1059,7 +1293,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_hard_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make the client’s name metaphor and returning-to-it grammar natural without requiring a label or specifying what the emerging meaning is. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_09": {
     "reviewStatus": "pending",
@@ -1069,7 +1305,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_hard_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Make opening more material idiomatic and preserve identifying desired support, not implying it has already been arranged in these minutes. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_11": {
     "reviewStatus": "pending",
@@ -1079,7 +1317,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-nora_hard_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
+    "languageReviewFocus": "Uncertainty concerns whether the work helped, not uncertainty about what practical support exists. Quiet describes the ending, not required inner calm. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-sara_07": {
     "reviewStatus": "pending",
