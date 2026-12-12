@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v23",
+  "revision": "2026-12-12-v24",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -123,7 +123,7 @@
         "responsive_support"
       ],
       "bridge": "Et senere tårefylt øyeblikk trenger selskap heller enn en løsning.",
-      "prompt": "Bli nær uten å skynde deg å fikse det såre.",
+      "prompt": "Bli hos henne uten å skynde deg å få bort det vonde.",
       "text": "[Gråter] Jeg trenger at du hører hvor vondt det gjorde.",
       "suggestion": "Jeg lytter. Vi kan gi det såre plass uten å skynde oss til en løsning."
     },

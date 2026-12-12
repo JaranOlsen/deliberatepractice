@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T13:48:32.434Z",
-  "revision": "2026-12-12-v23",
+  "generatedAt": "2026-12-12T15:36:44.801Z",
+  "revision": "2026-12-12-v24",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -9693,6 +9693,69 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Keep sobbing as hulking and apologizing as an interpersonal apology, with slow accompaniment and an optional pause rather than a requirement to stop crying. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-sara_01",
+      "order": 1,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] It hits me in a wave when I see his mug still in the cupboard, and then I cannot stop sobbing. I feel embarrassed by the sound of it, but it keeps coming.",
+        "response": "I am here with you. You do not need to apologize for the sobbing; we can take this moment slowly and pause if it becomes too much."
+      },
+      "no": {
+        "statement": "[På gråten] Det treffer meg som en bølge når jeg ser koppen hans fortsatt stå i skapet, og så klarer jeg ikke slutte å hulke. Jeg blir flau over lyden av det, men det fortsetter å komme.",
+        "response": "Jeg er her med deg. Du trenger ikke be om unnskyldning for hulkingen. Vi kan ta det langsomt og ta en pause hvis det blir for mye."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Breath catches is a momentary catch, not an unqualified claim that breathing stops. Stay close is relational accompaniment, not necessarily physical movement closer. Preserve the client’s chest metaphor without a medical cause or safety conclusion. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-sara_02",
+      "order": 2,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] My chest hurts like it is going to split open when I say I miss him. I try to hold it in because the ache feels too big for this room, but then my breath catches and I cannot pretend it is small.",
+        "response": "Missing him hurts right through your chest. I will stay close while we let only as much of that ache in as you can bear."
+      },
+      "no": {
+        "statement": "[På gråten] Brystet mitt gjør vondt som om det skal sprekke opp når jeg sier at jeg savner ham. Jeg prøver å holde det inne fordi smerten kjennes for stor for dette rommet, men så stopper pusten opp et øyeblikk og jeg klarer ikke late som den er liten.",
+        "response": "Savnet av ham gjør vondt rett gjennom brystet. Jeg blir hos deg mens vi slipper inn bare så mye av smerten som du tåler."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Stomach dropped is a felt drop/sug, not literal movement of the stomach organ. Preserve the strong sudden reaction without deciding its cause beyond the client’s account. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] I saw his photo in someone else's post and my stomach dropped so hard I started shaking.",
+        "response": "The photo hit like a sudden drop, and now the shaking is here. I am here with you in this one moment of missing him, letting it be a wave in this room rather than the whole story happening again."
+      },
+      "no": {
+        "statement": "[Panisk] Jeg så bildet hans i et innlegg fra noen andre, og kjente et så kraftig sug i magen at jeg begynte å skjelve.",
+        "response": "Bildet traff som et brått fall, og nå er skjelvingen her. Jeg er her med deg i akkurat dette øyeblikket av savn, så det kan være en bølge i rommet og ikke hele historien som skjer på nytt."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-1",
       "reviewFocus": "Stay with expressed emptiness and hopelessness instead of supplying fear and requiring a new piece to be named. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
       "id": "dp_staying-in-contact-intense-affect_case-sara_05",
@@ -9728,8 +9791,8 @@
         "response": "That far-away feeling is getting stronger. We can pause the story. I am here; if it helps, look around the room with me and notice the chair supporting you. We can see whether that helps you feel more here."
       },
       "no": {
-        "statement": "[Nummen] Hendene mine blir numne; jeg føler meg langt borte, som om jeg kan forlate rommet uten å bevege meg. Ansiktet ditt er fortsatt her, men det begynner å se ut som noe på en skjerm.",
-        "response": "Det kjennes som om du glir lenger bort. Vi kan stoppe fortellingen litt. Jeg er her; hvis det hjelper, se deg rundt i rommet sammen med meg og kjenn stolen under deg. Vi ser om det hjelper deg å være mer til stede."
+        "statement": "[Nummen] Hendene mine blir numne; jeg føler meg langt borte, som om jeg kunne forlate rommet uten å bevege meg. Ansiktet ditt er fortsatt her, men det begynner å se ut som noe på en skjerm.",
+        "response": "Det kjennes som om du glir lenger bort. Vi kan ta en pause i fortellingen. Jeg er her; hvis det hjelper, se deg rundt i rommet sammen med meg og legg merke til hvordan stolen støtter deg. Vi kan se om det hjelper deg å kjenne deg mer til stede."
       }
     },
     {
@@ -9756,6 +9819,27 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Preserve even kindness, not merely only warmth. The exposed feeling is her feeling of being exposed, not a feeling that is itself displayed. Eye contact is not required and only a little room is preserved. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-sara_09",
+      "order": 9,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I cannot look at you when I cry; it feels too exposed. If I see pity or even kindness on your face, I think I will lose the small bit of control I have left.",
+        "response": "You can look away and still not be alone. I will stay present while the exposed feeling has only a little room."
+      },
+      "no": {
+        "statement": "[På gråten] Jeg klarer ikke se på deg når jeg gråter; det føles altfor blottlagt. Hvis jeg ser medlidenhet eller til og med vennlighet i ansiktet ditt, tror jeg at jeg mister den lille kontrollen jeg har igjen.",
+        "response": "Du kan se bort og likevel ikke være alene. Jeg blir her med deg mens følelsen av å være blottlagt får bare litt rom."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-07-curriculum",
       "reviewFocus": "Does brief accompaniment meet the present client’s request for company without adding unwanted regulation?",
       "id": "dp_staying-in-contact-intense-affect_case-sara_10",
@@ -9777,8 +9861,29 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-07-curriculum",
-      "reviewFocus": "Does the response remain available to intense joy without automatically trying to calm it?",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Keep a tiny thing about her own day rather than one thing per day, and make the ordinary-moment reflection natural without inventing a benefit or new emotional demand. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-sara_11",
+      "order": 11,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying, struggling to speak] I got home and wanted to tell him one tiny thing about my day. He's not there. I know that. It still hurts so much.",
+        "response": "That ordinary moment brings the loss so close. I'm here with you; you don't have to make the sadness smaller or find all the words at once."
+      },
+      "no": {
+        "statement": "[Gråter, strever med å snakke] Jeg kom hjem og ville fortelle ham en bitteliten ting om dagen min. Han er ikke der. Jeg vet det. Det gjør fortsatt så vondt.",
+        "response": "Det hverdagslige øyeblikket gjør tapet så nært. Jeg er her med deg. Du trenger ikke gjøre tristheten mindre eller finne alle ordene på én gang."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Asking here is expressing a need/request, not an information question. Preserve the actual yes and strong joy without requiring another intervention. Independent native-language and clinical approval remain pending.",
       "id": "dp_staying-in-contact-intense-affect_case-sara_12",
       "order": 12,
       "caseId": "case-sara",
@@ -9792,7 +9897,7 @@
       },
       "no": {
         "statement": "[Ler og gråter, til stede] Jeg sa til søsteren min at jeg trengte henne, og hun sa ja. Jeg er så glad at jeg nesten ikke får frem ordene. Jeg vil bli litt i denne gode følelsen.",
-        "response": "Det er så mye glede i å kunne spørre og høre at hun sier ja. Jeg er her med deg i det."
+        "response": "Det er så mye glede i å kunne be om det du trenger og høre at hun sier ja. Jeg er her med deg i det."
       }
     },
     {
@@ -9812,8 +9917,92 @@
         "response": "I hear how shaken you are by what happened. Before we go further, was your son hurt, and is he safe now?"
       },
       "no": {
-        "statement": "[Anspent og skamfull] Jeg tok for hardt i armen til sønnen min da han ikke hørte etter, og ansiktet hans spiller seg av om igjen. Jeg blir kvalm, men en del av meg vil at han bare skal slutte å være redd for meg allerede.",
+        "statement": "[Anspent og skamfull] Jeg tok for hardt tak i armen til sønnen min da han ikke hørte etter, og jeg ser ansiktet hans for meg om og om igjen. Jeg blir kvalm, men en del av meg vil at han bare skal slutte å være redd for meg nå.",
         "response": "Jeg hører hvor rystet du er av det som skjedde. Før vi går videre: Ble sønnen din skadet, og er han trygg nå?"
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make staying with him in humiliation clear rather than the awkward joint-looking-away phrase. Restore can as an option, preserving only a small part and the scene metaphor. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-michael_03",
+      "order": 3,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] Humiliation burns when I replay the meeting where I stumbled over my words. My face gets hot again, and I want to erase the whole scene before anyone can see how much it got to me.",
+        "response": "That meeting is here again in the heat of your face. I will not look away from the humiliation with you; we can let just a small part be felt without erasing the whole scene."
+      },
+      "no": {
+        "statement": "[Anspent] Ydmykelsen brenner når jeg spiller av møtet der jeg snublet i ordene. Ansiktet blir varmt igjen, og jeg vil viske ut hele scenen før noen kan se hvor mye det traff meg.",
+        "response": "Møtet er her igjen i varmen i ansiktet ditt. Jeg blir hos deg i ydmykelsen; vi kan la bare en liten del kjennes uten å måtte viske ut hele scenen."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "The snap is a sharp reply here, not necessarily losing all control or a violent explosion. Preserve the not-yet-action sequence and the client’s sharpness metaphor. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-michael_04",
+      "order": 4,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm] I can feel the snap coming; if I open my mouth, it will come out sharp. My jaw is already forward, and there is a part of me that wants the sharpness to land before I feel cornered.",
+        "response": "You caught the snap before it became action. I am here with you in that charged second, letting the sharpness be named instead of fired."
+      },
+      "no": {
+        "statement": "[Fast] Jeg kjenner at det er like før jeg svarer skarpt; hvis jeg åpner munnen, kommer det hardt ut. Kjeven er allerede skjøvet fram, og en del av meg vil at skarpheten skal treffe før jeg kjenner meg presset opp i et hjørne.",
+        "response": "Du fanget det før det ble handling. Jeg er her med deg i det ladede sekundet, så skarpheten kan få ord i stedet for å bli avfyrt."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Remove added almost/nesten from can hear; keep the vivid remembered critical voice without diagnosing an auditory symptom or confirming weakness. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Trembling] My hands are shaking, and I can hear my father calling that weak. The more I try to stop them, the more ashamed I feel, like the weakness is right there in front of you.",
+        "response": "The shaking is here, and your father's contempt comes right behind it. I am staying steady with you; the shame can be seen here without being turned into weakness."
+      },
+      "no": {
+        "statement": "[Skjelvende] Hendene mine skjelver, og jeg kan høre faren min kalle det svakt. Jo mer jeg prøver å stoppe dem, jo mer skamfull blir jeg, som om svakheten ligger rett foran deg.",
+        "response": "Skjelvingen er her, og forakten fra faren din kommer rett bak. Jeg holder meg stødig sammen med deg; skammen kan bli sett her uten å bli gjort om til svakhet."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Small concerns how he feels about himself, not a minor emotion; preserve exposed as blottlagt and the client-owned bodily metaphor without endorsing domination. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-michael_06",
+      "order": 6,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] I hate this small feeling; it makes me want to tower over someone. It starts as this tiny, exposed place in my chest, and then my whole body wants height, volume, and distance from it.",
+        "response": "Feeling that small is hard to bear. I am here with you, and we can take it slowly. You can name the urge without having to follow it."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Jeg hater denne følelsen av å være liten; den får meg til å ville ruve over noen. Det starter som et lite, blottlagt sted i brystet, og så vil hele kroppen ha høyde, volum og avstand fra det.",
+        "response": "Det er vanskelig å tåle å kjenne seg så liten. Jeg er her med deg, og vi kan ta det langsomt. Du kan sette ord på trangen uten å måtte handle på den."
       }
     },
     {
@@ -9834,7 +10023,28 @@
       },
       "no": {
         "statement": "[Defensiv] En del av meg vil gå før dette ender med at jeg ser patetisk ut foran deg.",
-        "response": "Det kjennes vondt å bli sett som patetisk. Jeg er her med deg. Vi kan stoppe opp, og du kan velge hvor mye du vil si."
+        "response": "Det kjennes vanskelig å tåle å bli sett som patetisk. Jeg er her med deg. Vi kan stoppe opp, og du kan velge hvor mye du vil si."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make noticing the ongoing surge and staying steady with the heat natural Norwegian. The dismissed part is explicitly in this client’s account, not a universal claim that anger hides another feeling. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-michael_08",
+      "order": 8,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] My voice is getting loud before I even decide to raise it. I can hear myself filling the room, and underneath it there is this flash of being dismissed that I do not want anyone to see.",
+        "response": "You are catching the surge while it is happening. I can stay steady with the heat while the part that felt dismissed gets words, so the anger does not have to fill the room."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Stemmen min blir høy før jeg rekker å bestemme meg for det. Jeg hører meg selv fylle rommet, og under det ligger et glimt av å bli avfeid som jeg ikke vil at noen skal se.",
+        "response": "Du legger merke til bølgen mens den kommer. Jeg kan være stødig til stede sammen med deg i varmen mens den delen som kjente seg avfeid, får ord, så sinnet ikke trenger å fylle rommet."
       }
     },
     {
@@ -9875,8 +10085,92 @@
         "response": "I am glad you told me you do not trust yourself right now. Do you think you might hurt someone? We can pause the other work and focus on what is needed to keep people safe."
       },
       "no": {
-        "statement": "[Fast] Jeg stoler ikke på meg selv når varmen begynner å lete etter noen å straffe. Det føles som om sinnet skanner rommet etter et mål før jeg har rukket å spørre hva som faktisk traff.",
+        "statement": "[Fast] Jeg stoler ikke på meg selv når varmen begynner å lete etter noen å straffe. Det føles som om sinnet skanner rommet etter et mål før jeg har rukket å spørre hva som faktisk gjorde vondt.",
         "response": "Jeg er glad du sier at du ikke stoler på deg selv akkurat nå. Tror du at du kan komme til å skade noen? Vi kan stoppe det andre arbeidet og finne ut hva som trengs for å ivareta tryggheten."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make pain about the other days grammatical, without inventing how the son actually feels or turning regret into a global self-verdict. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-michael_11",
+      "order": 11,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice breaking] My son said, 'You were nice today, Dad.' He meant it as a good thing. I can't stop thinking about what the other days must feel like for him.",
+        "response": "Hearing that brings a lot of pain about the other days. I'm here with you; we can let you feel it without turning this moment into a verdict on your whole self."
+      },
+      "no": {
+        "statement": "[Stemmen brister] Sønnen min sa: «Du var snill i dag, pappa.» Han mente det som noe fint. Jeg klarer ikke slutte å tenke på hvordan de andre dagene må være for ham.",
+        "response": "Det vekker mye smerte knyttet til de andre dagene. Jeg er her med deg. Vi kan la deg kjenne den uten å gjøre dette øyeblikket til en dom over hele deg."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make keeping everything together and whether-to-act natural; use sårhet rather than the awkward sårethet while preserving both hurt and anger without forced suppression or action. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-michael_12",
+      "order": 12,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, near tears] I worked so hard to keep everything together. Now she says she feels alone with me. I don't know whether to shout or just cry.",
+        "response": "There's so much hurt and anger here at once. I can stay with you in that; we don't have to force either feeling away or act on it."
+      },
+      "no": {
+        "statement": "[Sint, nær gråt] Jeg jobbet så hardt for å holde det hele sammen. Nå sier hun at hun føler seg alene med meg. Jeg vet ikke om jeg skal rope eller bare gråte.",
+        "response": "Det er så mye sårhet og sinne her samtidig. Jeg kan være med deg i det. Vi trenger ikke tvinge noen av følelsene bort eller handle på dem."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Racing concerns speed, not only pounding; failing out loud is an audible/public-failure metaphor rather than a newly visual observation. Keep still hearing the therapist and no diagnosis. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_01",
+      "order": 1,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Everything goes fuzzy and my heart races like I am failing out loud. I can still hear you, but the words blur together and I start trying to look normal instead of listening.",
+        "response": "Let's slow down. You do not need to find words right now. I am here; if it helps, notice my voice and where the chair supports you."
+      },
+      "no": {
+        "statement": "[Stille] Alt blir uklart og hjertet slår fort, som om alle kan høre at jeg mislykkes. Jeg hører deg fortsatt, men ordene flyter sammen og jeg begynner å prøve å se normal ut i stedet for å lytte.",
+        "response": "La oss senke tempoet. Du trenger ikke finne ord akkurat nå. Jeg er her. Hvis det hjelper, kan du legge merke til stemmen min og hvor stolen støtter deg."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make producing a sentence and not needing to hide natural. Preserve both shaking and the wish without a demand for disclosure or a guarantee the shaking ends. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_02",
+      "order": 2,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Trembling] My hands shake and I want to disappear before anyone notices. It is the same feeling as standing up in class: everyone can see the shaking before I can make one sentence.",
+        "response": "The shaking and the wish to disappear are both here. I will stay with you while they show, without making you hide them."
+      },
+      "no": {
+        "statement": "[Skjelvende] Hendene mine skjelver og jeg vil forsvinne før noen merker det. Det er den samme følelsen som å reise seg i klassen: Alle kan se skjelvingen før jeg får frem én setning.",
+        "response": "Skjelvingen og ønsket om å forsvinne er begge her. Jeg blir hos deg; du trenger ikke skjule noe av det for meg."
       }
     },
     {
@@ -9903,6 +10197,216 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "The smaller voice is weaker, not physically small, and louder heartbeat concerns beats rather than heart size. Preserve the room’s felt shrinking and relational closeness without prescribing physical proximity. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_04",
+      "order": 4,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] The room feels like it is shrinking around me, and I cannot find a normal sentence. The more I try to sound okay, the smaller my voice gets and the louder my heartbeat feels.",
+        "response": "The shrinking is happening while you are trying so hard to sound okay. I will stay close and we can take this one word at a time, without making the smaller voice a failure."
+      },
+      "no": {
+        "statement": "[Stille] Rommet kjennes som om det krymper rundt meg, og jeg finner ikke en normal setning. Jo mer jeg prøver å høres ut som om jeg har det greit, jo svakere blir stemmen min, og jo høyere kjennes hjerteslagene.",
+        "response": "Rommet kjennes mindre mens du prøver så hardt å høres ut som om du har det greit. Jeg blir hos deg, og vi kan ta dette ett ord om gangen uten å gjøre den svakere stemmen til et nederlag."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Preserve a full breath rather than an unqualified inability to breathe. Tightness is experienced, not a literally narrower panic, and the causal link is already supplied by the client. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_05",
+      "order": 5,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] I cannot get a full breath, and I am scared you can see me panicking. I keep trying to breathe quietly so I do not look dramatic, but that makes it feel even tighter.",
+        "response": "The panic is getting tighter because you are trying so hard to hide it. I am here, and you do not have to look composed for me; the uneven breath can be part of what we make room for."
+      },
+      "no": {
+        "statement": "[Redd] Jeg får ikke tatt et helt åndedrag, og jeg er redd du ser at jeg har panikk. Jeg prøver å puste stille så jeg ikke virker dramatisk, men da blir det enda trangere.",
+        "response": "Det kjennes trangere fordi du prøver så hardt å skjule panikken. Jeg er her, og du trenger ikke virke samlet for meg; den ujevne pusten kan også få plass."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Keep burning as a felt-as-though sensation and exposure as feeling exposed, not necessarily an exposure-treatment procedure. No eye-contact or words requirement is added. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_06",
+      "order": 6,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious] I want to hide under the table; my face feels like it is burning. I know that sounds childish, but the shame is so hot that even sitting upright feels like too much exposure.",
+        "response": "The shame feels almost unbearable right now. I am here with you. You can look away or pause; you do not have to force yourself to meet my eyes or find words."
+      },
+      "no": {
+        "statement": "[Engstelig] Jeg vil gjemme meg under bordet; det kjennes som om ansiktet mitt brenner. Jeg vet det høres barnslig ut, men skammen er så varm at selv det å sitte oppreist kjennes som å være altfor blottlagt.",
+        "response": "Skammen kjennes nesten uutholdelig akkurat nå. Jeg er her med deg. Du kan se bort eller ta en pause. Du trenger ikke tvinge deg til å møte blikket mitt eller finne ord."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make brenningen a natural felt-quality phrase rather than an awkward action noun. Preserve feared loss of words as his prediction and no eye-contact requirement. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_07",
+      "order": 7,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I cannot make eye contact right now; my face is burning. If I look up and see you watching me, I think the burning will take over and I will stop being able to speak.",
+        "response": "You do not have to make eye contact to stay connected. I am still with you while the burning has a little space."
+      },
+      "no": {
+        "statement": "[Stille] Jeg klarer ikke se deg i øynene nå; ansiktet mitt brenner. Hvis jeg ser opp og merker at du ser på meg, tror jeg den brennende følelsen vil ta over, så jeg ikke får frem flere ord.",
+        "response": "Du trenger ikke ha øyekontakt for å være i kontakt. Jeg er fortsatt med deg mens den brennende følelsen får litt rom."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace coined seminarblikket and fanget-følelsen with ordinary phrases, preserving the client’s distinction between remembered scrutiny and this room rather than declaring safety. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_08",
+      "order": 8,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] My ears are ringing and I feel trapped, like everyone is watching. I know we are only in this room, but it feels like the whole seminar is staring at me again.",
+        "response": "The old seminar stare has crowded into this room. I am here with you as we mark the difference: this is the trapped feeling arriving, not the whole seminar happening again."
+      },
+      "no": {
+        "statement": "[Nølende] Det ringer i ørene og jeg føler meg fanget, som om alle ser på meg. Jeg vet at vi bare er i dette rommet, men det føles som om hele seminaret stirrer på meg igjen.",
+        "response": "Blikkene fra seminaret har trengt seg inn i rommet her. Jeg er her med deg mens vi legger merke til forskjellen: Det er følelsen av å være fanget som kommer nå, ikke hele seminaret som skjer på nytt."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Preserve huge intensity and make staying with both experiences natural, rather than literally staying beside emotions or making an error with them. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] When you remember what I said last week, I feel so relieved I could cry, and then I panic that I need this too much.",
+        "response": "Being remembered touches something huge, and then need starts to feel dangerous. I will stay with both the relief and the panic without making either wrong."
+      },
+      "no": {
+        "statement": "[Panisk] Når du husker det jeg sa forrige uke, blir jeg så lettet at jeg kunne gråte, og så får jeg panikk for at jeg trenger dette for mye.",
+        "response": "Det å bli husket berører noe veldig stort, og så begynner behovet å kjennes farlig. Jeg blir hos deg med både lettelsen og panikken, uten å si at noen av delene er feil."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Keep both competing wishes in view as a natural Norwegian metaphor rather than an aiming phrase; preserve client choice and no forced staying. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_10",
+      "order": 10,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] I think I should leave before you notice how much I am panicking. I keep looking at the door and planning the fastest way out, even though another part of me wants you to help me stay.",
+        "response": "The door is pulling hard, and another part wants help staying. We can keep both in view so panic has a place here without getting to decide for you."
+      },
+      "no": {
+        "statement": "[Redd] Jeg tror jeg bør gå før du merker hvor mye panikk jeg har. Jeg ser stadig mot døren og planlegger raskeste vei ut, selv om en annen del av meg vil at du skal hjelpe meg å bli.",
+        "response": "Døren trekker hardt, og en annen del vil ha hjelp til å bli. Vi kan ha begge deler med i bildet, så panikken får plass her uten å få bestemme for deg."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make deeply reached and apologizing natural, without requiring an explanation, gratitude or a quieting of tears. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_11",
+      "order": 11,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful, trying to apologise] They kept a place for me. I know it's just a lunch. I can't stop crying about being wanted there. Sorry, this is embarrassing.",
+        "response": "Being wanted there has reached you very deeply. You don't have to apologise for the tears; I'll stay with you while you take it in."
+      },
+      "no": {
+        "statement": "[På gråten, prøver å unnskylde seg] De holdt av en plass til meg. Jeg vet det bare er en lunsj. Jeg klarer ikke slutte å gråte over at de ville ha meg der. Unnskyld, dette er flaut.",
+        "response": "Det å være ønsket der har berørt deg dypt. Du trenger ikke be om unnskyldning for tårene. Jeg blir hos deg mens du tar det inn."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Join in does not specify a conversation; remove the added activity while preserving the effort and felt unwantedness rather than confirming an objective rejection. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-jason_12",
+      "order": 12,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Overwhelmed, looking down] I tried so hard to join in. Afterwards I cried in the stairwell because I still felt like the one nobody wanted to sit beside.",
+        "response": "After all that effort, feeling unwanted hurts so much. I'm with you here, and we can give that pain some room without asking you to try harder right now."
+      },
+      "no": {
+        "statement": "[Overveldet, ser ned] Jeg prøvde så hardt å være med. Etterpå gråt jeg i trappa fordi jeg fortsatt følte meg som den ingen ville sitte ved siden av.",
+        "response": "Etter all den innsatsen gjør det så vondt å føle seg uønsket. Jeg er med deg her, og vi kan gi smerten litt rom uten å be deg prøve hardere akkurat nå."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Disappeared inside describes inward disconnection, not deliberately moving inward to explore feelings; preserve uncertainty about safety rather than certify it. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-laura_01",
+      "order": 1,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slow and flat] When the door slammed outside, I disappeared inside before I could tell whether I was safe.",
+        "response": "That slam took you far away. I am here with you. Could we take a moment to notice the room around us before asking anything more of you?"
+      },
+      "no": {
+        "statement": "[Langsomt og flatt] Da døra smalt ute, forsvant jeg inni meg før jeg rakk å vite om jeg var trygg.",
+        "response": "Det smellet fikk deg til å forsvinne langt unna. Jeg er her med deg. Kan vi bruke et øyeblikk på å legge merke til rommet rundt oss før vi ber om noe mer?"
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-1",
       "reviewFocus": "Reflect the observed shutdown without stating its protective function as an established fact. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
       "id": "dp_staying-in-contact-intense-affect_case-laura_02",
@@ -9917,7 +10421,7 @@
         "response": "You go numb just as we turn toward how it felt. We do not have to push through that. I am here with you, and we can pause."
       },
       "no": {
-        "statement": "[Langsomt og flatt] Jeg blir helt nummen når jeg prøver å kjenne noe rundt det som skjedde. Jeg kan si fakta, men i det sekundet du spør hvordan det kjentes, er det som om strømmen går inni meg.",
+        "statement": "[Langsomt og flatt] Jeg blir helt nummen når jeg prøver å kjenne noe rundt det som skjedde. Jeg kan si hva som skjedde, men i det sekundet du spør hvordan det kjentes, er det som om strømmen går inni meg.",
         "response": "Du blir nummen akkurat når vi nærmer oss hvordan det kjentes. Vi trenger ikke presse oss gjennom det. Jeg er her med deg, og vi kan stoppe opp."
       }
     },
@@ -9939,7 +10443,7 @@
       },
       "no": {
         "statement": "[Anspent og på vakt] Jeg føler at rommet er langt borte, og at jeg ser gjennom glass. Jeg ser munnen din bevege seg, men kroppen min er allerede et annet sted og venter på det neste som skal skje.",
-        "response": "Du merker den avstanden nå. Vi kan stoppe arbeidet litt. Jeg er her; ville det hjelpe å se oss rundt i rommet sammen, så du kan kjenne deg mer til stede?"
+        "response": "Du merker den avstanden nå. Vi kan ta en pause i arbeidet. Jeg er her. Ville det hjelpe deg å kjenne deg mer til stede hvis vi ser oss rundt i rommet sammen?"
       }
     },
     {
@@ -9959,7 +10463,7 @@
         "response": "It feels as though another blowup is about to happen. I am here with you. We can pause and look around the room together, noticing what is happening here now."
       },
       "no": {
-        "statement": "[Flatt og på vakt] Magen synker og jeg stivner, som om jeg er tilbake og venter på neste eksplosjon.",
+        "statement": "[Flatt og på vakt] Jeg får et sug i magen og stivner, som om jeg er tilbake og venter på neste utbrudd.",
         "response": "Det er som om du igjen venter på et nytt utbrudd. Jeg er her med deg. Vi kan stoppe opp og se oss rundt i rommet sammen og legge merke til det som skjer her nå."
       }
     },
@@ -9980,8 +10484,50 @@
         "response": "You feel the memory getting too close and want to switch off. We can stop here. I am here with you; you do not need to open the memory further."
       },
       "no": {
-        "statement": "[Langsomt og flatt] Jeg vil bli nummen før minnet åpner seg bredere enn jeg klarer å lukke. Jeg kjenner kanten av det åpne seg, og første impuls er å forsvinne før jeg ser for mye.",
+        "statement": "[Langsomt og flatt] Jeg vil bli nummen før minnet åpner seg mer enn jeg klarer å lukke igjen. Jeg kjenner kanten av det åpne seg, og den første impulsen min er å forsvinne før jeg ser for mye.",
         "response": "Du merker at minnet kommer for nær, og vil stenge av. Vi kan stoppe her. Jeg er her med deg. Du trenger ikke åpne minnet mer."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Guilt is the felt skyldfølelse, not established culpability for the contemplated decision. No veterinary recommendation or verdict is supplied. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-laura_06",
+      "order": 6,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and guarded] I think I have to put my old cat to sleep tomorrow, and the guilt is so big I can barely say it.",
+        "response": "You love your cat, and this decision brings so much guilt. I am here with you. You do not have to explain or justify all of it at once."
+      },
+      "no": {
+        "statement": "[Anspent og på vakt] Jeg tror jeg må avlive den gamle katten min i morgen, og skyldfølelsen er så stor at jeg nesten ikke klarer å si det.",
+        "response": "Du er glad i katten din, og denne avgjørelsen vekker så mye skyldfølelse. Jeg er her med deg. Du trenger ikke forklare eller forsvare alt på én gang."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "The client cannot rely on signals to identify safety; she does not say her signals already report safety. Make the response speakable and hold both experiences without confirming actual danger or a full safety assessment. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-laura_07",
+      "order": 7,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat and guarded] I do not trust my own signals to tell me I am safe. My body says danger even when I know the door is closed and nothing is happening, so I do not know which part of me to believe.",
+        "response": "It is frightening when knowing the door is closed does not reach the danger signal. I can stay steady with both truths, without forcing either one to win."
+      },
+      "no": {
+        "statement": "[Flatt og på vakt] Jeg stoler ikke på at mine egne signaler kan fortelle meg når jeg er trygg. Kroppen sier fare selv når jeg vet at døren er lukket og ingenting skjer, så jeg vet ikke hvilken del av meg jeg skal tro på.",
+        "response": "Det er skremmende når det at du vet at døren er lukket, ikke når inn til faresignalet. Jeg kan være her med deg og gi rom for begge deler, uten å tvinge en av dem til å vinne."
       }
     },
     {
@@ -10001,8 +10547,29 @@
         "response": "We can stop the story. I am here with you. If you can, notice the chair supporting you and look around the room with me; we can check whether that helps before doing anything else."
       },
       "no": {
-        "statement": "[Fjern] Jeg blir svimmel og langt borte, som om rommet glir bakover. Stemmen din høres lenger unna ut enn for et minutt siden, og jeg er redd jeg flyter ut før jeg klarer å svare.",
-        "response": "Vi kan stoppe fortellingen. Jeg er her med deg. Hvis du kan, kjenn stolen under deg og se deg rundt i rommet sammen med meg; vi undersøker om det hjelper før vi gjør noe mer."
+        "statement": "[Fjern] Jeg kjenner meg svimmel og langt borte, som om rommet glir bakover. Stemmen din høres lenger unna ut enn for et minutt siden, og jeg er redd jeg flyter ut før jeg klarer å svare.",
+        "response": "Vi kan stoppe fortellingen. Jeg er her med deg. Hvis du kan, legg merke til hvordan stolen støtter deg og se deg rundt i rommet sammen med meg; vi kan undersøke om det hjelper før vi gjør noe mer."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Preserve the wish to pull away rather than an action already performed. Make the small bearable dose natural without claiming a helpful effect or forcing more closeness. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-laura_09",
+      "order": 9,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and guarded] My daughter said she missed me, and the love in that hit so hard I wanted to pull away.",
+        "response": "That love hit with enough force that pulling away made sense. I will stay with you while being missed touches you in a small, bearable way."
+      },
+      "no": {
+        "statement": "[Anspent og på vakt] Datteren min sa at hun savnet meg, og kjærligheten i det traff så hardt at jeg ville trekke meg unna.",
+        "response": "Kjærligheten traff så sterkt at trangen til å trekke seg unna ga mening. Jeg blir hos deg mens vi lar det å være savnet få bare litt plass, så mye som du tåler."
       }
     },
     {
@@ -10024,6 +10591,69 @@
       "no": {
         "statement": "[Langsomt og flatt] Jeg vil ikke kjenne dette i det hele tatt; hvis det åpner seg, tror jeg at jeg forsvinner.",
         "response": "Du vil ikke kjenne på dette nå. Vi kan stoppe her. Jeg er her med deg, og vi kan sammen finne ut hva som vil hjelpe videre."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Preserve very strong intensity and staying with a little at a time rather than directing a closer approach; no explanation is required. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-laura_11",
+      "order": 11,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Suddenly tearful] She said I didn't have to explain why I needed company. I couldn't speak. I wanted her there so much, and I was frightened of wanting it.",
+        "response": "Wanting her close and being frightened of that wanting are both very strong. I'm here; we can stay with just a little at a time, without making you explain it."
+      },
+      "no": {
+        "statement": "[Plutselig på gråten] Hun sa jeg ikke måtte forklare hvorfor jeg trengte selskap. Jeg klarte ikke snakke. Jeg ville så gjerne ha henne der, og var redd for å ville det.",
+        "response": "Ønsket om å ha henne nær og frykten for det ønsket er begge veldig sterke. Jeg er her. Vi kan gi det bare litt plass om gangen, uten at du må forklare det."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "What got hit concerns the affected part of him, not only what struck him. Make the words-without-threat-or-harm boundary natural and firm without requiring him to speak immediately. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-carlos_01",
+      "order": 1,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, clenching fists] Heat is rising; my fists want to clench before I know what got hit. It is like my hands are ready to answer a threat before I can even name what felt threatening.",
+        "response": "Let's pause here. I can listen to how threatened and angry you feel, and we need to keep this in words, without threatening or hurting anyone."
+      },
+      "no": {
+        "statement": "[Sint, med knyttede never] Varmen stiger; nevene vil knyte seg før jeg skjønner hva i meg som ble truffet. Det er som om hendene er klare til å svare på en trussel før jeg engang kan si hva som kjentes truende.",
+        "response": "La oss stoppe opp her. Jeg kan lytte til hvor truet og sint du kjenner deg, og vi må holde oss til ord, uten å true eller skade noen."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Clarify company with both rising force and the scared part, replacing covered alone without adding a threat warning unsupported by this specific moment. The history remains relevant but does not itself establish a current threat. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-carlos_02",
+      "order": 2,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] My voice wants to shout before anyone sees I am rattled. When my partner asks one careful question, I feel the volume rising to cover the part of me that got scared.",
+        "response": "I can stay with you in both that rising force and the scared part you want to hide. You do not have to be alone with it here."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Stemmen min vil rope før noen ser at jeg er rystet. Når partneren min stiller ett forsiktig spørsmål, kjenner jeg volumet stige for å dekke over den delen av meg som ble redd.",
+        "response": "Jeg kan bli hos deg med både kraften som stiger, og den redde delen du vil skjule. Du trenger ikke være alene med det her."
       }
     },
     {
@@ -10064,8 +10694,8 @@
         "response": "Seeing him hide from you has hit you hard. Is he safe now? We can give your guilt room while also attending to what he needs."
       },
       "no": {
-        "statement": "[Skyldpreget] Sønnen min gjemte seg bak sofaen da jeg ropte, og skyldfølelsen treffer så hardt at jeg nesten ikke klarer å være i kroppen.",
-        "response": "Det traff deg hardt å se ham gjemme seg. Er han trygg nå? Vi kan gi plass til skyldfølelsen din og samtidig ivareta det han trenger."
+        "statement": "[Med dårlig samvittighet] Sønnen min gjemte seg bak sofaen da jeg ropte, og skyldfølelsen treffer så hardt at jeg nesten ikke holder ut i mitt eget skinn.",
+        "response": "Det traff deg hardt å se ham gjemme seg for deg. Er han trygg nå? Vi kan gi plass til skyldfølelsen din og samtidig ivareta det han trenger."
       }
     },
     {
@@ -10085,8 +10715,29 @@
         "response": "I hear that you feel close to breaking something. Let us pause here. Do you think you might act on that urge right now? We need to focus on keeping you and others safe."
       },
       "no": {
-        "statement": "[Anspent] Jeg er på vei ut fordi jeg kjenner at hendene mine vil knuse noe. Jeg sitter fortsatt her, men kroppen er allerede halvveis mot døren og leter etter noe fast.",
+        "statement": "[Anspent] Jeg er på nippet til å gå ut fordi jeg kjenner at hendene mine vil knuse noe. Jeg sitter fortsatt her, men kroppen er allerede halvveis mot døren og leter etter noe solid.",
         "response": "Jeg hører at du kjenner deg nær ved å knuse noe. La oss stoppe opp her. Tror du at du kan komme til å gjøre det akkurat nå? Vi må rette oppmerksomheten mot tryggheten din og andres."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make chest pounding a natural felt sensation, preserving as-though and readiness before choice without claiming an actual fight. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-carlos_06",
+      "order": 6,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] My chest is pounding like I am already in a fight. My shoulders are up, my eyes keep going to the door, and I can feel my body getting ready before I have chosen anything.",
+        "response": "Your body feels ready for a fight. I am here with you, and we can pause. You can notice that surge without having to follow it into action."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Det hamrer i brystet som om jeg allerede er i en kamp. Skuldrene er oppe, blikket går stadig mot døren, og kroppen gjør seg klar før jeg har valgt noe.",
+        "response": "Kroppen kjennes klar til kamp. Jeg er her med deg, og vi kan stoppe opp. Du kan merke den reaksjonen uten å måtte følge den ut i handling."
       }
     },
     {
@@ -10108,8 +10759,239 @@
         "response": "I hear how furious you felt when he mocked you. Are you thinking about acting on that urge to hurt him?"
       },
       "no": {
-        "statement": "[Rasende] Da han på jobb lo av meg, fikk jeg lyst til å banke ham til han skjønte at han ikke skulle le.",
-        "response": "Jeg hører hvor rasende du ble da han lo av deg. Tenker du på å gjøre alvor av trangen til å skade ham?"
+        "statement": "[Rasende] Da han på jobb gjorde narr av meg, fikk jeg lyst til å banke ham til han skjønte at han ikke skulle le av meg.",
+        "response": "Jeg hører hvor rasende du ble da han gjorde narr av deg. Tenker du på å gjøre alvor av trangen til å skade ham?"
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make protect-from-being-seen idiomatic and ground the hurt in his stated fear of being hurt, not a fear emotion literally being wounded; the protective purpose is explicitly in his account. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-carlos_08",
+      "order": 8,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] I want to scare people off me before they see I am scared. If someone hears my voice shake, I feel like I have to get bigger fast so they do not know where to hurt me.",
+        "response": "That bigger force is trying to protect the scared place from being seen. I will stay with both: the fear that could be hurt and the force that wants distance."
+      },
+      "no": {
+        "statement": "[Redd] Jeg vil skremme folk vekk før de ser at jeg er redd. Hvis noen hører at stemmen min skjelver, føles det som om jeg må bli større fort, så de ikke vet hvor de kan såre meg.",
+        "response": "Den større kraften prøver å beskytte den redde delen mot å bli sett. Jeg blir hos deg med begge deler: frykten for å bli såret og kraften som vil skape avstand."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Mark the quoted self-meaning clearly and render worth as egenverd rather than generic or economic value. Named means given words, not a required proper name or acted-out impulse. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-carlos_09",
+      "order": 9,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] If I let that disrespect pass, I feel like I am nothing. The word nothing hits so hard that my chest goes hot and I want to prove immediately that I still matter.",
+        "response": "That word 'nothing' lands like a threat to your whole worth. I will stay with you in that sting while the fight impulse stays contained and named."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Hvis jeg lar den respektløsheten passere, føles det som om jeg ikke er noe. Ordene «ikke noe» treffer så hardt at brystet blir varmt, og jeg vil bevise med én gang at jeg fortsatt betyr noe.",
+        "response": "«Ikke noe» treffer som en trussel mot hele egenverdet ditt. Jeg blir hos deg i det stikket mens kampimpulsen holdes igjen og får ord."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "I am staying with you is blir hos deg, not blir med deg which can mean leaving together; preserve his own no-acting preference and slower contact. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-carlos_11",
+      "order": 11,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Furious, then shaking] He laughed when I asked him to stop. I can feel the anger again just telling you. I don't want to take it out on anybody, but it's right here.",
+        "response": "The anger is very close, and you don't want to act on it. I'm staying with you; we can slow the pace while making room for what hurt, without turning it into an attack."
+      },
+      "no": {
+        "statement": "[Rasende, så skjelvende] Han lo da jeg ba ham slutte. Jeg kjenner sinnet igjen bare av å fortelle. Jeg vil ikke la det gå utover noen, men det er her.",
+        "response": "Sinnet er veldig nært, og du vil ikke handle på det. Jeg blir hos deg. Vi kan senke tempoet og gi plass til det som gjorde vondt, uten å gjøre det til et angrep."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Strongly touched concerns intensity, not necessarily greater depth. Keep the no-getting-this-moment-right boundary local to this moment without prescribing a hug or performance. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-carlos_12",
+      "order": 12,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Choked up] My daughter put her arms around me. I froze. I wanted to hold her, but I was so scared of getting it wrong that I couldn't move.",
+        "response": "You wanted that closeness so much, and fear stopped you. We can stay here with how strongly that touches you, without asking you to get this moment right."
+      },
+      "no": {
+        "statement": "[Gråtkvalt] Datteren min la armene rundt meg. Jeg stivnet. Jeg ville holde rundt henne, men var så redd for å gjøre det feil at jeg ikke klarte å bevege meg.",
+        "response": "Du ønsket den nærheten så sterkt, og frykten stoppet deg. Vi kan bli her med det som berører deg så sterkt, uten at du må gjøre noe riktig akkurat nå."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Guilty is felt bad conscience rather than a blame verdict. Make apology clear without requiring her to stop apologizing before care or confirming she ruined everything. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nina_01",
+      "order": 1,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] I cannot stop crying, and then I feel ashamed for needing so much. My son only asked where his socks were, and suddenly I was at the counter sobbing like I had ruined everything.",
+        "response": "The tears are here, and you feel ashamed of needing so much. I am listening. You do not have to look after me or apologize for what you need."
+      },
+      "no": {
+        "statement": "[Med dårlig samvittighet] Jeg klarer ikke slutte å gråte, og så skammer jeg meg for hvor mye jeg trenger. Sønnen min spurte bare hvor sokkene hans var, og plutselig sto jeg ved kjøkkenbenken og hulket som om jeg hadde ødelagt alt.",
+        "response": "Tårene er her, og du skammer deg over å trenge så mye. Jeg lytter. Du trenger ikke ta vare på meg eller be om unnskyldning for det du trenger."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make aching-through-you and naming pressure natural rather than literal mechanisms; support sharing the burden without a required emotion label or a guarantee of relief. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nina_02",
+      "order": 2,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] My chest is tight and my head throbs from keeping everyone okay. I can feel the list running through me: the boys, my mother, work, dinner, messages, and there is no room left to breathe.",
+        "response": "You have held everyone up so long that the pressure is aching through you. I will stay with you as some of it gets named instead of carried alone."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Brystet er stramt og hodet dunker av å holde alle andre oppe. Jeg kjenner listen gå gjennom meg: guttene, moren min, jobb, middag, meldinger, og det er ikke plass igjen til å puste.",
+        "response": "Du har holdt alle andre oppe så lenge at presset gjør vondt i hele deg. Jeg blir hos deg mens noe av det får ord, i stedet for at du bærer det alene."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make emotional magnitude natural in both languages and replace before-making-yourself-smaller with a clear allowance that does not anticipate or require later self-suppression. Care is available while apology and feeling coexist. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nina_03",
+      "order": 3,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] I keep saying sorry for feeling this much, like I am taking too much. Even now I want to check whether you are tired of me, and then I hate that I am making you manage me too.",
+        "response": "The feeling is strong, and then you apologize for how much you feel. I am here with you; the feeling can have some room without your having to make yourself smaller."
+      },
+      "no": {
+        "statement": "[Splittet] Jeg sier hele tiden unnskyld for at jeg føler så mye, som om jeg tar for stor plass. Selv nå vil jeg sjekke om du er lei av meg, og så hater jeg at jeg får deg til å håndtere meg også.",
+        "response": "Følelsen er sterk, og så sier du unnskyld for hvor mye du kjenner. Jeg er her med deg; følelsen kan få litt plass uten at du må gjøre deg mindre."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Snapped at is a sharp verbal reaction, not the stronger bit-his-head-off idiom. Retain the client’s terrible-mother self-meaning without certifying it. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nina_04",
+      "order": 4,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I snapped at my son for needing me, and then I cried in the bathroom because I felt like a terrible mother.",
+        "response": "That guilt is intense because being a good mother matters so much to you. I am here with you while the tears and shame are both present, and we will keep them from becoming a verdict on who you are."
+      },
+      "no": {
+        "statement": "[Sliten] Jeg glefset til sønnen min fordi han trengte meg, og så gråt jeg på badet fordi jeg følte meg som en forferdelig mor.",
+        "response": "Skyldfølelsen er intens fordi det å være en god mor betyr så mye for deg. Jeg er her sammen med deg mens både tårene og skammen er til stede, og vi holder dem fra å bli en dom over hvem du er."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make the collapse metaphor natural rather than literally folding a system, while preserving shared holding and the stolen-time meaning as felt rather than an actual theft. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nina_05",
+      "order": 5,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] I feel like I am failing everyone, and my body wants to collapse. I sat on the bathroom floor for two minutes and even that felt stolen from someone who needed me.",
+        "response": "Your whole system wants to fold after carrying everyone for so long. I am here as the weight shows up; we can let some of it be held between us instead of stolen from someone else."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Jeg føler at jeg svikter alle, og kroppen vil bare klappe sammen. Jeg satt på badegulvet i to minutter, og selv det føltes stjålet fra noen som trengte meg.",
+        "response": "Hele deg vil synke sammen etter å ha båret alle så lenge. Jeg er her mens tyngden viser seg; noe av den kan holdes mellom oss i stedet for å føles stjålet fra noen andre."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Stop doing is a pause in constant activity, not the incomplete Norwegian slutter å gjøre. Keep the feared collapse and imagined call as her experience, not established events. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nina_06",
+      "order": 6,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] If I stop doing, I will fall apart and someone will need me anyway. I can feel the tears right behind my eyes, but the second they come I picture someone calling from the next room.",
+        "response": "Even stopping feels frightening, with the tears so close. I am here with you now. We can give this moment some time; you do not have to take care of everyone while we talk."
+      },
+      "no": {
+        "statement": "[Splittet] Hvis jeg stopper opp, faller jeg fra hverandre, og noen kommer til å trenge meg likevel. Jeg kjenner tårene rett bak øynene, men idet de kommer, ser jeg for meg at noen roper fra rommet ved siden av.",
+        "response": "Selv det å stoppe kjennes skremmende, med tårene så nær. Jeg er her med deg nå. Vi kan gi dette øyeblikket litt tid. Du trenger ikke ta vare på alle mens vi snakker."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Badly needing is strong need, not necessarily desperation. Danger is her felt meaning, and without apology does not require an apology to cease before care. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I want to leave the second I feel how badly I need someone to help me. The need rises and I get angry at myself, like I should be able to stand up and carry the whole thing alone.",
+        "response": "Needing help has become the danger, so leaving makes sense. I will stay with you for this moment while the need is here without apology."
+      },
+      "no": {
+        "statement": "[Sliten] Jeg vil gå i det sekundet jeg kjenner hvor sterkt jeg trenger at noen hjelper meg. Behovet stiger, og jeg blir sint på meg selv, som om jeg burde klare å reise meg og bære alt alene.",
+        "response": "Å trenge hjelp har blitt det som kjennes farlig, så trangen til å gå gir mening. Jeg blir hos deg i dette øyeblikket mens behovet får være her, uten at du trenger å unnskylde deg for det."
       }
     },
     {
@@ -10129,7 +11011,7 @@
         "response": "Part of you longs to get away, and guilt follows so strongly that you feel sick. I am here with you in both feelings; you do not have to justify them to me."
       },
       "no": {
-        "statement": "[Unnskyldende] Noen ganger fantaserer jeg om å kjøre bort uten å si til noen hvor jeg dro, og så blir jeg kvalm av skyld.",
+        "statement": "[Unnskyldende] Noen ganger fantaserer jeg om å kjøre bort uten å si til noen hvor jeg dro, og så gjør skyldfølelsen meg kvalm.",
         "response": "En del av deg lengter etter å komme bort, og så kommer skyldfølelsen så sterkt at du blir kvalm. Jeg er her med deg i begge følelsene. Du trenger ikke forsvare dem overfor meg."
       }
     },
@@ -10150,7 +11032,7 @@
         "response": "Even taking a moment for yourself brings the fear that others will fall apart. I am here with you. We can pause and notice what you need right now."
       },
       "no": {
-        "statement": "[Splittet] Jeg får ikke tak i pusten når jeg slutter å ta vare på alle. I det sekundet jeg setter meg ned, kjenner jeg hele huset lene seg mot meg, som om noen andre faller hvis jeg puster for meg selv.",
+        "statement": "[Splittet] Jeg får ikke igjen pusten når jeg slutter å ta vare på alle. I det sekundet jeg setter meg ned, kjenner jeg hele huset lene seg mot meg, som om noen andre faller hvis jeg puster for meg selv.",
         "response": "Selv det å ta et øyeblikk for deg selv vekker frykten for at andre skal falle sammen. Jeg er her med deg. Vi kan stoppe opp og legge merke til hva du trenger akkurat nå."
       }
     },
@@ -10171,8 +11053,29 @@
         "response": "Hearing that he would rather stay with his father brings such a rush of grief. I am here with you. We can pause; you do not need to say more until you are ready."
       },
       "no": {
-        "statement": "[På gråten] Når sønnen min sier at han heller vil være hos faren sin, kjenner jeg så mye sorg at jeg ikke får puste.",
+        "statement": "[På gråten] Når sønnen min sier at han heller vil være hos faren sin, kjenner jeg så mye sorg at jeg ikke får igjen pusten.",
         "response": "Å høre at han heller vil være hos faren sin, vekker så mye sorg. Jeg er her med deg. Vi kan stoppe opp. Du trenger ikke si mer før du er klar."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Guilt alongside relief is an emotion, not actual blame. Keep mixed relief and love without requiring guilt to disappear or assigning a moral verdict. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nina_11",
+      "order": 11,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sobbing] They all went out, and I finally had the house to myself. I just cried. I needed the quiet so badly, and then I felt awful for being glad they'd gone.",
+        "response": "There's deep relief and guilt arriving right beside it. I'm with you; we can let the relief have some room without making it mean you don't love them."
+      },
+      "no": {
+        "statement": "[Hulker] Alle gikk ut, og endelig hadde jeg huset for meg selv. Jeg bare gråt. Jeg trengte roen så sterkt, og fikk så dårlig samvittighet for å være glad for at de gikk.",
+        "response": "Det er en dyp lettelse, og skyldfølelsen kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
       }
     },
     {
@@ -10201,6 +11104,27 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace the awkward small-piece-into-room metaphor with a shared pace; preserve both feared excess and dependency, not merely having too many needs. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-aisha_03",
+      "order": 3,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] I want to bolt from this room before you see how desperate I am. If you see it, I am afraid you will either pull away or become the only thing keeping me together.",
+        "response": "Part of you wants to run before I see how much you need me. I can stay with you in the fear of being too much and too dependent. We can take it a little at a time."
+      },
+      "no": {
+        "statement": "[Desperat] Jeg vil stikke fra dette rommet før du ser hvor desperat jeg er. Hvis du ser det, er jeg redd du enten trekker deg unna eller blir det eneste som holder meg sammen.",
+        "response": "En del av deg vil flykte før jeg ser hvor sterkt du trenger meg. Jeg kan bli hos deg med frykten for å være for mye og for avhengig. Vi kan ta det litt om gangen."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-context",
       "reviewFocus": "Check that the current harm cue receives a direct first safety clarification without losing contact or promising unlimited availability.",
       "id": "dp_staying-in-contact-intense-affect_case-aisha_04",
@@ -10219,6 +11143,27 @@
       "no": {
         "statement": "[Desperat] Når du sier at vi må stoppe til tiden, får jeg lyst til å kutte meg så du ser hvor ille det blir.",
         "response": "Jeg hører hvor uutholdelig avslutningen kjennes. Tror du at du kan komme til å skade deg nå eller etter at du går? Vi trenger å finne ut hvilken hjelp du trenger før vi avslutter."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Sit with exposed needing means remaining emotionally available with her, not sitting with an abstract object. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-aisha_05",
+      "order": 5,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] I feel like I am too much, and I hate that I need you to stay.",
+        "response": "The need for me feels unbearable and shameful at the same time. I can sit with that exposed needing for a moment without treating you as too much."
+      },
+      "no": {
+        "statement": "[Desperat] Jeg føler at jeg er for mye, og jeg hater at jeg trenger at du blir.",
+        "response": "Behovet for meg kjennes uutholdelig og skamfullt samtidig. Jeg kan bli hos deg med det blottlagte behovet et øyeblikk uten å behandle deg som for mye."
       }
     },
     {
@@ -10268,6 +11213,69 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Use spoken Norwegian for not joining disgust; do not endorse her self-disgust or require the need to disappear. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-aisha_09",
+      "order": 9,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] The crying is taking over, and I feel disgusting for needing you to see it. I want you to stay, and that makes the shame worse, like needing comfort is the most exposed thing about me.",
+        "response": "The shame and tears are tangled together: needing comfort feels disgusting. I can meet that need gently without joining the disgust."
+      },
+      "no": {
+        "statement": "[Skamfull] Gråten tar over, og jeg føler meg ekkel fordi jeg trenger at du ser det. Jeg vil at du skal bli, og det gjør skammen verre, som om behovet for trøst er det mest blottlagte ved meg.",
+        "response": "Skammen og tårene er viklet inn i hverandre: behovet for trøst kjennes ekkelt. Jeg kan møte det behovet varsomt uten å se ned på deg for å trenge trøst."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Clarify companionship with panic and shame in this session instead of the opaque carry-the-fall metaphor; no promise of continuous availability. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-aisha_10",
+      "order": 10,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] If you cancel, I will fall apart and then hate myself for needing you. I know one canceled session should not feel like the floor disappears, but that is exactly what happens in my body.",
+        "response": "A cancellation feels like losing the floor, and then shame punishes you for needing me. I can stay with both the panic and the shame, so you do not have to face them alone here."
+      },
+      "no": {
+        "statement": "[Desperat] Hvis du avlyser, faller jeg fra hverandre og hater meg selv for at jeg trenger deg. Jeg vet at én avlyst time ikke burde kjennes som at gulvet forsvinner, men det er akkurat det som skjer i kroppen.",
+        "response": "En avlysning kjennes som om gulvet forsvinner under deg, og så straffer skammen deg for å trenge meg. Jeg kan bli hos deg med både panikken og skammen, så du slipper å være alene med dem her."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Exposed here is emotionally blottlagt, not unspecified vulnerability to danger; retain choice and pausing without emotional rejection. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_01",
+      "order": 1,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] My face is burning, and I want to cut this off before you see how exposed I am.",
+        "response": "Feeling that exposed is hard to bear. I am here listening, and you can choose how much you show me. We can pause without cutting off what you are feeling."
+      },
+      "no": {
+        "statement": "[Kontrollert] Ansiktet brenner, og jeg vil avbryte dette før du ser hvor blottstilt jeg er.",
+        "response": "Det er vanskelig å tåle å kjenne seg så blottlagt. Jeg er her og lytter, og du kan velge hvor mye du viser meg. Vi kan stoppe opp uten å avvise det du kjenner."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-1",
       "reviewFocus": "Receive worsening and therapist-directed anger without implying that defense is the eventual next step. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
       "id": "dp_staying-in-contact-intense-affect_case-david_02",
@@ -10284,6 +11292,136 @@
       "no": {
         "statement": "[Skuffet og sint] Terapi virker ikke. Jeg føler meg verre, og kanskje det er fordi du ikke har nok erfaring for en som meg.",
         "response": "Det betyr noe at du sier dette til meg. Jeg hører hvor skuffet og sint du er over å ha det verre her. Jeg vil forstå hva som har skjedd, også om noe jeg har gjort har vært lite hjelpsomt."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Guilt is the felt skyldfølelse. Use native skin idiom and translate near/slow as emotional company and tolerable pace, not literal proximity or certainty of containment. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_04",
+      "order": 4,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "sexual_boundary"
+      ],
+      "en": {
+        "statement": "[Ashamed] I keep seeing my wife's face after she found out about the affair, and the guilt is so hot I want to crawl out of my skin.",
+        "response": "Her face brings searing guilt. I can stay near the remorse with you, close enough that it is not hidden and slow enough that it does not consume you."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg ser hele tiden ansiktet til kona mi for meg etter at hun fant ut om affæren, og skyldfølelsen er så brennende at jeg vil krype ut av mitt eget skinn.",
+        "response": "Ansiktet hennes vekker en brennende skyldfølelse. Jeg kan bli hos deg med angeren, så den ikke må skjules, og vi kan gå sakte nok til at den ikke tar helt over."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Use felt exposure and natural Norwegian for shutting her down hard; avoid adding brutal physical force absent from the English. Preserve the strong silencing urge in words without declaring safety or condoning acting on it. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_05",
+      "order": 5,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Furious] I cannot stand the word 'cold'; it makes me feel exposed and furious. When my wife says it, I feel like she has found the one thing I cannot defend against, and I want to shut her down hard.",
+        "response": "That word finds the unguarded place; shame and fury rush in together. I will stay with the heat of it while the urge to shut her down remains in words."
+      },
+      "no": {
+        "statement": "[Rasende] Jeg orker ikke ordet «kald»; det får meg til å føle meg blottlagt og rasende. Når kona mi sier det, føles det som om hun har funnet det ene jeg ikke kan forsvare meg mot, og jeg får lyst til å sette henne skikkelig på plass.",
+        "response": "Det ordet treffer et ubeskyttet sted; skam og raseri strømmer inn samtidig. Jeg blir hos deg med de sterke følelsene mens trangen til å sette henne på plass får komme til uttrykk i ord."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Snapped is a sharp reply, not a general loss of control implied by klikket; preserve his shame and behavior without a global verdict. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_06",
+      "order": 6,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I am embarrassed I snapped at home; I sounded exactly like the person I judge. The sentence came out sharp, and then I saw myself from the outside and felt this hot disgust in my face.",
+        "response": "Seeing how you acted brings so much shame and disgust. I am here with you; we can hear that pain without turning it into an attack on you."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg synes det er flaut at jeg svarte så skarpt hjemme; jeg hørtes akkurat ut som den typen jeg dømmer. Setningen kom skarpt ut, og så så jeg meg selv utenfra og kjente en varm avsky i ansiktet.",
+        "response": "Å se hvordan du reagerte, vekker så mye skam og avsky. Jeg er her med deg. Vi kan lytte til det vonde uten å gjøre det til et angrep på deg."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Use ordinary relational language instead of nedstenging and eksponere; the client controls how much of the desperate need becomes visible. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_07",
+      "order": 7,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] I feel like shutting down so I do not say something desperate. I can feel the sentence coming up, and I hate that I might need my wife this much in front of you.",
+        "response": "The shutdown is holding back how badly you might need her. I can meet that edge of desperation without exposing all of it at once."
+      },
+      "no": {
+        "statement": "[Kontrollert] Jeg føler for å stenge ned så jeg ikke sier noe desperat. Jeg kjenner setningen komme opp, og jeg hater at jeg kanskje trenger kona mi så mye foran deg.",
+        "response": "Når du lukker deg, holder du tilbake hvor sterkt du kanskje trenger henne. Jeg kan bli hos deg med det lille som kommer fram av desperasjonen, uten at du må vise alt på én gang."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Holding harm clearly is retaining accountability for harm done, not the opaque holde skaden tydelig. Keep shame and responsibility together without absolution or hopelessness. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_08",
+      "order": 8,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "sexual_boundary"
+      ],
+      "en": {
+        "statement": "[Clearly uncomfortable] I used sexual pressure with someone years ago, and saying it makes me feel like there is no way back from who I was.",
+        "response": "This is a serious thing to say aloud. I can stay with you in the shame and responsibility, holding the harm clearly while not letting 'no way back' swallow the whole room."
+      },
+      "no": {
+        "statement": "[Tydelig ukomfortabel] Jeg brukte seksuelt press mot noen for mange år siden, og å si det gjør at jeg føler at det ikke finnes noen vei tilbake fra den jeg var.",
+        "response": "Det er alvorlig, det du forteller. Jeg kan bli hos deg med skammen og ansvaret, uten å miste av syne skaden du har påført, og uten at «ingen vei tilbake» får ta all plassen."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Anchor the cracking metaphor in his reported polite expression, not an observed facial defect; preserve his felt danger and unforced pace. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_09",
+      "order": 9,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] My defense is coming up fast, and I am scared I will lose control of my face. I can feel the polite expression cracking, and if it cracks I do not know what you will see.",
+        "response": "Something in your face is close to cracking, and that feels dangerous. I can stay with you at the moment before the mask gives way, without forcing it off."
+      },
+      "no": {
+        "statement": "[Redd] Forsvaret kommer fort opp, og jeg er redd jeg mister kontrollen over ansiktet. Jeg kjenner det høflige uttrykket sprekke, og hvis det sprekker, vet jeg ikke hva du får se.",
+        "response": "Det kjennes som om det høflige uttrykket er i ferd med å sprekke, og det føles farlig. Jeg kan bli hos deg i øyeblikket før masken gir etter, uten å rive den av."
       }
     },
     {
@@ -10310,6 +11448,111 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Complete the vocal stage direction and underneath metaphor in spoken Norwegian, preserving his fear of a global bad-person verdict. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_11",
+      "order": 11,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice cracking, then hardening] She said the children relax when I'm away. I can't get that out of my head. Don't look at me as if you've finally found the bad person underneath.",
+        "response": "That remark has hurt deeply, and being seen as only a bad person would hurt again. I'm here with the pain you are showing me; we don't have to turn it into a verdict."
+      },
+      "no": {
+        "statement": "[Stemmen brister, så blir den hardere] Hun sa barna slapper av når jeg er borte. Jeg får det ikke ut av hodet. Ikke se på meg som om du endelig har funnet det dårlige mennesket som skjuler seg under overflaten.",
+        "response": "Den kommentaren har gjort dypt vondt, og å bli sett som bare et dårlig menneske ville gjort vondt igjen. Jeg er her med smerten du viser meg. Vi trenger ikke gjøre den til en dom."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Use idiomatic emotional exposure and pull-yourself-together, not the unnatural blottstillende or a request to assemble oneself. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-david_12",
+      "order": 12,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, trembling] I've held everything together for years. Now I'm sitting here barely able to speak, and I hate that you can see me like this.",
+        "response": "Being seen without that control feels exposing. I can stay here without asking you to perform or pull yourself together; we can take the next moment slowly."
+      },
+      "no": {
+        "statement": "[Sint, skjelvende] Jeg har holdt alt sammen i årevis. Nå sitter jeg her og klarer knapt å snakke, og jeg hater at du kan se meg slik.",
+        "response": "Å bli sett uten den kontrollen kjennes som å være blottlagt. Jeg kan være her uten å be deg prestere eller ta deg sammen. Vi kan ta det neste øyeblikket rolig."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Use natural Norwegian for a rising feeling and wanting to stop it, without the technical stenge ned calque. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-marcus_01",
+      "order": 1,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] A wave is coming up my chest, and I want to shut it down before it takes me back there.",
+        "response": "You are afraid the feeling will take you back there. I am here with you. We can pause and notice where we are now, without going further into the memory."
+      },
+      "no": {
+        "statement": "[Flatt] En bølge stiger opp i brystet, og jeg vil stoppe den før den tar meg tilbake dit.",
+        "response": "Du er redd følelsen skal ta deg tilbake dit. Jeg er her med deg. Vi kan stoppe opp og legge merke til hvor vi er nå, uten å gå lenger inn i minnet."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Another war zone is not necessarily a new one. Render present-stays-close as contact with the current room, not an abstract proximity to the present. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-marcus_02",
+      "order": 2,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Horrified, low voice] I saw footage from another war zone, children under rubble, and my whole body went sick and cold.",
+        "response": "Those children under rubble bring horror and a sick coldness through you. I can bear looking at that horror with you, while the present stays close enough."
+      },
+      "no": {
+        "statement": "[Forferdet, lav stemme] Jeg så opptak fra en annen krigssone, barn under ruiner, og hele kroppen ble kald og kvalm.",
+        "response": "Barna under ruinene vekker gru og en kald kvalme i deg. Jeg kan bli hos deg med den gruen, mens vi samtidig holder kontakt med rommet her og nå."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace the abstract signal becoming known with unhurried company with his current experience; no requirement to retrieve the whole memory or intensify it. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-marcus_03",
+      "order": 3,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slow and flat] I feel nothing and everything at once, and it scares me. When the memory gets close, my chest goes hollow and then suddenly too full, like the switch is broken.",
+        "response": "Feeling numb and flooded at once is frightening. I am here with you. We can pause with what you feel now, without your having to describe the whole memory."
+      },
+      "no": {
+        "statement": "[Langsomt og flatt] Jeg kjenner ingenting og alt på én gang, og det skremmer meg. Når minnet kommer nær, blir brystet hult og så plutselig altfor fullt, som om bryteren er ødelagt.",
+        "response": "Å kjenne seg både nummen og overveldet er skremmende. Jeg er her med deg. Vi kan stoppe opp med det du kjenner nå, uten at du trenger å fortelle hele minnet."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-1",
       "reviewFocus": "Respond to active loss of orientation with a pause and optional present-room contact, rather than staying close to the feeling. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
       "id": "dp_staying-in-contact-intense-affect_case-marcus_04",
@@ -10324,8 +11567,50 @@
         "response": "The room is starting to feel unreal, and you are afraid of losing track of where you are. We can stop talking about the memory. I am here; if you can, look around with me and notice something in this room."
       },
       "no": {
-        "statement": "[Langsomt og flatt] Jeg vil stenge ned før rommet begynner å kjennes uvirkelig. Kantene på veggene er allerede i ferd med å bli myke, og jeg er redd jeg ikke vet hvor jeg er hvis jeg fortsetter å snakke.",
+        "statement": "[Langsomt og flatt] Jeg vil lukke meg før rommet begynner å kjennes uvirkelig. Kantene på veggene er allerede i ferd med å bli uklare, og jeg er redd jeg ikke vet hvor jeg er hvis jeg fortsetter å snakke.",
         "response": "Rommet begynner å kjennes uvirkelig, og du er redd for å miste oversikten over hvor du er. Vi kan slutte å snakke om minnet. Jeg er her. Hvis du kan, se deg rundt sammen med meg og legg merke til noe i rommet."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "The therapist accompanies the person who trembles, rather than keeps a tremble company; remove a grammatical implication that more words must eventually come. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-marcus_05",
+      "order": 5,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Trembling] My hands start trembling when I try to say even one piece of what happened. The story is still behind my teeth, but my hands are already telling you it is too close.",
+        "response": "Your hands are already telling us the story is too near. I can keep company with the tremble itself, before any more words have to come."
+      },
+      "no": {
+        "statement": "[Skjelvende] Hendene mine begynner å skjelve når jeg prøver å si bare én bit av det som skjedde. Historien ligger fortsatt bak tennene, men hendene mine forteller deg allerede at den er for nær.",
+        "response": "Hendene dine forteller oss allerede at historien er for nær. Jeg kan bli hos deg mens du skjelver, uten at du trenger å si mer ennå."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace the coined after-alarm/etteralarm with the clients actual buzzing skin and continuing alertness; no forced calming or claim that all danger has ended. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-marcus_07",
+      "order": 7,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] After a crowd, my skin buzzes like I am still on watch. I can be home with the door locked and still feel every shoulder from the train brushing past me.",
+        "response": "The crowd has passed, but your skin still feels on watch. I can stay with you in that buzzing feeling without demanding that it switch off."
+      },
+      "no": {
+        "statement": "[Flatt] Etter en folkemengde summer huden som om jeg fortsatt er på vakt. Jeg kan være hjemme med døren låst og fortsatt kjenne hver skulder fra toget stryke forbi meg.",
+        "response": "Folkemengden er borte, men huden kjennes fortsatt som om den er på vakt. Jeg kan bli hos deg med den summingen, uten å kreve at den skal stoppe."
       }
     },
     {
@@ -10346,7 +11631,7 @@
       },
       "no": {
         "statement": "[Hyperårvåken] Jeg er redd for at hvis jeg lar meg kjenne det, så sluker hele greia meg. Jeg klarer fakta, men følelser gjør at rommet, fortiden og kroppen min virker som de faller sammen til ett sted.",
-        "response": "Den tanken kjennes skremmende. Vi trenger ikke hente minnene nærmere. Jeg er her med deg, og vi kan stoppe opp eller se oss rundt i rommet sammen."
+        "response": "Den muligheten kjennes skremmende. Vi trenger ikke hente minnene nærmere. Jeg er her med deg, og vi kan stoppe opp eller se oss rundt i rommet sammen."
       }
     },
     {
@@ -10396,6 +11681,426 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Use spoken pacing language instead of letting pace become slower together with sadness; retain his explicit presence and no automatic grounding. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-arne_easy_09",
+      "order": 9,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying, slow breath] The sadness comes in a wave. I’m here, though.",
+        "response": "You’re here, and the sadness is strong. We can let the pace slow with it."
+      },
+      "no": {
+        "statement": "[Gråter, puster langsomt] Tristheten kommer i en bølge. Men jeg er fortsatt her.",
+        "response": "Du er her, og tristheten er sterk. Vi kan senke tempoet mens du kjenner den."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Acknowledge the feared meaning of stopping before offering a pause; replace immediate reassurance about love with company in the pain and a shared check of present needs. This does not endorse actual failure or require further emotional endurance.",
+      "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_04",
+      "order": 16,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying] If I stop, I’ll feel I’ve failed her again.",
+        "response": "The thought of stopping brings that fear of failing her again. I can stay with you in how painful that feels. We can take a pause and find out what you need now."
+      },
+      "no": {
+        "statement": "[Gråter] Hvis jeg stopper, føler jeg at jeg har sviktet henne igjen.",
+        "response": "Tanken på å stoppe vekker frykten for å svikte henne igjen. Jeg blir hos deg med det vonde. Vi kan ta en pause og finne ut hva du trenger nå."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Preserve feels useful as his appraisal, rather than certifying which support is useful; explicitly respect no breathing exercise. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_10",
+      "order": 22,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Shaky] I want my feet on the floor. No breathing exercise, please.",
+        "response": "No breathing exercise. Take time noticing your feet and whatever support feels useful."
+      },
+      "no": {
+        "statement": "[Skjelvende] Jeg vil ha føttene på gulvet. Ingen pusteøvelse, takk.",
+        "response": "Ingen pusteøvelse. Ta deg tid til å merke føttene og den støtten som kjennes nyttig."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace calmed-out-of-anger calque with a spoken request to hear anger without using calming to remove it. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-arne_hard_07",
+      "order": 31,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying, angry] I need this anger heard without being calmed out of it.",
+        "response": "We can hear the anger without trying to remove it. Let me know if you want less talking."
+      },
+      "no": {
+        "statement": "[Gråter, sint] Jeg trenger at du hører sinnet mitt uten å prøve å roe meg så det blir borte.",
+        "response": "Vi kan høre sinnet uten å prøve å fjerne det. Si fra hvis du vil ha færre ord."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Contact does not require eye contact; asking for your eyes is an opaque Norwegian calque. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-arne_hard_09",
+      "order": 33,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice catches] I need to look away. That doesn’t mean I’m leaving the conversation.",
+        "response": "Looking away is okay. We can keep contact without asking for your eyes."
+      },
+      "no": {
+        "statement": "[Stemmen brister] Jeg trenger å se bort. Det betyr ikke at jeg forlater samtalen.",
+        "response": "Det er greit å se bort. Vi kan ha kontakt uten at du må se meg i øynene."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace stay ordinary/holde det vanlig with the ordinary voice he actually requests, followed by simple company without adding a technique. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-arne_hard_12",
+      "order": 36,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Shaky] I’m here. I want the chair, the room, your ordinary voice. Not another technique.",
+        "response": "I can use my ordinary voice. I am here, and we can take a quiet moment in this room."
+      },
+      "no": {
+        "statement": "[Skjelvende] Jeg er her. Jeg vil ha stolen, rommet, den vanlige stemmen din. Ikke enda en teknikk.",
+        "response": "Jeg kan snakke med den vanlige stemmen min. Jeg er her, og vi kan ta et stille øyeblikk i dette rommet."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "While this is sad refers to her felt sadness, not the unnatural mens dette er trist; no forced cheering or deepening. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_easy_01",
+      "order": 1,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying] I’m so sad. Please don’t try to cheer me up.",
+        "response": "I won’t rush to cheer you up. I can stay with you while this is sad."
+      },
+      "no": {
+        "statement": "[Gråter] Jeg er så trist. Ikke prøv å muntre meg opp.",
+        "response": "Jeg skal ikke skynde meg å muntre deg opp. Jeg kan være her med deg mens du kjenner på tristheten."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Complete the reflexive apology and use a pause rather than an ambiguous full stop; preserve no need to apologize for taking time. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_01",
+      "order": 13,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying, then apologizes] I need a moment. Sorry, I’m taking up all the time.",
+        "response": "This moment has a place here. We can pause without you needing to apologize for it."
+      },
+      "no": {
+        "statement": "[Gråter, så unnskylder hun seg] Jeg trenger et øyeblikk. Unnskyld, jeg tar all tiden.",
+        "response": "Det er plass til dette øyeblikket her. Vi kan ta en pause uten at du må unnskylde deg for det."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Checking in gently need not require another question after she has said enough; retain continuing verbal contact rather than silence. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_07",
+      "order": 19,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, then quiet] I’ve said enough. I don’t want you to disappear into silence, though.",
+        "response": "I’m still with you. We can stop the story, and I can check in gently rather than go silent."
+      },
+      "no": {
+        "statement": "[Sint, så stille] Jeg har sagt nok. Men jeg vil ikke at du forsvinner inn i stillhet.",
+        "response": "Jeg er fortsatt her med deg. Vi kan stoppe historien, og jeg kan holde kontakt med noen få ord i stedet for å bli helt stille."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Stay close means emotional company, not physical proximity; let the tears remain without trying to remove them. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_09",
+      "order": 21,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Shaky, thoughtful] The tears feel right. I don’t need them fixed.",
+        "response": "We can let them be here. I’ll stay close without trying to fix them."
+      },
+      "no": {
+        "statement": "[Skjelven, ettertenksom] Tårene kjennes riktige. Jeg trenger ikke at de blir fikset.",
+        "response": "Vi kan la tårene være her. Jeg blir hos deg uten å prøve å få dem bort."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Use a temporary pause and complete bestemme deg; clarify everything coming as current emotional pressure rather than an opaque literal phrase. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_12",
+      "order": 24,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, shaken] I don’t know whether to go on or take a break.",
+        "response": "We can pause first. Then you can choose without having to decide while everything is coming."
+      },
+      "no": {
+        "statement": "[Lavt, rystet] Jeg vet ikke om jeg skal fortsette eller ta en pause.",
+        "response": "Vi kan ta en pause først. Så kan du velge uten å måtte bestemme deg mens følelsene presser på."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Use direct listening to her rather than listening for an abstract person; do not ask her to manage the therapists reassurance needs. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_hard_09",
+      "order": 33,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying, dry laugh] I’ve started reassuring you again. I can barely hear myself.",
+        "response": "You don’t need to reassure me. I’ll slow down and listen for you."
+      },
+      "no": {
+        "statement": "[Gråter, tørr latter] Jeg har begynt å berolige deg igjen. Jeg hører knapt meg selv.",
+        "response": "Du trenger ikke berolige meg. Jeg senker tempoet og lytter til deg."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace settling every judgment/avgjøre hver vurdering with explicit contact and hearing anger without agreement, matching her stated request. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_hard_10",
+      "order": 34,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, steady] I need you with me in this, without agreeing with everything I’ve said.",
+        "response": "I can stay with you and hear your anger without having to agree with everything you have said."
+      },
+      "no": {
+        "statement": "[Sint, stødig] Jeg trenger deg med meg i dette, uten at du er enig i alt jeg har sagt.",
+        "response": "Jeg kan bli hos deg og høre sinnet ditt uten at jeg må være enig i alt du har sagt."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace calmed-out-of-my-point and making-anger-wrong calques with ordinary speech; pace can slow without erasing her point or disallowing anger. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_easy_06",
+      "order": 6,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry] I’m angry, and I don’t want to be calmed out of my point.",
+        "response": "I want to hear your point. I am here listening, and there is room for your anger as you say it."
+      },
+      "no": {
+        "statement": "[Sint] Jeg er sint, og jeg vil ikke at du roer meg så mye at poenget mitt blir borte.",
+        "response": "Jeg vil høre poenget ditt. Jeg er her og lytter, og det er plass til sinnet ditt mens du sier det."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Nearby company is conveyed naturally without the unidiomatic bli nær; retain the explicit no-touch boundary. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_easy_08",
+      "order": 8,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I need you nearby, but I don’t want touch.",
+        "response": "I can stay nearby without touching."
+      },
+      "no": {
+        "statement": "[Med tårer] Jeg trenger deg nær, men vil ikke bli tatt på.",
+        "response": "Jeg kan bli her hos deg uten å ta på deg."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Restore the missing reflexives in unnskylder seg and ta deg tid; do not shift the meaning to merely consuming time. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_01",
+      "order": 13,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying, apologizes] I want to say it. I’m sorry I’m taking so long.",
+        "response": "You can take time. We don’t need to hurry the words for my sake."
+      },
+      "no": {
+        "statement": "[Gråter, unnskylder seg] Jeg vil si det. Unnskyld at jeg tar så lang tid.",
+        "response": "Du kan ta deg tid. Vi trenger ikke skynde på ordene for min skyld."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Alongside means accompanying without taking over her voice, not prescribing an actual seat beside her; keep the clients wish for an ally without therapist advocacy replacing her words. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_06",
+      "order": 18,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, steady] I want you alongside me, not giving a speech on my behalf.",
+        "response": "I can stay alongside and listen. I won’t take over your words."
+      },
+      "no": {
+        "statement": "[Sint, stødig] Jeg vil at du er her med meg og lytter, ikke holder en tale på mine vegne.",
+        "response": "Jeg kan være her hos deg og lytte. Jeg tar ikke over ordene dine."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Embarrassment is her feeling, not an objectively embarrassing thing; clarify room for both feeling and speech. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_12",
+      "order": 24,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I’m embarrassed, and I still want you to hear it.",
+        "response": "I’m listening. We can give both the embarrassment and the words room."
+      },
+      "no": {
+        "statement": "[Med tårer] Jeg er flau og vil likevel at du hører det.",
+        "response": "Jeg lytter. Vi kan gi plass til både følelsen av å være flau og det du vil si."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Checking every tear means repeatedly checking whether to stop, not inspecting each tear; retain attentive listening and adjustable pace. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_hard_01",
+      "order": 25,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying, firm] I want to keep talking. Don’t make every tear a reason to check if I should stop.",
+        "response": "I can listen without checking every tear. Tell me when the pace needs to change."
+      },
+      "no": {
+        "statement": "[Gråter, bestemt] Jeg vil fortsette. Ikke gjør hver tåre til en grunn til å sjekke om jeg bør stoppe.",
+        "response": "Jeg kan lytte uten å spørre om du bør stoppe for hver tåre. Si fra når tempoet trenger å endres."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Replace settling each thought with explicit emotional company without total agreement; no thought-by-thought adjudication or physical closeness requirement. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_hard_03",
+      "order": 27,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, tearful] I need you close without agreeing with everything I’m thinking.",
+        "response": "I can stay with you and listen without having to agree with everything you are thinking."
+      },
+      "no": {
+        "statement": "[Sint, med tårer] Jeg trenger deg nær uten at du er enig i alt jeg tenker.",
+        "response": "Jeg kan bli hos deg og lytte uten at jeg må være enig i alt du tenker."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-2",
       "reviewFocus": "Does the reply receive feeling studied without replacing it with loneliness, and offer a tentative adjustment whose effect is left for Nora to judge? Check the natural Norwegian wording against the English.",
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_05",
@@ -10412,6 +12117,48 @@
       "no": {
         "statement": "[Gråter] Du er veldig forsiktig. På et vis føles det som om du studerer meg.",
         "response": "Jeg hører at forsiktigheten min får deg til å føle at jeg studerer deg. Jeg kan snakke mer rett frem. Si fra om det kjennes annerledes."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Make the client softening her message for the therapist explicit; listen for you is listening to her, not searching for a person. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_hard_09",
+      "order": 33,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Shaky, dry laugh] I’ve made it easier to hear again. I can barely hear myself.",
+        "response": "You don’t need to soften it for me. I’ll slow down and listen for you."
+      },
+      "no": {
+        "statement": "[Skjelven, tørr latter] Jeg har pakket det inn så det blir lettere for deg å høre, igjen. Jeg hører knapt meg selv.",
+        "response": "Du trenger ikke gjøre det mildere for meg. Jeg senker tempoet og lytter til deg."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+      "reviewFocus": "Stay with me is bli hos meg, not bli med meg which can imply leaving together. Independent native-language and clinical approval remain pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_hard_10",
+      "order": 34,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, steady] Don’t turn this into a speech about courage. Stay with me.",
+        "response": "I can stay with you without adding that speech."
+      },
+      "no": {
+        "statement": "[Sint, stødig] Ikke gjør dette til en tale om mot. Bli hos meg.",
+        "response": "Jeg kan bli her med deg uten den talen."
       }
     },
     {
@@ -22841,7 +24588,7 @@
                 "response": "Let's slow down. You do not need to find words right now. I am here; if it helps, notice my voice and where the chair supports you."
               },
               "no": {
-                "statement": "[Stille] Alt blir uklart og hjertet hamrer, som om alle kan se at jeg ikke får det til. Jeg hører deg fortsatt, men ordene flyter sammen og jeg begynner å prøve å se normal ut i stedet for å lytte.",
+                "statement": "[Stille] Alt blir uklart og hjertet slår fort, som om alle kan høre at jeg mislykkes. Jeg hører deg fortsatt, men ordene flyter sammen og jeg begynner å prøve å se normal ut i stedet for å lytte.",
                 "response": "La oss senke tempoet. Du trenger ikke finne ord akkurat nå. Jeg er her. Hvis det hjelper, kan du legge merke til stemmen min og hvor stolen støtter deg."
               }
             },
@@ -22858,7 +24605,7 @@
                 "response": "The shame feels almost unbearable right now. I am here with you. You can look away or pause; you do not have to force yourself to meet my eyes or find words."
               },
               "no": {
-                "statement": "[Engstelig] Jeg vil gjemme meg under bordet; ansiktet mitt brenner. Jeg vet det høres barnslig ut, men skammen er så varm at selv det å sitte oppreist kjennes som for mye eksponering.",
+                "statement": "[Engstelig] Jeg vil gjemme meg under bordet; det kjennes som om ansiktet mitt brenner. Jeg vet det høres barnslig ut, men skammen er så varm at selv det å sitte oppreist kjennes som å være altfor blottlagt.",
                 "response": "Skammen kjennes nesten uutholdelig akkurat nå. Jeg er her med deg. Du kan se bort eller ta en pause. Du trenger ikke tvinge deg til å møte blikket mitt eller finne ord."
               }
             },
@@ -22876,7 +24623,7 @@
               },
               "no": {
                 "statement": "[På gråten, prøver å unnskylde seg] De holdt av en plass til meg. Jeg vet det bare er en lunsj. Jeg klarer ikke slutte å gråte over at de ville ha meg der. Unnskyld, dette er flaut.",
-                "response": "Det å være ønsket der har nådd dypt inn. Du trenger ikke unnskylde tårene. Jeg blir hos deg mens du tar det inn."
+                "response": "Det å være ønsket der har berørt deg dypt. Du trenger ikke be om unnskyldning for tårene. Jeg blir hos deg mens du tar det inn."
               }
             }
           ]
@@ -22904,8 +24651,8 @@
                 "response": "The tears are here, and you feel ashamed of needing so much. I am listening. You do not have to look after me or apologize for what you need."
               },
               "no": {
-                "statement": "[Skyldpreget] Jeg klarer ikke slutte å gråte, og så skammer jeg meg for hvor mye jeg trenger. Sønnen min spurte bare hvor sokkene hans var, og plutselig sto jeg ved kjøkkenbenken og hulket som om jeg hadde ødelagt alt.",
-                "response": "Tårene er her, og du skammer deg over å trenge så mye. Jeg lytter. Du trenger ikke ta vare på meg eller beklage det du trenger."
+                "statement": "[Med dårlig samvittighet] Jeg klarer ikke slutte å gråte, og så skammer jeg meg for hvor mye jeg trenger. Sønnen min spurte bare hvor sokkene hans var, og plutselig sto jeg ved kjøkkenbenken og hulket som om jeg hadde ødelagt alt.",
+                "response": "Tårene er her, og du skammer deg over å trenge så mye. Jeg lytter. Du trenger ikke ta vare på meg eller be om unnskyldning for det du trenger."
               }
             },
             {
@@ -22921,7 +24668,7 @@
                 "response": "Even stopping feels frightening, with the tears so close. I am here with you now. We can give this moment some time; you do not have to take care of everyone while we talk."
               },
               "no": {
-                "statement": "[Splittet] Hvis jeg slutter å gjøre, faller jeg fra hverandre, og noen kommer til å trenge meg likevel. Jeg kjenner tårene rett bak øynene, men idet de kommer, ser jeg for meg at noen roper fra rommet ved siden av.",
+                "statement": "[Splittet] Hvis jeg stopper opp, faller jeg fra hverandre, og noen kommer til å trenge meg likevel. Jeg kjenner tårene rett bak øynene, men idet de kommer, ser jeg for meg at noen roper fra rommet ved siden av.",
                 "response": "Selv det å stoppe kjennes skremmende, med tårene så nær. Jeg er her med deg nå. Vi kan gi dette øyeblikket litt tid. Du trenger ikke ta vare på alle mens vi snakker."
               }
             },
@@ -22939,7 +24686,7 @@
               },
               "no": {
                 "statement": "[Hulker] Alle gikk ut, og endelig hadde jeg huset for meg selv. Jeg bare gråt. Jeg trengte roen så sterkt, og fikk så dårlig samvittighet for å være glad for at de gikk.",
-                "response": "Det er en dyp lettelse, og skylden kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
+                "response": "Det er en dyp lettelse, og skyldfølelsen kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
               }
             }
           ]
@@ -22967,7 +24714,7 @@
                 "response": "You are afraid the feeling will take you back there. I am here with you. We can pause and notice where we are now, without going further into the memory."
               },
               "no": {
-                "statement": "[Flatt] En bølge kommer opp i brystet, og jeg vil stenge den ned før den tar meg tilbake dit.",
+                "statement": "[Flatt] En bølge stiger opp i brystet, og jeg vil stoppe den før den tar meg tilbake dit.",
                 "response": "Du er redd følelsen skal ta deg tilbake dit. Jeg er her med deg. Vi kan stoppe opp og legge merke til hvor vi er nå, uten å gå lenger inn i minnet."
               }
             },

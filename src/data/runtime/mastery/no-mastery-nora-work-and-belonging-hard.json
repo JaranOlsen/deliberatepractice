@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v23",
+  "revision": "2026-12-12-v24",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -122,8 +122,8 @@
         "notice_therapist_response",
         "responsive_support"
       ],
-      "bridge": "Et senere rystet øyeblikk trenger noe kontakt uten et nytt spørsmål.",
-      "prompt": "Tilby noen få vanlige ord som gir selskap.",
+      "bridge": "Senere er Nora rystet og trenger noe kontakt, uten et nytt spørsmål.",
+      "prompt": "Gi henne selskap med noen få, enkle ord.",
       "text": "[Lavt, skjelver] Stillhet er for langt unna. Flere spørsmål er for mye.",
       "suggestion": "Jeg er her. Jeg hører hvor vondt dette gjør. Ikke noe nytt spørsmål ennå."
     },

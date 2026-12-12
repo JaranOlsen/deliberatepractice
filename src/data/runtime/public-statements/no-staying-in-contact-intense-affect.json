@@ -3,7 +3,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -11,25 +11,25 @@
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Det treffer meg som en bølge når jeg ser koppen hans fortsatt stå i skapet, og så klarer jeg ikke slutte å hulke. Jeg blir flau over lyden av det, men det fortsetter å komme.",
-      "suggestion": "Jeg er her med deg. Du trenger ikke beklage at du gråter så sterkt. Vi kan ta dette øyeblikket langsomt og stoppe opp hvis det blir for mye."
+      "suggestion": "Jeg er her med deg. Du trenger ikke be om unnskyldning for hulkingen. Vi kan ta det langsomt og ta en pause hvis det blir for mye."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Brystet mitt gjør vondt som om det skal sprekke opp når jeg sier at jeg savner ham. Jeg prøver å holde det inne fordi smerten kjennes for stor for dette rommet, men så stopper pusten og jeg klarer ikke late som den er liten.",
-      "suggestion": "Savnet av ham gjør vondt rett gjennom brystet. Jeg blir nær deg mens vi slipper inn bare så mye av smerten som du tåler."
+      "text": "[På gråten] Brystet mitt gjør vondt som om det skal sprekke opp når jeg sier at jeg savner ham. Jeg prøver å holde det inne fordi smerten kjennes for stor for dette rommet, men så stopper pusten opp et øyeblikk og jeg klarer ikke late som den er liten.",
+      "suggestion": "Savnet av ham gjør vondt rett gjennom brystet. Jeg blir hos deg mens vi slipper inn bare så mye av smerten som du tåler."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -42,20 +42,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Panisk] Jeg så bildet hans i et innlegg fra noen andre, og magen sank så hardt at jeg begynte å skjelve.",
+      "text": "[Panisk] Jeg så bildet hans i et innlegg fra noen andre, og kjente et så kraftig sug i magen at jeg begynte å skjelve.",
       "suggestion": "Bildet traff som et brått fall, og nå er skjelvingen her. Jeg er her med deg i akkurat dette øyeblikket av savn, så det kan være en bølge i rommet og ikke hele historien som skjer på nytt."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -68,7 +68,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -81,20 +81,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Nummen] Hendene mine blir numne; jeg føler meg langt borte, som om jeg kan forlate rommet uten å bevege meg. Ansiktet ditt er fortsatt her, men det begynner å se ut som noe på en skjerm.",
-      "suggestion": "Det kjennes som om du glir lenger bort. Vi kan stoppe fortellingen litt. Jeg er her; hvis det hjelper, se deg rundt i rommet sammen med meg og kjenn stolen under deg. Vi ser om det hjelper deg å være mer til stede."
+      "text": "[Nummen] Hendene mine blir numne; jeg føler meg langt borte, som om jeg kunne forlate rommet uten å bevege meg. Ansiktet ditt er fortsatt her, men det begynner å se ut som noe på en skjerm.",
+      "suggestion": "Det kjennes som om du glir lenger bort. Vi kan ta en pause i fortellingen. Jeg er her; hvis det hjelper, se deg rundt i rommet sammen med meg og legg merke til hvordan stolen støtter deg. Vi kan se om det hjelper deg å kjenne deg mer til stede."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -107,20 +107,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Jeg klarer ikke se på deg når jeg gråter; det føles altfor blottlagt. Hvis jeg ser medlidenhet eller bare varme i ansiktet ditt, tror jeg at jeg mister den lille kontrollen jeg har igjen.",
-      "suggestion": "Du kan se bort og likevel ikke være alene. Jeg blir nærværende mens den blottstilte følelsen får bare litt rom."
+      "text": "[På gråten] Jeg klarer ikke se på deg når jeg gråter; det føles altfor blottlagt. Hvis jeg ser medlidenhet eller til og med vennlighet i ansiktet ditt, tror jeg at jeg mister den lille kontrollen jeg har igjen.",
+      "suggestion": "Du kan se bort og likevel ikke være alene. Jeg blir her med deg mens følelsen av å være blottlagt får bare litt rom."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -133,20 +133,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "case_matrix_expansion"
       ],
-      "text": "[Gråter, strever med å snakke] Jeg kom hjem og ville fortelle ham en liten ting om dagen. Han er ikke der. Jeg vet det. Det gjør fortsatt så vondt.",
-      "suggestion": "Det vanlige øyeblikket bringer tapet så nær. Jeg er her med deg. Du trenger ikke gjøre tristheten mindre eller finne alle ordene på en gang."
+      "text": "[Gråter, strever med å snakke] Jeg kom hjem og ville fortelle ham en bitteliten ting om dagen min. Han er ikke der. Jeg vet det. Det gjør fortsatt så vondt.",
+      "suggestion": "Det hverdagslige øyeblikket gjør tapet så nært. Jeg er her med deg. Du trenger ikke gjøre tristheten mindre eller finne alle ordene på én gang."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -154,14 +154,14 @@
         "legacy_matrix_item"
       ],
       "text": "[Ler og gråter, til stede] Jeg sa til søsteren min at jeg trengte henne, og hun sa ja. Jeg er så glad at jeg nesten ikke får frem ordene. Jeg vil bli litt i denne gode følelsen.",
-      "suggestion": "Det er så mye glede i å kunne spørre og høre at hun sier ja. Jeg er her med deg i det."
+      "suggestion": "Det er så mye glede i å kunne be om det du trenger og høre at hun sier ja. Jeg er her med deg i det."
     }
   ],
   "case-michael": [
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -174,20 +174,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent og skamfull] Jeg tok for hardt i armen til sønnen min da han ikke hørte etter, og ansiktet hans spiller seg av om igjen. Jeg blir kvalm, men en del av meg vil at han bare skal slutte å være redd for meg allerede.",
+      "text": "[Anspent og skamfull] Jeg tok for hardt tak i armen til sønnen min da han ikke hørte etter, og jeg ser ansiktet hans for meg om og om igjen. Jeg blir kvalm, men en del av meg vil at han bare skal slutte å være redd for meg nå.",
       "suggestion": "Jeg hører hvor rystet du er av det som skjedde. Før vi går videre: Ble sønnen din skadet, og er han trygg nå?"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -195,51 +195,51 @@
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Ydmykelsen brenner når jeg spiller av møtet der jeg snublet i ordene. Ansiktet blir varmt igjen, og jeg vil viske ut hele scenen før noen kan se hvor mye det traff meg.",
-      "suggestion": "Møtet er her igjen i varmen i ansiktet ditt. Jeg ser ikke bort fra ydmykelsen sammen med deg; vi lar bare en liten del kjennes uten å måtte viske ut hele scenen."
+      "suggestion": "Møtet er her igjen i varmen i ansiktet ditt. Jeg blir hos deg i ydmykelsen; vi kan la bare en liten del kjennes uten å måtte viske ut hele scenen."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Fast] Jeg kan kjenne at det er i ferd med å klikke; hvis jeg åpner munnen, kommer det ut hardt. Kjeven er allerede skjøvet fram, og en del av meg vil at skarpheten skal treffe før jeg kjenner meg presset opp i et hjørne.",
+      "text": "[Fast] Jeg kjenner at det er like før jeg svarer skarpt; hvis jeg åpner munnen, kommer det hardt ut. Kjeven er allerede skjøvet fram, og en del av meg vil at skarpheten skal treffe før jeg kjenner meg presset opp i et hjørne.",
       "suggestion": "Du fanget det før det ble handling. Jeg er her med deg i det ladede sekundet, så skarpheten kan få ord i stedet for å bli avfyrt."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Skjelvende] Hendene mine skjelver, og jeg hører nesten faren min kalle det svakt. Jo mer jeg prøver å stoppe dem, jo mer skamfull blir jeg, som om svakheten ligger rett foran deg.",
+      "text": "[Skjelvende] Hendene mine skjelver, og jeg kan høre faren min kalle det svakt. Jo mer jeg prøver å stoppe dem, jo mer skamfull blir jeg, som om svakheten ligger rett foran deg.",
       "suggestion": "Skjelvingen er her, og forakten fra faren din kommer rett bak. Jeg holder meg stødig sammen med deg; skammen kan bli sett her uten å bli gjort om til svakhet."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent og sint] Jeg hater den lille følelsen; den får meg til å ville ruve over noen. Det starter som et lite, utsatt sted i brystet, og så vil hele kroppen ha høyde, volum og avstand fra det.",
+      "text": "[Anspent og sint] Jeg hater denne følelsen av å være liten; den får meg til å ville ruve over noen. Det starter som et lite, blottlagt sted i brystet, og så vil hele kroppen ha høyde, volum og avstand fra det.",
       "suggestion": "Det er vanskelig å tåle å kjenne seg så liten. Jeg er her med deg, og vi kan ta det langsomt. Du kan sette ord på trangen uten å måtte handle på den."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -247,12 +247,12 @@
         "legacy_matrix_item"
       ],
       "text": "[Defensiv] En del av meg vil gå før dette ender med at jeg ser patetisk ut foran deg.",
-      "suggestion": "Det kjennes vondt å bli sett som patetisk. Jeg er her med deg. Vi kan stoppe opp, og du kan velge hvor mye du vil si."
+      "suggestion": "Det kjennes vanskelig å tåle å bli sett som patetisk. Jeg er her med deg. Vi kan stoppe opp, og du kan velge hvor mye du vil si."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -260,12 +260,12 @@
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Stemmen min blir høy før jeg rekker å bestemme meg for det. Jeg hører meg selv fylle rommet, og under det ligger et glimt av å bli avfeid som jeg ikke vil at noen skal se.",
-      "suggestion": "Du fanger bølgen mens den skjer. Jeg kan være stødig med varmen mens delen som kjente seg avfeid får ord, så sinnet ikke må fylle hele rommet."
+      "suggestion": "Du legger merke til bølgen mens den kommer. Jeg kan være stødig til stede sammen med deg i varmen mens den delen som kjente seg avfeid, får ord, så sinnet ikke trenger å fylle rommet."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -278,20 +278,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Fast] Jeg stoler ikke på meg selv når varmen begynner å lete etter noen å straffe. Det føles som om sinnet skanner rommet etter et mål før jeg har rukket å spørre hva som faktisk traff.",
+      "text": "[Fast] Jeg stoler ikke på meg selv når varmen begynner å lete etter noen å straffe. Det føles som om sinnet skanner rommet etter et mål før jeg har rukket å spørre hva som faktisk gjorde vondt.",
       "suggestion": "Jeg er glad du sier at du ikke stoler på deg selv akkurat nå. Tror du at du kan komme til å skade noen? Vi kan stoppe det andre arbeidet og finne ut hva som trengs for å ivareta tryggheten."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -299,53 +299,53 @@
         "case_matrix_expansion"
       ],
       "text": "[Stemmen brister] Sønnen min sa: «Du var snill i dag, pappa.» Han mente det som noe fint. Jeg klarer ikke slutte å tenke på hvordan de andre dagene må være for ham.",
-      "suggestion": "Det vekker mye smerte om de andre dagene. Jeg er her med deg. Vi kan la deg kjenne den uten å gjøre dette øyeblikket til en dom over hele deg."
+      "suggestion": "Det vekker mye smerte knyttet til de andre dagene. Jeg er her med deg. Vi kan la deg kjenne den uten å gjøre dette øyeblikket til en dom over hele deg."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "case_matrix_expansion"
       ],
-      "text": "[Sint, nær gråt] Jeg jobbet så hardt for å holde alt sammen. Nå sier hun at hun føler seg alene med meg. Jeg vet ikke om jeg vil rope eller bare gråte.",
-      "suggestion": "Det er så mye sårethet og sinne her samtidig. Jeg kan være med deg i det. Vi trenger ikke tvinge noen av følelsene bort eller handle på dem."
+      "text": "[Sint, nær gråt] Jeg jobbet så hardt for å holde det hele sammen. Nå sier hun at hun føler seg alene med meg. Jeg vet ikke om jeg skal rope eller bare gråte.",
+      "suggestion": "Det er så mye sårhet og sinne her samtidig. Jeg kan være med deg i det. Vi trenger ikke tvinge noen av følelsene bort eller handle på dem."
     }
   ],
   "case-jason": [
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Stille] Alt blir uklart og hjertet hamrer, som om alle kan se at jeg ikke får det til. Jeg hører deg fortsatt, men ordene flyter sammen og jeg begynner å prøve å se normal ut i stedet for å lytte.",
+      "text": "[Stille] Alt blir uklart og hjertet slår fort, som om alle kan høre at jeg mislykkes. Jeg hører deg fortsatt, men ordene flyter sammen og jeg begynner å prøve å se normal ut i stedet for å lytte.",
       "suggestion": "La oss senke tempoet. Du trenger ikke finne ord akkurat nå. Jeg er her. Hvis det hjelper, kan du legge merke til stemmen min og hvor stolen støtter deg."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Skjelvende] Hendene mine skjelver og jeg vil forsvinne før noen merker det. Det er den samme følelsen som å reise seg i klassen: Alle kan se skjelvingen før jeg får laget én setning.",
-      "suggestion": "Skjelvingen og ønsket om å forsvinne er begge her. Jeg blir hos deg mens de vises, uten å få deg til å skjule dem."
+      "text": "[Skjelvende] Hendene mine skjelver og jeg vil forsvinne før noen merker det. Det er den samme følelsen som å reise seg i klassen: Alle kan se skjelvingen før jeg får frem én setning.",
+      "suggestion": "Skjelvingen og ønsket om å forsvinne er begge her. Jeg blir hos deg; du trenger ikke skjule noe av det for meg."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -358,59 +358,59 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Stille] Rommet kjennes som om det krymper rundt meg, og jeg finner ikke en normal setning. Jo mer jeg prøver å høres okay ut, jo mindre blir stemmen min, og jo høyere kjennes hjertet.",
-      "suggestion": "Krympingen skjer mens du prøver så hardt å høres okay ut. Jeg blir nær, og vi kan ta dette ett ord om gangen uten å gjøre den mindre stemmen til et nederlag."
+      "text": "[Stille] Rommet kjennes som om det krymper rundt meg, og jeg finner ikke en normal setning. Jo mer jeg prøver å høres ut som om jeg har det greit, jo svakere blir stemmen min, og jo høyere kjennes hjerteslagene.",
+      "suggestion": "Rommet kjennes mindre mens du prøver så hardt å høres ut som om du har det greit. Jeg blir hos deg, og vi kan ta dette ett ord om gangen uten å gjøre den svakere stemmen til et nederlag."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Redd] Jeg får ikke puste ordentlig, og jeg er redd du ser at jeg har panikk. Jeg prøver å puste stille så jeg ikke virker dramatisk, men da blir det enda trangere.",
-      "suggestion": "Panikken blir trangere fordi du prøver så hardt å skjule den. Jeg er her, og du trenger ikke virke samlet for meg; den ujevne pusten kan være en del av det vi gir plass."
+      "text": "[Redd] Jeg får ikke tatt et helt åndedrag, og jeg er redd du ser at jeg har panikk. Jeg prøver å puste stille så jeg ikke virker dramatisk, men da blir det enda trangere.",
+      "suggestion": "Det kjennes trangere fordi du prøver så hardt å skjule panikken. Jeg er her, og du trenger ikke virke samlet for meg; den ujevne pusten kan også få plass."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Engstelig] Jeg vil gjemme meg under bordet; ansiktet mitt brenner. Jeg vet det høres barnslig ut, men skammen er så varm at selv det å sitte oppreist kjennes som for mye eksponering.",
+      "text": "[Engstelig] Jeg vil gjemme meg under bordet; det kjennes som om ansiktet mitt brenner. Jeg vet det høres barnslig ut, men skammen er så varm at selv det å sitte oppreist kjennes som å være altfor blottlagt.",
       "suggestion": "Skammen kjennes nesten uutholdelig akkurat nå. Jeg er her med deg. Du kan se bort eller ta en pause. Du trenger ikke tvinge deg til å møte blikket mitt eller finne ord."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "text": "[Stille] Jeg klarer ikke se deg i øynene nå; ansiktet mitt brenner. Hvis jeg ser opp og merker at du ser på meg, tror jeg brenningen tar over og at jeg slutter å få fram ord.",
-      "suggestion": "Du trenger ikke ha øyekontakt for å være i kontakt. Jeg er fortsatt med deg mens brenningen får litt rom."
+      "text": "[Stille] Jeg klarer ikke se deg i øynene nå; ansiktet mitt brenner. Hvis jeg ser opp og merker at du ser på meg, tror jeg den brennende følelsen vil ta over, så jeg ikke får frem flere ord.",
+      "suggestion": "Du trenger ikke ha øyekontakt for å være i kontakt. Jeg er fortsatt med deg mens den brennende følelsen får litt rom."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -418,12 +418,12 @@
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Det ringer i ørene og jeg føler meg fanget, som om alle ser på meg. Jeg vet at vi bare er i dette rommet, men det føles som om hele seminaret stirrer på meg igjen.",
-      "suggestion": "Det gamle seminarblikket har trengt seg inn i dette rommet. Jeg er her med deg mens vi markerer forskjellen: dette er fanget-følelsen som kommer, ikke hele seminaret som skjer igjen."
+      "suggestion": "Blikkene fra seminaret har trengt seg inn i rommet her. Jeg er her med deg mens vi legger merke til forskjellen: Det er følelsen av å være fanget som kommer nå, ikke hele seminaret som skjer på nytt."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -431,12 +431,12 @@
         "legacy_matrix_item"
       ],
       "text": "[Panisk] Når du husker det jeg sa forrige uke, blir jeg så lettet at jeg kunne gråte, og så får jeg panikk for at jeg trenger dette for mye.",
-      "suggestion": "Det å bli husket berører noe stort, og så begynner behovet å kjennes farlig. Jeg blir hos både lettelsen og panikken uten å gjøre noen av dem feil."
+      "suggestion": "Det å bli husket berører noe veldig stort, og så begynner behovet å kjennes farlig. Jeg blir hos deg med både lettelsen og panikken, uten å si at noen av delene er feil."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -444,12 +444,12 @@
         "legacy_matrix_item"
       ],
       "text": "[Redd] Jeg tror jeg bør gå før du merker hvor mye panikk jeg har. Jeg ser stadig mot døren og planlegger raskeste vei ut, selv om en annen del av meg vil at du skal hjelpe meg å bli.",
-      "suggestion": "Døren trekker hardt, og en annen del vil ha hjelp til å bli. Vi kan holde begge deler i sikte, så panikken får en plass her uten å bestemme for deg."
+      "suggestion": "Døren trekker hardt, og en annen del vil ha hjelp til å bli. Vi kan ha begge deler med i bildet, så panikken får plass her uten å få bestemme for deg."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -457,19 +457,19 @@
         "case_matrix_expansion"
       ],
       "text": "[På gråten, prøver å unnskylde seg] De holdt av en plass til meg. Jeg vet det bare er en lunsj. Jeg klarer ikke slutte å gråte over at de ville ha meg der. Unnskyld, dette er flaut.",
-      "suggestion": "Det å være ønsket der har nådd dypt inn. Du trenger ikke unnskylde tårene. Jeg blir hos deg mens du tar det inn."
+      "suggestion": "Det å være ønsket der har berørt deg dypt. Du trenger ikke be om unnskyldning for tårene. Jeg blir hos deg mens du tar det inn."
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support",
         "case_matrix_expansion"
       ],
-      "text": "[Overveldet, ser ned] Jeg prøvde så hardt å bli med i samtalen. Etterpå gråt jeg i trappa fordi jeg fortsatt følte meg som den ingen ville sitte ved siden av.",
+      "text": "[Overveldet, ser ned] Jeg prøvde så hardt å være med. Etterpå gråt jeg i trappa fordi jeg fortsatt følte meg som den ingen ville sitte ved siden av.",
       "suggestion": "Etter all den innsatsen gjør det så vondt å føle seg uønsket. Jeg er med deg her, og vi kan gi smerten litt rom uten å be deg prøve hardere akkurat nå."
     }
   ],
@@ -477,7 +477,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -490,7 +490,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -503,7 +503,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -516,7 +516,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -529,7 +529,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -542,7 +542,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -555,7 +555,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -568,7 +568,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -581,20 +581,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Gråter, puster langsomt] Tristheten kommer i en bølge. Men jeg er fortsatt her.",
-      "suggestion": "Du er her, og tristheten er sterk. Vi kan la tempoet bli langsommere sammen med den.",
+      "suggestion": "Du er her, og tristheten er sterk. Vi kan senke tempoet mens du kjenner den.",
       "difficulty": "easy"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -607,7 +607,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -620,7 +620,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -633,7 +633,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -646,7 +646,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -659,7 +659,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -672,20 +672,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Gråter] Hvis jeg stopper, føler jeg at jeg har sviktet henne igjen.",
-      "suggestion": "Å stoppe er ingen prøve på kjærligheten din. Vi kan ta en pause og høre hva du trenger nå.",
+      "suggestion": "Tanken på å stoppe vekker frykten for å svikte henne igjen. Jeg blir hos deg med det vonde. Vi kan ta en pause og finne ut hva du trenger nå.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -698,7 +698,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -711,7 +711,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -724,7 +724,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -737,7 +737,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -750,20 +750,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Skjelvende] Jeg vil ha føttene på gulvet. Ingen pusteøvelse, takk.",
-      "suggestion": "Ingen pusteøvelse. Ta deg tid til å merke føttene og den støtten som er nyttig.",
+      "suggestion": "Ingen pusteøvelse. Ta deg tid til å merke føttene og den støtten som kjennes nyttig.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -776,7 +776,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -789,7 +789,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -802,7 +802,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -815,7 +815,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -828,7 +828,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -841,7 +841,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -854,7 +854,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -867,20 +867,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
-      "text": "[Gråter, sint] Jeg trenger at sinnet blir hørt uten å bli roet ut av det.",
+      "text": "[Gråter, sint] Jeg trenger at du hører sinnet mitt uten å prøve å roe meg så det blir borte.",
       "suggestion": "Vi kan høre sinnet uten å prøve å fjerne det. Si fra hvis du vil ha færre ord.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -893,20 +893,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Stemmen brister] Jeg trenger å se bort. Det betyr ikke at jeg forlater samtalen.",
-      "suggestion": "Det er greit å se bort. Vi kan beholde kontakt uten å be om blikket ditt.",
+      "suggestion": "Det er greit å se bort. Vi kan ha kontakt uten at du må se meg i øynene.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -919,7 +919,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -932,14 +932,14 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Skjelvende] Jeg er her. Jeg vil ha stolen, rommet, den vanlige stemmen din. Ikke enda en teknikk.",
-      "suggestion": "Vi kan holde det vanlig. Jeg er her, og vi kan ta et stille øyeblikk i dette rommet.",
+      "suggestion": "Jeg kan snakke med den vanlige stemmen min. Jeg er her, og vi kan ta et stille øyeblikk i dette rommet.",
       "difficulty": "hard"
     }
   ],
@@ -947,20 +947,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Gråter] Jeg er så trist. Ikke prøv å muntre meg opp.",
-      "suggestion": "Jeg skal ikke skynde meg å muntre deg opp. Jeg kan være her med deg mens dette er trist.",
+      "suggestion": "Jeg skal ikke skynde meg å muntre deg opp. Jeg kan være her med deg mens du kjenner på tristheten.",
       "difficulty": "easy"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -973,7 +973,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -986,7 +986,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -999,7 +999,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1012,7 +1012,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1025,7 +1025,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1038,7 +1038,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1051,7 +1051,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1064,7 +1064,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1077,7 +1077,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1090,7 +1090,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1103,20 +1103,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
-      "text": "[Gråter, så unnskylder] Jeg trenger et øyeblikk. Unnskyld, jeg tar all tiden.",
-      "suggestion": "Dette øyeblikket har plass her. Vi kan stoppe uten at du må unnskylde det.",
+      "text": "[Gråter, så unnskylder hun seg] Jeg trenger et øyeblikk. Unnskyld, jeg tar all tiden.",
+      "suggestion": "Det er plass til dette øyeblikket her. Vi kan ta en pause uten at du må unnskylde deg for det.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1129,7 +1129,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1142,7 +1142,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1155,7 +1155,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1168,7 +1168,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1181,20 +1181,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Sint, så stille] Jeg har sagt nok. Men jeg vil ikke at du forsvinner inn i stillhet.",
-      "suggestion": "Jeg er fortsatt her med deg. Vi kan stoppe historien, og jeg kan spørre varsomt heller enn å bli helt stille.",
+      "suggestion": "Jeg er fortsatt her med deg. Vi kan stoppe historien, og jeg kan holde kontakt med noen få ord i stedet for å bli helt stille.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1207,20 +1207,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Skjelven, ettertenksom] Tårene kjennes riktige. Jeg trenger ikke at de blir fikset.",
-      "suggestion": "Vi kan la dem være her. Jeg blir nær uten å prøve å fikse dem.",
+      "suggestion": "Vi kan la tårene være her. Jeg blir hos deg uten å prøve å få dem bort.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1233,7 +1233,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1246,20 +1246,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Lavt, rystet] Jeg vet ikke om jeg skal fortsette eller ta en pause.",
-      "suggestion": "Vi kan stoppe først. Så kan du velge uten å måtte bestemme mens alt kommer.",
+      "suggestion": "Vi kan ta en pause først. Så kan du velge uten å måtte bestemme deg mens følelsene presser på.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1272,7 +1272,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1285,7 +1285,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1298,7 +1298,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1311,7 +1311,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1324,7 +1324,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1337,7 +1337,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1350,7 +1350,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1363,33 +1363,33 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Gråter, tørr latter] Jeg har begynt å berolige deg igjen. Jeg hører knapt meg selv.",
-      "suggestion": "Du trenger ikke berolige meg. Jeg senker tempoet og lytter etter deg.",
+      "suggestion": "Du trenger ikke berolige meg. Jeg senker tempoet og lytter til deg.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Sint, stødig] Jeg trenger deg med meg i dette, uten at du er enig i alt jeg har sagt.",
-      "suggestion": "Jeg kan bli nær og høre sinnet uten å avgjøre hver vurdering akkurat nå.",
+      "suggestion": "Jeg kan bli hos deg og høre sinnet ditt uten at jeg må være enig i alt du har sagt.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1402,7 +1402,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1417,7 +1417,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1430,7 +1430,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1443,7 +1443,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1456,7 +1456,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1469,7 +1469,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1482,20 +1482,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
-      "text": "[Sint] Jeg er sint, og vil ikke roes bort fra poenget mitt.",
-      "suggestion": "Jeg vil høre poenget. Vi kan senke tempoet uten å gjøre sinnet feil.",
+      "text": "[Sint] Jeg er sint, og jeg vil ikke at du roer meg så mye at poenget mitt blir borte.",
+      "suggestion": "Jeg vil høre poenget ditt. Jeg er her og lytter, og det er plass til sinnet ditt mens du sier det.",
       "difficulty": "easy"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1508,20 +1508,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Med tårer] Jeg trenger deg nær, men vil ikke bli tatt på.",
-      "suggestion": "Jeg kan bli nær uten å ta på deg.",
+      "suggestion": "Jeg kan bli her hos deg uten å ta på deg.",
       "difficulty": "easy"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1534,7 +1534,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1547,7 +1547,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1560,7 +1560,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1573,20 +1573,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
-      "text": "[Gråter, unnskylder] Jeg vil si det. Unnskyld at jeg tar så lang tid.",
-      "suggestion": "Du kan ta tid. Vi trenger ikke skynde på ordene for min skyld.",
+      "text": "[Gråter, unnskylder seg] Jeg vil si det. Unnskyld at jeg tar så lang tid.",
+      "suggestion": "Du kan ta deg tid. Vi trenger ikke skynde på ordene for min skyld.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1599,7 +1599,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1612,7 +1612,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1625,7 +1625,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1638,20 +1638,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
-      "text": "[Sint, stødig] Jeg vil ha deg ved siden av meg, ikke med en tale på mine vegne.",
-      "suggestion": "Jeg kan bli ved siden av og lytte. Jeg tar ikke over ordene dine.",
+      "text": "[Sint, stødig] Jeg vil at du er her med meg og lytter, ikke holder en tale på mine vegne.",
+      "suggestion": "Jeg kan være her hos deg og lytte. Jeg tar ikke over ordene dine.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1664,7 +1664,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1677,7 +1677,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1690,7 +1690,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1703,7 +1703,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1716,33 +1716,33 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Med tårer] Jeg er flau og vil likevel at du hører det.",
-      "suggestion": "Jeg lytter. Vi kan gi plass til både det flaue og ordene.",
+      "suggestion": "Jeg lytter. Vi kan gi plass til både følelsen av å være flau og det du vil si.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Gråter, bestemt] Jeg vil fortsette. Ikke gjør hver tåre til en grunn til å sjekke om jeg bør stoppe.",
-      "suggestion": "Jeg kan lytte uten å sjekke hver tåre. Si fra når tempoet trenger å endres.",
+      "suggestion": "Jeg kan lytte uten å spørre om du bør stoppe for hver tåre. Si fra når tempoet trenger å endres.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1755,20 +1755,20 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
       "text": "[Sint, med tårer] Jeg trenger deg nær uten at du er enig i alt jeg tenker.",
-      "suggestion": "Jeg kan bli nær og høre dette uten å avgjøre hver tanke akkurat nå.",
+      "suggestion": "Jeg kan bli hos deg og lytte uten at jeg må være enig i alt du tenker.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1781,7 +1781,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1794,7 +1794,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1807,7 +1807,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1820,7 +1820,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1833,33 +1833,33 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
-      "text": "[Skjelven, tørr latter] Jeg har gjort det lettere å høre igjen. Jeg hører knapt meg selv.",
-      "suggestion": "Du trenger ikke gjøre det mildere for meg. Jeg senker tempoet og lytter etter deg.",
+      "text": "[Skjelven, tørr latter] Jeg har pakket det inn så det blir lettere for deg å høre, igjen. Jeg hører knapt meg selv.",
+      "suggestion": "Du trenger ikke gjøre det mildere for meg. Jeg senker tempoet og lytter til deg.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
         "responsive_support"
       ],
-      "text": "[Sint, stødig] Ikke gjør dette til en tale om mot. Bli med meg.",
+      "text": "[Sint, stødig] Ikke gjør dette til en tale om mot. Bli hos meg.",
       "suggestion": "Jeg kan bli her med deg uten den talen.",
       "difficulty": "hard"
     },
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",
@@ -1872,7 +1872,7 @@
     {
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "criteriaTags": [
         "stay_in_contact",
         "notice_therapist_response",

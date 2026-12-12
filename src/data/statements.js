@@ -3830,7 +3830,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense and angry] My voice wants to shout before anyone sees I am rattled. When my partner asks one careful question, I feel the volume rising to cover the part of me that got scared.",
-        "suggestion": "I can stay with the force in you without it having to become shouting. The scared part does not have to be covered alone; we can keep the strength in words rather than threat."
+        "suggestion": "I can stay with you in both that rising force and the scared part you want to hide. You do not have to be alone with it here."
       },
       {
         "text": "[Furious] When I read the news, I get so enraged I want to tear the whole system down.",
@@ -3884,7 +3884,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Torn] I keep saying sorry for feeling this much, like I am taking too much. Even now I want to check whether you are tired of me, and then I hate that I am making you manage me too.",
-        "suggestion": "The feeling is large, and then you apologize for its size. I am here and not moving away from how much there is; let the feeling take up a little room before you make yourself smaller."
+        "suggestion": "The feeling is strong, and then you apologize for how much you feel. I am here with you; the feeling can have some room without your having to make yourself smaller."
       },
       {
         "text": "[Tired] I snapped at my son for needing me, and then I cried in the bathroom because I felt like a terrible mother.",
@@ -3934,7 +3934,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] I want to bolt from this room before you see how desperate I am. If you see it, I am afraid you will either pull away or become the only thing keeping me together.",
-        "suggestion": "Part of you wants to run before the need is seen. I can stay steady with the fear of being too much and too dependent, taking only one small piece of it into the room."
+        "suggestion": "Part of you wants to run before I see how much you need me. I can stay with you in the fear of being too much and too dependent. We can take it a little at a time."
       },
       {
         "text": "[Desperate] When you say we have to stop on time, I want to cut myself so you can see how bad it gets.",
@@ -3962,7 +3962,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] If you cancel, I will fall apart and then hate myself for needing you. I know one canceled session should not feel like the floor disappears, but that is exactly what happens in my body.",
-        "suggestion": "A cancellation feels like losing the floor, and then shame punishes you for needing me. I can meet both without making you carry the fall alone."
+        "suggestion": "A cancellation feels like losing the floor, and then shame punishes you for needing me. I can stay with both the panic and the shame, so you do not have to face them alone here."
       },
       {
         "text": "[Panicked, speaking rapidly] When you go quiet, I think I've lost you. I can see you're still here, but I can't make myself believe it. Please say something.",
@@ -4034,7 +4034,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Slow and flat] I feel nothing and everything at once, and it scares me. When the memory gets close, my chest goes hollow and then suddenly too full, like the switch is broken.",
-        "suggestion": "Numb and flooded at once is frightening. We can let one signal be known here, without asking the whole memory to arrive."
+        "suggestion": "Feeling numb and flooded at once is frightening. I am here with you. We can pause with what you feel now, without your having to describe the whole memory."
       },
       {
         "text": "[Slow and flat] I want to shut down before the room starts feeling unreal. The edges of the walls are already softening, and I am afraid that if I keep talking, I will not know where I am.",
@@ -4050,7 +4050,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Flat] After a crowd, my skin buzzes like I am still on watch. I can be home with the door locked and still feel every shoulder from the train brushing past me.",
-        "suggestion": "The crowd has passed, but your skin is still on duty. I can sit with that buzzing after-alarm without demanding that it switch off."
+        "suggestion": "The crowd has passed, but your skin still feels on watch. I can stay with you in that buzzing feeling without demanding that it switch off."
       },
       {
         "text": "[Hypervigilant] I am afraid that if I let myself feel it, the whole thing will swallow me. I can handle facts, but feelings make it seem like the room, the past, and my body all collapse into one place.",

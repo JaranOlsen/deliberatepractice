@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v23",
+  "revision": "2026-12-12-v24",
   "title": "Carlos · Respekt uten trusler",
   "orientation": "Øyeblikk om ydmykelse, frykt og ønsket om nærhet. Å forstå det såre unnskylder aldri skremmende oppførsel. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -130,10 +130,10 @@
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "bridge": "Et senere øyeblikk fanger frykt når stemmen stiger.",
-      "prompt": "Behold kontakt og ord uten å invitere til trusler.",
+      "bridge": "Senere merker han frykt idet stemmen blir høyere.",
+      "prompt": "Bli hos ham med både kraften som stiger, og frykten han vil skjule.",
       "text": "[Anspent og sint] Stemmen min vil rope før noen ser at jeg er rystet. Når partneren min stiller ett forsiktig spørsmål, kjenner jeg volumet stige for å dekke over den delen av meg som ble redd.",
-      "suggestion": "Jeg tåler kraften i deg uten at den må bli til roping. Den redde delen trenger ikke dekkes over alene; vi kan holde styrken i ord uten at den blir truende."
+      "suggestion": "Jeg kan bli hos deg med både kraften som stiger, og den redde delen du vil skjule. Du trenger ikke være alene med det her."
     },
     {
       "id": "mastery_carlos_10",

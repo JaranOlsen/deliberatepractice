@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-12-v23",
+  "CONTENT_REVISION": "2026-12-12-v24",
   "CONTENT_UPDATED_AT": "2026-12-12",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v23",
+      "revision": "2026-12-12-v24",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2166,9 +2166,9 @@
       "staying-in-contact-intense-affect": {
         "name": "Bevare tilstedeværelse ved sterke følelser",
         "description": "Forbli til stede med klienten når følelsene er sterke, og legg merke til egen trang til å trekke deg unna, redde eller ta over.",
-        "summary": "Denne ferdigheten handler om å være følelsesmessig tilgjengelig når sterke følelser er vanskelige for terapeuten å bli ved. Sorg, sinne, frykt, skam, nærhet, tiltrekning, glede eller beundring kan vekke trang til å trekke seg unna, berolige, løse eller kontrollere. Merk den impulsen for deg selv mens du fortsatt er oppmerksom på klienten.\n\nSterke følelser betyr ikke i seg selv at klienten er overveldet. En klient som gråter intenst og fortsatt er til stede, kan trenge selskap, lyttende stillhet eller en kort anerkjennelse. Ikke legg til orientering, spørsmål eller et neste steg bare for å vise at du gjør noe. Formidle kontakt med ord, stemme, uttrykk og tempo, uten å kreve blikkontakt eller sterkere følelse.\n\nHvis klienten mister kontakt, blir overveldet eller ber om å stoppe, tilbyr du støtte som passer: senk tempoet, ta en pause eller orienter dere i rommet sammen. Ivareta sikkerhet og grenser direkte når det trengs, med varme i kontakten. Tilpass responsen til det klienten viser. Øvingsøyeblikkene erstatter ikke en fullstendig risikovurdering eller krisehåndtering.",
-        "marker": "Klienten uttrykker sterke følelser, både smertefulle og positive, eller følelser rettet mot deg. Du kan merke egen trang til å trekke deg unna, trøste raskt, løse, dømme eller avbryte. Vurder for seg om klienten fortsatt er til stede eller trenger hjelp til regulering.",
-        "aim": "Bevar kontakten med klienten og egne reaksjoner. Bli ved sterke følelser, og tilby reguleringsstøtte eller ivareta sikkerhet og grenser når det trengs.",
+        "summary": "Denne ferdigheten handler om å være følelsesmessig tilgjengelig når sterke følelser utfordrer terapeutens evne til å bli hos klienten. Sorg, sinne, frykt, skam, hengivenhet, tiltrekning, glede eller beundring kan vekke trang til å trekke seg unna, berolige, løse eller kontrollere. Merk den impulsen for deg selv mens du fortsatt er oppmerksom på klienten.\n\nSterke følelser betyr ikke i seg selv at klienten er overveldet. En klient som gråter intenst og fortsatt er til stede, kan trenge selskap, lyttende stillhet eller en kort anerkjennelse. Ikke legg til orientering, spørsmål eller et neste steg bare for å vise at du gjør noe. Formidle kontakt med ord, stemme, uttrykk og tempo, uten å kreve blikkontakt eller sterkere følelse.\n\nHvis klienten mister kontakt, blir overveldet eller ber om å stoppe, tilbyr du støtte som passer: senk tempoet, ta en pause eller orienter dere i rommet sammen. Ivareta sikkerhet og grenser direkte når det trengs, med varme i kontakten. Tilpass responsen til det klienten viser. Øvingsøyeblikkene erstatter ikke en fullstendig risikovurdering eller krisehåndtering.",
+        "marker": "Klienten uttrykker sterke følelser, både smertefulle og positive, eller følelser rettet mot deg. Du kan merke egen trang til å trekke deg unna, trøste raskt, løse, dømme eller avbryte. Legg samtidig merke til om klienten fortsatt er til stede, og hvilken reguleringsstøtte hen eventuelt trenger.",
+        "aim": "Bli hos klienten samtidig som du er oppmerksom på egne reaksjoner. Bli ved sterke følelser, og tilby reguleringsstøtte eller ivareta sikkerhet og grenser når det trengs.",
         "practiceFocus": "Merk din egen impuls, bli hos klienten og tilby bare den støtten øyeblikket trenger.",
         "commonMiss": "Å behandle alle sterke følelser som overveldelse, trekke seg unna i teknikk eller overse at kontakt eller sikkerhet er i ferd med å gå tapt."
       },

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v23",
+  "revision": "2026-12-12-v24",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -130,10 +130,10 @@
         "responsive_support",
         "legacy_matrix_item"
       ],
-      "bridge": "Et senere øyeblikk fanger ønsket om å skjule at han er blottlagt.",
+      "bridge": "Senere får han lyst til å skjule hvor blottlagt han kjenner seg.",
       "prompt": "Vær til stede uten å gjøre det til en ny prestasjon.",
       "text": "[Kontrollert] Ansiktet brenner, og jeg vil avbryte dette før du ser hvor blottstilt jeg er.",
-      "suggestion": "Det er vanskelig å tåle å kjenne seg så utsatt. Jeg er her og lytter, og du kan velge hvor mye du viser meg. Vi kan stoppe opp uten å avvise det du kjenner."
+      "suggestion": "Det er vanskelig å tåle å kjenne seg så blottlagt. Jeg er her og lytter, og du kan velge hvor mye du viser meg. Vi kan stoppe opp uten å avvise det du kjenner."
     },
     {
       "id": "mastery_david_10",

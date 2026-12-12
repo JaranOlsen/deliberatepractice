@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v23",
+  "revision": "2026-12-12-v24",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -122,8 +122,8 @@
         "notice_therapist_response",
         "responsive_support"
       ],
-      "bridge": "Et senere rystet øyeblikk trenger noe kontakt, men ikke et nytt spørsmål.",
-      "prompt": "Finn noen få vanlige ord som gir selskap.",
+      "bridge": "Senere er Mia rystet og trenger noe kontakt, men ikke et nytt spørsmål.",
+      "prompt": "Gi henne selskap med noen få, enkle ord.",
       "text": "[Lavt, skjelver] Jeg er ikke klar for et spørsmål. Jeg er heller ikke klar for full stillhet.",
       "suggestion": "Jeg er her, og hører hvor vanskelig dette er. Vi trenger ikke et spørsmål ennå."
     },

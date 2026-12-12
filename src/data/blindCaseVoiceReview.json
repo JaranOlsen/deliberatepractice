@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T13:48:32.434Z",
-  "revision": "2026-12-12-v23",
+  "generatedAt": "2026-12-12T15:36:44.801Z",
+  "revision": "2026-12-12-v24",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -888,8 +888,8 @@
             "response": "That ordinary moment brings the loss so close. I'm here with you; you don't have to make the sadness smaller or find all the words at once."
           },
           "no": {
-            "statement": "[Gråter, strever med å snakke] Jeg kom hjem og ville fortelle ham en liten ting om dagen. Han er ikke der. Jeg vet det. Det gjør fortsatt så vondt.",
-            "response": "Det vanlige øyeblikket bringer tapet så nær. Jeg er her med deg. Du trenger ikke gjøre tristheten mindre eller finne alle ordene på en gang."
+            "statement": "[Gråter, strever med å snakke] Jeg kom hjem og ville fortelle ham en bitteliten ting om dagen min. Han er ikke der. Jeg vet det. Det gjør fortsatt så vondt.",
+            "response": "Det hverdagslige øyeblikket gjør tapet så nært. Jeg er her med deg. Du trenger ikke gjøre tristheten mindre eller finne alle ordene på én gang."
           }
         },
         {
@@ -902,7 +902,7 @@
           },
           "no": {
             "statement": "[Hulker] Alle gikk ut, og endelig hadde jeg huset for meg selv. Jeg bare gråt. Jeg trengte roen så sterkt, og fikk så dårlig samvittighet for å være glad for at de gikk.",
-            "response": "Det er en dyp lettelse, og skylden kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
+            "response": "Det er en dyp lettelse, og skyldfølelsen kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
           }
         }
       ]
@@ -924,8 +924,8 @@
             "response": "Let's pause here. I can listen to how threatened and angry you feel, and we need to keep this in words, without threatening or hurting anyone."
           },
           "no": {
-            "statement": "[Sint, med knyttede never] Varmen stiger; nevene vil knyte seg før jeg skjønner hva som traff. Det er som om hendene er klare til å svare på en trussel før jeg engang kan si hva som kjentes truende.",
-            "response": "La oss stoppe opp her. Jeg kan lytte til hvor truet og sint du kjenner deg, og vi må holde dette i ord, uten å true eller skade noen."
+            "statement": "[Sint, med knyttede never] Varmen stiger; nevene vil knyte seg før jeg skjønner hva i meg som ble truffet. Det er som om hendene er klare til å svare på en trussel før jeg engang kan si hva som kjentes truende.",
+            "response": "La oss stoppe opp her. Jeg kan lytte til hvor truet og sint du kjenner deg, og vi må holde oss til ord, uten å true eller skade noen."
           }
         },
         {
@@ -961,7 +961,7 @@
           },
           "no": {
             "statement": "[Anspent og på vakt] Jeg tror jeg må avlive den gamle katten min i morgen, og skyldfølelsen er så stor at jeg nesten ikke klarer å si det.",
-            "response": "Du er glad i katten din, og denne avgjørelsen vekker så mye skyld. Jeg er her med deg. Du trenger ikke forklare eller forsvare alt på én gang."
+            "response": "Du er glad i katten din, og denne avgjørelsen vekker så mye skyldfølelse. Jeg er her med deg. Du trenger ikke forklare eller forsvare alt på én gang."
           }
         },
         {

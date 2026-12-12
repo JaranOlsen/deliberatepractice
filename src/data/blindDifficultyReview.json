@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T13:48:32.434Z",
-  "revision": "2026-12-12-v23",
+  "generatedAt": "2026-12-12T15:36:44.802Z",
+  "revision": "2026-12-12-v24",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -401,7 +401,7 @@
           },
           "no": {
             "statement": "[Hulker] Alle gikk ut, og endelig hadde jeg huset for meg selv. Jeg bare gråt. Jeg trengte roen så sterkt, og fikk så dårlig samvittighet for å være glad for at de gikk.",
-            "response": "Det er en dyp lettelse, og skylden kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
+            "response": "Det er en dyp lettelse, og skyldfølelsen kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
           }
         },
         {
@@ -414,7 +414,7 @@
           },
           "no": {
             "statement": "[På gråten, prøver å unnskylde seg] De holdt av en plass til meg. Jeg vet det bare er en lunsj. Jeg klarer ikke slutte å gråte over at de ville ha meg der. Unnskyld, dette er flaut.",
-            "response": "Det å være ønsket der har nådd dypt inn. Du trenger ikke unnskylde tårene. Jeg blir hos deg mens du tar det inn."
+            "response": "Det å være ønsket der har berørt deg dypt. Du trenger ikke be om unnskyldning for tårene. Jeg blir hos deg mens du tar det inn."
           }
         },
         {

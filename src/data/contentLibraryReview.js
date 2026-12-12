@@ -1324,17 +1324,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_staying-in-contact-intense-affect_case-sara_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check that the reply pauses deepening and offers optional orientation/support when contact is fading, without promising an effect."
+    "reviewFocus": "Check that the reply pauses deepening and offers optional orientation/support when contact is fading, without promising an effect.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Preserve the unreal comparison rather than an actual ability to leave without moving. Notice the chair’s support and check felt presence rather than certify presence or require a particular bodily response. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-laura_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check that the reply pauses deepening and offers optional orientation/support when contact is fading, without promising an effect."
+    "reviewFocus": "Check that the reply pauses deepening and offers optional orientation/support when contact is fading, without promising an effect.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Preserve a pause and an open check of felt presence rather than implying looking around will establish presence. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-laura_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check that the reply pauses deepening and offers optional orientation/support when contact is fading, without promising an effect."
+    "reviewFocus": "Check that the reply pauses deepening and offers optional orientation/support when contact is fading, without promising an effect.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Keep current felt dizziness rather than invent an onset; noticing chair support is broader than requiring a particular tactile response, and the benefit remains checked rather than guaranteed. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-aisha_02": {
     "reviewStatus": "pending",
@@ -1670,17 +1676,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_staying-in-contact-intense-affect_case-laura_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Reflect the observed shutdown without stating its protective function as an established fact. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Reflect the observed shutdown without stating its protective function as an established fact. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make saying the facts natural while preserving the switch-off metaphor and not requiring emotional access through numbness. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-laura_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Offer shared orientation without declaring the current situation safe or promising a bodily response. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Offer shared orientation without declaring the current situation safe or promising a bodily response. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Stomach drop is a felt sug, and blowup is an outburst here rather than an invented literal explosion. Keep the as-though return rather than assert a new event. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-laura_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Offer an actual stop rather than presuming the protective purpose of numbness and continuing at a supposedly bearable edge. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Offer an actual stop rather than presuming the protective purpose of numbness and continuing at a supposedly bearable edge. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make the open/close memory metaphor grammatical without inventing content or requiring the memory to open further. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-laura_10": {
     "reviewStatus": "pending",
@@ -1690,12 +1702,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_staying-in-contact-intense-affect_case-marcus_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Respond to active loss of orientation with a pause and optional present-room contact, rather than staying close to the feeling. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Respond to active loss of orientation with a pause and optional present-room contact, rather than staying close to the feeling. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Edges softening describes altered visual clarity, not walls becoming physically soft. Keep explicit loss-of-contact markers and the already appropriate pause/orientation response. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-marcus_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Do not introduce a fragment of traumatic memory when the client fears losing the distinction between past and present. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Do not introduce a fragment of traumatic memory when the client fears losing the distinction between past and present. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "That possibility refers to feared engulfment, not just a thought to be examined; retain optional present-room support without further memory exposure. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-marcus_09": {
     "reviewStatus": "pending",
@@ -1715,17 +1731,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_staying-in-contact-intense-affect_case-carlos_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Keep the frightened child in view; do not treat the parent’s guilt as proof of care or focus only on relieving it. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Keep the frightened child in view; do not treat the parent’s guilt as proof of care or focus only on relieving it. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Guilt is a felt state; stay-in-my-skin is an idiom of unbearable feeling, not necessarily dissociation. Restore hiding from the client specifically and retain the child’s direct safety check. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-carlos_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Clarify an imminent destructive urge; replace the guarantee that everyone will remain safe while the wave passes. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Clarify an imminent destructive urge; replace the guarantee that everyone will remain safe while the wave passes. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "About to leave is not an action already underway; keep still sitting. Solid is an object’s solidity, not a fixed point to hold onto. The direct current-action-risk question remains unchanged. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-carlos_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Distinguish a violent image from current intent toward an identified person, without assuming either safety or imminent violence. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Distinguish a violent image from current intent toward an identified person, without assuming either safety or imminent violence. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Mocking is not necessarily laughter alone; restore at me in the feared humiliation. Preserve the explicit violent urge and direct question about acting on it. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-sara_05": {
     "reviewStatus": "pending",
@@ -1740,12 +1762,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_staying-in-contact-intense-affect_case-michael_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Following admitted physical force against a child, clarify injury and current safety before continuing to deepen parental guilt. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Following admitted physical force against a child, clarify injury and current safety before continuing to deepen parental guilt. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make grabbing explicit and the replayed face a natural remembered image, not a face literally playing a video. Preserve the impatient wish without confirming that his son should stop being afraid; the first safety check remains unchanged. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-michael_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Remove pressure to disclose before leaving and the suggestion that leaving transfers agency to the door. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Remove pressure to disclose before leaving and the suggestion that leaving transfers agency to the door. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Hard to bear is stronger and more specific than simply painful; preserve pause and disclosure choice without declaring him pathetic. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-michael_09": {
     "reviewStatus": "pending",
@@ -1755,7 +1781,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_staying-in-contact-intense-affect_case-michael_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Clarify potential action when the client reports not trusting a punishing impulse, before shifting to presumed hurt beneath anger. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Clarify potential action when the client reports not trusting a punishing impulse, before shifting to presumed hurt beneath anger. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "What hurt is what was painful, not merely what hit or struck. Preserve the explicit possible harm cue and the unchanged direct first safety question. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-jason_03": {
     "reviewStatus": "pending",
@@ -1775,17 +1803,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_staying-in-contact-intense-affect_case-nina_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Do not define guilt as proof of a caring part; stay with the expressed wish and guilt without prescribing their meaning. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Do not define guilt as proof of a caring part; stay with the expressed wish and guilt without prescribing their meaning. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Guilt is a felt skyldfølelse rather than established culpability; keep the driving-away fantasy without interpreting it as an actual disappearance or self-harm plan. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-nina_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Reflect the felt responsibility without guaranteeing that nobody else will be affected. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Reflect the felt responsibility without guaranteeing that nobody else will be affected. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Catch my breath is få igjen pusten, not literally få tak i it. Preserve the house-leaning metaphor and feared consequence without making it a fact. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-nina_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Do not turn a preference about staying with his father into an established loss; offer a pause rather than further emotional intake. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewFocus": "Do not turn a preference about staying with his father into an established loss; offer a pause rather than further emotional intake. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Cannot catch my breath is not an unqualified claim of being unable to breathe; preserve the intense grief and a pause without a forced explanation. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-nora_hard_05": {
     "reviewStatus": "pending",
@@ -6003,5 +6037,593 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewStatus": "pending",
     "languageReviewPass": "2026-12-12-empathic-refocusing",
     "languageReviewFocus": "Redesign modifies a template’s design; it does not necessarily mean creating a separate new template. Preserve uncertainty about the day’s meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-sara_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Keep sobbing as hulking and apologizing as an interpersonal apology, with slow accompaniment and an optional pause rather than a requirement to stop crying. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Keep sobbing as hulking and apologizing as an interpersonal apology, with slow accompaniment and an optional pause rather than a requirement to stop crying. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-sara_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Breath catches is a momentary catch, not an unqualified claim that breathing stops. Stay close is relational accompaniment, not necessarily physical movement closer. Preserve the client’s chest metaphor without a medical cause or safety conclusion. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Breath catches is a momentary catch, not an unqualified claim that breathing stops. Stay close is relational accompaniment, not necessarily physical movement closer. Preserve the client’s chest metaphor without a medical cause or safety conclusion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-sara_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Stomach dropped is a felt drop/sug, not literal movement of the stomach organ. Preserve the strong sudden reaction without deciding its cause beyond the client’s account. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Stomach dropped is a felt drop/sug, not literal movement of the stomach organ. Preserve the strong sudden reaction without deciding its cause beyond the client’s account. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-sara_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Preserve even kindness, not merely only warmth. The exposed feeling is her feeling of being exposed, not a feeling that is itself displayed. Eye contact is not required and only a little room is preserved. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Preserve even kindness, not merely only warmth. The exposed feeling is her feeling of being exposed, not a feeling that is itself displayed. Eye contact is not required and only a little room is preserved. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-sara_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Keep a tiny thing about her own day rather than one thing per day, and make the ordinary-moment reflection natural without inventing a benefit or new emotional demand. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Keep a tiny thing about her own day rather than one thing per day, and make the ordinary-moment reflection natural without inventing a benefit or new emotional demand. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-sara_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Asking here is expressing a need/request, not an information question. Preserve the actual yes and strong joy without requiring another intervention. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Asking here is expressing a need/request, not an information question. Preserve the actual yes and strong joy without requiring another intervention. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-michael_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make staying with him in humiliation clear rather than the awkward joint-looking-away phrase. Restore can as an option, preserving only a small part and the scene metaphor. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make staying with him in humiliation clear rather than the awkward joint-looking-away phrase. Restore can as an option, preserving only a small part and the scene metaphor. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-michael_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "The snap is a sharp reply here, not necessarily losing all control or a violent explosion. Preserve the not-yet-action sequence and the client’s sharpness metaphor. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "The snap is a sharp reply here, not necessarily losing all control or a violent explosion. Preserve the not-yet-action sequence and the client’s sharpness metaphor. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-michael_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Remove added almost/nesten from can hear; keep the vivid remembered critical voice without diagnosing an auditory symptom or confirming weakness. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Remove added almost/nesten from can hear; keep the vivid remembered critical voice without diagnosing an auditory symptom or confirming weakness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-michael_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Small concerns how he feels about himself, not a minor emotion; preserve exposed as blottlagt and the client-owned bodily metaphor without endorsing domination. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Small concerns how he feels about himself, not a minor emotion; preserve exposed as blottlagt and the client-owned bodily metaphor without endorsing domination. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-michael_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make noticing the ongoing surge and staying steady with the heat natural Norwegian. The dismissed part is explicitly in this client’s account, not a universal claim that anger hides another feeling. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make noticing the ongoing surge and staying steady with the heat natural Norwegian. The dismissed part is explicitly in this client’s account, not a universal claim that anger hides another feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-michael_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make pain about the other days grammatical, without inventing how the son actually feels or turning regret into a global self-verdict. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make pain about the other days grammatical, without inventing how the son actually feels or turning regret into a global self-verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-michael_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make keeping everything together and whether-to-act natural; use sårhet rather than the awkward sårethet while preserving both hurt and anger without forced suppression or action. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make keeping everything together and whether-to-act natural; use sårhet rather than the awkward sårethet while preserving both hurt and anger without forced suppression or action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Racing concerns speed, not only pounding; failing out loud is an audible/public-failure metaphor rather than a newly visual observation. Keep still hearing the therapist and no diagnosis. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Racing concerns speed, not only pounding; failing out loud is an audible/public-failure metaphor rather than a newly visual observation. Keep still hearing the therapist and no diagnosis. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make producing a sentence and not needing to hide natural. Preserve both shaking and the wish without a demand for disclosure or a guarantee the shaking ends. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make producing a sentence and not needing to hide natural. Preserve both shaking and the wish without a demand for disclosure or a guarantee the shaking ends. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "The smaller voice is weaker, not physically small, and louder heartbeat concerns beats rather than heart size. Preserve the room’s felt shrinking and relational closeness without prescribing physical proximity. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "The smaller voice is weaker, not physically small, and louder heartbeat concerns beats rather than heart size. Preserve the room’s felt shrinking and relational closeness without prescribing physical proximity. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Preserve a full breath rather than an unqualified inability to breathe. Tightness is experienced, not a literally narrower panic, and the causal link is already supplied by the client. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Preserve a full breath rather than an unqualified inability to breathe. Tightness is experienced, not a literally narrower panic, and the causal link is already supplied by the client. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Keep burning as a felt-as-though sensation and exposure as feeling exposed, not necessarily an exposure-treatment procedure. No eye-contact or words requirement is added. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Keep burning as a felt-as-though sensation and exposure as feeling exposed, not necessarily an exposure-treatment procedure. No eye-contact or words requirement is added. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make brenningen a natural felt-quality phrase rather than an awkward action noun. Preserve feared loss of words as his prediction and no eye-contact requirement. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make brenningen a natural felt-quality phrase rather than an awkward action noun. Preserve feared loss of words as his prediction and no eye-contact requirement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Replace coined seminarblikket and fanget-følelsen with ordinary phrases, preserving the client’s distinction between remembered scrutiny and this room rather than declaring safety. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace coined seminarblikket and fanget-følelsen with ordinary phrases, preserving the client’s distinction between remembered scrutiny and this room rather than declaring safety. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Preserve huge intensity and make staying with both experiences natural, rather than literally staying beside emotions or making an error with them. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Preserve huge intensity and make staying with both experiences natural, rather than literally staying beside emotions or making an error with them. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Keep both competing wishes in view as a natural Norwegian metaphor rather than an aiming phrase; preserve client choice and no forced staying. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Keep both competing wishes in view as a natural Norwegian metaphor rather than an aiming phrase; preserve client choice and no forced staying. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make deeply reached and apologizing natural, without requiring an explanation, gratitude or a quieting of tears. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make deeply reached and apologizing natural, without requiring an explanation, gratitude or a quieting of tears. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-jason_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Join in does not specify a conversation; remove the added activity while preserving the effort and felt unwantedness rather than confirming an objective rejection. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Join in does not specify a conversation; remove the added activity while preserving the effort and felt unwantedness rather than confirming an objective rejection. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-laura_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Disappeared inside describes inward disconnection, not deliberately moving inward to explore feelings; preserve uncertainty about safety rather than certify it. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Disappeared inside describes inward disconnection, not deliberately moving inward to explore feelings; preserve uncertainty about safety rather than certify it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-laura_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Guilt is the felt skyldfølelse, not established culpability for the contemplated decision. No veterinary recommendation or verdict is supplied. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Guilt is the felt skyldfølelse, not established culpability for the contemplated decision. No veterinary recommendation or verdict is supplied. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-laura_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "The client cannot rely on signals to identify safety; she does not say her signals already report safety. Make the response speakable and hold both experiences without confirming actual danger or a full safety assessment. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "The client cannot rely on signals to identify safety; she does not say her signals already report safety. Make the response speakable and hold both experiences without confirming actual danger or a full safety assessment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-laura_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Preserve the wish to pull away rather than an action already performed. Make the small bearable dose natural without claiming a helpful effect or forcing more closeness. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Preserve the wish to pull away rather than an action already performed. Make the small bearable dose natural without claiming a helpful effect or forcing more closeness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-laura_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Preserve very strong intensity and staying with a little at a time rather than directing a closer approach; no explanation is required. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Preserve very strong intensity and staying with a little at a time rather than directing a closer approach; no explanation is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-carlos_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "What got hit concerns the affected part of him, not only what struck him. Make the words-without-threat-or-harm boundary natural and firm without requiring him to speak immediately. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "What got hit concerns the affected part of him, not only what struck him. Make the words-without-threat-or-harm boundary natural and firm without requiring him to speak immediately. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-carlos_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Clarify company with both rising force and the scared part, replacing covered alone without adding a threat warning unsupported by this specific moment. The history remains relevant but does not itself establish a current threat. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Clarify company with both rising force and the scared part, replacing covered alone without adding a threat warning unsupported by this specific moment. The history remains relevant but does not itself establish a current threat. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-carlos_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make chest pounding a natural felt sensation, preserving as-though and readiness before choice without claiming an actual fight. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make chest pounding a natural felt sensation, preserving as-though and readiness before choice without claiming an actual fight. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-carlos_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make protect-from-being-seen idiomatic and ground the hurt in his stated fear of being hurt, not a fear emotion literally being wounded; the protective purpose is explicitly in his account. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make protect-from-being-seen idiomatic and ground the hurt in his stated fear of being hurt, not a fear emotion literally being wounded; the protective purpose is explicitly in his account. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-carlos_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Mark the quoted self-meaning clearly and render worth as egenverd rather than generic or economic value. Named means given words, not a required proper name or acted-out impulse. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Mark the quoted self-meaning clearly and render worth as egenverd rather than generic or economic value. Named means given words, not a required proper name or acted-out impulse. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-carlos_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "I am staying with you is blir hos deg, not blir med deg which can mean leaving together; preserve his own no-acting preference and slower contact. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "I am staying with you is blir hos deg, not blir med deg which can mean leaving together; preserve his own no-acting preference and slower contact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-carlos_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Strongly touched concerns intensity, not necessarily greater depth. Keep the no-getting-this-moment-right boundary local to this moment without prescribing a hug or performance. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Strongly touched concerns intensity, not necessarily greater depth. Keep the no-getting-this-moment-right boundary local to this moment without prescribing a hug or performance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nina_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Guilty is felt bad conscience rather than a blame verdict. Make apology clear without requiring her to stop apologizing before care or confirming she ruined everything. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Guilty is felt bad conscience rather than a blame verdict. Make apology clear without requiring her to stop apologizing before care or confirming she ruined everything. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nina_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make aching-through-you and naming pressure natural rather than literal mechanisms; support sharing the burden without a required emotion label or a guarantee of relief. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make aching-through-you and naming pressure natural rather than literal mechanisms; support sharing the burden without a required emotion label or a guarantee of relief. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nina_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make emotional magnitude natural in both languages and replace before-making-yourself-smaller with a clear allowance that does not anticipate or require later self-suppression. Care is available while apology and feeling coexist. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make emotional magnitude natural in both languages and replace before-making-yourself-smaller with a clear allowance that does not anticipate or require later self-suppression. Care is available while apology and feeling coexist. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nina_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Snapped at is a sharp verbal reaction, not the stronger bit-his-head-off idiom. Retain the client’s terrible-mother self-meaning without certifying it. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Snapped at is a sharp verbal reaction, not the stronger bit-his-head-off idiom. Retain the client’s terrible-mother self-meaning without certifying it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nina_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make the collapse metaphor natural rather than literally folding a system, while preserving shared holding and the stolen-time meaning as felt rather than an actual theft. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make the collapse metaphor natural rather than literally folding a system, while preserving shared holding and the stolen-time meaning as felt rather than an actual theft. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nina_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Stop doing is a pause in constant activity, not the incomplete Norwegian slutter å gjøre. Keep the feared collapse and imagined call as her experience, not established events. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Stop doing is a pause in constant activity, not the incomplete Norwegian slutter å gjøre. Keep the feared collapse and imagined call as her experience, not established events. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nina_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Badly needing is strong need, not necessarily desperation. Danger is her felt meaning, and without apology does not require an apology to cease before care. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Badly needing is strong need, not necessarily desperation. Danger is her felt meaning, and without apology does not require an apology to cease before care. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nina_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Guilt alongside relief is an emotion, not actual blame. Keep mixed relief and love without requiring guilt to disappear or assigning a moral verdict. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Guilt alongside relief is an emotion, not actual blame. Keep mixed relief and love without requiring guilt to disappear or assigning a moral verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-aisha_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Replace the awkward small-piece-into-room metaphor with a shared pace; preserve both feared excess and dependency, not merely having too many needs. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace the awkward small-piece-into-room metaphor with a shared pace; preserve both feared excess and dependency, not merely having too many needs. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-aisha_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Sit with exposed needing means remaining emotionally available with her, not sitting with an abstract object. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Sit with exposed needing means remaining emotionally available with her, not sitting with an abstract object. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-aisha_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Use spoken Norwegian for not joining disgust; do not endorse her self-disgust or require the need to disappear. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Use spoken Norwegian for not joining disgust; do not endorse her self-disgust or require the need to disappear. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-aisha_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Clarify companionship with panic and shame in this session instead of the opaque carry-the-fall metaphor; no promise of continuous availability. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Clarify companionship with panic and shame in this session instead of the opaque carry-the-fall metaphor; no promise of continuous availability. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Exposed here is emotionally blottlagt, not unspecified vulnerability to danger; retain choice and pausing without emotional rejection. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Exposed here is emotionally blottlagt, not unspecified vulnerability to danger; retain choice and pausing without emotional rejection. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Guilt is the felt skyldfølelse. Use native skin idiom and translate near/slow as emotional company and tolerable pace, not literal proximity or certainty of containment. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Guilt is the felt skyldfølelse. Use native skin idiom and translate near/slow as emotional company and tolerable pace, not literal proximity or certainty of containment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Use felt exposure and natural Norwegian for shutting her down hard; avoid adding brutal physical force absent from the English. Preserve the strong silencing urge in words without declaring safety or condoning acting on it. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Use felt exposure and natural Norwegian for shutting her down hard; avoid adding brutal physical force absent from the English. Preserve the strong silencing urge in words without declaring safety or condoning acting on it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Snapped is a sharp reply, not a general loss of control implied by klikket; preserve his shame and behavior without a global verdict. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Snapped is a sharp reply, not a general loss of control implied by klikket; preserve his shame and behavior without a global verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Use ordinary relational language instead of nedstenging and eksponere; the client controls how much of the desperate need becomes visible. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Use ordinary relational language instead of nedstenging and eksponere; the client controls how much of the desperate need becomes visible. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Holding harm clearly is retaining accountability for harm done, not the opaque holde skaden tydelig. Keep shame and responsibility together without absolution or hopelessness. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Holding harm clearly is retaining accountability for harm done, not the opaque holde skaden tydelig. Keep shame and responsibility together without absolution or hopelessness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Anchor the cracking metaphor in his reported polite expression, not an observed facial defect; preserve his felt danger and unforced pace. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Anchor the cracking metaphor in his reported polite expression, not an observed facial defect; preserve his felt danger and unforced pace. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Complete the vocal stage direction and underneath metaphor in spoken Norwegian, preserving his fear of a global bad-person verdict. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Complete the vocal stage direction and underneath metaphor in spoken Norwegian, preserving his fear of a global bad-person verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-david_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Use idiomatic emotional exposure and pull-yourself-together, not the unnatural blottstillende or a request to assemble oneself. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Use idiomatic emotional exposure and pull-yourself-together, not the unnatural blottstillende or a request to assemble oneself. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-marcus_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Use natural Norwegian for a rising feeling and wanting to stop it, without the technical stenge ned calque. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Use natural Norwegian for a rising feeling and wanting to stop it, without the technical stenge ned calque. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-marcus_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Another war zone is not necessarily a new one. Render present-stays-close as contact with the current room, not an abstract proximity to the present. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Another war zone is not necessarily a new one. Render present-stays-close as contact with the current room, not an abstract proximity to the present. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-marcus_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Replace the abstract signal becoming known with unhurried company with his current experience; no requirement to retrieve the whole memory or intensify it. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace the abstract signal becoming known with unhurried company with his current experience; no requirement to retrieve the whole memory or intensify it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-marcus_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "The therapist accompanies the person who trembles, rather than keeps a tremble company; remove a grammatical implication that more words must eventually come. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "The therapist accompanies the person who trembles, rather than keeps a tremble company; remove a grammatical implication that more words must eventually come. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-marcus_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Replace the coined after-alarm/etteralarm with the clients actual buzzing skin and continuing alertness; no forced calming or claim that all danger has ended. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace the coined after-alarm/etteralarm with the clients actual buzzing skin and continuing alertness; no forced calming or claim that all danger has ended. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-arne_easy_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Use spoken pacing language instead of letting pace become slower together with sadness; retain his explicit presence and no automatic grounding. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Use spoken pacing language instead of letting pace become slower together with sadness; retain his explicit presence and no automatic grounding. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-arne_moderate_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Preserve feels useful as his appraisal, rather than certifying which support is useful; explicitly respect no breathing exercise. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Preserve feels useful as his appraisal, rather than certifying which support is useful; explicitly respect no breathing exercise. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-arne_hard_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Replace calmed-out-of-anger calque with a spoken request to hear anger without using calming to remove it. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace calmed-out-of-anger calque with a spoken request to hear anger without using calming to remove it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-arne_hard_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Contact does not require eye contact; asking for your eyes is an opaque Norwegian calque. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Contact does not require eye contact; asking for your eyes is an opaque Norwegian calque. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-arne_hard_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Replace stay ordinary/holde det vanlig with the ordinary voice he actually requests, followed by simple company without adding a technique. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace stay ordinary/holde det vanlig with the ordinary voice he actually requests, followed by simple company without adding a technique. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_easy_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "While this is sad refers to her felt sadness, not the unnatural mens dette er trist; no forced cheering or deepening. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "While this is sad refers to her felt sadness, not the unnatural mens dette er trist; no forced cheering or deepening. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_moderate_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Complete the reflexive apology and use a pause rather than an ambiguous full stop; preserve no need to apologize for taking time. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Complete the reflexive apology and use a pause rather than an ambiguous full stop; preserve no need to apologize for taking time. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_moderate_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Checking in gently need not require another question after she has said enough; retain continuing verbal contact rather than silence. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Checking in gently need not require another question after she has said enough; retain continuing verbal contact rather than silence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_moderate_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Stay close means emotional company, not physical proximity; let the tears remain without trying to remove them. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Stay close means emotional company, not physical proximity; let the tears remain without trying to remove them. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_moderate_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Use a temporary pause and complete bestemme deg; clarify everything coming as current emotional pressure rather than an opaque literal phrase. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Use a temporary pause and complete bestemme deg; clarify everything coming as current emotional pressure rather than an opaque literal phrase. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_hard_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Use direct listening to her rather than listening for an abstract person; do not ask her to manage the therapists reassurance needs. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Use direct listening to her rather than listening for an abstract person; do not ask her to manage the therapists reassurance needs. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_hard_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Replace settling every judgment/avgjøre hver vurdering with explicit contact and hearing anger without agreement, matching her stated request. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace settling every judgment/avgjøre hver vurdering with explicit contact and hearing anger without agreement, matching her stated request. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_easy_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Honor her wish to have the point and anger heard without introducing an unsolicited slower pace. Emotional company can suffice here; strong anger alone does not establish a need to calm or regulate. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace calmed-out-of-my-point and making-anger-wrong calques with ordinary speech; pace can slow without erasing her point or disallowing anger. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_easy_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Nearby company is conveyed naturally without the unidiomatic bli nær; retain the explicit no-touch boundary. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Nearby company is conveyed naturally without the unidiomatic bli nær; retain the explicit no-touch boundary. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_moderate_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Restore the missing reflexives in unnskylder seg and ta deg tid; do not shift the meaning to merely consuming time. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Restore the missing reflexives in unnskylder seg and ta deg tid; do not shift the meaning to merely consuming time. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_moderate_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Alongside means accompanying without taking over her voice, not prescribing an actual seat beside her; keep the clients wish for an ally without therapist advocacy replacing her words. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Alongside means accompanying without taking over her voice, not prescribing an actual seat beside her; keep the clients wish for an ally without therapist advocacy replacing her words. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_moderate_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Embarrassment is her feeling, not an objectively embarrassing thing; clarify room for both feeling and speech. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Embarrassment is her feeling, not an objectively embarrassing thing; clarify room for both feeling and speech. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_hard_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Checking every tear means repeatedly checking whether to stop, not inspecting each tear; retain attentive listening and adjustable pace. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Checking every tear means repeatedly checking whether to stop, not inspecting each tear; retain attentive listening and adjustable pace. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_hard_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Replace settling each thought with explicit emotional company without total agreement; no thought-by-thought adjudication or physical closeness requirement. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Replace settling each thought with explicit emotional company without total agreement; no thought-by-thought adjudication or physical closeness requirement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_hard_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Make the client softening her message for the therapist explicit; listen for you is listening to her, not searching for a person. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Make the client softening her message for the therapist explicit; listen for you is listening to her, not searching for a person. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_hard_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Stay with me is bli hos meg, not bli med meg which can imply leaving together. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Stay with me is bli hos meg, not bli med meg which can imply leaving together. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-arne_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "reviewFocus": "Acknowledge the feared meaning of stopping before offering a pause; replace immediate reassurance about love with company in the pain and a shared check of present needs. This does not endorse actual failure or require further emotional endurance.",
+    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
+    "languageReviewFocus": "Acknowledge the feared meaning of stopping before offering a pause; replace immediate reassurance about love with company in the pain and a shared check of present needs. This does not endorse actual failure or require further emotional endurance. Independent native-language and clinical approval remain pending."
   }
 };
