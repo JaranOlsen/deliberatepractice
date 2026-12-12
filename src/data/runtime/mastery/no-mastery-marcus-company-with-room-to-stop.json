@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v21",
+  "revision": "2026-12-12-v22",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -102,8 +102,8 @@
         "respect_choice"
       ],
       "bridge": "Marcus sier at han gikk over til jobbprat fordi han begynte å gli bort.",
-      "prompt": "Respekter skiftet og vend tilbake til rommet nå.",
-      "text": "[Lavt] Gikk til jobbprat fordi jeg begynte å gli bort.",
+      "prompt": "Respekter skiftet og rett oppmerksomheten mot rommet dere er i.",
+      "text": "[Lavt] Gikk over til jobbprat fordi jeg begynte å gli bort.",
       "suggestion": "Vi kan la det forrige temaet ligge og vende tilbake til dette rommet. Du trenger ikke gå videre inn i det."
     },
     {

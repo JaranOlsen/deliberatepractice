@@ -3,7 +3,7 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-12-12-v21",
+  "revision": "2026-12-12-v22",
   "supportedLevels": [
     "easy"
   ],
@@ -100,10 +100,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "Et manusfestet mulig svar på gjetningen: Sara korrigerer og skifter så tema. Dette er ikke laget ut fra svaret ditt.",
+      "bridge": "Et mulig svar på gjetningen, skrevet på forhånd: Sara korrigerer og skifter så tema. Dette er ikke laget ut fra svaret ditt.",
       "prompt": "Ta imot korrigeringen og undersøk om hun vil bli ved sinnet.",
-      "text": "[Bestemt, så ser hun bort] Nei, jeg var ikke redd. Jeg var sint for at jeg fortsatte å si at det var greit. Uansett, søsteren min har mye som skjer denne uken—",
-      "suggestion": "Takk for at du korrigerer meg. Du var sint for at du sa at det var greit. Vil du at vi blir ved det sinnet før vi går videre til søsteren din?"
+      "text": "[Bestemt, så ser hun bort] Nei, jeg var ikke redd. Jeg var sint for at jeg fortsatte å si at det var greit. Uansett, søsteren min har mye på gang denne uken—",
+      "suggestion": "Takk for at du korrigerer meg. Du var sint for at du sa at det var greit. Vil du at vi skal bli ved det sinnet før vi snakker om søsteren din?"
     },
     {
       "id": "mastery_sara_evenings_09",

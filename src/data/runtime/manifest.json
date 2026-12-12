@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-12-v21",
+  "CONTENT_REVISION": "2026-12-12-v22",
   "CONTENT_UPDATED_AT": "2026-12-12",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v21",
+      "revision": "2026-12-12-v22",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2202,11 +2202,11 @@
       "empathic-refocusing": {
         "name": "Empatisk refokusering",
         "description": "Legg merke til når kontakten med en følelse blir svakere, og inviter tilbake til øyeblikket, med rom for klientens eget valg.",
-        "summary": "Legg merke til at samtalen beveger seg bort fra en følelse som var i ferd med å komme frem. Anerkjenn det klienten nå forteller om, og inviter deretter tilbake til det konkrete øyeblikket. En spøk, en praktisk bekymring eller et temaskifte kan ha flere betydninger. Undersøk før du antar at det er beskyttelse.\n\nTilby en liten, valgfri tilbakevending. Klienten kan ønske å fortsette med det nye temaet, senke tempoet eller stoppe. Refokusering skal støtte kontakt med opplevelsen, ikke terapeutens foretrukne agenda. Ta imot en korrigering hvis invitasjonen ikke passer, og følg det som er viktig for klienten.\n\nEn tilbakevending kan tilbys gjennom et spørsmål eller en tentativ speiling som henter den tidligere opplevelsen frem igjen. Et nytt spørsmål, et ordrett sitat eller en mer sårbar følelse er ikke alltid nødvendig. Vær presis: Å savne selskap er ikke nødvendigvis å savne én bestemt person, og å ønske at arbeidet blir lagt merke til, er ikke det samme som å ønske personlig oppmerksomhet. En tanke om en annens motiv eller en biologisk forklaring er fortsatt en mulig forståelse, ikke en fastslått årsak.\n\nNår klienten tydelig vil ta planen, tidslinjen, penger eller hvile først, følg den rekkefølgen uten å kreve ett følelsesord til eller enda en invitasjon tilbake. Når et spørsmål eller bilde ikke passet, legg det bort uten å kreve et bedre følelsessvar. En pause for å finne ord betyr ikke nødvendigvis at klienten går bort fra følelsen. Møt et direkte spørsmål om reaksjonen din med et ærlig, avgrenset svar; eksemplene krever ikke at du oppgir en følelse eller hensikt du ikke har. Aktuell frakobling eller bekymring for sikkerheten kan kreve mindre press innover og mer kontakt med rommet før en eventuell tilbakevending.\n\nVanlig glede kan legges merke til i sin egen størrelse og også få ligge. Omsorg krever ikke at en unnskyldning eller selvkritikk opphører først, og terapeuten trenger ikke delta i en senere dom om personen er patetisk, uinteressant eller takknemlig nok. Målet er et svar som passer her og nå, også når det riktige er å la være å refokusere.",
+        "summary": "Legg merke til at samtalen beveger seg bort fra en følelse som var i ferd med å komme frem. Anerkjenn det klienten nå forteller om, og inviter deretter tilbake til det konkrete øyeblikket. En spøk, en praktisk bekymring eller et temaskifte kan ha flere betydninger. Undersøk før du antar at det er beskyttelse.\n\nTilby en liten, valgfri tilbakevending. Klienten kan ønske å fortsette med det nye temaet, senke tempoet eller stoppe. Refokusering skal støtte kontakt med opplevelsen, ikke terapeutens foretrukne agenda. Ta imot en korrigering hvis invitasjonen ikke passer, og følg det som er viktig for klienten.\n\nEn tilbakevending kan tilbys gjennom et spørsmål eller en tentativ speiling som henter den tidligere opplevelsen frem igjen. Et nytt spørsmål, et ordrett sitat eller en mer sårbar følelse er ikke alltid nødvendig. Vær presis: Å savne selskap er ikke nødvendigvis å savne én bestemt person, og å ønske at arbeidet blir lagt merke til, er ikke det samme som å ønske personlig oppmerksomhet. En tanke om en annens motiv eller en biologisk forklaring er fortsatt en mulig forståelse, ikke en fastslått årsak.\n\nNår klienten tydelig vil ta planen, tidslinjen, penger eller hvile først, følg den rekkefølgen uten å kreve ett følelsesord til eller enda en invitasjon tilbake. Når et spørsmål eller bilde ikke passet, legg det bort uten å kreve et bedre følelsessvar. En pause for å finne ord betyr ikke nødvendigvis at klienten går bort fra følelsen. Møt et direkte spørsmål om reaksjonen din med et ærlig, avgrenset svar; eksemplene krever ikke at du oppgir en følelse eller hensikt du ikke har. Frakobling i øyeblikket eller bekymring for sikkerheten kan kreve mindre press mot indre opplevelser og mer kontakt her og nå før en eventuell tilbakevending.\n\nVanlig glede kan legges merke til i det omfanget klienten beskriver, og kan også få være uten mer utforskning. Omsorg krever ikke at en unnskyldning eller selvkritikk opphører først, og terapeuten trenger ikke delta i en senere dom om personen er patetisk, uinteressant eller takknemlig nok. Målet er et svar som passer her og nå, også når det riktige er å la være å refokusere.",
         "marker": "En følelse som kommer frem, viker for analyse, en spøk eller et annet tema. Det finnes nok holdepunkter til å undersøke om det forrige øyeblikket fortsatt er viktig.",
         "aim": "Hjelp klienten å velge om hen vil vende tilbake til et bestemt følelsesmessig øyeblikk, uten å skape skam eller overstyre et praktisk behov.",
-        "practiceFocus": "Vis til den konkrete opplevelsen når en tilbakevending passer; følg en tydelig prioritering, korrigering eller grense uten et nytt følelsessteg.",
-        "commonMiss": "Å gjøre et temaskifte til bevis på unnvikelse, be om enda en tilbakevending etter et tydelig valg, eller finne på følelsen eller hendelsen klienten skal tilbake til."
+        "practiceFocus": "Vis til den konkrete opplevelsen når en tilbakevending passer; følg en tydelig prioritering, korrigering eller grense uten først å kreve mer arbeid med følelsene.",
+        "commonMiss": "Å behandle et temaskifte som bevis på unnvikelse, presse på for enda en tilbakevending etter et tydelig valg, eller finne på følelsen eller hendelsen klienten skal tilbake til."
       },
       "consolidating-emotional-change": {
         "name": "Konsolidering av emosjonell endring",

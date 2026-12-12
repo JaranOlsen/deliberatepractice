@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T12:21:36.324Z",
-  "revision": "2026-12-12-v21",
+  "generatedAt": "2026-12-12T12:47:32.128Z",
+  "revision": "2026-12-12-v22",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",

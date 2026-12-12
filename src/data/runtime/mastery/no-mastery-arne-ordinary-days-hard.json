@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v21",
+  "revision": "2026-12-12-v22",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -108,7 +108,7 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "En sår følelse og et virkelig praktisk behov kommer sammen.",
+      "bridge": "En sår følelse og et reelt praktisk behov kommer frem samtidig.",
       "prompt": "Undersøk prioriteringen; å respektere det praktiske behovet kan være riktig svar.",
       "text": "[Stemmen blir mykere, så raskere] Jeg savner henne. Jeg vil også virkelig få ordnet dette skjemaet. Begge deler.",
       "suggestion": "Begge deler betyr noe. Vil du helst ta skjemaet først, med mulighet til å vende tilbake til savnet senere?"

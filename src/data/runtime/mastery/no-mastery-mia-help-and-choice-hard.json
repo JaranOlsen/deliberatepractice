@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v21",
+  "revision": "2026-12-12-v22",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -108,10 +108,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "En konkret forespørsel får prioritet foran å vende tilbake til det såre.",
+      "bridge": "En reell praktisk forespørsel får prioritet foran å vende tilbake til det såre.",
       "prompt": "Respekter retningen hun har valgt.",
-      "text": "[Bestemt] Jeg vet du vil tilbake til det såre. Jeg må få orden på selve forespørselen først.",
-      "suggestion": "Vi følger forespørselen. Vi kan la det såre ligge uten å gjøre det valget til et problem."
+      "text": "[Bestemt] Jeg vet du vil tilbake til det såre. Jeg trenger å få orden på selve forespørselen først.",
+      "suggestion": "Vi ser på selve forespørselen først. Vi kan la det såre ligge uten å gjøre det valget til et problem."
     },
     {
       "id": "mastery_mia_hard_09",

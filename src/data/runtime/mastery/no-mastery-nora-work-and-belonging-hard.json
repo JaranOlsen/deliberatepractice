@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v21",
+  "revision": "2026-12-12-v22",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -110,7 +110,7 @@
       ],
       "bridge": "Praktisk støtte får nå prioritet foran å gå tilbake til det såre.",
       "prompt": "Respekter retningen hun velger.",
-      "text": "[Bestemt] Jeg må velge praktisk støtte før vi går tilbake til det såre.",
+      "text": "[Bestemt] Jeg trenger å velge praktisk støtte før vi går tilbake til det såre.",
       "suggestion": "Vi følger det. Å gå tilbake til det såre trenger ikke komme først."
     },
     {

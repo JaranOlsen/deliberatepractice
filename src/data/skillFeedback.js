@@ -144,12 +144,12 @@ Object.assign(SKILL_FEEDBACK, {
   },
   "no": {
     "cues": [
-      "Knytt en valgfri tilbakevending eller tentativ speiling til den faktiske opplevelsen, uten å tillegge et beskyttende motiv.",
-      "Følg en tydelig prioritering, korrigering eller grense uten et nytt følelsessteg først."
+      "Knytt en valgfri tilbakevending eller tentativ speiling til den faktiske opplevelsen, uten å anta at klienten skifter fokus for å beskytte seg.",
+      "Følg en tydelig prioritering, korrigering eller grense uten først å kreve mer arbeid med følelsene."
     ],
     "selfCues": [
       "Bevarte jeg den konkrete opplevelsen og klientens valg nå?",
-      "Lot jeg et nei, et praktisk behov først eller en korrigering være nok?"
+      "Lot jeg et nei, et ønske om å ta det praktiske først eller en korrigering være nok?"
     ],
     "middle": "Finner en tidligere opplevelse, men antar årsaken eller presser på for en tilbakevending til tross for klientens valgte retning.",
     "high": "Tilbyr en konkret tilbakevending eller tentativ speiling når det passer, eller følger klientens tydelige prioritering, korrigering, behov for kontakt eller grense. Et nytt spørsmål, en dypere følelse eller ett følelsesord til er ikke nødvendig.",
