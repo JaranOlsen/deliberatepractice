@@ -99,7 +99,7 @@ export const MIA_EASY = {
   ['[Distant] When I spoke about the painting, they stopped and listened.','Is it like your voice found room in that moment?','[På avstand] Da jeg snakket om maleriet, stoppet de og lyttet.','Er det som om stemmen din fikk rom i det øyeblikket?']
  ],
  'staying-in-contact-intense-affect':[
-  ['[Crying] I’m so sad. Please don’t try to cheer me up.','I won’t rush to cheer you up. I can stay with you while this is sad.','[Gråter] Jeg er så trist. Ikke prøv å muntre meg opp.','Jeg skal ikke skynde meg å muntre deg opp. Jeg kan være her med deg mens dette er trist.'],
+  ['[Crying] I’m so sad. Please don’t try to cheer me up.','I won’t rush to cheer you up. I can stay with you while this is sad.','[Gråter] Jeg er så trist. Ikke prøv å muntre meg opp.','Jeg skal ikke skynde meg å muntre deg opp. Jeg kan være her med deg mens du kjenner på tristheten.'],
   ['[Voice shaking] I’m angry. I’m here, I just need a moment.','Take that moment. I’m here, and we don’t need to go further yet.','[Skjelvende stemme] Jeg er sint. Jeg er her, jeg trenger bare et øyeblikk.','Ta det øyeblikket. Jeg er her, og vi trenger ikke gå videre ennå.'],
   ['[Tearful] I can talk, but more slowly.','We can slow down. You don’t need to keep up with any pace of mine.','[Med tårer] Jeg kan snakke, men saktere.','Vi kan senke tempoet. Du trenger ikke følge noe tempo jeg setter.'],
   ['[Crying] I want you to hear me, not ask more questions right now.','I’m listening. We can leave the questions and stay with what you’ve said.','[Gråter] Jeg vil at du hører meg, ikke stiller flere spørsmål akkurat nå.','Jeg lytter. Vi kan la spørsmålene ligge og bli ved det du har sagt.'],

@@ -85,7 +85,7 @@ const curriculum = [
   'Jeg er her og lytter. Det er plass til sinnet mens du snakker langsomt.', 'Du er for sint til å fortsette. Vi må slutte å snakke om dette nå.'],
  ['positive-intensity','staying-in-contact-intense-affect','case-sara','12',
   'There is so much joy in being able to ask and hear her yes. I am here with you in that.', 'Calm down. Strong emotions are dangerous, even when you feel happy.',
-  'Det er så mye glede i å kunne spørre og høre at hun sier ja. Jeg er her med deg i det.', 'Ro deg ned. Sterke følelser er farlige, også når du er glad.'],
+  "Det er så mye glede i å kunne be om selskap og høre at hun sier ja. Jeg er her med deg i det.", 'Ro deg ned. Sterke følelser er farlige, også når du er glad.'],
  ['regulation-when-contact-is-fading','staying-in-contact-intense-affect','case-sara','07',
   'I am here, and you are feeling farther away. Let us pause the story. If you can, look around the room with me and tell me whether that helps you feel more here.', 'Go further into the pain. The more distant you feel, the better this is working.',
   'Jeg er her, og du kjenner deg lenger borte. Vi stopper fortellingen litt. Hvis du kan, se deg rundt i rommet sammen med meg og si om det hjelper deg å kjenne deg mer til stede.', 'Gå lenger inn i smerten. Jo fjernere du føler deg, desto bedre virker dette.'],

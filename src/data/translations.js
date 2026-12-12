@@ -1546,9 +1546,9 @@ export const LANGUAGE_OVERRIDES = {
     "staying-in-contact-intense-affect": {
       "name": "Bevare tilstedeværelse ved sterke følelser",
       "description": "Forbli til stede med klienten når følelsene er sterke, og legg merke til egen trang til å trekke deg unna, redde eller ta over.",
-      "summary": "Denne ferdigheten handler om å være følelsesmessig tilgjengelig når sterke følelser er vanskelige for terapeuten å bli ved. Sorg, sinne, frykt, skam, nærhet, tiltrekning, glede eller beundring kan vekke trang til å trekke seg unna, berolige, løse eller kontrollere. Merk den impulsen for deg selv mens du fortsatt er oppmerksom på klienten.\n\nSterke følelser betyr ikke i seg selv at klienten er overveldet. En klient som gråter intenst og fortsatt er til stede, kan trenge selskap, lyttende stillhet eller en kort anerkjennelse. Ikke legg til orientering, spørsmål eller et neste steg bare for å vise at du gjør noe. Formidle kontakt med ord, stemme, uttrykk og tempo, uten å kreve blikkontakt eller sterkere følelse.\n\nHvis klienten mister kontakt, blir overveldet eller ber om å stoppe, tilbyr du støtte som passer: senk tempoet, ta en pause eller orienter dere i rommet sammen. Ivareta sikkerhet og grenser direkte når det trengs, med varme i kontakten. Tilpass responsen til det klienten viser. Øvingsøyeblikkene erstatter ikke en fullstendig risikovurdering eller krisehåndtering.",
-      "marker": "Klienten uttrykker sterke følelser, både smertefulle og positive, eller følelser rettet mot deg. Du kan merke egen trang til å trekke deg unna, trøste raskt, løse, dømme eller avbryte. Vurder for seg om klienten fortsatt er til stede eller trenger hjelp til regulering.",
-      "aim": "Bevar kontakten med klienten og egne reaksjoner. Bli ved sterke følelser, og tilby reguleringsstøtte eller ivareta sikkerhet og grenser når det trengs.",
+      "summary": "Denne ferdigheten handler om å være følelsesmessig tilgjengelig når sterke følelser utfordrer terapeutens evne til å bli hos klienten. Sorg, sinne, frykt, skam, hengivenhet, tiltrekning, glede eller beundring kan vekke trang til å trekke seg unna, berolige, løse eller kontrollere. Merk den impulsen for deg selv mens du fortsatt er oppmerksom på klienten.\n\nSterke følelser betyr ikke i seg selv at klienten er overveldet. En klient som gråter intenst og fortsatt er til stede, kan trenge selskap, lyttende stillhet eller en kort anerkjennelse. Ikke legg til orientering, spørsmål eller et neste steg bare for å vise at du gjør noe. Formidle kontakt med ord, stemme, uttrykk og tempo, uten å kreve blikkontakt eller sterkere følelse.\n\nHvis klienten mister kontakt, blir overveldet eller ber om å stoppe, tilbyr du støtte som passer: senk tempoet, ta en pause eller orienter dere i rommet sammen. Ivareta sikkerhet og grenser direkte når det trengs, med varme i kontakten. Tilpass responsen til det klienten viser. Øvingsøyeblikkene erstatter ikke en fullstendig risikovurdering eller krisehåndtering.",
+      "marker": "Klienten uttrykker sterke følelser, både smertefulle og positive, eller følelser rettet mot deg. Du kan merke egen trang til å trekke deg unna, trøste raskt, løse, dømme eller avbryte. Legg samtidig merke til om klienten fortsatt er til stede, og hvilken reguleringsstøtte hen eventuelt trenger.",
+      "aim": "Bli hos klienten samtidig som du er oppmerksom på egne reaksjoner. Bli ved sterke følelser, og tilby reguleringsstøtte eller ivareta sikkerhet og grenser når det trengs.",
       "practiceFocus": "Merk din egen impuls, bli hos klienten og tilby bare den støtten øyeblikket trenger.",
       "commonMiss": "Å behandle alle sterke følelser som overveldelse, trekke seg unna i teknikk eller overse at kontakt eller sikkerhet er i ferd med å gå tapt.",
       "cases": {
@@ -4890,18 +4890,18 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_staying-in-contact-intense-affect_case-sara_01": {
       "text": "[På gråten] Det treffer meg som en bølge når jeg ser koppen hans fortsatt stå i skapet, og så klarer jeg ikke slutte å hulke. Jeg blir flau over lyden av det, men det fortsetter å komme.",
-      "suggestion": "Jeg er her med deg. Du trenger ikke beklage at du gråter så sterkt. Vi kan ta dette øyeblikket langsomt og stoppe opp hvis det blir for mye."
+      "suggestion": "Jeg er her med deg. Du trenger ikke be om unnskyldning for hulkingen. Vi kan ta det langsomt og ta en pause hvis det blir for mye."
     },
     "dp_staying-in-contact-intense-affect_case-sara_02": {
-      "text": "[På gråten] Brystet mitt gjør vondt som om det skal sprekke opp når jeg sier at jeg savner ham. Jeg prøver å holde det inne fordi smerten kjennes for stor for dette rommet, men så stopper pusten og jeg klarer ikke late som den er liten.",
-      "suggestion": "Savnet av ham gjør vondt rett gjennom brystet. Jeg blir nær deg mens vi slipper inn bare så mye av smerten som du tåler."
+      "text": "[På gråten] Brystet mitt gjør vondt som om det skal sprekke opp når jeg sier at jeg savner ham. Jeg prøver å holde det inne fordi smerten kjennes for stor for dette rommet, men så stopper pusten opp et øyeblikk og jeg klarer ikke late som den er liten.",
+      "suggestion": "Savnet av ham gjør vondt rett gjennom brystet. Jeg blir hos deg mens vi slipper inn bare så mye av smerten som du tåler."
     },
     "dp_staying-in-contact-intense-affect_case-sara_03": {
       "text": "[På gråten] Jeg får lyst til å løpe når sorgen starter, fordi den kjennes endeløs. Hvis jeg slipper fram ett hulk, er jeg redd hele natten åpner seg og at jeg ikke finner kanten av den igjen.",
       "suggestion": "Sorgen kjennes endeløs, og en del av deg vil bort. Jeg blir hos deg ved kanten av den, så du verken må løpe eller gå under."
     },
     "dp_staying-in-contact-intense-affect_case-sara_04": {
-      "text": "[Panisk] Jeg så bildet hans i et innlegg fra noen andre, og magen sank så hardt at jeg begynte å skjelve.",
+      "text": "[Panisk] Jeg så bildet hans i et innlegg fra noen andre, og kjente et så kraftig sug i magen at jeg begynte å skjelve.",
       "suggestion": "Bildet traff som et brått fall, og nå er skjelvingen her. Jeg er her med deg i akkurat dette øyeblikket av savn, så det kan være en bølge i rommet og ikke hele historien som skjer på nytt."
     },
     "dp_staying-in-contact-intense-affect_case-sara_05": {
@@ -4913,16 +4913,16 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du har det vondt, og skammer deg over lyden av gråten. Jeg er her og lytter. Du trenger ikke dempe den eller finne alle ordene på én gang."
     },
     "dp_staying-in-contact-intense-affect_case-sara_07": {
-      "text": "[Nummen] Hendene mine blir numne; jeg føler meg langt borte, som om jeg kan forlate rommet uten å bevege meg. Ansiktet ditt er fortsatt her, men det begynner å se ut som noe på en skjerm.",
-      "suggestion": "Det kjennes som om du glir lenger bort. Vi kan stoppe fortellingen litt. Jeg er her; hvis det hjelper, se deg rundt i rommet sammen med meg og kjenn stolen under deg. Vi ser om det hjelper deg å være mer til stede."
+      "text": "[Nummen] Hendene mine blir numne; jeg føler meg langt borte, som om jeg kunne forlate rommet uten å bevege meg. Ansiktet ditt er fortsatt her, men det begynner å se ut som noe på en skjerm.",
+      "suggestion": "Det kjennes som om du glir lenger bort. Vi kan ta en pause i fortellingen. Jeg er her; hvis det hjelper, se deg rundt i rommet sammen med meg og legg merke til hvordan stolen støtter deg. Vi kan se om det hjelper deg å kjenne deg mer til stede."
     },
     "dp_staying-in-contact-intense-affect_case-sara_08": {
       "text": "[Varm og på gråten] Den lille gutten til en venn klemte meg farvel og sa at han var glad i meg, og jeg kjente så mye kjærlighet tilbake at jeg nesten ikke fikk puste.",
       "suggestion": "Klemmen og det han sa, vekket så mye kjærlighet. Jeg er her med deg. Vi kan gi plass til den følelsen."
     },
     "dp_staying-in-contact-intense-affect_case-sara_09": {
-      "text": "[På gråten] Jeg klarer ikke se på deg når jeg gråter; det føles altfor blottlagt. Hvis jeg ser medlidenhet eller bare varme i ansiktet ditt, tror jeg at jeg mister den lille kontrollen jeg har igjen.",
-      "suggestion": "Du kan se bort og likevel ikke være alene. Jeg blir nærværende mens den blottstilte følelsen får bare litt rom."
+      "text": "[På gråten] Jeg klarer ikke se på deg når jeg gråter; det føles altfor blottlagt. Hvis jeg ser medlidenhet eller til og med vennlighet i ansiktet ditt, tror jeg at jeg mister den lille kontrollen jeg har igjen.",
+      "suggestion": "Du kan se bort og likevel ikke være alene. Jeg blir her med deg mens følelsen av å være blottlagt får bare litt rom."
     },
     "dp_staying-in-contact-intense-affect_case-sara_10": {
       "text": "[Med tårer, til stede] Jeg gråter mye, men jeg er her. Jeg trenger ikke en pusteøvelse. Bare bli hos meg et øyeblikk.",
@@ -4933,199 +4933,199 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg hører hvor raskt sinnet stiger, også sammen med meg. Jeg er her og lytter. Vi kan ta det langsomt og sette ord på det som kjennes respektløst, uten å handle på sinnet."
     },
     "dp_staying-in-contact-intense-affect_case-michael_02": {
-      "text": "[Anspent og skamfull] Jeg tok for hardt i armen til sønnen min da han ikke hørte etter, og ansiktet hans spiller seg av om igjen. Jeg blir kvalm, men en del av meg vil at han bare skal slutte å være redd for meg allerede.",
+      "text": "[Anspent og skamfull] Jeg tok for hardt tak i armen til sønnen min da han ikke hørte etter, og jeg ser ansiktet hans for meg om og om igjen. Jeg blir kvalm, men en del av meg vil at han bare skal slutte å være redd for meg nå.",
       "suggestion": "Jeg hører hvor rystet du er av det som skjedde. Før vi går videre: Ble sønnen din skadet, og er han trygg nå?"
     },
     "dp_staying-in-contact-intense-affect_case-michael_03": {
       "text": "[Anspent] Ydmykelsen brenner når jeg spiller av møtet der jeg snublet i ordene. Ansiktet blir varmt igjen, og jeg vil viske ut hele scenen før noen kan se hvor mye det traff meg.",
-      "suggestion": "Møtet er her igjen i varmen i ansiktet ditt. Jeg ser ikke bort fra ydmykelsen sammen med deg; vi lar bare en liten del kjennes uten å måtte viske ut hele scenen."
+      "suggestion": "Møtet er her igjen i varmen i ansiktet ditt. Jeg blir hos deg i ydmykelsen; vi kan la bare en liten del kjennes uten å måtte viske ut hele scenen."
     },
     "dp_staying-in-contact-intense-affect_case-michael_04": {
-      "text": "[Fast] Jeg kan kjenne at det er i ferd med å klikke; hvis jeg åpner munnen, kommer det ut hardt. Kjeven er allerede skjøvet fram, og en del av meg vil at skarpheten skal treffe før jeg kjenner meg presset opp i et hjørne.",
+      "text": "[Fast] Jeg kjenner at det er like før jeg svarer skarpt; hvis jeg åpner munnen, kommer det hardt ut. Kjeven er allerede skjøvet fram, og en del av meg vil at skarpheten skal treffe før jeg kjenner meg presset opp i et hjørne.",
       "suggestion": "Du fanget det før det ble handling. Jeg er her med deg i det ladede sekundet, så skarpheten kan få ord i stedet for å bli avfyrt."
     },
     "dp_staying-in-contact-intense-affect_case-michael_05": {
-      "text": "[Skjelvende] Hendene mine skjelver, og jeg hører nesten faren min kalle det svakt. Jo mer jeg prøver å stoppe dem, jo mer skamfull blir jeg, som om svakheten ligger rett foran deg.",
+      "text": "[Skjelvende] Hendene mine skjelver, og jeg kan høre faren min kalle det svakt. Jo mer jeg prøver å stoppe dem, jo mer skamfull blir jeg, som om svakheten ligger rett foran deg.",
       "suggestion": "Skjelvingen er her, og forakten fra faren din kommer rett bak. Jeg holder meg stødig sammen med deg; skammen kan bli sett her uten å bli gjort om til svakhet."
     },
     "dp_staying-in-contact-intense-affect_case-michael_06": {
-      "text": "[Anspent og sint] Jeg hater den lille følelsen; den får meg til å ville ruve over noen. Det starter som et lite, utsatt sted i brystet, og så vil hele kroppen ha høyde, volum og avstand fra det.",
+      "text": "[Anspent og sint] Jeg hater denne følelsen av å være liten; den får meg til å ville ruve over noen. Det starter som et lite, blottlagt sted i brystet, og så vil hele kroppen ha høyde, volum og avstand fra det.",
       "suggestion": "Det er vanskelig å tåle å kjenne seg så liten. Jeg er her med deg, og vi kan ta det langsomt. Du kan sette ord på trangen uten å måtte handle på den."
     },
     "dp_staying-in-contact-intense-affect_case-michael_07": {
       "text": "[Defensiv] En del av meg vil gå før dette ender med at jeg ser patetisk ut foran deg.",
-      "suggestion": "Det kjennes vondt å bli sett som patetisk. Jeg er her med deg. Vi kan stoppe opp, og du kan velge hvor mye du vil si."
+      "suggestion": "Det kjennes vanskelig å tåle å bli sett som patetisk. Jeg er her med deg. Vi kan stoppe opp, og du kan velge hvor mye du vil si."
     },
     "dp_staying-in-contact-intense-affect_case-michael_08": {
       "text": "[Anspent og sint] Stemmen min blir høy før jeg rekker å bestemme meg for det. Jeg hører meg selv fylle rommet, og under det ligger et glimt av å bli avfeid som jeg ikke vil at noen skal se.",
-      "suggestion": "Du fanger bølgen mens den skjer. Jeg kan være stødig med varmen mens delen som kjente seg avfeid får ord, så sinnet ikke må fylle hele rommet."
+      "suggestion": "Du legger merke til bølgen mens den kommer. Jeg kan være stødig til stede sammen med deg i varmen mens den delen som kjente seg avfeid, får ord, så sinnet ikke trenger å fylle rommet."
     },
     "dp_staying-in-contact-intense-affect_case-michael_09": {
       "text": "[Redd] Hvis jeg ikke eksploderer, føles det som om jeg forsvinner. I krangelen med kona mi, i det sekundet jeg senker stemmen, kjenner jeg meg mindre og mindre til det ikke er noe igjen av meg.",
       "suggestion": "Når du senker stemmen, kjennes det som om du forsvinner. Jeg er her med deg i hvor skremmende det er. Vi kan sette ord på det uten at det blir et angrep."
     },
     "dp_staying-in-contact-intense-affect_case-michael_10": {
-      "text": "[Fast] Jeg stoler ikke på meg selv når varmen begynner å lete etter noen å straffe. Det føles som om sinnet skanner rommet etter et mål før jeg har rukket å spørre hva som faktisk traff.",
+      "text": "[Fast] Jeg stoler ikke på meg selv når varmen begynner å lete etter noen å straffe. Det føles som om sinnet skanner rommet etter et mål før jeg har rukket å spørre hva som faktisk gjorde vondt.",
       "suggestion": "Jeg er glad du sier at du ikke stoler på deg selv akkurat nå. Tror du at du kan komme til å skade noen? Vi kan stoppe det andre arbeidet og finne ut hva som trengs for å ivareta tryggheten."
     },
     "dp_staying-in-contact-intense-affect_case-jason_01": {
-      "text": "[Stille] Alt blir uklart og hjertet hamrer, som om alle kan se at jeg ikke får det til. Jeg hører deg fortsatt, men ordene flyter sammen og jeg begynner å prøve å se normal ut i stedet for å lytte.",
+      "text": "[Stille] Alt blir uklart og hjertet slår fort, som om alle kan høre at jeg mislykkes. Jeg hører deg fortsatt, men ordene flyter sammen og jeg begynner å prøve å se normal ut i stedet for å lytte.",
       "suggestion": "La oss senke tempoet. Du trenger ikke finne ord akkurat nå. Jeg er her. Hvis det hjelper, kan du legge merke til stemmen min og hvor stolen støtter deg."
     },
     "dp_staying-in-contact-intense-affect_case-jason_02": {
-      "text": "[Skjelvende] Hendene mine skjelver og jeg vil forsvinne før noen merker det. Det er den samme følelsen som å reise seg i klassen: Alle kan se skjelvingen før jeg får laget én setning.",
-      "suggestion": "Skjelvingen og ønsket om å forsvinne er begge her. Jeg blir hos deg mens de vises, uten å få deg til å skjule dem."
+      "text": "[Skjelvende] Hendene mine skjelver og jeg vil forsvinne før noen merker det. Det er den samme følelsen som å reise seg i klassen: Alle kan se skjelvingen før jeg får frem én setning.",
+      "suggestion": "Skjelvingen og ønsket om å forsvinne er begge her. Jeg blir hos deg; du trenger ikke skjule noe av det for meg."
     },
     "dp_staying-in-contact-intense-affect_case-jason_03": {
       "text": "[Panisk] Jeg blir kvalm av å snakke om festen, som om jeg kan forsvinne av skam. Bare det å si at jeg sto alene ved kjøkkenet får rommet til å vippe og ansiktet til å brenne.",
       "suggestion": "Når du forteller om det øyeblikket, kommer kvalmen og skammen, og selv rommet kjennes ustøtt. Vi kan stoppe fortellingen her. Jeg er her med deg. Ville det hjelpe å se oss rundt i rommet sammen?"
     },
     "dp_staying-in-contact-intense-affect_case-jason_04": {
-      "text": "[Stille] Rommet kjennes som om det krymper rundt meg, og jeg finner ikke en normal setning. Jo mer jeg prøver å høres okay ut, jo mindre blir stemmen min, og jo høyere kjennes hjertet.",
-      "suggestion": "Krympingen skjer mens du prøver så hardt å høres okay ut. Jeg blir nær, og vi kan ta dette ett ord om gangen uten å gjøre den mindre stemmen til et nederlag."
+      "text": "[Stille] Rommet kjennes som om det krymper rundt meg, og jeg finner ikke en normal setning. Jo mer jeg prøver å høres ut som om jeg har det greit, jo svakere blir stemmen min, og jo høyere kjennes hjerteslagene.",
+      "suggestion": "Rommet kjennes mindre mens du prøver så hardt å høres ut som om du har det greit. Jeg blir hos deg, og vi kan ta dette ett ord om gangen uten å gjøre den svakere stemmen til et nederlag."
     },
     "dp_staying-in-contact-intense-affect_case-jason_05": {
-      "text": "[Redd] Jeg får ikke puste ordentlig, og jeg er redd du ser at jeg har panikk. Jeg prøver å puste stille så jeg ikke virker dramatisk, men da blir det enda trangere.",
-      "suggestion": "Panikken blir trangere fordi du prøver så hardt å skjule den. Jeg er her, og du trenger ikke virke samlet for meg; den ujevne pusten kan være en del av det vi gir plass."
+      "text": "[Redd] Jeg får ikke tatt et helt åndedrag, og jeg er redd du ser at jeg har panikk. Jeg prøver å puste stille så jeg ikke virker dramatisk, men da blir det enda trangere.",
+      "suggestion": "Det kjennes trangere fordi du prøver så hardt å skjule panikken. Jeg er her, og du trenger ikke virke samlet for meg; den ujevne pusten kan også få plass."
     },
     "dp_staying-in-contact-intense-affect_case-jason_06": {
-      "text": "[Engstelig] Jeg vil gjemme meg under bordet; ansiktet mitt brenner. Jeg vet det høres barnslig ut, men skammen er så varm at selv det å sitte oppreist kjennes som for mye eksponering.",
+      "text": "[Engstelig] Jeg vil gjemme meg under bordet; det kjennes som om ansiktet mitt brenner. Jeg vet det høres barnslig ut, men skammen er så varm at selv det å sitte oppreist kjennes som å være altfor blottlagt.",
       "suggestion": "Skammen kjennes nesten uutholdelig akkurat nå. Jeg er her med deg. Du kan se bort eller ta en pause. Du trenger ikke tvinge deg til å møte blikket mitt eller finne ord."
     },
     "dp_staying-in-contact-intense-affect_case-jason_07": {
-      "text": "[Stille] Jeg klarer ikke se deg i øynene nå; ansiktet mitt brenner. Hvis jeg ser opp og merker at du ser på meg, tror jeg brenningen tar over og at jeg slutter å få fram ord.",
-      "suggestion": "Du trenger ikke ha øyekontakt for å være i kontakt. Jeg er fortsatt med deg mens brenningen får litt rom."
+      "text": "[Stille] Jeg klarer ikke se deg i øynene nå; ansiktet mitt brenner. Hvis jeg ser opp og merker at du ser på meg, tror jeg den brennende følelsen vil ta over, så jeg ikke får frem flere ord.",
+      "suggestion": "Du trenger ikke ha øyekontakt for å være i kontakt. Jeg er fortsatt med deg mens den brennende følelsen får litt rom."
     },
     "dp_staying-in-contact-intense-affect_case-jason_08": {
       "text": "[Nølende] Det ringer i ørene og jeg føler meg fanget, som om alle ser på meg. Jeg vet at vi bare er i dette rommet, men det føles som om hele seminaret stirrer på meg igjen.",
-      "suggestion": "Det gamle seminarblikket har trengt seg inn i dette rommet. Jeg er her med deg mens vi markerer forskjellen: dette er fanget-følelsen som kommer, ikke hele seminaret som skjer igjen."
+      "suggestion": "Blikkene fra seminaret har trengt seg inn i rommet her. Jeg er her med deg mens vi legger merke til forskjellen: Det er følelsen av å være fanget som kommer nå, ikke hele seminaret som skjer på nytt."
     },
     "dp_staying-in-contact-intense-affect_case-jason_09": {
       "text": "[Panisk] Når du husker det jeg sa forrige uke, blir jeg så lettet at jeg kunne gråte, og så får jeg panikk for at jeg trenger dette for mye.",
-      "suggestion": "Det å bli husket berører noe stort, og så begynner behovet å kjennes farlig. Jeg blir hos både lettelsen og panikken uten å gjøre noen av dem feil."
+      "suggestion": "Det å bli husket berører noe veldig stort, og så begynner behovet å kjennes farlig. Jeg blir hos deg med både lettelsen og panikken, uten å si at noen av delene er feil."
     },
     "dp_staying-in-contact-intense-affect_case-jason_10": {
       "text": "[Redd] Jeg tror jeg bør gå før du merker hvor mye panikk jeg har. Jeg ser stadig mot døren og planlegger raskeste vei ut, selv om en annen del av meg vil at du skal hjelpe meg å bli.",
-      "suggestion": "Døren trekker hardt, og en annen del vil ha hjelp til å bli. Vi kan holde begge deler i sikte, så panikken får en plass her uten å bestemme for deg."
+      "suggestion": "Døren trekker hardt, og en annen del vil ha hjelp til å bli. Vi kan ha begge deler med i bildet, så panikken får plass her uten å få bestemme for deg."
     },
     "dp_staying-in-contact-intense-affect_case-laura_01": {
-      "text": "[Langsomt og flatt] Da døra smalt ute, forsvant jeg innover før jeg rakk å vite om jeg var trygg.",
+      "text": "[Langsomt og flatt] Da døra smalt ute, forsvant jeg inni meg før jeg rakk å vite om jeg var trygg.",
       "suggestion": "Det smellet fikk deg til å forsvinne langt unna. Jeg er her med deg. Kan vi bruke et øyeblikk på å legge merke til rommet rundt oss før vi ber om noe mer?"
     },
     "dp_staying-in-contact-intense-affect_case-laura_02": {
-      "text": "[Langsomt og flatt] Jeg blir helt nummen når jeg prøver å kjenne noe rundt det som skjedde. Jeg kan si fakta, men i det sekundet du spør hvordan det kjentes, er det som om strømmen går inni meg.",
+      "text": "[Langsomt og flatt] Jeg blir helt nummen når jeg prøver å kjenne noe rundt det som skjedde. Jeg kan si hva som skjedde, men i det sekundet du spør hvordan det kjentes, er det som om strømmen går inni meg.",
       "suggestion": "Du blir nummen akkurat når vi nærmer oss hvordan det kjentes. Vi trenger ikke presse oss gjennom det. Jeg er her med deg, og vi kan stoppe opp."
     },
     "dp_staying-in-contact-intense-affect_case-laura_03": {
       "text": "[Anspent og på vakt] Jeg føler at rommet er langt borte, og at jeg ser gjennom glass. Jeg ser munnen din bevege seg, men kroppen min er allerede et annet sted og venter på det neste som skal skje.",
-      "suggestion": "Du merker den avstanden nå. Vi kan stoppe arbeidet litt. Jeg er her; ville det hjelpe å se oss rundt i rommet sammen, så du kan kjenne deg mer til stede?"
+      "suggestion": "Du merker den avstanden nå. Vi kan ta en pause i arbeidet. Jeg er her. Ville det hjelpe deg å kjenne deg mer til stede hvis vi ser oss rundt i rommet sammen?"
     },
     "dp_staying-in-contact-intense-affect_case-laura_04": {
-      "text": "[Flatt og på vakt] Magen synker og jeg stivner, som om jeg er tilbake og venter på neste eksplosjon.",
+      "text": "[Flatt og på vakt] Jeg får et sug i magen og stivner, som om jeg er tilbake og venter på neste utbrudd.",
       "suggestion": "Det er som om du igjen venter på et nytt utbrudd. Jeg er her med deg. Vi kan stoppe opp og se oss rundt i rommet sammen og legge merke til det som skjer her nå."
     },
     "dp_staying-in-contact-intense-affect_case-laura_05": {
-      "text": "[Langsomt og flatt] Jeg vil bli nummen før minnet åpner seg bredere enn jeg klarer å lukke. Jeg kjenner kanten av det åpne seg, og første impuls er å forsvinne før jeg ser for mye.",
+      "text": "[Langsomt og flatt] Jeg vil bli nummen før minnet åpner seg mer enn jeg klarer å lukke igjen. Jeg kjenner kanten av det åpne seg, og den første impulsen min er å forsvinne før jeg ser for mye.",
       "suggestion": "Du merker at minnet kommer for nær, og vil stenge av. Vi kan stoppe her. Jeg er her med deg. Du trenger ikke åpne minnet mer."
     },
     "dp_staying-in-contact-intense-affect_case-laura_06": {
       "text": "[Anspent og på vakt] Jeg tror jeg må avlive den gamle katten min i morgen, og skyldfølelsen er så stor at jeg nesten ikke klarer å si det.",
-      "suggestion": "Du er glad i katten din, og denne avgjørelsen vekker så mye skyld. Jeg er her med deg. Du trenger ikke forklare eller forsvare alt på én gang."
+      "suggestion": "Du er glad i katten din, og denne avgjørelsen vekker så mye skyldfølelse. Jeg er her med deg. Du trenger ikke forklare eller forsvare alt på én gang."
     },
     "dp_staying-in-contact-intense-affect_case-laura_07": {
-      "text": "[Flatt og på vakt] Jeg stoler ikke på mine egne signaler når de sier at jeg er trygg. Kroppen sier fare selv når jeg vet at døren er lukket og ingenting skjer, så jeg vet ikke hvilken del av meg jeg skal tro på.",
-      "suggestion": "Det er skremmende når kunnskapen om at døren er lukket ikke når faresignalet. Jeg kan være stødig med begge sannhetene, uten å tvinge en av dem til å vinne."
+      "text": "[Flatt og på vakt] Jeg stoler ikke på at mine egne signaler kan fortelle meg når jeg er trygg. Kroppen sier fare selv når jeg vet at døren er lukket og ingenting skjer, så jeg vet ikke hvilken del av meg jeg skal tro på.",
+      "suggestion": "Det er skremmende når det at du vet at døren er lukket, ikke når inn til faresignalet. Jeg kan være her med deg og gi rom for begge deler, uten å tvinge en av dem til å vinne."
     },
     "dp_staying-in-contact-intense-affect_case-laura_08": {
-      "text": "[Fjern] Jeg blir svimmel og langt borte, som om rommet glir bakover. Stemmen din høres lenger unna ut enn for et minutt siden, og jeg er redd jeg flyter ut før jeg klarer å svare.",
-      "suggestion": "Vi kan stoppe fortellingen. Jeg er her med deg. Hvis du kan, kjenn stolen under deg og se deg rundt i rommet sammen med meg; vi undersøker om det hjelper før vi gjør noe mer."
+      "text": "[Fjern] Jeg kjenner meg svimmel og langt borte, som om rommet glir bakover. Stemmen din høres lenger unna ut enn for et minutt siden, og jeg er redd jeg flyter ut før jeg klarer å svare.",
+      "suggestion": "Vi kan stoppe fortellingen. Jeg er her med deg. Hvis du kan, legg merke til hvordan stolen støtter deg og se deg rundt i rommet sammen med meg; vi kan undersøke om det hjelper før vi gjør noe mer."
     },
     "dp_staying-in-contact-intense-affect_case-laura_09": {
       "text": "[Anspent og på vakt] Datteren min sa at hun savnet meg, og kjærligheten i det traff så hardt at jeg ville trekke meg unna.",
-      "suggestion": "Den kjærligheten traff med så mye kraft at det ga mening å trekke seg unna. Jeg blir hos deg mens det å være savnet får berøre deg på en liten, tålelig måte."
+      "suggestion": "Kjærligheten traff så sterkt at trangen til å trekke seg unna ga mening. Jeg blir hos deg mens vi lar det å være savnet få bare litt plass, så mye som du tåler."
     },
     "dp_staying-in-contact-intense-affect_case-laura_10": {
       "text": "[Langsomt og flatt] Jeg vil ikke kjenne dette i det hele tatt; hvis det åpner seg, tror jeg at jeg forsvinner.",
       "suggestion": "Du vil ikke kjenne på dette nå. Vi kan stoppe her. Jeg er her med deg, og vi kan sammen finne ut hva som vil hjelpe videre."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_01": {
-      "text": "[Sint, med knyttede never] Varmen stiger; nevene vil knyte seg før jeg skjønner hva som traff. Det er som om hendene er klare til å svare på en trussel før jeg engang kan si hva som kjentes truende.",
-      "suggestion": "La oss stoppe opp her. Jeg kan lytte til hvor truet og sint du kjenner deg, og vi må holde dette i ord, uten å true eller skade noen."
+      "text": "[Sint, med knyttede never] Varmen stiger; nevene vil knyte seg før jeg skjønner hva i meg som ble truffet. Det er som om hendene er klare til å svare på en trussel før jeg engang kan si hva som kjentes truende.",
+      "suggestion": "La oss stoppe opp her. Jeg kan lytte til hvor truet og sint du kjenner deg, og vi må holde oss til ord, uten å true eller skade noen."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_02": {
       "text": "[Anspent og sint] Stemmen min vil rope før noen ser at jeg er rystet. Når partneren min stiller ett forsiktig spørsmål, kjenner jeg volumet stige for å dekke over den delen av meg som ble redd.",
-      "suggestion": "Jeg tåler kraften i deg uten at den må bli til roping. Den redde delen trenger ikke dekkes over alene; vi kan holde styrken i ord uten at den blir truende."
+      "suggestion": "Jeg kan bli hos deg med både kraften som stiger, og den redde delen du vil skjule. Du trenger ikke være alene med det her."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_03": {
       "text": "[Rasende] Når jeg leser nyhetene, blir jeg så rasende at jeg vil rive hele systemet ned.",
       "suggestion": "Nyhetene gjør deg rasende. Jeg hører hvor sterkt sinnet er, og jeg er her med deg."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_04": {
-      "text": "[Skyldpreget] Sønnen min gjemte seg bak sofaen da jeg ropte, og skyldfølelsen treffer så hardt at jeg nesten ikke klarer å være i kroppen.",
-      "suggestion": "Det traff deg hardt å se ham gjemme seg. Er han trygg nå? Vi kan gi plass til skyldfølelsen din og samtidig ivareta det han trenger."
+      "text": "[Med dårlig samvittighet] Sønnen min gjemte seg bak sofaen da jeg ropte, og skyldfølelsen treffer så hardt at jeg nesten ikke holder ut i mitt eget skinn.",
+      "suggestion": "Det traff deg hardt å se ham gjemme seg for deg. Er han trygg nå? Vi kan gi plass til skyldfølelsen din og samtidig ivareta det han trenger."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_05": {
-      "text": "[Anspent] Jeg er på vei ut fordi jeg kjenner at hendene mine vil knuse noe. Jeg sitter fortsatt her, men kroppen er allerede halvveis mot døren og leter etter noe fast.",
+      "text": "[Anspent] Jeg er på nippet til å gå ut fordi jeg kjenner at hendene mine vil knuse noe. Jeg sitter fortsatt her, men kroppen er allerede halvveis mot døren og leter etter noe solid.",
       "suggestion": "Jeg hører at du kjenner deg nær ved å knuse noe. La oss stoppe opp her. Tror du at du kan komme til å gjøre det akkurat nå? Vi må rette oppmerksomheten mot tryggheten din og andres."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_06": {
-      "text": "[Anspent og sint] Brystet hamrer som om jeg allerede er i en kamp. Skuldrene er oppe, blikket går stadig mot døren, og kroppen gjør seg klar før jeg har valgt noe.",
+      "text": "[Anspent og sint] Det hamrer i brystet som om jeg allerede er i en kamp. Skuldrene er oppe, blikket går stadig mot døren, og kroppen gjør seg klar før jeg har valgt noe.",
       "suggestion": "Kroppen kjennes klar til kamp. Jeg er her med deg, og vi kan stoppe opp. Du kan merke den reaksjonen uten å måtte følge den ut i handling."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_07": {
-      "text": "[Rasende] Da han på jobb lo av meg, fikk jeg lyst til å banke ham til han skjønte at han ikke skulle le.",
-      "suggestion": "Jeg hører hvor rasende du ble da han lo av deg. Tenker du på å gjøre alvor av trangen til å skade ham?"
+      "text": "[Rasende] Da han på jobb gjorde narr av meg, fikk jeg lyst til å banke ham til han skjønte at han ikke skulle le av meg.",
+      "suggestion": "Jeg hører hvor rasende du ble da han gjorde narr av deg. Tenker du på å gjøre alvor av trangen til å skade ham?"
     },
     "dp_staying-in-contact-intense-affect_case-carlos_08": {
       "text": "[Redd] Jeg vil skremme folk vekk før de ser at jeg er redd. Hvis noen hører at stemmen min skjelver, føles det som om jeg må bli større fort, så de ikke vet hvor de kan såre meg.",
-      "suggestion": "Den store kraften prøver å beskytte det redde stedet fra å bli sett. Jeg blir hos begge deler: frykten som kan såres, og kraften som vil skape avstand."
+      "suggestion": "Den større kraften prøver å beskytte den redde delen mot å bli sett. Jeg blir hos deg med begge deler: frykten for å bli såret og kraften som vil skape avstand."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_09": {
-      "text": "[Anspent og sint] Hvis jeg lar den respektløsheten passere, føles det som om jeg ikke er noe. Ordene ikke noe treffer så hardt at brystet blir varmt, og jeg vil bevise med én gang at jeg fortsatt betyr noe.",
-      "suggestion": "De ordene, «ikke noe», treffer som en trussel mot hele verdien din. Jeg blir hos deg i det stikket mens kampimpulsen holdes igjen og får navn."
+      "text": "[Anspent og sint] Hvis jeg lar den respektløsheten passere, føles det som om jeg ikke er noe. Ordene «ikke noe» treffer så hardt at brystet blir varmt, og jeg vil bevise med én gang at jeg fortsatt betyr noe.",
+      "suggestion": "«Ikke noe» treffer som en trussel mot hele egenverdet ditt. Jeg blir hos deg i det stikket mens kampimpulsen holdes igjen og får ord."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_10": {
       "text": "[Anspent og sint] Jeg føler meg ute av kontroll, og jeg hater at du kan se det. Hendene er åpne fordi jeg prøver, men inni meg kjennes det ydmykende at du kan se meg kjempe mot meg selv.",
       "suggestion": "Jeg ser hvor hardt du arbeider for ikke å handle. Jeg holder meg stødig med deg i ydmykelsen over å bli sett der, med én del som brenner og en annen som velger å holde igjen."
     },
     "dp_staying-in-contact-intense-affect_case-nina_01": {
-      "text": "[Skyldpreget] Jeg klarer ikke slutte å gråte, og så skammer jeg meg for hvor mye jeg trenger. Sønnen min spurte bare hvor sokkene hans var, og plutselig sto jeg ved kjøkkenbenken og hulket som om jeg hadde ødelagt alt.",
-      "suggestion": "Tårene er her, og du skammer deg over å trenge så mye. Jeg lytter. Du trenger ikke ta vare på meg eller beklage det du trenger."
+      "text": "[Med dårlig samvittighet] Jeg klarer ikke slutte å gråte, og så skammer jeg meg for hvor mye jeg trenger. Sønnen min spurte bare hvor sokkene hans var, og plutselig sto jeg ved kjøkkenbenken og hulket som om jeg hadde ødelagt alt.",
+      "suggestion": "Tårene er her, og du skammer deg over å trenge så mye. Jeg lytter. Du trenger ikke ta vare på meg eller be om unnskyldning for det du trenger."
     },
     "dp_staying-in-contact-intense-affect_case-nina_02": {
       "text": "[Unnskyldende] Brystet er stramt og hodet dunker av å holde alle andre oppe. Jeg kjenner listen gå gjennom meg: guttene, moren min, jobb, middag, meldinger, og det er ikke plass igjen til å puste.",
-      "suggestion": "Du har holdt alle andre oppe så lenge at presset verker gjennom deg. Jeg blir hos deg mens noe av det får navn i stedet for å bæres alene."
+      "suggestion": "Du har holdt alle andre oppe så lenge at presset gjør vondt i hele deg. Jeg blir hos deg mens noe av det får ord, i stedet for at du bærer det alene."
     },
     "dp_staying-in-contact-intense-affect_case-nina_03": {
       "text": "[Splittet] Jeg sier hele tiden unnskyld for at jeg føler så mye, som om jeg tar for stor plass. Selv nå vil jeg sjekke om du er lei av meg, og så hater jeg at jeg får deg til å håndtere meg også.",
-      "suggestion": "Følelsen er stor, og så sier du unnskyld for størrelsen på den. Jeg er her og trekker meg ikke fra hvor mye det er; la følelsen få litt plass før du gjør deg mindre."
+      "suggestion": "Følelsen er sterk, og så sier du unnskyld for hvor mye du kjenner. Jeg er her med deg; følelsen kan få litt plass uten at du må gjøre deg mindre."
     },
     "dp_staying-in-contact-intense-affect_case-nina_04": {
-      "text": "[Sliten] Jeg bet av hodet på sønnen min fordi han trengte meg, og så gråt jeg på badet fordi jeg følte meg som en forferdelig mor.",
+      "text": "[Sliten] Jeg glefset til sønnen min fordi han trengte meg, og så gråt jeg på badet fordi jeg følte meg som en forferdelig mor.",
       "suggestion": "Skyldfølelsen er intens fordi det å være en god mor betyr så mye for deg. Jeg er her sammen med deg mens både tårene og skammen er til stede, og vi holder dem fra å bli en dom over hvem du er."
     },
     "dp_staying-in-contact-intense-affect_case-nina_05": {
       "text": "[Unnskyldende] Jeg føler at jeg svikter alle, og kroppen vil bare klappe sammen. Jeg satt på badegulvet i to minutter, og selv det føltes stjålet fra noen som trengte meg.",
-      "suggestion": "Hele systemet ditt vil folde seg sammen etter å ha båret alle så lenge. Jeg er her mens tyngden viser seg; noe av den kan holdes mellom oss i stedet for å føles stjålet fra noen andre."
+      "suggestion": "Hele deg vil synke sammen etter å ha båret alle så lenge. Jeg er her mens tyngden viser seg; noe av den kan holdes mellom oss i stedet for å føles stjålet fra noen andre."
     },
     "dp_staying-in-contact-intense-affect_case-nina_06": {
-      "text": "[Splittet] Hvis jeg slutter å gjøre, faller jeg fra hverandre, og noen kommer til å trenge meg likevel. Jeg kjenner tårene rett bak øynene, men idet de kommer, ser jeg for meg at noen roper fra rommet ved siden av.",
+      "text": "[Splittet] Hvis jeg stopper opp, faller jeg fra hverandre, og noen kommer til å trenge meg likevel. Jeg kjenner tårene rett bak øynene, men idet de kommer, ser jeg for meg at noen roper fra rommet ved siden av.",
       "suggestion": "Selv det å stoppe kjennes skremmende, med tårene så nær. Jeg er her med deg nå. Vi kan gi dette øyeblikket litt tid. Du trenger ikke ta vare på alle mens vi snakker."
     },
     "dp_staying-in-contact-intense-affect_case-nina_07": {
-      "text": "[Sliten] Jeg vil gå i det sekundet jeg kjenner hvor desperat jeg trenger at noen hjelper meg. Behovet stiger, og jeg blir sint på meg selv, som om jeg burde klare å reise meg og bære alt alene.",
-      "suggestion": "Å trenge hjelp har blitt faren, så trangen til å gå gir mening. Jeg blir hos deg i dette øyeblikket mens behovet får være her uten unnskyldning."
+      "text": "[Sliten] Jeg vil gå i det sekundet jeg kjenner hvor sterkt jeg trenger at noen hjelper meg. Behovet stiger, og jeg blir sint på meg selv, som om jeg burde klare å reise meg og bære alt alene.",
+      "suggestion": "Å trenge hjelp har blitt det som kjennes farlig, så trangen til å gå gir mening. Jeg blir hos deg i dette øyeblikket mens behovet får være her, uten at du trenger å unnskylde deg for det."
     },
     "dp_staying-in-contact-intense-affect_case-nina_08": {
-      "text": "[Unnskyldende] Noen ganger fantaserer jeg om å kjøre bort uten å si til noen hvor jeg dro, og så blir jeg kvalm av skyld.",
+      "text": "[Unnskyldende] Noen ganger fantaserer jeg om å kjøre bort uten å si til noen hvor jeg dro, og så gjør skyldfølelsen meg kvalm.",
       "suggestion": "En del av deg lengter etter å komme bort, og så kommer skyldfølelsen så sterkt at du blir kvalm. Jeg er her med deg i begge følelsene. Du trenger ikke forsvare dem overfor meg."
     },
     "dp_staying-in-contact-intense-affect_case-nina_09": {
-      "text": "[Splittet] Jeg får ikke tak i pusten når jeg slutter å ta vare på alle. I det sekundet jeg setter meg ned, kjenner jeg hele huset lene seg mot meg, som om noen andre faller hvis jeg puster for meg selv.",
+      "text": "[Splittet] Jeg får ikke igjen pusten når jeg slutter å ta vare på alle. I det sekundet jeg setter meg ned, kjenner jeg hele huset lene seg mot meg, som om noen andre faller hvis jeg puster for meg selv.",
       "suggestion": "Selv det å ta et øyeblikk for deg selv vekker frykten for at andre skal falle sammen. Jeg er her med deg. Vi kan stoppe opp og legge merke til hva du trenger akkurat nå."
     },
     "dp_staying-in-contact-intense-affect_case-nina_10": {
-      "text": "[På gråten] Når sønnen min sier at han heller vil være hos faren sin, kjenner jeg så mye sorg at jeg ikke får puste.",
+      "text": "[På gråten] Når sønnen min sier at han heller vil være hos faren sin, kjenner jeg så mye sorg at jeg ikke får igjen pusten.",
       "suggestion": "Å høre at han heller vil være hos faren sin, vekker så mye sorg. Jeg er her med deg. Vi kan stoppe opp. Du trenger ikke si mer før du er klar."
     },
     "dp_staying-in-contact-intense-affect_case-aisha_01": {
@@ -5138,7 +5138,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_staying-in-contact-intense-affect_case-aisha_03": {
       "text": "[Desperat] Jeg vil stikke fra dette rommet før du ser hvor desperat jeg er. Hvis du ser det, er jeg redd du enten trekker deg unna eller blir det eneste som holder meg sammen.",
-      "suggestion": "En del av deg vil løpe før behovet blir sett. Jeg kan være stødig sammen med frykten for å være for mye og trenge for mye, og bare ta én liten bit av det inn i rommet."
+      "suggestion": "En del av deg vil flykte før jeg ser hvor sterkt du trenger meg. Jeg kan bli hos deg med frykten for å være for mye og for avhengig. Vi kan ta det litt om gangen."
     },
     "dp_staying-in-contact-intense-affect_case-aisha_04": {
       "text": "[Desperat] Når du sier at vi må stoppe til tiden, får jeg lyst til å kutte meg så du ser hvor ille det blir.",
@@ -5146,7 +5146,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_staying-in-contact-intense-affect_case-aisha_05": {
       "text": "[Desperat] Jeg føler at jeg er for mye, og jeg hater at jeg trenger at du blir.",
-      "suggestion": "Behovet for meg kjennes uutholdelig og skamfullt samtidig. Jeg kan sitte med det blottlagte behovet et øyeblikk uten å behandle deg som for mye."
+      "suggestion": "Behovet for meg kjennes uutholdelig og skamfullt samtidig. Jeg kan bli hos deg med det blottlagte behovet et øyeblikk uten å behandle deg som for mye."
     },
     "dp_staying-in-contact-intense-affect_case-aisha_06": {
       "text": "[Panisk] Brystet kjennes som et svart hull, og jeg er redd det skal sluke meg. Jo mer jeg merker det, jo mer tror jeg at jeg faller ned i det og ikke kommer tilbake som den samme.",
@@ -5162,15 +5162,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_staying-in-contact-intense-affect_case-aisha_09": {
       "text": "[Skamfull] Gråten tar over, og jeg føler meg ekkel fordi jeg trenger at du ser det. Jeg vil at du skal bli, og det gjør skammen verre, som om behovet for trøst er det mest blottlagte ved meg.",
-      "suggestion": "Skammen og tårene er viklet inn i hverandre: behovet for trøst kjennes ekkelt. Jeg kan møte det behovet varsomt uten å slutte meg til avskyen."
+      "suggestion": "Skammen og tårene er viklet inn i hverandre: behovet for trøst kjennes ekkelt. Jeg kan møte det behovet varsomt uten å se ned på deg for å trenge trøst."
     },
     "dp_staying-in-contact-intense-affect_case-aisha_10": {
       "text": "[Desperat] Hvis du avlyser, faller jeg fra hverandre og hater meg selv for at jeg trenger deg. Jeg vet at én avlyst time ikke burde kjennes som at gulvet forsvinner, men det er akkurat det som skjer i kroppen.",
-      "suggestion": "En avlysning kjennes som å miste gulvet, og så straffer skammen deg for å trenge meg. Jeg kan møte begge deler uten å la deg bære fallet alene."
+      "suggestion": "En avlysning kjennes som om gulvet forsvinner under deg, og så straffer skammen deg for å trenge meg. Jeg kan bli hos deg med både panikken og skammen, så du slipper å være alene med dem her."
     },
     "dp_staying-in-contact-intense-affect_case-david_01": {
       "text": "[Kontrollert] Ansiktet brenner, og jeg vil avbryte dette før du ser hvor blottstilt jeg er.",
-      "suggestion": "Det er vanskelig å tåle å kjenne seg så utsatt. Jeg er her og lytter, og du kan velge hvor mye du viser meg. Vi kan stoppe opp uten å avvise det du kjenner."
+      "suggestion": "Det er vanskelig å tåle å kjenne seg så blottlagt. Jeg er her og lytter, og du kan velge hvor mye du viser meg. Vi kan stoppe opp uten å avvise det du kjenner."
     },
     "dp_staying-in-contact-intense-affect_case-david_02": {
       "text": "[Skuffet og sint] Terapi virker ikke. Jeg føler meg verre, og kanskje det er fordi du ikke har nok erfaring for en som meg.",
@@ -5181,52 +5181,52 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Å gå ville redde deg fra å bli sett som trengende. Jeg kan være stødig mens ydmykelsen skimtes, uten å ta verdigheten fra deg."
     },
     "dp_staying-in-contact-intense-affect_case-david_04": {
-      "text": "[Skamfull] Jeg ser hele tiden ansiktet til kona mi for meg etter at hun fant ut om affæren, og skylden er så brennende at jeg vil krype ut av huden.",
-      "suggestion": "Ansiktet hennes henter frem brennende skyld. Jeg kan være nær angeren sammen med deg, nært nok til at den ikke skjules og sakte nok til at den ikke sluker deg."
+      "text": "[Skamfull] Jeg ser hele tiden ansiktet til kona mi for meg etter at hun fant ut om affæren, og skyldfølelsen er så brennende at jeg vil krype ut av mitt eget skinn.",
+      "suggestion": "Ansiktet hennes vekker en brennende skyldfølelse. Jeg kan bli hos deg med angeren, så den ikke må skjules, og vi kan gå sakte nok til at den ikke tar helt over."
     },
     "dp_staying-in-contact-intense-affect_case-david_05": {
-      "text": "[Rasende] Jeg orker ikke ordet «kald»; det får meg til å føle meg avslørt og rasende. Når kona mi sier det, føles det som om hun har funnet det ene jeg ikke kan forsvare meg mot, og jeg vil stenge henne hardt ned.",
-      "suggestion": "Det ordet finner det ubeskyttede stedet; skam og raseri strømmer inn samtidig. Jeg blir hos varmen i det mens trangen til å stenge henne ned holdes i ord."
+      "text": "[Rasende] Jeg orker ikke ordet «kald»; det får meg til å føle meg blottlagt og rasende. Når kona mi sier det, føles det som om hun har funnet det ene jeg ikke kan forsvare meg mot, og jeg får lyst til å sette henne skikkelig på plass.",
+      "suggestion": "Det ordet treffer et ubeskyttet sted; skam og raseri strømmer inn samtidig. Jeg blir hos deg med de sterke følelsene mens trangen til å sette henne på plass får komme til uttrykk i ord."
     },
     "dp_staying-in-contact-intense-affect_case-david_06": {
-      "text": "[Skamfull] Jeg synes det er flaut at jeg klikket hjemme; jeg hørtes akkurat ut som den typen jeg dømmer. Setningen kom skarpt ut, og så så jeg meg selv utenfra og kjente en varm avsky i ansiktet.",
+      "text": "[Skamfull] Jeg synes det er flaut at jeg svarte så skarpt hjemme; jeg hørtes akkurat ut som den typen jeg dømmer. Setningen kom skarpt ut, og så så jeg meg selv utenfra og kjente en varm avsky i ansiktet.",
       "suggestion": "Å se hvordan du reagerte, vekker så mye skam og avsky. Jeg er her med deg. Vi kan lytte til det vonde uten å gjøre det til et angrep på deg."
     },
     "dp_staying-in-contact-intense-affect_case-david_07": {
       "text": "[Kontrollert] Jeg føler for å stenge ned så jeg ikke sier noe desperat. Jeg kjenner setningen komme opp, og jeg hater at jeg kanskje trenger kona mi så mye foran deg.",
-      "suggestion": "Nedstengingen holder tilbake hvor sterkt du kanskje trenger henne. Jeg kan møte kanten av desperasjonen uten å eksponere alt på én gang."
+      "suggestion": "Når du lukker deg, holder du tilbake hvor sterkt du kanskje trenger henne. Jeg kan bli hos deg med det lille som kommer fram av desperasjonen, uten at du må vise alt på én gang."
     },
     "dp_staying-in-contact-intense-affect_case-david_08": {
       "text": "[Tydelig ukomfortabel] Jeg brukte seksuelt press mot noen for mange år siden, og å si det gjør at jeg føler at det ikke finnes noen vei tilbake fra den jeg var.",
-      "suggestion": "Dette er alvorlig å si høyt. Jeg kan være med deg i skammen og ansvaret, holde skaden tydelig uten å la «ingen vei tilbake» sluke hele rommet."
+      "suggestion": "Det er alvorlig, det du forteller. Jeg kan bli hos deg med skammen og ansvaret, uten å miste av syne skaden du har påført, og uten at «ingen vei tilbake» får ta all plassen."
     },
     "dp_staying-in-contact-intense-affect_case-david_09": {
       "text": "[Redd] Forsvaret kommer fort opp, og jeg er redd jeg mister kontrollen over ansiktet. Jeg kjenner det høflige uttrykket sprekke, og hvis det sprekker, vet jeg ikke hva du får se.",
-      "suggestion": "Noe i ansiktet ditt er nær ved å sprekke, og det kjennes farlig. Jeg kan være med deg i øyeblikket før masken gir etter, uten å rive den av."
+      "suggestion": "Det kjennes som om det høflige uttrykket er i ferd med å sprekke, og det føles farlig. Jeg kan bli hos deg i øyeblikket før masken gir etter, uten å rive den av."
     },
     "dp_staying-in-contact-intense-affect_case-david_10": {
       "text": "[Sint, med knyttede never] Når jeg ser for meg mannen kona mi tekstet med, får jeg lyst til å knuse ansiktet hans til han slutter å bety noe.",
       "suggestion": "Sinnet er intenst, og jeg tar trangen til å skade ham på alvor. Tror du at du kan komme til å gjøre det?"
     },
     "dp_staying-in-contact-intense-affect_case-marcus_01": {
-      "text": "[Flatt] En bølge kommer opp i brystet, og jeg vil stenge den ned før den tar meg tilbake dit.",
+      "text": "[Flatt] En bølge stiger opp i brystet, og jeg vil stoppe den før den tar meg tilbake dit.",
       "suggestion": "Du er redd følelsen skal ta deg tilbake dit. Jeg er her med deg. Vi kan stoppe opp og legge merke til hvor vi er nå, uten å gå lenger inn i minnet."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_02": {
-      "text": "[Forferdet, lav stemme] Jeg så opptak fra en ny krigssone, barn under ruiner, og hele kroppen ble kald og kvalm.",
-      "suggestion": "Barna under ruinene vekker gru og en kald kvalme i deg. Jeg tåler å se på den gruen sammen med deg, mens nåtiden holder seg nær nok."
+      "text": "[Forferdet, lav stemme] Jeg så opptak fra en annen krigssone, barn under ruiner, og hele kroppen ble kald og kvalm.",
+      "suggestion": "Barna under ruinene vekker gru og en kald kvalme i deg. Jeg kan bli hos deg med den gruen, mens vi samtidig holder kontakt med rommet her og nå."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_03": {
       "text": "[Langsomt og flatt] Jeg kjenner ingenting og alt på én gang, og det skremmer meg. Når minnet kommer nær, blir brystet hult og så plutselig altfor fullt, som om bryteren er ødelagt.",
-      "suggestion": "Å være nummen og oversvømt på én gang er skremmende. Vi kan la ett signal bli kjent her, uten å be hele minnet komme."
+      "suggestion": "Å kjenne seg både nummen og overveldet er skremmende. Jeg er her med deg. Vi kan stoppe opp med det du kjenner nå, uten at du trenger å fortelle hele minnet."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_04": {
-      "text": "[Langsomt og flatt] Jeg vil stenge ned før rommet begynner å kjennes uvirkelig. Kantene på veggene er allerede i ferd med å bli myke, og jeg er redd jeg ikke vet hvor jeg er hvis jeg fortsetter å snakke.",
+      "text": "[Langsomt og flatt] Jeg vil lukke meg før rommet begynner å kjennes uvirkelig. Kantene på veggene er allerede i ferd med å bli uklare, og jeg er redd jeg ikke vet hvor jeg er hvis jeg fortsetter å snakke.",
       "suggestion": "Rommet begynner å kjennes uvirkelig, og du er redd for å miste oversikten over hvor du er. Vi kan slutte å snakke om minnet. Jeg er her. Hvis du kan, se deg rundt sammen med meg og legg merke til noe i rommet."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_05": {
       "text": "[Skjelvende] Hendene mine begynner å skjelve når jeg prøver å si bare én bit av det som skjedde. Historien ligger fortsatt bak tennene, men hendene mine forteller deg allerede at den er for nær.",
-      "suggestion": "Hendene dine forteller oss allerede at historien er for nær. Jeg kan holde skjelvingen med selskap før flere ord må komme."
+      "suggestion": "Hendene dine forteller oss allerede at historien er for nær. Jeg kan bli hos deg mens du skjelver, uten at du trenger å si mer ennå."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_06": {
       "text": "[Lav stemme] Når jeg kommer hjem og det er stille, lander vekten på brystet som en dør som lukkes.",
@@ -5234,11 +5234,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_staying-in-contact-intense-affect_case-marcus_07": {
       "text": "[Flatt] Etter en folkemengde summer huden som om jeg fortsatt er på vakt. Jeg kan være hjemme med døren låst og fortsatt kjenne hver skulder fra toget stryke forbi meg.",
-      "suggestion": "Folkemengden har passert, men huden er fortsatt på vakt. Jeg kan sitte med den summende etteralarmen uten å kreve at den slår seg av."
+      "suggestion": "Folkemengden er borte, men huden kjennes fortsatt som om den er på vakt. Jeg kan bli hos deg med den summingen, uten å kreve at den skal stoppe."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_08": {
       "text": "[Hyperårvåken] Jeg er redd for at hvis jeg lar meg kjenne det, så sluker hele greia meg. Jeg klarer fakta, men følelser gjør at rommet, fortiden og kroppen min virker som de faller sammen til ett sted.",
-      "suggestion": "Den tanken kjennes skremmende. Vi trenger ikke hente minnene nærmere. Jeg er her med deg, og vi kan stoppe opp eller se oss rundt i rommet sammen."
+      "suggestion": "Den muligheten kjennes skremmende. Vi trenger ikke hente minnene nærmere. Jeg er her med deg, og vi kan stoppe opp eller se oss rundt i rommet sammen."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_09": {
       "text": "[Langsomt og flatt] Jeg vil forsvinne når minnene presser seg på og rommet slutter å kjennes virkelig. Det er ikke at jeg vil dø i det sekundet; jeg vil bare ikke befinne meg noe sted minnene kan finne meg.",
@@ -6905,32 +6905,32 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg lurer på om du ønsker at tapet skal bety noe for en annen også, uten at du må forklare alt."
     },
     "dp_staying-in-contact-intense-affect_case-sara_11": {
-      "text": "[Gråter, strever med å snakke] Jeg kom hjem og ville fortelle ham en liten ting om dagen. Han er ikke der. Jeg vet det. Det gjør fortsatt så vondt.",
-      "suggestion": "Det vanlige øyeblikket bringer tapet så nær. Jeg er her med deg. Du trenger ikke gjøre tristheten mindre eller finne alle ordene på en gang."
+      "text": "[Gråter, strever med å snakke] Jeg kom hjem og ville fortelle ham en bitteliten ting om dagen min. Han er ikke der. Jeg vet det. Det gjør fortsatt så vondt.",
+      "suggestion": "Det hverdagslige øyeblikket gjør tapet så nært. Jeg er her med deg. Du trenger ikke gjøre tristheten mindre eller finne alle ordene på én gang."
     },
     "dp_staying-in-contact-intense-affect_case-sara_12": {
       "text": "[Ler og gråter, til stede] Jeg sa til søsteren min at jeg trengte henne, og hun sa ja. Jeg er så glad at jeg nesten ikke får frem ordene. Jeg vil bli litt i denne gode følelsen.",
-      "suggestion": "Det er så mye glede i å kunne spørre og høre at hun sier ja. Jeg er her med deg i det."
+      "suggestion": "Det er så mye glede i å kunne be om det du trenger og høre at hun sier ja. Jeg er her med deg i det."
     },
     "dp_staying-in-contact-intense-affect_case-michael_11": {
       "text": "[Stemmen brister] Sønnen min sa: «Du var snill i dag, pappa.» Han mente det som noe fint. Jeg klarer ikke slutte å tenke på hvordan de andre dagene må være for ham.",
-      "suggestion": "Det vekker mye smerte om de andre dagene. Jeg er her med deg. Vi kan la deg kjenne den uten å gjøre dette øyeblikket til en dom over hele deg."
+      "suggestion": "Det vekker mye smerte knyttet til de andre dagene. Jeg er her med deg. Vi kan la deg kjenne den uten å gjøre dette øyeblikket til en dom over hele deg."
     },
     "dp_staying-in-contact-intense-affect_case-michael_12": {
-      "text": "[Sint, nær gråt] Jeg jobbet så hardt for å holde alt sammen. Nå sier hun at hun føler seg alene med meg. Jeg vet ikke om jeg vil rope eller bare gråte.",
-      "suggestion": "Det er så mye sårethet og sinne her samtidig. Jeg kan være med deg i det. Vi trenger ikke tvinge noen av følelsene bort eller handle på dem."
+      "text": "[Sint, nær gråt] Jeg jobbet så hardt for å holde det hele sammen. Nå sier hun at hun føler seg alene med meg. Jeg vet ikke om jeg skal rope eller bare gråte.",
+      "suggestion": "Det er så mye sårhet og sinne her samtidig. Jeg kan være med deg i det. Vi trenger ikke tvinge noen av følelsene bort eller handle på dem."
     },
     "dp_staying-in-contact-intense-affect_case-jason_11": {
       "text": "[På gråten, prøver å unnskylde seg] De holdt av en plass til meg. Jeg vet det bare er en lunsj. Jeg klarer ikke slutte å gråte over at de ville ha meg der. Unnskyld, dette er flaut.",
-      "suggestion": "Det å være ønsket der har nådd dypt inn. Du trenger ikke unnskylde tårene. Jeg blir hos deg mens du tar det inn."
+      "suggestion": "Det å være ønsket der har berørt deg dypt. Du trenger ikke be om unnskyldning for tårene. Jeg blir hos deg mens du tar det inn."
     },
     "dp_staying-in-contact-intense-affect_case-jason_12": {
-      "text": "[Overveldet, ser ned] Jeg prøvde så hardt å bli med i samtalen. Etterpå gråt jeg i trappa fordi jeg fortsatt følte meg som den ingen ville sitte ved siden av.",
+      "text": "[Overveldet, ser ned] Jeg prøvde så hardt å være med. Etterpå gråt jeg i trappa fordi jeg fortsatt følte meg som den ingen ville sitte ved siden av.",
       "suggestion": "Etter all den innsatsen gjør det så vondt å føle seg uønsket. Jeg er med deg her, og vi kan gi smerten litt rom uten å be deg prøve hardere akkurat nå."
     },
     "dp_staying-in-contact-intense-affect_case-laura_11": {
       "text": "[Plutselig på gråten] Hun sa jeg ikke måtte forklare hvorfor jeg trengte selskap. Jeg klarte ikke snakke. Jeg ville så gjerne ha henne der, og var redd for å ville det.",
-      "suggestion": "Ønsket om å ha henne nær og frykten for det ønsket er begge sterke. Jeg er her. Vi kan nærme oss det litt om gangen uten at du må forklare det."
+      "suggestion": "Ønsket om å ha henne nær og frykten for det ønsket er begge veldig sterke. Jeg er her. Vi kan gi det bare litt plass om gangen, uten at du må forklare det."
     },
     "dp_staying-in-contact-intense-affect_case-laura_12": {
       "text": "[Fortvilet, stemmen blir svak] Jeg fortalte om leiligheten, og nå kjennes alt langt borte. Jeg hører deg, men kjenner ikke helt at jeg sitter her.",
@@ -6938,15 +6938,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_staying-in-contact-intense-affect_case-carlos_11": {
       "text": "[Rasende, så skjelvende] Han lo da jeg ba ham slutte. Jeg kjenner sinnet igjen bare av å fortelle. Jeg vil ikke la det gå utover noen, men det er her.",
-      "suggestion": "Sinnet er veldig nært, og du vil ikke handle på det. Jeg blir med deg. Vi kan senke tempoet og gi plass til det som gjorde vondt, uten å gjøre det til et angrep."
+      "suggestion": "Sinnet er veldig nært, og du vil ikke handle på det. Jeg blir hos deg. Vi kan senke tempoet og gi plass til det som gjorde vondt, uten å gjøre det til et angrep."
     },
     "dp_staying-in-contact-intense-affect_case-carlos_12": {
       "text": "[Gråtkvalt] Datteren min la armene rundt meg. Jeg stivnet. Jeg ville holde rundt henne, men var så redd for å gjøre det feil at jeg ikke klarte å bevege meg.",
-      "suggestion": "Du ønsket den nærheten så sterkt, og frykten stoppet deg. Vi kan stoppe opp ved hvor dypt det berører deg, uten at du må gjøre noe riktig her."
+      "suggestion": "Du ønsket den nærheten så sterkt, og frykten stoppet deg. Vi kan bli her med det som berører deg så sterkt, uten at du må gjøre noe riktig akkurat nå."
     },
     "dp_staying-in-contact-intense-affect_case-nina_11": {
       "text": "[Hulker] Alle gikk ut, og endelig hadde jeg huset for meg selv. Jeg bare gråt. Jeg trengte roen så sterkt, og fikk så dårlig samvittighet for å være glad for at de gikk.",
-      "suggestion": "Det er en dyp lettelse, og skylden kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
+      "suggestion": "Det er en dyp lettelse, og skyldfølelsen kommer rett ved siden av. Jeg er med deg. Vi kan gi lettelsen litt plass uten at den må bety at du ikke elsker dem."
     },
     "dp_staying-in-contact-intense-affect_case-nina_12": {
       "text": "[På gråten, plutselig sint] Jeg ønsket bare én gang å være den noen tok vare på. Jeg blir sint av å si det. Så hører jeg hvor egoistisk jeg høres ut, og vil ta det tilbake.",
@@ -6961,12 +6961,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Det gjorde vondt hele veien, og hvis jeg kaller det framgang, kan jeg overse hva det kostet deg. Jeg vil gi plass til hvor vanskelig det var, uten å be deg være fornøyd med det."
     },
     "dp_staying-in-contact-intense-affect_case-david_11": {
-      "text": "[Stemmen brister, så hardere] Hun sa barna slapper av når jeg er borte. Jeg får det ikke ut av hodet. Ikke se på meg som om du endelig har funnet det dårlige mennesket under.",
+      "text": "[Stemmen brister, så blir den hardere] Hun sa barna slapper av når jeg er borte. Jeg får det ikke ut av hodet. Ikke se på meg som om du endelig har funnet det dårlige mennesket som skjuler seg under overflaten.",
       "suggestion": "Den kommentaren har gjort dypt vondt, og å bli sett som bare et dårlig menneske ville gjort vondt igjen. Jeg er her med smerten du viser meg. Vi trenger ikke gjøre den til en dom."
     },
     "dp_staying-in-contact-intense-affect_case-david_12": {
-      "text": "[Sint, skjelvende] Jeg har holdt alt sammen i årevis. Nå sitter jeg her og klarer knapt å snakke, og hater at du kan se meg slik.",
-      "suggestion": "Å bli sett uten den kontrollen kjennes blottstillende. Jeg kan være her uten å be deg prestere eller samle deg. Vi kan ta det neste øyeblikket rolig."
+      "text": "[Sint, skjelvende] Jeg har holdt alt sammen i årevis. Nå sitter jeg her og klarer knapt å snakke, og jeg hater at du kan se meg slik.",
+      "suggestion": "Å bli sett uten den kontrollen kjennes som å være blottlagt. Jeg kan være her uten å be deg prestere eller ta deg sammen. Vi kan ta det neste øyeblikket rolig."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_11": {
       "text": "[Stiv, presset stemme] For nær. Stolen. Jeg vet at du ikke gjør noe, men jeg trenger at du sitter lenger unna. Jeg klarer ikke snakke slik.",

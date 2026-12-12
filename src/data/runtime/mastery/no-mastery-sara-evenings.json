@@ -3,7 +3,7 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-12-12-v23",
+  "revision": "2026-12-12-v24",
   "supportedLevels": [
     "easy"
   ],
@@ -114,9 +114,9 @@
         "responsive_support"
       ],
       "bridge": "I et senere øyeblikk er tristheten sterkere, men Sara er fortsatt til stede.",
-      "prompt": "Tilby stødig nærvær og valgfrihet om tempoet.",
+      "prompt": "Tilby stødig nærvær og la henne velge tempoet.",
       "text": "[Gråter, puster jevnt] Jeg savner ham så mye akkurat nå. Jeg trenger ikke at du sier at det går over. Kan vi bare sitte litt?",
-      "suggestion": "Ja. Vi kan sitte med det litt. Du trenger ikke snakke eller få det til å gå over; si fra hvis du vil ta pausen på en annen måte."
+      "suggestion": "Ja. Vi kan sitte her sammen litt. Du trenger ikke snakke eller få det til å gå over; si fra hvis du vil ta pausen på en annen måte."
     },
     {
       "id": "mastery_sara_evenings_10",

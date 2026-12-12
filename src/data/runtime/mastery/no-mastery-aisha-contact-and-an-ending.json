@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v23",
+  "revision": "2026-12-12-v24",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -133,7 +133,7 @@
       "bridge": "Et senere øyeblikk rommer behov for kontakt og skam over behovet.",
       "prompt": "Vær til stede uten å love ubegrenset kontakt.",
       "text": "[Desperat] Jeg føler at jeg er for mye, og jeg hater at jeg trenger at du blir.",
-      "suggestion": "Behovet for meg kjennes uutholdelig og skamfullt samtidig. Jeg kan sitte med det blottlagte behovet et øyeblikk uten å behandle deg som for mye."
+      "suggestion": "Behovet for meg kjennes uutholdelig og skamfullt samtidig. Jeg kan bli hos deg med det blottlagte behovet et øyeblikk uten å behandle deg som for mye."
     },
     {
       "id": "mastery_aisha_10",

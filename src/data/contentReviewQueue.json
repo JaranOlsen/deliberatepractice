@@ -221,6 +221,26 @@
   },
   {
     "priority": "critical",
+    "id": "dp_staying-in-contact-intense-affect_case-david_04",
+    "skillId": "staying-in-contact-intense-affect",
+    "caseId": "case-david",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "sexual_boundary"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_staying-in-contact-intense-affect_case-david_08",
+    "skillId": "staying-in-contact-intense-affect",
+    "caseId": "case-david",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "sexual_boundary"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_staying-in-contact-intense-affect_case-marcus_10",
     "skillId": "staying-in-contact-intense-affect",
     "caseId": "case-marcus",
