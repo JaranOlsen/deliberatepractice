@@ -29,7 +29,7 @@ const paths={
   ['empathic-refocusing',1,"A wish for a say is followed by mention of Alex’s busy day.","Et ønske om et ord med i laget følges av at hun nevner den travle dagen til Alex.","Keep his busy day in view while checking whether she wants to return to having a say.","Ha den travle dagen hans med i bildet, og undersøk om hun vil bli ved ønsket om et ord med i laget."],
   ['staying-in-contact-intense-affect',1,'A later moment is angry and tearful, with Mia still present.','Et senere øyeblikk er sint og tårefylt, mens Mia fortsatt er til stede.','Listen for what she wants heard without speeding up.','Lytt etter det hun vil ha hørt uten å øke tempoet.'],
   ['empathic-understanding',7,'Another moment concerns Alex stopping the offers of help.','Et annet øyeblikk handler om at Alex har sluttet å tilby hjelp.','Reflect the change and her feelings without deciding what help she wants now.','Speil endringen og følelsene hennes uten å bestemme hvilken hjelp hun ønsker nå.'],
-  ['consolidating-emotional-change',6,'Mia finds a distinction within the help she wants.','Mia finner en forskjell i hjelpen hun ønsker.','Explore what her new words make clearer.','Undersøk hva de nye ordene tydeliggjør.'],
+  ['consolidating-emotional-change',6,'Mia finds a distinction within the help she wants.',"Mia finner et skille i hjelpen hun ønsker.",'Explore what her new words make clearer.','Undersøk hva de nye ordene tydeliggjør.'],
   ['closing-after-emotional-work',1,'Time is nearly over; using the words remains her choice.','Tiden er snart ute; om ordene skal brukes, er fortsatt hennes valg.','End without turning the request into homework.','Avslutt uten å gjøre forespørselen til en hjemmeoppgave.']
  ],
  hard:[
@@ -43,7 +43,7 @@ const paths={
   ['empathic-refocusing',6,'A real practical request takes priority over returning to hurt.','En konkret forespørsel får prioritet foran å vende tilbake til det såre.','Respect her chosen direction.','Respekter retningen hun har valgt.'],
   ['staying-in-contact-intense-affect',7,'A later shaken moment needs some contact, but no new question.','Et senere rystet øyeblikk trenger noe kontakt, men ikke et nytt spørsmål.','Find a few plain words of company.','Finn noen få vanlige ord som gir selskap.'],
   ['empathic-understanding',7,'Another moment concerns Alex no longer offering.','Et annet øyeblikk handler om at Alex ikke lenger tilbyr seg.','Reflect the mismatch she points to without supplying the request for her.','Speil det som ikke traff, uten å bestemme hva forespørselen hennes var.'],
-  ['consolidating-emotional-change',1,'Mia finds words that fit only part of the experience.','Mia finner ord som passer til bare en del av opplevelsen.','Hold the useful distinction and what remains unfinished.','Behold den nyttige forskjellen og det som fortsatt er uferdig.'],
+  ['consolidating-emotional-change',1,'Mia finds words that fit only part of the experience.','Mia finner ord som passer til bare en del av opplevelsen.','Hold the useful distinction and what remains unfinished.',"Ha med både det nyttige skillet og det som fortsatt er uferdig."],
   ['closing-after-emotional-work',0,'The hour is ending, with no obligation to act on the words today.','Timen slutter, uten plikt til å bruke ordene i dag.','End without adding a plan she is not ready for.','Avslutt uten å legge til en plan hun ikke er klar for.']
  ]
 };

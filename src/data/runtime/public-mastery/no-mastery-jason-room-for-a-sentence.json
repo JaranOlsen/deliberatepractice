@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v20",
+  "revision": "2026-12-12-v21",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -158,7 +158,7 @@
         "avoid_forced_optimism"
       ],
       "bridge": "Jason merker at han husker mer enn feilen sin.",
-      "prompt": "Hjelp ham å si den delen han vil beholde.",
+      "prompt": "Hjelp ham å sette ord på den delen han vil ta vare på.",
       "text": "[Varm] Jeg husket delen av samtalen jeg likte, ikke bare feilen.",
       "suggestion": "Hva vil du huske ved den delen du likte?"
     },

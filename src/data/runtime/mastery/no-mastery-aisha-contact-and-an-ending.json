@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v20",
+  "revision": "2026-12-12-v21",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -158,7 +158,7 @@
         "avoid_forced_optimism"
       ],
       "bridge": "Aisha merker to sannheter om at timen slutter.",
-      "prompt": "Hjelp henne å si begge uten at hun må like avslutningen.",
+      "prompt": "Hjelp henne å si begge deler uten at hun må like avslutningen.",
       "text": "[Lavt, usikker] Jeg kan ønske at timen fortsetter og vite at den slutter. Jeg liker det ikke.",
       "suggestion": "Hva gir plass til begge deler i dag, uten at du må like avslutningen?"
     },

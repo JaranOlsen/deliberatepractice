@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v20",
+  "revision": "2026-12-12-v21",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -150,7 +150,7 @@
       ],
       "bridge": "Mia finner ord som skiller hjelp med å bære fra hjelp med å bestemme.",
       "prompt": "Anerkjenn forskjellen i ordene hun har funnet.",
-      "text": "[Ettertenksom] Jeg fant ordene: Jeg trenger hjelp med å bære, ikke bestemme.",
+      "text": "[Ettertenksom] Jeg fant ordene: Jeg trenger hjelp med å bære, ikke med å bestemme.",
       "suggestion": "Du fant ord for forskjellen: hjelp med å bære, uten å overlate avgjørelsene til andre."
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T03:24:17.253Z",
-  "revision": "2026-12-12-v20",
+  "generatedAt": "2026-12-12T12:21:36.324Z",
+  "revision": "2026-12-12-v21",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -13591,7 +13591,7 @@
         "response": "You noticed a change in your shoulders when you stopped using that label. We do not have to know what tonight will be like to acknowledge that moment."
       },
       "no": {
-        "statement": "[Usikkert] Skuldrene mine sank da jeg sluttet å kalle meg patetisk. Det kommer sikkert tilbake i kveld.",
+        "statement": "[Usikker] Skuldrene mine sank da jeg sluttet å kalle meg patetisk. Det kommer nok tilbake i kveld.",
         "response": "Du merket en endring i skuldrene da du sluttet å bruke den merkelappen. Vi trenger ikke vite hvordan kvelden blir for å legge merke til det øyeblikket."
       }
     },
@@ -13634,7 +13634,7 @@
       },
       "no": {
         "statement": "[Lavt] Jeg føler meg ikke klar for å date. Men når jeg sier det, høres det ikke ut som å gi opp lenger.",
-        "response": "Å si at du ikke er klar, høres ikke lenger ut som å gi opp. Hva er annerledes i hvordan du hører det nå?"
+        "response": "Å si at du ikke er klar, høres ikke lenger ut som å gi opp. Hva er annerledes med måten du hører det på nå?"
       }
     },
     {
@@ -13717,8 +13717,8 @@
         "response": "You hear less harshness in “I wanted company” than in “I’m needy.”"
       },
       "no": {
-        "statement": "[Ettertenksomt] «Jeg ønsket selskap» høres mindre strengt ut enn «jeg er masete».",
-        "response": "«Jeg ønsket selskap» høres mindre hardt ut for deg enn «jeg er masete»."
+        "statement": "[Ettertenksomt] «Jeg ønsket selskap» høres mindre hardt ut enn «jeg trenger for mye».",
+        "response": "«Jeg ønsket selskap» høres mindre hardt ut for deg enn «jeg trenger for mye»."
       }
     },
     {
@@ -13780,8 +13780,8 @@
         "response": "Something is clearer here, with tonight still uncertain. Is there anything about that clarity you would like to keep?"
       },
       "no": {
-        "statement": "[Usikkert] Dette er tydeligere her. Kvelden kan bli annerledes.",
-        "response": "Noe er tydeligere her, selv om kvelden er usikker. Er det noe ved den tydeligheten du vil ta med deg?"
+        "statement": "[Usikker] Dette er tydeligere her. I kveld kan det være annerledes.",
+        "response": "Noe er tydeligere her, og du vet ikke hvordan det vil være i kveld. Er det noe ved den tydeligheten du vil ta med deg?"
       }
     },
     {
@@ -13928,7 +13928,7 @@
       },
       "no": {
         "statement": "[Lite smil] Jeg ba om selskap uten å unnskylde meg. Det blir vanskeligere utenfor.",
-        "response": "Du ba om selskap uten å unnskylde deg, samtidig som du regner med at det blir vanskeligere utenfor. Hvordan var den forespørselen for deg?"
+        "response": "Du ba om selskap uten å unnskylde deg, samtidig som du regner med at det blir vanskeligere utenfor. Hvordan var det for deg å be på den måten?"
       }
     },
     {
@@ -13990,7 +13990,7 @@
         "response": "The request happened here. We do not have to take it as proof that you can make the same request to Emma."
       },
       "no": {
-        "statement": "[Oppmerksom] Jeg ba om selskap her. Det betyr ikke at jeg kan gjøre det med Emma.",
+        "statement": "[Årvåken] Jeg ba om selskap her. Det betyr ikke at jeg kan gjøre det med Emma.",
         "response": "Du ba om selskap her. Vi trenger ikke ta det som bevis på at du kan be Emma om det samme."
       }
     },
@@ -14032,8 +14032,8 @@
         "response": "The possibility of saying no without explaining everything feels useful, and the awkwardness remains. Is there anything about that possibility you want to keep?"
       },
       "no": {
-        "statement": "[Lavt] Jeg kunne si nei uten å forklare alt. Det er nyttig, men jeg føler meg fortsatt klønete.",
-        "response": "Muligheten til å si nei uten å forklare alt kjennes nyttig, og du føler deg fortsatt klønete. Er det noe ved den muligheten du vil ta vare på?"
+        "statement": "[Lavt] Jeg kunne si nei uten å forklare alt. Det er nyttig, men jeg føler meg fortsatt utilpass.",
+        "response": "Muligheten til å si nei uten å forklare alt kjennes nyttig, og du føler deg fortsatt utilpass. Er det noe ved den muligheten du vil ta vare på?"
       }
     },
     {
@@ -14053,8 +14053,8 @@
         "response": "They fit for a minute, then sounded borrowed again. We can acknowledge both moments without deciding the words must be right for you."
       },
       "no": {
-        "statement": "[Usikkert] Ordene passet et minutt. Så hørtes de lånt ut igjen.",
-        "response": "De passet et minutt, og så hørtes de lånt ut igjen. Vi kan legge merke til begge øyeblikkene uten å bestemme at ordene må være riktige for deg."
+        "statement": "[Usikker] Ordene passet et minutt. Så hørtes de ut som lånte ord igjen.",
+        "response": "De passet et minutt, og så hørtes de ut som lånte ord igjen. Vi kan legge merke til begge øyeblikkene uten å bestemme at ordene må være riktige for deg."
       }
     },
     {
@@ -14074,7 +14074,7 @@
         "response": "The sadness remains, but you do not feel obliged to explain it to everyone. What is different about that for you?"
       },
       "no": {
-        "statement": "[Oppmerksom] Jeg er fortsatt trist. Jeg føler bare ikke at jeg må forklare det til alle.",
+        "statement": "[Årvåken] Jeg er fortsatt trist. Jeg føler bare ikke at jeg må forklare det til alle.",
         "response": "Tristheten er der fortsatt, men du føler ikke at du må forklare den til alle. Hva er annerledes med det for deg?"
       }
     },
@@ -14138,7 +14138,7 @@
       },
       "no": {
         "statement": "[Lettet] Jeg kan være glad for at Alex hjelper, og samtidig ville ha et ord med i laget.",
-        "response": "Hva hjalp deg å gi begge deler plass?"
+        "response": "Hva gjorde at de to tingene kunne passe sammen for deg?"
       }
     },
     {
@@ -14200,7 +14200,7 @@
         "response": "You found words for the distinction: help with carrying, without handing over the deciding."
       },
       "no": {
-        "statement": "[Ettertenksom] Jeg fant ordene: Jeg trenger hjelp med å bære, ikke bestemme.",
+        "statement": "[Ettertenksom] Jeg fant ordene: Jeg trenger hjelp med å bære, ikke med å bestemme.",
         "response": "Du fant ord for forskjellen: hjelp med å bære, uten å overlate avgjørelsene til andre."
       }
     },
@@ -14305,8 +14305,8 @@
         "response": "You can need Alex and still want him to wait for your answer. What is different about seeing both together?"
       },
       "no": {
-        "statement": "[Lavt] Jeg kan trenge Alex og likevel ville at han venter på svaret mitt.",
-        "response": "Du kan trenge Alex og samtidig ville at han venter på svaret ditt. Hva er annerledes med å se begge deler sammen?"
+        "statement": "[Lavt] Jeg kan trenge Alex og likevel ville at han skal vente på svaret mitt.",
+        "response": "Du kan trenge Alex og samtidig ville at han skal vente på svaret ditt. Hva er annerledes med å se begge deler sammen?"
       }
     },
     {
@@ -14389,8 +14389,8 @@
         "response": "You found what you wanted to ask for; finding a kind way to ask is still unfinished. One does not have to complete the other."
       },
       "no": {
-        "statement": "[Lavt] Jeg fant det jeg ville be om. Jeg har ikke funnet en vennlig måte å spørre på ennå.",
-        "response": "Du fant det du ville be om; å finne en vennlig måte å spørre på er fortsatt uferdig. Det ene steget trenger ikke fullføre det andre."
+        "statement": "[Lavt] Jeg fant det jeg ville be om. Jeg har ikke funnet en vennlig måte å be om det på ennå.",
+        "response": "Du fant det du ville be om, men har ennå ikke funnet en vennlig måte å be om det på. Det første trenger ikke løse det andre."
       }
     },
     {
@@ -14431,8 +14431,8 @@
         "response": "The afternoon was not made better, and you stopped calling yourself wrong for missing it. What was different about that?"
       },
       "no": {
-        "statement": "[Trist, stødigere] Jeg gjorde ikke ettermiddagen bedre. Jeg sluttet å kalle meg feil for å savne den.",
-        "response": "Ettermiddagen ble ikke bedre, og du sluttet å kalle deg feil for å savne den. Hva var annerledes med det?"
+        "statement": "[Trist, stødigere] Jeg gjorde ikke ettermiddagen bedre. Jeg sluttet å dømme meg selv for å savne den.",
+        "response": "Ettermiddagen ble ikke bedre, og du sluttet å dømme deg selv for å savne den. Hva var annerledes med det?"
       }
     },
     {
@@ -14662,8 +14662,8 @@
         "response": "You can choose not tonight without that meaning never. What is different about having that option?"
       },
       "no": {
-        "statement": "[Ettertenksom] Jeg kan velge ikke i kveld uten å si aldri.",
-        "response": "Du kan velge ikke i kveld uten at det betyr aldri. Hva er annerledes med å ha det alternativet?"
+        "statement": "[Ettertenksom] Jeg kan velge «ikke i kveld» uten å si «aldri».",
+        "response": "Du kan velge «ikke i kveld» uten at det betyr «aldri». Hva er annerledes med å ha det alternativet?"
       }
     },
     {
@@ -14746,8 +14746,8 @@
         "response": "For a while, the photographs were just photographs, and you liked that. We do not have to make it more than that."
       },
       "no": {
-        "statement": "[Varm] Bildene var bare bilder en stund. Det likte jeg.",
-        "response": "En stund var bildene bare bilder, og det likte du. Vi trenger ikke gjøre mer ut av det."
+        "statement": "[Varm] Fotografiene var bare fotografier en stund. Det likte jeg.",
+        "response": "En stund var fotografiene bare fotografier, og det likte du. Vi trenger ikke gjøre mer ut av det."
       }
     },
     {
@@ -14809,8 +14809,8 @@
         "response": "It still hurts, and you stopped arguing that it should not have hurt. What is different about that?"
       },
       "no": {
-        "statement": "[Trist, roligere] Jeg sluttet å argumentere for at det ikke burde ha såret. Det sårer fortsatt.",
-        "response": "Det sårer fortsatt, og du sluttet å argumentere for at det ikke burde ha såret. Hva er annerledes med det?"
+        "statement": "[Trist, roligere] Jeg sluttet å argumentere for at det ikke burde ha gjort vondt. Det gjør fortsatt vondt.",
+        "response": "Det gjør fortsatt vondt, og du sluttet å argumentere for at det ikke burde ha gjort vondt. Hva er annerledes med det?"
       }
     },
     {
@@ -14830,8 +14830,8 @@
         "response": "Saying not tonight feels like choosing, with tomorrow still open. What is different about that for you?"
       },
       "no": {
-        "statement": "[Lettet, forsiktig] Å si ikke i kveld kjennes som å velge. Jeg vet ikke med i morgen.",
-        "response": "Å si ikke i kveld kjennes som et valg, selv om morgendagen er åpen. Hva er annerledes med det for deg?"
+        "statement": "[Lettet, forsiktig] Å si «ikke i kveld» kjennes som å velge. Jeg vet ikke med i morgen.",
+        "response": "Å si «ikke i kveld» kjennes som et valg, mens morgendagen fortsatt er åpen. Hva er annerledes med det for deg?"
       }
     },
     {
@@ -14851,7 +14851,7 @@
         "response": "You kept the ordinary evening as part of your experience without using it to deny what happened at the meeting."
       },
       "no": {
-        "statement": "[Varm] Jeg beholdt den vanlige kvelden uten å bruke den til å benekte møtet.",
+        "statement": "[Varm] Jeg beholdt den vanlige kvelden uten å bruke den til å benekte det som skjedde i møtet.",
         "response": "Du beholdt den vanlige kvelden som en del av opplevelsen din uten å bruke den til å benekte det som skjedde i møtet."
       }
     },
@@ -14893,7 +14893,7 @@
         "response": "You found a way to ask for company without another full explanation. Is there anything about that way of asking you want to keep?"
       },
       "no": {
-        "statement": "[Ettertenksom] Jeg fant en måte å be om selskap uten en ny full forklaring.",
+        "statement": "[Ettertenksom] Jeg fant en måte å be om selskap på uten enda en full forklaring.",
         "response": "Du fant en måte å be om selskap på uten enda en full forklaring. Er det noe ved den måten å be på du vil ta vare på?"
       }
     },
@@ -14935,7 +14935,7 @@
         "response": "You want Max to wait for your answer, and not always having one is still part of the picture."
       },
       "no": {
-        "statement": "[Ettertenksom] Jeg vil at Max venter på svaret. Jeg har ikke alltid et svar.",
+        "statement": "[Ettertenksom] Jeg vil at Max skal vente på svaret mitt. Jeg har ikke alltid et svar.",
         "response": "Du vil at Max skal vente på svaret ditt, og det at du ikke alltid har et svar, er fortsatt med i bildet."
       }
     },
@@ -15062,7 +15062,7 @@
       },
       "no": {
         "statement": "[Usikker] Jeg vet ikke om det er en endring. Det er mindre forklaring inni meg et minutt.",
-        "response": "Vi trenger ikke avgjøre om vi skal kalle det en endring. Du merker mindre forklaring inni deg et øyeblikk."
+        "response": "Vi trenger ikke avgjøre om vi skal kalle det en endring. Du merker mindre forklaring inni deg i et minutt."
       }
     },
     {
@@ -15105,8 +15105,8 @@
         "response": "The request is clearer. Fewer words may fit when you use it; you do not have to find them now."
       },
       "no": {
-        "statement": "[Stødig, sliten] Beskjeden er tydeligere. Jeg trenger kanskje færre ord når jeg faktisk bruker den.",
-        "response": "Beskjeden er tydeligere. Kanskje færre ord vil passe når du bruker den; du trenger ikke finne dem nå."
+        "statement": "[Stødig, sliten] Det er tydeligere hvordan jeg vil be om det. Jeg trenger kanskje færre ord når jeg faktisk gjør det.",
+        "response": "Det er tydeligere hvordan du vil be om det. Kanskje færre ord vil passe når du gjør det; du trenger ikke finne dem nå."
       }
     },
     {
@@ -15169,7 +15169,7 @@
       },
       "no": {
         "statement": "[Nølende] Å be om et minutt hørtes bedre ut enn å beordre henne til å stoppe.",
-        "response": "Å be om et minutt høres bedre ut for deg enn å beordre henne til å stoppe. Hva høres bedre ut ved å be på den måten?"
+        "response": "Å be om et minutt høres bedre ut for deg enn å beordre henne til å stoppe. Hva er det ved den måten å be på som høres bedre ut?"
       }
     },
     {
@@ -15231,7 +15231,7 @@
         "response": "You paused, I waited, and you noticed you did not have to fill that pause."
       },
       "no": {
-        "statement": "[Overrasket] Jeg stoppet, og du ventet fortsatt. Jeg trengte ikke fylle pausen.",
+        "statement": "[Overrasket] Jeg tok en pause, og du ventet fortsatt. Jeg trengte ikke fylle pausen.",
         "response": "Du tok en pause, jeg ventet, og du merket at du ikke trengte å fylle den pausen."
       }
     },
@@ -15315,8 +15315,8 @@
         "response": "What worked better about asking for a smaller question?"
       },
       "no": {
-        "statement": "[Nølende] Å be om et mindre spørsmål fungerte bedre enn å late som jeg visste.",
-        "response": "Hva fungerte bedre med å be om et mindre spørsmål?"
+        "statement": "[Nølende] Å be om et mer avgrenset spørsmål fungerte bedre enn å late som jeg visste.",
+        "response": "Hva fungerte bedre med å be om et mer avgrenset spørsmål?"
       }
     },
     {
@@ -15567,7 +15567,7 @@
         "response": "What was different about saying you needed a minute this time?"
       },
       "no": {
-        "statement": "[Stødig] Å si at jeg trengte et minutt kjentes ikke som å gi opp denne gangen.",
+        "statement": "[Stødig] Å si at jeg trengte et minutt kjentes ikke som å overgi meg denne gangen.",
         "response": "Hva var annerledes med å si at du trengte et minutt denne gangen?"
       }
     },
@@ -15652,7 +15652,7 @@
       },
       "no": {
         "statement": "[Lavt] Å være sliten trenger ikke bety at jeg ikke har brydd meg nok.",
-        "response": "Du merker en annen betydning i slitenheten: Den trenger ikke måle hvor mye du har brydd deg."
+        "response": "Du merker en annen betydning i slitenheten: Den trenger ikke være et mål på hvor mye du har brydd deg."
       }
     },
     {
@@ -15672,8 +15672,8 @@
         "response": "You found a way of saying no that does not sound like you stopped loving them. What is that like for you?"
       },
       "no": {
-        "statement": "[Lettet, skyldfull] Jeg fant et nei som ikke høres ut som at jeg sluttet å være glad i dem.",
-        "response": "Du fant en måte å si nei på som ikke høres ut som at du sluttet å være glad i dem. Hvordan er det for deg?"
+        "statement": "[Lettet, med dårlig samvittighet] Jeg fant et nei som ikke høres ut som om jeg har sluttet å være glad i dem.",
+        "response": "Du fant en måte å si nei på som ikke høres ut som om du har sluttet å være glad i dem. Hvordan er det for deg?"
       }
     },
     {
@@ -15756,8 +15756,8 @@
         "response": "Asking for one evening off sounds possible now, even with guilt still there. What feels different about that possibility?"
       },
       "no": {
-        "statement": "[Nølende] Å be om én fri kveld høres mulig ut. Jeg får fortsatt dårlig samvittighet.",
-        "response": "Å be om én fri kveld høres mulig ut nå, selv om du fortsatt får dårlig samvittighet. Hva kjennes annerledes med den muligheten?"
+        "statement": "[Nølende] Å be om én fri kveld høres mulig ut. Jeg har fortsatt dårlig samvittighet.",
+        "response": "Å be om én fri kveld høres mulig ut nå, selv om du fortsatt har dårlig samvittighet. Hva kjennes annerledes med den muligheten?"
       }
     },
     {
@@ -15903,8 +15903,8 @@
         "response": "You slowed your words and still wanted me to listen. What, if anything, was different when you slowed down?"
       },
       "no": {
-        "statement": "[Rystet, til stede] Jeg senket tempoet i ordene. Jeg ville fortsatt at du lyttet.",
-        "response": "Du senket tempoet i ordene og ønsket fortsatt at jeg lyttet. Hva, om noe, var annerledes da du senket tempoet?"
+        "statement": "[Rystet, til stede] Jeg snakket langsommere. Jeg ville fortsatt at du lyttet.",
+        "response": "Du snakket langsommere og ønsket fortsatt at jeg lyttet. Hva, om noe, var annerledes da du senket tempoet?"
       }
     },
     {
@@ -15924,8 +15924,8 @@
         "response": "You could want her attention without giving her a performance review. The wish could be yours to name, rather than a measure of whether she was doing enough."
       },
       "no": {
-        "statement": "[Lavt] Jeg kunne ønske oppmerksomheten hennes uten å gjøre det til en vurdering av henne.",
-        "response": "Du kunne ønske oppmerksomheten hennes uten å gjøre det til en vurdering av henne. Ønsket kunne være ditt å sette ord på, fremfor et mål på om hun gjorde nok."
+        "statement": "[Lavt] Jeg kunne ønske oppmerksomhet fra henne uten å gjøre det til en prestasjonsvurdering av henne.",
+        "response": "Du kunne ønske oppmerksomhet fra henne uten å gjøre det til en prestasjonsvurdering av henne. Ønsket kunne være ditt å sette ord på, fremfor et mål på om hun gjorde nok."
       }
     },
     {
@@ -15945,7 +15945,7 @@
         "response": "You are noticing that an ordinary moment is not necessarily empty. What, if anything, is different in how you understand it?"
       },
       "no": {
-        "statement": "[Ettertenksom] Et vanlig øyeblikk var ikke nødvendigvis et tomt et.",
+        "statement": "[Ettertenksom] Et vanlig øyeblikk var ikke nødvendigvis tomt.",
         "response": "Du merker at et vanlig øyeblikk ikke nødvendigvis er tomt. Hva, om noe, er annerledes i hvordan du forstår det?"
       }
     },
@@ -15966,7 +15966,7 @@
         "response": "You noticed a brief moment of hearing her complaint without immediately assembling your defence. We can keep it as that brief difference."
       },
       "no": {
-        "statement": "[Usikker] Jeg hørte klagen hennes uten straks å bygge forsvaret mitt. Kort.",
+        "statement": "[Usikker] Jeg hørte klagen hennes uten straks å bygge forsvaret mitt. Bare et øyeblikk.",
         "response": "Du merket et kort øyeblikk der du hørte klagen hennes uten straks å bygge opp forsvaret ditt. Vi kan ta vare på det som den korte forskjellen det var."
       }
     },
@@ -16071,7 +16071,7 @@
         "response": "We do not have to decide whether to call it change. For a minute, you did not need to impress me."
       },
       "no": {
-        "statement": "[På vakt] Jeg vet ikke om dette er en endring. Jeg trengte ikke imponere deg et minutt.",
+        "statement": "[På vakt] Jeg vet ikke om dette er en endring. I et minutt trengte jeg ikke å imponere deg.",
         "response": "Vi trenger ikke avgjøre om vi skal kalle det en endring. I et minutt trengte du ikke å imponere meg."
       }
     },
@@ -16093,7 +16093,7 @@
       },
       "no": {
         "statement": "[Trist, behersket] Savnet etter henne er der fortsatt. Det høres mindre ut som en anklage mot meg.",
-        "response": "Savnet er der fortsatt, og det høres mindre ut som en anklage mot deg. Hva kjennes annerledes i hvordan du hører det?"
+        "response": "Savnet er der fortsatt, og det høres mindre ut som en anklage mot deg. Hva kjennes annerledes med måten du hører det på?"
       }
     },
     {
@@ -16113,7 +16113,7 @@
         "response": "Is there anything you want to keep, without needing an impressive conclusion?"
       },
       "no": {
-        "statement": "[Lavt] Jeg trenger ikke gå med den mest imponerende konklusjonen.",
+        "statement": "[Lavt] Jeg trenger ikke gå herfra med den mest imponerende konklusjonen.",
         "response": "Er det noe du vil ta med deg, uten at du trenger en imponerende konklusjon?"
       }
     },
@@ -16197,8 +16197,8 @@
         "response": "You noticed yourself going away, and could put that into words this time. What feels different about that possibility?"
       },
       "no": {
-        "statement": "[Lavt] Merket at jeg forsvant. Kunne si det denne gangen.",
-        "response": "Du merket at du forsvant og kunne sette ord på det denne gangen. Hva kjennes annerledes med den muligheten?"
+        "statement": "[Lavt] Merket at jeg var i ferd med å forsvinne. Kunne si det denne gangen.",
+        "response": "Du merket at du var i ferd med å forsvinne og kunne sette ord på det denne gangen. Hva kjennes annerledes med den muligheten?"
       }
     },
     {
@@ -16219,7 +16219,7 @@
       },
       "no": {
         "statement": "[Lavt] Et kort besøk høres mulig ut. Vil fortsatt ikke ha spørsmål.",
-        "response": "Et kort besøk høres mulig ut, samtidig som du fortsatt ikke ønsker spørsmål. Vi kan la det stå slik nå."
+        "response": "Et kort besøk høres mulig ut, samtidig som du fortsatt ikke ønsker spørsmål. Vi kan la det stå slik foreløpig."
       }
     },
     {
@@ -16239,7 +16239,7 @@
         "response": "The missing stayed, without swallowing the room. What was different about that experience?"
       },
       "no": {
-        "statement": "[Trist, rolig] Savnet ble. Slukte ikke rommet.",
+        "statement": "[Trist, rolig] Savnet ble værende. Slukte ikke rommet.",
         "response": "Savnet var der fortsatt uten å sluke rommet. Hva var annerledes med den opplevelsen?"
       }
     },
@@ -16281,7 +16281,7 @@
         "response": "You could stop without wiping the feeling out. We can leave it there, without asking for more now."
       },
       "no": {
-        "statement": "[Lavt] Nok følelse. Kunne stoppe uten å viske den ut.",
+        "statement": "[Lavt] Har kjent nok. Kunne stoppe uten å viske ut følelsen.",
         "response": "Du kunne stoppe uten å viske følelsen ut. Vi kan la det ligge uten å be om mer nå."
       }
     },

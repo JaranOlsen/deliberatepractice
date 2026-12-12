@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v20",
+  "revision": "2026-12-12-v21",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -148,10 +148,10 @@
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "bridge": "Mia finner en forskjell i hjelpen hun ønsker.",
+      "bridge": "Mia finner et skille i hjelpen hun ønsker.",
       "prompt": "Undersøk hva de nye ordene tydeliggjør.",
-      "text": "[Lettet] «Spør, så vent» er det jeg mente. Jeg mener ikke at han aldri skal hjelpe.",
-      "suggestion": "Hva tydeliggjør de ordene om hjelpen du vil ha?"
+      "text": "[Lettet] «Spør, så vent» er det jeg mente. Jeg mener ikke «aldri hjelp meg».",
+      "suggestion": "Hva blir tydeligere om hjelpen du vil ha når du bruker de ordene?"
     },
     {
       "id": "mastery_mia_moderate_12",
