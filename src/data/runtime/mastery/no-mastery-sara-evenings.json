@@ -3,7 +3,7 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "supportedLevels": [
     "easy"
   ],
@@ -16,7 +16,7 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Prøv forståelse i det felles øyeblikket med avlysningen.",
+      "bridge": "Øv på å formidle forståelse når Sara forteller om avlysningen.",
       "prompt": "Formidle følelsen og dens personlige betydning.",
       "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
       "suggestion": "Du kjente at du ikke telte nok til at han satte av tid til deg, samtidig som du sa at det var greit."

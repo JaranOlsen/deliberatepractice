@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -20,8 +20,8 @@
       ],
       "bridge": "Michael begynner med å ikke vite et svar i et møte.",
       "prompt": "Speil følelsen av å være blottlagt som han beskriver.",
-      "text": "[Flau] Noen stilte et enkelt spørsmål jeg ikke kunne svare på i dag, og jeg følte meg avslørt foran hele rommet.",
-      "suggestion": "Det å ikke ha svaret gjorde at du følte deg avslørt foran alle."
+      "text": "[Flau] Noen stilte et enkelt spørsmål jeg ikke kunne svare på i dag, og jeg følte meg blottlagt foran alle i rommet.",
+      "suggestion": "Det å ikke ha svaret gjorde at du følte deg blottlagt foran alle."
     },
     {
       "id": "mastery_michael_02",
@@ -145,8 +145,8 @@
       ],
       "bridge": "En senere fortelling gjelder det som kostet hjemme.",
       "prompt": "Speil skammen uten å fjerne ansvaret.",
-      "text": "[Skamfull] Om natten spiller jeg av det jeg sa til kona mi, særlig blikket hennes, og jeg får det forferdelig.",
-      "suggestion": "Om natten går du gjennom det du sa og blikket hennes om igjen, og kjenner skam."
+      "text": "[Skamfull] Om natten går jeg gjennom det jeg sa til kona mi om igjen, særlig uttrykket i ansiktet hennes, og jeg kjenner meg helt elendig.",
+      "suggestion": "Om natten går du gjennom det du sa og uttrykket i ansiktet hennes om igjen, og kjenner skam."
     },
     {
       "id": "mastery_michael_11",

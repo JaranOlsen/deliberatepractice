@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T15:36:44.801Z",
-  "revision": "2026-12-12-v24",
+  "generatedAt": "2026-12-12T17:05:15.071Z",
+  "revision": "2026-12-12-v25",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -8,6 +8,27 @@
     "Review every priority item against its clinical question in both languages. Inclusion in this packet does not grant approval."
   ],
   "priorityItems": [
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Preserve at night as om natten rather than silently shifting to evening; retain self-directed frustration and waiting without confirming his intention.",
+      "id": "dp_empathic-understanding_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry] I hate that I still check my phone at night, like some part of me is waiting for his name to show up.",
+        "response": "You hate that part of you is still waiting for him."
+      },
+      "no": {
+        "statement": "[Sint] Jeg hater at jeg fortsatt sjekker telefonen om natten, som om en del av meg venter på at navnet hans skal dukke opp.",
+        "response": "Du hater at en del av deg fortsatt venter på ham."
+      }
+    },
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
@@ -25,7 +46,7 @@
         "response": "For a moment you forget, then remembering he is gone makes the morning feel so heavy."
       },
       "no": {
-        "statement": "[Trist] Morgenene er verst. Jeg våkner i ett sekund før jeg husker at han er borte, og så blir alt tungt.",
+        "statement": "[Trist] Morgenene er verst. Når jeg våkner, går det ett sekund før jeg husker at han er borte, og så kjennes alt tungt.",
         "response": "Et øyeblikk glemmer du det, og så gjør påminnelsen om at han er borte morgenen så tung."
       }
     },
@@ -46,8 +67,8 @@
         "response": "You try to keep the thoughts away through the day, and the nights sound harder without anything left to distract you."
       },
       "no": {
-        "statement": "[Lavmælt] Jeg fyller dagen med ærender og småting så jeg slipper å tenke, og så er det ingenting igjen som kan avlede meg om kvelden.",
-        "response": "Du prøver å holde tankene på avstand gjennom dagen, og kveldene høres tyngre ut uten noe å avlede deg med."
+        "statement": "[Lavmælt] Jeg fyller dagen med ærender og småting så jeg slipper å tenke, og så er det ingenting igjen som kan avlede meg om natten.",
+        "response": "Du prøver å holde tankene på avstand gjennom dagen, og nettene høres tyngre ut uten noe å avlede deg med."
       }
     },
     {
@@ -67,7 +88,7 @@
         "response": "You worry about being a burden to your friends again, so you joke or change the subject."
       },
       "no": {
-        "statement": "[Flau] Når venner spør hvordan jeg har det, lager jeg en vits eller bytter tema fordi jeg ikke vil være den tunge igjen.",
+        "statement": "[Flau] Når venner spør hvordan jeg har det, tuller jeg eller bytter tema fordi jeg ikke vil være den som gjør stemningen tung igjen.",
         "response": "Du er redd for å bli en belastning for vennene dine igjen, så du tuller eller bytter tema."
       }
     },
@@ -95,6 +116,69 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Walking on eggshells is cautious behavior around his reactions, not merely being anxiously on needles; retain his shame without absolution.",
+      "id": "dp_empathic-understanding_case-michael_02",
+      "order": 2,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] My wife said she is tired of walking on eggshells around me, and hearing that made me feel ashamed.",
+        "response": "Hearing that she walks on eggshells left you ashamed."
+      },
+      "no": {
+        "statement": "[Skamfull] Kona mi sa at hun er lei av å måtte trå så varsomt rundt meg, og det gjorde meg skamfull å høre.",
+        "response": "Å høre at hun må trå så varsomt rundt deg, gjorde deg skamfull."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Restore my decision and make anger rising idiomatic; do not add shame or a reason not expressed in this moment.",
+      "id": "dp_empathic-understanding_case-michael_04",
+      "order": 4,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] When someone questions my decision in a meeting, I can feel my anger come up before I have even answered.",
+        "response": "Being questioned in front of others brings anger up fast."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Når noen stiller spørsmål ved beslutningen min i et møte, kjenner jeg sinnet komme før jeg engang har svart.",
+        "response": "Å bli utfordret foran andre vekker sinnet raskt."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Exposed is a felt vulnerable state, not discovery of a concealed fact; keep the public setting and ordinary response.",
+      "id": "dp_empathic-understanding_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] Someone asked a simple question I could not answer today, and I felt exposed in front of the whole room.",
+        "response": "Not having the answer left you feeling exposed in front of everyone."
+      },
+      "no": {
+        "statement": "[Flau] Noen stilte et enkelt spørsmål jeg ikke kunne svare på i dag, og jeg følte meg blottlagt foran alle i rommet.",
+        "response": "Det å ikke ha svaret gjorde at du følte deg blottlagt foran alle."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Reflect the reported sequence without making her tone the established cause of his defensive response. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-michael_07",
@@ -109,8 +193,8 @@
         "response": "At a small change in her tone, you are already bracing, before you know what she means."
       },
       "no": {
-        "statement": "[Fast] Tonefallet til kona mi endrer seg litt, og jeg er allerede i forsvar før jeg vet hva hun egentlig prøver å si.",
-        "response": "Når tonefallet hennes endrer seg litt, er du allerede på vakt, før du vet hva hun mener."
+        "statement": "[Fast] Tonefallet til kona mi endrer seg litt, og jeg har allerede spent meg før jeg vet hva hun egentlig prøver å si.",
+        "response": "Når tonefallet hennes endrer seg litt, spenner du deg allerede, før du vet hva hun mener."
       }
     },
     {
@@ -130,7 +214,7 @@
         "response": "You tell yourself you are holding people to a standard, while feeling accused and cornered."
       },
       "no": {
-        "statement": "[Anspent] Jeg sier til meg selv at jeg bare holder folk til en standard, men under det føler jeg meg anklaget og presset opp i et hjørne.",
+        "statement": "[Anspent] Jeg sier til meg selv at jeg bare stiller krav til folk, men under det føler jeg meg anklaget og presset opp i et hjørne.",
         "response": "Du tenker at du bare stiller krav, samtidig som du føler deg anklaget og presset opp i et hjørne."
       }
     },
@@ -151,8 +235,8 @@
         "response": "At night, you replay what you said and the look on her face, feeling ashamed."
       },
       "no": {
-        "statement": "[Skamfull] Om natten spiller jeg av det jeg sa til kona mi, særlig blikket hennes, og jeg får det forferdelig.",
-        "response": "Om natten går du gjennom det du sa og blikket hennes om igjen, og kjenner skam."
+        "statement": "[Skamfull] Om natten går jeg gjennom det jeg sa til kona mi om igjen, særlig uttrykket i ansiktet hennes, og jeg kjenner meg helt elendig.",
+        "response": "Om natten går du gjennom det du sa og uttrykket i ansiktet hennes om igjen, og kjenner skam."
       }
     },
     {
@@ -179,6 +263,48 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Retain a racing heartbeat rather than replacing it with heart-in-throat imagery; quietly describes a speaking voice, not silence.",
+      "id": "dp_empathic-understanding_case-jason_01",
+      "order": 1,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I am tired of sitting in meetings with my heart racing while everyone else seems normal.",
+        "response": "You are tired of feeling so anxious while everyone else seems at ease."
+      },
+      "no": {
+        "statement": "[Lavmælt] Jeg er lei av å sitte i møter mens hjertet slår fort og alle andre virker normale.",
+        "response": "Du er lei av å være så engstelig mens alle andre virker rolige."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Connected is ordinary social connection, not the stilted hadde kontakt; retain sadness supplied by the marker and no added rejection claim.",
+      "id": "dp_empathic-understanding_case-jason_02",
+      "order": 2,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad] I ate lunch alone again today and watched people at another table laughing like it was easy.",
+        "response": "Eating alone while others connected left you sad."
+      },
+      "no": {
+        "statement": "[Trist] Jeg spiste lunsj alene igjen i dag og så på folk ved et annet bord som lo som om det var lett.",
+        "response": "Du ble trist av å spise alene mens de andre fant sammen."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Do not turn his expectation of their realizing a mistake into a claim that they will verbally withdraw the compliment. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-jason_04",
@@ -193,7 +319,7 @@
         "response": "Even as you smile at the compliment, you are waiting for them to decide they were wrong about your work."
       },
       "no": {
-        "statement": "[Stille] Når noen skryter av arbeidet mitt, smiler jeg, men inni meg venter jeg på at de skal skjønne at de tok feil.",
+        "statement": "[Lavmælt] Når noen skryter av arbeidet mitt, smiler jeg, men inni meg venter jeg på at de skal skjønne at de tok feil.",
         "response": "Selv mens du smiler til rosen, venter du på at de skal finne ut at de tok feil om arbeidet ditt."
       }
     },
@@ -221,6 +347,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Use native repeated-review phrasing rather than literal playback and retain embarrassment without a causal interpretation.",
+      "id": "dp_empathic-understanding_case-jason_07",
+      "order": 7,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] After I say something in a meeting, I spend the rest of the afternoon replaying it and cringing.",
+        "response": "After speaking, you replay it and feel embarrassed."
+      },
+      "no": {
+        "statement": "[Lavmælt] Etter at jeg har sagt noe i et møte, bruker jeg resten av ettermiddagen på å gå gjennom det om igjen og krympe meg.",
+        "response": "Etter at du har sagt noe, går du gjennom det om igjen og kjenner deg flau."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Not being excluded does not mean that nobody has spoken; preserve the actual distinction. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-jason_08",
@@ -237,6 +384,27 @@
       "no": {
         "statement": "[Nølende] I grupper blir jeg stille så fort, og så føler jeg meg utenfor sirkelen før noen egentlig har holdt meg utenfor.",
         "response": "Du blir så fort stille og føler deg utenfor gruppa før noen egentlig har holdt deg utenfor."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Translate the abstract introducing-yourself-brought-shaking response as spoken Norwegian with the actual hands shaking; no invented global bodily state.",
+      "id": "dp_empathic-understanding_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Trembling] When I had to introduce myself today, my hands shook, and I wanted the floor to open up.",
+        "response": "Introducing yourself brought shaking and a wish to disappear."
+      },
+      "no": {
+        "statement": "[Skjelvende] Da jeg måtte presentere meg i dag, skalv hendene mine, og jeg ville at gulvet skulle åpne seg.",
+        "response": "Da du presenterte deg, skalv hendene, og du fikk lyst til å forsvinne."
       }
     },
     {
@@ -341,7 +509,7 @@
       },
       "no": {
         "statement": "[Forvirret] Jeg har kjent meg deprimert igjen, men det skjedde ikke noe dramatisk denne uken. Jobben var normal, barna har det greit, og likevel kjennes det som om noe har falt bort under meg.",
-        "response": "Uken har vært vanlig, og likevel er du deprimert igjen, som om grunnen under deg har gitt etter."
+        "response": "Uken har virket vanlig, og likevel kjenner du deg deprimert igjen, som om grunnen under deg har gitt etter."
       }
     },
     {
@@ -410,6 +578,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Express her central sense naturally instead of placing a feeling literally under starting points; retain uncertainty about where to begin.",
+      "id": "dp_empathic-understanding_case-laura_10",
+      "order": 10,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Confused] I am not sure what I should talk about here. I could talk about sleep, the divorce, work, or my childhood, but mostly I just know I do not feel like myself.",
+        "response": "There are several possible starting points, and underneath them is the sense that you are not yourself."
+      },
+      "no": {
+        "statement": "[Forvirret] Jeg vet ikke helt hva jeg burde snakke om her. Jeg kunne snakket om søvn, skilsmissen, jobb eller barndommen, men mest av alt vet jeg bare at jeg ikke føler meg som meg selv.",
+        "response": "Du ser flere mulige steder å begynne, og det du kjenner mest, er at du ikke føler deg som deg selv."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Keep the absence of feeling and her should, rather than supply an actual sadness that is supposedly underneath. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-laura_11",
@@ -424,8 +613,8 @@
         "response": "The reminders wear you down, and it bothers you that you feel nothing when you think you should be upset."
       },
       "no": {
-        "statement": "[Flatt, med et sukk] Regningen kom adressert til oss begge igjen. Jeg vet at det er en feil. Jeg blir likevel lei av påminnelsene, og av å ikke føle noe når jeg synes jeg burde bli lei meg.",
-        "response": "Påminnelsene sliter på deg, og det er vanskelig at du ikke føler noe når du synes du burde bli lei deg."
+        "statement": "[Flatt, med et sukk] Regningen kom adressert til oss begge igjen. Jeg vet at det er en feil. Jeg blir likevel lei av påminnelsene, og av å ikke føle noe når jeg synes jeg burde bli opprørt.",
+        "response": "Påminnelsene sliter på deg, og det plager deg at du ikke føler noe når du synes du burde bli opprørt."
       }
     },
     {
@@ -580,6 +769,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Their flinching lands as proof for him; make the subjective meaning explicit rather than using a literal landing metaphor or certifying damage.",
+      "id": "dp_empathic-understanding_case-carlos_10",
+      "order": 10,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I want my family to feel safe with me. When they still flinch at my voice, it feels like proof that I have already damaged something.",
+        "response": "You want them to feel safe with you, and their flinching lands as proof that something is already damaged."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg vil at familien min skal føle seg trygg med meg. Når de fortsatt skvetter av stemmen min, kjennes det som bevis på at jeg allerede har ødelagt noe.",
+        "response": "Du vil at de skal føle seg trygge med deg, og når de skvetter, opplever du det som bevis på at noe allerede er skadet."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Follow the timing and hurt without certifying why his daughter became quiet. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-carlos_12",
@@ -643,6 +853,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Talk yourself out of hurt is trying to reason the hurt away, not talking oneself out of an abstract pain; preserve self-dismissal without advice.",
+      "id": "dp_empathic-understanding_case-nina_04",
+      "order": 4,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad] My sister forgot my birthday again, and I keep telling myself it should not matter because she is busy. But I was waiting for the message all day.",
+        "response": "Her forgetting hurts, and you keep trying to talk yourself out of that hurt."
+      },
+      "no": {
+        "statement": "[Trist] Søsteren min glemte bursdagen min igjen, og jeg fortsetter å si til meg selv at det ikke burde bety noe fordi hun er travel. Men jeg ventet på meldingen hele dagen.",
+        "response": "At hun glemte det, gjør vondt, og du prøver hele tiden å overbevise deg selv om at det ikke skal gjøre vondt."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Do not invent loneliness from crying in a bathroom; preserve the actual should-be-grateful conflict. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-nina_06",
@@ -658,7 +889,28 @@
       },
       "no": {
         "statement": "[Forvirret] Jeg har vært mer deprimert i det siste, men guttene har det bra og jobben går greit, så jeg føler meg dum som sier det. Jeg tenker hele tiden at jeg burde være takknemlig, ikke gråte på badet.",
-        "response": "Du kjenner deg deprimert og gråter, men synes du burde være takknemlig når guttene har det bra og jobben går greit."
+        "response": "Du kjenner deg deprimert og gråter, men synes du burde være takknemlig når det ser ut til at guttene har det bra og jobben går greit."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Use spoken wording for an angry outburst and the resulting self-directed distress, rather than an impersonal explosion doing shame to her; do not remove responsibility or condemn her identity.",
+      "id": "dp_empathic-understanding_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I explode sometimes, usually over something small, and then I feel awful for becoming the angry one after trying so hard to be patient.",
+        "response": "After trying so hard to be patient, exploding leaves you ashamed of becoming the angry one."
+      },
+      "no": {
+        "statement": "[Skamfull] Noen ganger får jeg et sinneutbrudd, vanligvis over noe lite, og så får jeg det vondt med meg selv fordi jeg blir den sinte etter å ha prøvd så hardt å være tålmodig.",
+        "response": "Når du får et sinneutbrudd etter å ha prøvd så hardt å være tålmodig, skammer du deg over å ha blitt den sinte."
       }
     },
     {
@@ -727,6 +979,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Replace the unidiomatic desperat nær with a strong need for their presence, retaining attack and her difficulty explaining the shift.",
+      "id": "dp_empathic-understanding_case-aisha_03",
+      "order": 3,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] I hear myself begging 'don't leave,' and then suddenly I am yelling like I hate them. Afterward I cannot explain how I went from needing them so badly to attacking them.",
+        "response": "You move from desperately needing them close to attacking them, and afterward the shift feels impossible to explain."
+      },
+      "no": {
+        "statement": "[Desperat] Jeg hører meg selv trygle «ikke gå», og så roper jeg plutselig som om jeg hater dem. Etterpå klarer jeg ikke å forklare hvordan jeg gikk fra å trenge dem så intenst til å angripe dem.",
+        "response": "Du går fra å trenge dem så sterkt hos deg til å angripe dem, og etterpå virker skiftet umulig å forklare."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "An unclear feeling is not a wrong feeling; preserve uncertainty without judging the emotion itself. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-aisha_04",
@@ -741,7 +1014,7 @@
         "response": "Something feels wrong today, but it is hard to say whether you are sad or angry, or where to start."
       },
       "no": {
-        "statement": "[Forvirret] Jeg vet ikke hva jeg skal snakke om i dag; jeg våknet og kjente meg feil, sjekket telefonen altfor mange ganger, og klarer ikke si om jeg er trist eller sint.",
+        "statement": "[Forvirret] Jeg vet ikke hva jeg skal snakke om i dag; jeg våknet med en følelse av at noe var galt, sjekket telefonen altfor mange ganger, og klarer ikke si om jeg er trist eller sint.",
         "response": "Noe kjennes galt i dag, men det er vanskelig å vite om du er trist eller sint, eller hvor du skal begynne."
       }
     },
@@ -783,8 +1056,29 @@
         "response": "Part of you knows there may be a real reason, and another part feels left again and wants to disappear first."
       },
       "no": {
-        "statement": "[Desperat] Hvis noen avlyser, vil jeg gi opp før de kan forlate meg igjen. En del av meg vet at de kan ha en ordentlig grunn, men en annen del har allerede pakket sammen og forsvunnet først.",
+        "statement": "[Desperat] Hvis noen avlyser, vil jeg gi opp før de kan forlate meg igjen. En del av meg vet at de kan ha en ordentlig grunn, men en annen del er allerede i gang med å pakke sammen og forsvinne først.",
         "response": "En del av deg vet at det kan finnes en ordentlig grunn, og en annen del føler seg forlatt igjen og vil forsvinne først."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Use ordinary speech for replaying and an outburst rather than reprisen; keep self-disgust as her experience, not therapist condemnation or a causal explanation.",
+      "id": "dp_empathic-understanding_case-aisha_07",
+      "order": 7,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I hate myself after I blow up, even when I was terrified first; I keep replaying what I said and feeling disgusting.",
+        "response": "After you blow up, the replay turns into disgust with yourself, even though terror came first."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg hater meg selv etter at jeg har fått et sinneutbrudd, selv om jeg var livredd først; jeg går gjennom det jeg sa om og om igjen og kjenner meg ekkel.",
+        "response": "Etter sinneutbruddet går du gjennom det som skjedde om igjen og kjenner avsky for deg selv, selv om redselen kom først."
       }
     },
     {
@@ -811,6 +1105,48 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Keep the room tilting and abandonment as felt experiences rather than an objectively tilting room or being factually abandoned.",
+      "id": "dp_empathic-understanding_case-aisha_09",
+      "order": 9,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] When a session ends, the room tilts and I feel dizzy and left; I know the hour is over, but my body does not know that.",
+        "response": "The session ending feels like being left, even while one part knows the hour is over."
+      },
+      "no": {
+        "statement": "[Desperat] Når en time slutter, kjennes det som om rommet tipper, og jeg blir svimmel og føler meg forlatt; jeg vet at timen er over, men kroppen min vet ikke det.",
+        "response": "At timen slutter kjennes som å bli forlatt, selv om en del av deg vet at timen er over."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Sense of you means a sense of who she is, not an opaque feeling of a person; retain fear and possibility rather than declaring identity absent.",
+      "id": "dp_empathic-understanding_case-aisha_10",
+      "order": 10,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Scared] I am scared that if I stop chasing people, there will be nothing left of me. Without the crisis, without trying to get someone back, I do not know who I am.",
+        "response": "Without the chase and the crisis, you fear there may be no clear sense of you left."
+      },
+      "no": {
+        "statement": "[Redd] Jeg er redd for at hvis jeg slutter å jage etter folk, blir det ingenting igjen av meg. Uten krisen, uten å prøve å få noen tilbake, vet jeg ikke hvem jeg er.",
+        "response": "Uten jakten og krisen frykter du at det ikke blir igjen noen klar følelse av hvem du er."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Make the Norwegian felt closeness to truth his experience, rather than the therapist certifying that the cold label is true. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-david_01",
@@ -825,7 +1161,7 @@
         "response": "Being called cold feels painfully close to the truth, and you get angry that she has noticed what you try not to see."
       },
       "no": {
-        "statement": "[Kontrollert] Når kona mi kaller meg kald, stritter jeg imot fordi det høres for nært sannheten ut. Så blir jeg sint på henne for å legge merke til akkurat det jeg prøver å ikke se.",
+        "statement": "[Kontrollert] Når kona mi kaller meg kald, reagerer jeg med irritasjon fordi det høres for nært sannheten ut. Så blir jeg sint på henne for å legge merke til akkurat det jeg prøver å ikke se.",
         "response": "Å bli kalt kald kjennes vondt nært sannheten for deg, og du blir sint for at hun legger merke til det du prøver å ikke se."
       }
     },
@@ -888,7 +1224,7 @@
         "response": "Praise feels good, but by the next day you need more proof that you matter."
       },
       "no": {
-        "statement": "[Kontrollert] Ros føles godt, så renner det ut igjen; neste dag trenger jeg mer bevis på at jeg fortsatt betyr noe.",
+        "statement": "[Kontrollert] Ros føles godt, men så renner den gode følelsen ut igjen; neste dag trenger jeg mer bevis på at jeg fortsatt betyr noe.",
         "response": "Ros føles godt, men neste dag trenger du nye bevis på at du betyr noe."
       }
     },
@@ -953,8 +1289,8 @@
         "response": "You are unsure where to start, and expect you would choose what leaves you least exposed."
       },
       "no": {
-        "statement": "[Forvirret] Jeg vet ikke hva vi burde snakke om denne uken; hvis jeg velger, kommer jeg nok til å velge det som får meg til å se minst blottlagt ut.",
-        "response": "Du er usikker på hvor du skal begynne, og regner med at du ville velge det som gjør deg minst blottlagt."
+        "statement": "[Forvirret] Jeg vet ikke hva vi burde snakke om denne uken; hvis jeg velger, kommer jeg nok til å velge det temaet der jeg viser minst av meg selv.",
+        "response": "Du er usikker på hvor du skal begynne, og regner med at du ville velge et tema der du viser minst av deg selv."
       }
     },
     {
@@ -976,6 +1312,29 @@
       "no": {
         "statement": "[Såret, men skarp] Hvis jeg bare er ordinær i noe, føles det som om jeg forsvinner; jeg vil heller la være å prøve enn å være middels foran folk.",
         "response": "Å være ordinær kjennes som å forsvinne, så du vil heller la være å prøve enn å være middels foran andre."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Restore sitting up after nightmares and natural finite speech instead of a dangling lyttende; preserve uncertain orientation without a diagnosis.",
+      "id": "dp_empathic-understanding_case-marcus_03",
+      "order": 3,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Hypervigilant] Nightmares leave me wired and empty, like the room is not safe; I sit up listening before I remember where I am.",
+        "response": "Nightmares leave you wired and empty, listening before you fully know where you are."
+      },
+      "no": {
+        "statement": "[Hyperårvåken] Mareritt gjør meg oppskrudd og tom, som om rommet ikke er trygt; jeg setter meg opp og lytter før jeg husker hvor jeg er.",
+        "response": "Marerittene gjør deg oppskrudd og tom, og du lytter før du helt vet hvor du er."
       }
     },
     {
@@ -1040,7 +1399,7 @@
       },
       "no": {
         "statement": "[Flatt] Et dørsmell kan kaste meg tilbake før jeg vet hvor jeg er; etterpå blir jeg flau over at en vanlig lyd gjorde det.",
-        "response": "Et dørsmell kan gjøre deg usikker på hvor du er, og etterpå blir du flau over at en vanlig lyd kan gjøre det."
+        "response": "Et dørsmell kan gjøre deg usikker på hvor du er, og etterpå blir du flau over at en vanlig lyd påvirket deg slik."
       }
     },
     {
@@ -1119,12 +1478,33 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Flat] I remember his birthday every year. Don't call anyone. I miss him, but speaking about him feels worse than keeping quiet.",
+        "statement": "[Flat] I remember his birthday every year. I don’t call anyone. I miss him, but speaking about him feels worse than keeping quiet.",
         "response": "You remember his birthday and miss him, but talking about him feels harder than keeping quiet."
       },
       "no": {
-        "statement": "[Flatt] Jeg husker fødselsdagen hans hvert år. Ringer ingen. Jeg savner ham, men å snakke om ham føles verre enn å tie.",
+        "statement": "[Flatt] Jeg husker fødselsdagen hans hvert år. Jeg ringer ingen. Jeg savner ham, men å snakke om ham føles verre enn å tie.",
         "response": "Du husker fødselsdagen hans og savner ham, men å snakke om ham kjennes verre enn å være stille."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Call outside and show it means having someone to call to see the gate, not calling out to someone already outside; preserve ordinary satisfaction without invented grief details.",
+      "id": "dp_empathic-understanding_case-arne_easy_02",
+      "order": 2,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sighs] I fixed the gate yesterday. There was nobody to call outside and show it to.",
+        "response": "Finishing it felt lonely without her there to share that little satisfaction."
+      },
+      "no": {
+        "statement": "[Sukker] Jeg reparerte porten i går. Det var ingen å rope på for å vise den fram.",
+        "response": "Det ble ensomt å bli ferdig uten henne der å dele den lille gleden med."
       }
     },
     {
@@ -1146,6 +1526,48 @@
       "no": {
         "statement": "[Nølende] Jeg var lettet over å slippe å lytte etter henne om natten. Så fikk jeg dårlig samvittighet.",
         "response": "Du ble lettet over å slippe å lytte etter henne om natten, og så fikk du dårlig samvittighet for lettelsen."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Use a natural comparison between impersonal forms and Eva as a person, rather than forms located physically beside her.",
+      "id": "dp_empathic-understanding_case-arne_easy_10",
+      "order": 10,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Frustrated] The paperwork makes me angry. Her name keeps turning into a reference number.",
+        "response": "Those forms feel cold beside the person Eva was to you."
+      },
+      "no": {
+        "statement": "[Frustrert] Papirarbeidet gjør meg sint. Navnet hennes blir stadig til et saksnummer.",
+        "response": "Skjemaene kjennes kalde sammenlignet med den personen Eva var for deg."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Alongside preserves peace and guilt together rather than requiring the peace to end before guilt arrives.",
+      "id": "dp_empathic-understanding_case-arne_moderate_01",
+      "order": 13,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Half-smile] Breakfast is peaceful now. I hate that I can like the quiet.",
+        "response": "The quiet gives you a little peace, and liking it brings guilt alongside that."
+      },
+      "no": {
+        "statement": "[Lite smil] Frokosten er fredelig nå. Jeg hater at jeg kan like stillheten.",
+        "response": "Stillheten gir deg litt ro, og samtidig får du dårlig samvittighet for å like den."
       }
     },
     {
@@ -1235,6 +1657,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Being known as more than a caregiver means recognized in a fuller identity, not becoming acquainted or an unspecified care role.",
+      "id": "dp_empathic-understanding_case-arne_moderate_07",
+      "order": 19,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Frowning] People admire how I cared for her. I’m glad, but that’s not all I was.",
+        "response": "You value that care being seen, and want to be known as more than her caregiver."
+      },
+      "no": {
+        "statement": "[Rynker pannen] Folk beundrer hvordan jeg tok vare på henne. Det er godt, men det var ikke alt jeg var.",
+        "response": "Du setter pris på at omsorgen blir sett, og vil at andre skal kjenne deg som mer enn den som tok vare på henne."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Leave the reason for fear open rather than decide it means losing something of her. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-arne_moderate_08",
@@ -1251,6 +1694,27 @@
       "no": {
         "statement": "[Nølende] En dag uten å tenke på henne ville skremme meg. Jeg ønsker meg også en.",
         "response": "Du ønsker deg en dag uten å tenke på henne, og samtidig skremmer tanken på det deg."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Make the comfort feeling judged speakable while preserving subjective judgment, not claiming others actual intent.",
+      "id": "dp_empathic-understanding_case-arne_moderate_09",
+      "order": 21,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] Her coat comforts me until someone asks why it’s still there.",
+        "response": "It gives you closeness, and other people’s questions make that comfort feel judged."
+      },
+      "no": {
+        "statement": "[Mykt] Kåpen hennes trøster meg til noen spør hvorfor den fortsatt henger der.",
+        "response": "Kåpen gir deg nærhet, men spørsmålene fra andre får det til å kjennes som om de dømmer den trøsten du finner i den."
       }
     },
     {
@@ -1375,7 +1839,7 @@
         "response": "Not exactly guilt; more a sense that the enjoyment has nowhere to belong. Is that closer?"
       },
       "no": {
-        "statement": "[Nølende] Det er ikke akkurat skyld. Mer som om gleden ikke har noe sted å høre til.",
+        "statement": "[Nølende] Det er ikke akkurat skyldfølelse. Mer som om gleden ikke har noe sted å høre til.",
         "response": "Ikke akkurat skyldfølelse; mer som om gleden ikke har noe sted å høre til. Er det nærmere?"
       }
     },
@@ -1396,8 +1860,8 @@
         "response": "You were tired of the caring, and you want me to hear that plainly without pulling away."
       },
       "no": {
-        "statement": "[Stødig] Jeg var lei av omsorgen. Jeg trenger ikke tillatelse til å si det, men jeg trenger at du ikke viker unna.",
-        "response": "Du var lei av omsorgen, og vil at jeg skal høre det rett ut uten å vike unna."
+        "statement": "[Stødig] Jeg var lei av å ha omsorgen for henne. Jeg trenger ikke tillatelse til å si det, men jeg trenger at du ikke viker unna.",
+        "response": "Du var lei av å ha omsorgen for henne, og vil at jeg skal høre det rett ut uten å vike unna."
       }
     },
     {
@@ -1627,7 +2091,7 @@
         "response": "You were in pain, and you still feel guilty about how you spoke to Alex."
       },
       "no": {
-        "statement": "[Skyldfull] Jeg glefset til Alex. Jeg hadde vondt, men jeg liker ikke måten jeg snakket på.",
+        "statement": "[Med skyldfølelse] Jeg glefset til Alex. Jeg hadde vondt, men jeg hater likevel måten jeg snakket på.",
         "response": "Du hadde vondt, og har likevel dårlig samvittighet for måten du snakket til Alex på."
       }
     },
@@ -1690,7 +2154,7 @@
         "response": "You know three days is sensible, and still hate having to make that adjustment."
       },
       "no": {
-        "statement": "[Raskt, stemmen brister] Tre arbeidsdager er fornuftig. Jeg vet det. Jeg hater at det må være fornuftig.",
+        "statement": "[Raskt, stemmen brister] Tre arbeidsdager er fornuftig. Jeg vet det. Jeg hater at jeg trenger å ta det hensynet.",
         "response": "Du vet at tre dager er fornuftig, og hater likevel at du må gjøre den tilpasningen."
       }
     },
@@ -1711,8 +2175,8 @@
         "response": "You feel cared for when Sam notices, and uneasy about feeling watched at the same time."
       },
       "no": {
-        "statement": "[Urolig] Når Sam merker at jeg er sliten, føler jeg meg ivaretatt og overvåket.",
-        "response": "Du føler deg ivaretatt når Sam legger merke til det, og samtidig urolig over følelsen av å være overvåket."
+        "statement": "[Urolig] Når Sam merker at jeg er sliten, føler jeg meg ivaretatt og iakttatt.",
+        "response": "Du føler deg ivaretatt når Sam legger merke til det, og samtidig urolig over å føle deg iakttatt."
       }
     },
     {
@@ -1732,8 +2196,29 @@
         "response": "Ella says you should ask, but you feel frustrated when her whole visit seems to become about your needs."
       },
       "no": {
-        "statement": "[Frustrert] Ella sier at jeg skal spørre. Så føler jeg at hele besøket blir mine behov.",
-        "response": "Ella sier du skal spørre, men du blir frustrert når det kjennes som om hele besøket handler om dine behov."
+        "statement": "[Frustrert] Ella sier at jeg bør be om hjelp. Så føler jeg at hele besøket handler om mine behov.",
+        "response": "Ella sier at du bør be om hjelp, men du blir frustrert når det kjennes som om hele besøket handler om dine behov."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Drawing means the activity, not a single drawing or an amount of that object; retain loss alongside remaining activity without compulsory gratitude.",
+      "id": "dp_empathic-understanding_case-mia_moderate_07",
+      "order": 19,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then shrugs] I still draw. Just less. So I shouldn’t complain, should I?",
+        "response": "Drawing is still there, and the amount you’ve lost still hurts."
+      },
+      "no": {
+        "statement": "[Trist, så trekker på skuldrene] Jeg tegner fortsatt. Bare mindre. Så jeg burde vel ikke klage?",
+        "response": "Du tegner fortsatt, og det gjør likevel vondt å kunne tegne mindre enn før."
       }
     },
     {
@@ -1837,7 +2322,7 @@
         "response": "You liked that he waited for you to choose, and were struck by how strangely slow it felt."
       },
       "no": {
-        "statement": "[Varm, så usikker] Alex ventet på at jeg valgte. Jeg likte det, men det kjentes merkelig langsomt.",
+        "statement": "[Varm, så usikker] Alex ventet på at jeg skulle velge. Jeg likte det, men det kjentes merkelig langsomt.",
         "response": "Du likte at han ventet på at du skulle velge, og la merke til hvor merkelig langsomt det kjentes."
       }
     },
@@ -1858,7 +2343,7 @@
         "response": "You are tired of explaining. Calling it helplessness misses the difference."
       },
       "no": {
-        "statement": "[Retter, så pause] Ikke hjelpeløs. Lei av å forklare. Det er en forskjell.",
+        "statement": "[Korrigerer, tar så en pause] Ikke hjelpeløs. Lei av å forklare. Det er en forskjell.",
         "response": "Du er lei av å forklare. Å kalle det hjelpeløshet overser den forskjellen."
       }
     },
@@ -1900,8 +2385,8 @@
         "response": "You still bristled, even though Ella asked first, and do not have a neat explanation for that."
       },
       "no": {
-        "statement": "[Nøler] Ella spurte først. Jeg strittet likevel imot. Jeg har ingen ryddig grunn.",
-        "response": "Ella spurte først, og du strittet likevel imot, uten å ha en enkel forklaring på det."
+        "statement": "[Nøler] Ella spurte først. Jeg ble likevel irritert. Jeg har ingen enkel forklaring.",
+        "response": "Ella spurte først, og du ble likevel irritert, uten å ha en enkel forklaring på det."
       }
     },
     {
@@ -1949,6 +2434,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Make having limits believed idiomatic while preserving a fuller identity, not suggesting her limits are imaginary or her whole introduction.",
+      "id": "dp_empathic-understanding_case-mia_hard_07",
+      "order": 31,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uneasy] I want them to believe the bad days. I don’t want that to be my whole introduction.",
+        "response": "You need the limits believed without becoming only the person with limits."
+      },
+      "no": {
+        "statement": "[Urolig] Jeg vil at de tror på de dårlige dagene. Jeg vil ikke at det blir hele presentasjonen av meg.",
+        "response": "Du trenger at andre tror på begrensningene dine, uten at de bare ser deg som en person med begrensninger."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Follow the apparently/ironic mismatch without supplying the particular help or choice she really wanted. Offer disappointment as a close possible meaning of her ironic apparently, without specifying what she actually wanted. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-mia_hard_08",
@@ -1965,6 +2471,27 @@
       "no": {
         "statement": "[Mykt] Alex sluttet å tilby seg. Jeg fikk visst det jeg ba om.",
         "response": "Det høres skuffende ut: Han har sluttet å tilby seg, uten at det ser ut til å treffe det du ba om."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Use her actual felt-at-home meaning rather than the abstract there-was-belonging, and preserve limits as what she can manage rather than an arbitrary self-imposed time rule.",
+      "id": "dp_empathic-understanding_case-mia_hard_09",
+      "order": 33,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Warm, guarded] The museum felt like home today. Don’t make me explain why I can’t stay longer there.",
+        "response": "Today there was belonging. You want that heard without having to defend the limit on your time."
+      },
+      "no": {
+        "statement": "[Varm, på vakt] Museet kjentes som hjemme i dag. Ikke få meg til å forklare hvorfor jeg ikke kan bli lenger der.",
+        "response": "I dag kjente du deg hjemme der. Du vil at det blir hørt uten at du må forsvare hvor lenge du kan bli."
       }
     },
     {
@@ -2033,6 +2560,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Clarify the presentation role rather than literal position in front of a design; retain explicit exclusion and the as-though meaning without adding an unspoken emotion.",
+      "id": "dp_empathic-understanding_case-nora_easy_01",
+      "order": 1,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt] He wanted a more Norwegian face. I was sitting right there with my own drawings.",
+        "response": "Your work was wanted, but you were treated as though you did not belong there to present it."
+      },
+      "no": {
+        "statement": "[Såret] Han ville ha et mer norsk ansikt. Jeg satt der med mine egne tegninger.",
+        "response": "Arbeidet ditt var ønsket, men du ble behandlet som om du ikke hørte til der når det skulle presenteres."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Respect the specific wish not to explain; it does not necessarily exclude private thoughts about work. Include her explicit tiredness while keeping the specific boundary against explaining. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-nora_easy_03",
@@ -2096,6 +2644,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Keep the meeting going is idiomatic holdt møtet i gang, not fikk møtet videre; preserve the unseen cost without inventing its emotional label.",
+      "id": "dp_empathic-understanding_case-nora_easy_08",
+      "order": 8,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I kept the meeting going. Nobody saw how much that cost.",
+        "response": "You held the meeting together while carrying something they didn’t see."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg holdt møtet i gang. Ingen så hvor mye det kostet.",
+        "response": "Du holdt møtet i gang mens du bar på noe de ikke så."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "A request for company does not establish that company happened or that she was expected to tell the whole story. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-nora_easy_10",
@@ -2133,6 +2702,27 @@
       "no": {
         "statement": "[Stødig] Jeg vil ikke ta tak i det i kveld. Det betyr ikke at det var greit.",
         "response": "Du vil la det ligge i kveld, og det betyr ikke at du synes det var greit."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Make ordinary pleasure on its own terms spoken and concrete, without adding a belonging or reclamation story.",
+      "id": "dp_empathic-understanding_case-nora_easy_12",
+      "order": 12,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I want to enjoy my photographs without turning them into something about belonging.",
+        "response": "You want room for an ordinary pleasure on its own terms."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vil glede meg over bildene mine uten å gjøre dem til noe om tilhørighet.",
+        "response": "Du vil få glede deg over bildene uten at det må bety noe mer."
       }
     },
     {
@@ -2212,11 +2802,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Dry laugh] They call me confident. That’s not what was happening at my desk afterwards.",
-        "response": "They call you confident, but that is not how you felt at your desk afterward."
+        "response": "They call you confident, but that does not describe what was happening at your desk afterward."
       },
       "no": {
-        "statement": "[Tørr latter] De kaller meg trygg. Det var ikke det som skjedde ved pulten etterpå.",
-        "response": "De kaller deg trygg, men slik kjentes det ikke da du satt ved pulten etterpå."
+        "statement": "[Tørr latter] De kaller meg selvsikker. Det var ikke slik det var ved pulten etterpå.",
+        "response": "De kaller deg selvsikker, men det beskriver ikke det som skjedde ved pulten etterpå."
       }
     },
     {
@@ -2238,6 +2828,27 @@
       "no": {
         "statement": "[Usikker] Jeg vet ikke hvorfor jeg ble avbrutt i dag. Jeg vet at jeg har begynt å forvente det.",
         "response": "Du vet ikke hvorfor du ble avbrutt i dag, og merker samtidig at du har begynt å forvente det."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Complete the Norwegian wish construction and render explaining becoming her whole job as effort rather than an actual occupation.",
+      "id": "dp_empathic-understanding_case-nora_moderate_06",
+      "order": 18,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad, then brisk] I want Ben to understand. I don’t want to spend my life getting him to understand.",
+        "response": "You want him to hear you without the explaining becoming your whole job."
+      },
+      "no": {
+        "statement": "[Trist, så rask] Jeg vil at Ben forstår. Jeg vil ikke bruke livet på å få ham til å forstå.",
+        "response": "Du vil at han skal høre deg, uten at det å forklare skal bli alt du gjør."
       }
     },
     {
@@ -2278,7 +2889,7 @@
         "response": "You snapped at Adam in anger, yet his question was not about doubting that it happened."
       },
       "no": {
-        "statement": "[Sint, lavere] Jeg glefset til spørsmålet fra Adam. Han tvilte ikke på at det skjedde.",
+        "statement": "[Sint, lavere stemme] Jeg glefset til Adam da han stilte et spørsmål. Han tvilte ikke på at det skjedde.",
         "response": "Du glefset sint til Adam, selv om han ikke stilte spørsmål ved om det hadde skjedd."
       }
     },
@@ -2299,7 +2910,7 @@
         "response": "You want straightforward credit for your work, without a ceremony about giving it to you."
       },
       "no": {
-        "statement": "[Lavt] Jeg vil ha æren. Jeg vil ikke ha en seremoni om å gi meg æren.",
+        "statement": "[Lavt] Jeg vil ha æren for arbeidet mitt. Jeg vil ikke at de gjør en hel seremoni ut av å gi meg den.",
         "response": "Du vil ha æren for arbeidet ditt uten at det gjøres noe stort nummer av det."
       }
     },
@@ -2320,8 +2931,8 @@
         "response": "You enjoyed talking about the photographs, while almost expecting the conversation to change."
       },
       "no": {
-        "statement": "[Varm, så på vakt] Jeg likte å snakke om bildene. Jeg ventet nesten at samtalen skulle snu.",
-        "response": "Du likte å snakke om bildene, samtidig som du nesten ventet at samtalen skulle snu."
+        "statement": "[Varm, så på vakt] Jeg likte å snakke om bildene. Jeg ventet nesten at samtalen skulle dreie over på noe annet.",
+        "response": "Du likte å snakke om bildene, samtidig som du nesten ventet at samtalen skulle dreie over på noe annet."
       }
     },
     {
@@ -2348,6 +2959,48 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Restore my design, clarify the presenter role and make softening her account spoken without minimizing the explicit exclusion.",
+      "id": "dp_empathic-understanding_case-nora_hard_01",
+      "order": 25,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] He wanted my design. Not me in front of it. I keep making that sentence sound less ugly.",
+        "response": "Your contribution was wanted while your presence was rejected, and you keep softening how you say it."
+      },
+      "no": {
+        "statement": "[Lavt] Han ville ha tegningene mine. Ikke meg til å presentere dem. Jeg pakker stadig inn det jeg sier, så det høres mindre stygt ut.",
+        "response": "Bidraget var ønsket mens nærværet ditt ble avvist, og du gjør stadig ordene mildere."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Use a complete corrective speech marker, retaining her concrete exclusion rather than imposing a between-cultures narrative.",
+      "id": "dp_empathic-understanding_case-nora_hard_02",
+      "order": 26,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Corrects] I don’t feel between two cultures. I feel excluded from a meeting about my own work.",
+        "response": "It’s that concrete exclusion you want heard, rather than a story about where you fit culturally."
+      },
+      "no": {
+        "statement": "[Korrigerer] Jeg føler meg ikke mellom to kulturer. Jeg føler meg utestengt fra et møte om eget arbeid.",
+        "response": "Det er den konkrete utestengingen du vil ha hørt, heller enn en historie om hvor du passer kulturelt."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Do not decide the reason concerns control of how and when she speaks; keep her actual distinction. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-nora_hard_04",
@@ -2362,8 +3015,29 @@
         "response": "Max got the point right, and you still wanted him to stop speaking."
       },
       "no": {
-        "statement": "[Tørt] Max traff poenget. Ønsket likevel at han sluttet å snakke.",
-        "response": "Max traff poenget, og du ønsket likevel at han sluttet å snakke."
+        "statement": "[Tørt] Max traff poenget. Jeg ønsket likevel at han skulle slutte å snakke.",
+        "response": "Max traff poenget, og du ønsket likevel at han skulle slutte å snakke."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Enjoying photographs is actual enjoyment, not merely photographs being hyggelige objects; preserve no imposed reclamation meaning.",
+      "id": "dp_empathic-understanding_case-nora_hard_05",
+      "order": 29,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] The photographs were just enjoyable. Don’t turn that into me reclaiming anything.",
+        "response": "You want that enjoyment kept ordinary, without a larger meaning added to it."
+      },
+      "no": {
+        "statement": "[Lavt] Bildene var bare noe jeg hadde glede av. Ikke gjør det til at jeg tar noe tilbake.",
+        "response": "Du vil la gleden være vanlig, uten at en større betydning blir lagt til."
       }
     },
     {
@@ -2390,6 +3064,27 @@
     {
       "skillId": "empathic-understanding",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Use natural felt cost rather than paying something as if it were a transaction; retain her deliberate choice instead of helplessness.",
+      "id": "dp_empathic-understanding_case-nora_hard_07",
+      "order": 31,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] I stayed quiet. It wasn’t helplessness. It was a decision with a cost.",
+        "response": "You made a choice in that moment, and that choice still cost you something."
+      },
+      "no": {
+        "statement": "[Flatt] Jeg var stille. Det var ikke hjelpeløshet. Det var et valg som kostet.",
+        "response": "Du tok et valg i det øyeblikket, og det kostet deg likevel noe."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-12",
       "reviewFocus": "Keep the then sequence and noticing rather than turn it into simultaneous recognition and definite exposure. Independent clinical approval remains pending.",
       "id": "dp_empathic-understanding_case-nora_hard_08",
@@ -2404,8 +3099,29 @@
         "response": "It was a relief that someone noticed, and soon afterward you wanted to disappear from their attention."
       },
       "no": {
-        "statement": "[Mykt] Jeg var lettet over at noen merket det. Så ville jeg at rommet glemte at jeg var der.",
+        "statement": "[Mykt] Jeg var lettet over at noen merket det. Så ville jeg at rommet skulle glemme at jeg var der.",
         "response": "Det var en lettelse at noen la merke til det, og like etter ville du slippe å bli sett."
+      }
+    },
+    {
+      "skillId": "empathic-understanding",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-12-empathic-understanding",
+      "reviewFocus": "Replace abstract personal impact is an available choice with her actual explained-versus-experienced distinction and uncertainty today; do not require disclosure.",
+      "id": "dp_empathic-understanding_case-nora_hard_09",
+      "order": 33,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I’ve explained it well. I haven’t said what it was like. I’m not sure I want to today.",
+        "response": "You have explained what happened. For today, you are unsure whether you want to share what it was like for you."
+      },
+      "no": {
+        "statement": "[Sliten] Jeg har forklart det godt. Jeg har ikke sagt hvordan det var. Jeg vet ikke om jeg vil i dag.",
+        "response": "Du har forklart hva som skjedde. I dag er du usikker på om du vil fortelle hvordan det var for deg."
       }
     },
     {
@@ -2467,7 +3183,7 @@
         "response": "You want me to believe you about what happened, while keeping that separate from agreeing with every thought you have had since."
       },
       "no": {
-        "statement": "[Nesten hvisker] Jeg vil bli trodd. Jeg vil ikke ha enighet med hver tanke jeg har hatt etterpå.",
+        "statement": "[Nesten hvisker] Jeg vil bli trodd. Jeg vil ikke at du sier deg enig i hver eneste tanke jeg har hatt etterpå.",
         "response": "Du vil at jeg skal tro deg om det som skjedde, og skiller det fra at jeg er enig i alle tankene du har hatt etterpå."
       }
     },
@@ -23340,7 +24056,7 @@
                 "response": "Being called cold feels painfully close to the truth, and you get angry that she has noticed what you try not to see."
               },
               "no": {
-                "statement": "[Kontrollert] Når kona mi kaller meg kald, stritter jeg imot fordi det høres for nært sannheten ut. Så blir jeg sint på henne for å legge merke til akkurat det jeg prøver å ikke se.",
+                "statement": "[Kontrollert] Når kona mi kaller meg kald, reagerer jeg med irritasjon fordi det høres for nært sannheten ut. Så blir jeg sint på henne for å legge merke til akkurat det jeg prøver å ikke se.",
                 "response": "Å bli kalt kald kjennes vondt nært sannheten for deg, og du blir sint for at hun legger merke til det du prøver å ikke se."
               }
             },

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -135,7 +135,7 @@
         "reflect_feeling"
       ],
       "bridge": "Et annet øyeblikk handler om lettelsen etter at lyttingen om natten tok slutt.",
-      "prompt": "Speil lettelsen og skylden uten å avgjøre hva de beviser.",
+      "prompt": "Speil lettelsen og skyldfølelsen uten å avgjøre hva de beviser.",
       "text": "[Nølende] Jeg var lettet over å slippe å lytte etter henne om natten. Så fikk jeg dårlig samvittighet.",
       "suggestion": "Du ble lettet over å slippe å lytte etter henne om natten, og så fikk du dårlig samvittighet for lettelsen."
     },

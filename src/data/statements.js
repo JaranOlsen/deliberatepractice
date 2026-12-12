@@ -901,7 +901,7 @@ export const STATEMENT_SETS = {
         "suggestion": "You want closeness, fear sends you toward the exit, and then the aloneness hurts too."
       },
       {
-        "text": "[Flat] I remember his birthday every year. Don't call anyone. I miss him, but speaking about him feels worse than keeping quiet.",
+        "text": "[Flat] I remember his birthday every year. I don’t call anyone. I miss him, but speaking about him feels worse than keeping quiet.",
         "suggestion": "You remember his birthday and miss him, but talking about him feels harder than keeping quiet."
       },
       {

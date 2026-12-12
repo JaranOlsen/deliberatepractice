@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-12-v24",
+  "CONTENT_REVISION": "2026-12-12-v25",
   "CONTENT_UPDATED_AT": "2026-12-12",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v24",
+      "revision": "2026-12-12-v25",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2102,12 +2102,12 @@
       },
       "empathic-understanding": {
         "name": "Empatisk forståelse",
-        "description": "Tilby presise, følelsesnære ord for klientens opplevelse, slik at hen kjenner seg forstått og kan sette flere ord på det som skjer inni seg.",
-        "summary": "Empatisk forståelse formidler at du er med klienten og forsøker å forstå hens indre verden. Speil følelsen og hva situasjonen betyr for klienten, med en dybde og intensitet som passer det hen uttrykker. Det er mer enn å gjenta fakta eller navngi en følelse. Ordene dine hjelper klienten å kjenne igjen og uttrykke sin egen opplevelse. En nær, underforstått betydning kan passe; du trenger ikke legge til en skjult årsak eller et følelsesnavn når klienten er usikker eller kjenner lite.\n\nHovedhensikten er å formidle forståelse. Opplevelsen kan naturlig fordypes når klienten kjenner seg møtt, men du trenger ikke legge et utforskende spørsmål til hver speiling. Hold deg nær det klienten uttrykker, og gi rom for korrigering. Unngå råd, årsaksforklaringer eller beroligelse som tar plassen til opplevelsen. Speil frykt eller selvfordømmelse som klientens opplevelse, fremfor å bekrefte den som et faktum. En handling forteller ikke i seg selv hva klienten ønsket. Ta imot korrigering og juster forståelsen; en kort sjekk av om det treffer, er valgfri.\n\nDette er en gjennomgående terapeutisk holdning, ved smerte og usikkerhet så vel som lettelse og glede. Hvis klienten gjentar en fortelling, kan du undersøke om det er noe viktig du ennå ikke har forstått. Gjentakelse alene forteller ikke hvorfor det skjer. Følg klientens respons fremfor å anta at speilingen traff. La ønsker om praktisk hjelp, stille selskap eller privatliv styre det som skjer videre. En aktuell bekymring for sikkerhet eller kontakt kan kreve en direkte første sjekk før mer speiling.",
+        "description": "Tilby presise, følelsesnære ord for klientens opplevelse, slik at hen kjenner seg forstått og kan sette ord på mer av opplevelsen sin.",
+        "summary": "Empatisk forståelse formidler at du er med klienten og forsøker å forstå hens indre verden. Speil følelsen og hva situasjonen betyr for klienten, med en dybde og intensitet som passer det hen uttrykker. Det er mer enn å gjenta fakta eller navngi en følelse. Ordene dine hjelper klienten å kjenne igjen og uttrykke sin egen opplevelse. Det kan passe å speile en betydning som ligger tett på det klienten uttrykker, selv om hen ikke har sagt den rett ut; du trenger ikke legge til en skjult årsak eller et følelsesnavn når klienten er usikker eller kjenner lite.\n\nHovedhensikten er å formidle forståelse. Det å kjenne seg forstått kan naturlig føre til mer utforskning, men du trenger ikke legge et utforskende spørsmål til hver speiling. Hold deg nær det klienten uttrykker, og gi rom for korrigering. Unngå råd, årsaksforklaringer eller beroligelse som tar plassen til opplevelsen. Speil frykt eller selvfordømmelse som klientens opplevelse, fremfor å bekrefte den som et faktum. En handling forteller ikke i seg selv hva klienten ønsket. Ta imot korrigering og juster forståelsen; en kort sjekk av om det treffer, er valgfri.\n\nDette er en gjennomgående terapeutisk holdning, ved smerte og usikkerhet så vel som lettelse og glede. Hvis klienten gjentar en fortelling, kan du undersøke om det er noe viktig du ennå ikke har forstått. Gjentakelse alene forteller ikke hvorfor det skjer. Følg klientens respons fremfor å anta at speilingen traff. La ønsker om praktisk hjelp, stille selskap eller at noe får være privat styre det som skjer videre. En aktuell bekymring for sikkerhet eller kontakt kan kreve at du først spør direkte om dette før mer speiling.",
         "marker": "Klienten deler en opplevelse og trenger å kjenne seg hørt og forstått. En søkende eller gjentatt fortelling kan invitere til å undersøke om du har fått tak i den følelsesmessige betydningen, uten å anta at gjentakelse betyr manglende forståelse.",
         "aim": "Formidle presis, varm forståelse og hjelpe klienten å sette ord på hva opplevelsen betyr for hen.",
         "practiceFocus": "Speil følelsen og dens personlige betydning med ord klienten kan kjenne igjen og korrigere.",
-        "commonMiss": "Å legge til forklaring, beroligelse eller fordypning før klientens opplevelse er forstått."
+        "commonMiss": "Å legge til forklaring, beroligelse eller fordypning før klienten kjenner seg fullt ut forstått."
       },
       "empathic-affirmation-validation": {
         "name": "Empatisk bekreftelse og validering",

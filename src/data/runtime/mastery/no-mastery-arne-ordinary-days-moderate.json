@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -18,9 +18,9 @@
         "reflect_feeling"
       ],
       "bridge": "En vanlig morgen vekker blandede følelser.",
-      "prompt": "Speil freden og skylden sammen.",
+      "prompt": "Speil roen og skyldfølelsen sammen.",
       "text": "[Lite smil] Frokosten er fredelig nå. Jeg hater at jeg kan like stillheten.",
-      "suggestion": "Stillheten gir deg litt ro, og så får du dårlig samvittighet for å like den."
+      "suggestion": "Stillheten gir deg litt ro, og samtidig får du dårlig samvittighet for å like den."
     },
     {
       "id": "mastery_arne_moderate_02",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -18,7 +18,7 @@
         "reflect_feeling"
       ],
       "bridge": "Mia ønsker selskap uten at noen gjør alt.",
-      "prompt": "Speil begge ønsker uten å løse formuleringen.",
+      "prompt": "Speil begge ønskene uten å finne ordene for henne.",
       "text": "[Lavt] Jeg ville ha ham der. Jeg ville ikke at han gjorde alt. Jeg får det ikke sagt på en vennlig måte.",
       "suggestion": "Du vil ha selskapet hans og rom til å velge, og strever med å si begge deler uten å såre ham."
     },
@@ -135,7 +135,7 @@
         "reflect_feeling"
       ],
       "bridge": "Et annet øyeblikk handler om at Alex ikke lenger tilbyr seg.",
-      "prompt": "Speil det som ikke traff, uten å bestemme hva forespørselen hennes var.",
+      "prompt": "Speil det som ikke traff, uten å bestemme for henne hva hun ba om.",
       "text": "[Mykt] Alex sluttet å tilby seg. Jeg fikk visst det jeg ba om.",
       "suggestion": "Det høres skuffende ut: Han har sluttet å tilby seg, uten at det ser ut til å treffe det du ba om."
     },

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -143,7 +143,7 @@
         "reflect_feeling",
         "case_matrix_expansion"
       ],
-      "bridge": "Et annet rolig øyeblikk vekker lettelse og usikkerhet om henne selv.",
+      "bridge": "Et annet rolig øyeblikk vekker lettelse og usikkerhet om hvem hun er.",
       "prompt": "Speil blandingen uten å kreve en krise eller en konklusjon.",
       "text": "[Lavmælt] Når det er rolig, vet jeg ikke hvem jeg er. Jeg er lettet over at ingen går, men føler meg tom og savner nesten å ha noe å krangle om.",
       "suggestion": "Roen gir deg lettelse, men også en tomhet som gjør deg usikker på hvem du er."

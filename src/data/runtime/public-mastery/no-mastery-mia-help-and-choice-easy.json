@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -17,7 +17,7 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Mia begynner med et øyeblikk av hjelp fra Alex.",
+      "bridge": "Mia begynner med å fortelle om hjelpen fra Alex.",
       "prompt": "Speil frustrasjonen og ønsket om å prøve selv.",
       "text": "[Frustrert] Alex åpnet glasset før jeg hadde spurt. Jeg ville prøve selv.",
       "suggestion": "Du ville prøve selv, og ble frustrert over at han åpnet glasset før du hadde spurt."
@@ -135,7 +135,7 @@
         "reflect_feeling"
       ],
       "bridge": "Et annet øyeblikk gir forespørselen en tydeligere form.",
-      "prompt": "Speil hjelpen hun ønsker og valget hun beholder.",
+      "prompt": "Speil hjelpen hun ønsker, og at hun fortsatt vil bestemme selv.",
       "text": "[Stødig] Jeg vil ha hjelp til å bære vesken. Jeg vil ikke at noen bestemmer hva som skal i den.",
       "suggestion": "Du vil ha hjelp med vekten, og fortsatt bestemme selv."
     },

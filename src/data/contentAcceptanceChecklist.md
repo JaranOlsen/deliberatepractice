@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-12-v24
-Generated: 2026-12-12T15:36:44.802Z
+Revision: 2026-12-12-v25
+Generated: 2026-12-12T17:05:15.072Z
 
 ## Gate
-- Approved items: 894/2856
+- Approved items: 877/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 124 (signals to inspect, not skill-failure verdicts)
@@ -32,17 +32,25 @@ Generated: 2026-12-12T15:36:44.802Z
 
 Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep its current review status until an independent review is recorded.
 
+- dp_empathic-understanding_case-sara_04 (pending): Preserve at night as om natten rather than silently shifting to evening; retain self-directed frustration and waiting without confirming his intention.
 - dp_empathic-understanding_case-sara_05 (pending): Preserve the brief forgetting before the heavy remembering instead of making the morning start with remembering. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-sara_07 (pending): Keep the stated purpose and limit of distraction without declaring loneliness as the unreported night-time feeling. Keep a tentative sense of the emotional weight without assigning loneliness or a new hidden cause. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-sara_08 (pending): Reflect the close implicit burden meaning as her worry rather than confirm that she becomes the heavy one. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-sara_10 (pending): Keep her felt worthlessness visible without knowing his decision or treating her feared verdict as a fact. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-michael_02 (pending): Walking on eggshells is cautious behavior around his reactions, not merely being anxiously on needles; retain his shame without absolution.
+- dp_empathic-understanding_case-michael_04 (pending): Restore my decision and make anger rising idiomatic; do not add shame or a reason not expressed in this moment.
+- dp_empathic-understanding_case-michael_05 (pending): Exposed is a felt vulnerable state, not discovery of a concealed fact; keep the public setting and ordinary response.
 - dp_empathic-understanding_case-michael_07 (pending): Reflect the reported sequence without making her tone the established cause of his defensive response. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-michael_09 (pending): Keep both his stated explanation and felt cornering without the skeptical you call it framing. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-michael_10 (pending): Reflect the words, remembered expression and explicit shame; remove the unnatural replaying a face wording. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-michael_11 (pending): Keep the effort-seems-not-to-count meaning rather than turn the Norwegian into a stronger worthlessness verdict. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-jason_01 (pending): Retain a racing heartbeat rather than replacing it with heart-in-throat imagery; quietly describes a speaking voice, not silence.
+- dp_empathic-understanding_case-jason_02 (pending): Connected is ordinary social connection, not the stilted hadde kontakt; retain sadness supplied by the marker and no added rejection claim.
 - dp_empathic-understanding_case-jason_04 (pending): Do not turn his expectation of their realizing a mistake into a claim that they will verbally withdraw the compliment. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-jason_05 (pending): Keep the expressed uncertainty without making the Norwegian anxiety label stronger than the hesitant marker. Make the particular felt uncertainty clearer instead of only recounting repeated revisions. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-jason_07 (pending): Use native repeated-review phrasing rather than literal playback and retain embarrassment without a causal interpretation.
 - dp_empathic-understanding_case-jason_08 (pending): Not being excluded does not mean that nobody has spoken; preserve the actual distinction. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-jason_09 (pending): Translate the abstract introducing-yourself-brought-shaking response as spoken Norwegian with the actual hands shaking; no invented global bodily state.
 - dp_empathic-understanding_case-jason_10 (pending): Acknowledge the close implicit loneliness without certifying that literally nobody is waiting for contact. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-jason_12 (pending): Retain ordinary gladness and an easier day rather than narrow the benefit to feeling more at ease. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-laura_02 (pending): Keep the practical financial worry specific, with equivalent intensity rather than slipping into a broader fear image. Independent clinical approval remains pending.
@@ -51,6 +59,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-understanding_case-laura_05 (pending): Keep her own ambivalent formulation rather than intensify it into a definite longing or add touch. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-laura_07 (pending): Living alone is not an empty house; do not upgrade something wrong to verified danger. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-laura_09 (pending): Reflect effort alongside exhaustion without treating the normal face as the established cause; keep the specific driving limit. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-laura_10 (pending): Express her central sense naturally instead of placing a feeling literally under starting points; retain uncertainty about where to begin.
 - dp_empathic-understanding_case-laura_11 (pending): Keep the absence of feeling and her should, rather than supply an actual sadness that is supposedly underneath. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-laura_12 (pending): The stated regret concerns saying no; do not assume a friend’s gender in English or substitute regretting being alone. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-carlos_02 (pending): Keep his action and explicit shame; a quiet face is not a natural description and passive slamming obscures responsibility. Independent clinical approval remains pending.
@@ -59,17 +68,24 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-understanding_case-carlos_06 (pending): Preserve the next thing someone will say now, rather than the Norwegian next time. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-carlos_08 (pending): Recognize the perceived function as his view while retaining the explicit frightening impact; understanding does not endorse yelling. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-carlos_09 (pending): Clenched fists alongside punching walls and frightening family warrant a focused current safety check, not praise for a wall as restraint; this is not a complete assessment. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-carlos_10 (pending): Their flinching lands as proof for him; make the subjective meaning explicit rather than using a literal landing metaphor or certifying damage.
 - dp_empathic-understanding_case-carlos_12 (pending): Follow the timing and hurt without certifying why his daughter became quiet. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nina_02 (pending): Reflect the real financial concern in natural language rather than moving numbers around about the month. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nina_03 (pending): Keep anticipated disappointment as the explicit emotional meaning, without confirming what others will actually feel. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nina_04 (pending): Talk yourself out of hurt is trying to reason the hurt away, not talking oneself out of an abstract pain; preserve self-dismissal without advice.
 - dp_empathic-understanding_case-nina_06 (pending): Do not invent loneliness from crying in a bathroom; preserve the actual should-be-grateful conflict. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nina_07 (pending): Use spoken wording for an angry outburst and the resulting self-directed distress, rather than an impersonal explosion doing shame to her; do not remove responsibility or condemn her identity.
 - dp_empathic-understanding_case-nina_09 (pending): Keep the stated anger and sequence without adding disappointment or being alone with it as facts. Retain the actual last-minute cancellation as the personal impact, without explaining why she said fine or inventing another feeling. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nina_10 (pending): Include her actual request for therapist help rather than only the pile of small things. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-aisha_02 (pending): Do not establish that a text causes breathing difficulty; check whether the reported breathing problem is current before assuming it is only emotional. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-aisha_03 (pending): Replace the unidiomatic desperat nær with a strong need for their presence, retaining attack and her difficulty explaining the shift.
 - dp_empathic-understanding_case-aisha_04 (pending): An unclear feeling is not a wrong feeling; preserve uncertainty without judging the emotion itself. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-aisha_05 (pending): Acknowledge her effort and check current scratching/urge rather than make panic moving into the hands an inevitable mechanism. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-aisha_06 (pending): Keep both the possible ordinary reason for cancelling and the felt abandonment, without settling the other person’s motive. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-aisha_07 (pending): Use ordinary speech for replaying and an outburst rather than reprisen; keep self-disgust as her experience, not therapist condemnation or a causal explanation.
 - dp_empathic-understanding_case-aisha_08 (pending): The self-hatred concerns needing proof, not a new asserted sequence in which shame is caused by reassurance fading. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-aisha_09 (pending): Keep the room tilting and abandonment as felt experiences rather than an objectively tilting room or being factually abandoned.
+- dp_empathic-understanding_case-aisha_10 (pending): Sense of you means a sense of who she is, not an opaque feeling of a person; retain fear and possibility rather than declaring identity absent.
 - dp_empathic-understanding_case-david_01 (pending): Make the Norwegian felt closeness to truth his experience, rather than the therapist certifying that the cold label is true. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-david_02 (pending): Use a feeling of worthlessness in natural Norwegian rather than an abstract actual worthlessness. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-david_03 (pending): Retain his stated protective purpose without establishing actual criticism or adding a separate covering mechanism. Independent clinical approval remains pending.
@@ -78,6 +94,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-understanding_case-david_08 (pending): Recognize the perceived relief as his experience, without certifying alcohol as an effective strategy or the wife’s unreported current feeling. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-david_09 (pending): Reflect his own forecast without supplying risk or an invented least-exposed version of the story. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-david_10 (pending): Preserve his expressed preference without intensifying average into an unqualified unbearable experience. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-marcus_03 (pending): Restore sitting up after nightmares and natural finite speech instead of a dangling lyttende; preserve uncertain orientation without a diagnosis.
 - dp_empathic-understanding_case-marcus_04 (pending): It is his feeling that worsens when alone, not a named aloneness condition that necessarily grows. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-marcus_05 (pending): Preserve fear of reliance without the Norwegian asserting established dependence or promising alcohol produces sleep. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-marcus_07 (pending): Keep the can and afterwards pattern, without declaring this happens every time or assuming current loss of contact. Independent clinical approval remains pending.
@@ -85,12 +102,17 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-understanding_case-marcus_09 (pending): Do not affirm that his death would go unnoticed. A stated lack of plans does not resolve the death-related thought; make a first current clarification, not a complete risk assessment. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-marcus_10 (pending): Use ordinary Norwegian for the expressed wish/fear/being-alone sequence rather than the artificial alenetilstanden. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-marcus_11 (pending): Not calling does not establish that the whole date or grief is carried alone; keep his stated preference without prescribing disclosure. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-arne_easy_02 (pending): Call outside and show it means having someone to call to see the gate, not calling out to someone already outside; preserve ordinary satisfaction without invented grief details.
 - dp_empathic-understanding_case-arne_easy_07 (pending): Keep the relief-then-guilt sequence without expanding night-time listening to constant listening. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-arne_easy_10 (pending): Use a natural comparison between impersonal forms and Eva as a person, rather than forms located physically beside her.
+- dp_empathic-understanding_case-arne_moderate_01 (pending): Alongside preserves peace and guilt together rather than requiring the peace to end before guilt arrives.
 - dp_empathic-understanding_case-arne_moderate_02 (pending): Do not decide why the good feeling has nowhere to go or invent a prior sharing ritual. Align the Norwegian marker with the open English meaning. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-arne_moderate_03 (pending): Reflect the stated contrast without deciding that presenting competence prevents her from seeing his need. Make the wish for company audible without deciding that competence prevents intimacy. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-arne_moderate_05 (pending): Do not enlarge leaving her out of one afternoon into a threatened bond or an unreported fear. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-arne_moderate_06 (pending): Keep his distinction without assigning exhaustion as the reason he does not miss hospital nights. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-arne_moderate_07 (pending): Being known as more than a caregiver means recognized in a fuller identity, not becoming acquainted or an unspecified care role.
 - dp_empathic-understanding_case-arne_moderate_08 (pending): Leave the reason for fear open rather than decide it means losing something of her. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-arne_moderate_09 (pending): Make the comfort feeling judged speakable while preserving subjective judgment, not claiming others actual intent.
 - dp_empathic-understanding_case-arne_moderate_12 (pending): Easier does not establish familiarity or why deciding is hard; keep his actual comparison. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-arne_hard_01 (pending): Receive his distinction without deciding the quiet met an unreported need. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-arne_hard_02 (pending): The coat felt wrong there; moving it does not necessarily feel morally wrong or symbolize something that must be discovered. Independent clinical approval remains pending.
@@ -114,6 +136,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-understanding_case-mia_moderate_03 (pending): Do not prescribe grief as the definite feeling when she expresses hating the required adjustment. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-mia_moderate_04 (pending): Keep the simultaneous cared-for/watched meanings without adding other people’s gazes or asserting exposure as fact. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-mia_moderate_06 (pending): Do not decide that she wants to ask or supply lost reciprocal sisterhood as the exact meaning. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-mia_moderate_07 (pending): Drawing means the activity, not a single drawing or an amount of that object; retain loss alongside remaining activity without compulsory gratitude.
 - dp_empathic-understanding_case-mia_moderate_08 (pending): Reflect explicit guilt without deciding that she now misses the offers or caused Alex’s withdrawal. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-mia_moderate_09 (pending): The distrust is expressed; why it is there is not. Do not decide it is a prediction about the next day. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-mia_moderate_10 (pending): A museum painting is not necessarily her own work; preserve her wish for attention to the artwork rather than recast it as personal credit. Independent clinical approval remains pending.
@@ -124,28 +147,39 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-understanding_case-mia_hard_04 (pending): Not having a neat reason does not prove she has no understanding of the cause; leave complexity open. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-mia_hard_05 (pending): Do not invent a lost afternoon or insist the right physical choice was emotionally good. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-mia_hard_06 (pending): Leaving it out does not establish what she wants or whether she could draw. Add an explicit uncertainty cue to this authored marker so the intended emotional meaning is available. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-mia_hard_07 (pending): Make having limits believed idiomatic while preserving a fuller identity, not suggesting her limits are imaginary or her whole introduction.
 - dp_empathic-understanding_case-mia_hard_08 (pending): Follow the apparently/ironic mismatch without supplying the particular help or choice she really wanted. Offer disappointment as a close possible meaning of her ironic apparently, without specifying what she actually wanted. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-mia_hard_09 (pending): Use her actual felt-at-home meaning rather than the abstract there-was-belonging, and preserve limits as what she can manage rather than an arbitrary self-imposed time rule.
 - dp_empathic-understanding_case-mia_hard_10 (pending): Preserve the partial account rather than make her anger unrelated to anything Ella actually got wrong. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-mia_hard_11 (pending): Do not decide she needs something different, distance, or a helpful kind of withdrawal. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-mia_hard_12 (pending): Keep true-but-not-enough identity words without prescribing unspoken losses as the missing meaning. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nora_easy_01 (pending): Clarify the presentation role rather than literal position in front of a design; retain explicit exclusion and the as-though meaning without adding an unspoken emotion.
 - dp_empathic-understanding_case-nora_easy_03 (pending): Respect the specific wish not to explain; it does not necessarily exclude private thoughts about work. Include her explicit tiredness while keeping the specific boundary against explaining. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_easy_04 (pending): Do not assume she had wanted help or could not find words; preserve her time to choose. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_easy_06 (pending): Do not enlarge fear of being heard as a complaint into losing the rest of her identity in others’ eyes. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nora_easy_08 (pending): Keep the meeting going is idiomatic holdt møtet i gang, not fikk møtet videre; preserve the unseen cost without inventing its emotional label.
 - dp_empathic-understanding_case-nora_easy_10 (pending): A request for company does not establish that company happened or that she was expected to tell the whole story. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_easy_11 (pending): Reflect her chosen boundary rather than shift into giving permission for a decision she has already made. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nora_easy_12 (pending): Make ordinary pleasure on its own terms spoken and concrete, without adding a belonging or reclamation story.
 - dp_empathic-understanding_case-nora_moderate_01 (pending): Preserve love of the work in Norwegian rather than dilute it to liking. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_moderate_02 (pending): Keep both expressed reactions without deciding why she wanted the defense to stop. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_moderate_03 (pending): Do not replace guilt with a newly explained worry or enjoyment with relief. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_moderate_04 (pending): Not feeling confident does not identify hurt, isolation or the precise private emotion. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_moderate_05 (pending): Keep today’s motive uncertain without turning expectation into watchfulness or supplying its causal history. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nora_moderate_06 (pending): Complete the Norwegian wish construction and render explaining becoming her whole job as effort rather than an actual occupation.
 - dp_empathic-understanding_case-nora_moderate_07 (pending): Do not establish a habit or that being believed felt welcome; stay with the stated urge and contrast. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_moderate_08 (pending): Do not decide she heard a demand to explain or knows a different meaning for his question. Include the explicitly cued anger, without inventing what she thought his question meant. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_moderate_09 (pending): Keep ordinary recognition in natural speech instead of turning her into the occasion. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_moderate_10 (pending): Do not assume the expected turn would make her an outsider; the feared direction is not stated. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_moderate_11 (pending): Respect not speaking without making a future hearing an obligation or the therapist’s agenda. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nora_hard_01 (pending): Restore my design, clarify the presenter role and make softening her account spoken without minimizing the explicit exclusion.
+- dp_empathic-understanding_case-nora_hard_02 (pending): Use a complete corrective speech marker, retaining her concrete exclusion rather than imposing a between-cultures narrative.
 - dp_empathic-understanding_case-nora_hard_04 (pending): Do not decide the reason concerns control of how and when she speaks; keep her actual distinction. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nora_hard_05 (pending): Enjoying photographs is actual enjoyment, not merely photographs being hyggelige objects; preserve no imposed reclamation meaning.
 - dp_empathic-understanding_case-nora_hard_06 (pending): A response is not necessarily acknowledgment; do not choose the content of his answer for her. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nora_hard_07 (pending): Use natural felt cost rather than paying something as if it were a transaction; retain her deliberate choice instead of helplessness.
 - dp_empathic-understanding_case-nora_hard_08 (pending): Keep the then sequence and noticing rather than turn it into simultaneous recognition and definite exposure. Independent clinical approval remains pending.
+- dp_empathic-understanding_case-nora_hard_09 (pending): Replace abstract personal impact is an available choice with her actual explained-versus-experienced distinction and uncertainty today; do not require disclosure.
 - dp_empathic-understanding_case-nora_hard_10 (pending): Keep the partly-about-Max meaning without inventing a particular action or explaining where the rest comes from. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_hard_11 (pending): Do not force both choices into the same positive-value/loss template after she rejects the labels. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-nora_hard_12 (pending): Being believed without blanket agreement does not yet request an agenda to examine her thoughts. Independent clinical approval remains pending.
