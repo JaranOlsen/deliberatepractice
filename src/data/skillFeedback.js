@@ -116,15 +116,15 @@ Object.assign(SKILL_FEEDBACK, {
   },
   "no": {
     "cues": [
-      "Støtt klientens egen fornemmelse av hele situasjonen, beskrivelse og undersøkelse av hva som passer.",
-      "Følg delvis samsvar, sammensatte kvaliteter, korrigeringer og grenser uten å kreve en endring eller et nytt spørsmål."
+      "Støtt klientens følte fornemmelse av hele situasjonen, klientens egen beskrivelse og hvordan hen undersøker om den passer.",
+      "Gi plass til det som bare delvis passer, sammensatte opplevelser, korrigeringer og grenser uten å kreve en endring eller et nytt spørsmål."
     ],
     "selfCues": [
       "Bevarte jeg det som stemte, det som ikke stemte, og det som fortsatt var uklart?",
-      "Fulgte jeg klientens faktiske grense, også privatliv eller det å stoppe?"
+      "Fulgte jeg klientens faktiske grense, også når hen ville beholde ordene for seg selv eller stoppe?"
     ],
-    "middle": "Gir et relevant svar, men mister delvis den hele, uklare opplevelsen, forenkler et sammensatt samsvar eller antar hva en kroppslig endring betyr.",
-    "high": "Følger én passende bevegelse i å kjenne etter, beskrive, undersøke eller ta imot. En speiling, stille selskap, privat undersøkelse eller det å følge en grense kan være nok uten et nytt spørsmål, en påført betydning eller krav om endring.",
+    "middle": "Gir et relevant svar, men mister noe av den samlede, uklare opplevelsen, forenkler de ulike sidene ved at et ord passer, eller antar hva en kroppslig endring betyr.",
+    "high": "Følger ett passende steg når klienten kjenner etter, beskriver, undersøker om noe stemmer eller tar imot det som kommer. En speiling, stille selskap, en undersøkelse klienten gjør for seg selv eller det å følge en grense kan være nok, uten et nytt spørsmål, en påført betydning eller krav om endring.",
     "target": "La klientens egen fornemmelse vise hva som passer."
   }
 },

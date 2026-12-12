@@ -3,7 +3,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -16,7 +16,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -29,20 +29,20 @@
     {
       "id": "dp_experiential-focusing_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Ser ned] «Ensom» er ganske nært, men det fanger ikke helt hvordan kveldene er. Det er mer der.",
+      "text": "[Ser ned] «Ensom» kommer nær, men det fanger ikke helt hvordan kveldene er. Det er mer der.",
       "suggestion": "Ensom fanger noe av det. Når du kjenner etter hvordan hele kvelden oppleves, er det et annet ord eller bilde som kommer nærmere?"
     },
     {
       "id": "dp_experiential-focusing_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -50,12 +50,12 @@
         "respect_choice"
       ],
       "text": "[Forsiktig] Det er som å bli stående igjen i en døråpning. Jeg vet ikke hvorfor det bildet kom.",
-      "suggestion": "Vi trenger ikke forklare bildet ennå. Når du holder «å bli stående igjen i en døråpning» sammen med det du kjenner, passer det, eller er det noe du vil endre?"
+      "suggestion": "Vi trenger ikke forklare bildet ennå. Når du kjenner etter, passer bildet av «å bli stående igjen i en døråpning», eller er det noe du vil endre?"
     },
     {
       "id": "dp_experiential-focusing_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -63,25 +63,25 @@
         "respect_choice"
       ],
       "text": "[Korrigerer seg selv] Ikke tomt. Mer som om alt venter, og jeg ikke finner ro noe sted.",
-      "suggestion": "Venting, uten noe sted å finne ro. Ta et øyeblikk med den beskrivelsen og kjenn om den fanger fornemmelsen, eller om ordene dine vil endre seg igjen."
+      "suggestion": "Venting, uten noe sted å finne ro. Ta et øyeblikk med den beskrivelsen og kjenn om den fanger fornemmelsen, eller om andre ord passer bedre."
     },
     {
       "id": "dp_experiential-focusing_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Stille] Når jeg sier «venter», kjenner jeg et lite søkk inni meg. Det ordet virker riktig.",
-      "suggestion": "«Venter» ser ut til å passe. Vi kan gi det litt plass uten å skynde oss å forklare det. Er det noe ved den ventingen som begynner å bli tydeligere?"
+      "text": "[Lavt] Når jeg sier «venting», kjenner jeg et lite søkk inni meg. Det ordet virker riktig.",
+      "suggestion": "«Venting» ser ut til å passe. Vi kan gi det litt plass uten å skynde oss å forklare det. Er det noe ved den ventingen som begynner å bli tydeligere?"
     },
     {
       "id": "dp_experiential-focusing_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -89,12 +89,12 @@
         "respect_choice"
       ],
       "text": "[Nøler] Jeg prøver stadig nye ord, men ingen kjennes riktige. Jeg får ikke dette særlig godt til.",
-      "suggestion": "Det er ikke feil å ikke ha funnet ordet ennå. Hvis det kjennes greit, kan vi bli litt ved den ordløse fornemmelsen uten å kreve at den blir tydelig."
+      "suggestion": "Du gjør ikke noe galt selv om du ikke har funnet ordet ennå. Hvis det kjennes greit, kan vi bli litt ved den ordløse fornemmelsen uten å kreve at den blir tydelig."
     },
     {
       "id": "dp_experiential-focusing_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -102,12 +102,12 @@
         "respect_choice"
       ],
       "text": "[Tenker høyt] Jeg aner hvordan det er når jeg sier «hele bruddet», men når jeg prøver å beskrive det, begynner jeg å forklare hva som skjedde.",
-      "suggestion": "Vil du ta en pause fra hendelsesforløpet og vende tilbake til fornemmelsen av hele bruddet? Du kan vente på noen ord som beskriver den, fremfor å forklare den."
+      "suggestion": "Vil du ta en pause fra å fortelle hva som skjedde, og vende tilbake til fornemmelsen av hele bruddet? Du kan vente på noen ord som beskriver den, fremfor å forklare den."
     },
     {
       "id": "dp_experiential-focusing_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -120,7 +120,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -133,7 +133,7 @@
     {
       "id": "dp_experiential-focusing_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -146,14 +146,14 @@
     {
       "id": "dp_experiential-focusing_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Stille, ser opp] Jeg har ikke noe svar. Men «å prøve å være klar for ham» er det som kommer, og det kjennes mer som meg enn «trengende».",
+      "text": "[Lavt, ser opp] Jeg har ikke noe svar. Men «å prøve å være klar for ham» er det som kommer, og det kjennes mer som meg enn «en som trenger for mye».",
       "suggestion": "«Å prøve å være klar for ham» er nærmere din opplevelse. La oss gi ordene dine et øyeblikk og kjenne om de fortsatt passer, uten å gjøre dem til en dom over deg."
     }
   ],
@@ -161,7 +161,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -169,13 +169,13 @@
         "respect_choice"
       ],
       "text": "[Tar en pause] Å lage én kopp kaffe. Det er en følelse ved hele den lille oppgaven, men «trist» er ikke helt nok.",
-      "suggestion": "Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne etter hele fornemmelsen av å lage den ene koppen og se om flere ord passer?",
+      "suggestion": "Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne på hele fornemmelsen av å lage den ene koppen og se om flere ord passer?",
       "difficulty": "easy"
     },
     {
       "id": "dp_experiential-focusing_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -189,7 +189,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -203,21 +203,21 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Stille] «Å savne henne» stemmer. Men i dag kjennes det annerledes enn i går, og jeg vet ikke forskjellen ennå.",
+      "text": "[Lavt] «Å savne henne» stemmer. Men i dag kjennes det annerledes enn i går, og jeg vet ikke forskjellen ennå.",
       "suggestion": "Vi trenger ikke vite det ennå. Vil du gi plass til hvordan savnet etter Eva kjennes i dag, og la et ord eller bilde komme, hvis det kommer noe?",
       "difficulty": "easy"
     },
     {
       "id": "dp_experiential-focusing_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -231,7 +231,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -245,7 +245,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -259,7 +259,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -273,21 +273,21 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Stille] Jeg får ikke noe bilde. Bare en fornemmelse av at det er mer her enn historien jeg stadig forteller.",
+      "text": "[Lavt] Jeg får ikke noe bilde. Bare en fornemmelse av at det er mer her enn historien jeg stadig forteller.",
       "suggestion": "Du trenger ikke få et bilde. Hvis du vil, kan vi gi plass til den fornemmelsen av noe mer, uten at du må gjøre den til en historie eller et følelsesord ennå.",
       "difficulty": "easy"
     },
     {
       "id": "dp_experiential-focusing_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -301,7 +301,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -309,13 +309,13 @@
         "respect_choice"
       ],
       "text": "[Lite sukk] Det har ikke gått bort. Men jeg tror «ingen å vende seg til med de små tingene» passer bedre nå.",
-      "suggestion": "Ingen å vende seg til med de små tingene. Vi kan la det være beskrivelsen din foreløpig og kjenne hvordan den stemmer, uten at følelsen må forsvinne.",
+      "suggestion": "Ingen å vende seg til med de små tingene. Vi kan la det være beskrivelsen din foreløpig og kjenne etter om den passer, uten at følelsen må forsvinne.",
       "difficulty": "easy"
     },
     {
       "id": "dp_experiential-focusing_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -329,7 +329,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -343,7 +343,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -351,13 +351,13 @@
         "respect_choice"
       ],
       "text": "[Rynker pannen] Jeg sa «lettelse», men nå høres det ut som om jeg er lettet over at Eva døde. Det var ikke det jeg prøvde å si.",
-      "suggestion": "Du mener ikke lettelse over at Eva døde. Når du kjenner etter det du prøvde å beskrive, fanger «lettelse» fortsatt noe av det?",
+      "suggestion": "Du mener ikke at du er lettet over at Eva døde. Når du kjenner på det du prøvde å beskrive, fanger «lettelse» fortsatt noe av det?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -371,7 +371,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -379,13 +379,13 @@
         "respect_choice"
       ],
       "text": "[Tar en pause] Skuldrene slipper litt når jeg sier «ikke på vakt». Men så kjennes det galt å si det.",
-      "suggestion": "Skuldrene slapp litt med de ordene, og så kjentes det galt å si dem. Hvilken del vil du gi plass til først, uten at vi må ordne den andre?",
+      "suggestion": "Skuldrene slapp litt med de ordene, og så kjentes det galt å si dem. Hvilken del vil du gi plass til først, uten at vi må avklare den andre?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -399,7 +399,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -413,7 +413,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -427,7 +427,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -441,7 +441,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -449,13 +449,13 @@
         "respect_choice"
       ],
       "text": "[Usikker] «Tillatelse» stemmer ikke. Eva hindret meg ikke i å gjøre ting. Jeg prøver å få tak i følelsen når jeg har det hyggelig nå.",
-      "suggestion": "La oss la «tillatelse» ligge. Det antyder noe som ikke passer med livet ditt med Eva. Hvis du vil, kan du vende tilbake til hele øyeblikket av å ha det hyggelig nå og kjenne hva som beskriver det bedre.",
+      "suggestion": "Vi kan legge «tillatelse» til side; det antyder noe som ikke passer med livet ditt med Eva. Hvis du vil, kan du bli litt ved hele opplevelsen av å ha det hyggelig nå og kjenne hvilke ord som passer bedre.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_experiential-focusing_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -469,7 +469,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -483,7 +483,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -497,21 +497,21 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Avventende] Hvis jeg sier at det kjennes som en tyngde, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.",
+      "text": "[På vakt] Hvis jeg sier at det kjennes som en tyngde, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.",
       "suggestion": "Jeg skal ikke gjøre beskrivelsen din til en merkelapp. Hvis du vil fortsette, kan vi bli ved hele fornemmelsen du prøver å få tak i, og la deg avgjøre hvilke ord som passer.",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -519,13 +519,13 @@
         "respect_choice"
       ],
       "text": "[Bestemt] Jeg vil ikke lukke øynene eller lete i brystet. Jeg vil forstå denne rare følelsen når telefonen ringer og det ikke er Eva.",
-      "suggestion": "Du kan ha øynene åpne, og vi lar brystet være. Vil det passe å ta et øyeblikk med hele opplevelsen av den ringingen og kjenne hvilke ord som kommer, uten å presse dem frem?",
+      "suggestion": "Du kan ha øynene åpne, og vi trenger ikke lete i brystet. Vil du ha et øyeblikk med hele opplevelsen når telefonen ringer, og kjenne hvilke ord som kommer, uten å presse dem frem?",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -539,63 +539,63 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Skjevt smil] «Å holde av en plass til henne» høres rørende ut. Jeg kan nesten se at du liker det. Det passer ikke med det jeg kjenner i dag.",
+      "text": "[Med tørr humor] «Å holde av en plass til henne» høres rørende ut. Jeg kan nesten se at du liker det. Det passer ikke med det jeg kjenner i dag.",
       "suggestion": "Da beholder vi det ikke fordi det høres rørende ut. Det du kjenner i dag, er viktigere enn formuleringen. Vi kan gi det et øyeblikk uten å måtte finne en ny, fin beskrivelse.",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Stille, tydelig] Noe ved det siste året kjennes fastlåst. Ikke fordi jeg trenger å ta farvel. Ikke ta meg dit.",
+      "text": "[Lavt, tydelig] Noe ved det siste året kjennes fastlåst. Ikke fordi jeg trenger å ta farvel. Ikke ta meg dit.",
       "suggestion": "Vi skal ikke gjøre dette til en avskjed. Hvis du vil utforske den fastlåste fornemmelsen, kan vi la hele det siste året få være der på en avstand som passer deg, og vente på din egen beskrivelse.",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Utålmodig] Du venter på at noe skal mykne. Det gjør det ikke. Jeg har en uklar følelse, og det er alt jeg har.",
+      "text": "[Utålmodig] Du venter på at noe skal mykne. Jeg mykner ikke. Jeg har en uklar følelse, og det er alt jeg har.",
       "suggestion": "Ingenting må mykne. Vi kan gi den uklare følelsen plass akkurat slik den er, hvis du fortsatt vil, uten at en endring er noe du skylder meg.",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Leter etter ord, anspent] «Fri» var ordet som kom. Ikke gratuler meg. Når jeg kjenner etter, er det noe vondt ved at det passer, og noe riktig.",
-      "suggestion": "Jeg skal ikke gjøre «fri» til en god nyhet. Vil du ha et øyeblikk til å kjenne hvordan ordet passer, med både det vonde og det som kjennes riktig?",
+      "text": "[Leter etter ord, anspent] «Fri» var ordet som kom. Ikke gratuler meg. Når jeg kjenner etter, er det noe fælt ved at det passer, og noe riktig.",
+      "suggestion": "Jeg skal ikke gjøre «fri» til en god nyhet. Vil du ha et øyeblikk til å kjenne hvordan ordet passer, med både det som kjennes fælt og det som kjennes riktig?",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -609,7 +609,7 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
@@ -623,35 +623,35 @@
     {
       "id": "dp_experiential-focusing_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Tørt] Jeg vet det kloke svaret: Kjærlighet og slitenhet kan begge være sanne. Jeg tror på det. Men det har ikke satt ord på alt jeg bærer med meg fra de månedene.",
-      "suggestion": "De ordene kan være sanne uten å sette ord på alt du bærer med deg. Vil du kjenne etter det som fortsatt mangler ord, og se om en beskrivelse kommer?",
+      "text": "[Tørt] Jeg vet det smarte svaret: Kjærlighet og utmattelse kan begge være sanne. Jeg tror på det. Men det har ikke satt ord på alt jeg bærer med meg fra de månedene.",
+      "suggestion": "Det kan stemme uten å sette ord på alt du bærer med deg. Vil du kjenne etter det som fortsatt mangler ord, og se om en beskrivelse kommer?",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",
         "check_fit",
         "respect_choice"
       ],
-      "text": "[Langsomt] «Å fortsatt lytte etter henne.» Det fanger det. Og nå vet jeg ikke om det er ømt eller vondt, og jeg vil ikke måtte velge.",
-      "suggestion": "Du trenger ikke velge mellom ømt og vondt. Vi kan gi hele fornemmelsen av «å fortsatt lytte etter henne» et stille øyeblikk uten å sortere den til én følelse.",
+      "text": "[Langsomt] «Å fortsatt lytte etter henne.» Det fanger det. Og nå vet jeg ikke om jeg kjenner ømhet eller er ulykkelig, og jeg vil ikke måtte velge.",
+      "suggestion": "Du trenger ikke velge én av de to beskrivelsene. Vi kan gi hele fornemmelsen av «å fortsatt lytte etter henne» et stille øyeblikk uten å sortere den til én følelse.",
       "difficulty": "hard"
     },
     {
       "id": "dp_experiential-focusing_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "criteriaTags": [
         "sense_whole_situation",
         "client_owned_description",

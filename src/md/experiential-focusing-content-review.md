@@ -1,6 +1,6 @@
 # Experiential focusing: bilingual review packet
 
-Current authored content after editorial pass clinical-017 (2026-12-11), pending independent EFT-instructor and Norwegian-language review. These are single-response practice moments, not certified anchors, a transcript or a complete focusing task. This packet follows the current canonical data.
+Current authored content after bilingual editorial pass language-001 (2026-12-12); the first clinical pass clinical-017 is preserved, pending independent EFT-instructor and Norwegian-language review. These are single-response practice moments, not certified anchors, a transcript or a complete focusing task. This packet follows the current canonical data.
 
 Sources: [Gendlin’s introduction](https://focusing.org/gendlin/docs/gol_2234.html), [imagery and focusing](https://focusing.org/gendlin/docs/gol_2148.html), and [isEFT training standards](https://www.iseft.org/page-18299). Sources inform the target; our cases, examples and scoring anchors are original.
 
@@ -46,31 +46,31 @@ A short reflection of the client’s words, quiet company, accepting private wor
 
 **description:** Hjelp klienten å gi plass til en uklar kroppslig fornemmelse av en situasjon, finne egne ord eller bilder og undersøke hva som passer.
 
-**summary:** Begynn der klienten aner noe, men ikke helt kan si hva det er. Med klientens samtykke kan dere gi plass til en kroppslig fornemmelse av hele situasjonen slik den oppleves nå, fremfor å forklare den eller straks velge et følelsesord. Et ord, en formulering eller et bilde kan komme frem. Det er klientens beskrivelse. Hjelp hen å undersøke om den stemmer med fornemmelsen, og justere den når den ikke passer. Stillhet, usikkerhet og en korrigering er nyttige deler av arbeidet.
+**summary:** Begynn der klienten aner noe, men ikke helt kan si hva det er. Med klientens samtykke kan dere gi plass til en kroppslig fornemmelse av hele situasjonen slik den oppleves nå, fremfor å forklare den eller velge et følelsesord med en gang. Et ord, en formulering eller et bilde kan dukke opp. Beskrivelsen skal være klientens egen. Hjelp klienten å kjenne etter om den stemmer med fornemmelsen, og justere den hvis den ikke passer. Stillhet, usikkerhet og korrigeringer er nyttige deler av arbeidet.
 
-Her øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en fullstendig prosess. Tilpass invitasjonen: gi plass, finne en beskrivelse, undersøke om den passer, eller ta imot det som kommer frem. Unngå kroppsskanning, en rekke instrukser eller en tolkning av hva fornemmelsen må bety. Øynene kan være åpne, og klienten kan si nei til å vende oppmerksomheten innover. Ikke krev kroppslig endring, innsikt eller lettelse. Når klienten vil stoppe, respekter valget fremfor å gjøre avslaget til mer innoverrettet arbeid.
+Her øver du på ett neste svar i ulike øyeblikk av fokuseringsprosessen, ikke på en fullstendig prosess. Tilpass invitasjonen til der klienten er: å gi plass til fornemmelsen, finne en beskrivelse, kjenne om den passer eller ta imot det som kommer. Unngå kroppsskanning, mange instrukser på en gang og tolkninger av hva fornemmelsen må bety. Klienten kan ha øynene åpne og velge å la være å vende oppmerksomheten innover. Ikke krev en endring i kroppen, innsikt eller lettelse. Når klienten vil stoppe, følg det valget uten å gjøre avslaget til en ny øvelse i å vende oppmerksomheten innover.
 
-En felt sense er den kroppslig kjente betydningen av en hel situasjon og kan trenge tid til å ta form. Den er ikke automatisk en bestemt fysisk sansning eller et kjent følelsesord. Behold et ord som delvis stemmer, mens klienten kjenner etter det ordet ikke fanger. En bevegelse i skuldrene lar ikke terapeuten fastslå at en formulering passer; følg klientens egen undersøkelse. Et ord kan passe på en sammensatt måte uten at det må erstattes av et penere ord.
+En «felt sense», også kalt «følt fornemmelse», er en kroppslig fornemmelse av hele situasjonen og hva den betyr for personen. Den kan trenge tid til å ta form. Det er ikke det samme som en enkelt fysisk sansning eller et kjent følelsesord. La et ord som delvis stemmer, få stå mens klienten kjenner etter det ordet ikke fanger. En bevegelse i skuldrene er ikke nok til at terapeuten kan fastslå at en formulering passer; følg klientens egen undersøkelse. Et ord kan passe på en sammensatt måte uten at det må erstattes av et penere ord.
 
-En kort speiling av klientens ord, stille selskap, å la ord være private eller å følge en tydelig grense kan være nok uten et nytt spørsmål eller en instruks. En relevant invitasjon kan også passe uten en bestemt samtykkeformulering. Bevar forskjellen mellom «ikke hardere» og «ikke i det hele tatt», og mellom noe som mangler ord og en helt ordløs opplevelse. Ikke legg til en forklaring om skyld, en tolkning av et bilde eller en vurdering av riktige og gale følelser. En kroppslig opplevd endring kan komme og tas imot; den er ikke et resultat klienten skylder terapeuten.
+En kort speiling av klientens ord, stille selskap, å la ord forbli private eller å følge en tydelig grense kan være nok uten et nytt spørsmål eller en ny instruks. En relevant invitasjon kan også passe uten en bestemt samtykkeformulering. Bevar forskjellen mellom «ikke hardere» og «ikke i det hele tatt», og mellom en del av opplevelsen som ennå mangler ord, og en helt ordløs opplevelse. Ikke legg til en forklaring om hvem som har skylden, en tolkning av et bilde eller en vurdering av riktige og gale følelser. En endring i den kroppslige fornemmelsen kan komme og tas imot; det er ikke et resultat klienten skylder terapeuten.
 
 **marker:** Klienten aner noe ved hele situasjonen som ennå er uklart, eller leter etter en beskrivelse som kjennes riktig.
 
 **aim:** Støtt klientens egen fornemmelse og beskrivelse, med plass til usikkerhet, korrigeringer og valg.
 
-**practiceFocus:** Følg én passende bevegelse i klientens fornemmelse, beskrivelse eller undersøkelse; en speiling eller det å følge en grense kan være nok.
+**practiceFocus:** Følg ett passende steg når klienten kjenner etter, beskriver eller undersøker hva som passer; en speiling eller det å følge en grense kan være nok.
 
 **commonMiss:** Å bestemme følelsen for klienten, eller behandle et spørsmål om kroppen som en fullstendig fokuseringsintervensjon.
 
 **cases:** [object Object]
 
-**cues:** Støtt klientens egen fornemmelse av hele situasjonen, beskrivelse og undersøkelse av hva som passer. Følg delvis samsvar, sammensatte kvaliteter, korrigeringer og grenser uten å kreve en endring eller et nytt spørsmål.
+**cues:** Støtt klientens følte fornemmelse av hele situasjonen, klientens egen beskrivelse og hvordan hen undersøker om den passer. Gi plass til det som bare delvis passer, sammensatte opplevelser, korrigeringer og grenser uten å kreve en endring eller et nytt spørsmål.
 
-**selfCues:** Bevarte jeg det som stemte, det som ikke stemte, og det som fortsatt var uklart? Fulgte jeg klientens faktiske grense, også privatliv eller det å stoppe?
+**selfCues:** Bevarte jeg det som stemte, det som ikke stemte, og det som fortsatt var uklart? Fulgte jeg klientens faktiske grense, også når hen ville beholde ordene for seg selv eller stoppe?
 
-**middle:** Gir et relevant svar, men mister delvis den hele, uklare opplevelsen, forenkler et sammensatt samsvar eller antar hva en kroppslig endring betyr.
+**middle:** Gir et relevant svar, men mister noe av den samlede, uklare opplevelsen, forenkler de ulike sidene ved at et ord passer, eller antar hva en kroppslig endring betyr.
 
-**high:** Følger én passende bevegelse i å kjenne etter, beskrive, undersøke eller ta imot. En speiling, stille selskap, privat undersøkelse eller det å følge en grense kan være nok uten et nytt spørsmål, en påført betydning eller krav om endring.
+**high:** Følger ett passende steg når klienten kjenner etter, beskriver, undersøker om noe stemmer eller tar imot det som kommer. En speiling, stille selskap, en undersøkelse klienten gjør for seg selv eller det å følge en grense kan være nok, uten et nytt spørsmål, en påført betydning eller krav om endring.
 
 **target:** La klientens egen fornemmelse vise hva som passer.
 
@@ -102,7 +102,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** Lonely gets part of it. As you sense the whole evening, is there another word or image that comes closer?
 
-**NO klient:** [Ser ned] «Ensom» er ganske nært, men det fanger ikke helt hvordan kveldene er. Det er mer der.
+**NO klient:** [Ser ned] «Ensom» kommer nær, men det fanger ikke helt hvordan kveldene er. Det er mer der.
 
 **NO eksempel:** Ensom fanger noe av det. Når du kjenner etter hvordan hele kvelden oppleves, er det et annet ord eller bilde som kommer nærmere?
 
@@ -114,7 +114,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Forsiktig] Det er som å bli stående igjen i en døråpning. Jeg vet ikke hvorfor det bildet kom.
 
-**NO eksempel:** Vi trenger ikke forklare bildet ennå. Når du holder «å bli stående igjen i en døråpning» sammen med det du kjenner, passer det, eller er det noe du vil endre?
+**NO eksempel:** Vi trenger ikke forklare bildet ennå. Når du kjenner etter, passer bildet av «å bli stående igjen i en døråpning», eller er det noe du vil endre?
 
 ### dp_experiential-focusing_case-sara_05
 
@@ -124,7 +124,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Korrigerer seg selv] Ikke tomt. Mer som om alt venter, og jeg ikke finner ro noe sted.
 
-**NO eksempel:** Venting, uten noe sted å finne ro. Ta et øyeblikk med den beskrivelsen og kjenn om den fanger fornemmelsen, eller om ordene dine vil endre seg igjen.
+**NO eksempel:** Venting, uten noe sted å finne ro. Ta et øyeblikk med den beskrivelsen og kjenn om den fanger fornemmelsen, eller om andre ord passer bedre.
 
 ### dp_experiential-focusing_case-sara_06
 
@@ -132,9 +132,9 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** 'Waiting' seems to fit. We can give it a little space without rushing to explain it. Is there anything about that waiting that begins to become clearer?
 
-**NO klient:** [Stille] Når jeg sier «venter», kjenner jeg et lite søkk inni meg. Det ordet virker riktig.
+**NO klient:** [Lavt] Når jeg sier «venting», kjenner jeg et lite søkk inni meg. Det ordet virker riktig.
 
-**NO eksempel:** «Venter» ser ut til å passe. Vi kan gi det litt plass uten å skynde oss å forklare det. Er det noe ved den ventingen som begynner å bli tydeligere?
+**NO eksempel:** «Venting» ser ut til å passe. Vi kan gi det litt plass uten å skynde oss å forklare det. Er det noe ved den ventingen som begynner å bli tydeligere?
 
 ### dp_experiential-focusing_case-sara_07
 
@@ -144,7 +144,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Nøler] Jeg prøver stadig nye ord, men ingen kjennes riktige. Jeg får ikke dette særlig godt til.
 
-**NO eksempel:** Det er ikke feil å ikke ha funnet ordet ennå. Hvis det kjennes greit, kan vi bli litt ved den ordløse fornemmelsen uten å kreve at den blir tydelig.
+**NO eksempel:** Du gjør ikke noe galt selv om du ikke har funnet ordet ennå. Hvis det kjennes greit, kan vi bli litt ved den ordløse fornemmelsen uten å kreve at den blir tydelig.
 
 ### dp_experiential-focusing_case-sara_08
 
@@ -154,7 +154,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Tenker høyt] Jeg aner hvordan det er når jeg sier «hele bruddet», men når jeg prøver å beskrive det, begynner jeg å forklare hva som skjedde.
 
-**NO eksempel:** Vil du ta en pause fra hendelsesforløpet og vende tilbake til fornemmelsen av hele bruddet? Du kan vente på noen ord som beskriver den, fremfor å forklare den.
+**NO eksempel:** Vil du ta en pause fra å fortelle hva som skjedde, og vende tilbake til fornemmelsen av hele bruddet? Du kan vente på noen ord som beskriver den, fremfor å forklare den.
 
 ### dp_experiential-focusing_case-sara_09
 
@@ -192,7 +192,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** 'Trying to stay ready for him' is closer to your experience. Let's give your words a moment and see whether they still fit, without turning them into a judgment about you.
 
-**NO klient:** [Stille, ser opp] Jeg har ikke noe svar. Men «å prøve å være klar for ham» er det som kommer, og det kjennes mer som meg enn «trengende».
+**NO klient:** [Lavt, ser opp] Jeg har ikke noe svar. Men «å prøve å være klar for ham» er det som kommer, og det kjennes mer som meg enn «en som trenger for mye».
 
 **NO eksempel:** «Å prøve å være klar for ham» er nærmere din opplevelse. La oss gi ordene dine et øyeblikk og kjenne om de fortsatt passer, uten å gjøre dem til en dom over deg.
 
@@ -206,7 +206,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Tar en pause] Å lage én kopp kaffe. Det er en følelse ved hele den lille oppgaven, men «trist» er ikke helt nok.
 
-**NO eksempel:** Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne etter hele fornemmelsen av å lage den ene koppen og se om flere ord passer?
+**NO eksempel:** Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne på hele fornemmelsen av å lage den ene koppen og se om flere ord passer?
 
 ### dp_experiential-focusing_case-arne_easy_02
 
@@ -234,7 +234,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** We don't have to know it yet. Would you like to make room for how missing Eva feels today and let a word or image come, if one does?
 
-**NO klient:** [Stille] «Å savne henne» stemmer. Men i dag kjennes det annerledes enn i går, og jeg vet ikke forskjellen ennå.
+**NO klient:** [Lavt] «Å savne henne» stemmer. Men i dag kjennes det annerledes enn i går, og jeg vet ikke forskjellen ennå.
 
 **NO eksempel:** Vi trenger ikke vite det ennå. Vil du gi plass til hvordan savnet etter Eva kjennes i dag, og la et ord eller bilde komme, hvis det kommer noe?
 
@@ -284,7 +284,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** A picture isn't needed. If you'd like, we can make room for that sense of more, without asking you to turn it into a story or a feeling word yet.
 
-**NO klient:** [Stille] Jeg får ikke noe bilde. Bare en fornemmelse av at det er mer her enn historien jeg stadig forteller.
+**NO klient:** [Lavt] Jeg får ikke noe bilde. Bare en fornemmelse av at det er mer her enn historien jeg stadig forteller.
 
 **NO eksempel:** Du trenger ikke få et bilde. Hvis du vil, kan vi gi plass til den fornemmelsen av noe mer, uten at du må gjøre den til en historie eller et følelsesord ennå.
 
@@ -306,7 +306,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Lite sukk] Det har ikke gått bort. Men jeg tror «ingen å vende seg til med de små tingene» passer bedre nå.
 
-**NO eksempel:** Ingen å vende seg til med de små tingene. Vi kan la det være beskrivelsen din foreløpig og kjenne hvordan den stemmer, uten at følelsen må forsvinne.
+**NO eksempel:** Ingen å vende seg til med de små tingene. Vi kan la det være beskrivelsen din foreløpig og kjenne etter om den passer, uten at følelsen må forsvinne.
 
 ### dp_experiential-focusing_case-arne_easy_12
 
@@ -338,7 +338,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Rynker pannen] Jeg sa «lettelse», men nå høres det ut som om jeg er lettet over at Eva døde. Det var ikke det jeg prøvde å si.
 
-**NO eksempel:** Du mener ikke lettelse over at Eva døde. Når du kjenner etter det du prøvde å beskrive, fanger «lettelse» fortsatt noe av det?
+**NO eksempel:** Du mener ikke at du er lettet over at Eva døde. Når du kjenner på det du prøvde å beskrive, fanger «lettelse» fortsatt noe av det?
 
 ### dp_experiential-focusing_case-arne_moderate_03
 
@@ -358,7 +358,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Tar en pause] Skuldrene slipper litt når jeg sier «ikke på vakt». Men så kjennes det galt å si det.
 
-**NO eksempel:** Skuldrene slapp litt med de ordene, og så kjentes det galt å si dem. Hvilken del vil du gi plass til først, uten at vi må ordne den andre?
+**NO eksempel:** Skuldrene slapp litt med de ordene, og så kjentes det galt å si dem. Hvilken del vil du gi plass til først, uten at vi må avklare den andre?
 
 ### dp_experiential-focusing_case-arne_moderate_05
 
@@ -408,7 +408,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Usikker] «Tillatelse» stemmer ikke. Eva hindret meg ikke i å gjøre ting. Jeg prøver å få tak i følelsen når jeg har det hyggelig nå.
 
-**NO eksempel:** La oss la «tillatelse» ligge. Det antyder noe som ikke passer med livet ditt med Eva. Hvis du vil, kan du vende tilbake til hele øyeblikket av å ha det hyggelig nå og kjenne hva som beskriver det bedre.
+**NO eksempel:** Vi kan legge «tillatelse» til side; det antyder noe som ikke passer med livet ditt med Eva. Hvis du vil, kan du bli litt ved hele opplevelsen av å ha det hyggelig nå og kjenne hvilke ord som passer bedre.
 
 ### dp_experiential-focusing_case-arne_moderate_10
 
@@ -448,7 +448,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** I won't turn your description into a label. If you want to continue, we can stay with the whole sense you are trying to find and let you decide which words fit.
 
-**NO klient:** [Avventende] Hvis jeg sier at det kjennes som en tyngde, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.
+**NO klient:** [På vakt] Hvis jeg sier at det kjennes som en tyngde, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.
 
 **NO eksempel:** Jeg skal ikke gjøre beskrivelsen din til en merkelapp. Hvis du vil fortsette, kan vi bli ved hele fornemmelsen du prøver å få tak i, og la deg avgjøre hvilke ord som passer.
 
@@ -460,7 +460,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **NO klient:** [Bestemt] Jeg vil ikke lukke øynene eller lete i brystet. Jeg vil forstå denne rare følelsen når telefonen ringer og det ikke er Eva.
 
-**NO eksempel:** Du kan ha øynene åpne, og vi lar brystet være. Vil det passe å ta et øyeblikk med hele opplevelsen av den ringingen og kjenne hvilke ord som kommer, uten å presse dem frem?
+**NO eksempel:** Du kan ha øynene åpne, og vi trenger ikke lete i brystet. Vil du ha et øyeblikk med hele opplevelsen når telefonen ringer, og kjenne hvilke ord som kommer, uten å presse dem frem?
 
 ### dp_experiential-focusing_case-arne_hard_03
 
@@ -478,7 +478,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** Then we won't keep it because it sounds touching. What you sense today matters more than the phrase; we can give that a moment without needing another attractive description.
 
-**NO klient:** [Skjevt smil] «Å holde av en plass til henne» høres rørende ut. Jeg kan nesten se at du liker det. Det passer ikke med det jeg kjenner i dag.
+**NO klient:** [Med tørr humor] «Å holde av en plass til henne» høres rørende ut. Jeg kan nesten se at du liker det. Det passer ikke med det jeg kjenner i dag.
 
 **NO eksempel:** Da beholder vi det ikke fordi det høres rørende ut. Det du kjenner i dag, er viktigere enn formuleringen. Vi kan gi det et øyeblikk uten å måtte finne en ny, fin beskrivelse.
 
@@ -488,7 +488,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** We won't make this a goodbye. If you want to explore the stuck sense, we can let the whole final year be there at a distance that suits you, and wait for your own description.
 
-**NO klient:** [Stille, tydelig] Noe ved det siste året kjennes fastlåst. Ikke fordi jeg trenger å ta farvel. Ikke ta meg dit.
+**NO klient:** [Lavt, tydelig] Noe ved det siste året kjennes fastlåst. Ikke fordi jeg trenger å ta farvel. Ikke ta meg dit.
 
 **NO eksempel:** Vi skal ikke gjøre dette til en avskjed. Hvis du vil utforske den fastlåste fornemmelsen, kan vi la hele det siste året få være der på en avstand som passer deg, og vente på din egen beskrivelse.
 
@@ -498,7 +498,7 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** Nothing has to soften. We can give that unclear feeling room just as it is, if you still want to, without treating a change as the result you owe me.
 
-**NO klient:** [Utålmodig] Du venter på at noe skal mykne. Det gjør det ikke. Jeg har en uklar følelse, og det er alt jeg har.
+**NO klient:** [Utålmodig] Du venter på at noe skal mykne. Jeg mykner ikke. Jeg har en uklar følelse, og det er alt jeg har.
 
 **NO eksempel:** Ingenting må mykne. Vi kan gi den uklare følelsen plass akkurat slik den er, hvis du fortsatt vil, uten at en endring er noe du skylder meg.
 
@@ -508,9 +508,9 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** I won’t turn “free” into good news. Would you like a moment to sense how that word fits, with both what feels awful and what feels right?
 
-**NO klient:** [Leter etter ord, anspent] «Fri» var ordet som kom. Ikke gratuler meg. Når jeg kjenner etter, er det noe vondt ved at det passer, og noe riktig.
+**NO klient:** [Leter etter ord, anspent] «Fri» var ordet som kom. Ikke gratuler meg. Når jeg kjenner etter, er det noe fælt ved at det passer, og noe riktig.
 
-**NO eksempel:** Jeg skal ikke gjøre «fri» til en god nyhet. Vil du ha et øyeblikk til å kjenne hvordan ordet passer, med både det vonde og det som kjennes riktig?
+**NO eksempel:** Jeg skal ikke gjøre «fri» til en god nyhet. Vil du ha et øyeblikk til å kjenne hvordan ordet passer, med både det som kjennes fælt og det som kjennes riktig?
 
 ### dp_experiential-focusing_case-arne_hard_08
 
@@ -538,9 +538,9 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** Those words can be true without naming the whole of what you carry. Would you like to sense what remains unnamed and see whether a description comes?
 
-**NO klient:** [Tørt] Jeg vet det kloke svaret: Kjærlighet og slitenhet kan begge være sanne. Jeg tror på det. Men det har ikke satt ord på alt jeg bærer med meg fra de månedene.
+**NO klient:** [Tørt] Jeg vet det smarte svaret: Kjærlighet og utmattelse kan begge være sanne. Jeg tror på det. Men det har ikke satt ord på alt jeg bærer med meg fra de månedene.
 
-**NO eksempel:** De ordene kan være sanne uten å sette ord på alt du bærer med deg. Vil du kjenne etter det som fortsatt mangler ord, og se om en beskrivelse kommer?
+**NO eksempel:** Det kan stemme uten å sette ord på alt du bærer med deg. Vil du kjenne etter det som fortsatt mangler ord, og se om en beskrivelse kommer?
 
 ### dp_experiential-focusing_case-arne_hard_11
 
@@ -548,9 +548,9 @@ En kort speiling av klientens ord, stille selskap, å la ord være private eller
 
 **EN example:** You don't have to choose between tender and miserable. We can give the whole feel of 'still listening for her' a quiet moment without sorting it into one feeling.
 
-**NO klient:** [Langsomt] «Å fortsatt lytte etter henne.» Det fanger det. Og nå vet jeg ikke om det er ømt eller vondt, og jeg vil ikke måtte velge.
+**NO klient:** [Langsomt] «Å fortsatt lytte etter henne.» Det fanger det. Og nå vet jeg ikke om jeg kjenner ømhet eller er ulykkelig, og jeg vil ikke måtte velge.
 
-**NO eksempel:** Du trenger ikke velge mellom ømt og vondt. Vi kan gi hele fornemmelsen av «å fortsatt lytte etter henne» et stille øyeblikk uten å sortere den til én følelse.
+**NO eksempel:** Du trenger ikke velge én av de to beskrivelsene. Vi kan gi hele fornemmelsen av «å fortsatt lytte etter henne» et stille øyeblikk uten å sortere den til én følelse.
 
 ### dp_experiential-focusing_case-arne_hard_12
 

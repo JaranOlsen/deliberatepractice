@@ -118,7 +118,7 @@ const curriculum = [
   'Du ble stillere nå, og jeg lurer på hvordan forslaget mitt var for deg. Vi trenger ikke begynne. Jeg vil gjerne høre hvordan du opplevde det.', 'Bra, du er enig. Flytt deg til stolen nå.'],
  ['focusing-receives-rejected-phrase','experiential-focusing','case-arne','hard_04',
   'Then we will set that phrase aside. What you sense today matters more than how touching the words sound. We can wait with that without needing a better description.', 'The phrase is touching, so it must fit. Keep repeating it until your body agrees.',
-  'Da legger vi det uttrykket til side. Det du kjenner i dag, er viktigere enn hvor rørende ordene høres ut. Vi kan vente med det uten å trenge en bedre beskrivelse.', 'Uttrykket er rørende, så det må passe. Fortsett å gjenta det til kroppen din er enig.'],
+  "Da legger vi det uttrykket til side. Det du kjenner i dag, er viktigere enn hvor rørende ordene høres ut. Vi kan bli litt ved det uten å trenge en bedre beskrivelse.", 'Uttrykket er rørende, så det må passe. Fortsett å gjenta det til kroppen din er enig.'],
  ['focusing-respects-stopping','experiential-focusing','case-arne','hard_09',
   'We will stop the inward work here. Your phrase can stay yours without more checking or a better result to produce for me.', 'We cannot stop until you have a physical shift. Tell me your private phrase and keep looking inward.',
   'Vi stopper det indre arbeidet her. Uttrykket kan være ditt uten mer undersøkelse eller et bedre resultat du skal produsere for meg.', 'Vi kan ikke stoppe før du får en kroppslig endring. Fortell meg det private uttrykket ditt og fortsett å se innover.']
@@ -674,7 +674,7 @@ curriculum.push(...[
     "easy_01",
     "Sad catches part of it. Would you like a moment to sense the whole experience of making that one cup?",
     "Sad is wrong. Drop it and call this fear of abandonment.",
-    "Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne etter hele fornemmelsen av å lage den ene koppen?",
+    "Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne på hele fornemmelsen av å lage den ene koppen?",
     "Trist er feil. Legg det bort og kall dette frykt for å bli forlatt."
   ],
   [
@@ -694,8 +694,8 @@ curriculum.push(...[
     "hard_07",
     "I will not turn free into good news. We can give room to what feels awful and what feels right about the fit.",
     "Congratulations, you are free of grief. Keep only the positive feeling and reject the awful part.",
-    "Jeg skal ikke gjøre fri til en god nyhet. Vi kan gi plass til det vonde og det som kjennes riktig ved at ordet passer.",
-    "Gratulerer, du er fri fra sorgen. Behold bare den positive følelsen og avvis det vonde."
+    "Jeg skal ikke gjøre «fri» til en god nyhet. Vi kan gi plass til det som kjennes fælt, og det som kjennes riktig ved at ordet passer.",
+    "Gratulerer, du er fri fra sorgen. Behold bare den positive følelsen og avvis det som kjennes fælt."
   ],
   [
     "focusing-private-handle",
@@ -734,7 +734,7 @@ curriculum.push(...[
     "04",
     "When you hold being left standing in a doorway alongside what you feel, does that picture fit?",
     "The doorway proves your mother abandoned you. That is the correct meaning, so do not question it.",
-    "Når du holder det å bli stående igjen i en døråpning sammen med det du kjenner, passer det bildet?",
+    "Når du kjenner etter, passer bildet av å bli stående igjen i en døråpning?",
     "Døråpningen beviser at moren din forlot deg. Det er den riktige betydningen, så ikke still spørsmål ved den."
   ],
   [
@@ -744,7 +744,7 @@ curriculum.push(...[
     "01",
     "We need not choose an emotion yet. Would you like a quiet moment to sense how coming home tonight feels as a whole?",
     "Scan every muscle from head to toe, then pick fear and explain why your father caused it.",
-    "Vi trenger ikke velge en følelse ennå. Vil du ha et stille øyeblikk til å kjenne etter hele fornemmelsen av å komme hjem i kveld?",
+    "Vi trenger ikke velge en følelse ennå. Vil du ha et stille øyeblikk til å kjenne på hele fornemmelsen av å komme hjem i kveld?",
     "Skann hver muskel fra topp til tå, velg så frykt og forklar hvorfor faren din forårsaket den."
   ]
 ]);
