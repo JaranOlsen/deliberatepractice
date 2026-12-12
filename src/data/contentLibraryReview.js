@@ -1393,7 +1393,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-carlos_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-spoken-language",
-    "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance."
+    "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make might leave a feared possibility, rather than merely her ability to go. Keep the client’s blaming statement distinct from the therapist’s non-excusing response. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-marcus_07": {
     "reviewStatus": "pending",
@@ -3898,7 +3900,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-sara_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "The delivery cue does not establish the exact word where the voice softened; preserve a real choice of topic without an unqualified expertise promise. Independent clinical approval remains pending."
+    "reviewFocus": "The delivery cue does not establish the exact word where the voice softened; preserve a real choice of topic without an unqualified expertise promise. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Keep the softening voice followed by increased speech rate clear, rather than making the voice itself faster. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-sara_09": {
     "reviewStatus": "pending",
@@ -3913,12 +3917,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-sara_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Da tar vi kvelden can mean ending the session. Preserve her practical evening priority without requiring the hardest emotional part first. Independent clinical approval remains pending."
+    "reviewFocus": "Da tar vi kvelden can mean ending the session. Preserve her practical evening priority without requiring the hardest emotional part first. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "For now is provisional setting-aside, not a permanent ban on the feeling; follow the stated tonight priority without another inward step. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-michael_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not make suspension of judgment a condition or imply the therapist will join a later judgment of the wish. Independent clinical approval remains pending."
+    "reviewFocus": "Do not make suspension of judgment a condition or imply the therapist will join a later judgment of the wish. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the past wish to be heard explicit with skulle, rather than leave wanted-her-heard as an awkward tense construction. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-michael_04": {
     "reviewStatus": "pending",
@@ -3938,7 +3946,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-michael_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "A joke does not necessarily carry the conversation away or require pre-emptive interruption. Independent clinical approval remains pending."
+    "reviewFocus": "A joke does not necessarily carry the conversation away or require pre-emptive interruption. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve felt better as his experience rather than an objective better action, and for now as provisional. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-jason_02": {
     "reviewStatus": "pending",
@@ -3948,12 +3958,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-jason_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Fear of being seen freezing is not generic fear of being seen; preserve the practical question as a valid current priority. Independent clinical approval remains pending."
+    "reviewFocus": "Fear of being seen freezing is not generic fear of being seen; preserve the practical question as a valid current priority. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Social freezing is stivner here, not the ambiguous fryser that commonly means feeling cold. Keep the feared observation prospective and the practical option available. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-jason_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not invent a comparison with other Fridays or make ending comparison a precondition for care. Independent clinical approval remains pending."
+    "reviewFocus": "Do not invent a comparison with other Fridays or make ending comparison a precondition for care. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Apologizing is unnskylder seg; make him the agent rather than imply he excuses someone else. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-jason_07": {
     "reviewStatus": "pending",
@@ -3963,7 +3977,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-jason_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not propose that therapist and client can work out what the other person remembers. Independent clinical approval remains pending."
+    "reviewFocus": "Do not propose that therapist and client can work out what the other person remembers. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve the explicit return to the liked conversation rather than only an ongoing stay, without deciding whether the other person remembers him. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-laura_07": {
     "reviewStatus": "pending",
@@ -3978,12 +3994,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-laura_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "We take the evening is unnatural English, and vi tar kvelden implies ending the session; honor the actual tonight priority. Independent clinical approval remains pending."
+    "reviewFocus": "We take the evening is unnatural English, and vi tar kvelden implies ending the session; honor the actual tonight priority. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Translate her stated need as trenger rather than an unexplained obligation, retaining the clear tonight-first limit. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-carlos_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not imply a shared later agenda of deciding how the other man should learn respect. Independent clinical approval remains pending."
+    "reviewFocus": "Do not imply a shared later agenda of deciding how the other man should learn respect. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Do not add a joint therapist/client verdict about what the other person must learn; preserve the client’s option to stay with the feeling without deciding that. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-carlos_03": {
     "reviewStatus": "pending",
@@ -4008,7 +4028,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nina_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not require bypassing the apology to receive the actual tired-of experience, or turn it into physical fatigue. Independent clinical approval remains pending."
+    "reviewFocus": "Do not require bypassing the apology to receive the actual tired-of experience, or turn it into physical fatigue. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make her the person apologizing with the reflexive seg and make the optional joint invitation grammatical; an apology need not cease before care. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nina_03": {
     "reviewStatus": "pending",
@@ -4018,7 +4040,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nina_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "The self-judgment has already arrived; do not require a before phase or its suspension. Independent clinical approval remains pending."
+    "reviewFocus": "The self-judgment has already arrived; do not require a before phase or its suspension. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve returning to the pleasant care experience after the self-judgment, without treating spoiled as the therapist’s verdict. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nina_06": {
     "reviewStatus": "pending",
@@ -4033,7 +4057,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nina_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not invent a shared task of determining everyone else’s capacity to give. Independent clinical approval remains pending."
+    "reviewFocus": "Do not invent a shared task of determining everyone else’s capacity to give. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Use the past counterfactual hadde bedt for wished I had asked; guilty is felt bad conscience rather than culpability. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nina_10": {
     "reviewStatus": "pending",
@@ -4048,7 +4074,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-aisha_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not join a later we-call-it-pathetic judgment; a bounded non-shaming reception can precede the optional return. Independent clinical approval remains pending."
+    "reviewFocus": "Do not join a later we-call-it-pathetic judgment; a bounded non-shaming reception can precede the optional return. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the optional joint staying-with invitation grammatical while preserving the direct bounded response to her feared judgment. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-aisha_05": {
     "reviewStatus": "pending",
@@ -4058,7 +4086,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-aisha_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not make the pause definitely one between this therapist and client when the marker does not identify it; preserve a real choice. Independent clinical approval remains pending."
+    "reviewFocus": "Do not make the pause definitely one between this therapist and client when the marker does not identify it; preserve a real choice. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the exploration invitation grammatical and clarify doing the exercise as the alternative, rather than physically going somewhere. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-aisha_07": {
     "reviewStatus": "pending",
@@ -4068,7 +4098,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-aisha_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "The apology has already happened and need not be suspended before the wish can be heard. Independent clinical approval remains pending."
+    "reviewFocus": "The apology has already happened and need not be suspended before the wish can be heard. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Use the reflexive verb for her apologizing, not excusing someone else; keep the room-taking self-judgment as hers. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-aisha_09": {
     "reviewStatus": "pending",
@@ -4078,7 +4110,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-aisha_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Wanting an answer does not establish a waiting episode; do not endorse a diagnostic worse label or require emotion before the question. Independent clinical approval remains pending."
+    "reviewFocus": "Wanting an answer does not establish a waiting episode; do not endorse a diagnostic worse label or require emotion before the question. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the past wish for an answer grammatical without claiming an answer arrived or certifying a diagnosis. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-aisha_11": {
     "reviewStatus": "pending",
@@ -4088,7 +4122,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-david_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not invent a joint later task of deciding the wife’s actual values. Independent clinical approval remains pending."
+    "reviewFocus": "Do not invent a joint later task of deciding the wife’s actual values. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the wanted interest and optional return idiomatic, without turning the therapist into an adjudicator of what his wife values. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-david_03": {
     "reviewStatus": "pending",
@@ -4108,12 +4144,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-david_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not imply the therapist will later rate the request’s efficiency or require judgment to be postponed. Independent clinical approval remains pending."
+    "reviewFocus": "Do not imply the therapist will later rate the request’s efficiency or require judgment to be postponed. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Distinguish reassurance from the broader confirmation/approval reading of bekreftelse; retain his own inefficient-request judgment without adding a guarantee of safety. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-david_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Accept the decision focus in plain language rather than center the therapist’s agenda or require more feeling. Independent clinical approval remains pending."
+    "reviewFocus": "Accept the decision focus in plain language rather than center the therapist’s agenda or require more feeling. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "More feeling concerns further experiencing, not necessarily more separate emotions; retain his decision-first direction as his own current appraisal. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-marcus_01": {
     "reviewStatus": "pending",
@@ -4128,12 +4168,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-marcus_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Keep felt cornering distinct from an actual act of being cornered. Independent clinical approval remains pending."
+    "reviewFocus": "Keep felt cornering distinct from an actual act of being cornered. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Restore the English acknowledgement that the room matters, not only may matter; leave how cornered felt and declining further exploration open. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-marcus_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "The earlier topic need not be a known feeling; reduce inward pressure without diagnosing drifting or certifying safety. Independent clinical approval remains pending."
+    "reviewFocus": "The earlier topic need not be a known feeling; reduce inward pressure without diagnosing drifting or certifying safety. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Keep the conversational transition explicit and preserve the clipped voice and current drifting without assigning a diagnosis or requiring deeper inward attention. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-marcus_06": {
     "reviewStatus": "pending",
@@ -4168,7 +4212,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-arne_easy_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not infer warmth as a known feeling or make absence of judgment a condition for receiving the memory. Independent clinical approval remains pending."
+    "reviewFocus": "Do not infer warmth as a known feeling or make absence of judgment a condition for receiving the memory. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Her teasing does not specify its recipient; remove the added me while preserving the remembered teasing and mixed tearful smile. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-arne_moderate_03": {
     "reviewStatus": "pending",
@@ -4183,12 +4229,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-arne_moderate_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "A teasing memory need not be simply warm; preserve the actual missing and the practical topic. Independent clinical approval remains pending."
+    "reviewFocus": "A teasing memory need not be simply warm; preserve the actual missing and the practical topic. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Do not add the client as the teasing’s recipient when the English only says her teasing; retain plumbing as an available direction. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-arne_moderate_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "The judgment has already arrived and need not be bypassed or paused as a condition of hearing the wish. Independent clinical approval remains pending."
+    "reviewFocus": "The judgment has already arrived and need not be bypassed or paused as a condition of hearing the wish. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make making-everything-about-himself and the optional hearing invitation idiomatic, without endorsing the self-blame. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-arne_moderate_10": {
     "reviewStatus": "pending",
@@ -4198,7 +4248,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-arne_hard_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Noticing an unspecified thing need not mean being seen as a person; poor design need not be labeled an established practical failure. Independent clinical approval remains pending."
+    "reviewFocus": "Noticing an unspecified thing need not mean being seen as a person; poor design need not be labeled an established practical failure. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "A care rota specifies a care-duty schedule, not an undifferentiated care plan. Do not invent who staffed it or what should have been noticed. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-arne_hard_05": {
     "reviewStatus": "pending",
@@ -4208,12 +4260,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-arne_hard_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Respect don’t-pin-me-there without a one-word emotional toll before the money topic. Independent clinical approval remains pending."
+    "reviewFocus": "Respect don’t-pin-me-there without a one-word emotional toll before the money topic. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make workshop felt good a natural subjective experience rather than the literal workshop-was-good; retain money as his genuine priority without requiring an urgent justification. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-arne_hard_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not assign a need-coming-close mechanism to the judgment; check the actual preference. Independent clinical approval remains pending."
+    "reviewFocus": "Do not assign a need-coming-close mechanism to the judgment; check the actual preference. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Concerned about repetition is not just an opinion that repetition occurred too often; preserve that stance without declaring him repetitive. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-arne_hard_09": {
     "reviewStatus": "pending",
@@ -4238,7 +4294,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-mia_easy_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Do not invent a shared later decision about how important the good moment must be. Independent clinical approval remains pending."
+    "reviewFocus": "Do not invent a shared later decision about how important the good moment must be. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Not a big deal limits scale; it need not declare the experience unimportant. Keep liked being useful without inventing recovery or capacity. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-mia_moderate_02": {
     "reviewStatus": "pending",
@@ -4253,7 +4311,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-mia_moderate_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "A positive choosing experience need not be declared important before it can be received at its actual scale. Independent clinical approval remains pending."
+    "reviewFocus": "A positive choosing experience need not be declared important before it can be received at its actual scale. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the client’s trivial-thing self-minimization idiomatic without changing the therapist’s bounded recognition of choosing. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-mia_moderate_08": {
     "reviewStatus": "pending",
@@ -4268,7 +4328,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-mia_hard_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Usually waiting does not prove a caring motive, and the current wish does not establish what he actually did. Independent clinical approval remains pending."
+    "reviewFocus": "Usually waiting does not prove a caring motive, and the current wish does not establish what he actually did. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make wanted-him-to-wait a past wish rather than an awkward tense; retain that he usually waits as relevant context. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-mia_hard_03": {
     "reviewStatus": "pending",
@@ -4278,12 +4340,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-mia_hard_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Receiving an ill-fitting question does not require a return with a supposedly better question. Independent clinical approval remains pending."
+    "reviewFocus": "Receiving an ill-fitting question does not require a return with a supposedly better question. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve that the question was the therapist’s, not an unspecified question, and accept non-fit without reinterpreting it as getting close. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-mia_hard_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "The listed matters are not therapist-added tasks, and regret need not be one known episode. Independent clinical approval remains pending."
+    "reviewFocus": "The listed matters are not therapist-added tasks, and regret need not be one known episode. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Guilty is a felt state, not an objective blame verdict; preserve the actual regret and practical load without explaining either away. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-mia_hard_09": {
     "reviewStatus": "pending",
@@ -4308,7 +4374,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nora_easy_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Keep wanting her work seen distinct from wanting personal attention. Independent clinical approval remains pending."
+    "reviewFocus": "Keep wanting her work seen distinct from wanting personal attention. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the wish for work to be seen grammatical and explicitly prospective from that past wish; do not replace it with wanting personal attention or an accomplished recognition. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_easy_04": {
     "reviewStatus": "pending",
@@ -4323,17 +4391,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nora_easy_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Follow the stated return to the meeting without imposing another positive-feeling step first. Independent clinical approval remains pending."
+    "reviewFocus": "Follow the stated return to the meeting without imposing another positive-feeling step first. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve photographs as the medium rather than an unspecified set of pictures; retain her meeting-first direction and no further exploration of enjoyment. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_moderate_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Correct Norwegian wanted seen versus wanted to see; the desired object is her work. Independent clinical approval remains pending."
+    "reviewFocus": "Correct Norwegian wanted seen versus wanted to see; the desired object is her work. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve wanted work seen, not wanted to see or already recognized work. Keep the response’s what-she-wanted-seen question rather than reduce it to the general wish for recognition. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_moderate_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Keep his awkwardness hypothetical; wanting him to wait does not establish a particular benefit to her or her own waiting. Independent clinical approval remains pending."
+    "reviewFocus": "Keep his awkwardness hypothetical; wanting him to wait does not establish a particular benefit to her or her own waiting. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make wanted Max to wait grammatical; excuses means explaining his conduct, not her apologizing. Must-have-felt remains her inference, while the response keeps may. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_moderate_04": {
     "reviewStatus": "pending",
@@ -4343,12 +4417,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nora_moderate_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Preserve the experience of unease rather than make the Norwegian question require its cause. Independent clinical approval remains pending."
+    "reviewFocus": "Preserve the experience of unease rather than make the Norwegian question require its cause. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Social dynamics means interactional dynamics, not broad social circumstances. Preserve being unsettled without inventing an onset or requiring its cause. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_moderate_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Topic willingness does not require a particular return now; correct moved away so Norwegian does not imply physically walking away. Independent clinical approval remains pending."
+    "reviewFocus": "Topic willingness does not require a particular return now; correct moved away so Norwegian does not imply physically walking away. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the acknowledgement of clarification idiomatic and retain both topic-in-another-way and moving on, without a new form of the rejected question. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_moderate_12": {
     "reviewStatus": "pending",
@@ -4358,12 +4436,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nora_hard_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "An ill-fitting image does not require a new return or a replacement emotional interpretation. Independent clinical approval remains pending."
+    "reviewFocus": "An ill-fitting image does not require a new return or a replacement emotional interpretation. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the acknowledgement of her non-fit correction idiomatic, without replacing it with a too-close interpretation. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_hard_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Organizational inclusion may be a real material concern rather than an abstract avoidance; keep both legitimate priorities available. Independent clinical approval remains pending."
+    "reviewFocus": "Organizational inclusion may be a real material concern rather than an abstract avoidance; keep both legitimate priorities available. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Wider issue concerns a broader discussion of inclusion, not a bigger or necessarily more important question than her own missing. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_hard_06": {
     "reviewStatus": "pending",
@@ -4373,7 +4455,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nora_hard_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "The list is not necessarily one whole day or therapist-added material; preserve context and choice without a mandatory single regret episode. Independent clinical approval remains pending."
+    "reviewFocus": "The list is not necessarily one whole day or therapist-added material; preserve context and choice without a mandatory single regret episode. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Guilty is felt bad conscience; the call is a conversation, not the physical telephone. No person, motive or hidden emotion is supplied. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_hard_09": {
     "reviewStatus": "pending",
@@ -4383,7 +4467,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-nora_hard_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Keep the explicit workplace event without prescribing loss as the feeling or a joke-induced pace change. Independent clinical approval remains pending."
+    "reviewFocus": "Keep the explicit workplace event without prescribing loss as the feeling or a joke-induced pace change. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "For now is a provisional choice to leave it rather than a permanent rule; preserve work seen without her and the joke without diagnosing its function. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-michael_07": {
     "reviewStatus": "pending",
@@ -4393,7 +4479,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-refocusing_case-david_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-empathic-refocusing",
-    "reviewFocus": "Own the wrong image and set it aside without requiring another return or a replacement emotional response. Independent clinical approval remains pending."
+    "reviewFocus": "Own the wrong image and set it aside without requiring another return or a replacement emotional response. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Uncovered concerns discovering experience, not necessarily exposing or publicly revealing it; avdekket preserves the client’s correction. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-refocusing_case-nora_hard_03": {
     "reviewStatus": "pending",
@@ -5365,5 +5453,315 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewStatus": "pending",
     "languageReviewPass": "2026-12-12-consolidating-emotional-change",
     "languageReviewFocus": "The lost presentation is the known opportunity to present her work, not a missing presentation document; keep self-relation distinct from unchanged circumstances. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-sara_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Sorting the phone plan can concern practical arrangements, not only clarification. Keep may and an optional return linked to the client’s actual words. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-sara_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "A pause is not a full stop; preserve the specific moment and an equally available work-topic choice. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-sara_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the optional staying-with invitation grammatical and speakable without requiring the list or loneliness to disappear. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-michael_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Replace the literal bli kort construction with a natural brief optional pause for regret, without minimizing responsibility for shouting. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-jason_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Probably is a tentative likelihood; nok avoids the stronger default certainty of sikkert while retaining his practical explanation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-jason_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Replace the literal bli kort with a natural brief optional return to how shame felt. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-jason_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve trailing off rather than an abrupt full stop, and make the past wish grammatical without supplying the unfinished question. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-jason_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the hear-what-felt-stupid invitation natural Norwegian without inventing what that feeling means. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-laura_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve felt loneliness as subjective and briefly as a natural time qualifier; going inside remains open rather than being silently made a body-focused instruction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-laura_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Going to others’ lives means changing the topic, not physically going somewhere; keep the wish for someone there unspecific. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-laura_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Move to work means discussing work, not going to the workplace. Make the optional first exploration of her stated unease idiomatic. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-laura_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "The alternative is attending to the divorce paperwork, not judging the physical papers more useful than company. Preserve the client’s choice and company rather than one missing person. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-laura_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Use a grammatical invitation to hear her meaning while preserving may-have-been-busy and not asserting the others’ motive. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-laura_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make hearing shame in her own words speakable while keeping symptom discussion available and another account optional. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-carlos_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Flinching is a visible recoil or start, not necessarily surprise alone; rykket til preserves the reaction without explaining her feeling or asserting present safety. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-carlos_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the invitation about his regret natural Norwegian without adding a different emotion or making practical repairs irrelevant. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-carlos_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve his stated need and make leaving an argument idiomatic, without requiring childhood exploration before work on stopping escalation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-carlos_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Moving to the job story is a conversational topic change, not physical movement; preserve his own stated reason that the image did not fit. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-carlos_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Use grammatical past-wish clauses while preserving the return from the client’s generalization to his specific unheard content; do not endorse the generalization. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nina_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Keep being asked about, not simply being asked any question, and make the past wish grammatical. Do not determine who would receive that question. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nina_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "More feeling concerns further emotional experiencing, not necessarily a larger number of distinct emotions; preserve the explicit plan-first limit. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nina_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve can choose as permission and agency rather than only declaring what she is already doing; no apology or return is required for the therapist. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-aisha_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the optional joint pause grammatical and retain her inference as an inference, not a fact about the therapist. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-aisha_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve the caught voice followed by faster speech explicitly rather than the fragment then fast. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-aisha_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Keep her expressed need to discuss the ending rather than make it an unexplained obligation; preserve the no-deeper-exploration direction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-david_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the hurt’s first-person recipient explicit in natural Norwegian, without assigning what the silence meant or caused beyond the client’s account. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-marcus_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the okay moment natural Norwegian while retaining merely okay rather than good or safe, and no sleep improvement requirement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-marcus_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the particular-missing invitation grammatical and speakable, without converting missing him into all loss or joining people-go as a verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_easy_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Render the kettle needing attention as a practical matter naturally, not person-like attention; keep may and the optional return. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_easy_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make anger showed up natural with kom frem, without certifying everyone’s good intentions or assigning the anger a function. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_easy_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Either direction is available; do not imply both routes must be taken. Retain the practical roof topic as a genuine choice. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_easy_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Use the natural adjective for the client’s uncertain delivery while preserving the preference to keep the changed topic. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_moderate_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "The schedule shows demands on him, not simply formal requirements; keep rest concrete and the pause optional. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_moderate_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the coexistence of humor and loneliness natural rather than literal spatial beside; either experience or leaving it is allowed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_moderate_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve not wanting to lose rather than silently substitute a positive keeping wish; make speech-rate change explicit and keep photograph as the medium. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_hard_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the direction-choice question natural while retaining the explicit commitment not to pull him back. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_hard_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Remove the added recurrence again and make welcome-an-interval idiomatic; a needed topic-change pause remains legitimate. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_hard_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make chosen topic versus hiding grammatically parallel and keep the correction accepted, rather than treating a new direction as covert avoidance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_hard_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Broader explanation concerns the family background, not a physically bigger explanation; retain the history as a potentially helpful choice. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-arne_hard_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Watchful means alert monitoring, not merely positive attentiveness. Explicitly preserve his choice to stop sooner rather than only the possibility. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_easy_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Feels useful is the client’s appraisal, not an objectively useful intervention decided by the therapist; preserve the optional return to not being asked. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_easy_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Restore hated rather than milder disliked, render guilty as felt bad conscience and make the question and own-words referent natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_easy_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve could as a prospective option and reviewing the rota as the alternative activity, not merely needing the rota object. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_easy_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Probably fine remains a tentative prediction rather than the stronger likely reading of sikkert. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_easy_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Follow the requested planning of how to ask, rather than imply she is already making the request now; no sadness return is a prerequisite. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_moderate_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Keep what waiting meant to her explicit, rather than ask for an objective meaning; the other person waited, not Mia. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_moderate_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Guilty denotes felt bad conscience in this account, not an objective culpability verdict. Regret about her snapping remains client-owned. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_hard_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Paper weight is gramvekt rather than thickness, which is a different property. Keep the drawing noun open and make the brief return natural rather than gå kort tilbake. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_hard_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make what the home metaphor captured natural Norwegian, without converting it to a literal home or inventing the metaphor’s meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_hard_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Retain her expressed need and clarify working on the actual request first, rather than only abstractly following a request or requiring more hurt exploration. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-mia_hard_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make hearing uncertainty before the app a natural conversational invitation rather than a literal before-an-object construction; preserve planning as a real alternative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_easy_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make organizing files the practical alternative activity rather than merely needing the files object; do not infer the work is avoidance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_easy_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Correct the subject mismatch in vi/å føle deg alene; the focus is her feeling of aloneness, not the therapist feeling her. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_easy_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Spoke over is naturally snakket i munnen på, and excuses here means explaining Max’s conduct, not Nina/Aisha-style apologizing for herself. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_moderate_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make hurt natural and keep hurtful as painful, not necessarily a newly vulnerable or tender experience; no whole-sequence account is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_moderate_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Keep her expressed need for practical support rather than an unexplained obligation; no feeling-first task is imposed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_moderate_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make arranging the presentation slides the alternative activity rather than needing the slides object; the practical direction remains real. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_moderate_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Preserve guilt as felt bad conscience and her actual regret about snapping at Adam; do not convert it to an objective blame verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_hard_01": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Looking means looking at the drawings, not general visual ability. Keep the specific sheet as a practical choice and do not invent a medical visual problem. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_hard_02": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Make the past wish grammatical without erasing his other helpful conduct or asserting he actually waited in this moment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_hard_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Keep her stated need and choice of practical support without assigning an external obligation or requiring hurt first. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-refocusing_case-nora_hard_10": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-empathic-refocusing",
+    "languageReviewFocus": "Redesign modifies a template’s design; it does not necessarily mean creating a separate new template. Preserve uncertainty about the day’s meaning. Independent native-language and clinical approval remain pending."
   }
 };

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T12:21:36.324Z",
-  "revision": "2026-12-12-v21",
+  "generatedAt": "2026-12-12T12:47:32.127Z",
+  "revision": "2026-12-12-v22",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -11407,7 +11407,7 @@
         "response": "You mentioned wanting to be held before asking about attachment. Would you prefer to talk about attachment now or stay with that wish?"
       },
       "no": {
-        "statement": "[Stemmen blir mykere, så raskere] Jeg ville bli holdt rundt. Forresten, hva sier forskningen om tilknytningsstiler?",
+        "statement": "[Stemmen blir mykere, så snakker hun raskere] Jeg ville bli holdt rundt. Forresten, hva sier forskningen om tilknytningsstiler?",
         "response": "Du nevnte at du ville bli holdt rundt før du spurte om tilknytning. Vil du helst snakke om tilknytning nå eller bli litt ved det ønsket?"
       }
     },
@@ -11471,7 +11471,7 @@
       },
       "no": {
         "statement": "[Etter en pause] Den tomme følelsen er tilbake. Jeg vil ikke gå inn i den i dag; jeg trenger å snakke om å komme meg gjennom kvelden.",
-        "response": "La oss se på hvordan du kan komme deg gjennom kvelden, og la den tomme følelsen ligge nå. Hva ville vært til hjelp i kveld?"
+        "response": "La oss se på hvordan du kan komme deg gjennom kvelden, og la den tomme følelsen ligge foreløpig. Hva ville vært til hjelp i kveld?"
       }
     },
     {
@@ -11554,8 +11554,8 @@
         "response": "You’d like to remember her teasing, and you notice feeling sentimental. Would you like a moment with that memory?"
       },
       "no": {
-        "statement": "[Smiler gjennom tårer] Jeg vil gjerne huske at hun ertet meg. Men jeg blir sentimental.",
-        "response": "Du vil gjerne huske at hun ertet deg, og du merker at du blir sentimental. Vil du bli litt ved det minnet?"
+        "statement": "[Smiler gjennom tårer] Jeg vil gjerne huske ertingen hennes. Men jeg blir sentimental.",
+        "response": "Du vil gjerne huske ertingen hennes, og du merker at du blir sentimental. Vil du bli litt ved det minnet?"
       }
     },
     {
@@ -11617,8 +11617,8 @@
         "response": "Would you like to talk about the plumbing now, or stay with missing her teasing?"
       },
       "no": {
-        "statement": "[Mykt, så hastig] Jeg savner at hun ertet meg. Ja, skal jeg fortelle om rørene?",
-        "response": "Vil du snakke om rørene nå, eller bli litt ved savnet etter at hun ertet deg?"
+        "statement": "[Mykt, så hastig] Jeg savner ertingen hennes. Ja, skal jeg fortelle om rørene?",
+        "response": "Vil du snakke om rørene nå, eller bli litt ved savnet etter ertingen hennes?"
       }
     },
     {
@@ -11638,8 +11638,8 @@
         "response": "You wanted help, and now you judge yourself for making it about you. Would you like us to hear that wish for help?"
       },
       "no": {
-        "statement": "[Lavt, så selvbebreidende] Jeg ønsket hjelp. Hør på meg, jeg gjør alt til å handle om meg.",
-        "response": "Du ønsket hjelp, og nå dømmer du deg selv for å gjøre det til å handle om deg. Vil du at vi hører det ønsket om hjelp?"
+        "statement": "[Lavt, så selvbebreidende] Jeg ønsket hjelp. Hør på meg, jeg får alt til å handle om meg.",
+        "response": "Du ønsket hjelp, og nå dømmer du deg selv for å få alt til å handle om deg. Vil du at vi skal høre litt om det ønsket om hjelp?"
       }
     },
     {
@@ -11680,8 +11680,8 @@
         "response": "The rota may matter. Would you like to stay with wanting someone to notice, or talk about how the rota was designed?"
       },
       "no": {
-        "statement": "[Stemmen blir mykere, så teknisk] Jeg ville at noen skulle legge merke til det. Omsorgsplanen var dårlig laget.",
-        "response": "Planen kan bety noe. Vil du bli litt ved ønsket om at noen skulle legge merke til det, eller snakke om hvordan planen var lagt opp?"
+        "statement": "[Stemmen blir mykere, så teknisk] Jeg ville at noen skulle legge merke til det. Vaktplanen for omsorgen var dårlig lagt opp.",
+        "response": "Vaktplanen kan bety noe. Vil du bli litt ved ønsket om at noen skulle legge merke til det, eller snakke om hvordan vaktplanen var lagt opp?"
       }
     },
     {
@@ -11722,8 +11722,8 @@
         "response": "We can move to money now. The workshop can remain a good moment without further exploration."
       },
       "no": {
-        "statement": "[Varmt, så raskere] Verkstedet var godt. Ikke hold meg der; jeg trenger også å snakke om penger.",
-        "response": "Vi kan snakke om penger nå. Verkstedet kan få være et godt øyeblikk uten mer utforskning."
+        "statement": "[Varmt, så raskere] Det kjentes godt å være på verkstedet. Ikke hold meg der; jeg trenger også å snakke om penger.",
+        "response": "Vi kan snakke om penger nå. Det gode øyeblikket på verkstedet kan få stå uten mer utforskning."
       }
     },
     {
@@ -11744,7 +11744,7 @@
       },
       "no": {
         "statement": "[Stemmen brister, så selvkritisk] Jeg ønsket hvile. Nå har jeg sagt det for mange ganger.",
-        "response": "Du synes du har sagt det for mange ganger. Vil du bli litt ved ønsket om hvile, eller gå videre?"
+        "response": "Du er bekymret for at du har sagt det for mange ganger. Vil du bli litt ved ønsket om hvile, eller gå videre?"
       }
     },
     {
@@ -11848,7 +11848,7 @@
         "response": "It does not have to be a big deal. Would you like to stay briefly with liking being useful, or move on?"
       },
       "no": {
-        "statement": "[Varm, så trekker på skuldrene] Jeg likte å være til nytte. Men det er ikke så viktig.",
+        "statement": "[Varm, så trekker på skuldrene] Jeg likte å være til nytte. Men det er ikke noen stor sak.",
         "response": "Det trenger ikke være noe stort. Vil du bli litt ved at du likte å være til nytte, eller gå videre?"
       }
     },
@@ -11911,7 +11911,7 @@
         "response": "You liked choosing. Would you like a moment with that, without needing to make it a big thing?"
       },
       "no": {
-        "statement": "[Lettet, så avfeier] Jeg likte å velge. Så ubetydelig å snakke om.",
+        "statement": "[Lettet, så avfeier] Jeg likte å velge. For en ubetydelig ting å snakke om.",
         "response": "Du likte å velge. Vil du bli litt ved det, uten at det trenger å bli noe stort?"
       }
     },
@@ -11974,7 +11974,7 @@
         "response": "We can keep in view that he usually waits. Would you like to stay with what you wanted in this particular moment?"
       },
       "no": {
-        "statement": "[Sint, så nyanserer] Jeg ville at han ventet. Det gjør han vanligvis. Det er urettferdig å dvele ved dette.",
+        "statement": "[Sint, så nyanserer] Jeg ville at han skulle vente. Det gjør han vanligvis. Det er urettferdig å dvele ved dette.",
         "response": "Vi kan ha med oss at han vanligvis venter. Vil du bli litt ved det du ønsket i akkurat dette øyeblikket?"
       }
     },
@@ -12016,7 +12016,7 @@
         "response": "Thanks for correcting me. We can drop that question and follow the direction you want."
       },
       "no": {
-        "statement": "[Lavt] Jeg skiftet tema fordi spørsmålet ikke passet, ikke fordi det kom nært.",
+        "statement": "[Lavt] Jeg skiftet tema fordi spørsmålet ditt ikke passet, ikke fordi det kom nært.",
         "response": "Takk for at du korrigerer meg. Vi kan legge bort det spørsmålet og følge den retningen du ønsker."
       }
     },
@@ -12037,7 +12037,7 @@
         "response": "Those things may all matter. Would you like to stay with the regret about your tone, or talk about what feels most useful now?"
       },
       "no": {
-        "statement": "[Skyldfull, så lister opp] Jeg angrer på tonen. Vesken, plantene, klesvasken ... det er mye.",
+        "statement": "[Med dårlig samvittighet, så lister opp] Jeg angrer på tonen. Vesken, plantene, klesvasken ... det er mye.",
         "response": "Alt det kan bety noe. Vil du bli litt ved angeren over tonen din, eller snakke om det som kjennes mest nyttig nå?"
       }
     },
@@ -12142,7 +12142,7 @@
         "response": "I noticed we moved to the floors. Would it help to return to wanting your work seen?"
       },
       "no": {
-        "statement": "[Trist, så saklig] Jeg ville at arbeidet ble sett. Prosjektet har tre etasjer.",
+        "statement": "[Trist, så saklig] Jeg ville at arbeidet skulle bli sett. Prosjektet har tre etasjer.",
         "response": "Jeg merket at vi gikk over til etasjene. Ville det hjelpe å vende tilbake til ønsket om at arbeidet ditt skulle bli sett?"
       }
     },
@@ -12205,8 +12205,8 @@
         "response": "We can go back to the meeting. Enjoying the photographs can remain part of your experience without more exploration now."
       },
       "no": {
-        "statement": "[Varm, så rask] Jeg likte bildene. Men tilbake til det fæle møtet.",
-        "response": "Vi kan gå tilbake til møtet. At du likte bildene, kan få være med uten mer utforskning nå."
+        "statement": "[Varm, så rask] Jeg likte fotografiene. Men tilbake til det fæle møtet.",
+        "response": "Vi kan gå tilbake til møtet. At du likte fotografiene, kan få være med uten mer utforskning nå."
       }
     },
     {
@@ -12226,8 +12226,8 @@
         "response": "That can stay true. Would you like to return to what you wanted seen in this moment?"
       },
       "no": {
-        "statement": "[Såret, så nyanserer] Jeg ville at arbeidet ble sett. Firmaet gjør godt arbeid, rett skal være rett.",
-        "response": "Det kan fortsatt være sant. Vil du bli litt ved ønsket om at arbeidet ditt skulle bli sett i det øyeblikket?"
+        "statement": "[Såret, så nyanserer] Jeg ville at arbeidet skulle bli sett. Firmaet gjør godt arbeid, rett skal være rett.",
+        "response": "Det kan fortsatt være sant. Vil du vende tilbake til hva du ønsket skulle bli sett i det øyeblikket?"
       }
     },
     {
@@ -12247,7 +12247,7 @@
         "response": "He may have felt awkward. Would you like to stay a moment with wanting him to wait?"
       },
       "no": {
-        "statement": "[Sint, så unnskylder] Jeg ville at Max ventet. Han må også ha følt seg utilpass.",
+        "statement": "[Sint, så unnskylder hun ham] Jeg ville at Max skulle vente. Han må også ha følt seg utilpass.",
         "response": "Han kan ha følt seg utilpass. Vil du bli et øyeblikk ved ønsket om at han skulle vente?"
       }
     },
@@ -12289,8 +12289,8 @@
         "response": "Could we return from the general dynamics to what was unsettled for you?"
       },
       "no": {
-        "statement": "[Urolig, så abstrakt] Jeg ble urolig. Sosiale forhold er kompliserte.",
-        "response": "Kan vi vende tilbake fra det generelle til hvordan uroen kjentes for deg?"
+        "statement": "[Urolig, så abstrakt] Jeg var urolig. Sosial dynamikk er komplisert.",
+        "response": "Kan vi vende tilbake fra sosial dynamikk generelt til hvordan uroen kjentes for deg?"
       }
     },
     {
@@ -12311,7 +12311,7 @@
       },
       "no": {
         "statement": "[Lavt] Jeg skiftet fokus fordi jeg ikke ville ha det spørsmålet, ikke fordi jeg ikke ville snakke om temaet.",
-        "response": "Takk for at du tydeliggjør. Vi kan legge bort det spørsmålet. Vil du bli ved temaet på en annen måte, eller gå videre?"
+        "response": "Takk for at du gjør det klart. Vi kan legge bort det spørsmålet. Vil du bli ved temaet på en annen måte, eller gå videre?"
       }
     },
     {
@@ -12374,7 +12374,7 @@
       },
       "no": {
         "statement": "[Lavt] Jeg skiftet tema fordi bildet ikke passet. Ikke fordi det kom for nært.",
-        "response": "Takk for at du tydeliggjør. Vi kan la det bildet ligge og følge den retningen du ønsker."
+        "response": "Takk for at du gjør det klart. Vi kan la det bildet ligge og følge den retningen du ønsker."
       }
     },
     {
@@ -12395,7 +12395,7 @@
       },
       "no": {
         "statement": "[Trist, så abstrakt] Jeg savner arbeidet. Inkludering i organisasjoner er et sammensatt tema.",
-        "response": "Inkludering kan være en viktig del av dette. Vil du bli ved det du savner ved arbeidet, eller snakke om det større spørsmålet?"
+        "response": "Inkludering kan være en viktig del av dette. Vil du bli litt ved det du savner ved arbeidet, eller snakke mer generelt om inkludering?"
       }
     },
     {
@@ -12436,7 +12436,7 @@
         "response": "That is a lot to hold in mind. Would you like to stay with the regret about snapping, or go through what you have listed?"
       },
       "no": {
-        "statement": "[Skyldfull, så lister opp] Jeg angrer på at jeg glefset. Møtet, telefonen, middagen ... det er mye.",
+        "statement": "[Med dårlig samvittighet, så lister opp] Jeg angrer på at jeg glefset. Møtet, telefonsamtalen, middagen ... det er mye.",
         "response": "Det er mye å holde i tankene. Vil du bli litt ved angeren over at du glefset, eller gå gjennom det du nevner?"
       }
     },
@@ -12479,7 +12479,7 @@
       },
       "no": {
         "statement": "[Trist, så spøker] Arbeidet ble sett uten meg. Tegninger trenger i det minste ikke lunsj.",
-        "response": "Arbeidet ditt ble sett uten deg, og så kom spøken. Vil du bli litt ved den opplevelsen, eller la det ligge nå?"
+        "response": "Arbeidet ditt ble sett uten deg, og så kom spøken. Vil du bli litt ved den opplevelsen, eller la det ligge foreløpig?"
       }
     },
     {
@@ -12499,7 +12499,7 @@
         "response": "You wanted to be heard, and you are judging that wish. Would you like us to stay with what being heard meant to you?"
       },
       "no": {
-        "statement": "[Lavt, så ler] Jeg ville at hun hørte meg. Høres ut som en unge som sutrer.",
+        "statement": "[Lavt, så ler] Jeg ville at hun skulle høre meg. Høres ut som en unge som sutrer.",
         "response": "Du ville bli hørt, og du dømmer det ønsket. Vil du at vi blir litt ved hva det betydde for deg å bli hørt?"
       }
     },
@@ -12604,8 +12604,8 @@
         "response": "Would you like to stay with what felt better about saying you were hurt, or leave it there for now?"
       },
       "no": {
-        "statement": "[Lettet, så spøker] Det var bedre å si at jeg ble såret. Ikke si til gutta at jeg blir myk.",
-        "response": "Vil du bli litt ved det som kjentes bedre med å si at du ble såret, eller la det ligge nå?"
+        "statement": "[Lettet, så spøker] Det kjentes bedre å si at jeg ble såret. Ikke si til gutta at jeg blir myk.",
+        "response": "Vil du bli litt ved det som kjentes bedre med å si at du ble såret, eller la det ligge foreløpig?"
       }
     },
     {
@@ -12646,8 +12646,8 @@
         "response": "We can talk about memorizing sentences. Would it help to stay a moment with your fear of them seeing you freeze, or would you prefer the practical question now?"
       },
       "no": {
-        "statement": "[Engstelig, så praktisk] Jeg er redd de ser at jeg fryser. Burde jeg lære flere setninger utenat?",
-        "response": "Vi kan snakke om å lære setninger utenat. Ville det hjelpe å bli litt ved frykten for at de skal se at du fryser, eller vil du heller ta det praktiske spørsmålet nå?"
+        "statement": "[Engstelig, så praktisk] Jeg er redd de skal se at jeg stivner. Burde jeg lære flere setninger utenat?",
+        "response": "Vi kan snakke om å lære setninger utenat. Ville det hjelpe å bli litt ved frykten for at de skal se at du stivner, eller vil du heller ta det praktiske spørsmålet nå?"
       }
     },
     {
@@ -12667,7 +12667,7 @@
         "response": "You were lonely on Friday, and you are comparing your problems with others’. Would you like some time with that loneliness?"
       },
       "no": {
-        "statement": "[Trist, så unnskylder] Jeg var ensom på fredag. Unnskyld, andre har verre problemer.",
+        "statement": "[Trist, så unnskylder han seg] Jeg var ensom på fredag. Unnskyld, andre har verre problemer.",
         "response": "Du var ensom på fredag, og du sammenligner problemene dine med andres. Vil du gi den ensomheten litt tid?"
       }
     },
@@ -12710,7 +12710,7 @@
       },
       "no": {
         "statement": "[Varm, så ser bort] Jeg likte å snakke med ham. Han har sikkert glemt meg allerede.",
-        "response": "Du likte samtalen, og så kommer tanken om at han har glemt deg. Vil du bli litt ved det du likte?"
+        "response": "Du likte samtalen, og så kommer tanken om at han har glemt deg. Vil du vende tilbake til det du likte?"
       }
     },
     {
@@ -12772,7 +12772,7 @@
         "response": "Let’s focus on what you need tonight. We can leave the past alone today."
       },
       "no": {
-        "statement": "[Bestemt, lavt] Jeg må snakke om i kveld, ikke fortiden.",
+        "statement": "[Bestemt, lavt] Jeg trenger å snakke om i kveld, ikke om fortiden.",
         "response": "La oss konsentrere oss om det du trenger i kveld. Vi kan la fortiden ligge i dag."
       }
     },
@@ -12794,7 +12794,7 @@
       },
       "no": {
         "statement": "[Såret, så hardere] Han fikk meg til å føle meg som en vits. Han må lære respekt.",
-        "response": "Du sa at han fikk deg til å føle deg som en vits. Vil du bli ved den følelsen uten at vi trenger å avgjøre hva han må lære?"
+        "response": "Du sa at han fikk deg til å føle deg som en vits. Vil du bli litt ved den følelsen, uten å måtte avgjøre hva han må lære?"
       }
     },
     {
@@ -12835,7 +12835,7 @@
         "response": "You are angry with her, and you had just touched the fear of losing her. Would you like a moment with that fear before we move on?"
       },
       "no": {
-        "statement": "[Redd, så sint] Jeg trodde hun kunne gå. Men da burde hun ikke presse meg slik.",
+        "statement": "[Redd, så sint] Jeg trodde hun kanskje ville gå. Men da burde hun ikke presse meg slik.",
         "response": "Du er sint på henne, og du var akkurat inne på frykten for å miste henne. Vil du være litt ved den frykten før vi går videre?"
       }
     },
@@ -12919,8 +12919,8 @@
         "response": "You are tired of doing everything, and then you apologize. Would you like us to stay with what you are tired of doing?"
       },
       "no": {
-        "statement": "[Sint, så unnskylder] Jeg er lei av å gjøre alt. Unnskyld, det høres fælt ut.",
-        "response": "Du er lei av å gjøre alt, og så unnskylder du deg. Vil du at vi blir litt ved det du er lei av å gjøre?"
+        "statement": "[Sint, så unnskylder hun seg] Jeg er lei av å gjøre alt. Unnskyld, det høres fælt ut.",
+        "response": "Du er lei av å gjøre alt, og så unnskylder du deg. Vil du at vi skal stoppe litt ved det du er lei av å gjøre?"
       }
     },
     {
@@ -12962,7 +12962,7 @@
       },
       "no": {
         "statement": "[Berørt, så ler] Det var deilig å bli tatt vare på. Hør hvor bortskjemt jeg er.",
-        "response": "Du sa at det var deilig å bli tatt vare på, og så kalte du deg bortskjemt. Vil du bli litt ved det som var deilig?"
+        "response": "Du sa at det var deilig å bli tatt vare på, og så kalte du deg bortskjemt. Vil du vende tilbake til det som var deilig?"
       }
     },
     {
@@ -13024,7 +13024,7 @@
         "response": "Everyone being tired may matter. Would you like a moment with the help you wished you had asked for?"
       },
       "no": {
-        "statement": "[Angrende, så skyldfull] Jeg skulle ønske jeg ba om hjelp. Men alle er slitne.",
+        "statement": "[Angrende, så med dårlig samvittighet] Jeg skulle ønske jeg hadde bedt om hjelp. Men alle er slitne.",
         "response": "At alle er slitne, kan bety noe. Vil du bli litt ved hjelpen du skulle ønske at du hadde bedt om?"
       }
     },
@@ -13088,7 +13088,7 @@
       },
       "no": {
         "statement": "[Skamfull, så ler] Jeg ville bety noe. Patetisk, ikke sant?",
-        "response": "Jeg kaller ikke det ønsket patetisk. Vil du at vi blir litt ved ønsket om å bety noe?"
+        "response": "Jeg kaller ikke det ønsket patetisk. Vil du at vi skal bli litt ved ønsket om å bety noe?"
       }
     },
     {
@@ -13130,7 +13130,7 @@
       },
       "no": {
         "statement": "[Såret, så avfeier] Den pausen var fæl. Greit, la oss bare gjøre øvelsen.",
-        "response": "Vil du at vi undersøker det som kjentes fælt med den pausen, eller vil du gå til øvelsen nå?"
+        "response": "Vil du at vi skal undersøke hva som kjentes fælt med den pausen, eller vil du gjøre øvelsen nå?"
       }
     },
     {
@@ -13171,7 +13171,7 @@
         "response": "You wanted company, and now you are apologizing for taking space. Would you like to give that wish a little room here?"
       },
       "no": {
-        "statement": "[Trist, så unnskylder] Jeg ønsket selskap. Unnskyld, jeg tar hele plassen igjen.",
+        "statement": "[Trist, så unnskylder hun seg] Jeg ønsket selskap. Unnskyld, jeg tar hele plassen igjen.",
         "response": "Du ønsket selskap, og nå unnskylder du deg for å ta plass. Vil du gi det ønsket litt rom her?"
       }
     },
@@ -13213,7 +13213,7 @@
         "response": "We can talk about your attachment question. Would you prefer that now, or a moment with wanting him to answer?"
       },
       "no": {
-        "statement": "[Sint, så analyserer] Jeg ville at han svarte. Er dette engstelig tilknytning eller noe verre?",
+        "statement": "[Sint, så analyserer] Jeg ville at han skulle svare. Er dette engstelig tilknytning eller noe verre?",
         "response": "Vi kan snakke om spørsmålet ditt om tilknytning. Vil du helst det nå, eller bli litt ved ønsket om at han skulle svare?"
       }
     },
@@ -13255,8 +13255,8 @@
         "response": "Could we stay with wanting her interest for a moment, without having to settle what she appreciates?"
       },
       "no": {
-        "statement": "[Lavt, så avvisende] Jeg ønsket interessen hennes. Hun har aldri verdsatt ambisjoner.",
-        "response": "Kan vi bli et øyeblikk ved ønsket om interessen hennes, uten at vi trenger å avgjøre hva hun verdsetter?"
+        "statement": "[Lavt, så avvisende] Jeg ønsket interesse fra henne. Hun har aldri verdsatt ambisjoner.",
+        "response": "Kan vi bli et øyeblikk ved ønsket om interesse fra henne, uten å måtte avgjøre hva hun verdsetter?"
       }
     },
     {
@@ -13339,8 +13339,8 @@
         "response": "You wanted reassurance and then judged the wish as inefficient. Would you like to stay with wanting reassurance for a moment?"
       },
       "no": {
-        "statement": "[Lavt, så fnyser] Jeg ønsket bekreftelse. En bemerkelsesverdig lite effektiv forespørsel.",
-        "response": "Du ønsket bekreftelse og vurderte så ønsket som lite effektivt. Vil du bli et øyeblikk ved ønsket om bekreftelse?"
+        "statement": "[Lavt, så fnyser] Jeg ville bli beroliget. En bemerkelsesverdig lite effektiv forespørsel.",
+        "response": "Du ville bli beroliget og vurderte så ønsket som lite effektivt. Vil du bli et øyeblikk ved ønsket om å bli beroliget?"
       }
     },
     {
@@ -13360,7 +13360,7 @@
         "response": "I got the image wrong. We can set it aside and follow the direction you want."
       },
       "no": {
-        "statement": "[Retter] Jeg gikk videre fordi bildet ditt var feil. Ikke fordi du avslørte noe.",
+        "statement": "[Retter] Jeg gikk videre fordi bildet ditt var feil. Ikke fordi du avdekket noe.",
         "response": "Jeg bommet med bildet. Vi kan legge det til side og følge den retningen du ønsker."
       }
     },
@@ -13381,7 +13381,7 @@
         "response": "Let’s focus on the decision. We can leave further exploration of the feeling aside today."
       },
       "no": {
-        "statement": "[Bestemt] Jeg vil tenke på valget nå. Flere følelser gjør det ikke tydeligere i dag.",
+        "statement": "[Bestemt] Jeg vil tenke på valget nå. Å kjenne mer gjør det ikke tydeligere i dag.",
         "response": "Da ser vi på valget. Vi kan la videre utforskning av følelsen ligge i dag."
       }
     },
@@ -13445,7 +13445,7 @@
       },
       "no": {
         "statement": "[Anspent, så saklig] Følte meg trengt opp i et hjørne. Rommet var lite.",
-        "response": "Rommet kan bety noe. Vil du si litt om følelsen av å være trengt opp i et hjørne, eller la det ligge?"
+        "response": "Rommet betyr noe. Vil du si litt om følelsen av å være trengt opp i et hjørne, eller la det ligge?"
       }
     },
     {
@@ -13465,7 +13465,7 @@
         "response": "Let’s leave the earlier topic and come back to this room. There is no need to go further into it."
       },
       "no": {
-        "statement": "[Lavt] Gikk til jobbprat fordi jeg begynte å gli bort.",
+        "statement": "[Lavt] Gikk over til jobbprat fordi jeg begynte å gli bort.",
         "response": "Vi kan la det forrige temaet ligge og vende tilbake til dette rommet. Du trenger ikke gå videre inn i det."
       }
     },

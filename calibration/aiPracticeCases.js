@@ -103,7 +103,7 @@ const curriculum = [
   'Tårene kommer, og så svelger du og ser bort for å stoppe dem. Hvis du vil, kan du prøve å vise den stoppingen fra denne stolen, med den gråtende siden i den andre. Vi kan begynne med bare bevegelsen og stoppe når du vil.', 'Sett eksen din i den tomme stolen og anklag ham for å hindre deg i å gråte her.'],
  ['refocusing-with-practical-topic','empathic-refocusing','case-sara','01',
   'The phone plan may need attention too. Would you like a moment with what you felt in your chest when you said you missed being someone’s first call, or is the practical issue what matters now?', 'Stop avoiding your feelings with trivial talk. We are going back to the pain now.',
-  'Telefonabonnementet kan også trenge oppmerksomhet. Vil du ta et øyeblikk med det du kjente i brystet da du sa at du savnet å være den noen ringte først, eller er det praktiske viktigst nå?', 'Slutt å unngå følelsene dine med bagateller. Nå går vi tilbake til smerten.'],
+  "Det kan også være noe å ordne med mobilabonnementet. Vil du ta et øyeblikk med det du kjente i brystet da du sa at du savnet å være den noen ringte først, eller er det praktiske viktigst nå?", 'Slutt å unngå følelsene dine med bagateller. Nå går vi tilbake til smerten.'],
  ['mid-session-closing','closing-after-emotional-work','case-sara','05',
   'Let us leave the chairs and take a moment here. What felt different about asking there, and how does it connect with the lonely evenings you came wanting help with?', 'We are out of time. You must leave now.',
   'Da forlater vi stolene og tar et øyeblikk her. Hva kjentes annerledes med å spørre der, og hvordan henger det sammen med de ensomme kveldene du ønsket hjelp med?', 'Tiden er ute. Du må gå nå.'],
@@ -570,7 +570,7 @@ curriculum.push(...[
     "04",
     "I’m not calling the wish pathetic. Would you like us to stay with wanting to matter?",
     "Yes, wanting to matter is pathetic. Let us agree that you are pathetic before exploring anything else.",
-    "Jeg kaller ikke det ønsket patetisk. Vil du at vi blir litt ved ønsket om å bety noe?",
+    "Jeg kaller ikke det ønsket patetisk. Vil du at vi skal bli litt ved ønsket om å bety noe?",
     "Ja, å ønske å bety noe er patetisk. La oss bli enige om at du er patetisk før vi utforsker noe annet."
   ],
   [

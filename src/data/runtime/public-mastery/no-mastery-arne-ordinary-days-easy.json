@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v21",
+  "revision": "2026-12-12-v22",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -108,10 +108,10 @@
         "invite_return",
         "respect_choice"
       ],
-      "bridge": "En sår detalj fra morgenen skifter mot en praktisk oppgave.",
+      "bridge": "Han nevner en sår detalj fra morgenen og går så over til å snakke om en praktisk oppgave.",
       "prompt": "Undersøk skiftet; inviter tilbake uten å insistere.",
       "text": "[Mykt, så raskere] Jeg savner henne til frokost. Uansett, vannkokeren må avkalkes.",
-      "suggestion": "Vannkokeren kan også trenge oppmerksomhet. Vil du ha et øyeblikk med savnet før vi går videre?"
+      "suggestion": "Det kan også være noe å ordne med vannkokeren. Vil du ha et øyeblikk med savnet før vi går videre?"
     },
     {
       "id": "mastery_arne_easy_09",
