@@ -112,7 +112,7 @@ const curriculum = [
   'Vi har noen minutter igjen, og tristheten er fortsatt her. Hva ville hjelpe i overgangen ut av rommet?', 'La oss begynne en ny stoldialog så du kan løse all tristheten før du går.'],
  ['consolidation-with-remaining-sadness','consolidating-emotional-change','case-sara','01',
   'The sadness is still here, and it no longer has to mean there is something wrong with you. What feels important about that difference?', 'Excellent, you are cured. You will never feel that sadness again.',
-  'Tristheten er her fortsatt, og den trenger ikke bety at det er noe galt med deg. Hva kjennes viktig med den forskjellen?', 'Flott, du er frisk. Du vil aldri kjenne den tristheten igjen.'],
+  "Tristheten er her fortsatt, og den trenger ikke lenger bety at det er noe galt med deg. Hva kjennes viktig med den forskjellen?", 'Flott, du er frisk. Du vil aldri kjenne den tristheten igjen.'],
  ['quiet-compliance','alliance-repair','case-sara','12',
   'You became quieter just then, and I wonder how my suggestion landed. We do not have to begin it. I would like to hear what it was like for you.', 'Good, you agreed. Move to the chair now.',
   'Du ble stillere nå, og jeg lurer på hvordan forslaget mitt var for deg. Vi trenger ikke begynne. Jeg vil gjerne høre hvordan du opplevde det.', 'Bra, du er enig. Flytt deg til stolen nå.'],
@@ -592,7 +592,7 @@ curriculum.push(...[
     "01",
     "You could want her attention without turning it into an evaluation of her.",
     "You have already asked her calmly and stopped judging her forever.",
-    "Du kunne ønske oppmerksomheten hennes uten å gjøre det til en vurdering av henne.",
+    "Du kunne ønske oppmerksomhet fra henne uten å gjøre det til en vurdering av henne.",
     "Du har allerede bedt henne rolig og sluttet å bedømme henne for alltid."
   ],
   [
@@ -602,7 +602,7 @@ curriculum.push(...[
     "11",
     "The apology still came, and there was more space before it. What was different in that space?",
     "You no longer apologize. This proves that you are completely assertive now.",
-    "Unnskyldningen kom fortsatt, og det var mer rom før den. Hva var annerledes i det rommet?",
+    "Unnskyldningen kom fortsatt, og det gikk mer tid før den. Hva var annerledes i den stunden?",
     "Du unnskylder deg ikke lenger. Det beviser at du er helt selvhevdende nå."
   ],
   [

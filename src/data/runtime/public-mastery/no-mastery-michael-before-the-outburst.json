@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v20",
+  "revision": "2026-12-12-v21",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -157,7 +157,7 @@
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "bridge": "Michael nevner ansvar og et ønske om å bli hørt sammen.",
+      "bridge": "Michael setter ord på både ansvar og ønsket om å bli hørt.",
       "prompt": "Hjelp ham å si begge deler med egne ord.",
       "text": "[Stødig] Ropingen var mitt ansvar. Ønsket om å bli lyttet til var også mitt.",
       "suggestion": "Du setter ord på både ansvaret for ropingen og ønsket om å bli hørt. Ingen av delene trenger å viske ut den andre."

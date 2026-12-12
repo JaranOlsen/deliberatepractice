@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v20",
+  "revision": "2026-12-12-v21",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -157,8 +157,8 @@
         "carry_meaning",
         "avoid_forced_optimism"
       ],
-      "bridge": "Marcus merker å kunne stoppe og fortsatt være til stede.",
-      "prompt": "Hjelp ham å si den lille forskjellen.",
+      "bridge": "Marcus merker at han kan si stopp og fortsatt være til stede.",
+      "prompt": "Hjelp ham å beskrive den lille forskjellen.",
       "text": "[Lavt] Sa stopp. Du stoppet. Jeg ble her.",
       "suggestion": "Du sa stopp. Jeg stoppet. Du ble her. Vi kan gi den forskjellen plass uten å trenge flere ord."
     },

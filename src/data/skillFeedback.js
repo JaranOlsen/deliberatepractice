@@ -179,8 +179,8 @@ Object.assign(SKILL_FEEDBACK, {
       "Bevarte jeg det som endret seg, det som ikke gjorde det, og hvor lenge det varte?",
       "Respekterte jeg klientens ord og grenser uten å kreve en merkelapp eller noe å ta med videre?"
     ],
-    "middle": "Anerkjenner en forskjell, men gjør den større, tilskriver en årsak eller prestasjon, eller krever en ny formulering eller et neste steg.",
-    "high": "Anerkjenner endringen i den størrelsen klienten beskriver, også et endret valg med uendret følelse. Gir plass til smerte, usikkerhet, ordene som er funnet, og valget om ikke å sette flere ord på eller ta noe videre. Undersøker eget bidrag eller felles mening når det er nyttig, uten å finne på noen av delene.",
+    "middle": "Anerkjenner en forskjell, men gjør den større, legger til en årsak eller et oppnådd resultat, eller krever en ny formulering eller et neste steg.",
+    "high": "Anerkjenner endringen i det omfanget klienten beskriver, også et endret valg med uendret følelse. Gir plass til smerte, usikkerhet, ordene som er funnet, og valget om ikke å sette flere ord på eller ta noe videre. Undersøker klientens eget bidrag og opplevelse av å kunne påvirke og velge, eller en felles forståelse av arbeidet, når det er nyttig, uten å finne på noen av delene.",
     "target": "Anerkjenn forskjellen klienten faktisk beskriver."
   }
 },

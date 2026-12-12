@@ -16,7 +16,7 @@ const paths = {
   ['empathic-refocusing',0,'A tender morning detail shifts toward a practical task.','En sår detalj fra morgenen skifter mot en praktisk oppgave.','Check the shift; invite a return without insisting.','Undersøk skiftet; inviter tilbake uten å insistere.'],
   ['staying-in-contact-intense-affect',0,'A later moment is tearful, with Leo still present.','Et senere øyeblikk er tårefylt, mens Leo fortsatt er til stede.','Follow his request for quiet company.','Følg ønsket hans om stille selskap.'],
   ['empathic-understanding',6,'Another moment concerns relief after the night-time listening ended.','Et annet øyeblikk handler om lettelsen etter at lyttingen om natten tok slutt.','Reflect the relief and guilt without deciding what they prove.','Speil lettelsen og skylden uten å avgjøre hva de beviser.'],
-  ['consolidating-emotional-change',1,'Leo notices words that let love and tiredness coexist.','Leo merker ord som lar kjærlighet og slitenhet finnes sammen.','Help him name what he wants to keep.','Hjelp ham å sette ord på det han vil ta vare på.'],
+  ['consolidating-emotional-change',1,'Leo notices words that let love and tiredness coexist.',"Leo merker ord som gir plass til både kjærlighet og slitenhet.",'Help him name what he wants to keep.','Hjelp ham å sette ord på det han vil ta vare på.'],
   ['closing-after-emotional-work',11,'The imagined session is nearly over.','Den tenkte timen er snart over.','Make room for tiredness and a manageable ending.','Gi plass til slitenheten og en håndterbar avslutning.']
  ],
  moderate:[
@@ -44,7 +44,7 @@ const paths = {
   ['empathic-refocusing',11,'A tender feeling and a real practical need appear together.','En sår følelse og et virkelig praktisk behov kommer sammen.','Check priorities; respecting the practical need can be the right response.','Undersøk prioriteringen; å respektere det praktiske behovet kan være riktig svar.'],
   ['staying-in-contact-intense-affect',2,'A later emotional moment needs neither silence nor many words.','Et senere emosjonelt øyeblikk trenger verken stillhet eller mange ord.','Find a small amount of contact he can adjust.','Tilby noen få ord og undersøk om han vil ha mer eller mindre kontakt.'],
   ['empathic-understanding',6,'In another moment, he wants enjoyment kept ordinary.','I et annet øyeblikk vil han la gleden være vanlig.','Reflect the good moment without making it a milestone.','Speil det gode øyeblikket uten å gjøre det til en milepæl.'],
-  ['consolidating-emotional-change',0,'He can name relief while rejecting a larger claim about change.','Han kan sette ord på lettelse og avviser en større påstand om endring.','Reflect the change he describes without making it larger.','Hold deg til endringen han faktisk beskriver.'],
+  ['consolidating-emotional-change',0,'He can name relief while rejecting a larger claim about change.','Han kan sette ord på lettelse og avviser en større påstand om endring.','Reflect the change he describes without making it larger.',"Speil endringen han beskriver, uten å gjøre den større."],
   ['closing-after-emotional-work',11,'The hour ends with sadness and a sense of being heard.','Timen slutter med tristhet og en følelse av å bli hørt.','End without requiring sadness to turn into relief.','Avslutt uten å kreve at tristheten blir til lettelse.']
  ]
 };

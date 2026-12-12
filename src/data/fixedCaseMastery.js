@@ -17,7 +17,7 @@ const paths={
    ['empathic-refocusing',0,"Feeling small is followed by mention of a spreadsheet he fixed.","Følelsen av å være liten følges av at han nevner regnearket han fikset.",'Invite a small return, with room to decline.','Inviter litt tilbake med rom for å si nei.'],
    ['staying-in-contact-intense-affect',0,'In another moment the anger rises in the therapy room.','I et annet øyeblikk stiger sinnet i terapirommet.','Stay present without turning anger into action.','Vær til stede uten at sinnet blir til handling.'],
    ['empathic-understanding',9,'A later account concerns the cost at home.','En senere fortelling gjelder det som kostet hjemme.','Reflect his shame without removing responsibility.','Speil skammen uten å fjerne ansvaret.'],
-   ['consolidating-emotional-change',3,'Michael names responsibility and a wish to be heard together.','Michael nevner ansvar og et ønske om å bli hørt sammen.','Help him put both into his own words.','Hjelp ham å si begge deler med egne ord.'],
+   ['consolidating-emotional-change',3,'Michael names responsibility and a wish to be heard together.',"Michael setter ord på både ansvar og ønsket om å bli hørt.",'Help him put both into his own words.','Hjelp ham å si begge deler med egne ord.'],
    ['closing-after-emotional-work',5,'The imagined hour ends with work still unfinished.','Den tenkte timen slutter med arbeidet fortsatt uferdig.','End without claiming the problem is fixed.','Avslutt uten å hevde at problemet er fikset.']
   ]
  },
@@ -36,7 +36,7 @@ const paths={
    ['empathic-refocusing',4,"Fear of being seen freezing is followed by a question about memorizing sentences.","Frykten for at andre skal se at han fryser følges av et spørsmål om å lære setninger utenat.","Respect his choice between the fear and the practical question.","Respekter valget hans mellom frykten og det praktiske spørsmålet."],
    ['staying-in-contact-intense-affect',0,'A later moment needs fewer demands as words blur.','Et senere øyeblikk trenger færre krav når ordene blir uklare.','Offer contact without requiring verbal performance.','Tilby kontakt uten å kreve en muntlig prestasjon.'],
    ['empathic-understanding',11,'Another day includes being remembered at work.','En annen dag rommer å bli husket på jobb.','Reflect that good moment at its actual size.','Speil det gode øyeblikket uten å gjøre det større.'],
-   ['consolidating-emotional-change',7,'Jason notices remembering more than his mistake.','Jason merker at han husker mer enn feilen sin.','Help him name the part he wants to keep.','Hjelp ham å si den delen han vil beholde.'],
+   ['consolidating-emotional-change',7,'Jason notices remembering more than his mistake.','Jason merker at han husker mer enn feilen sin.','Help him name the part he wants to keep.',"Hjelp ham å sette ord på den delen han vil ta vare på."],
    ['closing-after-emotional-work',11,'The hour is ending with an ordinary good moment in view.','Timen slutter med et vanlig godt øyeblikk i bildet.','Keep the good without erasing the difficult.','Behold det gode uten å viske ut det vanskelige.']
   ]
  },
@@ -74,7 +74,7 @@ const paths={
    ['empathic-refocusing',0,'Hurt shifts into what the other person ought to learn.','Det såre går over til det den andre burde lære.','Invite a return without debating who deserves respect.','Inviter tilbake uten å diskutere hvem som fortjener respekt.'],
    ['staying-in-contact-intense-affect',1,'A later moment catches fear as his voice rises.','Et senere øyeblikk fanger frykt når stemmen stiger.','Keep contact and words without inviting threat.','Behold kontakt og ord uten å invitere til trusler.'],
    ['empathic-understanding',9,'Carlos names the relational cost of his temper.','Carlos setter ord på hva sinnet koster i familien.','Reflect shame and his wish for their safety.','Speil skam og ønsket om at de er trygge.'],
-   ['consolidating-emotional-change',4,'He distinguishes closeness from someone staying out of fear.','Han skiller nærhet fra at noen blir av frykt.','Help him give that distinction his own words.','Hjelp ham å si forskjellen med egne ord.'],
+   ['consolidating-emotional-change',4,'He distinguishes closeness from someone staying out of fear.','Han skiller nærhet fra at noen blir av frykt.','Help him give that distinction his own words.',"Hjelp ham å si det skillet med egne ord."],
    ['closing-after-emotional-work',2,'The hour is ending; he wants responsibility kept in view.','Timen slutter; han vil at ansvaret beholdes i bildet.','Close without turning understanding into an excuse.','Avslutt uten å gjøre forståelse til en unnskyldning.']
   ]
  },
@@ -93,7 +93,7 @@ const paths={
    ['empathic-refocusing',1,'Anger gives way to an apology.','Sinne viker for en unnskyldning.',"Make room for the tired-of experience without requiring the apology to stop.","Gi plass til det hun er lei av, uten å kreve at hun slutter å unnskylde seg."],
    ['staying-in-contact-intense-affect',0,'A later tearful moment brings shame about needing care.','Et senere tårefylt øyeblikk vekker skam over å trenge omsorg.','Stay with her without another demand to compose herself.','Bli hos henne uten et nytt krav om å samle seg.'],
    ['empathic-understanding',11,'Another day includes being overlooked at a school meeting.','En annen dag rommer å bli oversett på et skolemøte.','Reflect the hurt without deciding anyone intended it.','Speil det såre uten å bestemme at noen mente det.'],
-   ['consolidating-emotional-change',10,'Nina notices a little space before apologizing.','Nina merker litt rom før unnskyldningen.','Help her recognize that small difference.','Hjelp henne å kjenne igjen den lille forskjellen.'],
+   ['consolidating-emotional-change',10,'Nina notices a little space before apologizing.',"Nina merker at det gikk litt tid fra hun sa hva hun trengte, til unnskyldningen kom.",'Help her recognize that small difference.','Hjelp henne å kjenne igjen den lille forskjellen.'],
    ['closing-after-emotional-work',11,'The hour ends with a starting point she wants preserved.','Timen slutter med et startpunkt hun vil beholde.','Make room for her own need next time without homework.','Gi plass til behovet hennes neste gang uten hjemmeoppgave.']
   ]
  },
@@ -112,7 +112,7 @@ const paths={
    ['alliance-repair',1,'Aisha recalls an abrupt ending in an earlier appointment.','Aisha husker en brå avslutning i en tidligere time.','Acknowledge the impact and plan a bounded ending together.','Anerkjenn virkningen og planlegg en avgrenset avslutning sammen.'],
    ['staying-in-contact-intense-affect',4,'A later moment holds needing contact and shame about the need.','Et senere øyeblikk rommer behov for kontakt og skam over behovet.','Stay present without promising unlimited contact.','Vær til stede uten å love ubegrenset kontakt.'],
    ['empathic-understanding',11,'Another calm moment brings relief and uncertainty about herself.','Et annet rolig øyeblikk vekker lettelse og usikkerhet om henne selv.','Reflect the mix without requiring a crisis or a conclusion.','Speil blandingen uten å kreve en krise eller en konklusjon.'],
-   ['consolidating-emotional-change',11,'Aisha notices two truths about the hour ending.','Aisha merker to sannheter om at timen slutter.','Help her name both without asking her to like the ending.','Hjelp henne å si begge uten at hun må like avslutningen.'],
+   ['consolidating-emotional-change',11,'Aisha notices two truths about the hour ending.','Aisha merker to sannheter om at timen slutter.','Help her name both without asking her to like the ending.',"Hjelp henne å si begge deler uten at hun må like avslutningen."],
    ['closing-after-emotional-work',0,'The imagined hour has a few minutes left.','Den tenkte timen har noen minutter igjen.','Name time plainly and agree how to use it.','Nevn tiden tydelig og bli enige om hvordan den brukes.']
   ]
  },
@@ -131,7 +131,7 @@ const paths={
    ['empathic-refocusing',2,'A hurt moment shifts into challenging the idea of progress.','Et sårt øyeblikk går over til å utfordre ideen om fremgang.',"Address the concern about progress and offer a return without insisting.","Møt bekymringen om fremgang og tilby en tilbakevending uten å insistere."],
    ['staying-in-contact-intense-affect',0,'A later moment catches the wish to hide his exposure.','Et senere øyeblikk fanger ønsket om å skjule at han er blottlagt.','Stay present without turning it into another performance.','Vær til stede uten å gjøre det til en ny prestasjon.'],
    ['alliance-repair',1,'David recalls a task mismatch in an earlier therapy conversation.','David husker en oppgave som ikke passet i en tidligere terapisamtale.','Acknowledge missing his request and negotiate direction.','Anerkjenn at du overså det han ba om, og avtal retningen.'],
-   ['consolidating-emotional-change',0,"He considers wanting attention without turning it into an evaluation of his wife.","Han ser muligheten for å ønske oppmerksomhet uten å gjøre det til en vurdering av kona.",'Help him name that distinction without celebrating a breakthrough.','Hjelp ham å si forskjellen uten å feire et gjennombrudd.'],
+   ['consolidating-emotional-change',0,"He considers wanting attention without turning it into an evaluation of his wife.","Han ser muligheten for å ønske oppmerksomhet uten å gjøre det til en vurdering av kona.",'Help him name that distinction without celebrating a breakthrough.',"Hjelp ham å uttrykke skillet uten å feire et gjennombrudd."],
    ['closing-after-emotional-work',0,'The hour ends before another interpretation is wanted.','Timen slutter før han ønsker en ny tolkning.','End plainly and preserve what he wants to revisit.','Avslutt enkelt og behold det han vil vende tilbake til.']
   ]
  },
@@ -150,7 +150,7 @@ const paths={
    ['staying-in-contact-intense-affect',0,'A separate moment brings a wave he does not want to deepen.','Et eget øyeblikk vekker en bølge han ikke vil gå lenger inn i.','Offer contact and a pause without memory detail.','Tilby kontakt og en pause uten detaljer fra minner.'],
    ['alliance-repair',0,'He recalls pressure in an earlier therapy conversation.','Han husker press i en tidligere terapisamtale.','Acknowledge that numbness was already the limit of what he could manage.','Anerkjenn at nummenheten allerede var grensen for det han klarte.'],
    ['empathic-understanding',9,'Another moment names wanting company and wanting an exit.','Et annet øyeblikk setter ord på ønsket om selskap og en utvei.','Reflect both without choosing closeness for him.','Speil begge uten å velge nærhet for ham.'],
-   ['consolidating-emotional-change',0,'Marcus notices being able to stop and remain present.','Marcus merker å kunne stoppe og fortsatt være til stede.','Help him name that small difference.','Hjelp ham å si den lille forskjellen.'],
+   ['consolidating-emotional-change',0,'Marcus notices being able to stop and remain present.',"Marcus merker at han kan si stopp og fortsatt være til stede.",'Help him name that small difference.',"Hjelp ham å beskrive den lille forskjellen."],
    ['closing-after-emotional-work',8,'The imagined hour ends with a distance he wants remembered.','Den tenkte timen slutter med en avstand han vil ha husket.','Preserve that preference without asking for more disclosure.','Behold det ønsket uten å be om mer deling.']
   ]
  }

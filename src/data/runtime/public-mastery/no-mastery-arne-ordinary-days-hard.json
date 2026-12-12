@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v20",
+  "revision": "2026-12-12-v21",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -149,7 +149,7 @@
         "avoid_forced_optimism"
       ],
       "bridge": "Han kan sette ord på lettelse og avviser en større påstand om endring.",
-      "prompt": "Hold deg til endringen han faktisk beskriver.",
+      "prompt": "Speil endringen han beskriver, uten å gjøre den større.",
       "text": "[Bestemt] Jeg kan sette ord på lettelsen. Ikke gjør det til bevis på at jeg har akseptert døden hennes.",
       "suggestion": "Du kan sette ord på lettelsen uten å gjøre det til et bevis på at du har akseptert Evas død."
     },
