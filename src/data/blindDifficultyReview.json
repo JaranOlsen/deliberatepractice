@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T17:05:15.072Z",
-  "revision": "2026-12-12-v25",
+  "generatedAt": "2026-12-12T20:30:39.715Z",
+  "revision": "2026-12-12-v26",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -143,7 +143,7 @@
           },
           "no": {
             "statement": "[Lavmælt, skamfull] En nabo hjalp meg å bære varene. Jeg var takknemlig. Så følte jeg meg svak. Før var det meg folk stolte på.",
-            "response": "Når du har vært den andre stolte på, kan det kjennes sårbart å få hjelp med varene. Det er plass til takknemligheten og til følelsen av å være svak, uten at den følelsen blir en dom."
+            "response": "Når du har vært den folk har regnet med, kan det kjennes sårbart å få hjelp med varene. Det er plass til takknemligheten og til følelsen av å være svak, uten at den følelsen blir en dom."
           }
         }
       ]

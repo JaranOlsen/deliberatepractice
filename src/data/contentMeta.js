@@ -1,6 +1,6 @@
 "use strict";
 
-export const CONTENT_REVISION = "2026-12-12-v25";
+export const CONTENT_REVISION = "2026-12-12-v26";
 export const CONTENT_UPDATED_AT = "2026-12-12";
 
 export const CONTENT_TRACKS = Object.freeze({

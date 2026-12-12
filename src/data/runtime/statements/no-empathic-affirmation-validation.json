@@ -3,18 +3,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Før jeg legger meg, sjekker jeg kontoene hans på sosiale medier selv om det knuser meg.",
-      "suggestion": "Det er plass til å forstå dragningen mot å sjekke siden hans, særlig når bruddet fortsatt gjør så vondt."
+      "suggestion": "Vi kan møte den trangen til å sjekke siden hans med forståelse, særlig når bruddet fortsatt gjør så vondt."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -25,18 +25,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Når jeg tenker på de siste ukene, lurer jeg på om han hadde blitt hvis jeg hadde vært morsommere eller enklere.",
+      "text": "[På gråten] Når jeg tenker på de siste ukene, lurer jeg på om han hadde blitt hvis jeg hadde vært morsommere eller lettere å være sammen med.",
       "suggestion": "Når en du ønsket skulle bli, har gått, er det forståelig å lete etter hva du kunne gjort annerledes. Det er plass til smerten uten at alt må være din skyld."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -47,7 +47,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -58,18 +58,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Når jeg våkner, glemmer jeg det et sekund og så smeller det.",
-      "suggestion": "Etter det korte øyeblikket med glemsel kan det gjøre vondt å huske tapet igjen. Den sorgen fortjener omsorg."
+      "suggestion": "Etter det korte øyeblikket da du har glemt det, kan smerten ved tapet treffe hardt igjen. Den sorgen fortjener omsorg."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -80,18 +80,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Flau] Jeg får dårlig samvittighet for å være så lei meg når dette bare er et brudd og andre har større problemer.",
+      "text": "[Flau] Jeg får dårlig samvittighet for å være så opprørt når dette bare er et brudd og andre har større problemer.",
       "suggestion": "Dette bruddet er et virkelig tap for deg, og sorgen din fortjener plass selv om andre også har det vanskelig."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -102,7 +102,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -113,7 +113,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -124,7 +124,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -137,29 +137,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Skyldpreget] Jeg traff en syklist med bilen forrige uke. Veien var glatt, men han brakk likevel håndleddet, og jeg klarer ikke slutte å kjenne skyld.",
-      "suggestion": "En syklist ble skadet da du traff ham med bilen, og det er forståelig å kjenne skyld for den skaden. Følelsen alene avgjør ikke hele spørsmålet om ansvar."
+      "text": "[Med skyldfølelse] Jeg traff en syklist med bilen forrige uke. Veien var glatt, men han brakk likevel håndleddet, og jeg klarer ikke slutte å kjenne skyldfølelse.",
+      "suggestion": "En syklist ble skadet da du traff ham med bilen, og det er forståelig å kjenne skyldfølelse for den skaden. Følelsen alene avgjør ikke hele spørsmålet om ansvar."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Defensiv] I møter føler jeg meg avslørt hvis jeg ikke har svaret, og da bløffer jeg.",
-      "suggestion": "Å ikke ha et svar foran teamet kan kjennes sårbart, særlig når du vil bli sett som kompetent. Ubehaget er forståelig. Du trenger ikke late som du vet for å ha plass til det."
+      "text": "[Defensiv] I møter føler jeg meg blottlagt hvis jeg ikke har svaret, og da bløffer jeg.",
+      "suggestion": "Å ikke ha et svar foran teamet kan få deg til å kjenne deg blottlagt, særlig når du vil bli sett som kompetent. Det ubehaget er forståelig, uten at du trenger å late som du vet."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -170,29 +170,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Fast] Hjemme, når kona mi sukker eller himler med øynene, eksploderer jeg før jeg rekker å tenke.",
-      "suggestion": "Vi kan gi sinnet som kommer i de øyeblikkene plass her, samtidig som vi tar ansvaret ditt for hvordan du møter henne på alvor."
+      "suggestion": "Vi kan gi sinnet som kommer i de øyeblikkene plass her, samtidig som vi tar ansvaret ditt for hvordan du reagerer overfor henne på alvor."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Rasende] Når jeg ser på nyhetene, blir jeg så sint på folk med makt som later som konsekvenser er valgfritt.",
+      "text": "[Rasende] Når jeg ser på nyhetene, blir jeg så sint på folk med makt som oppfører seg som om de ikke trenger å ta konsekvensene.",
       "suggestion": "Når det ser ut som folk med makt slipper å ta konsekvensene, kan sinne over den urettferdigheten være forståelig. Det du reagerer på, kan vi ta på alvor her."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -203,7 +203,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -214,7 +214,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -225,7 +225,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -236,18 +236,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Etter at jeg eksploderer hjemme, ligger jeg våken og ser ansiktene deres for meg mens jeg hater meg selv.",
-      "suggestion": "Etter at du eksploderte hjemme, sitter du igjen med ansiktene deres og vond skam. Den skammen fortjener omsorg her, sammen med ansvar for det som skjedde."
+      "suggestion": "Når du har fått et sinneutbrudd hjemme, sitter du igjen med bildene av ansiktene deres og vond skam. Den skammen fortjener omsorg her, sammen med ansvar for det som skjedde."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -258,7 +258,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -271,18 +271,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Skjelvende] Hver presentasjon på jobb får hendene mine til å skjelve, og etterpå føler jeg meg patetisk for at jeg bryr meg så mye.",
-      "suggestion": "Å snakke mens andre ser på kan være skremmende når det betyr så mye hvordan de vurderer deg. Det er forståelig at du blir engstelig. At du skjelver, gjør deg ikke patetisk for å bry deg."
+      "suggestion": "Å snakke mens andre ser på kan være skremmende når det betyr så mye hvordan de vurderer deg. Det er forståelig at du blir engstelig. At du skjelver og bryr deg, gjør deg ikke patetisk."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -293,29 +293,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] På teamlunsjer later jeg som jeg tekster så jeg har et sted å gjemme meg under småprat.",
-      "suggestion": "På de lunsjene med teamet kan småpraten kjennes sårbar. Det er forståelig å ønske lettelse fra den angsten, og det er plass til den her."
+      "suggestion": "På de lunsjene med teamet kan det kjennes sårbart å delta i småpraten. Det er forståelig å ønske lettelse fra den angsten, og det er plass til den her."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Stille] Når folk ler høflig etter at jeg har sagt noe, antar jeg at de prøver å komme seg unna meg.",
+      "text": "[Lavmælt] Når folk ler høflig etter at jeg har sagt noe, antar jeg at de prøver å komme seg unna meg.",
       "suggestion": "Å ikke vite hva latteren betyr kan være ubehagelig når du er redd for å være uønsket. Bekymringen er forståelig, selv om latteren ikke sier sikkert hva de tenker."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -326,18 +326,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Stille og skamfull] Etter at jeg har snakket i en gruppe, spiller jeg av hver setning og skammer meg for å høres klein ut.",
+      "text": "[Lavmælt og skamfull] Etter at jeg har snakket i en gruppe, går jeg gjennom hver setning om igjen og skammer meg over at jeg hørtes klein ut.",
       "suggestion": "Det høres vondt ut å gå gjennom hver setning og skamme seg over hvordan du hørtes ut. Vi kan møte den skammen med omsorg her."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -348,7 +348,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -359,7 +359,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -370,7 +370,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -381,7 +381,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -392,20 +392,20 @@
     {
       "id": "dp_empathic-affirmation-validation_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
       ],
-      "text": "[Lavmælt sint] De snakket over meg hele tiden. De la sikkert ikke merke til det, men jeg var sint etterpå. Det føles smålig når jeg knapt sa noe uansett.",
-      "suggestion": "Det kan gjøre vondt å bli snakket over, enten de la merke til det eller ikke. Sinnet over å ikke få plass til å snakke kan få plass her."
+      "text": "[Lavmælt sint] De snakket i munnen på meg hele tiden. De merket det antakelig ikke, men jeg var sint etterpå. Det føles smålig når jeg knapt sa noe uansett.",
+      "suggestion": "Det kan gjøre vondt når andre snakker i munnen på deg, enten de merket det eller ikke. Sinnet ditt over å ikke få plass til å snakke fortjener å bli hørt."
     }
   ],
   "case-laura": [
     {
       "id": "dp_empathic-affirmation-validation_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -416,18 +416,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Redd] Hvis stemmer heves, synker magen og jeg forsvinner et annet sted i hodet.",
+      "text": "[Redd] Hvis stemmer heves, kjenner jeg et sug i magen og forsvinner et annet sted i hodet.",
       "suggestion": "Hevede stemmer vekker frykt og en følelse av å bli fjern hos deg. Den reaksjonen fortjener varsom oppmerksomhet, uten at du får skylden for den."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -438,7 +438,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -449,7 +449,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -460,18 +460,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent og på vakt] Berøring skremmer meg, selv når den er vennlig, og etterpå føler jeg meg ødelagt for å reagere sånn.",
-      "suggestion": "Berøring kan få deg til å skvette selv når den er vennlig ment. Vi kan møte reaksjonen med omsorg uten å behandle deg som ødelagt eller kreve at du skal ønske berøringen velkommen."
+      "text": "[Anspent og på vakt] Berøring får meg til å skvette, selv når den er vennlig ment, og etterpå føler jeg meg ødelagt fordi jeg reagerer sånn.",
+      "suggestion": "Berøring kan få deg til å skvette selv når den er vennlig ment. Vi kan møte reaksjonen med omsorg uten å behandle deg som ødelagt eller kreve at du skal ta imot berøringen."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -482,7 +482,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -493,7 +493,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -504,29 +504,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Flatt og på vakt] Selv i senga ligger skuldrene oppe, som om noen kan komme inn døra.",
+      "text": "[Flatt og på vakt] Selv i senga er skuldrene mine fortsatt trukket opp, som om noen kan komme inn døra.",
       "suggestion": "I senga kjenner du deg fortsatt på vakt mot at noen skal komme inn døra. Den uroen kan få plass her, uten at den blir noe du burde klare å slå av."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
       ],
-      "text": "[Flatt, skamfullt] Jeg ble lettet da venninnen min avlyste. Så var jeg ensom hele kvelden. Jeg tenker stadig at et ordentlig menneske bare ville vært glad for at noen ville komme.",
+      "text": "[Flatt, skamfullt] Jeg ble lettet da venninnen min avlyste. Så var jeg ensom hele natten. Jeg tenker stadig at et ordentlig menneske bare ville vært glad for at noen ville komme.",
       "suggestion": "Lettelse da besøket ble avlyst og ensomhet etterpå kan begge være virkelige. Den blandingen fortjener forståelse fremfor en dom over om du er et ordentlig menneske."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -539,40 +539,40 @@
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Å se nyheter om familier som min bli behandlet som trusler gjør meg så sint at jeg nesten ikke klarer å sitte stille.",
-      "suggestion": "Å se familier som din bli behandlet som trusler kan gjøre sterkt inntrykk. Det er forståelig at du blir sint når verdigheten og tryggheten deres blir behandlet så skjødesløst."
+      "suggestion": "Det kan være dypt opprørende å se familier som din bli behandlet som trusler. Det er forståelig at du blir sint når det tas så lett på verdigheten og tryggheten deres."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent] Hvis jeg ikke kommer inn sterkt, ser jeg for meg at folk får øye på den redde gutten jeg var, og det føles ydmykende før noen egentlig har gjort noe.",
-      "suggestion": "Hvis det er ydmykende å bli sett som redd, er det forståelig å grue seg til å bli sett slik. Den redde siden av deg fortjener også respekt, uten å måtte bevise styrke."
+      "text": "[Anspent] Hvis jeg ikke viser styrke, ser jeg for meg at folk får øye på den redde gutten jeg var, og det føles ydmykende før noen egentlig har gjort noe.",
+      "suggestion": "Hvis det kjennes ydmykende å bli sett som redd, er det forståelig å grue seg til å bli sett slik. Den redde siden av deg fortjener også respekt, uten å måtte bevise styrke."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] På kampen til barnet mitt ropte jeg til dommeren, og etterpå ville ikke sønnen min se på meg. Jeg sier til meg selv at jeg blir akkurat det jeg hatet.",
-      "suggestion": "Å se sønnen din trekke seg unna kan gjøre dypt vondt når du vil være en annerledes far. Smerten er forståelig. Å erkjenne den går sammen med å ta ansvar for ropingen."
+      "suggestion": "Å se sønnen din trekke seg unna kan gjøre dypt vondt når du vil være en annerledes far. Smerten er forståelig. Du kan ta den på alvor og samtidig ta ansvar for ropingen."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -583,7 +583,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -594,7 +594,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -605,7 +605,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -616,18 +616,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Splittet] Jeg går ut av rommet for å ikke eksplodere, men så hører jeg stemmen til faren min si at det er svakt.",
-      "suggestion": "Du valgte å gå ut for å unngå å eksplodere, og kjenner samtidig farens dom om svakhet. Det er plass til både valget og konflikten her."
+      "suggestion": "Du valgte å gå ut for å unngå å eksplodere, og farens dom om svakhet gjør fortsatt vondt. Det er plass til både valget og konflikten her."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -638,7 +638,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -649,18 +649,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
       ],
       "text": "[Skamfull] Jeg ropte ikke denne gangen. Jeg gikk ut. Men jeg var fortsatt rasende, og tenker at det betyr at jeg ikke har endret meg i det hele tatt.",
-      "suggestion": "Det er forståelig å bli motløs når sinnet fortsatt er så sterkt. At du kjenner det, visker ikke ut at du valgte å ikke rope. Følelsen og måten du handler på den, er forskjellige ting."
+      "suggestion": "Det er forståelig å bli motløs når sinnet fortsatt er så sterkt. At du kjenner det, visker ikke ut at du valgte å ikke rope. Følelsen er én ting; hvordan du handler når du kjenner den, er noe annet."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -673,51 +673,51 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Sliten] Hvis jeg setter meg ned før alt er gjort, begynner skyldfølelsen å ramse opp hva jeg burde gjøre.",
-      "suggestion": "Når så mye kreves av deg, kan det å stoppe før alt er gjort vekke skyld. Behovet for hvile kan få plass selv om det fortsatt er oppgaver igjen."
+      "suggestion": "Når så mye kreves av deg, kan det å stoppe før alt er gjort vekke skyldfølelse. Behovet for hvile kan få plass selv om det fortsatt er oppgaver igjen."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Unnskyldende] Kirken spurte om jeg kunne ta med mat til enda et arrangement, og jeg sa at jeg ikke kunne. Hele natten følte jeg at jeg hadde mislyktes i å være raus.",
-      "suggestion": "Når raushet betyr noe for deg, kan et nei vekke skyld. Følelsen er forståelig. Å ha en grense betyr ikke at du har sluttet å bry deg om menneskene i menigheten."
+      "suggestion": "Når raushet betyr noe for deg, kan et nei vekke skyldfølelse. Følelsen er forståelig. Å ha en grense betyr ikke at du har sluttet å bry deg om menneskene i menigheten."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Trist og skyldpreget] Mannen min laget middag uten at jeg spurte, og i stedet for bare å føle meg tatt vare på begynte jeg å gråte og så beklaget jeg at jeg gjorde det rart.",
+      "text": "[Trist, med skyldfølelse] Mannen min laget middag uten at jeg hadde bedt ham om det, og i stedet for bare å føle meg tatt vare på begynte jeg å gråte. Så beklaget jeg at jeg gjorde det rart.",
       "suggestion": "Å bli tatt vare på kan vekke mer enn én følelse. Tårene ved den middagen kan få plass her, sammen med skyldfølelsen rundt dem."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Skyldpreget] Når sinnet kommer, hører jeg straks at jeg er egoistisk og får skyldfølelse.",
+      "text": "[Med skyldfølelse] Når sinnet kommer, hører jeg meg selv si at jeg er egoistisk, og får skyldfølelse.",
       "suggestion": "Når du er vant til å sette andre først, kan ditt eget sinne være ubehagelig. Det er forståelig at du også har behov og grenser. Sinne i seg selv gjør deg ikke egoistisk."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -728,18 +728,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Skyldpreget] En rotete kjøkkenbenk kan få meg til å føle at jeg har mislyktes som person.",
-      "suggestion": "Når en rotete benk kommer til å bety at du har mislyktes som person, kan det gjøre vondt. Smerten kan få plass uten at den dommen blir sannheten om deg."
+      "suggestion": "Når en rotete benk kommer til å bety at du har mislyktes som person, kan det gjøre veldig vondt. Smerten kan få plass uten at den dommen blir sannheten om deg."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -750,7 +750,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -761,7 +761,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -772,7 +772,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -783,7 +783,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -794,7 +794,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -807,7 +807,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -818,7 +818,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -829,18 +829,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Panisk] Noen ganger blir panikken så høy at jeg vil krype ut av huden min. Jeg går fram og tilbake, klorer på genserermene og finner ikke noe sted inni meg som kjennes trygt å bli værende i.",
-      "suggestion": "Når panikken kjennes så uutholdelig, er det forståelig å ønske lettelse. Vi kan ta den smerten på alvor her."
+      "text": "[Panisk] Noen ganger blir panikken så sterk at jeg vil krype ut av mitt eget skinn. Jeg går fram og tilbake, klorer på ermene og finner ikke noe sted inni meg som kjennes trygt å bli værende i.",
+      "suggestion": "Når panikken kjennes så uutholdelig, er det forståelig å ønske lettelse. Vi kan ta det du opplever på alvor her."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -851,7 +851,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -862,7 +862,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -873,7 +873,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -884,7 +884,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -895,29 +895,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Jeg hører en stemme som sier at jeg er søppel og umulig å elske, og en del av meg tror på den. Den blir høyest etter at jeg har trengt noen, som om behovet i seg selv beviser at stemmen har rett.",
-      "suggestion": "Å trenge nærhet er menneskelig, og det er forståelig at det gjør vondt å bli angrepet for det behovet. De harde ordene avgjør ikke hva du er verdt."
+      "suggestion": "Å trenge nærhet er menneskelig, og det er forståelig at det gjør vondt å bli angrepet for det behovet. De grusomme ordene avgjør ikke hva du er verdt."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Desperat] Jeg stirrer på klokka for å være sikker på at du ikke avslutter tidlig. De siste fem minuttene strammer brystet seg fordi jeg allerede prøver å overleve at du går.",
+      "text": "[Desperat] Jeg stirrer på klokka for å være sikker på at du ikke avslutter tidlig. De siste fem minuttene kjenner jeg at det strammer i brystet fordi jeg allerede prøver å overleve at du går.",
       "suggestion": "Når avslutninger har vært så skremmende, er det forståelig at de siste minuttene vekker frykt. Smerten fortjener plass, samtidig som timen fortsatt har en avtalt slutt."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -928,7 +928,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -941,7 +941,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -952,51 +952,51 @@
     {
       "id": "dp_empathic-affirmation-validation_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Rasende] Etter at jeg skremte kona mi, var jeg fortsatt rasende på henne for at hun presset meg, og så kom skammen fordi jeg vet hvordan det høres ut. Jeg hater å innrømme den delen, for jeg vet at frykten hennes er ekte.",
-      "suggestion": "Å føle seg presset i en krangel kan vekke sinne, og det er forståelig at det er skamfullt å innrømme det. Sinnet kan bli hørt uten å gi kona skylden for det eller unnskylde at du skremte henne."
+      "suggestion": "Å føle seg presset i en krangel kan vekke sinne. Det er plass til både sinnet og skammen over å innrømme det, uten å gi kona skylden eller unnskylde at du skremte henne."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Jeg sammenligner meg med andre fedre og føler meg som en bløff. De virker avslappet på skolearrangementer, og jeg står der og spiller kompetent mens jeg lurer på når noen gjennomskuer meg.",
-      "suggestion": "Det høres vondt ut å føle at du spiller kompetent mens de andre virker avslappet. Tvilen på deg selv fortjener omsorg; følelsen av å være en bløff er ikke et bevis på at du er det."
+      "text": "[Skamfull] Jeg sammenligner meg med andre fedre og føler meg som en bløff. De virker avslappet på skolearrangementer, og jeg står der og prøver å framstå som kompetent mens jeg lurer på når noen gjennomskuer meg.",
+      "suggestion": "Det høres vondt ut å prøve å framstå som kompetent mens de andre virker avslappet. Tvilen på deg selv fortjener omsorg; følelsen av å være en bløff er ikke et bevis på at du er det."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Når jeg beklager, kjennes det som å gi noen bevis på at jeg er liten. Jeg kan vite at jeg skylder en unnskyldning og likevel kjenne ansiktet brenne, som om jeg har gitt bort den siste grunnen jeg hadde å stå på.",
-      "suggestion": "En unnskyldning kan kjennes blottstillende selv når du vet at du skylder den. Det er plass til skammen uten at følelsen av å være liten blir en dom over deg."
+      "suggestion": "Du kan kjenne deg blottlagt når du sier unnskyld, selv om du vet at du skylder en unnskyldning. Det er plass til skammen uten at følelsen av å være liten blir en dom over deg."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Avvisende] Jeg planlegger perfekte ferier så vi ser bra ut utenfra. Hvis bildene ser lykkelige nok ut, ser kanskje ingen hvor anspent middagen var eller hvor lite jeg vet hva jeg skal gjøre hjemme.",
+      "text": "[Avvisende] Jeg planlegger perfekte ferier så vi ser bra ut utenfra. Hvis bildene ser lykkelige nok ut, ser kanskje ingen hvor anspent middagen var eller hvor usikker jeg er på hva jeg skal gjøre hjemme.",
       "suggestion": "Det er plass her til spenningen hjemme og til at du ikke vet hva du skal gjøre med den. Du trenger ikke få det til å se perfekt ut for at strevet skal bli tatt på alvor."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1007,7 +1007,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1018,7 +1018,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1029,18 +1029,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
-      "text": "[Såret, men skarp] Jeg føler fortsatt at faren min sitter et sted og setter karakter på meg. Jeg kan være på mitt eget kontor, med min egen familie, og likevel høre karakteren før jeg vet hva jeg gjorde feil.",
+      "text": "[Såret, men skarp] Jeg føler fortsatt at faren min sitter et sted og gir meg trekk i karakteren. Jeg kan være på mitt eget kontor, med min egen familie, og likevel høre karakteren før jeg vet hva jeg gjorde feil.",
       "suggestion": "Følelsen av fortsatt å bli vurdert av faren din kan gjøre vondt, også i et liv du har bygget selv. Det er plass til smerten her uten at den burde ha forsvunnet nå."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1051,18 +1051,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
       ],
-      "text": "[Behersket, flau] Kritikken fra datteren min satt i lenger enn noe tilbakeslag i jobben. Jeg sier til meg selv at jeg burde være hevet over å trenge et barns godkjenning.",
-      "suggestion": "Kritikken fra datteren din har gått sterkt inn på deg. Den smerten fortjener omsorg selv om en del av deg mener at du burde være hevet over å trenge godkjenningen hennes."
+      "text": "[Behersket, flau] Kritikken fra datteren min satt i lenger enn noe tilbakeslag i jobben. Jeg sier til meg selv at jeg burde være hevet over å trenge bekreftelse fra et barn.",
+      "suggestion": "Kritikken fra datteren din har gått sterkt inn på deg. Den smerten fortjener omsorg selv om en del av deg mener at du burde være hevet over å trenge bekreftelse fra henne."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
@@ -1075,7 +1075,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1086,7 +1086,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1097,7 +1097,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1108,7 +1108,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1119,7 +1119,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1130,18 +1130,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Stille og på vakt] Jeg unngår påminnelser om tjenesten fordi de åpner slusene. Et nyhetsklipp eller en lyd i gata kan sende meg tilbake dit raskere enn jeg klarer å forklare.",
-      "suggestion": "Når påminnelser sender deg tilbake dit så raskt, er det forståelig å være redd for dem. Smerten fortjener respekt, uten at du må forklare hver detalj for at den skal være virkelig."
+      "suggestion": "Når påminnelser sender deg tilbake dit så raskt, er det forståelig å være redd for dem. Det du opplever, fortjener respekt også uten at du forteller hver detalj."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1152,7 +1152,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1163,18 +1163,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
       ],
       "text": "[Stille og på vakt] Jeg vil ikke trenge noen, fordi det å trenge folk som regel har betydd å miste kontroll. Hvis noen betyr noe, kan de stille spørsmål, dra eller komme inn på steder jeg helst vil holde lukket.",
-      "suggestion": "Når det å trenge noen kjennes som å miste kontroll over det du vil holde privat, er varsomhet med nærhet forståelig. Behovet for privatliv og valg kan respekteres her."
+      "suggestion": "Når det å trenge noen kjennes som å miste kontroll over det du vil holde privat, er varsomhet med nærhet forståelig. Vi kan respektere at du trenger å holde noe privat og bestemme selv her."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "legacy_matrix_item"
@@ -1185,31 +1185,31 @@
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
       ],
       "text": "[Lavmælt, skamfull] En nabo hjalp meg å bære varene. Jeg var takknemlig. Så følte jeg meg svak. Før var det meg folk stolte på.",
-      "suggestion": "Når du har vært den andre stolte på, kan det kjennes sårbart å få hjelp med varene. Det er plass til takknemligheten og til følelsen av å være svak, uten at den følelsen blir en dom."
+      "suggestion": "Når du har vært den folk har regnet med, kan det kjennes sårbart å få hjelp med varene. Det er plass til takknemligheten og til følelsen av å være svak, uten at den følelsen blir en dom."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context",
         "case_matrix_expansion"
       ],
       "text": "[Flatt] Jeg lo av noe på radioen. Det føltes galt etterpå. Noen fikk aldri komme hjem. Hvorfor skal jeg få en god morgen?",
-      "suggestion": "Med tapene du bærer på, er det forståelig at et øyeblikk av glede også kan vekke skyld. Den gode stunden betyr ikke at du har glemt dem eller at livene deres betydde mindre."
+      "suggestion": "Med tapene du bærer på, er det forståelig at et øyeblikk av glede også kan vekke skyldfølelse. Den gode stunden betyr ikke at du har glemt dem eller at livene deres betydde mindre."
     }
   ],
   "case-arne": [
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1220,7 +1220,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1231,7 +1231,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1242,18 +1242,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Flau] Jeg ba Tom bli på te. Jeg følte meg masete.",
-      "suggestion": "Å ønske at Tom blir på te er et forståelig ønske om selskap. Følelsen av å være masete trenger ikke gjøre ønsket galt.",
+      "text": "[Flau] Jeg ba Tom bli på en kopp te. Jeg følte at jeg trengte ham for mye.",
+      "suggestion": "Å ønske at Tom blir på en kopp te er et forståelig ønske om selskap. Følelsen av å trenge ham for mye trenger ikke gjøre ønsket galt.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1264,29 +1264,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Skamfullt] Jeg ble sint da noen sa at Eva hadde det bedre nå.",
+      "text": "[Skamfullt] Jeg ble sint da noen sa at Eva var på et bedre sted.",
       "suggestion": "De ordene møtte ikke tapet ditt. Det er forståelig at du ble sint fremfor trøstet.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Skyldbetynget] Vi kranglet om vanlige ting. Jeg skulle ønske jeg kunne si at jeg alltid var snill.",
-      "suggestion": "Du husker et virkelig forhold, med kjærlighet og uenigheter. Det trenger ikke ha vært feilfritt for å ha betydd noe.",
+      "suggestion": "Det kan gjøre vondt å huske kranglene og ønske at du alltid hadde vært snill. Det er plass til den angeren her, sammen med kjærligheten din til henne.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1297,18 +1297,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Selvkritisk] Jeg var lei av å ha omsorgen, selv om jeg elsket henne.",
-      "suggestion": "Du var lei av omsorgen, og du elsket henne. Begge deler fortjener å bli hørt uten at det ene blir en dom over det andre.",
+      "suggestion": "Du var lei av å ha omsorgen for henne, og du elsket henne. Begge deler fortjener å bli hørt uten at det ene blir en dom over det andre.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1319,7 +1319,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1330,7 +1330,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1341,7 +1341,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1352,7 +1352,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1363,18 +1363,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Skyldbetynget] Tom hjalp, og så ville jeg at han skulle gå. Jeg er håpløs.",
-      "suggestion": "Tom kan ha vært til hjelp, og du kan likevel ha ønsket at han gikk etterpå. Det er plass til den reaksjonen uten at du må kalle deg «håpløs».",
+      "text": "[Skyldbetynget] Tom hjalp, og så ville jeg at han skulle gå. Jeg er umulig.",
+      "suggestion": "Tom kan ha vært til hjelp, og du kan likevel ha ønsket at han gikk etterpå. Det er plass til den reaksjonen uten at du må kalle deg «umulig».",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1385,18 +1385,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Lavt] Jeg smilte av et minne og så gråt jeg. Jeg klarer ikke engang holde én følelse på plass.",
+      "text": "[Lavt] Jeg smilte av et minne og så gråt jeg. Jeg klarer ikke engang å holde meg til én følelse.",
       "suggestion": "Et minne kan vekke varme og tap sammen. Du trenger ikke velge én følelse for at det skal gi mening.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1407,7 +1407,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1418,7 +1418,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1429,7 +1429,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1440,7 +1440,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1451,7 +1451,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1462,7 +1462,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1473,7 +1473,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1484,7 +1484,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1495,7 +1495,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1506,40 +1506,40 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Tørt] Jeg vet at jeg har lov til å glede meg. Det stanser ikke skylden.",
+      "text": "[Tørt] Jeg vet at jeg har lov til å glede meg. Det stanser ikke skyldfølelsen.",
       "suggestion": "Tillatelse alene har ikke stanset skyldfølelsen for deg. Den kan få omsorg her, fremfor enda en påminnelse om at du har lov.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Avventende] Jeg vil ikke beholde kåpen hennes for alltid. Jeg vil heller ikke bestemme meg i dag.",
-      "suggestion": "Du kan la avgjørelsen være åpen i dag uten å love noe om alltid.",
+      "suggestion": "Du kan la avgjørelsen stå åpen i dag uten å love noe for all framtid.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Bestemt] Jeg er sint på henne, og jeg elsker henne fortsatt. Ikke kall det bare smerte under.",
-      "suggestion": "Selve sinnet kan få plass ved siden av kjærligheten. Jeg trenger ikke omtolke det til noe annet for å ta det på alvor.",
+      "text": "[Bestemt] Jeg er sint på henne, og jeg elsker henne fortsatt. Ikke kall sinnet bare et uttrykk for sårhet.",
+      "suggestion": "Selve sinnet kan få plass ved siden av kjærligheten. Jeg trenger ikke omtolke sinnet til sårhet for å ta det på alvor.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1550,7 +1550,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1561,7 +1561,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1572,29 +1572,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Rynker pannen] Jeg trenger råd om ytelsene. Jeg unngår ikke sorgen ved å si det.",
-      "suggestion": "Det er et virkelig praktisk behov. Det kan fortjene oppmerksomhet uten å måtte avdekke en annen følelse først.",
+      "suggestion": "Det er et reelt praktisk behov. Vi kan ta det på alvor uten å be deg finne en annen følelse bak det.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Lavt] Jeg vil ikke ha en endelig avslutning. Jeg vil ha en torsdag jeg kan holde ut.",
-      "suggestion": "En torsdag du kan holde ut er et mål vi kan ta på alvor. Du trenger ikke ønske en endelig løsning.",
+      "suggestion": "Det er et legitimt mål å ønske en torsdag du kan holde ut. Vi kan ta det på alvor uten å kreve en endelig løsning.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1607,18 +1607,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Flau] Jeg gråt over å legge bort en blyant. Det høres så lite ut.",
-      "suggestion": "Tegningen betyr noe for deg. Det er plass til tårene over å legge bort blyanten, selv om du tenker at det er en liten ting.",
+      "suggestion": "Det å tegne betyr noe for deg. Tårene over å legge bort blyanten fortjener plass, selv om du tenker at det er en liten ting.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1629,18 +1629,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Skamfull] Alle andre står gjennom omvisningen. Jeg føler meg utilpass når jeg sitter.",
-      "suggestion": "Det kan kjennes utilpass å sitte når alle andre står. Behovet ditt for en stol fortjener respekt sammen med det ubehaget.",
+      "suggestion": "Du kan kjenne deg utilpass når du sitter og alle andre står. Behovet ditt for en stol fortjener respekt sammen med det ubehaget.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1651,7 +1651,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1662,7 +1662,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1673,7 +1673,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1684,7 +1684,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1695,7 +1695,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1706,18 +1706,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Med tårer] Jeg er lei av å være tapper med dette.",
+      "text": "[Med tårer] Jeg er lei av å være tapper i møte med dette.",
       "suggestion": "Du trenger ikke fortsette å være tapper her for at det du strever med skal fortjene omsorg.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1728,7 +1728,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1739,7 +1739,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1750,7 +1750,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1761,7 +1761,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1772,7 +1772,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1783,7 +1783,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1794,7 +1794,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1805,18 +1805,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Urolig] Jeg er glad Sam la merke til det, men vil ikke at han sjekker meg hele dagen.",
-      "suggestion": "At du verdsetter oppmerksomheten, tar ikke bort behovet for privatliv og valg.",
+      "text": "[Urolig] Jeg er glad Sam la merke til det, men vil ikke at han skal sjekke hvordan jeg har det gjennom hele dagen.",
+      "suggestion": "At du verdsetter oppmerksomheten hans, tar ikke bort behovet ditt for privatliv og for å bestemme selv.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1827,7 +1827,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1838,7 +1838,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1849,18 +1849,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Nølende] Jeg likte å ha huset for meg selv, selv om Alex hjalp til ute.",
-      "suggestion": "At du likte litt plass, gjør ikke omsorgen hans uønsket eller deg likegyldig.",
+      "suggestion": "Det er forståelig å glede seg over å ha huset for seg selv en stund, selv om Alex hjelper til ute.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1871,18 +1871,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Skamfull] Ella spurte på en ordentlig måte. Jeg ble likevel såret. Det gjør meg urettferdig, ikke sant?",
-      "suggestion": "Det såre kan være der selv når noen spør godt. Vi trenger ikke klandre henne for å gi det plass.",
+      "suggestion": "Det såre kan være der selv når noen spør på en god måte. Vi trenger ikke klandre henne for å gi det plass.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1893,7 +1893,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1904,7 +1904,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1915,7 +1915,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1926,18 +1926,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Tørr latter] Jeg vil ha vanlige klager. Ikke at alt jeg sier blir «om sykdommen».",
+      "text": "[Tørr latter] Jeg vil kunne klage over vanlige ting, uten at alt jeg sier blir «om sykdommen».",
       "suggestion": "Du fortjener plass til vanlige frustrasjoner uten at hver av dem blir redusert til diagnosen.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1948,7 +1948,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1959,29 +1959,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Sint, usikker] Jeg er opprørt over et reelt problem. Jeg lar også noe av det gå ut over Alex.",
-      "suggestion": "Problemet kan være reelt, og det kan også være viktig å se hvordan du har behandlet Alex.",
+      "suggestion": "Det er plass til at du er opprørt over problemet. Samtidig kan vi ta på alvor at noe av det har gått ut over Alex.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Lavt] Jeg ba om stolen uten å føle meg sikker på meg selv. Jeg måtte likevel spørre.",
+      "text": "[Lavt] Jeg ba om stolen uten å føle meg sikker på meg selv. Jeg måtte likevel be om den.",
       "suggestion": "Forespørselen om stolen fortjener å bli tatt på alvor, også når du føler deg usikker på deg selv.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -1992,7 +1992,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2005,18 +2005,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Selvkritisk] Jeg er fortsatt opprørt over kommentaren om et «norsk ansikt».",
-      "suggestion": "Kommentaren stilte spørsmål ved plassen din foran eget arbeid. Det er forståelig å være opprørt.",
+      "suggestion": "Kommentaren satte spørsmålstegn ved din plass i presentasjonen av ditt eget arbeid. Det er forståelig at du er opprørt.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2027,7 +2027,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2038,7 +2038,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2049,7 +2049,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2060,29 +2060,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Sliten] Jeg vil ikke gjøre forklaringsjobben i kveld.",
-      "suggestion": "Du trenger ikke fortsette å forklare i kveld for at det som skjedde skal bety noe. Vi kan respektere ønsket om å stoppe det arbeidet for nå.",
+      "suggestion": "Du trenger ikke fortsette å forklare i kveld for at det som skjedde skal bety noe. Vi kan respektere ønsket ditt om å la forklaringsarbeidet ligge foreløpig.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Nølende] Jeg ville at noen la merke til tegningene, ikke beundret motstandskraften min.",
+      "text": "[Nølende] Jeg ville at noen la merke til tegningene mine, ikke beundret motstandskraften min.",
       "suggestion": "Det er forståelig å ville bli sett for det du kan og arbeidet du gjør.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2093,18 +2093,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Lavt] Jeg vil velge når jeg tar det opp.",
-      "suggestion": "Ønsket ditt om å velge tidspunkt fortjener respekt. Vi trenger ikke skynde frem den avgjørelsen i denne samtalen.",
+      "suggestion": "Ønsket ditt om å velge tidspunkt fortjener respekt. Vi trenger ikke skynde oss med den avgjørelsen i denne samtalen.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2115,7 +2115,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2126,7 +2126,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2137,7 +2137,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2148,7 +2148,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2159,18 +2159,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Skamfull] Jeg fortsatte høflig. Etterpå ønsket jeg at jeg hadde sagt noe.",
-      "suggestion": "Både å komme gjennom øyeblikket og senere ønske et annet svar kan være forståelig.",
+      "suggestion": "Det kan være forståelig både å komme seg gjennom øyeblikket som du gjorde, og å ønske etterpå at du hadde sagt noe.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2181,7 +2181,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2192,7 +2192,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2203,7 +2203,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2214,7 +2214,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2225,18 +2225,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Nølende] Jeg vil ha anerkjennelse uten å bli mangfoldets suksesshistorie.",
+      "text": "[Nølende] Jeg vil ha anerkjennelse uten å bli gjort til en suksesshistorie om mangfold.",
       "suggestion": "Du kan ønske vanlig anerkjennelse for bidraget uten å bli en fortelling for firmaet.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2247,7 +2247,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2258,18 +2258,18 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Lavt] Jeg kan ikke snakke for alle med en bakgrunn som min.",
-      "suggestion": "At du deler noe av en bakgrunn, gjør deg ikke ansvarlig for å forklare alles erfaringer.",
+      "suggestion": "At du har deler av bakgrunnen din til felles med andre, gjør deg ikke ansvarlig for å forklare alles erfaringer.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2280,7 +2280,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2291,7 +2291,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2302,7 +2302,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2313,7 +2313,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2324,7 +2324,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2335,29 +2335,29 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Lavt] Jeg ville ha anerkjennelse. Jeg mislikte oppmerksomheten da den kom.",
-      "suggestion": "Å ønske anerkjennelse betyr ikke at du må like hver form den får.",
+      "suggestion": "Å ønske anerkjennelse betyr ikke at du må like alle måter den blir vist på.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Sliten] Jeg har ingen lærdom fra dette. Bare mindre krefter i kveld.",
-      "suggestion": "Du skylder ingen en lærdom. Kostnaden for kvelden fortjener å bli hørt som den er.",
+      "suggestion": "Du skylder ingen en lærdom. Det dette kostet deg av krefter i kveld, fortjener å bli hørt som det er.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2368,7 +2368,7 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
@@ -2379,23 +2379,23 @@
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
-      "text": "[Nølende] Jeg ba om anerkjennelsen uten å føle meg modig.",
-      "suggestion": "Du trengte ikke føle deg modig for at beskjeden skulle være rimelig.",
+      "text": "[Nølende] Jeg ba om å få æren for arbeidet mitt uten å føle meg modig.",
+      "suggestion": "Du trengte ikke føle deg modig for at det skulle være rimelig å be om å få æren for arbeidet.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-affirmation-validation_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "criteriaTags": [
         "validate_context"
       ],
       "text": "[Lavt] Jeg vil ha hjelp til å velge. Jeg vil ikke at valget feires før jeg har tatt det.",
-      "suggestion": "Vi kan støtte deg i valget uten å feire en avgjørelse du ennå ikke har tatt.",
+      "suggestion": "Vi kan støtte deg i å velge uten å feire en avgjørelse du ennå ikke har tatt.",
       "difficulty": "hard"
     }
   ]

@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-12-v25",
+  "CONTENT_REVISION": "2026-12-12-v26",
   "CONTENT_UPDATED_AT": "2026-12-12",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-12-v25",
+      "revision": "2026-12-12-v26",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2112,11 +2112,11 @@
       "empathic-affirmation-validation": {
         "name": "Empatisk bekreftelse og validering",
         "description": "Møt klientens følelser, behov eller grenser med aksept og støtte som passer situasjonen.",
-        "summary": "Empatisk bekreftelse og validering formidler at klientens opplevelse er forståelig i sin sammenheng. Bli ved klientens side: Ut fra det som skjedde og det som var viktig, gir det mening å føle det slik. Hensikten er å gi følelsen plass, uten å argumentere den bort eller kreve videre utforskning. Det kan være en kort, medfølende bekreftelse, aksept for blandede følelser eller respekt for et uttrykt behov eller en grense. En egen forklaring på hvorfor følelsen finnes, er ikke alltid nødvendig; ikke finn på en årsak for å gjøre den akseptabel.\n\nDette er særlig nyttig når klienten unnskylder, bagatelliserer eller holder en følelse tilbake, men skam er ingen forutsetning. Sinne etter en krenkelse, frykt i en truende situasjon, sorg, lettelse eller et behov som er på vei frem, kan også trenge bekreftelse. Knytt den til klientens konkrete situasjon fremfor generell ros eller utsagn om at alle ville følt det samme. Gi også flauheten eller skyldfølelsen plass, fremfor å kreve at den forsvinner før en annen følelse ønskes velkommen. Mot, takknemlighet, en dypere sårbar følelse eller en positiv omtolkning er ikke vilkår for omsorg.\n\nValider opplevelsen uten å støtte skadelige handlinger eller bekrefte en nedvurdering av hele personen. En følelse av verdiløshet fortjener forståelse; den betyr ikke at personen er verdiløs. Følelsens rolle avhenger av sammenheng og rekkefølge: Skam kan være primær maladaptiv eller en sekundær reaksjon, og sinne kan være adaptiv selvbeskyttelse. Navnet på følelsen avgjør ikke rollen. Bruk historien bare så langt den er kjent, og la et usikkert motiv eller en uklar betydning være åpen. Skill mellom følelse og ansvar når materialet kaller på det; en følelse alene krever ikke en moralsk advarsel. Respekter ønsker om privatliv, praktisk støtte og å stoppe. Aktuelle bekymringer for sikkerhet eller kontakt kan kreve en direkte første avklaring før mer validering.",
-        "marker": "Klienten trenger aksept og støtte for en følelsesmessig opplevelse. Hen kan skamme seg, unnskylde, bagatellisere, se bort eller holde en fremvoksende følelse tilbake. Tydelig sorg, frykt, sinne eller lettelse kan også trenge validering uten tegn til skam.",
+        "summary": "Empatisk bekreftelse og validering formidler at klientens opplevelse er forståelig i sin sammenheng. Bli hos klienten: Ut fra det som skjedde og det som var viktig, gir det mening å føle det slik. Hensikten er å gi følelsen plass, uten å argumentere den bort eller kreve videre utforskning. Det kan være en kort, medfølende bekreftelse, aksept for blandede følelser eller respekt for et uttrykt behov eller en grense. En egen forklaring på hvorfor følelsen finnes, er ikke alltid nødvendig; ikke finn på en årsak for å gjøre den akseptabel.\n\nDette er særlig nyttig når klienten unnskylder seg, bagatelliserer eller holder en følelse tilbake, men skam er ingen forutsetning. Sinne etter en krenkelse, frykt i en truende situasjon, sorg, lettelse eller et behov som er på vei frem, kan også trenge bekreftelse. Knytt den til klientens konkrete situasjon fremfor generell ros eller utsagn om at alle ville følt det samme. Gi også flauheten eller skyldfølelsen plass, fremfor å kreve at den forsvinner før en annen følelse ønskes velkommen. Mot, takknemlighet, en dypere sårbar følelse eller en positiv omtolkning er ikke vilkår for omsorg.\n\nValider opplevelsen uten å støtte skadelige handlinger eller bekrefte en nedvurdering av hele personen. En følelse av verdiløshet fortjener forståelse; den betyr ikke at personen er verdiløs. Følelsens rolle avhenger av sammenheng og rekkefølge: Skam kan være primær maladaptiv eller en sekundær reaksjon, og sinne kan være adaptiv selvbeskyttelse. Navnet på følelsen avgjør ikke rollen. Bruk klientens historie bare så langt den er kjent, og la et usikkert motiv eller en uklar betydning være åpen. Ta opp skillet mellom følelse og ansvar når det klienten forteller, gjør det relevant; en følelse alene krever ikke en moralsk advarsel. Respekter ønsker om å holde noe privat, få praktisk støtte eller stoppe. Aktuelle bekymringer for sikkerhet eller kontakt kan gjøre det nødvendig å spørre direkte om dette før du validerer videre.",
+        "marker": "Klienten trenger aksept og støtte for en følelsesmessig opplevelse. Hen kan skamme seg, unnskylde seg, bagatellisere, se bort eller holde en fremvoksende følelse tilbake. Tydelig sorg, frykt, sinne eller lettelse kan også trenge validering uten tegn til skam.",
         "aim": "Hjelp klienten å oppleve følelsene som forståelige og tillatte. Skill mellom å akseptere en følelse og å støtte skadelig atferd.",
         "practiceFocus": "Gi en konkret, medfølende bekreftelse som passer klientens følelse, behov eller grense.",
-        "commonMiss": "Å gi generell ros, finne på en årsak til følelsen eller bruke validering til å unnskylde skade eller overstyre klientens grenser."
+        "commonMiss": "Å gi generell ros, finne på en årsak til følelsen eller bruke validering til å rettferdiggjøre skadelig atferd eller overstyre klientens grenser."
       },
       "exploratory-questions": {
         "name": "Utforskende spørsmål",

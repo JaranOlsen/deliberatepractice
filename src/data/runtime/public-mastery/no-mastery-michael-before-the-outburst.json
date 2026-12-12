@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v25",
+  "revision": "2026-12-12-v26",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -47,8 +47,8 @@
       ],
       "bridge": "Et annet møte vekker trangen til å bløffe.",
       "prompt": "Valider ubehaget uten å støtte bløffingen.",
-      "text": "[Defensiv] I møter føler jeg meg avslørt hvis jeg ikke har svaret, og da bløffer jeg.",
-      "suggestion": "Å ikke ha et svar foran teamet kan kjennes sårbart, særlig når du vil bli sett som kompetent. Ubehaget er forståelig. Du trenger ikke late som du vet for å ha plass til det."
+      "text": "[Defensiv] I møter føler jeg meg blottlagt hvis jeg ikke har svaret, og da bløffer jeg.",
+      "suggestion": "Å ikke ha et svar foran teamet kan få deg til å kjenne deg blottlagt, særlig når du vil bli sett som kompetent. Det ubehaget er forståelig, uten at du trenger å late som du vet."
     },
     {
       "id": "mastery_michael_04",

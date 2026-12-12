@@ -21,7 +21,7 @@ export const SKILL_FEEDBACK = {
     ],
     "middle": "Acknowledges a relevant experience, but stays generic, invents an explanation or reassures it away.",
     "high": "Offers specific, fitting acceptance or compassionate acknowledgment, with room for correction. A short response or respect for a stated need can be enough; an added cause, feeling label or moral verdict is not required.",
-    "target": "Give the actual experience fitting acceptance."
+    "target": "Offer acceptance that fits the client’s actual experience."
   },
   "no": {
     "selfCues": [
@@ -32,9 +32,9 @@ export const SKILL_FEEDBACK = {
       "Gi konkret aksept eller støtte til følelsen, behovet eller grensen i sammenhengen.",
       "Respekter blandede reaksjoner og korrigering; skill følelser fra skadelige handlinger når det trengs."
     ],
-    "middle": "Møter en relevant opplevelse, men blir generell, finner på en forklaring eller beroliger den bort.",
-    "high": "Gir konkret, treffende aksept eller medfølende bekreftelse, med rom for korrigering. Et kort svar eller respekt for et uttrykt behov kan være nok; en ekstra årsak, et følelsesnavn eller en moralsk dom er ikke nødvendig.",
-    "target": "Møt den faktiske opplevelsen med treffende aksept."
+    "middle": "Møter en relevant opplevelse, men blir generell, finner på en forklaring eller prøver å berolige på en måte som skyver opplevelsen til side.",
+    "high": "Gir konkret, treffende aksept eller medfølende bekreftelse, med rom for korrigering. Et kort svar eller respekt for et uttrykt behov kan være nok; en forklaring på årsaken, et følelsesnavn eller en moralsk dom er ikke nødvendig.",
+    "target": "Møt det klienten faktisk opplever, med aksept som passer."
   }
 },
   'exploratory-questions': {
