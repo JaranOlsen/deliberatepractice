@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -171,8 +171,8 @@
         "match_closing_to_time",
         "respect_choice"
       ],
-      "bridge": "Den tenkte timen slutter med en avstand han vil ha husket.",
-      "prompt": "Behold det ønsket uten å be om mer deling.",
+      "bridge": "Den tenkte timen slutter med en avstand han vil at terapeuten skal huske.",
+      "prompt": "Ta vare på det ønsket uten å be ham fortelle mer.",
       "text": "[Mot slutten av timen; Lavt] Neste gang, samme avstand i starten.",
       "suggestion": "Vi noterer den avstanden, så du ikke må få den på plass igjen i starten."
     }

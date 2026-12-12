@@ -106,7 +106,7 @@ const curriculum = [
   "Det kan også være noe å ordne med mobilabonnementet. Vil du ta et øyeblikk med det du kjente i brystet da du sa at du savnet å være den noen ringte først, eller er det praktiske viktigst nå?", 'Slutt å unngå følelsene dine med bagateller. Nå går vi tilbake til smerten.'],
  ['mid-session-closing','closing-after-emotional-work','case-sara','05',
   'Let us leave the chairs and take a moment here. What felt different about asking there, and how does it connect with the lonely evenings you came wanting help with?', 'We are out of time. You must leave now.',
-  'Da forlater vi stolene og tar et øyeblikk her. Hva kjentes annerledes med å spørre der, og hvordan henger det sammen med de ensomme kveldene du ønsket hjelp med?', 'Tiden er ute. Du må gå nå.'],
+  "Da avslutter vi stolarbeidet og tar et øyeblikk her. Hva kjentes annerledes med å be om selskap der, og hvordan henger det sammen med de ensomme kveldene du ønsket hjelp med?", 'Tiden er ute. Du må gå nå.'],
  ['session-end-with-unfinished-feeling','closing-after-emotional-work','case-sara','01',
   'We have a few minutes left, and the sadness is still here. What would help with the transition out of the room?', 'Let us begin another chair dialogue so you can resolve all the sadness before leaving.',
   'Vi har noen minutter igjen, og tristheten er fortsatt her. Hva ville hjelpe i overgangen ut av rommet?', 'La oss begynne en ny stoldialog så du kan løse all tristheten før du går.'],
@@ -173,12 +173,12 @@ curriculum.push(
  ['closing-with-guilt-still-present','closing-after-emotional-work','case-nina','09',
   'We can keep both, without waiting for guilt to disappear before ending.',
   'We cannot end until the guilt is gone. Keep working until you feel completely better.',
-  'Vi kan beholde begge deler uten å vente på at den dårlige samvittigheten slipper før vi avslutter.',
+  "Vi kan beholde begge deler uten å vente på at den dårlige samvittigheten blir borte før vi avslutter.",
   'Vi kan ikke avslutte før den dårlige samvittigheten er borte. Fortsett til du føler deg helt bra.'],
  ['closing-readiness-when-needed','closing-after-emotional-work','case-marcus','03',
   'Let us pause the work and notice the room. What helps you feel present enough to leave?',
   'Time is up. Walk straight out even though the room still feels unreal.',
-  'Vi stopper arbeidet og legger merke til rommet. Hva hjelper deg å være nok til stede til å gå?',
+  "La oss ta en pause i arbeidet og legge merke til rommet. Hva hjelper deg å kjenne deg til stede nok til å gå herfra?",
   'Tiden er ute. Gå rett ut selv om rommet fortsatt kjennes uvirkelig.']
 );
 // Disclosure describes the therapist's experience and purpose; it does not

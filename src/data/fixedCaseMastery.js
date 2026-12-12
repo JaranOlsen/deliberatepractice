@@ -18,7 +18,7 @@ const paths={
    ['staying-in-contact-intense-affect',0,'In another moment the anger rises in the therapy room.','I et annet øyeblikk stiger sinnet i terapirommet.','Stay present without turning anger into action.','Vær til stede uten at sinnet blir til handling.'],
    ['empathic-understanding',9,'A later account concerns the cost at home.','En senere fortelling gjelder det som kostet hjemme.','Reflect his shame without removing responsibility.','Speil skammen uten å fjerne ansvaret.'],
    ['consolidating-emotional-change',3,'Michael names responsibility and a wish to be heard together.',"Michael setter ord på både ansvar og ønsket om å bli hørt.",'Help him put both into his own words.','Hjelp ham å si begge deler med egne ord.'],
-   ['closing-after-emotional-work',5,'The imagined hour ends with work still unfinished.','Den tenkte timen slutter med arbeidet fortsatt uferdig.','End without claiming the problem is fixed.','Avslutt uten å hevde at problemet er fikset.']
+   ['closing-after-emotional-work',5,'The imagined hour ends with work still unfinished.',"Den tenkte timen slutter mens arbeidet fortsatt er uferdig.",'End without claiming the problem is fixed.','Avslutt uten å hevde at problemet er fikset.']
   ]
  },
  'case-jason':{
@@ -56,7 +56,7 @@ const paths={
    ['alliance-repair',0,'Laura recalls a mismatch in an earlier therapy conversation.','Laura husker at terapeuten gikk for raskt frem i en tidligere samtale.','Acknowledge moving too fast and adjust the task together.','Anerkjenn at du gikk for raskt frem, og tilpass oppgaven sammen.'],
    ['empathic-understanding',11,'Another invitation brings both wanting and unease.','En annen invitasjon vekker både ønske og uro.','Reflect both without deciding whether she should accept.','Speil begge uten å bestemme om hun bør takke ja.'],
    ['consolidating-emotional-change',3,"Laura notices that sharing a little was not followed by a request for the rest.","Laura merker at hun fortalte litt uten at terapeuten spurte etter resten.","Recognize that difference without asking for more disclosure.","Anerkjenn den forskjellen uten å be henne dele mer."],
-   ['closing-after-emotional-work',3,'The imagined hour ends without a breakthrough claim.','Den tenkte timen slutter uten en påstand om gjennombrudd.','Agree what to keep and leave time to finish.','Bli enige om det dere beholder, og gi tid til å avslutte.']
+   ['closing-after-emotional-work',3,'The imagined hour ends without a breakthrough claim.','Den tenkte timen slutter uten en påstand om gjennombrudd.','Agree what to keep and leave time to finish.',"Bli enige om hva dere vil ta vare på, og sett av tid til å avslutte."]
   ]
  },
  'case-carlos':{
@@ -75,7 +75,7 @@ const paths={
    ['staying-in-contact-intense-affect',1,'A later moment catches fear as his voice rises.','Et senere øyeblikk fanger frykt når stemmen stiger.','Keep contact and words without inviting threat.','Behold kontakt og ord uten å invitere til trusler.'],
    ['empathic-understanding',9,'Carlos names the relational cost of his temper.','Carlos setter ord på hva sinnet koster i familien.','Reflect shame and his wish for their safety.','Speil skam og ønsket om at de er trygge.'],
    ['consolidating-emotional-change',4,'He distinguishes closeness from someone staying out of fear.','Han skiller nærhet fra at noen blir av frykt.','Help him give that distinction his own words.',"Hjelp ham å si det skillet med egne ord."],
-   ['closing-after-emotional-work',2,'The hour is ending; he wants responsibility kept in view.','Timen slutter; han vil at ansvaret beholdes i bildet.','Close without turning understanding into an excuse.','Avslutt uten å gjøre forståelse til en unnskyldning.']
+   ['closing-after-emotional-work',2,'The hour is ending; he wants responsibility kept in view.',"Timen slutter; han vil at ansvaret hans fortsatt skal være med i bildet.",'Close without turning understanding into an excuse.',"Avslutt uten å gjøre forståelse til en bortforklaring."]
   ]
  },
  'case-nina':{
@@ -113,7 +113,7 @@ const paths={
    ['staying-in-contact-intense-affect',4,'A later moment holds needing contact and shame about the need.','Et senere øyeblikk rommer behov for kontakt og skam over behovet.','Stay present without promising unlimited contact.','Vær til stede uten å love ubegrenset kontakt.'],
    ['empathic-understanding',11,'Another calm moment brings relief and uncertainty about herself.','Et annet rolig øyeblikk vekker lettelse og usikkerhet om henne selv.','Reflect the mix without requiring a crisis or a conclusion.','Speil blandingen uten å kreve en krise eller en konklusjon.'],
    ['consolidating-emotional-change',11,'Aisha notices two truths about the hour ending.','Aisha merker to sannheter om at timen slutter.','Help her name both without asking her to like the ending.',"Hjelp henne å si begge deler uten at hun må like avslutningen."],
-   ['closing-after-emotional-work',0,'The imagined hour has a few minutes left.','Den tenkte timen har noen minutter igjen.','Name time plainly and agree how to use it.','Nevn tiden tydelig og bli enige om hvordan den brukes.']
+   ['closing-after-emotional-work',0,'The imagined hour has a few minutes left.','Den tenkte timen har noen minutter igjen.','Name time plainly and agree how to use it.',"Si tydelig fra om tiden som er igjen, og bli enige om hvordan den brukes."]
   ]
  },
  'case-david':{
@@ -132,7 +132,7 @@ const paths={
    ['staying-in-contact-intense-affect',0,'A later moment catches the wish to hide his exposure.','Et senere øyeblikk fanger ønsket om å skjule at han er blottlagt.','Stay present without turning it into another performance.','Vær til stede uten å gjøre det til en ny prestasjon.'],
    ['alliance-repair',1,'David recalls a task mismatch in an earlier therapy conversation.','David husker en oppgave som ikke passet i en tidligere terapisamtale.','Acknowledge missing his request and negotiate direction.','Anerkjenn at du overså det han ba om, og avtal retningen.'],
    ['consolidating-emotional-change',0,"He considers wanting attention without turning it into an evaluation of his wife.","Han ser muligheten for å ønske oppmerksomhet uten å gjøre det til en vurdering av kona.",'Help him name that distinction without celebrating a breakthrough.',"Hjelp ham å uttrykke skillet uten å feire et gjennombrudd."],
-   ['closing-after-emotional-work',0,'The hour ends before another interpretation is wanted.','Timen slutter før han ønsker en ny tolkning.','End plainly and preserve what he wants to revisit.','Avslutt enkelt og behold det han vil vende tilbake til.']
+   ['closing-after-emotional-work',0,'The hour ends before another interpretation is wanted.',"Timen slutter uten at han ønsker en ny tolkning nå.",'End plainly and preserve what he wants to revisit.','Avslutt enkelt og behold det han vil vende tilbake til.']
   ]
  },
  'case-marcus':{
@@ -151,7 +151,7 @@ const paths={
    ['alliance-repair',0,'He recalls pressure in an earlier therapy conversation.','Han husker press i en tidligere terapisamtale.','Acknowledge that numbness was already the limit of what he could manage.','Anerkjenn at nummenheten allerede var grensen for det han klarte.'],
    ['empathic-understanding',9,'Another moment names wanting company and wanting an exit.','Et annet øyeblikk setter ord på ønsket om selskap og en utvei.','Reflect both without choosing closeness for him.','Speil begge uten å velge nærhet for ham.'],
    ['consolidating-emotional-change',0,'Marcus notices being able to stop and remain present.',"Marcus merker at han kan si stopp og fortsatt være til stede.",'Help him name that small difference.',"Hjelp ham å beskrive den lille forskjellen."],
-   ['closing-after-emotional-work',8,'The imagined hour ends with a distance he wants remembered.','Den tenkte timen slutter med en avstand han vil ha husket.','Preserve that preference without asking for more disclosure.','Behold det ønsket uten å be om mer deling.']
+   ['closing-after-emotional-work',8,'The imagined hour ends with a distance he wants remembered.',"Den tenkte timen slutter med en avstand han vil at terapeuten skal huske.",'Preserve that preference without asking for more disclosure.',"Ta vare på det ønsket uten å be ham fortelle mer."]
   ]
  }
 };

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -162,9 +162,9 @@
         "match_closing_to_time",
         "respect_choice"
       ],
-      "bridge": "Tiden er kort, og arbeidet er fortsatt uferdig.",
+      "bridge": "Det er kort tid igjen, og arbeidet er fortsatt uferdig.",
       "prompt": "Avslutt timen uten å hevde at noe er løst.",
-      "text": "[Mot slutten av timen; Med tårer, oppmerksom] Det går greit å gå, men ikke kall dette løst.",
+      "text": "[Mot slutten av timen; Med tårer, årvåken] Det går greit å gå, men ikke kall dette løst.",
       "suggestion": "Det er ikke løst. Vi avslutter timen og kan notere det du vil vende tilbake til."
     }
   ]

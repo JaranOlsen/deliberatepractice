@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -165,7 +165,7 @@
       "bridge": "Timen slutter, uten plikt til å bruke ordene i dag.",
       "prompt": "Avslutt uten å legge til en plan hun ikke er klar for.",
       "text": "[Mot slutten av timen; Sliten] Jeg har tydeligere ord. Jeg er ikke klar for en plan om å bruke dem.",
-      "suggestion": "Vi kan la dem være ord nå. Hva ville hjelpe deg å avslutte uten å legge til et nytt krav?"
+      "suggestion": "Vi kan la dem være ord foreløpig. Hva ville hjelpe deg å avslutte uten å legge til et nytt krav?"
     }
   ]
 }

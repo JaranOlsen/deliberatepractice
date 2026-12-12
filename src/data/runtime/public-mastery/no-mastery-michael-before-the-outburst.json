@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -171,10 +171,10 @@
         "match_closing_to_time",
         "respect_choice"
       ],
-      "bridge": "Den tenkte timen slutter med arbeidet fortsatt uferdig.",
+      "bridge": "Den tenkte timen slutter mens arbeidet fortsatt er uferdig.",
       "prompt": "Avslutt uten å hevde at problemet er fikset.",
       "text": "[Mot slutten av timen; Urolig] Ikke send meg ut med beskjed om at alt er fikset.",
-      "suggestion": "Vi kaller det ikke fikset. Vi kan avslutte timen med arbeidet fortsatt uferdig."
+      "suggestion": "Vi kaller det ikke fikset. Vi kan avslutte timen selv om arbeidet fortsatt er uferdig."
     }
   ]
 }

@@ -31,7 +31,7 @@ const paths = {
   ['staying-in-contact-intense-affect',7,'Leo is emotional and asks for a bounded pause.','Leo er berørt og ber om en avgrenset pause.','Respect the pause without assuming he wants to end.','Respekter pausen uten å anta at han vil avslutte.'],
   ['empathic-understanding',4,'In another moment, Tom’s jokes help, followed by the feeling that Eva was left out.','I et annet øyeblikk hjelper spøkene til Tom, før følelsen av at Eva ble holdt utenfor kommer.','Reflect the helpful moment and the feeling that follows it.','Speil det hjelpsomme øyeblikket og følelsen som følger.'],
   ['consolidating-emotional-change',2,'Leo names a small change in how enjoyment can belong.','Leo setter ord på en liten endring i hvordan gleden kan få plass.','Explore what shifted without promising it will last.','Undersøk endringen uten å love at den vil vare.'],
-  ['closing-after-emotional-work',0,'Time is short, and the work is still unfinished.','Tiden er kort, og arbeidet er fortsatt uferdig.','End the hour without claiming resolution.','Avslutt timen uten å hevde at noe er løst.']
+  ['closing-after-emotional-work',0,'Time is short, and the work is still unfinished.',"Det er kort tid igjen, og arbeidet er fortsatt uferdig.",'End the hour without claiming resolution.','Avslutt timen uten å hevde at noe er løst.']
  ],
  hard:[
   ['empathic-understanding',0,'Leo begins by asking for a careful distinction.','Leo begynner med å be om en tydelig forskjell.','Hear the relief on his terms; avoid the interpretation he rejects.','Hør lettelsen på hans premisser; unngå tolkningen han avviser.'],

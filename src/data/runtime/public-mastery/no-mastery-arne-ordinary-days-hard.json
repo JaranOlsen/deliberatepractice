@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v22",
+  "revision": "2026-12-12-v23",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -164,8 +164,8 @@
       ],
       "bridge": "Timen slutter med tristhet og en følelse av å bli hørt.",
       "prompt": "Avslutt uten å kreve at tristheten blir til lettelse.",
-      "text": "[Mot slutten av timen; Stødig] Jeg går trist herfra. Jeg føler meg også hørt. La begge være sanne.",
-      "suggestion": "Begge kan være sanne. Vi kan stoppe her uten å be tristheten bli til noe annet."
+      "text": "[Mot slutten av timen; Stødig] Jeg går trist herfra. Jeg føler meg også hørt. La begge deler få være sant.",
+      "suggestion": "Begge deler kan være sant. Vi kan stoppe her uten at tristheten må bli til noe annet."
     }
   ]
 }
