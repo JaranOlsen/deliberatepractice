@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -20,7 +20,7 @@
       ],
       "bridge": "Jason begynner med angst i møter og følelsen av å være annerledes enn de andre.",
       "prompt": "Speil presset i det øyeblikket.",
-      "text": "[Stille] Jeg er lei av å sitte i møter med hjertet i halsen mens alle andre virker normale.",
+      "text": "[Lavmælt] Jeg er lei av å sitte i møter mens hjertet slår fort og alle andre virker normale.",
       "suggestion": "Du er lei av å være så engstelig mens alle andre virker rolige."
     },
     {
@@ -143,7 +143,7 @@
         "reflect_feeling",
         "case_matrix_expansion"
       ],
-      "bridge": "En annen dag rommer å bli husket på jobb.",
+      "bridge": "En annen dag opplever Jason at noen på jobb husker ham.",
       "prompt": "Speil det gode øyeblikket uten å gjøre det større.",
       "text": "[Glad] En på jobben husket noe jeg fortalte forrige uke. Jeg ble glad for at personen husket meg. Det gjorde dagen lettere.",
       "suggestion": "Det gjorde deg glad å bli husket, og dagen kjentes lettere."

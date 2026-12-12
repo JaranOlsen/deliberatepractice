@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Nina · Et eget behov",
   "orientation": "Øyeblikk om utmattelse, bitterhet og å be om omsorg mens dårlig samvittighet er der. Et tydeligere ønske trenger ikke bli en umiddelbar livsendring. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -143,8 +143,8 @@
         "reflect_feeling",
         "case_matrix_expansion"
       ],
-      "bridge": "En annen dag rommer å bli oversett på et skolemøte.",
-      "prompt": "Speil det såre uten å bestemme at noen mente det.",
+      "bridge": "En annen dag forteller Nina om at navnet hennes ble utelatt på et skolemøte.",
+      "prompt": "Speil det vonde uten å tillegge noen en hensikt.",
       "text": "[Såret, unnskyldende] De takket hele teamet på skolemøtet, men utelot navnet mitt. Jeg vet at det ikke var med vilje. Jeg følte meg likevel oversett, og dum som brydde meg.",
       "suggestion": "Du følte deg oversett, selv om du visste det ikke var med vilje, og så dømte du deg selv for å bli såret."
     },

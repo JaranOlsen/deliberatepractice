@@ -5,7 +5,7 @@ import {EXTENSION_CRITERIA} from './skillExtensions.js';
 // pretend to respond to the learner's unrecorded words.
 const paths={
  easy:[
-  ['empathic-understanding',0,'Nora begins with the comment about presenting her design.','Nora begynner med kommentaren om å presentere tegningene.','Reflect the exclusion alongside the wanted work.','Speil utestengingen sammen med arbeidet de ønsket.'],
+  ['empathic-understanding',0,'Nora begins with the comment about presenting her design.','Nora begynner med kommentaren om å presentere tegningene.','Reflect the exclusion alongside the wanted work.',"Speil både at de ønsket arbeidet hennes, og at hun ble holdt utenfor."],
   ['providing-treatment-rationale',0,'She asks what exploring the impact could offer.','Hun spør hva det kan gi å undersøke virkningen.','Give a modest rationale without promising workplace change.','Gi en beskjeden begrunnelse uten å love endring på jobben.'],
   ['empathic-affirmation-validation',0,'Another moment brings self-judgment about still being upset.','Et annet øyeblikk vekker selvkritikk over fortsatt å være opprørt.','Make the reaction understandable in its concrete context.','Gjør reaksjonen forståelig i den konkrete sammenhengen.'],
   ['exploratory-questions',3,"Nora recalls not wanting to look at her drawings.","Nora husker at hun ikke ville se på tegningene sine.",'Ask one open question about that unclear experience.','Still ett åpent spørsmål om den uklare opplevelsen.'],
@@ -33,7 +33,7 @@ const paths={
   ['closing-after-emotional-work',2,'Time is nearly over, with the hurt still present.','Tiden er snart ute, med det såre fortsatt til stede.','End the hour without equating leaving with resolution.',"Avslutt timen uten å sette likhetstegn mellom å gå herfra og at noe er løst."]
  ],
  hard:[
-  ['empathic-understanding',0,'Nora begins with plain facts and the habit of softening them.','Nora begynner med konkrete fakta og vanen med å gjøre dem mildere.','Reflect the exclusion without softening or enlarging it.','Speil utestengingen uten å gjøre den mildere eller større.'],
+  ['empathic-understanding',0,'Nora begins with plain facts and the habit of softening them.',"Nora begynner med konkrete hendelser og hvordan hun pakker dem inn når hun forteller.",'Reflect the exclusion without softening or enlarging it.','Speil utestengingen uten å gjøre den mildere eller større.'],
   ['providing-treatment-rationale',2,'She asks whether the event itself can be enough to hurt.','Hun spør om selve hendelsen kan være nok til å såre.','Offer exploration without inventing a deeper cause.','Tilby utforskning uten å finne på en dypere årsak.'],
   ['empathic-affirmation-validation',0,'Another moment distinguishes disputed belonging from identity confusion.','Et annet øyeblikk skiller bestridt tilhørighet fra identitetsforvirring.','Respect her clear belonging while accepting how the repeated questioning affects her.','Respekter at hun vet hvor hun hører til, og gi plass til det de gjentatte spørsmålene gjør med henne.'],
   ['exploratory-questions',1,'Nora corrects a phrase that misses her experience.','Nora retter et uttrykk som bommer på opplevelsen.',"Ask what the phrase misses while respecting her clear sense of belonging.","Spør hva uttrykket ikke fanger, uten å så tvil om at hun hører til."],

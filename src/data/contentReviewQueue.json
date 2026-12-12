@@ -101,6 +101,16 @@
   },
   {
     "priority": "critical",
+    "id": "dp_empathic-understanding_case-marcus_03",
+    "skillId": "empathic-understanding",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_empathic-understanding_case-marcus_05",
     "skillId": "empathic-understanding",
     "caseId": "case-marcus",

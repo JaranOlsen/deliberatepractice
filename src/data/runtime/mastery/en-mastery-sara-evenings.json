@@ -3,7 +3,7 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "supportedLevels": [
     "easy"
   ],
@@ -16,7 +16,7 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Try understanding in the shared cancellation moment.",
+      "bridge": "Try conveying understanding as Sara describes the cancellation.",
       "prompt": "Convey the feeling and its personal meaning.",
       "text": "[Hurt] When he cancelled again, I told him it was fine. I felt so small, like I was not worth making time for.",
       "suggestion": "You felt you did not count enough for him to make time for you, even while you were telling him it was fine."

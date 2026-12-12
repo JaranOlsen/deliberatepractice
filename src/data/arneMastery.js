@@ -15,12 +15,12 @@ const paths = {
   ['empathic-evocations',9,'He describes the ordinary things he would tell her at a distance.','Han beskriver på avstand de vanlige tingene han ville fortalt henne.','Offer one close image and check whether it fits.','Tilby ett nært bilde og undersøk om det passer.'],
   ['empathic-refocusing',0,'A tender morning detail shifts toward a practical task.',"Han nevner en sår detalj fra morgenen og går så over til å snakke om en praktisk oppgave.",'Check the shift; invite a return without insisting.','Undersøk skiftet; inviter tilbake uten å insistere.'],
   ['staying-in-contact-intense-affect',0,'A later moment is tearful, with Leo still present.','Et senere øyeblikk er tårefylt, mens Leo fortsatt er til stede.','Follow his request for quiet company.','Følg ønsket hans om stille selskap.'],
-  ['empathic-understanding',6,'Another moment concerns relief after the night-time listening ended.','Et annet øyeblikk handler om lettelsen etter at lyttingen om natten tok slutt.','Reflect the relief and guilt without deciding what they prove.','Speil lettelsen og skylden uten å avgjøre hva de beviser.'],
+  ['empathic-understanding',6,'Another moment concerns relief after the night-time listening ended.','Et annet øyeblikk handler om lettelsen etter at lyttingen om natten tok slutt.','Reflect the relief and guilt without deciding what they prove.',"Speil lettelsen og skyldfølelsen uten å avgjøre hva de beviser."],
   ['consolidating-emotional-change',1,'Leo notices words that let love and tiredness coexist.',"Leo merker ord som gir plass til både kjærlighet og slitenhet.",'Help him name what he wants to keep.','Hjelp ham å sette ord på det han vil ta vare på.'],
   ['closing-after-emotional-work',11,'The imagined session is nearly over.','Den tenkte timen er snart over.','Make room for tiredness and a manageable ending.','Gi plass til slitenheten og en håndterbar avslutning.']
  ],
  moderate:[
-  ['empathic-understanding',0,'An ordinary morning brings mixed feelings.','En vanlig morgen vekker blandede følelser.','Reflect the peace and guilt together.','Speil freden og skylden sammen.'],
+  ['empathic-understanding',0,'An ordinary morning brings mixed feelings.','En vanlig morgen vekker blandede følelser.','Reflect the peace and guilt together.',"Speil roen og skyldfølelsen sammen."],
   ['providing-treatment-rationale',1,'Leo wonders what relief says about his love.','Leo lurer på hva lettelsen sier om kjærligheten.','Explain exploration without making a moral verdict.','Forklar utforskning uten å avsi en moralsk dom.'],
   ['empathic-affirmation-validation',1,'In another moment, he distinguishes Eva from the hospital demands.','I et annet øyeblikk skiller han Eva fra kravene på sykehuset.','Validate the distinction without erasing the love.','Valider forskjellen uten å viske ut kjærligheten.'],
   ['exploratory-questions',2,"Relief and guilt seem tangled for Leo.","Lettelse og skyld virker viklet inn i hverandre for Leo.","Explore the relief without deciding what caused it.","Utforsk lettelsen uten å avgjøre hva som forårsaket den."],
@@ -34,7 +34,7 @@ const paths = {
   ['closing-after-emotional-work',0,'Time is short, and the work is still unfinished.',"Det er kort tid igjen, og arbeidet er fortsatt uferdig.",'End the hour without claiming resolution.','Avslutt timen uten å hevde at noe er løst.']
  ],
  hard:[
-  ['empathic-understanding',0,'Leo begins by asking for a careful distinction.','Leo begynner med å be om en tydelig forskjell.','Hear the relief on his terms; avoid the interpretation he rejects.','Hør lettelsen på hans premisser; unngå tolkningen han avviser.'],
+  ['empathic-understanding',0,'Leo begins by asking for a careful distinction.',"Leo begynner med å be om at en viktig forskjell blir forstått.",'Hear the relief on his terms; avoid the interpretation he rejects.','Hør lettelsen på hans premisser; unngå tolkningen han avviser.'],
   ['providing-treatment-rationale',2,'He asks what this work can offer without a promised endpoint.','Han spør hva arbeidet kan gi uten et lovet sluttpunkt.','Offer a bounded rationale without prescribing acceptance.','Tilby en avgrenset begrunnelse uten å foreskrive aksept.'],
   ['empathic-affirmation-validation',0,'In another moment, he wants the caregiving strain heard without absolution.','I et annet øyeblikk vil han ha belastningen hørt uten frikjennelse.','Validate the strain without approving every past choice.','Valider belastningen uten å godkjenne alle tidligere valg.'],
   ['exploratory-questions',3,'Leo makes a distinction within the relief itself.','Leo skiller mellom deler av selve lettelsen.','Let him choose which part to clarify first.','La ham velge hvilken del som skal tydeliggjøres først.'],

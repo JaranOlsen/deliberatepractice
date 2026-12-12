@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T15:36:44.801Z",
-  "revision": "2026-12-12-v24",
+  "generatedAt": "2026-12-12T17:05:15.071Z",
+  "revision": "2026-12-12-v25",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -133,7 +133,7 @@
           },
           "no": {
             "statement": "[Forvirret] Jeg har vært mer deprimert i det siste, men guttene har det bra og jobben går greit, så jeg føler meg dum som sier det. Jeg tenker hele tiden at jeg burde være takknemlig, ikke gråte på badet.",
-            "response": "Du kjenner deg deprimert og gråter, men synes du burde være takknemlig når guttene har det bra og jobben går greit."
+            "response": "Du kjenner deg deprimert og gråter, men synes du burde være takknemlig når det ser ut til at guttene har det bra og jobben går greit."
           }
         },
         {

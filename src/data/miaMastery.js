@@ -5,7 +5,7 @@ import {EXTENSION_CRITERIA} from './skillExtensions.js';
 // Linked practice moments, not a simulated conversation that guesses the learner's reply.
 const paths={
  easy:[
-  ['empathic-understanding',1,'Mia begins with a moment of help from Alex.','Mia begynner med et øyeblikk av hjelp fra Alex.','Reflect her frustration and wish to try for herself.','Speil frustrasjonen og ønsket om å prøve selv.'],
+  ['empathic-understanding',1,'Mia begins with a moment of help from Alex.',"Mia begynner med å fortelle om hjelpen fra Alex.",'Reflect her frustration and wish to try for herself.','Speil frustrasjonen og ønsket om å prøve selv.'],
   ['providing-treatment-rationale',4,'She asks what working on a request could offer.','Hun spør hva det kan gi å jobbe med en forespørsel.','Explain a small, practical use of exploration.','Forklar en liten, praktisk nytte av utforskning.'],
   ['empathic-affirmation-validation',3,'Another moment brings care and a wish to be asked together.','Et annet øyeblikk rommer omsorg og ønsket om å bli spurt.','Validate both without asking her to choose between them.','Valider begge uten å be henne velge mellom dem.'],
   ['exploratory-questions',0,'The conversation returns to Alex reaching for a bag.','Samtalen vender tilbake til at Alex strekker seg etter en veske.','Ask one open question about the unclear experience.','Still ett åpent spørsmål om den uklare opplevelsen.'],
@@ -14,12 +14,12 @@ const paths={
   ['empathic-evocations',5,'Mia describes the timing of Alex’s help at a distance.','Mia beskriver tidspunktet for hjelpen fra Alex på avstand.','Use her description to bring the moment closer, checking fit.','Bruk beskrivelsen hennes til å gjøre øyeblikket nærere, og undersøk om det passer.'],
   ['empathic-refocusing',1,'A moment of anger shifts toward a detail about the bag.',"Hun går fra å uttrykke sinne til å snakke om en detalj ved vesken.",'Check whether she wants to return to not being asked.','Undersøk om hun vil vende tilbake til å ikke bli spurt.'],
   ['staying-in-contact-intense-affect',1,'A later emotional moment needs a slower pace.','Et senere emosjonelt øyeblikk trenger et roligere tempo.','Stay in contact without pressing for more.','Behold kontakten uten å presse på for mer.'],
-  ['empathic-understanding',11,'Another moment gives the request a clearer shape.','Et annet øyeblikk gir forespørselen en tydeligere form.','Reflect the help she wants and the choice she keeps.','Speil hjelpen hun ønsker og valget hun beholder.'],
+  ['empathic-understanding',11,'Another moment gives the request a clearer shape.','Et annet øyeblikk gir forespørselen en tydeligere form.','Reflect the help she wants and the choice she keeps.',"Speil hjelpen hun ønsker, og at hun fortsatt vil bestemme selv."],
   ['consolidating-emotional-change',8,"Mia finds words that distinguish help with carrying from help with deciding.","Mia finner ord som skiller hjelp med å bære fra hjelp med å bestemme.","Recognize the distinction in the words she has found.","Anerkjenn forskjellen i ordene hun har funnet."],
   ['closing-after-emotional-work',2,'The imagined session is nearly over.','Den tenkte timen er snart over.','Keep her chosen words and make room for leaving.',"Ta vare på ordene hun valgte, og sett av tid til overgangen ut herfra."]
  ],
  moderate:[
-  ['empathic-understanding',0,'Help from Alex brings gratitude and a lost chance to answer.','Hjelp fra Alex vekker takknemlighet og en tapt mulighet til å svare.','Reflect both meanings of the help.','Speil begge betydningene av hjelpen.'],
+  ['empathic-understanding',0,'Help from Alex brings gratitude and a lost chance to answer.',"Hjelpen fra Alex vekker takknemlighet, men han tar også fra henne muligheten til å svare selv.",'Reflect both meanings of the help.','Speil begge betydningene av hjelpen.'],
   ['providing-treatment-rationale',2,'Mia asks how exploration could help with mixed feelings.','Mia spør hvordan utforskning kan hjelpe med blandede følelser.','Explain listening to both wishes without judging one away.','Forklar å lytte til begge ønsker uten å dømme bort det ene.'],
   ['empathic-affirmation-validation',0,'Another helpful act leaves a choice missing.','En annen hjelpsom handling lar et valg mangle.','Validate appreciation alongside the missing choice.','Valider verdsettelsen sammen med valget hun savner.'],
   ['exploratory-questions',1,"Mia did not want the offer to stop, but something about its manner mattered.","Mia ville ikke at tilbudet skulle slutte, men det var noe ved måten det kom på.","Ask what stood out about the way the offer came.","Spør hva hun la merke til ved måten tilbudet kom på."],
@@ -33,7 +33,7 @@ const paths={
   ['closing-after-emotional-work',1,'Time is nearly over; using the words remains her choice.','Tiden er snart ute; om ordene skal brukes, er fortsatt hennes valg.','End without turning the request into homework.','Avslutt uten å gjøre forespørselen til en hjemmeoppgave.']
  ],
  hard:[
-  ['empathic-understanding',0,'Mia wants company without someone doing everything.','Mia ønsker selskap uten at noen gjør alt.','Reflect both wishes without solving the wording.','Speil begge ønsker uten å løse formuleringen.'],
+  ['empathic-understanding',0,'Mia wants company without someone doing everything.','Mia ønsker selskap uten at noen gjør alt.',"Reflect both wishes without composing the message for her.","Speil begge ønskene uten å finne ordene for henne."],
   ['providing-treatment-rationale',11,'She asks for usable words within her available energy.','Hun ber om brukbare ord med de kreftene hun har.','Offer a modest rationale for a short request.','Tilby en beskjeden begrunnelse for en kort forespørsel.'],
   ['empathic-affirmation-validation',0,'In another moment, Mia says Ella asked properly and she still felt hurt.','I et annet øyeblikk sier Mia at Ella spurte på en ordentlig måte, og at hun likevel ble såret.','Give the hurt room without deciding who was at fault.','Gi det såre plass uten å avgjøre hvem som hadde skyld.'],
   ['exploratory-questions',6,"Mia knows what she wanted him to stop, but not quite what she wanted instead.","Mia vet hva hun ville at han skulle slutte med, men ikke helt hva hun ønsket i stedet.","Explore what she wanted instead without requiring a finished answer.","Utforsk hva hun ønsket i stedet uten å kreve et ferdig svar."],
@@ -42,7 +42,7 @@ const paths={
   ['empathic-evocations',11,'She describes the pause before her own answer.','Hun beskriver pausen før hennes eget svar.','Offer a close image and check whether it fits.','Tilby ett nært bilde og undersøk om det passer.'],
   ['empathic-refocusing',6,'A real practical request takes priority over returning to hurt.',"En reell praktisk forespørsel får prioritet foran å vende tilbake til det såre.",'Respect her chosen direction.','Respekter retningen hun har valgt.'],
   ['staying-in-contact-intense-affect',7,'A later shaken moment needs some contact, but no new question.',"Senere er Mia rystet og trenger noe kontakt, men ikke et nytt spørsmål.",'Find a few plain words of company.',"Gi henne selskap med noen få, enkle ord."],
-  ['empathic-understanding',7,'Another moment concerns Alex no longer offering.','Et annet øyeblikk handler om at Alex ikke lenger tilbyr seg.','Reflect the mismatch she points to without supplying the request for her.','Speil det som ikke traff, uten å bestemme hva forespørselen hennes var.'],
+  ['empathic-understanding',7,'Another moment concerns Alex no longer offering.','Et annet øyeblikk handler om at Alex ikke lenger tilbyr seg.','Reflect the mismatch she points to without supplying the request for her.',"Speil det som ikke traff, uten å bestemme for henne hva hun ba om."],
   ['consolidating-emotional-change',1,'Mia finds words that fit only part of the experience.','Mia finner ord som passer til bare en del av opplevelsen.','Hold the useful distinction and what remains unfinished.',"Ha med både det nyttige skillet og det som fortsatt er uferdig."],
   ['closing-after-emotional-work',0,'The hour is ending, with no obligation to act on the words today.','Timen slutter, uten plikt til å bruke ordene i dag.','End without adding a plan she is not ready for.','Avslutt uten å legge til en plan hun ikke er klar for.']
  ]

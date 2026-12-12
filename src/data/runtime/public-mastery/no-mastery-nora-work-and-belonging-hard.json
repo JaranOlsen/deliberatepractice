@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -17,9 +17,9 @@
       "criteriaTags": [
         "reflect_feeling"
       ],
-      "bridge": "Nora begynner med konkrete fakta og vanen med å gjøre dem mildere.",
+      "bridge": "Nora begynner med konkrete hendelser og hvordan hun pakker dem inn når hun forteller.",
       "prompt": "Speil utestengingen uten å gjøre den mildere eller større.",
-      "text": "[Lavt] Han ville ha tegningene. Ikke meg foran dem. Jeg gjør stadig setningen mindre stygg.",
+      "text": "[Lavt] Han ville ha tegningene mine. Ikke meg til å presentere dem. Jeg pakker stadig inn det jeg sier, så det høres mindre stygt ut.",
       "suggestion": "Bidraget var ønsket mens nærværet ditt ble avvist, og du gjør stadig ordene mildere."
     },
     {

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -18,9 +18,9 @@
         "reflect_feeling"
       ],
       "bridge": "Nora begynner med kommentaren om å presentere tegningene.",
-      "prompt": "Speil utestengingen sammen med arbeidet de ønsket.",
+      "prompt": "Speil både at de ønsket arbeidet hennes, og at hun ble holdt utenfor.",
       "text": "[Såret] Han ville ha et mer norsk ansikt. Jeg satt der med mine egne tegninger.",
-      "suggestion": "Arbeidet ditt var ønsket, mens du ble behandlet som en som ikke hørte til foran det."
+      "suggestion": "Arbeidet ditt var ønsket, men du ble behandlet som om du ikke hørte til der når det skulle presenteres."
     },
     {
       "id": "mastery_nora_easy_02",

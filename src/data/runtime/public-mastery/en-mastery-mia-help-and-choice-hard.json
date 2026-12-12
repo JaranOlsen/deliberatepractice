@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v24",
+  "revision": "2026-12-12-v25",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -18,7 +18,7 @@
         "reflect_feeling"
       ],
       "bridge": "Mia wants company without someone doing everything.",
-      "prompt": "Reflect both wishes without solving the wording.",
+      "prompt": "Reflect both wishes without composing the message for her.",
       "text": "[Quietly] I wanted him there. I didn’t want him doing everything. I can’t make that come out kindly.",
       "suggestion": "You want his company and room to choose, and struggle to say both without hurting him."
     },
