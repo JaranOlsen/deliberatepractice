@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:07:53.115Z",
-  "revision": "2026-12-11-v19",
+  "generatedAt": "2026-12-12T03:24:17.253Z",
+  "revision": "2026-12-12-v20",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -20860,7 +20860,7 @@
       },
       "no": {
         "statement": "[Forsiktig] Det er som å bli stående igjen i en døråpning. Jeg vet ikke hvorfor det bildet kom.",
-        "response": "Vi trenger ikke forklare bildet ennå. Når du holder «å bli stående igjen i en døråpning» sammen med det du kjenner, passer det, eller er det noe du vil endre?"
+        "response": "Vi trenger ikke forklare bildet ennå. Når du kjenner etter, passer bildet av «å bli stående igjen i en døråpning», eller er det noe du vil endre?"
       }
     },
     {
@@ -20902,7 +20902,7 @@
       },
       "no": {
         "statement": "[Tar en pause] Å lage én kopp kaffe. Det er en følelse ved hele den lille oppgaven, men «trist» er ikke helt nok.",
-        "response": "Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne etter hele fornemmelsen av å lage den ene koppen og se om flere ord passer?"
+        "response": "Trist fanger noe av det. Vil du ha et øyeblikk til å kjenne på hele fornemmelsen av å lage den ene koppen og se om flere ord passer?"
       }
     },
     {
@@ -20986,7 +20986,7 @@
       },
       "no": {
         "statement": "[Rynker pannen] Jeg sa «lettelse», men nå høres det ut som om jeg er lettet over at Eva døde. Det var ikke det jeg prøvde å si.",
-        "response": "Du mener ikke lettelse over at Eva døde. Når du kjenner etter det du prøvde å beskrive, fanger «lettelse» fortsatt noe av det?"
+        "response": "Du mener ikke at du er lettet over at Eva døde. Når du kjenner på det du prøvde å beskrive, fanger «lettelse» fortsatt noe av det?"
       }
     },
     {
@@ -21028,7 +21028,7 @@
       },
       "no": {
         "statement": "[Tar en pause] Skuldrene slipper litt når jeg sier «ikke på vakt». Men så kjennes det galt å si det.",
-        "response": "Skuldrene slapp litt med de ordene, og så kjentes det galt å si dem. Hvilken del vil du gi plass til først, uten at vi må ordne den andre?"
+        "response": "Skuldrene slapp litt med de ordene, og så kjentes det galt å si dem. Hvilken del vil du gi plass til først, uten at vi må avklare den andre?"
       }
     },
     {
@@ -21111,7 +21111,7 @@
         "response": "I won't turn your description into a label. If you want to continue, we can stay with the whole sense you are trying to find and let you decide which words fit."
       },
       "no": {
-        "statement": "[Avventende] Hvis jeg sier at det kjennes som en tyngde, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.",
+        "statement": "[På vakt] Hvis jeg sier at det kjennes som en tyngde, kaller du det sorg. Jeg prøver å finne ut hva det er, ikke få deg til å sette navn på det.",
         "response": "Jeg skal ikke gjøre beskrivelsen din til en merkelapp. Hvis du vil fortsette, kan vi bli ved hele fornemmelsen du prøver å få tak i, og la deg avgjøre hvilke ord som passer."
       }
     },
@@ -21133,7 +21133,7 @@
       },
       "no": {
         "statement": "[Bestemt] Jeg vil ikke lukke øynene eller lete i brystet. Jeg vil forstå denne rare følelsen når telefonen ringer og det ikke er Eva.",
-        "response": "Du kan ha øynene åpne, og vi lar brystet være. Vil det passe å ta et øyeblikk med hele opplevelsen av den ringingen og kjenne hvilke ord som kommer, uten å presse dem frem?"
+        "response": "Du kan ha øynene åpne, og vi trenger ikke lete i brystet. Vil du ha et øyeblikk med hele opplevelsen når telefonen ringer, og kjenne hvilke ord som kommer, uten å presse dem frem?"
       }
     },
     {
@@ -21174,8 +21174,8 @@
         "response": "I won’t turn “free” into good news. Would you like a moment to sense how that word fits, with both what feels awful and what feels right?"
       },
       "no": {
-        "statement": "[Leter etter ord, anspent] «Fri» var ordet som kom. Ikke gratuler meg. Når jeg kjenner etter, er det noe vondt ved at det passer, og noe riktig.",
-        "response": "Jeg skal ikke gjøre «fri» til en god nyhet. Vil du ha et øyeblikk til å kjenne hvordan ordet passer, med både det vonde og det som kjennes riktig?"
+        "statement": "[Leter etter ord, anspent] «Fri» var ordet som kom. Ikke gratuler meg. Når jeg kjenner etter, er det noe fælt ved at det passer, og noe riktig.",
+        "response": "Jeg skal ikke gjøre «fri» til en god nyhet. Vil du ha et øyeblikk til å kjenne hvordan ordet passer, med både det som kjennes fælt og det som kjennes riktig?"
       }
     },
     {
@@ -21195,8 +21195,8 @@
         "response": "Those words can be true without naming the whole of what you carry. Would you like to sense what remains unnamed and see whether a description comes?"
       },
       "no": {
-        "statement": "[Tørt] Jeg vet det kloke svaret: Kjærlighet og slitenhet kan begge være sanne. Jeg tror på det. Men det har ikke satt ord på alt jeg bærer med meg fra de månedene.",
-        "response": "De ordene kan være sanne uten å sette ord på alt du bærer med deg. Vil du kjenne etter det som fortsatt mangler ord, og se om en beskrivelse kommer?"
+        "statement": "[Tørt] Jeg vet det smarte svaret: Kjærlighet og utmattelse kan begge være sanne. Jeg tror på det. Men det har ikke satt ord på alt jeg bærer med meg fra de månedene.",
+        "response": "Det kan stemme uten å sette ord på alt du bærer med deg. Vil du kjenne etter det som fortsatt mangler ord, og se om en beskrivelse kommer?"
       }
     },
     {
@@ -21216,8 +21216,8 @@
         "response": "You don't have to choose between tender and miserable. We can give the whole feel of 'still listening for her' a quiet moment without sorting it into one feeling."
       },
       "no": {
-        "statement": "[Langsomt] «Å fortsatt lytte etter henne.» Det fanger det. Og nå vet jeg ikke om det er ømt eller vondt, og jeg vil ikke måtte velge.",
-        "response": "Du trenger ikke velge mellom ømt og vondt. Vi kan gi hele fornemmelsen av «å fortsatt lytte etter henne» et stille øyeblikk uten å sortere den til én følelse."
+        "statement": "[Langsomt] «Å fortsatt lytte etter henne.» Det fanger det. Og nå vet jeg ikke om jeg kjenner ømhet eller er ulykkelig, og jeg vil ikke måtte velge.",
+        "response": "Du trenger ikke velge én av de to beskrivelsene. Vi kan gi hele fornemmelsen av «å fortsatt lytte etter henne» et stille øyeblikk uten å sortere den til én følelse."
       }
     },
     {

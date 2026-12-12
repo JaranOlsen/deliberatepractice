@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:07:53.115Z",
-  "revision": "2026-12-11-v19",
+  "generatedAt": "2026-12-12T03:24:17.253Z",
+  "revision": "2026-12-12-v20",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",

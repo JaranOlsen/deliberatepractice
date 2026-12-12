@@ -4904,12 +4904,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_experiential-focusing_case-sara_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "Preserve being left standing rather than merely standing; the client owns both the image and checking its fit. Independent clinical approval remains pending."
+    "reviewFocus": "Preserve being left standing rather than merely standing; the client owns both the image and checking its fit. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Replace the literal holding-together construction with natural checking of the image against felt experience; keep the client’s image and ownership. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-arne_easy_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "Not quite enough does not make sad wrong. Keep the valid part while inviting the felt sense of the whole rather than discarding the label. Independent clinical approval remains pending."
+    "reviewFocus": "Not quite enough does not make sad wrong. Keep the valid part while inviting the felt sense of the whole rather than discarding the label. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Use natural kjenne på rather than a stilted direct-object construction after kjenne etter, retaining the whole experience and partial label. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-arne_easy_05": {
     "reviewStatus": "pending",
@@ -4934,7 +4938,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_experiential-focusing_case-arne_moderate_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "A reported shoulder change is not proof that a phrase fits or is true. Recognize the sequence and let the client choose what to attend to. Independent clinical approval remains pending."
+    "reviewFocus": "A reported shoulder change is not proof that a phrase fits or is true. Recognize the sequence and let the client choose what to attend to. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Settle the other means clarify or resolve it, not fix or arrange it. Preserve the reported sequence and client choice. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-arne_moderate_07": {
     "reviewStatus": "pending",
@@ -4954,12 +4960,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_experiential-focusing_case-arne_hard_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "Use Norwegian tyngde for the felt quality of a weight rather than vekt, which can suggest a scale or numerical weight. Independent clinical approval remains pending."
+    "reviewFocus": "Use Norwegian tyngde for the felt quality of a weight rather than vekt, which can suggest a scale or numerical weight. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Guarded is protective reserve in this authority-sensitive moment, not merely waiting. Retain the previously corrected tyngde for a felt weight. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-arne_hard_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "Keep control of the client’s eyes with the client; no closed eyes or search of the chest is required. Independent clinical approval remains pending."
+    "reviewFocus": "Keep control of the client’s eyes with the client; no closed eyes or search of the chest is required. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Translate leaving the chest out as not searching it, and make the ringing invitation natural; neither bodily location nor closed eyes becomes required. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-arne_hard_03": {
     "reviewStatus": "pending",
@@ -4969,22 +4979,30 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_experiential-focusing_case-arne_hard_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "A mixed fit is not automatically a wrong handle to fix or a positive outcome to celebrate. Make room for the two explicitly reported qualities. Independent clinical approval remains pending."
+    "reviewFocus": "A mixed fit is not automatically a wrong handle to fix or a positive outcome to celebrate. Make room for the two explicitly reported qualities. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Use fælt for the stronger awful quality rather than milder or primarily painful vondt; keep both sides of the mixed fit without moralizing. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-arne_hard_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "Not naming the whole does not mean the entire experience is unnamed or the existing understanding is false. Invite the implicit remainder. Independent clinical approval remains pending."
+    "reviewFocus": "Not naming the whole does not mean the entire experience is unnamed or the existing understanding is false. Invite the implicit remainder. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Keep clever as smart rather than wise, and exhaustion as utmattelse rather than milder slitenhet. Render words can be true idiomatically without changing the unnamed-remainder target. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-arne_hard_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "Tender versus miserable is not a client verdict of right versus wrong feelings. Preserve the actual uncertainty without adding moral judgment. Independent clinical approval remains pending."
+    "reviewFocus": "Tender versus miserable is not a client verdict of right versus wrong feelings. Preserve the actual uncertainty without adding moral judgment. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Make affective tenderness distinct from unhappiness or misery, rather than the ambiguous sore-versus-painful contrast ømt/vondt. Keep not-knowing and no forced choice; do not assert that both feelings are established. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-arne_moderate_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
-    "reviewFocus": "Rejecting relief at Eva’s death does not reject every possible fit of relief. Receive the correction of meaning and let the client check what, if anything, the word still catches. Independent clinical approval remains pending."
+    "reviewFocus": "Rejecting relief at Eva’s death does not reject every possible fit of relief. Receive the correction of meaning and let the client check what, if anything, the word still catches. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Make the distinction about intended meaning a natural complete Norwegian clause, while preserving relief as potentially partly fitting. Independent native-language and clinical approval remain pending."
   },
   "dp_experiential-focusing_case-sara_10": {
     "reviewStatus": "pending",
@@ -4995,5 +5013,70 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-11-experiential-focusing",
     "reviewFocus": "Allow receiving the reported movement without requiring a further inventory of what changed or assigning significance at home. Independent clinical approval remains pending."
+  },
+  "dp_experiential-focusing_case-sara_03": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Use idiomatic kommer nær for a partly fitting word without turning close into complete fit. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-sara_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Render words wanting to change idiomatically as other words possibly fitting better; revision remains optional. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-sara_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Use the same noun-handle venting for waiting in both client and response, and low voice rather than literal silence. Retain lite søkk as a small downward sensation without assigning relief or collapse. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-sara_07": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Replace a cumbersome double negation with natural Norwegian reassurance about the process, preserving uncertainty and the optional invitation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-sara_08": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Pause the account of events rather than the events themselves; retain descriptive versus explanatory language. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-sara_12": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Render relational needy as a person who needs too much rather than material poverty, pestering or clinging behavior; quiet speech is low voice. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-arne_easy_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Quiet spoken delivery is low voice, not a direction to be silent or calm. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-arne_easy_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Render quiet as low speech without adding calmness; no image remains necessary. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-arne_easy_11": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Replace the calque kjenne hvordan den stemmer with an idiomatic fit check; keep provisional ownership and no disappearance requirement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-arne_moderate_09": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Remove double la and the literal whole moment of construction, preserving the rejected relational implication and optional return to the whole present enjoyment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_04": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Wry describes dry humor in a difficult situation; it does not establish an observable smile. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_05": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Keep the quiet, deliberate boundary spoken in a low, clear voice rather than literal silence; the no-goodbye preference remains intact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_experiential-focusing_case-arne_hard_06": {
+    "reviewStatus": "pending",
+    "languageReviewPass": "2026-12-12-experiential-focusing",
+    "languageReviewFocus": "Preserve the first-person subject in I am not softening instead of changing it to an impersonal it. Independent native-language and clinical approval remain pending."
   }
 };

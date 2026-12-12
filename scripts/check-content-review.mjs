@@ -34,8 +34,27 @@ export function checkReviewCoverage(ledger,current=currentReviewContent()){
  return {reviewed,total:current.size,remaining:current.size-reviewed,byKind,stale,unrecordedChanges,unknown,missing,
   valid:![stale,unrecordedChanges,unknown,missing].some(rows=>rows.length),independentClinicalApproval:false};
 }
+// Bilingual review has its own signoff: the earlier clinical reading does not
+// count toward it, and an edit to either language invalidates its fingerprint.
+export function checkLanguageReviewCoverage(ledger,current=currentReviewContent()){
+ const expected=new Map([...current].filter(([key])=>key.startsWith('focused:')||key.startsWith('mastery:')));
+ const seen=new Set(),stale=[],unknown=[],invalidLanguageMetadata=[];let reviewed=0;
+ for(const row of ledger.items){
+  if(row.kind==='reference')continue;
+  const key=`${row.kind}:${row.id}`;if(seen.has(key))throw Error(`Duplicate bilingual ledger item: ${key}`);seen.add(key);
+  const actual=expected.get(key);if(!actual){unknown.push(key);continue;}
+  if(!row.languages?.includes('en')||!row.languages?.includes('no')){invalidLanguageMetadata.push(key);continue;}
+  const review=row.reviews.languageAndEquivalence;
+  if(review.status==='reviewed'){
+   if(review.reviewedFingerprint!==actual)stale.push(key);else reviewed++;
+  }
+ }
+ const missing=[...expected.keys()].filter(key=>!seen.has(key));
+ return {reviewed,total:expected.size,remaining:expected.size-reviewed,stale,unknown,missing,invalidLanguageMetadata,
+  valid:![stale,unknown,missing,invalidLanguageMetadata].some(rows=>rows.length),independentNativeLanguageApproval:false};
+}
 if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.url){
  const path=process.argv[2]??'output/audits/eft-complete-library-review-2026-12-08.json';
- const result=checkReviewCoverage(JSON.parse(readFileSync(path,'utf8')));
- console.log(JSON.stringify(result,null,2));if(!result.valid)process.exitCode=1;
+ const ledger=JSON.parse(readFileSync(path,'utf8')),result=checkReviewCoverage(ledger),languageAndEquivalence=checkLanguageReviewCoverage(ledger);
+ console.log(JSON.stringify({...result,languageAndEquivalence},null,2));if(!result.valid||!languageAndEquivalence.valid)process.exitCode=1;
 }

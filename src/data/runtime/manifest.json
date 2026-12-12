@@ -221,8 +221,8 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-11-v19",
-  "CONTENT_UPDATED_AT": "2026-12-11",
+  "CONTENT_REVISION": "2026-12-12-v20",
+  "CONTENT_UPDATED_AT": "2026-12-12",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
     {
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-11-v19",
+      "revision": "2026-12-12-v20",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2229,10 +2229,10 @@
       "experiential-focusing": {
         "name": "Fokusering",
         "description": "Hjelp klienten å gi plass til en uklar kroppslig fornemmelse av en situasjon, finne egne ord eller bilder og undersøke hva som passer.",
-        "summary": "Begynn der klienten aner noe, men ikke helt kan si hva det er. Med klientens samtykke kan dere gi plass til en kroppslig fornemmelse av hele situasjonen slik den oppleves nå, fremfor å forklare den eller straks velge et følelsesord. Et ord, en formulering eller et bilde kan komme frem. Det er klientens beskrivelse. Hjelp hen å undersøke om den stemmer med fornemmelsen, og justere den når den ikke passer. Stillhet, usikkerhet og en korrigering er nyttige deler av arbeidet.\n\nHer øver dere på ett neste svar ved ulike øyeblikk i fokusering, ikke på en fullstendig prosess. Tilpass invitasjonen: gi plass, finne en beskrivelse, undersøke om den passer, eller ta imot det som kommer frem. Unngå kroppsskanning, en rekke instrukser eller en tolkning av hva fornemmelsen må bety. Øynene kan være åpne, og klienten kan si nei til å vende oppmerksomheten innover. Ikke krev kroppslig endring, innsikt eller lettelse. Når klienten vil stoppe, respekter valget fremfor å gjøre avslaget til mer innoverrettet arbeid.\n\nEn felt sense er den kroppslig kjente betydningen av en hel situasjon og kan trenge tid til å ta form. Den er ikke automatisk en bestemt fysisk sansning eller et kjent følelsesord. Behold et ord som delvis stemmer, mens klienten kjenner etter det ordet ikke fanger. En bevegelse i skuldrene lar ikke terapeuten fastslå at en formulering passer; følg klientens egen undersøkelse. Et ord kan passe på en sammensatt måte uten at det må erstattes av et penere ord.\n\nEn kort speiling av klientens ord, stille selskap, å la ord være private eller å følge en tydelig grense kan være nok uten et nytt spørsmål eller en instruks. En relevant invitasjon kan også passe uten en bestemt samtykkeformulering. Bevar forskjellen mellom «ikke hardere» og «ikke i det hele tatt», og mellom noe som mangler ord og en helt ordløs opplevelse. Ikke legg til en forklaring om skyld, en tolkning av et bilde eller en vurdering av riktige og gale følelser. En kroppslig opplevd endring kan komme og tas imot; den er ikke et resultat klienten skylder terapeuten.",
+        "summary": "Begynn der klienten aner noe, men ikke helt kan si hva det er. Med klientens samtykke kan dere gi plass til en kroppslig fornemmelse av hele situasjonen slik den oppleves nå, fremfor å forklare den eller velge et følelsesord med en gang. Et ord, en formulering eller et bilde kan dukke opp. Beskrivelsen skal være klientens egen. Hjelp klienten å kjenne etter om den stemmer med fornemmelsen, og justere den hvis den ikke passer. Stillhet, usikkerhet og korrigeringer er nyttige deler av arbeidet.\n\nHer øver du på ett neste svar i ulike øyeblikk av fokuseringsprosessen, ikke på en fullstendig prosess. Tilpass invitasjonen til der klienten er: å gi plass til fornemmelsen, finne en beskrivelse, kjenne om den passer eller ta imot det som kommer. Unngå kroppsskanning, mange instrukser på en gang og tolkninger av hva fornemmelsen må bety. Klienten kan ha øynene åpne og velge å la være å vende oppmerksomheten innover. Ikke krev en endring i kroppen, innsikt eller lettelse. Når klienten vil stoppe, følg det valget uten å gjøre avslaget til en ny øvelse i å vende oppmerksomheten innover.\n\nEn «felt sense», også kalt «følt fornemmelse», er en kroppslig fornemmelse av hele situasjonen og hva den betyr for personen. Den kan trenge tid til å ta form. Det er ikke det samme som en enkelt fysisk sansning eller et kjent følelsesord. La et ord som delvis stemmer, få stå mens klienten kjenner etter det ordet ikke fanger. En bevegelse i skuldrene er ikke nok til at terapeuten kan fastslå at en formulering passer; følg klientens egen undersøkelse. Et ord kan passe på en sammensatt måte uten at det må erstattes av et penere ord.\n\nEn kort speiling av klientens ord, stille selskap, å la ord forbli private eller å følge en tydelig grense kan være nok uten et nytt spørsmål eller en ny instruks. En relevant invitasjon kan også passe uten en bestemt samtykkeformulering. Bevar forskjellen mellom «ikke hardere» og «ikke i det hele tatt», og mellom en del av opplevelsen som ennå mangler ord, og en helt ordløs opplevelse. Ikke legg til en forklaring om hvem som har skylden, en tolkning av et bilde eller en vurdering av riktige og gale følelser. En endring i den kroppslige fornemmelsen kan komme og tas imot; det er ikke et resultat klienten skylder terapeuten.",
         "marker": "Klienten aner noe ved hele situasjonen som ennå er uklart, eller leter etter en beskrivelse som kjennes riktig.",
         "aim": "Støtt klientens egen fornemmelse og beskrivelse, med plass til usikkerhet, korrigeringer og valg.",
-        "practiceFocus": "Følg én passende bevegelse i klientens fornemmelse, beskrivelse eller undersøkelse; en speiling eller det å følge en grense kan være nok.",
+        "practiceFocus": "Følg ett passende steg når klienten kjenner etter, beskriver eller undersøker hva som passer; en speiling eller det å følge en grense kan være nok.",
         "commonMiss": "Å bestemme følelsen for klienten, eller behandle et spørsmål om kroppen som en fullstendig fokuseringsintervensjon."
       }
     }
