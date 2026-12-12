@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v25",
+  "revision": "2026-12-12-v26",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -42,7 +42,7 @@
       "criteriaTags": [
         "validate_context"
       ],
-      "bridge": "I et annet øyeblikk vil han ha belastningen hørt uten frikjennelse.",
+      "bridge": "I et annet øyeblikk vil han at belastningen ved omsorgen skal bli hørt, uten å bli frikjent.",
       "prompt": "Valider belastningen uten å godkjenne alle tidligere valg.",
       "text": "[Bestemt] Jeg ber deg ikke si at alle valgene mine var riktige. Jeg trenger bare at slitenheten blir hørt.",
       "suggestion": "Jeg kan høre hvor utmattende det var uten å avgjøre om alle valg var riktige. Den belastningen fortjener plass."

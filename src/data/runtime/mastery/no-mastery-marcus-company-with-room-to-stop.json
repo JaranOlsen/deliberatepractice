@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v25",
+  "revision": "2026-12-12-v26",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -46,7 +46,7 @@
         "legacy_matrix_item"
       ],
       "bridge": "Et annet øyeblikk vekker selvkritikk over ord som mangler.",
-      "prompt": "Valider det vanskelige uten å kreve en tydelig fortelling.",
+      "prompt": "Valider det vanskelige uten å kreve at han kan beskrive det tydelig.",
       "text": "[Fortumlet] Jeg vet ikke hva jeg føler. Det er trykk, sinne og ingenting på samme tid, og jeg føler meg dum fordi jeg ikke har ord.",
       "suggestion": "Trykk, sinne og en følelse av ingenting på samme tid kan være vanskelig å sette ord på. Det fortjener tålmodighet, fremfor en dom om at du er dum."
     },

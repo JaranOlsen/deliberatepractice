@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T17:05:15.071Z",
-  "revision": "2026-12-12-v25",
+  "generatedAt": "2026-12-12T20:30:39.715Z",
+  "revision": "2026-12-12-v26",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -277,7 +277,7 @@
           },
           "no": {
             "statement": "[Anspent og sint] Å se nyheter om familier som min bli behandlet som trusler gjør meg så sint at jeg nesten ikke klarer å sitte stille.",
-            "response": "Å se familier som din bli behandlet som trusler kan gjøre sterkt inntrykk. Det er forståelig at du blir sint når verdigheten og tryggheten deres blir behandlet så skjødesløst."
+            "response": "Det kan være dypt opprørende å se familier som din bli behandlet som trusler. Det er forståelig at du blir sint når det tas så lett på verdigheten og tryggheten deres."
           }
         },
         {
@@ -289,8 +289,8 @@
             "response": "A cyclist was injured when you hit him with your car, and it is understandable to feel guilt about that harm. The feeling alone does not settle the full question of responsibility."
           },
           "no": {
-            "statement": "[Skyldpreget] Jeg traff en syklist med bilen forrige uke. Veien var glatt, men han brakk likevel håndleddet, og jeg klarer ikke slutte å kjenne skyld.",
-            "response": "En syklist ble skadet da du traff ham med bilen, og det er forståelig å kjenne skyld for den skaden. Følelsen alene avgjør ikke hele spørsmålet om ansvar."
+            "statement": "[Med skyldfølelse] Jeg traff en syklist med bilen forrige uke. Veien var glatt, men han brakk likevel håndleddet, og jeg klarer ikke slutte å kjenne skyldfølelse.",
+            "response": "En syklist ble skadet da du traff ham med bilen, og det er forståelig å kjenne skyldfølelse for den skaden. Følelsen alene avgjør ikke hele spørsmålet om ansvar."
           }
         }
       ]
@@ -312,8 +312,8 @@
             "response": "Touch can feel startling even when it is kindly meant. We can give that reaction care without treating you as broken or requiring you to welcome the touch."
           },
           "no": {
-            "statement": "[Anspent og på vakt] Berøring skremmer meg, selv når den er vennlig, og etterpå føler jeg meg ødelagt for å reagere sånn.",
-            "response": "Berøring kan få deg til å skvette selv når den er vennlig ment. Vi kan møte reaksjonen med omsorg uten å behandle deg som ødelagt eller kreve at du skal ønske berøringen velkommen."
+            "statement": "[Anspent og på vakt] Berøring får meg til å skvette, selv når den er vennlig ment, og etterpå føler jeg meg ødelagt fordi jeg reagerer sånn.",
+            "response": "Berøring kan få deg til å skvette selv når den er vennlig ment. Vi kan møte reaksjonen med omsorg uten å behandle deg som ødelagt eller kreve at du skal ta imot berøringen."
           }
         },
         {
@@ -326,7 +326,7 @@
           },
           "no": {
             "statement": "[Stille og på vakt] Jeg unngår påminnelser om tjenesten fordi de åpner slusene. Et nyhetsklipp eller en lyd i gata kan sende meg tilbake dit raskere enn jeg klarer å forklare.",
-            "response": "Når påminnelser sender deg tilbake dit så raskt, er det forståelig å være redd for dem. Smerten fortjener respekt, uten at du må forklare hver detalj for at den skal være virkelig."
+            "response": "Når påminnelser sender deg tilbake dit så raskt, er det forståelig å være redd for dem. Det du opplever, fortjener respekt også uten at du forteller hver detalj."
           }
         }
       ]

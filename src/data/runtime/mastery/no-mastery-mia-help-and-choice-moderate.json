@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v25",
+  "revision": "2026-12-12-v26",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -42,8 +42,8 @@
       "criteriaTags": [
         "validate_context"
       ],
-      "bridge": "En annen hjelpsom handling lar et valg mangle.",
-      "prompt": "Valider verdsettelsen sammen med valget hun savner.",
+      "bridge": "Et annet øyeblikk handler om at Alex hjalp, men at Mia savnet å velge selv.",
+      "prompt": "Valider både at hun setter pris på hjelpen, og at hun savner å velge selv.",
       "text": "[Skyldfull] Alex handlet. Jeg takket ham, men savnet å velge ting selv.",
       "suggestion": "Du kan sette pris på innsatsen og savne et valg som betydde noe. Følelsene opphever ikke hverandre."
     },

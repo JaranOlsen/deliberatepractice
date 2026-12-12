@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-12-v25",
+  "revision": "2026-12-12-v26",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -45,7 +45,7 @@
       "bridge": "Et annet øyeblikk vekker selvkritikk over fortsatt å være opprørt.",
       "prompt": "Gjør reaksjonen forståelig i den konkrete sammenhengen.",
       "text": "[Selvkritisk] Jeg er fortsatt opprørt over kommentaren om et «norsk ansikt».",
-      "suggestion": "Kommentaren stilte spørsmål ved plassen din foran eget arbeid. Det er forståelig å være opprørt."
+      "suggestion": "Kommentaren satte spørsmålstegn ved din plass i presentasjonen av ditt eget arbeid. Det er forståelig at du er opprørt."
     },
     {
       "id": "mastery_nora_easy_04",

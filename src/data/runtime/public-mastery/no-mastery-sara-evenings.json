@@ -3,7 +3,7 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-12-12-v25",
+  "revision": "2026-12-12-v26",
   "supportedLevels": [
     "easy"
   ],
@@ -40,7 +40,7 @@
         "validate_context"
       ],
       "bridge": "Gå tilbake til samme øyeblikk og øv på validering.",
-      "prompt": "Vis hvorfor det såre gir mening i denne situasjonen.",
+      "prompt": "Anerkjenn at det gjør vondt, ut fra det hun beskriver om avlysningen.",
       "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
       "suggestion": "Du hadde satt av tid til ham, og enda en avlysning gjorde at du kjente at du ikke telte. Det gir mening at det gjorde vondt."
     },

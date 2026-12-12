@@ -1171,7 +1171,7 @@ export const STATEMENT_SETS = {
         "suggestion": "When generosity matters to you, saying no can bring guilt. That feeling is understandable; having a limit does not mean you have stopped caring about the people at church."
       },
       {
-        "text": "[Sad and guilty] My husband made dinner without asking me, and instead of just feeling cared for I cried and then apologized for making it strange.",
+        "text": "[Sad and guilty] My husband made dinner without my asking him to, and instead of just feeling cared for I cried and then apologized for making it strange.",
         "suggestion": "Being cared for can bring more than one feeling. Your tears at that dinner can have room here, along with the guilt about them."
       },
       {
@@ -1279,7 +1279,7 @@ export const STATEMENT_SETS = {
         "suggestion": "An apology can feel exposing even when you know you owe it. There is room for the shame, without making the feeling of being small a verdict on you."
       },
       {
-        "text": "[Dismissive] I plan perfect vacations so we look good from the outside. If the photos look happy enough, maybe no one sees how tense dinner was or how little I know what to do at home.",
+        "text": "[Dismissive] I plan perfect vacations so we look good from the outside. If the photos look happy enough, maybe no one sees how tense dinner was or how unsure I am what to do at home.",
         "suggestion": "There is room here for the tension at home and for not knowing what to do with it. You do not have to make it look perfect for that difficulty to be taken seriously."
       },
       {

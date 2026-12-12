@@ -21,6 +21,16 @@
   },
   {
     "priority": "critical",
+    "id": "dp_empathic-affirmation-validation_case-marcus_12",
+    "skillId": "empathic-affirmation-validation",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_empathic-conjectures_case-aisha_04",
     "skillId": "empathic-conjectures",
     "caseId": "case-aisha",

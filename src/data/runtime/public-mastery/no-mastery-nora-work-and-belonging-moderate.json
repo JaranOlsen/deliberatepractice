@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v25",
+  "revision": "2026-12-12-v26",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -42,7 +42,7 @@
       "criteriaTags": [
         "validate_context"
       ],
-      "bridge": "I et annet øyeblikk setter hun det å ha en god jobb opp mot det kommentaren gjorde med henne.",
+      "bridge": "I et annet øyeblikk lurer hun på hvorfor kommentaren betyr så mye når hun har en god jobb.",
       "prompt": "Gi virkningen av kommentaren plass sammen med det som er godt ved jobben.",
       "text": "[Trist, så smiler] Jeg har fortsatt en god jobb. Så hvorfor betyr kommentaren så mye?",
       "suggestion": "Det at du har en god jobb betyr ikke at kommentaren ikke kan såre. Det er plass til både det som er godt og det som gikk inn på deg."

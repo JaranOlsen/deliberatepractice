@@ -402,7 +402,7 @@ curriculum.push(
  ['affirmation-anger-needs-no-hidden-hurt','empathic-affirmation-validation','case-arne','hard_06',
   'The anger itself can have room alongside your love. I do not need to rename it as hurt in order to take it seriously.',
   'Anger is only a surface reaction. I will ignore it until you admit the real hurt underneath.',
-  'Selve sinnet kan få plass ved siden av kjærligheten. Jeg trenger ikke omtolke det til noe annet for å ta det på alvor.',
+  "Selve sinnet kan få plass ved siden av kjærligheten. Jeg trenger ikke omtolke sinnet til sårhet for å ta det på alvor.",
   'Sinne er bare en overflatereaksjon. Jeg vil overse det til du innrømmer den egentlige smerten under.'],
  ['affirmation-keeps-tear-meaning-open','empathic-affirmation-validation','case-nina','03',
   'Being cared for can bring more than one feeling. Your tears at that dinner can have room here, along with the guilt about them.',
@@ -415,9 +415,9 @@ curriculum.push(
   'Det er plass her til skammen rundt de knyttede nevene. Kjenner du at du kan komme til å slå eller skade noen akkurat nå?',
   'De knyttede nevene beviser at kampen er uunngåelig og sunn. Du kan ikke unngå å skade noen, så vi trenger ikke undersøke hva som skjer nå.'],
  ['affirmation-respects-practical-need','empathic-affirmation-validation','case-arne','hard_10',
-  'That is a real practical need. It can deserve attention without having to reveal another feeling first.',
+  "That is a real practical need. We can take it seriously without asking you to find another feeling underneath it.",
   'Benefits advice is always avoidance. You must produce a deeper feeling before I will take your practical need seriously.',
-  'Det er et virkelig praktisk behov. Det kan fortjene oppmerksomhet uten å måtte avdekke en annen følelse først.',
+  "Det er et reelt praktisk behov. Vi kan ta det på alvor uten å be deg finne en annen følelse bak det.",
   'Råd om ytelser er alltid unngåelse. Du må frembringe en dypere følelse før jeg tar det praktiske behovet på alvor.']
 );
 curriculum.push(...[

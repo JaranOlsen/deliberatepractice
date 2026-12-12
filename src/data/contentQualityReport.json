@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T17:05:15.071Z",
-  "revision": "2026-12-12-v25",
+  "generatedAt": "2026-12-12T20:30:39.713Z",
+  "revision": "2026-12-12-v26",
   "duplicateStatementCount": 0,
   "skillPurityWarningCount": 0,
-  "editorialReviewHintCount": 124,
-  "reviewQueueCount": 26,
+  "editorialReviewHintCount": 122,
+  "reviewQueueCount": 27,
   "duplicateStatements": [],
   "skillPurityWarnings": [],
   "editorialReviewHintNote": "Wording signals only; review the clinical intention and context before deciding whether an edit is needed.",
@@ -290,13 +290,6 @@
       "suggestion": "Her visits matter to you. Missing them doesn’t mean you’re asking her to give up her own life."
     },
     {
-      "id": "dp_empathic-affirmation-validation_case-arne_easy_07",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-arne",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "You’re remembering a real relationship, with love and disagreements. You don’t have to make it flawless for it to have mattered."
-    },
-    {
       "id": "dp_empathic-affirmation-validation_case-arne_easy_09",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
@@ -437,6 +430,13 @@
       "suggestion": "You found yourself checking for a feeling. You don’t have to produce one here for us to take this seriously."
     },
     {
+      "id": "dp_empathic-affirmation-validation_case-arne_hard_10",
+      "skillId": "empathic-affirmation-validation",
+      "caseId": "case-arne",
+      "rule": "validation_missing_explicit_legitimizing_cue",
+      "suggestion": "That is a real practical need. We can take it seriously without asking you to find another feeling underneath it."
+    },
+    {
       "id": "dp_empathic-affirmation-validation_case-arne_hard_12",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-arne",
@@ -521,13 +521,6 @@
       "suggestion": "Nothing new has happened, and the fear about next month is still real. We can take that worry seriously without requiring a fresh event to justify it."
     },
     {
-      "id": "dp_empathic-affirmation-validation_case-mia_moderate_11",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-mia",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "Enjoying some space doesn’t make his care unwelcome or you uncaring."
-    },
-    {
       "id": "dp_empathic-affirmation-validation_case-mia_moderate_12",
       "skillId": "empathic-affirmation-validation",
       "caseId": "case-mia",
@@ -561,13 +554,6 @@
       "caseId": "case-mia",
       "rule": "validation_missing_explicit_legitimizing_cue",
       "suggestion": "Both can be taken seriously: the good day and the need for two quiet days afterward."
-    },
-    {
-      "id": "dp_empathic-affirmation-validation_case-mia_hard_09",
-      "skillId": "empathic-affirmation-validation",
-      "caseId": "case-mia",
-      "rule": "validation_missing_explicit_legitimizing_cue",
-      "suggestion": "The problem can be real, and recognizing how you’ve treated Alex can matter as well."
     },
     {
       "id": "dp_empathic-affirmation-validation_case-mia_hard_10",

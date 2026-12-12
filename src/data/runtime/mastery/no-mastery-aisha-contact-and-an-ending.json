@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v25",
+  "revision": "2026-12-12-v26",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -45,8 +45,8 @@
         "validate_context",
         "legacy_matrix_item"
       ],
-      "bridge": "En annen time vekker frykt rundt døren.",
-      "prompt": "Valider alarmen uten å behandle den som bevis på at noen går.",
+      "bridge": "En annen time vekker frykt for at terapeuten skal gå.",
+      "prompt": "Valider frykten uten å behandle den som bevis på at terapeuten vil gå.",
       "text": "[Panisk] Jeg fulgte med på døra mesteparten av timen for å være sikker på at du ikke drar. Hver gang det ble stille i gangen, tenkte jeg at nå bestemmer du deg kanskje for at jeg er for mye og går.",
       "suggestion": "Tanken på at jeg kan gå fordi du er «for mye», høres skremmende ut. Den frykten fortjener omsorg her uten at «for mye» blir sannheten om deg."
     },
