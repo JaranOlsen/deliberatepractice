@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T20:30:39.715Z",
-  "revision": "2026-12-12-v26",
+  "generatedAt": "2026-12-13T10:35:27.714Z",
+  "revision": "2026-12-13-v27",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -163,7 +163,7 @@
             "response": "What is that muted feeling like in you right now?"
           },
           "no": {
-            "statement": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke vite om jeg er trist eller bare nummen.",
+            "statement": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke å si om jeg er trist eller bare nummen.",
             "response": "Hvordan kjennes den dempede følelsen i deg akkurat nå?"
           }
         },

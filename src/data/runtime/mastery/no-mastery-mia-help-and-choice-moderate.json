@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v26",
+  "revision": "2026-12-13-v27",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -55,10 +55,10 @@
         "explore_body",
         "explore_meaning"
       ],
-      "bridge": "Mia ville ikke at tilbudet skulle slutte, men det var noe ved måten det kom på.",
-      "prompt": "Spør hva hun la merke til ved måten tilbudet kom på.",
-      "text": "[Lavt] Jeg ville ikke at tilbudet skulle slutte. Bare ... noe ved måten det kom på.",
-      "suggestion": "Hva la du merke til ved måten tilbudet kom på?"
+      "bridge": "Mia ville fortsatt ha tilbudet om hjelp, men det var noe ved måten det ble gitt på.",
+      "prompt": "Spør hva hun særlig la merke til ved måten tilbudet ble gitt på.",
+      "text": "[Lavt] Jeg ville fortsatt ha tilbudet om hjelp. Bare ... noe ved måten det ble gitt på.",
+      "suggestion": "Hva la du særlig merke til ved måten tilbudet ble gitt på?"
     },
     {
       "id": "mastery_mia_moderate_05",

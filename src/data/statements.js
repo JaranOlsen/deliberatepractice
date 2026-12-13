@@ -1409,7 +1409,7 @@ export const STATEMENT_SETS = {
         "suggestion": "What do you notice now as you remember closing the booking page?"
       },
       {
-        "text": "[Quietly] I was sad when I came home. I know it was sadness. I have said that a lot, but I have not really stopped with what that moment was like.",
+        "text": "[Quietly] I was sad when I came home. I know it was sadness. I have said that a lot, but I have not really paused to notice what that moment was like.",
         "suggestion": "As you picture coming home, what is that sadness like for you now?"
       }
     ],
@@ -1432,7 +1432,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] When I apologize to my wife, it feels like I have handed her the win.",
-        "suggestion": "When apologizing feels like losing, what feeling is hardest to stay with?"
+        "suggestion": "What is it like for you when apologizing feels like handing her the win?"
       },
       {
         "text": "[Tense] When I am unsure of an answer in front of the team, I start talking faster so nobody notices.",
@@ -1682,7 +1682,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Panicked] When I talk about scratching, I want to make it sound casual so you will not overreact.",
-        "suggestion": "Before we go further, what is happening with the scratching or urges to scratch right now?"
+        "suggestion": "Before we go further, what is happening right now with the scratching or urges to scratch yourself?"
       },
       {
         "text": "[Desperate] If you cancel a session, I do not want to come back and be dropped twice.",

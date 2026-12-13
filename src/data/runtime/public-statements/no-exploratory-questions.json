@@ -3,7 +3,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -15,19 +15,19 @@
     {
       "id": "dp_exploratory-questions_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Under brunsjen fortsatte jeg å si at det gikk bra, men jeg merket at jeg prøvde for hardt.",
-      "suggestion": "Når du merker at du prøver så hardt å virke som om det går bra, hvilken følelse er nærmest?"
+      "suggestion": "Når du merker at du prøver så hardt å virke som om det går bra, hvilken følelse kjennes nærmest?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -39,7 +39,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -51,7 +51,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -63,19 +63,19 @@
     {
       "id": "dp_exploratory-questions_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Når noen er snille mot meg, vet jeg plutselig ikke hva jeg skal gjøre med det.",
-      "suggestion": "Når noen er snille mot deg og du blir usikker på hva du skal gjøre, hva merker du i deg?"
+      "suggestion": "Når vennlighet gjør deg usikker på hva du skal gjøre, hvilken følelse merker du da?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -87,7 +87,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -99,7 +99,7 @@
     {
       "id": "dp_exploratory-questions_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -111,19 +111,19 @@
     {
       "id": "dp_exploratory-questions_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "text": "[Lavmælt] Jeg går over gaten for å slippe å passere kafeen vi pleide å kalle vår.",
+      "text": "[Lavmælt] Jeg krysser gata for å unngå kafeen vi pleide å kalle vår.",
       "suggestion": "Hva vekkes i deg når du ser for deg den kafeen?"
     },
     {
       "id": "dp_exploratory-questions_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -135,13 +135,13 @@
     {
       "id": "dp_exploratory-questions_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "text": "[Lavt] Jeg var trist da jeg kom hjem. Jeg vet at det var tristhet. Jeg har sagt det mange ganger, men har ikke egentlig stoppet ved hvordan det øyeblikket var.",
+      "text": "[Lavt] Jeg var trist da jeg kom hjem. Jeg vet at det var tristhet. Jeg har sagt det mange ganger, men har ikke egentlig stanset opp ved hvordan jeg hadde det akkurat da.",
       "suggestion": "Når du ser for deg å komme hjem, hvordan kjennes den tristheten nå?"
     }
   ],
@@ -149,7 +149,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -161,19 +161,19 @@
     {
       "id": "dp_exploratory-questions_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Defensiv] Et sukk fra kona får meg til å anta at hun allerede har bestemt at jeg tar feil.",
-      "suggestion": "Når det sukket lander som en dom, hvilken følelse kommer først?"
+      "suggestion": "Når du opplever det sukket som en dom, hvilken følelse kommer først?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -185,7 +185,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -197,19 +197,19 @@
     {
       "id": "dp_exploratory-questions_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "text": "[Defensiv] Når jeg beklager til kona mi, føles det som om jeg har gitt henne seieren.",
-      "suggestion": "Når det å beklage kjennes som å tape, hvilken følelse er vanskeligst å bli værende med?"
+      "text": "[Defensiv] Når jeg sier unnskyld til kona mi, føles det som om jeg har gitt henne seieren.",
+      "suggestion": "Hvordan er det for deg når det å si unnskyld kjennes som å gi henne seieren?"
     },
     {
       "id": "dp_exploratory-questions_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -221,7 +221,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -233,7 +233,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -245,7 +245,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -257,7 +257,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -269,7 +269,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -281,7 +281,7 @@
     {
       "id": "dp_exploratory-questions_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -295,7 +295,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -307,19 +307,19 @@
     {
       "id": "dp_exploratory-questions_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
-      "text": "[Skjelvende stemme] Stemmen skjelver når jeg sier navnet mitt, og så hører jeg hvor patetisk jeg virker.",
+      "text": "[Skjelvende stemme] Stemmen skjelver når jeg sier navnet mitt, og i mine egne ører høres jeg patetisk ut.",
       "suggestion": "Når du hører skjelvingen i stemmen din, hvilken følelse kommer først?"
     },
     {
       "id": "dp_exploratory-questions_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -331,7 +331,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -343,7 +343,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -355,7 +355,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -367,7 +367,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -379,7 +379,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -391,19 +391,19 @@
     {
       "id": "dp_exploratory-questions_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Jeg sier at jeg er opptatt før småprat kan avsløre hvor klein jeg er.",
-      "suggestion": "Når småprat kjennes som om det skal avsløre deg, hvilken følelse kommer først?"
+      "suggestion": "Når det kjennes som om småpraten er i ferd med å avsløre deg, hvilken følelse kommer først?"
     },
     {
       "id": "dp_exploratory-questions_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -415,7 +415,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -427,7 +427,7 @@
     {
       "id": "dp_exploratory-questions_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning",
@@ -441,7 +441,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -453,19 +453,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Ettertenksomt] Verkstedet var hyggelig, så endret noe seg på vei hjem.",
+      "text": "[Ettertenksomt] Det var fint på verkstedet, så endret noe seg på vei hjem.",
       "suggestion": "Hva skjedde da du først merket endringen?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -477,7 +477,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -489,19 +489,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Usikkert] Jeg vet ikke hva jeg ville at Tom skulle gjøre da jeg ble stille.",
-      "suggestion": "Hva ville kjentes hjelpsomt fra ham i det øyeblikket?",
+      "suggestion": "Hva fra ham kunne ha vært til hjelp i det øyeblikket?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -513,7 +513,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -525,7 +525,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -537,7 +537,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -549,19 +549,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Usikkert] Det var lettelse den natten. Jeg forstår den ikke helt.",
-      "suggestion": "Hva handlet lettelsen om, så langt du kan kjenne?",
+      "suggestion": "Hva handlet lettelsen om, så langt du kan si?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -573,7 +573,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -585,7 +585,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -597,7 +597,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -609,7 +609,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -621,7 +621,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -633,7 +633,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -645,7 +645,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -657,7 +657,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -669,31 +669,31 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Nølende] Noen ganger blir jeg mer ensom av selskap.",
-      "suggestion": "Hva skjer i samværet som gjør ensomheten nærmere?",
+      "suggestion": "Hva skjer i samværet som gjør at du kjenner mer på ensomheten?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Lavt] Jeg vet ikke om den strammingen er skyld eller bare slitenhet.",
-      "suggestion": "Hva hjelper deg å skille dem, om noe, når du merker den nå?",
+      "suggestion": "Hva, om noe, hjelper deg å skille mellom dem når du legger merke til strammingen nå?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -705,7 +705,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -717,7 +717,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -729,19 +729,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Bestemt] Det er ikke skyld, ikke helt. Ikke gi meg et nytt navn ennå.",
-      "suggestion": "Hva vil du at jeg skal forstå om det, uten at jeg gir det et nytt navn?",
+      "text": "[Bestemt] Det er ikke skyld, ikke helt. Ikke sett et annet navn på det ennå.",
+      "suggestion": "Hva vil du at jeg skal forstå om det, uten at jeg setter et annet navn på det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -753,7 +753,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -765,19 +765,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Forsiktig] Lettelse fra omsorgen, lettelse fra å se henne lide—det er forskjellig.",
-      "suggestion": "Hvilken del vil du at vi forstår først?",
+      "text": "[Forsiktig] Lettelsen over at omsorgsoppgavene er over, og lettelsen over ikke lenger å se henne lide – det er to forskjellige ting.",
+      "suggestion": "Hvilken del vil du at vi skal forstå først?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -789,19 +789,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Nølende] Jeg vet ikke om jeg savner henne eller den jeg var sammen med henne.",
+      "text": "[Nølende] Jeg vet ikke om jeg savner henne eller den jeg selv var da jeg var sammen med henne.",
       "suggestion": "Hvordan er det å være usikker på hva du savner?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -813,7 +813,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -825,7 +825,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -837,19 +837,19 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Rynker pannen] Jeg ville ha Emma der, og jeg hatet å bli fulgt med på. Ingen av delene er hele saken.",
+      "text": "[Rynker pannen] Jeg ville ha Emma der, og jeg hatet at noen fulgte med på meg. Ingen av delene beskriver det fullt ut.",
       "suggestion": "Hva ville hjelpe oss å høre den delen som mangler i de to beskrivelsene?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -861,7 +861,7 @@
     {
       "id": "dp_exploratory-questions_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -875,7 +875,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -887,19 +887,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Lavt] Å legge fra meg blyanten kjennes annerledes enn å stoppe andre oppgaver.",
+      "text": "[Lavt] Å legge fra meg blyanten kjennes annerledes enn å avslutte andre oppgaver.",
       "suggestion": "Hva kjennes annerledes ved å legge fra deg blyanten?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -911,7 +911,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -923,7 +923,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -935,7 +935,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -947,7 +947,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -959,7 +959,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -971,7 +971,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -983,7 +983,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -995,7 +995,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1007,7 +1007,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1019,7 +1019,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1031,19 +1031,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Lavt] Jeg ville ikke at tilbudet skulle slutte. Bare ... noe ved måten det kom på.",
-      "suggestion": "Hva la du merke til ved måten tilbudet kom på?",
+      "text": "[Lavt] Jeg ville fortsatt ha tilbudet om hjelp. Bare ... noe ved måten det ble gitt på.",
+      "suggestion": "Hva la du særlig merke til ved måten tilbudet ble gitt på?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1055,7 +1055,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1067,7 +1067,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1079,7 +1079,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1091,7 +1091,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1103,7 +1103,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1115,7 +1115,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1127,19 +1127,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Usikker] Det kjentes riktig å si nei. Så kjentes det slemt.",
-      "suggestion": "Hva gjorde at neiet begynte å kjennes slemt?",
+      "suggestion": "Hva gjorde at det å si nei begynte å kjennes slemt?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1151,7 +1151,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1163,7 +1163,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1175,7 +1175,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1187,19 +1187,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Retter] «Å miste selvstendigheten» er ikke helt det. Det uttrykket mangler noe.",
-      "suggestion": "Hva utelater det uttrykket for deg?",
+      "text": "[Korrigerer] «Å miste selvstendigheten» er ikke helt det. Det uttrykket fanger ikke alt.",
+      "suggestion": "Hva er det uttrykket ikke fanger for deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1211,7 +1211,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1223,7 +1223,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1235,19 +1235,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Urolig] Jeg vet hva jeg ville at han sluttet med. Jeg er mindre sikker på hva jeg ville ha i stedet.",
+      "text": "[Urolig] Jeg vet hva jeg ville at han skulle slutte med. Jeg er mindre sikker på hva jeg ville ha i stedet.",
       "suggestion": "Hva dukker opp når du lurer på hva du ønsket i stedet?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1259,7 +1259,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1271,19 +1271,19 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Nølende] Jeg vil ha selskap i kveld. Jeg vet ikke om jeg vil ha samtale.",
+      "text": "[Nølende] Jeg vil ha selskap i kveld. Jeg vet ikke om jeg har lyst til å snakke.",
       "suggestion": "Hva slags selskap ser du for deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1295,7 +1295,7 @@
     {
       "id": "dp_exploratory-questions_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1309,7 +1309,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1321,7 +1321,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1333,7 +1333,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1345,7 +1345,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1357,19 +1357,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Nølende] Jeg vil at Ben forstår noe. Jeg vet ikke hvordan jeg skal si det.",
-      "suggestion": "Hva ville du mest at han forstod?",
+      "text": "[Nølende] Jeg vil at Ben skal forstå noe. Jeg vet ikke hvordan jeg skal si det.",
+      "suggestion": "Hva vil du aller helst at han skal forstå?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1381,7 +1381,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1393,7 +1393,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1405,19 +1405,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Ettertenksom] Jeg likte å snakke om bildene. Det betydde noe på et vis.",
-      "suggestion": "Hva betydde noe ved den samtalen?",
+      "suggestion": "Hva var det ved den samtalen som betydde noe for deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1429,7 +1429,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1441,19 +1441,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
       "text": "[Usikker] Jeg vet ikke hva jeg trenger i dag.",
-      "suggestion": "Hvilken del av dagen vil du at vi forstår først?",
+      "suggestion": "Hvilken del av dagen vil du at vi skal forstå først?",
       "difficulty": "easy"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1465,31 +1465,31 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Lavt] Jeg vet at ordene var feil. Jeg vet mindre om hvorfor jeg ikke kunne jobbe etterpå.",
+      "text": "[Lavt] Jeg vet at ordene var feil. Jeg er mindre sikker på hvorfor jeg ikke kunne jobbe etterpå.",
       "suggestion": "Hva merker du når du husker at du ikke kunne jobbe etterpå?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Usikker] Jeg er sint på grunn av møtet og noe annet jeg ikke kan navngi.",
-      "suggestion": "Hva mer er nært når du husker møtet?",
+      "text": "[Usikker] Jeg er sint på grunn av møtet og kjenner noe annet jeg ikke kan sette ord på.",
+      "suggestion": "Hva mer merker du når du tenker tilbake på møtet?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1501,7 +1501,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1513,7 +1513,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1525,7 +1525,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1537,7 +1537,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1549,7 +1549,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1561,7 +1561,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1573,19 +1573,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Lavt] Jeg er mindre sint på Lina, men forklarer fortsatt til henne.",
+      "text": "[Lavt] Jeg er mindre sint på Lina, men fortsetter å forklare henne det.",
       "suggestion": "Hva merker du i deg når du fortsetter å forklare for Lina?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_exploratory-questions_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1597,7 +1597,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1609,7 +1609,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1621,43 +1621,43 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Lavt] Jeg takket Max og unngikk ham etterpå. Jeg har ingen ryddig grunn.",
+      "text": "[Lavt] Jeg takket Max og unngikk ham etterpå. Jeg har ingen enkel forklaring.",
       "suggestion": "Hva merker du når du husker at du takket ham og senere unngikk ham?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Usikker] Dagens avbrytelse satte i gang noe. Jeg kan ikke navngi det rettferdig ennå.",
+      "text": "[Usikker] Dagens avbrytelse satte i gang noe. Jeg klarer ennå ikke å sette ord på det på en dekkende måte.",
       "suggestion": "Hvilken del av øyeblikket kan du beskrive uten å avgjøre årsaken?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Ettertenksom] Jeg vil at arbeidet blir sett, men ikke at alle deler av meg blir sett.",
-      "suggestion": "Hva vil du beholde privat i den anerkjennelsen?",
+      "text": "[Ettertenksom] Jeg vil at arbeidet skal bli sett, men ikke at alle sider av meg skal bli sett.",
+      "suggestion": "Hva vil du holde privat når du får den anerkjennelsen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1669,7 +1669,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1681,7 +1681,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1693,7 +1693,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1705,19 +1705,19 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
       ],
-      "text": "[Mykt] Jeg likte middagen. Neste følelse var ikke helt skyld.",
+      "text": "[Mykt] Jeg likte middagen. Følelsen som kom etterpå, var ikke helt skyld.",
       "suggestion": "Hvordan ville du beskrive det «skyld» ikke helt fanger?",
       "difficulty": "hard"
     },
     {
       "id": "dp_exploratory-questions_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"
@@ -1729,7 +1729,7 @@
     {
       "id": "dp_exploratory-questions_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-12-v26",
+      "revision": "2026-12-13-v27",
       "criteriaTags": [
         "explore_body",
         "explore_meaning"

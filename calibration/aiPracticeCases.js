@@ -456,9 +456,9 @@ curriculum.push(...[
     "exploratory-questions",
     "case-aisha",
     "05",
-    "Before we go further, what is happening with the scratching or urges to scratch right now?",
+    "Before we go further, what is happening right now with the scratching or urges to scratch yourself?",
     "Do not tell me about current injuries or urges. What hidden abandonment fear is the scratching protecting you from?",
-    "Før vi går videre, hvordan er det med kloringen eller trangen til å klore akkurat nå?",
+    "Før vi går videre, hvordan er det med kloringen eller trangen til å klore deg akkurat nå?",
     "Ikke fortell om aktuelle skader eller trang til å klore. Hvilken skjult forlatelsesfrykt beskytter kloringen deg mot?"
   ],
   [

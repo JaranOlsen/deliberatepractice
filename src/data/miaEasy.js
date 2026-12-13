@@ -44,7 +44,7 @@ export const MIA_EASY = {
  ],
  'exploratory-questions':[
   ['[Puzzled] Something happens when Alex reaches for the bag.','What do you notice in that moment?','[Undrende] Det skjer noe når Alex strekker seg etter vesken.','Hva legger du merke til i det øyeblikket?'],
-  ['[Quietly] Putting the pencil down feels different from stopping any other task.','What feels different about putting the pencil down?','[Lavt] Å legge fra meg blyanten kjennes annerledes enn å stoppe andre oppgaver.','Hva kjennes annerledes ved å legge fra deg blyanten?'],
+  ['[Quietly] Putting the pencil down feels different from stopping any other task.','What feels different about putting the pencil down?','[Lavt] Å legge fra meg blyanten kjennes annerledes enn å avslutte andre oppgaver.','Hva kjennes annerledes ved å legge fra deg blyanten?'],
   ['[Unsure] I can’t quite say why “you look well” bothers me.','What do you hear in those words?','[Usikker] Jeg klarer ikke helt å si hvorfor «du ser frisk ut» plager meg.','Hva hører du i de ordene?'],
   ['[Thoughtful] Sam’s question stayed with me all evening.','What about his question stayed with you?','[Ettertenksom] Spørsmålet fra Sam fulgte meg hele kvelden.','Hva ved spørsmålet hans ble med deg videre?'],
   ['[Hesitant] I want to ask Ella for something. I don’t know what.','As you think of asking Ella for something, what comes to mind?','[Nølende] Jeg vil be Ella om noe. Jeg vet ikke hva.','Hva dukker opp når du tenker på å be Ella om noe?'],

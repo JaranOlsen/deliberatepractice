@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T20:30:39.714Z",
-  "revision": "2026-12-12-v26",
+  "generatedAt": "2026-12-13T10:35:27.714Z",
+  "revision": "2026-12-13-v27",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -6552,6 +6552,27 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Make closest feeling idiomatic without requiring the strongest emotion or supplying which feeling must be found.",
+      "id": "dp_exploratory-questions_case-sara_02",
+      "order": 2,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] At brunch I kept saying I was fine, but I could tell I was trying too hard.",
+        "response": "When you notice yourself trying that hard to seem fine, what feeling is closest?"
+      },
+      "no": {
+        "statement": "[Flau] Under brunsjen fortsatte jeg å si at det gikk bra, men jeg merket at jeg prøvde for hardt.",
+        "response": "Når du merker at du prøver så hardt å virke som om det går bra, hvilken følelse kjennes nærmest?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Explore the stated anger/self-judgment sequence without requiring a hidden feeling underneath. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-sara_03",
@@ -6609,7 +6630,7 @@
       },
       "no": {
         "statement": "[Flau] Når noen er snille mot meg, vet jeg plutselig ikke hva jeg skal gjøre med det.",
-        "response": "Når noen er snille mot deg og du blir usikker på hva du skal gjøre, hva merker du i deg?"
+        "response": "Når vennlighet gjør deg usikker på hva du skal gjøre, hvilken følelse merker du da?"
       }
     },
     {
@@ -6692,7 +6713,7 @@
         "response": "What comes up for you as you picture that cafe?"
       },
       "no": {
-        "statement": "[Lavmælt] Jeg går over gaten for å slippe å passere kafeen vi pleide å kalle vår.",
+        "statement": "[Lavmælt] Jeg krysser gata for å unngå kafeen vi pleide å kalle vår.",
         "response": "Hva vekkes i deg når du ser for deg den kafeen?"
       }
     },
@@ -6720,8 +6741,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-07-curriculum",
-      "reviewFocus": "Does one open question invite exploration of an already named feeling without supplying its meaning?",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Clarify pausing to notice experience rather than the unnatural stopped-with construction; the emotion is already named and can still be explored.",
       "id": "dp_exploratory-questions_case-sara_12",
       "order": 12,
       "caseId": "case-sara",
@@ -6730,12 +6751,33 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Quietly] I was sad when I came home. I know it was sadness. I have said that a lot, but I have not really stopped with what that moment was like.",
+        "statement": "[Quietly] I was sad when I came home. I know it was sadness. I have said that a lot, but I have not really paused to notice what that moment was like.",
         "response": "As you picture coming home, what is that sadness like for you now?"
       },
       "no": {
-        "statement": "[Lavt] Jeg var trist da jeg kom hjem. Jeg vet at det var tristhet. Jeg har sagt det mange ganger, men har ikke egentlig stoppet ved hvordan det øyeblikket var.",
+        "statement": "[Lavt] Jeg var trist da jeg kom hjem. Jeg vet at det var tristhet. Jeg har sagt det mange ganger, men har ikke egentlig stanset opp ved hvordan jeg hadde det akkurat da.",
         "response": "Når du ser for deg å komme hjem, hvordan kjennes den tristheten nå?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Keep the sigh as a felt judgment, not an actual verdict or a literal landing; retain the open sequence question.",
+      "id": "dp_exploratory-questions_case-michael_02",
+      "order": 2,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] A sigh from my wife makes me assume she has already decided I am wrong.",
+        "response": "When that sigh lands as judgment, what feeling comes first?"
+      },
+      "no": {
+        "statement": "[Defensiv] Et sukk fra kona får meg til å anta at hun allerede har bestemt at jeg tar feil.",
+        "response": "Når du opplever det sukket som en dom, hvilken følelse kommer først?"
       }
     },
     {
@@ -6778,6 +6820,27 @@
       "no": {
         "statement": "[Anspent og sint] Jeg speider etter tegn på respektløshet i møterommet før jeg engang vet hvem som har kommet inn.",
         "response": "Hvordan kjennes det i deg når du merker at du speider etter respektløshet i rommet?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Use natural Norwegian for apologizing to someone and staying with a feeling, without endorsing apology as actual defeat.",
+      "id": "dp_exploratory-questions_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] When I apologize to my wife, it feels like I have handed her the win.",
+        "response": "What is it like for you when apologizing feels like handing her the win?"
+      },
+      "no": {
+        "statement": "[Defensiv] Når jeg sier unnskyld til kona mi, føles det som om jeg har gitt henne seieren.",
+        "response": "Hvordan er det for deg når det å si unnskyld kjennes som å gi henne seieren?"
       }
     },
     {
@@ -6867,6 +6930,27 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Preserve a self-heard voice judgment rather than a broad claim of how he appears to others; do not endorse pathetic as a fact.",
+      "id": "dp_exploratory-questions_case-jason_02",
+      "order": 2,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice shaking] My voice shakes when I say my name, and then I hear myself sounding pathetic.",
+        "response": "When you hear the shake in your voice, what feeling comes up first?"
+      },
+      "no": {
+        "statement": "[Skjelvende stemme] Stemmen skjelver når jeg sier navnet mitt, og i mine egne ører høres jeg patetisk ut.",
+        "response": "Når du hører skjelvingen i stemmen din, hvilken følelse kommer først?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Follow the stated intention without adding that looking up itself feels risky. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-jason_05",
@@ -6909,6 +6993,27 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "About to expose him is an immediate anticipated experience; use natural Norwegian without assuming a particular hidden feeling.",
+      "id": "dp_exploratory-questions_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious] I say I am busy before small talk can show how awkward I am.",
+        "response": "When small talk feels about to expose you, what feeling comes forward first?"
+      },
+      "no": {
+        "statement": "[Engstelig] Jeg sier at jeg er opptatt før småprat kan avsløre hvor klein jeg er.",
+        "response": "Når det kjennes som om småpraten er i ferd med å avsløre deg, hvilken følelse kommer først?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Explore the heaviness without introducing belonging as a thought he has expressed. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-jason_10",
@@ -6944,7 +7049,7 @@
         "response": "What is that muted feeling like in you right now?"
       },
       "no": {
-        "statement": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke vite om jeg er trist eller bare nummen.",
+        "statement": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke å si om jeg er trist eller bare nummen.",
         "response": "Hvordan kjennes den dempede følelsen i deg akkurat nå?"
       }
     },
@@ -6965,7 +7070,7 @@
         "response": "As you remember hearing that argument in the hallway, what do you notice in yourself?"
       },
       "no": {
-        "statement": "[Redd] Naboene kranglet i gangen, og jeg brukte resten av kvelden på å late som det ikke var noe.",
+        "statement": "[Redd] Naboene kranglet i gangen, og jeg brukte resten av natten på å late som det ikke var noe.",
         "response": "Hva merker du i deg når du husker krangelen i gangen?"
       }
     },
@@ -7028,8 +7133,8 @@
         "response": "When good news lands flat, what is the flatness like from the inside?"
       },
       "no": {
-        "statement": "[Langsomt og flatt] Gode nyheter lander flatt, og jeg skjønner ikke hvorfor jeg ikke klarer å glede meg.",
-        "response": "Hvordan opplever du det at gode nyheter kjennes så flate?"
+        "statement": "[Langsomt og flatt] Gode nyheter kjennes flate, og jeg skjønner ikke hvorfor jeg ikke klarer å glede meg.",
+        "response": "Hvordan kjennes den flatheten i deg når du får gode nyheter?"
       }
     },
     {
@@ -7070,8 +7175,8 @@
         "response": "What is it like to need comfort and feel you might get in trouble for asking?"
       },
       "no": {
-        "statement": "[Anspent og på vakt] Jeg sier unnskyld for at jeg trenger trøst, som om det er noe jeg kan få kjeft for.",
-        "response": "Hvordan er det å trenge trøst og føle at du kan få kjeft for å be om det?"
+        "statement": "[Anspent og på vakt] Jeg sier unnskyld for at jeg trenger trøst, som om jeg kan få problemer hvis jeg ber om det.",
+        "response": "Hvordan er det å trenge trøst og føle at du kan få problemer hvis du ber om den?"
       }
     },
     {
@@ -7119,6 +7224,27 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Sorting belongings does not establish putting them away or disposing of them; preserve the completed practical task and unsettled aftermath.",
+      "id": "dp_exploratory-questions_case-laura_12",
+      "order": 12,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] I sorted the last of his things. It was just a practical job. But afterwards I couldn't settle, even though everything was finally tidy.",
+        "response": "What do you notice in that unsettled feeling right now?"
+      },
+      "no": {
+        "statement": "[Flatt] Jeg sorterte de siste tingene hans. Det var bare en praktisk jobb. Men etterpå fant jeg ikke ro, selv om alt endelig var ryddig.",
+        "response": "Hva merker du i den uroen akkurat nå?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Repeated imagined replies do not establish an inner purpose they are trying to answer. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-carlos_02",
@@ -7133,7 +7259,7 @@
         "response": "As you recall those replies now, what do you notice in yourself?"
       },
       "no": {
-        "statement": "[Anspent] Etter en krangel går jeg og tenker på hva jeg burde ha sagt, selv når jeg vet at det bare gjør ting verre.",
+        "statement": "[Anspent] Etter en krangel går jeg og tenker på hva jeg burde ha sagt, selv når jeg vet at det vil gjøre ting verre.",
         "response": "Hva merker du i deg nå når du tenker på de svarene?"
       }
     },
@@ -7154,8 +7280,8 @@
         "response": "What is it like to feel you could lose people’s respect if you back down?"
       },
       "no": {
-        "statement": "[Redd] Hvis jeg trekker meg, føles det som om folk slutter å respektere meg.",
-        "response": "Hvordan er det å føle at du kan miste folks respekt hvis du trekker deg?"
+        "statement": "[Redd] Hvis jeg gir meg, føles det som om folk vil slutte å respektere meg.",
+        "response": "Hvordan er det å føle at du kan miste folks respekt hvis du gir deg?"
       }
     },
     {
@@ -7260,7 +7386,7 @@
       },
       "no": {
         "statement": "[Sårbar] Det jeg vil mest, er at familien min skal føle seg trygg med meg.",
-        "response": "Når du sier at du vil at familien skal føle seg trygg med deg, hva kjenner du i deg?"
+        "response": "Når du sier «trygg», hva kjenner du i deg rundt det ønsket?"
       }
     },
     {
@@ -7308,6 +7434,69 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Caught my breath is recovering breath after effort, not simply taking one breath; keep the critical voice as reported without a diagnostic claim.",
+      "id": "dp_exploratory-questions_case-nina_04",
+      "order": 4,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] When I rest, a voice calls me lazy before I have even caught my breath.",
+        "response": "When the word lazy hits, where do you feel it most?"
+      },
+      "no": {
+        "statement": "[Skyldpreget] Når jeg hviler, kaller en stemme meg lat før jeg engang har fått igjen pusten.",
+        "response": "Når ordet lat treffer, hvor kjenner du det mest?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Ask about her current statement without inventing a separately quoted utterance or a prior event in which new words emerged.",
+      "id": "dp_exploratory-questions_case-nina_06",
+      "order": 6,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] By afternoon I realize I agreed to three things I never wanted to do.",
+        "response": "Saying you did not want them, what do you notice inside?"
+      },
+      "no": {
+        "statement": "[Splittet] Utpå ettermiddagen skjønner jeg at jeg har sagt ja til tre ting jeg aldri hadde lyst til.",
+        "response": "Når du sier at du ikke hadde lyst, hva legger du merke til inni deg?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Deciding she failed is a conclusion, not deliberately choosing failure; keep the test as her self-evaluative metaphor and the answer unspecified.",
+      "id": "dp_exploratory-questions_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I compare myself to other moms and decide I have failed some test everyone else understands.",
+        "response": "At the moment you decide you failed the test, what feeling comes up?"
+      },
+      "no": {
+        "statement": "[Sliten] Jeg sammenligner meg med andre mødre og konkluderer med at jeg har strøket på en prøve alle andre forstår.",
+        "response": "Idet du konkluderer med at du har strøket på prøven, hvilken følelse dukker opp?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Keep imagined care distinct from care actually received; allow self-judgment alongside the wish rather than bypassing it with a before phase. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-nina_08",
@@ -7322,7 +7511,7 @@
         "response": "What is it like to imagine being cared for while also judging yourself for wanting it?"
       },
       "no": {
-        "statement": "[Skyldpreget] Jeg drømmer om å bli tatt vare på og føler meg så egoistisk fordi jeg vil det.",
+        "statement": "[Skyldpreget] Jeg drømmer om å bli tatt vare på, og så føler jeg meg egoistisk fordi jeg ønsker det.",
         "response": "Hvordan er det å se for deg å bli tatt vare på når du samtidig dømmer deg selv for å ønske det?"
       }
     },
@@ -7345,6 +7534,27 @@
       "no": {
         "statement": "[Splittet] Jeg sier at det er enklere om jeg gjør det selv, og så bruker jeg kvelden på å være sint for at ingen hjalp.",
         "response": "Hvordan kjennes det sinnet når du husker at du gjorde det selv?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Crash on the sofa is tired settling, not literal impact or syncope. Holding others together is support, not physically keeping everyone together; retain the stated all-day effort without inventing another fatigue cause.",
+      "id": "dp_exploratory-questions_case-nina_10",
+      "order": 10,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I crash on the sofa at night after holding everyone together all day.",
+        "response": "When you stop holding everyone together, what do you meet in yourself?"
+      },
+      "no": {
+        "statement": "[Sliten] Jeg synker helt utslitt ned i sofaen om kvelden etter å ha holdt alle de andre oppe hele dagen.",
+        "response": "Når du ikke lenger holder alle de andre oppe, hva møter du i deg selv?"
       }
     },
     {
@@ -7403,11 +7613,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Panicked] When I talk about scratching, I want to make it sound casual so you will not overreact.",
-        "response": "Before we go further, what is happening with the scratching or urges to scratch right now?"
+        "response": "Before we go further, what is happening right now with the scratching or urges to scratch yourself?"
       },
       "no": {
         "statement": "[Panisk] Jeg vil høres avslappet ut når jeg snakker om kloringen, så du ikke overreagerer.",
-        "response": "Før vi går videre, hvordan er det med kloringen eller trangen til å klore akkurat nå?"
+        "response": "Før vi går videre, hvordan er det med kloringen eller trangen til å klore deg akkurat nå?"
       }
     },
     {
@@ -7511,7 +7721,7 @@
         "response": "As you remember not sending another message, what do you notice in yourself now?"
       },
       "no": {
-        "statement": "[Fort, så med en pause] Jeg ville sende enda en melding, men lot være. Alle kaller det framgang. Jeg prøver fortsatt å finne ut hva jeg satt igjen med.",
+        "statement": "[Fort, så med en pause] Jeg ville sende enda en melding, men lot være. Alle kaller det framgang. Jeg prøver fortsatt å finne ut hvordan jeg kjente meg etterpå.",
         "response": "Hva merker du i deg nå når du husker at du lot være å sende enda en melding?"
       }
     },
@@ -7533,7 +7743,7 @@
       },
       "no": {
         "statement": "[Kontrollert] Hvis jeg ikke vinner, føler jeg meg hul, som om det ikke er noe fast under meg.",
-        "response": "Hvordan kjennes den tomheten for deg?"
+        "response": "Hvordan opplever du den hule følelsen?"
       }
     },
     {
@@ -7581,6 +7791,27 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Make exposing a felt blottlagt state rather than the awkward blottstillende; do not supply the emotion to be found.",
+      "id": "dp_exploratory-questions_case-david_05",
+      "order": 5,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dismissive] Admitting I am wrong makes my face burn like everyone can see through me.",
+        "response": "When admitting you are wrong feels exposing, what feeling comes up?"
+      },
+      "no": {
+        "statement": "[Avvisende] Å innrømme at jeg tar feil, får ansiktet til å brenne som om alle kan se gjennom meg.",
+        "response": "Når det å innrømme feil får deg til å kjenne deg blottlagt, hvilken følelse dukker opp?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Keep avoiding the appearance of exposure distinct from moving away from an inner feeling or reaching for a phone. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-david_06",
@@ -7595,8 +7826,29 @@
         "response": "What is it like to check your phone so you do not have to look exposed?"
       },
       "no": {
-        "statement": "[Unnvikende] Når samtalen blir følelsesladet, sjekker jeg telefonen så jeg slipper å se blottstilt ut.",
-        "response": "Hvordan er det å sjekke telefonen for å slippe å virke blottstilt?"
+        "statement": "[Unnvikende] Når samtalen blir følelsesladet, sjekker jeg telefonen så jeg slipper å framstå som sårbar.",
+        "response": "Hvordan er det å sjekke telefonen for å slippe å framstå som sårbar?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Use native speech for hearing a vocal resemblance rather than the double hører meg selv høres ut construction; retain the remembered father without a causal diagnosis.",
+      "id": "dp_exploratory-questions_case-david_07",
+      "order": 7,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] When the kids push back at dinner, I hear myself sounding like my father.",
+        "response": "What feeling comes up as you hear that resemblance?"
+      },
+      "no": {
+        "statement": "[Kontrollert] Når barna protesterer ved middagen, hører jeg faren min i min egen stemme.",
+        "response": "Hvilken følelse kommer opp når du hører den likheten?"
       }
     },
     {
@@ -7618,7 +7870,7 @@
         "response": "What do you notice in yourself as you try to tell what you are feeling about the affair being brought up?"
       },
       "no": {
-        "statement": "[Fjern] Siden affæren klarer jeg ikke vite om jeg føler skyld, eller bare irritasjon over at alle stadig tar det opp.",
+        "statement": "[Fjern] Siden affæren klarer jeg ikke å si om jeg kjenner skyldfølelse eller bare er irritert over at alle stadig tar det opp.",
         "response": "Hva merker du i deg når du prøver å finne ut hva du føler rundt at affæren blir tatt opp?"
       }
     },
@@ -7711,6 +7963,48 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Preserve ignored calls rather than the phone as an object; ask about answering a call, not one of several physical phones.",
+      "id": "dp_exploratory-questions_case-marcus_06",
+      "order": 6,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet and guarded] I keep the lights low and ignore calls so the world stays far away.",
+        "response": "What happens inside as you imagine answering one of those calls?"
+      },
+      "no": {
+        "statement": "Jeg holder lyset dempet og lar være å svare når noen ringer, så verden holder seg langt unna.",
+        "response": "Hva skjer inni deg når du ser for deg å svare på en av de oppringningene?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Replace a literal narrative-part construction with the anticipated loss, without establishing that the good actually will be taken away.",
+      "id": "dp_exploratory-questions_case-marcus_07",
+      "order": 7,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] When something good happens, I wait for the part where it gets taken back.",
+        "response": "What feeling comes up while you wait for it to be taken back?"
+      },
+      "no": {
+        "statement": "Når noe godt skjer, venter jeg på at det skal bli tatt tilbake.",
+        "response": "Hvilken følelse kommer opp mens du venter på at det skal bli tatt tilbake?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Remove the assumption that a distinct feeling takes over after the startle. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-marcus_08",
@@ -7746,8 +8040,29 @@
         "response": "What is it like not to remember the last time you really laughed without checking yourself?"
       },
       "no": {
-        "statement": "[Stille og på vakt] Jeg husker ikke sist jeg lo ordentlig uten å stoppe meg selv.",
-        "response": "Hvordan er det å ikke huske sist du lo ordentlig uten å stoppe deg selv?"
+        "statement": "Jeg husker ikke sist jeg lo ordentlig uten å holde igjen.",
+        "response": "Hvordan er det å ikke huske sist du lo ordentlig uten å holde igjen?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "The established bilingual case history specifies repairing things at a physical local workshop. Clarify the English setting and use natural Norwegian about time there, rather than introducing a course or new activity.",
+      "id": "dp_exploratory-questions_case-arne_easy_02",
+      "order": 2,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] Being at the workshop felt good, then something changed on the way home.",
+        "response": "What was happening when you first noticed the change?"
+      },
+      "no": {
+        "statement": "[Ettertenksomt] Det var fint på verkstedet, så endret noe seg på vei hjem.",
+        "response": "Hva skjedde da du først merket endringen?"
       }
     },
     {
@@ -7769,6 +8084,27 @@
       "no": {
         "statement": "[Lavt] Jeg sier at det går fint når Emma spør. Det kommer før jeg rekker å tenke.",
         "response": "Hva merker du når du hører deg selv si at det går fint?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Repair the conditional construction while leaving open what, if anything, would have helped from him.",
+      "id": "dp_exploratory-questions_case-arne_easy_05",
+      "order": 5,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] I don’t know what I wanted Tom to do when I went quiet.",
+        "response": "What would have felt helpful from him in that moment?"
+      },
+      "no": {
+        "statement": "[Usikkert] Jeg vet ikke hva jeg ville at Tom skulle gjøre da jeg ble stille.",
+        "response": "Hva fra ham kunne ha vært til hjelp i det øyeblikket?"
       }
     },
     {
@@ -7811,6 +8147,27 @@
       "no": {
         "statement": "[Lavt] Det gjorde noe med meg å høre den sangen.",
         "response": "Hva merker du når du husker at du hørte den sangen?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Preserve as far as you can tell as a qualification, not a demand to access a bodily answer or establish a cause.",
+      "id": "dp_exploratory-questions_case-arne_easy_10",
+      "order": 10,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uncertain] There was relief that night. I don’t really understand it.",
+        "response": "What was the relief about, as far as you can tell?"
+      },
+      "no": {
+        "statement": "[Usikkert] Det var lettelse den natten. Jeg forstår den ikke helt.",
+        "response": "Hva handlet lettelsen om, så langt du kan si?"
       }
     },
     {
@@ -7921,6 +8278,48 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Make the question about company bringing loneliness closer idiomatic without deciding why company affects him this way.",
+      "id": "dp_exploratory-questions_case-arne_moderate_08",
+      "order": 20,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Sometimes company makes me lonelier.",
+        "response": "What happens in the company that brings the loneliness closer?"
+      },
+      "no": {
+        "statement": "[Nølende] Noen ganger blir jeg mer ensom av selskap.",
+        "response": "Hva skjer i samværet som gjør at du kjenner mer på ensomheten?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Clarify the referent as tightness and preserve if anything; neither guilt nor tiredness is an established answer.",
+      "id": "dp_exploratory-questions_case-arne_moderate_09",
+      "order": 21,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I don’t know if that tightness is guilt or just being tired.",
+        "response": "What helps you tell them apart, if anything, as you notice it now?"
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vet ikke om den strammingen er skyld eller bare slitenhet.",
+        "response": "Hva, om noe, hjelper deg å skille mellom dem når du legger merke til strammingen nå?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Use one clear focus on the stated contrast rather than two separately answered questions. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-arne_moderate_11",
@@ -7956,8 +8355,29 @@
         "response": "What would you like me to understand about it, without giving it another name?"
       },
       "no": {
-        "statement": "[Bestemt] Det er ikke skyld, ikke helt. Ikke gi meg et nytt navn ennå.",
-        "response": "Hva vil du at jeg skal forstå om det, uten at jeg gir det et nytt navn?"
+        "statement": "[Bestemt] Det er ikke skyld, ikke helt. Ikke sett et annet navn på det ennå.",
+        "response": "Hva vil du at jeg skal forstå om det, uten at jeg setter et annet navn på det?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Make relief from caregiving tasks distinct from relief from witnessing suffering in the established bereavement context; do not equate relief with lack of love. Repair the subordinate clause while leaving the starting point to him.",
+      "id": "dp_exploratory-questions_case-arne_hard_04",
+      "order": 28,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Careful] Relief from the care, relief from watching her suffer—they’re different.",
+        "response": "Which part would you like us to understand first?"
+      },
+      "no": {
+        "statement": "[Forsiktig] Lettelsen over at omsorgsoppgavene er over, og lettelsen over ikke lenger å se henne lide – det er to forskjellige ting.",
+        "response": "Hvilken del vil du at vi skal forstå først?"
       }
     },
     {
@@ -7977,8 +8397,29 @@
         "response": "What is it like to be unsure what you are missing?"
       },
       "no": {
-        "statement": "[Nølende] Jeg vet ikke om jeg savner henne eller den jeg var sammen med henne.",
+        "statement": "[Nølende] Jeg vet ikke om jeg savner henne eller den jeg selv var da jeg var sammen med henne.",
         "response": "Hvordan er det å være usikker på hva du savner?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Make being watched and neither description being complete natural Norwegian, without adding a surveillance motive.",
+      "id": "dp_exploratory-questions_case-arne_hard_10",
+      "order": 34,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Frowning] I wanted Emma there, and I hated being watched. Neither is the whole thing.",
+        "response": "What would help us hear the part that’s missing from those two descriptions?"
+      },
+      "no": {
+        "statement": "[Rynker pannen] Jeg ville ha Emma der, og jeg hatet at noen fulgte med på meg. Ingen av delene beskriver det fullt ut.",
+        "response": "Hva ville hjelpe oss å høre den delen som mangler i de to beskrivelsene?"
       }
     },
     {
@@ -8019,7 +8460,7 @@
         "response": "What feels different about putting the pencil down?"
       },
       "no": {
-        "statement": "[Lavt] Å legge fra meg blyanten kjennes annerledes enn å stoppe andre oppgaver.",
+        "statement": "[Lavt] Å legge fra meg blyanten kjennes annerledes enn å avslutte andre oppgaver.",
         "response": "Hva kjennes annerledes ved å legge fra deg blyanten?"
       }
     },
@@ -8082,8 +8523,8 @@
         "response": "What stood out to you about the way the offer came?"
       },
       "no": {
-        "statement": "[Lavt] Jeg ville ikke at tilbudet skulle slutte. Bare ... noe ved måten det kom på.",
-        "response": "Hva la du merke til ved måten tilbudet kom på?"
+        "statement": "[Lavt] Jeg ville fortsatt ha tilbudet om hjelp. Bare ... noe ved måten det ble gitt på.",
+        "response": "Hva la du særlig merke til ved måten tilbudet ble gitt på?"
       }
     },
     {
@@ -8173,6 +8614,48 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Replace the awkward nominal neiet while preserving the transition from right to mean without endorsing meanness.",
+      "id": "dp_exploratory-questions_case-mia_moderate_10",
+      "order": 22,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] Saying no felt right. Then it felt mean.",
+        "response": "What made the no start to feel mean?"
+      },
+      "no": {
+        "statement": "[Usikker] Det kjentes riktig å si nei. Så kjentes det slemt.",
+        "response": "Hva gjorde at det å si nei begynte å kjennes slemt?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Translate a phrase missing part of her experience idiomatically; the response explores her correction rather than imposing loss of independence.",
+      "id": "dp_exploratory-questions_case-mia_hard_03",
+      "order": 27,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Corrects] “Losing independence” isn’t quite it. That phrase misses something.",
+        "response": "What does that phrase leave out for you?"
+      },
+      "no": {
+        "statement": "[Korrigerer] «Å miste selvstendigheten» er ikke helt det. Det uttrykket fanger ikke alt.",
+        "response": "Hva er det uttrykket ikke fanger for deg?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Remove an unreported enough criterion; she may not yet know the desired alternative. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-mia_hard_07",
@@ -8187,7 +8670,7 @@
         "response": "What comes to mind as you wonder what you wanted instead?"
       },
       "no": {
-        "statement": "[Urolig] Jeg vet hva jeg ville at han sluttet med. Jeg er mindre sikker på hva jeg ville ha i stedet.",
+        "statement": "[Urolig] Jeg vet hva jeg ville at han skulle slutte med. Jeg er mindre sikker på hva jeg ville ha i stedet.",
         "response": "Hva dukker opp når du lurer på hva du ønsket i stedet?"
       }
     },
@@ -8210,6 +8693,27 @@
       "no": {
         "statement": "[Smiler svakt] Det kjentes som å være meg, men jeg kan ikke gi deg en inspirerende fortelling om det.",
         "response": "Hvordan var det for deg å kjenne deg som deg selv?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Make not wanting conversation natural spoken Norwegian; company is not automatically a request to tell a story.",
+      "id": "dp_exploratory-questions_case-mia_hard_10",
+      "order": 34,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] I want company tonight. I’m not sure I want conversation.",
+        "response": "What kind of company are you picturing?"
+      },
+      "no": {
+        "statement": "[Nølende] Jeg vil ha selskap i kveld. Jeg vet ikke om jeg har lyst til å snakke.",
+        "response": "Hva slags selskap ser du for deg?"
       }
     },
     {
@@ -8278,6 +8782,27 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Repair the Norwegian subordinate clauses; keep the open wish about what Ben should understand rather than prescribe a disclosure.",
+      "id": "dp_exploratory-questions_case-nora_easy_05",
+      "order": 5,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] I want Ben to understand something. I don’t know how to say it.",
+        "response": "What would you most want him to understand?"
+      },
+      "no": {
+        "statement": "[Nølende] Jeg vil at Ben skal forstå noe. Jeg vet ikke hvordan jeg skal si det.",
+        "response": "Hva vil du aller helst at han skal forstå?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "The need for Adam’s support does not establish coming home or a definite known wish. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-nora_easy_08",
@@ -8299,6 +8824,27 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Ask naturally what mattered about the conversation; leave enjoyment and significance open rather than assume a hidden painful feeling.",
+      "id": "dp_exploratory-questions_case-nora_easy_09",
+      "order": 9,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] I liked talking about the photographs. It mattered somehow.",
+        "response": "What mattered about that conversation?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg likte å snakke om bildene. Det betydde noe på et vis.",
+        "response": "Hva var det ved den samtalen som betydde noe for deg?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Explore the felt risk without presuming several known risks or requiring a most-important ranking. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-nora_easy_10",
@@ -8315,6 +8861,27 @@
       "no": {
         "statement": "[Rynker pannen] Å si fra kjennes risikabelt.",
         "response": "Hva kjennes risikabelt ved å si fra?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Repair the subordinate clause while allowing a concrete starting point without requiring a feeling label.",
+      "id": "dp_exploratory-questions_case-nora_easy_12",
+      "order": 12,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] I can’t tell what I need today.",
+        "response": "Which part of the day would you like us to understand first?"
+      },
+      "no": {
+        "statement": "[Usikker] Jeg vet ikke hva jeg trenger i dag.",
+        "response": "Hvilken del av dagen vil du at vi skal forstå først?"
       }
     },
     {
@@ -8355,8 +8922,29 @@
         "response": "What do you notice as you remember being unable to work afterwards?"
       },
       "no": {
-        "statement": "[Lavt] Jeg vet at ordene var feil. Jeg vet mindre om hvorfor jeg ikke kunne jobbe etterpå.",
+        "statement": "[Lavt] Jeg vet at ordene var feil. Jeg er mindre sikker på hvorfor jeg ikke kunne jobbe etterpå.",
         "response": "Hva merker du når du husker at du ikke kunne jobbe etterpå?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Avoid reading anger as directed at both the meeting and an unnamed object. Preserve anger plus something else unnamed, and make the near-experience invitation natural without deciding its label.",
+      "id": "dp_exploratory-questions_case-nora_moderate_03",
+      "order": 15,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] I’m angry about the meeting and something else I can’t name.",
+        "response": "What else is close as you remember the meeting?"
+      },
+      "no": {
+        "statement": "[Usikker] Jeg er sint på grunn av møtet og kjenner noe annet jeg ikke kan sette ord på.",
+        "response": "Hva mer merker du når du tenker tilbake på møtet?"
       }
     },
     {
@@ -8460,7 +9048,7 @@
         "response": "What do you notice as you keep explaining to Lina?"
       },
       "no": {
-        "statement": "[Lavt] Jeg er mindre sint på Lina, men forklarer fortsatt til henne.",
+        "statement": "[Lavt] Jeg er mindre sint på Lina, men fortsetter å forklare henne det.",
         "response": "Hva merker du i deg når du fortsetter å forklare for Lina?"
       }
     },
@@ -8523,8 +9111,50 @@
         "response": "What do you notice as you remember thanking him and later avoiding him?"
       },
       "no": {
-        "statement": "[Lavt] Jeg takket Max og unngikk ham etterpå. Jeg har ingen ryddig grunn.",
+        "statement": "[Lavt] Jeg takket Max og unngikk ham etterpå. Jeg har ingen enkel forklaring.",
         "response": "Hva merker du når du husker at du takket ham og senere unngikk ham?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "In context name it fairly is an adequate, fair description of an unclear reaction; avoid the literal navngi rettferdig, without assigning discrimination, motive or cause.",
+      "id": "dp_exploratory-questions_case-nora_hard_04",
+      "order": 28,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] Today’s interruption set something off. I can’t name it fairly yet.",
+        "response": "Which part of the moment can you describe without deciding its cause?"
+      },
+      "no": {
+        "statement": "[Usikker] Dagens avbrytelse satte i gang noe. Jeg klarer ennå ikke å sette ord på det på en dekkende måte.",
+        "response": "Hvilken del av øyeblikket kan du beskrive uten å avgjøre årsaken?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Make recognition with privacy natural Norwegian; do not make exposure of all aspects of the person a condition for recognizing the work.",
+      "id": "dp_exploratory-questions_case-nora_hard_05",
+      "order": 29,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] I want the work seen, but not every part of me seen.",
+        "response": "What would you want kept private within that recognition?"
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg vil at arbeidet skal bli sett, men ikke at alle sider av meg skal bli sett.",
+        "response": "Hva vil du holde privat når du får den anerkjennelsen?"
       }
     },
     {
@@ -8567,6 +9197,27 @@
       "no": {
         "statement": "[Nølende] Å bli og å slutte kjennes begge feil på ulike måter.",
         "response": "Hva vil du at vi først skal forstå om at både det å bli og det å slutte kjennes feil?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-13-exploratory-questions",
+      "reviewFocus": "Make the next-feeling sequence idiomatic without converting the client correction into guilt as a settled label.",
+      "id": "dp_exploratory-questions_case-nora_hard_10",
+      "order": 34,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] I enjoyed dinner. The next feeling wasn’t exactly guilt.",
+        "response": "How would you describe what “guilt” doesn’t quite capture?"
+      },
+      "no": {
+        "statement": "[Mykt] Jeg likte middagen. Følelsen som kom etterpå, var ikke helt skyld.",
+        "response": "Hvordan ville du beskrive det «skyld» ikke helt fanger?"
       }
     },
     {
@@ -25014,7 +25665,7 @@
               },
               "no": {
                 "statement": "[Flau] Når noen er snille mot meg, vet jeg plutselig ikke hva jeg skal gjøre med det.",
-                "response": "Når noen er snille mot deg og du blir usikker på hva du skal gjøre, hva merker du i deg?"
+                "response": "Når vennlighet gjør deg usikker på hva du skal gjøre, hvilken følelse merker du da?"
               }
             },
             {
@@ -25059,7 +25710,7 @@
                 "response": "What is that muted feeling like in you right now?"
               },
               "no": {
-                "statement": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke vite om jeg er trist eller bare nummen.",
+                "statement": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke å si om jeg er trist eller bare nummen.",
                 "response": "Hvordan kjennes den dempede følelsen i deg akkurat nå?"
               }
             },

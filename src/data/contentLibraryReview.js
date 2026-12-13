@@ -1,5 +1,4 @@
-// Bilingual library edits awaiting independent clinical review.
-// These metadata entries do not grant approval or replace existing risk flags.
+// Editorial review metadata; independent clinical approval remains pending.
 export const CONTENT_LIBRARY_REVIEW = {
   "dp_closing-after-emotional-work_case-sara_01": {
     "reviewStatus": "pending",
@@ -3845,7 +3844,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-sara_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Keep the Norwegian uncertainty about what to do rather than decide that receiving kindness is the specific difficulty. Independent clinical approval remains pending."
+    "reviewFocus": "Keep the Norwegian uncertainty about what to do rather than decide that receiving kindness is the specific difficulty. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Preserve the English focus on a feeling coming up rather than broadening it to any noticing; still leave the feeling unspecified. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-sara_07": {
     "reviewStatus": "pending",
@@ -3865,7 +3866,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-sara_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Do not prescribe an emotional sequence before the decision to cross the street. Independent clinical approval remains pending."
+    "reviewFocus": "Do not prescribe an emotional sequence before the decision to cross the street. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Avoid the cafe does not specify never passing it; keep the crossing action without adding the precise route outcome. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-sara_11": {
     "reviewStatus": "pending",
@@ -3920,12 +3923,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-laura_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Keep muted experience open between sadness and numbness rather than replace it with the more clinical flattened label. Independent clinical approval remains pending."
+    "reviewFocus": "Keep muted experience open between sadness and numbness rather than replace it with the more clinical flattened label. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Use a natural cannot-tell construction while preserving uncertainty between sadness and numbness rather than asserting both. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-laura_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Do not locate a hidden feeling beneath acting as if nothing happened. Independent clinical approval remains pending."
+    "reviewFocus": "Do not locate a hidden feeling beneath acting as if nothing happened. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Preserve the remainder-of-the-night span rather than silently restricting it to evening; keep pretending it was nothing as her action. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-laura_04": {
     "reviewStatus": "pending",
@@ -3940,7 +3947,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-laura_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Use a natural Norwegian question about the actual flat experience, without diagnosing it or assigning its cause. Independent clinical approval remains pending."
+    "reviewFocus": "Use a natural Norwegian question about the actual flat experience, without diagnosing it or assigning its cause. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Keep flatness as felt experience, not literal news landing; restore the inside quality of the English question rather than only asking about news generally. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-laura_08": {
     "reviewStatus": "pending",
@@ -3950,7 +3959,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-laura_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Preserve the stated anticipated trouble/scolding rather than broaden it to actual danger. Independent clinical approval remains pending."
+    "reviewFocus": "Preserve the stated anticipated trouble/scolding rather than broaden it to actual danger. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Get in trouble leaves feared consequences unspecified; kjeft narrows them to scolding. Preserve the fear as a feeling rather than asserting actual danger. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-laura_10": {
     "reviewStatus": "pending",
@@ -3965,12 +3976,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-carlos_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Repeated imagined replies do not establish an inner purpose they are trying to answer. Independent clinical approval remains pending."
+    "reviewFocus": "Repeated imagined replies do not establish an inner purpose they are trying to answer. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Restore the anticipated consequence will make things worse rather than an added only and unqualified present outcome. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-carlos_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Remove an invented sharpest place and keep the anticipated loss of respect subjective. Independent clinical approval remains pending."
+    "reviewFocus": "Remove an invented sharpest place and keep the anticipated loss of respect subjective. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Back down in a conflict is gi seg, not necessarily physically withdrawing; keep loss of respect as his felt possibility. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-carlos_04": {
     "reviewStatus": "pending",
@@ -3995,7 +4010,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-carlos_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Use natural Norwegian while exploring the stated wish; do not declare the family already safe. Independent clinical approval remains pending."
+    "reviewFocus": "Use natural Norwegian while exploring the stated wish; do not declare the family already safe. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Restore attention to his word safe and the wish, rather than replacing it with a broader summary; keep one open inward question. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-nina_01": {
     "reviewStatus": "pending",
@@ -4010,7 +4027,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-nina_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Keep imagined care distinct from care actually received; allow self-judgment alongside the wish rather than bypassing it with a before phase. Independent clinical approval remains pending."
+    "reviewFocus": "Keep imagined care distinct from care actually received; allow self-judgment alongside the wish rather than bypassing it with a before phase. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Then is a sequence, not the added degree so selfish; retain wanting care followed by self-judgment. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-nina_09": {
     "reviewStatus": "pending",
@@ -4030,7 +4049,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-aisha_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Clarify the current scratching/urges before deeper exploration without promising no reaction, assuming injury, or treating this first question as a complete assessment. Correct casual versus random in the Norwegian marker. Independent clinical approval remains pending."
+    "reviewFocus": "Clarify the current scratching/urges before deeper exploration without promising no reaction, assuming injury, or treating this first question as a complete assessment. Correct casual versus random in the Norwegian marker. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Preserve casual presentation rather than random content in the retained client line; make the current scratching/urge check explicitly self-directed in both languages without claiming this is a full assessment. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-aisha_08": {
     "reviewStatus": "pending",
@@ -4055,12 +4076,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-aisha_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Not sending does not establish putting down a phone; keep the unknown remaining feeling open without a progress verdict. Independent clinical approval remains pending."
+    "reviewFocus": "Not sending does not establish putting down a phone; keep the unknown remaining feeling open without a progress verdict. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Left feeling is her felt aftermath, not unspecified things left over; preserve uncertainty without prescribing a single emotion or a progress story. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-david_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "The stated hollowness can be explored without adding another feeling to it. Independent clinical approval remains pending."
+    "reviewFocus": "The stated hollowness can be explored without adding another feeling to it. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Follow his hollow wording rather than switching to a potentially broader emptiness label; the quality remains open without requiring bodily focus. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-david_03": {
     "reviewStatus": "pending",
@@ -4075,12 +4100,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-david_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Keep avoiding the appearance of exposure distinct from moving away from an inner feeling or reaching for a phone. Independent clinical approval remains pending."
+    "reviewFocus": "Keep avoiding the appearance of exposure distinct from moving away from an inner feeling or reaching for a phone. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Look exposed concerns appearing emotionally vulnerable, not literal visual undress; retain the clients stated purpose rather than inferring one from behavior alone. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-david_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Uncertainty between guilt and irritation does not establish that both are present and close together. Independent clinical approval remains pending."
+    "reviewFocus": "Uncertainty between guilt and irritation does not establish that both are present and close together. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Cannot tell is natural uncertainty, and guilt is a feeling; do not convert the alternatives into two established feelings or actual blame. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-david_09": {
     "reviewStatus": "pending",
@@ -4110,7 +4139,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-marcus_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Preserve the qualification about checking himself; he did not say he cannot remember laughing at all. Independent clinical approval remains pending."
+    "reviewFocus": "Preserve the qualification about checking himself; he did not say he cannot remember laughing at all. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Check oneself commonly means restrain oneself; holding back preserves that reading without asserting complete stopping or substituting self-monitoring. The question remains about not remembering an unrestrained laugh, not a claim of never laughing. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-arne_easy_03": {
     "reviewStatus": "pending",
@@ -4160,12 +4191,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-arne_hard_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Respect the correction without making a later search for a new label the assumed goal. Independent clinical approval remains pending."
+    "reviewFocus": "Respect the correction without making a later search for a new label the assumed goal. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Translate naming the experience naturally rather than giving him a new personal name; respect the correction without supplying a replacement emotion. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-arne_hard_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Uncertainty between possible descriptions need not establish two distinct known kinds of missing that he can compare. Independent clinical approval remains pending."
+    "reviewFocus": "Uncertainty between possible descriptions need not establish two distinct known kinds of missing that he can compare. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make the former-self referent explicit: missing the person he himself was when he was with Eva, not missing another partner. Keep uncertainty about which is missed. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-arne_hard_12": {
     "reviewStatus": "pending",
@@ -4175,7 +4210,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-mia_easy_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Putting the pencil down can be a pause; do not make it finishing the drawing, particularly in Norwegian. Independent clinical approval remains pending."
+    "reviewFocus": "Putting the pencil down can be a pause; do not make it finishing the drawing, particularly in Norwegian. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Use a natural verb for stopping a task, without treating a pencil as a symbol of a specific unstated feeling. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-mia_easy_05": {
     "reviewStatus": "pending",
@@ -4190,7 +4227,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-mia_moderate_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Do not assign the offerer’s gender or require the unclear feature to be named difficult. Independent clinical approval remains pending."
+    "reviewFocus": "Do not assign the offerer’s gender or require the unclear feature to be named difficult. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Avoid an offer literally stopping; preserve wanting the offer and an unfinished concern about how it was made, without assuming she wanted the help withdrawn or accepted. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-mia_moderate_03": {
     "reviewStatus": "pending",
@@ -4215,7 +4254,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-mia_hard_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Remove an unreported enough criterion; she may not yet know the desired alternative. Independent clinical approval remains pending."
+    "reviewFocus": "Remove an unreported enough criterion; she may not yet know the desired alternative. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Restore the modal in the wanted-him-to-stop clause; keep uncertainty about the alternative and allow an unfinished answer. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-mia_hard_09": {
     "reviewStatus": "pending",
@@ -4255,7 +4296,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-nora_moderate_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Work need not mean returning to drawings; do not invent a specific activity or attempted return. Independent clinical approval remains pending."
+    "reviewFocus": "Work need not mean returning to drawings; do not invent a specific activity or attempted return. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Preserve being less sure about the later inability to work, rather than broadly knowing less; no cause is supplied. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-nora_moderate_05": {
     "reviewStatus": "pending",
@@ -4280,7 +4323,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-nora_moderate_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Continuing to explain does not establish a hoped-for result or a planned next explanation. Independent clinical approval remains pending."
+    "reviewFocus": "Continuing to explain does not establish a hoped-for result or a planned next explanation. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make continued explaining to Lina grammatical without turning reduced anger into a resolved disagreement. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-nora_moderate_12": {
     "reviewStatus": "pending",
@@ -4295,7 +4340,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_exploratory-questions_case-nora_hard_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Do not supply an identifiable wish at an exact moment after thanks; behavior does not establish what she wanted. Independent clinical approval remains pending."
+    "reviewFocus": "Do not supply an identifiable wish at an exact moment after thanks; behavior does not establish what she wanted. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Translate no tidy reason as lacking a straightforward explanation, not lacking a morally orderly or legitimate reason. Independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-nora_hard_07": {
     "reviewStatus": "pending",
@@ -7233,5 +7280,229 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Affirm being upset about the problem without making its reality sound uncertain; take her own acknowledgment of the impact on Alex seriously alongside that distress, not instead of it.",
     "languageReviewPass": "2026-12-12-empathic-affirmation-validation",
     "languageReviewFocus": "Affirm being upset about the problem without making its reality sound uncertain; take her own acknowledgment of the impact on Alex seriously alongside that distress, not instead of it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-sara_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Make closest feeling idiomatic without requiring the strongest emotion or supplying which feeling must be found.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make closest feeling idiomatic without requiring the strongest emotion or supplying which feeling must be found. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-sara_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Clarify pausing to notice experience rather than the unnatural stopped-with construction; the emotion is already named and can still be explored.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Clarify pausing to notice experience rather than the unnatural stopped-with construction; the emotion is already named and can still be explored. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-michael_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Keep the sigh as a felt judgment, not an actual verdict or a literal landing; retain the open sequence question.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Keep the sigh as a felt judgment, not an actual verdict or a literal landing; retain the open sequence question. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-michael_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Use natural Norwegian for apologizing to someone and staying with a feeling, without endorsing apology as actual defeat.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "The original hardest-to-stay-with wording presupposes an identified intolerable feeling. Ask openly about the clients own handing-her-the-win experience without a hidden feeling, ranked intensity or loser identity. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-jason_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Preserve a self-heard voice judgment rather than a broad claim of how he appears to others; do not endorse pathetic as a fact.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Preserve a self-heard voice judgment rather than a broad claim of how he appears to others; do not endorse pathetic as a fact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-jason_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "About to expose him is an immediate anticipated experience; use natural Norwegian without assuming a particular hidden feeling.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "About to expose him is an immediate anticipated experience; use natural Norwegian without assuming a particular hidden feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-laura_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Sorting belongings does not establish putting them away or disposing of them; preserve the completed practical task and unsettled aftermath.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Sorting belongings does not establish putting them away or disposing of them; preserve the completed practical task and unsettled aftermath. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nina_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Caught my breath is recovering breath after effort, not simply taking one breath; keep the critical voice as reported without a diagnostic claim.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Caught my breath is recovering breath after effort, not simply taking one breath; keep the critical voice as reported without a diagnostic claim. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nina_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Ask about her current statement without inventing a separately quoted utterance or a prior event in which new words emerged.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Ask about her current statement without inventing a separately quoted utterance or a prior event in which new words emerged. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nina_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Deciding she failed is a conclusion, not deliberately choosing failure; keep the test as her self-evaluative metaphor and the answer unspecified.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Deciding she failed is a conclusion, not deliberately choosing failure; keep the test as her self-evaluative metaphor and the answer unspecified. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nina_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Crash on the sofa is tired settling, not literal impact or syncope. Holding others together is support, not physically keeping everyone together; retain the stated all-day effort without inventing another fatigue cause.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Crash on the sofa is tired settling, not literal impact or syncope. Holding others together is support, not physically keeping everyone together; retain the stated all-day effort without inventing another fatigue cause. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-david_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Make exposing a felt blottlagt state rather than the awkward blottstillende; do not supply the emotion to be found.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make exposing a felt blottlagt state rather than the awkward blottstillende; do not supply the emotion to be found. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-david_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Use native speech for hearing a vocal resemblance rather than the double hører meg selv høres ut construction; retain the remembered father without a causal diagnosis.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Use native speech for hearing a vocal resemblance rather than the double hører meg selv høres ut construction; retain the remembered father without a causal diagnosis. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-marcus_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Preserve ignored calls rather than the phone as an object; ask about answering a call, not one of several physical phones.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Preserve ignored calls rather than the phone as an object; ask about answering a call, not one of several physical phones. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-marcus_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Replace a literal narrative-part construction with the anticipated loss, without establishing that the good actually will be taken away.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Replace a literal narrative-part construction with the anticipated loss, without establishing that the good actually will be taken away. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-arne_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "The established bilingual case history specifies repairing things at a physical local workshop. Clarify the English setting and use natural Norwegian about time there, rather than introducing a course or new activity.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "The established bilingual case history specifies repairing things at a physical local workshop. Clarify the English setting and use natural Norwegian about time there, rather than introducing a course or new activity. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-arne_easy_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Repair the conditional construction while leaving open what, if anything, would have helped from him.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Repair the conditional construction while leaving open what, if anything, would have helped from him. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-arne_easy_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Preserve as far as you can tell as a qualification, not a demand to access a bodily answer or establish a cause.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Preserve as far as you can tell as a qualification, not a demand to access a bodily answer or establish a cause. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-arne_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Make the question about company bringing loneliness closer idiomatic without deciding why company affects him this way.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make the question about company bringing loneliness closer idiomatic without deciding why company affects him this way. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-arne_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Clarify the referent as tightness and preserve if anything; neither guilt nor tiredness is an established answer.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Clarify the referent as tightness and preserve if anything; neither guilt nor tiredness is an established answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-arne_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Make relief from caregiving tasks distinct from relief from witnessing suffering in the established bereavement context; do not equate relief with lack of love. Repair the subordinate clause while leaving the starting point to him.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make relief from caregiving tasks distinct from relief from witnessing suffering in the established bereavement context; do not equate relief with lack of love. Repair the subordinate clause while leaving the starting point to him. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-arne_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Make being watched and neither description being complete natural Norwegian, without adding a surveillance motive.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make being watched and neither description being complete natural Norwegian, without adding a surveillance motive. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-mia_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Replace the awkward nominal neiet while preserving the transition from right to mean without endorsing meanness.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Replace the awkward nominal neiet while preserving the transition from right to mean without endorsing meanness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-mia_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Translate a phrase missing part of her experience idiomatically; the response explores her correction rather than imposing loss of independence.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Translate a phrase missing part of her experience idiomatically; the response explores her correction rather than imposing loss of independence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-mia_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Make not wanting conversation natural spoken Norwegian; company is not automatically a request to tell a story.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make not wanting conversation natural spoken Norwegian; company is not automatically a request to tell a story. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nora_easy_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Repair the Norwegian subordinate clauses; keep the open wish about what Ben should understand rather than prescribe a disclosure.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Repair the Norwegian subordinate clauses; keep the open wish about what Ben should understand rather than prescribe a disclosure. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nora_easy_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Ask naturally what mattered about the conversation; leave enjoyment and significance open rather than assume a hidden painful feeling.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Ask naturally what mattered about the conversation; leave enjoyment and significance open rather than assume a hidden painful feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nora_easy_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Repair the subordinate clause while allowing a concrete starting point without requiring a feeling label.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Repair the subordinate clause while allowing a concrete starting point without requiring a feeling label. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nora_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Avoid reading anger as directed at both the meeting and an unnamed object. Preserve anger plus something else unnamed, and make the near-experience invitation natural without deciding its label.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Avoid reading anger as directed at both the meeting and an unnamed object. Preserve anger plus something else unnamed, and make the near-experience invitation natural without deciding its label. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nora_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "In context name it fairly is an adequate, fair description of an unclear reaction; avoid the literal navngi rettferdig, without assigning discrimination, motive or cause.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "In context name it fairly is an adequate, fair description of an unclear reaction; avoid the literal navngi rettferdig, without assigning discrimination, motive or cause. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nora_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Make recognition with privacy natural Norwegian; do not make exposure of all aspects of the person a condition for recognizing the work.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make recognition with privacy natural Norwegian; do not make exposure of all aspects of the person a condition for recognizing the work. Independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-nora_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-13-exploratory-questions",
+    "reviewFocus": "Make the next-feeling sequence idiomatic without converting the client correction into guilt as a settled label.",
+    "languageReviewPass": "2026-12-13-exploratory-questions",
+    "languageReviewFocus": "Make the next-feeling sequence idiomatic without converting the client correction into guilt as a settled label. Independent native-language and clinical approval remain pending."
   }
 };

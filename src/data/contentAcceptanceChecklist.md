@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-12-v26
-Generated: 2026-12-12T20:30:39.715Z
+Revision: 2026-12-13-v27
+Generated: 2026-12-13T10:35:27.714Z
 
 ## Gate
-- Approved items: 863/2856
+- Approved items: 849/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 122 (signals to inspect, not skill-failure verdicts)
@@ -343,6 +343,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-affirmation-validation_case-nora_hard_10 (pending): Affirm the ordinary frustrations she already has; do not phrase it as though she deserves to be given frustration. Independent clinical approval remains pending.
 - dp_empathic-affirmation-validation_case-nora_hard_11 (pending): Credit is recognition of authorship of work, not generic approval, and the request is more than a neutral message; no bravery condition is needed.
 - dp_empathic-affirmation-validation_case-nora_hard_12 (pending): Do not infer a need for more time or an announced preferred outcome; honor her actual request for support before celebration. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-sara_02 (pending): Make closest feeling idiomatic without requiring the strongest emotion or supplying which feeling must be found.
 - dp_exploratory-questions_case-sara_03 (pending): Explore the stated anger/self-judgment sequence without requiring a hidden feeling underneath. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_05 (pending): Looking for deleted pictures does not establish inability to leave them deleted or a strongest feeling. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_06 (pending): Keep the Norwegian uncertainty about what to do rather than decide that receiving kindness is the specific difficulty. Independent clinical approval remains pending.
@@ -351,15 +352,19 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-sara_09 (pending): Leaving before tears does not by itself establish an intention to conceal a particular feeling. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_10 (pending): Do not prescribe an emotional sequence before the decision to cross the street. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_11 (pending): The uncompleted restaurant booking does not establish that she planned to go alone. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-sara_12 (pending): Does one open question invite exploration of an already named feeling without supplying its meaning?
+- dp_exploratory-questions_case-sara_12 (pending): Clarify pausing to notice experience rather than the unnatural stopped-with construction; the emotion is already named and can still be explored.
+- dp_exploratory-questions_case-michael_02 (pending): Keep the sigh as a felt judgment, not an actual verdict or a literal landing; retain the open sequence question.
 - dp_exploratory-questions_case-michael_03 (pending): Not being individually praised does not necessarily mean he was not named. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-michael_04 (pending): Explore the stated scanning without assigning a protective bracing function or anticipated feeling. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-michael_05 (pending): Use natural Norwegian for apologizing to someone and staying with a feeling, without endorsing apology as actual defeat.
 - dp_exploratory-questions_case-michael_08 (pending): The hurt is available, but its exact timing before the slam is not. Follow the present saying without endorsing door slamming. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-michael_09 (pending): Do not require a distinct feeling before the explosion or assume the metaphor establishes current physical violence. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-michael_10 (pending): Keep weakness as his felt experience rather than establish that others actually see a failure. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-michael_11 (pending): Acceptance of the report does not prove there was nothing left to correct. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-jason_02 (pending): Preserve a self-heard voice judgment rather than a broad claim of how he appears to others; do not endorse pathetic as a fact.
 - dp_exploratory-questions_case-jason_05 (pending): Follow the stated intention without adding that looking up itself feels risky. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-jason_07 (pending): Tracking an exit does not establish trying to escape a particular feeling. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-jason_09 (pending): About to expose him is an immediate anticipated experience; use natural Norwegian without assuming a particular hidden feeling.
 - dp_exploratory-questions_case-jason_10 (pending): Explore the heaviness without introducing belonging as a thought he has expressed. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_01 (pending): Keep muted experience open between sadness and numbness rather than replace it with the more clinical flattened label. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_02 (pending): Do not locate a hidden feeling beneath acting as if nothing happened. Independent clinical approval remains pending.
@@ -370,6 +375,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-laura_09 (pending): Preserve the stated anticipated trouble/scolding rather than broaden it to actual danger. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_10 (pending): Do not presume a hidden real reason behind her stated film preference or require its disclosure. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_11 (pending): Not asking questions does not establish complete silence; keep the actual kind of company open. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-laura_12 (pending): Sorting belongings does not establish putting them away or disposing of them; preserve the completed practical task and unsettled aftermath.
 - dp_exploratory-questions_case-carlos_02 (pending): Repeated imagined replies do not establish an inner purpose they are trying to answer. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-carlos_03 (pending): Remove an invented sharpest place and keep the anticipated loss of respect subjective. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-carlos_04 (pending): Respect not wanting to look at the flinch rather than instructing even a one-second exposure; invite only the permitted present edge. Independent clinical approval remains pending.
@@ -379,8 +385,12 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-carlos_10 (pending): Use natural Norwegian while exploring the stated wish; do not declare the family already safe. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nina_01 (pending): Guilt does not necessarily contain a global message about herself; explore its actual quality. Use natural Norwegian for the guilt arriving. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nina_02 (pending): Redoing work does not establish an inability to direct the help or a controlling motive. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-nina_04 (pending): Caught my breath is recovering breath after effort, not simply taking one breath; keep the critical voice as reported without a diagnostic claim.
+- dp_exploratory-questions_case-nina_06 (pending): Ask about her current statement without inventing a separately quoted utterance or a prior event in which new words emerged.
+- dp_exploratory-questions_case-nina_07 (pending): Deciding she failed is a conclusion, not deliberately choosing failure; keep the test as her self-evaluative metaphor and the answer unspecified.
 - dp_exploratory-questions_case-nina_08 (pending): Keep imagined care distinct from care actually received; allow self-judgment alongside the wish rather than bypassing it with a before phase. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nina_09 (pending): Do not require a hidden feeling under the stated anger. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-nina_10 (pending): Crash on the sofa is tired settling, not literal impact or syncope. Holding others together is support, not physically keeping everyone together; retain the stated all-day effort without inventing another fatigue cause.
 - dp_exploratory-questions_case-aisha_02 (pending): Do not supply an unbearable feeling or avoidance mechanism before the relational switch. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-aisha_03 (pending): Permit blankness and uncertainty rather than require a first identifiable feeling. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-aisha_05 (pending): Clarify the current scratching/urges before deeper exploration without promising no reaction, assuming injury, or treating this first question as a complete assessment. Correct casual versus random in the Norwegian marker. Independent clinical approval remains pending.
@@ -392,25 +402,36 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-david_02 (pending): The stated hollowness can be explored without adding another feeling to it. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-david_03 (pending): Listing achievements does not establish an intention to conceal a particular feeling. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-david_04 (pending): Wondering about the boss’s wish need not become established suspicion; preserve the client’s stated sequence. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-david_05 (pending): Make exposing a felt blottlagt state rather than the awkward blottstillende; do not supply the emotion to be found.
 - dp_exploratory-questions_case-david_06 (pending): Keep avoiding the appearance of exposure distinct from moving away from an inner feeling or reaching for a phone. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-david_07 (pending): Use native speech for hearing a vocal resemblance rather than the double hører meg selv høres ut construction; retain the remembered father without a causal diagnosis.
 - dp_exploratory-questions_case-david_08 (pending): Uncertainty between guilt and irritation does not establish that both are present and close together. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-david_09 (pending): Wanting recognition does not establish that it has not arrived. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-marcus_02 (pending): He has not decided what to leave alone; follow the actual uncertainty without requiring nightmare disclosure. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-marcus_04 (pending): Do not turn uncertainty between peaceful and closing-in silence into an established temporal shift. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-marcus_05 (pending): Do not assert a feeling is waiting in the apartment or require him to already know it. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-marcus_06 (pending): Preserve ignored calls rather than the phone as an object; ask about answering a call, not one of several physical phones.
+- dp_exploratory-questions_case-marcus_07 (pending): Replace a literal narrative-part construction with the anticipated loss, without establishing that the good actually will be taken away.
 - dp_exploratory-questions_case-marcus_08 (pending): Remove the assumption that a distinct feeling takes over after the startle. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-marcus_09 (pending): Preserve the qualification about checking himself; he did not say he cannot remember laughing at all. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-arne_easy_02 (pending): The established bilingual case history specifies repairing things at a physical local workshop. Clarify the English setting and use natural Norwegian about time there, rather than introducing a course or new activity.
 - dp_exploratory-questions_case-arne_easy_03 (pending): An automatic response does not imply access to a distinct moment just before it. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-arne_easy_05 (pending): Repair the conditional construction while leaving open what, if anything, would have helped from him.
 - dp_exploratory-questions_case-arne_easy_06 (pending): The difference may concern preparing food or another part of dinner, not necessarily sitting down to eat. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-arne_easy_07 (pending): The impact of hearing the song need not have occurred at its beginning. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-arne_easy_10 (pending): Preserve as far as you can tell as a qualification, not a demand to access a bodily answer or establish a cause.
 - dp_exploratory-questions_case-arne_easy_11 (pending): A nice day does not establish a return-home sequence; he may already have been at home. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-arne_easy_12 (pending): Do not restrict the change to an evening or presume wanting more room rather than something less or different. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-arne_moderate_03 (pending): Relief need not be defined only as freedom from something; explore without supplying its cause or erasing guilt. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-arne_moderate_05 (pending): Do not assume that the objection is specifically about being asked to leave something behind. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-arne_moderate_07 (pending): Keep anger and the subsequent judgment together rather than require judging to pause before the anger can be explored. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-arne_moderate_08 (pending): Make the question about company bringing loneliness closer idiomatic without deciding why company affects him this way.
+- dp_exploratory-questions_case-arne_moderate_09 (pending): Clarify the referent as tightness and preserve if anything; neither guilt nor tiredness is an established answer.
 - dp_exploratory-questions_case-arne_moderate_11 (pending): Use one clear focus on the stated contrast rather than two separately answered questions. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-arne_hard_01 (pending): Respect the correction without making a later search for a new label the assumed goal. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-arne_hard_04 (pending): Make relief from caregiving tasks distinct from relief from witnessing suffering in the established bereavement context; do not equate relief with lack of love. Repair the subordinate clause while leaving the starting point to him.
 - dp_exploratory-questions_case-arne_hard_06 (pending): Uncertainty between possible descriptions need not establish two distinct known kinds of missing that he can compare. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-arne_hard_10 (pending): Make being watched and neither description being complete natural Norwegian, without adding a surveillance motive.
 - dp_exploratory-questions_case-arne_hard_12 (pending): Use a plain collaborative question about actual tiredness rather than require a hidden feeling or awkward wording about its usefulness. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-mia_easy_02 (pending): Putting the pencil down can be a pause; do not make it finishing the drawing, particularly in Norwegian. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-mia_easy_05 (pending): The wished-for request does not establish a visit or a change she wants during visits. Independent clinical approval remains pending.
@@ -420,15 +441,22 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-mia_moderate_05 (pending): Do not assign Alex as the person present or a message she wanted him to understand; allow uncertainty and mixed wishes. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-mia_moderate_06 (pending): Guilt need not be a verbal self-message; explore its actual experience. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-mia_moderate_08 (pending): Do not decide that she minded a specific part or that the tour was actually handed over; uncertainty about her statement is enough. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-mia_moderate_10 (pending): Replace the awkward nominal neiet while preserving the transition from right to mean without endorsing meanness.
+- dp_exploratory-questions_case-mia_hard_03 (pending): Translate a phrase missing part of her experience idiomatically; the response explores her correction rather than imposing loss of independence.
 - dp_exploratory-questions_case-mia_hard_07 (pending): Remove an unreported enough criterion; she may not yet know the desired alternative. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-mia_hard_09 (pending): No particular ordinary detail or causal explanation is needed before the felt selfhood can be explored. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-mia_hard_10 (pending): Make not wanting conversation natural spoken Norwegian; company is not automatically a request to tell a story.
 - dp_exploratory-questions_case-mia_hard_11 (pending): True praise need not feel right; use one focus instead of requiring a liked part and a point where fit ended. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_easy_03 (pending): The word really does not establish that it appeared in a question rather than another kind of statement. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_easy_04 (pending): Do not invent a meeting, assume she actually looked at the drawings, or instruct her to view them now. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-nora_easy_05 (pending): Repair the Norwegian subordinate clauses; keep the open wish about what Ben should understand rather than prescribe a disclosure.
 - dp_exploratory-questions_case-nora_easy_08 (pending): The need for Adam’s support does not establish coming home or a definite known wish. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-nora_easy_09 (pending): Ask naturally what mattered about the conversation; leave enjoyment and significance open rather than assume a hidden painful feeling.
 - dp_exploratory-questions_case-nora_easy_10 (pending): Explore the felt risk without presuming several known risks or requiring a most-important ranking. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-nora_easy_12 (pending): Repair the subordinate clause while allowing a concrete starting point without requiring a feeling label.
 - dp_exploratory-questions_case-nora_moderate_01 (pending): The reported emotional sequence does not establish that Max continued speaking. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_moderate_02 (pending): Work need not mean returning to drawings; do not invent a specific activity or attempted return. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-nora_moderate_03 (pending): Avoid reading anger as directed at both the meeting and an unnamed object. Preserve anger plus something else unnamed, and make the near-experience invitation natural without deciding its label.
 - dp_exploratory-questions_case-nora_moderate_05 (pending): A partly untrue no-need statement does not establish that asking was difficult; keep the actual need uncertain. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_moderate_07 (pending): Respect the specific venue limit without recasting the meeting as objectively wrong or requiring a justification for the limit. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_moderate_08 (pending): Liking it more than expected need not mean the question itself differed from other questions. Ordinary positive experience can stay ordinary. Independent clinical approval remains pending.
@@ -437,8 +465,11 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-nora_moderate_12 (pending): The thought’s meaning need not be a benefit it offers; keep thought distinct from an action plan. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_hard_02 (pending): Use natural Norwegian while receiving the correction, without making her own belonging uncertain. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_hard_03 (pending): Do not supply an identifiable wish at an exact moment after thanks; behavior does not establish what she wanted. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-nora_hard_04 (pending): In context name it fairly is an adequate, fair description of an unclear reaction; avoid the literal navngi rettferdig, without assigning discrimination, motive or cause.
+- dp_exploratory-questions_case-nora_hard_05 (pending): Make recognition with privacy natural Norwegian; do not make exposure of all aspects of the person a condition for recognizing the work.
 - dp_exploratory-questions_case-nora_hard_07 (pending): Do not invent a response becoming closer; explore only the reported change. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_hard_09 (pending): Feeling wrong need not mean an objective cost; let her choose the starting point without deciding either job outcome. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-nora_hard_10 (pending): Make the next-feeling sequence idiomatic without converting the client correction into guilt as a settled label.
 - dp_providing-treatment-rationale_case-arne_easy_09 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
 - dp_providing-treatment-rationale_case-arne_hard_02 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
 - dp_providing-treatment-rationale_case-mia_easy_09 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.

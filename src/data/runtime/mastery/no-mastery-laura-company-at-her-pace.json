@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v26",
+  "revision": "2026-12-13-v27",
   "title": "Laura · Selskap i hennes tempo",
   "orientation": "Sammenhengende øyeblikk om utmattelse, varsom kontakt og å ta imot litt omsorg. Ingen detaljer fra minner eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -60,8 +60,8 @@
         "legacy_matrix_item"
       ],
       "bridge": "Laura er usikker på den dempede følelsen.",
-      "prompt": "Spør varsomt uten å gi henne en følelse.",
-      "text": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke vite om jeg er trist eller bare nummen.",
+      "prompt": "Spør varsomt uten å sette navn på følelsen for henne.",
+      "text": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke å si om jeg er trist eller bare nummen.",
       "suggestion": "Hvordan kjennes den dempede følelsen i deg akkurat nå?"
     },
     {

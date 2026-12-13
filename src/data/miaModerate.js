@@ -43,7 +43,7 @@ export const MIA_MODERATE = {
  ],
  'exploratory-questions':[
   ['[Hesitates] I said thank you, but something tightened between us.','What was happening for you as you said thank you?','[Nøler] Jeg sa takk, men noe strammet seg mellom oss.','Hva skjedde for deg mens du sa takk?'],
-  ['[Quietly] I didn’t want the offer to stop. Just... something about how it came.','What stood out to you about the way the offer came?','[Lavt] Jeg ville ikke at tilbudet skulle slutte. Bare ... noe ved måten det kom på.','Hva la du merke til ved måten tilbudet kom på?'],
+  ['[Quietly] I didn’t want the offer to stop. Just... something about how it came.','What stood out to you about the way the offer came?','[Lavt] Jeg ville fortsatt ha tilbudet om hjelp. Bare ... noe ved måten det ble gitt på.','Hva la du særlig merke til ved måten tilbudet ble gitt på?'],
   ['[Half-smiles] I called the drawing “good enough” very quickly.','What is it like to hear yourself call the drawing good enough?','[Smiler svakt] Jeg kalte tegningen «god nok» veldig fort.','Hvordan er det å høre deg selv kalle tegningen god nok?'],
   ['[Uncertain] Being noticed at work felt good until it didn’t.','When did it stop feeling good?','[Usikker] Det var godt å bli lagt merke til på jobb, til det ikke var det lenger.','Når sluttet det å kjennes godt?'],
   ['[Reflective] I’m not sure whether I wanted company or help that evening.','What do you notice as you remember that evening, without having to choose between company and help?','[Ettertenksom] Jeg vet ikke om jeg ønsket selskap eller hjelp den kvelden.','Hva merker du når du husker den kvelden, uten at du trenger å velge mellom selskap og hjelp?'],
@@ -51,7 +51,7 @@ export const MIA_MODERATE = {
   ['[Frowning] I can ask Sam for the chair. Asking Ella is different.','What changes when the person you ask is Ella?','[Rynker pannen] Jeg kan be Sam om stolen. Å spørre Ella er annerledes.','Hva endrer seg når det er Ella du spør?'],
   ['[Pauses] I said I didn’t mind handing over the tour. I’m not sure I meant it.','What do you notice as you wonder whether you meant that you did not mind?','[Tar en pause] Jeg sa at jeg ikke hadde noe imot å gi fra meg omvisningen. Jeg vet ikke om jeg mente det.','Hva merker du når du lurer på om du mente at du ikke hadde noe imot det?'],
   ['[Quietly] I want the help, but not that look.','What do you see in that look?','[Lavt] Jeg vil ha hjelpen, men ikke det blikket.','Hva ser du i det blikket?'],
-  ['[Unsure] Saying no felt right. Then it felt mean.','What made the no start to feel mean?','[Usikker] Det kjentes riktig å si nei. Så kjentes det slemt.','Hva gjorde at neiet begynte å kjennes slemt?'],
+  ['[Unsure] Saying no felt right. Then it felt mean.','What made the no start to feel mean?','[Usikker] Det kjentes riktig å si nei. Så kjentes det slemt.','Hva gjorde at det å si nei begynte å kjennes slemt?'],
   ['[Thoughtful] I used to know what counted as contributing. Now it’s muddled.','What would feel like a real contribution to you now?','[Ettertenksom] Før visste jeg hva som talte som å bidra. Nå er det uklart.','Hva ville kjennes som et ordentlig bidrag for deg nå?'],
   ['[Hesitates] When they praise me for coping, I go quiet.','What happens inside that quiet?','[Nøler] Når de roser meg for å mestre det, blir jeg stille.','Hva skjer i den stillheten?']
  ],
