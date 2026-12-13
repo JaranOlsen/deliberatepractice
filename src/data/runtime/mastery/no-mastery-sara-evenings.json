@@ -3,7 +3,7 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-12-12-v26",
+  "revision": "2026-12-13-v27",
   "supportedLevels": [
     "easy"
   ],
@@ -52,7 +52,7 @@
         "explore_meaning"
       ],
       "bridge": "Gå tilbake til samme øyeblikk og still et utforskende spørsmål.",
-      "prompt": "Spør om opplevelsen som allerede er beskrevet som liten.",
+      "prompt": "Spør om hvordan det er å kjenne seg «liten», slik hun selv beskriver det.",
       "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
       "suggestion": "Når du sier at du kjente deg liten, hvordan er det for deg nå?"
     },

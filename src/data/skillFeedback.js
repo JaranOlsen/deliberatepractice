@@ -58,10 +58,10 @@ export const SKILL_FEEDBACK = {
     ],
     "cues": [
       "Still ett tydelig spørsmål nær opplevelsen, ønsket, behovet eller det konkrete øyeblikket.",
-      "Gi rom for å ikke vite, korrigere og skifte fokus; respekter ord fremfor kropp og tydelige grenser."
+      "Gi rom for å ikke vite, korrigere og skifte fokus; respekter ønsker om å arbeide med bare ord og tydelige grenser."
     ],
     "middle": "Inviterer til relevant utforskning, men snevrer inn svaret, antar en skjult følelse eller hendelse, eller legger inn for mange krav.",
-    "high": "Stiller ett treffende spørsmål med rom for klientens eget svar. Ønsker, praktiske prioriteringer, usikkerhet, en konkret avklaring og bruk av ord kan passe fullt ut; et nytt følelsesnavn eller kroppslig fokus er ikke nødvendig.",
+    "high": "Stiller ett treffende spørsmål med rom for klientens eget svar. Ønsker, praktiske prioriteringer, usikkerhet, en konkret avklaring og arbeid med bare ord kan passe fullt ut; et nytt følelsesnavn eller kroppslig fokus er ikke nødvendig.",
     "target": "Still ett spørsmål som passer, og la svaret være åpent."
   }
 },

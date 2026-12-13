@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-12-v26",
+  "revision": "2026-12-13-v27",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -57,8 +57,8 @@
       ],
       "bridge": "Leo skiller mellom deler av selve lettelsen.",
       "prompt": "La ham velge hvilken del som skal tydeliggjøres først.",
-      "text": "[Forsiktig] Lettelse fra omsorgen, lettelse fra å se henne lide—det er forskjellig.",
-      "suggestion": "Hvilken del vil du at vi forstår først?"
+      "text": "[Forsiktig] Lettelsen over at omsorgsoppgavene er over, og lettelsen over ikke lenger å se henne lide – det er to forskjellige ting.",
+      "suggestion": "Hvilken del vil du at vi skal forstå først?"
     },
     {
       "id": "mastery_arne_hard_05",

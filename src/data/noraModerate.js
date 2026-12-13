@@ -43,8 +43,8 @@ export const NORA_MODERATE={
  ],
  'exploratory-questions':[
   ['[Hesitates] I was glad Max said something. Then I wanted to disappear.','What changed for you between being glad he spoke and wanting to disappear?','[Nøler] Jeg var glad Max sa noe. Så ville jeg forsvinne.','Hva endret seg for deg mellom å være glad for at han sa noe, og å ville forsvinne?'],
-  ['[Quietly] I know the words were wrong. I’m less sure why I couldn’t work afterwards.','What do you notice as you remember being unable to work afterwards?','[Lavt] Jeg vet at ordene var feil. Jeg vet mindre om hvorfor jeg ikke kunne jobbe etterpå.','Hva merker du når du husker at du ikke kunne jobbe etterpå?'],
-  ['[Unsure] I’m angry about the meeting and something else I can’t name.','What else is close as you remember the meeting?','[Usikker] Jeg er sint på grunn av møtet og noe annet jeg ikke kan navngi.','Hva mer er nært når du husker møtet?'],
+  ['[Quietly] I know the words were wrong. I’m less sure why I couldn’t work afterwards.','What do you notice as you remember being unable to work afterwards?','[Lavt] Jeg vet at ordene var feil. Jeg er mindre sikker på hvorfor jeg ikke kunne jobbe etterpå.','Hva merker du når du husker at du ikke kunne jobbe etterpå?'],
+  ['[Unsure] I’m angry about the meeting and something else I can’t name.','What else is close as you remember the meeting?','[Usikker] Jeg er sint på grunn av møtet og kjenner noe annet jeg ikke kan sette ord på.','Hva mer merker du når du tenker tilbake på møtet?'],
   ['[Reflective] The interruption might have been ordinary. I didn’t feel ordinary in it.','What was happening for you in that moment?','[Ettertenksom] Avbrytelsen kan ha vært vanlig. Jeg kjente meg ikke vanlig i den.','Hva skjedde for deg i det øyeblikket?'],
   ['[Quietly] I said I didn’t need anything from Adam. That wasn’t quite true.','As you hear yourself say you did not need anything from Adam, what do you notice now?','[Lavt] Jeg sa at jeg ikke trengte noe fra Adam. Det var ikke helt sant.','Hva merker du nå når du hører deg selv si at du ikke trengte noe fra Adam?'],
   ['[Half-smiles] I keep making the story funny. It wasn’t funny then.','What happens just before the joke arrives?','[Smiler svakt] Jeg gjør stadig historien morsom. Den var ikke morsom da.','Hva skjer rett før spøken kommer?'],
@@ -52,7 +52,7 @@ export const NORA_MODERATE={
   ['[Thoughtful] I liked being asked about the photographs more than I expected.','What was it like to be asked about the photographs?','[Ettertenksom] Jeg likte å bli spurt om bildene mer enn ventet.','Hvordan var det å bli spurt om bildene?'],
   ['[Uncertain] I don’t know whether I’m protecting myself or giving up.','What does each of those possibilities mean to you?','[Usikker] Jeg vet ikke om jeg beskytter meg eller gir opp.','Hva betyr hver av de mulighetene for deg?'],
   ['[Frowning] I want credit, but I get uneasy imagining the announcement.','What is that uneasiness like as you imagine the announcement?','[Rynker pannen] Jeg vil ha æren, men blir urolig når jeg ser for meg kunngjøringen.','Hvordan kjennes uroen når du ser for deg kunngjøringen?'],
-  ['[Quietly] I’m less angry with Lina, but I’m still explaining to her.','What do you notice as you keep explaining to Lina?','[Lavt] Jeg er mindre sint på Lina, men forklarer fortsatt til henne.','Hva merker du i deg når du fortsetter å forklare for Lina?'],
+  ['[Quietly] I’m less angry with Lina, but I’m still explaining to her.','What do you notice as you keep explaining to Lina?','[Lavt] Jeg er mindre sint på Lina, men fortsetter å forklare henne det.','Hva merker du i deg når du fortsetter å forklare for Lina?'],
   ['[Hesitant] Leaving the job is a thought, not a plan. It means something, though.','What does the thought of leaving the job mean to you?','[Nølende] Å slutte er en tanke, ikke en plan. Men den betyr noe.','Hva betyr tanken om å slutte for deg?']
  ],
  'empathic-explorations':[

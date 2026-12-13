@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-12-v26",
+  "revision": "2026-12-13-v27",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -55,9 +55,9 @@
         "explore_body",
         "explore_meaning"
       ],
-      "bridge": "Nora vet at ordene var feil, men vet mindre om hvorfor hun ikke kunne jobbe etterpå.",
+      "bridge": "Nora vet at ordene var feil, men er mindre sikker på hvorfor hun ikke kunne jobbe etterpå.",
       "prompt": "Spør om opplevelsen uten å kreve en ferdig forklaring.",
-      "text": "[Lavt] Jeg vet at ordene var feil. Jeg vet mindre om hvorfor jeg ikke kunne jobbe etterpå.",
+      "text": "[Lavt] Jeg vet at ordene var feil. Jeg er mindre sikker på hvorfor jeg ikke kunne jobbe etterpå.",
       "suggestion": "Hva merker du når du husker at du ikke kunne jobbe etterpå?"
     },
     {

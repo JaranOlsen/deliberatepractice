@@ -1086,9 +1086,9 @@ export const LANGUAGE_OVERRIDES = {
     "exploratory-questions": {
       "name": "Utforskende spørsmål",
       "description": "Still et åpent, opplevelsesnært spørsmål som vender oppmerksomheten innover mot det som kjennes følelsesmessig viktig.",
-      "summary": "Utforskende spørsmål inviterer klienten til å legge merke til sin egen opplevelse fremfor bare å forklare hendelser. Still ett åpent spørsmål om en følelse, en kroppslig fornemmelse, en impuls, et behov eller en personlig betydning. Gi tid til å kjenne etter, og følg det klienten oppdager.\n\nOpplevelsen trenger ikke være uklar. Klienten kan si «jeg var trist» uten å ha undersøkt hvordan tristheten var. Et enkelt spørsmål om det øyeblikket kan gi mer kontakt med opplevelsen. Spørsmål om årsaker og grunner kan trekke oppmerksomheten bort fra å kjenne etter; vurder hva spørsmålet inviterer til, fremfor å forby et bestemt spørreord.\n\nUtforskning kan hjelpe klienten å skille mellom følelsesreaksjoner, men ikke anta at den primære følelsen må være mer sårbar. Selvhevdende sinne, sorg, frykt og skam kan ha ulike roller ut fra situasjon og rekkefølge. La svaret være åpent fremfor å gi klienten følelsen hen forventes å finne.\n\nEt spørsmål kan også avklare det konkrete øyeblikket, et ønske, et praktisk behov eller hva klienten vil rette oppmerksomheten mot. Ord, bilder og kroppslig oppmerksomhet er muligheter, ikke påkrevde trinn. Vanlig glede, blandede følelser, tomhet og det å ikke vite kan få være som de er. Ikke krev en skjult følelse under sinnet eller en presis følelse før en automatisk handling. Spør gjerne om et tidligere øyeblikk når det er nyttig, uten å legge inn det som må ha skjedd der.\n\nHold deg til ett tydelig fokus. En kort bekreftelse kan komme før spørsmålet. Ikke gjør usikre alternativer til to kjente følelser, en handling til motivet bak den eller en husket rekkefølge til en oppdiktet hendelse. Respekter korrigering, privatliv, fysiske begrensninger og ønsker om ikke å bruke kroppen eller gå tilbake til et bilde. Et samarbeid om hva som ville være til hjelp, kan være det riktige første spørsmålet. En aktuell bekymring for sikkerhet eller kontakt kan kreve en direkte avklaring før videre utforskning; det første spørsmålet er ikke en full vurdering. Når en tydelig grense tilsier å ta en pause eller skifte fokus, gjør det uten å kreve enda et innoverrettet spørsmål først.",
+      "summary": "Utforskende spørsmål inviterer klienten til å legge merke til sin egen opplevelse fremfor bare å forklare hendelser. Still ett åpent spørsmål om en følelse, en kroppslig fornemmelse, en impuls, et behov eller en personlig betydning. Gi tid til å kjenne etter, og følg det klienten oppdager.\n\nOpplevelsen trenger ikke være uklar. Klienten kan si «jeg var trist» uten å ha undersøkt hvordan tristheten var. Et enkelt spørsmål om det øyeblikket kan gi mer kontakt med opplevelsen. Spørsmål om årsaker og grunner kan trekke oppmerksomheten bort fra å kjenne etter; vurder hva spørsmålet inviterer til, fremfor å forby et bestemt spørreord.\n\nUtforskning kan hjelpe klienten å skille mellom følelsesreaksjoner, men ikke anta at den primære følelsen må være mer sårbar. Sinne som beskytter, sorg, frykt og skam kan ha ulike roller ut fra situasjon og rekkefølge. La svaret være åpent fremfor å gi klienten følelsen hen forventes å finne.\n\nEt spørsmål kan også avklare det konkrete øyeblikket, et ønske, et praktisk behov eller hva klienten vil rette oppmerksomheten mot. Ord, bilder og kroppslig oppmerksomhet er muligheter, ikke påkrevde trinn. Vanlig glede, blandede følelser, det å bli blank og det å ikke vite kan få være som de er. Ikke krev at klienten finner en skjult følelse under sinnet eller identifiserer en presis følelse før en automatisk handling. Spør gjerne om et tidligere øyeblikk når det er nyttig, uten å legge inn det som må ha skjedd der.\n\nHold deg til ett tydelig fokus. En kort bekreftelse kan komme før spørsmålet. Ikke gjør usikre alternativer til to kjente følelser, en handling til motivet bak den eller en husket rekkefølge til en oppdiktet hendelse. Respekter korrigeringer, ønsker om å holde noe privat, fysiske begrensninger og ønsker om ikke å rette oppmerksomheten mot kroppen eller gå tilbake til et bilde. Det første spørsmålet kan invitere til samarbeid om hva som ville være til hjelp. En aktuell bekymring for sikkerhet eller kontakt kan kreve en direkte avklaring før videre utforskning; det første spørsmålet er ikke en full vurdering. Når en tydelig grense tilsier å ta en pause eller skifte fokus, gjør det uten å kreve enda et innoverrettet spørsmål først.",
       "marker": "Klienten forteller om hendelser, analyserer en situasjon eller navngir en følelse uten å undersøke hvordan det oppleves. Det kan være noe uklart, eller en tydelig navngitt følelse der kroppslig kvalitet, betydning eller behov ennå ikke er utforsket.",
-      "aim": "Inviter til direkte utforskning slik at følelser, betydning og behov blir tydeligere med klientens egne ord.",
+      "aim": "Inviter til direkte utforskning slik at følelser, betydning og behov kan bli tydeligere med klientens egne ord.",
       "practiceFocus": "Still ett tydelig spørsmål som passer, og la svaret være åpent, også for usikkerhet, ønsker og praktiske behov.",
       "commonMiss": "Å stille flere spørsmål samtidig, finne på et motiv eller en skjult følelse, eller presse videre etter en korrigering eller grense.",
       "cases": {
@@ -3094,7 +3094,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-sara_02": {
       "text": "[Flau] Under brunsjen fortsatte jeg å si at det gikk bra, men jeg merket at jeg prøvde for hardt.",
-      "suggestion": "Når du merker at du prøver så hardt å virke som om det går bra, hvilken følelse er nærmest?"
+      "suggestion": "Når du merker at du prøver så hardt å virke som om det går bra, hvilken følelse kjennes nærmest?"
     },
     "dp_exploratory-questions_case-sara_03": {
       "text": "[Sint] Jeg ble sint for at han glemte bursdagen min, og så følte jeg meg teit som brydde meg.",
@@ -3110,7 +3110,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-sara_06": {
       "text": "[Flau] Når noen er snille mot meg, vet jeg plutselig ikke hva jeg skal gjøre med det.",
-      "suggestion": "Når noen er snille mot deg og du blir usikker på hva du skal gjøre, hva merker du i deg?"
+      "suggestion": "Når vennlighet gjør deg usikker på hva du skal gjøre, hvilken følelse merker du da?"
     },
     "dp_exploratory-questions_case-sara_07": {
       "text": "[Lavmælt] Jeg våkner og glemmer et sekund at han er borte, og så treffer det meg på nytt.",
@@ -3125,7 +3125,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hva merker du i øyeblikket når du ser de parene?"
     },
     "dp_exploratory-questions_case-sara_10": {
-      "text": "[Lavmælt] Jeg går over gaten for å slippe å passere kafeen vi pleide å kalle vår.",
+      "text": "[Lavmælt] Jeg krysser gata for å unngå kafeen vi pleide å kalle vår.",
       "suggestion": "Hva vekkes i deg når du ser for deg den kafeen?"
     },
     "dp_exploratory-questions_case-michael_01": {
@@ -3134,7 +3134,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-michael_02": {
       "text": "[Defensiv] Et sukk fra kona får meg til å anta at hun allerede har bestemt at jeg tar feil.",
-      "suggestion": "Når det sukket lander som en dom, hvilken følelse kommer først?"
+      "suggestion": "Når du opplever det sukket som en dom, hvilken følelse kommer først?"
     },
     "dp_exploratory-questions_case-michael_03": {
       "text": "[Anspent] Sjefen roste teamet, men ikke meg, og jeg klarte ikke å slutte å tenke på det.",
@@ -3145,8 +3145,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hvordan kjennes det i deg når du merker at du speider etter respektløshet i rommet?"
     },
     "dp_exploratory-questions_case-michael_05": {
-      "text": "[Defensiv] Når jeg beklager til kona mi, føles det som om jeg har gitt henne seieren.",
-      "suggestion": "Når det å beklage kjennes som å tape, hvilken følelse er vanskeligst å bli værende med?"
+      "text": "[Defensiv] Når jeg sier unnskyld til kona mi, føles det som om jeg har gitt henne seieren.",
+      "suggestion": "Hvordan er det for deg når det å si unnskyld kjennes som å gi henne seieren?"
     },
     "dp_exploratory-questions_case-michael_06": {
       "text": "[Anspent] Når jeg er usikker på et svar foran teamet, begynner jeg å snakke fortere så ingen skal merke det.",
@@ -3173,7 +3173,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Når det virker som om alle venter, hvilken følelse dukker opp?"
     },
     "dp_exploratory-questions_case-jason_02": {
-      "text": "[Skjelvende stemme] Stemmen skjelver når jeg sier navnet mitt, og så hører jeg hvor patetisk jeg virker.",
+      "text": "[Skjelvende stemme] Stemmen skjelver når jeg sier navnet mitt, og i mine egne ører høres jeg patetisk ut.",
       "suggestion": "Når du hører skjelvingen i stemmen din, hvilken følelse kommer først?"
     },
     "dp_exploratory-questions_case-jason_03": {
@@ -3202,18 +3202,18 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-jason_09": {
       "text": "[Engstelig] Jeg sier at jeg er opptatt før småprat kan avsløre hvor klein jeg er.",
-      "suggestion": "Når småprat kjennes som om det skal avsløre deg, hvilken følelse kommer først?"
+      "suggestion": "Når det kjennes som om småpraten er i ferd med å avsløre deg, hvilken følelse kommer først?"
     },
     "dp_exploratory-questions_case-jason_10": {
       "text": "[Stille] Søndagskveldene kjennes tunge, som om alle andre har et liv som venter på dem.",
       "suggestion": "Hvordan kjennes den tyngden på søndagskvelden for deg?"
     },
     "dp_exploratory-questions_case-laura_01": {
-      "text": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke vite om jeg er trist eller bare nummen.",
+      "text": "[Langsomt og flatt] De fleste dager føles dempet, og jeg klarer ikke å si om jeg er trist eller bare nummen.",
       "suggestion": "Hvordan kjennes den dempede følelsen i deg akkurat nå?"
     },
     "dp_exploratory-questions_case-laura_02": {
-      "text": "[Redd] Naboene kranglet i gangen, og jeg brukte resten av kvelden på å late som det ikke var noe.",
+      "text": "[Redd] Naboene kranglet i gangen, og jeg brukte resten av natten på å late som det ikke var noe.",
       "suggestion": "Hva merker du i deg når du husker krangelen i gangen?"
     },
     "dp_exploratory-questions_case-laura_03": {
@@ -3233,16 +3233,16 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hva kjenner du når du ser for deg å trenge noen i dag?"
     },
     "dp_exploratory-questions_case-laura_07": {
-      "text": "[Langsomt og flatt] Gode nyheter lander flatt, og jeg skjønner ikke hvorfor jeg ikke klarer å glede meg.",
-      "suggestion": "Hvordan opplever du det at gode nyheter kjennes så flate?"
+      "text": "[Langsomt og flatt] Gode nyheter kjennes flate, og jeg skjønner ikke hvorfor jeg ikke klarer å glede meg.",
+      "suggestion": "Hvordan kjennes den flatheten i deg når du får gode nyheter?"
     },
     "dp_exploratory-questions_case-laura_08": {
       "text": "[Fjern] Noen ganger kommer det en sang fra da jeg var gift, og tristheten dukker opp før jeg rekker å slå den av.",
       "suggestion": "Hvordan kjennes den tristheten når du husker at du hørte sangen?"
     },
     "dp_exploratory-questions_case-laura_09": {
-      "text": "[Anspent og på vakt] Jeg sier unnskyld for at jeg trenger trøst, som om det er noe jeg kan få kjeft for.",
-      "suggestion": "Hvordan er det å trenge trøst og føle at du kan få kjeft for å be om det?"
+      "text": "[Anspent og på vakt] Jeg sier unnskyld for at jeg trenger trøst, som om jeg kan få problemer hvis jeg ber om det.",
+      "suggestion": "Hvordan er det å trenge trøst og føle at du kan få problemer hvis du ber om den?"
     },
     "dp_exploratory-questions_case-laura_10": {
       "text": "[Flatt og på vakt] Jeg hopper over alt med krangling og slåssing og sier til folk at jeg bare ikke liker slike filmer.",
@@ -3253,12 +3253,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hva merker du inni deg når du tenker på at formannen stilte spørsmål ved deg?"
     },
     "dp_exploratory-questions_case-carlos_02": {
-      "text": "[Anspent] Etter en krangel går jeg og tenker på hva jeg burde ha sagt, selv når jeg vet at det bare gjør ting verre.",
+      "text": "[Anspent] Etter en krangel går jeg og tenker på hva jeg burde ha sagt, selv når jeg vet at det vil gjøre ting verre.",
       "suggestion": "Hva merker du i deg nå når du tenker på de svarene?"
     },
     "dp_exploratory-questions_case-carlos_03": {
-      "text": "[Redd] Hvis jeg trekker meg, føles det som om folk slutter å respektere meg.",
-      "suggestion": "Hvordan er det å føle at du kan miste folks respekt hvis du trekker deg?"
+      "text": "[Redd] Hvis jeg gir meg, føles det som om folk vil slutte å respektere meg.",
+      "suggestion": "Hvordan er det å føle at du kan miste folks respekt hvis du gir deg?"
     },
     "dp_exploratory-questions_case-carlos_04": {
       "text": "[Skamfull] Jeg ser stadig for meg at gutten min rykket til da jeg hevet stemmen, og jeg vil ikke se rett på det.",
@@ -3286,7 +3286,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-carlos_10": {
       "text": "[Sårbar] Det jeg vil mest, er at familien min skal føle seg trygg med meg.",
-      "suggestion": "Når du sier at du vil at familien skal føle seg trygg med deg, hva kjenner du i deg?"
+      "suggestion": "Når du sier «trygg», hva kjenner du i deg rundt det ønsket?"
     },
     "dp_exploratory-questions_case-nina_01": {
       "text": "[Sliten] Når jeg ber om hjelp, kommer skyldfølelsen skyllende, og jeg vil ta det tilbake.",
@@ -3301,7 +3301,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Idet neiet begynner å forsvinne, hva kjenner du i det øyeblikket?"
     },
     "dp_exploratory-questions_case-nina_04": {
-      "text": "[Skyldpreget] Når jeg hviler, kaller en stemme meg lat før jeg har rukket å trekke pusten.",
+      "text": "[Skyldpreget] Når jeg hviler, kaller en stemme meg lat før jeg engang har fått igjen pusten.",
       "suggestion": "Når ordet lat treffer, hvor kjenner du det mest?"
     },
     "dp_exploratory-questions_case-nina_05": {
@@ -3310,14 +3310,14 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-nina_06": {
       "text": "[Splittet] Utpå ettermiddagen skjønner jeg at jeg har sagt ja til tre ting jeg aldri hadde lyst til.",
-      "suggestion": "Når ordene «jeg hadde ikke lyst» kommer, hva legger du merke til inni deg?"
+      "suggestion": "Når du sier at du ikke hadde lyst, hva legger du merke til inni deg?"
     },
     "dp_exploratory-questions_case-nina_07": {
-      "text": "[Sliten] Jeg sammenligner meg med andre mødre og bestemmer meg for at jeg har strøket på en prøve alle andre forstår.",
-      "suggestion": "I øyeblikket du bestemmer deg for at du strøk på prøven, hvilken følelse kommer?"
+      "text": "[Sliten] Jeg sammenligner meg med andre mødre og konkluderer med at jeg har strøket på en prøve alle andre forstår.",
+      "suggestion": "Idet du konkluderer med at du har strøket på prøven, hvilken følelse dukker opp?"
     },
     "dp_exploratory-questions_case-nina_08": {
-      "text": "[Skyldpreget] Jeg drømmer om å bli tatt vare på og føler meg så egoistisk fordi jeg vil det.",
+      "text": "[Skyldpreget] Jeg drømmer om å bli tatt vare på, og så føler jeg meg egoistisk fordi jeg ønsker det.",
       "suggestion": "Hvordan er det å se for deg å bli tatt vare på når du samtidig dømmer deg selv for å ønske det?"
     },
     "dp_exploratory-questions_case-nina_09": {
@@ -3325,8 +3325,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hvordan kjennes det sinnet når du husker at du gjorde det selv?"
     },
     "dp_exploratory-questions_case-nina_10": {
-      "text": "[Sliten] Jeg krasjer på sofaen om kvelden etter å ha holdt alle sammen hele dagen.",
-      "suggestion": "Når du slutter å holde alle sammen, hva møter du i deg selv?"
+      "text": "[Sliten] Jeg synker helt utslitt ned i sofaen om kvelden etter å ha holdt alle de andre oppe hele dagen.",
+      "suggestion": "Når du ikke lenger holder alle de andre oppe, hva møter du i deg selv?"
     },
     "dp_exploratory-questions_case-aisha_01": {
       "text": "[Panisk] Hvis et svar ikke kommer etter at jeg har åpnet meg, begynner jeg å tenke at jeg var dum som stolte på dem.",
@@ -3346,7 +3346,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-aisha_05": {
       "text": "[Panisk] Jeg vil høres avslappet ut når jeg snakker om kloringen, så du ikke overreagerer.",
-      "suggestion": "Før vi går videre, hvordan er det med kloringen eller trangen til å klore akkurat nå?"
+      "suggestion": "Før vi går videre, hvordan er det med kloringen eller trangen til å klore deg akkurat nå?"
     },
     "dp_exploratory-questions_case-aisha_06": {
       "text": "[Desperat] Hvis du avlyser en time, vil jeg ikke komme tilbake og bli forlatt to ganger.",
@@ -3374,7 +3374,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-david_02": {
       "text": "[Kontrollert] Hvis jeg ikke vinner, føler jeg meg hul, som om det ikke er noe fast under meg.",
-      "suggestion": "Hvordan kjennes den tomheten for deg?"
+      "suggestion": "Hvordan opplever du den hule følelsen?"
     },
     "dp_exploratory-questions_case-david_03": {
       "text": "[Defensiv] Jeg begynner å ramse opp prestasjoner når jeg føler meg dømt av kona mi.",
@@ -3386,18 +3386,18 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-david_05": {
       "text": "[Avvisende] Å innrømme at jeg tar feil, får ansiktet til å brenne som om alle kan se gjennom meg.",
-      "suggestion": "Når det å innrømme feil kjennes blottstillende, hvilken følelse kommer opp?"
+      "suggestion": "Når det å innrømme feil får deg til å kjenne deg blottlagt, hvilken følelse dukker opp?"
     },
     "dp_exploratory-questions_case-david_06": {
-      "text": "[Unnvikende] Når samtalen blir følelsesladet, sjekker jeg telefonen så jeg slipper å se blottstilt ut.",
-      "suggestion": "Hvordan er det å sjekke telefonen for å slippe å virke blottstilt?"
+      "text": "[Unnvikende] Når samtalen blir følelsesladet, sjekker jeg telefonen så jeg slipper å framstå som sårbar.",
+      "suggestion": "Hvordan er det å sjekke telefonen for å slippe å framstå som sårbar?"
     },
     "dp_exploratory-questions_case-david_07": {
-      "text": "[Kontrollert] Når barna protesterer ved middagen, hører jeg meg selv høres ut som faren min.",
+      "text": "[Kontrollert] Når barna protesterer ved middagen, hører jeg faren min i min egen stemme.",
       "suggestion": "Hvilken følelse kommer opp når du hører den likheten?"
     },
     "dp_exploratory-questions_case-david_08": {
-      "text": "[Fjern] Siden affæren klarer jeg ikke vite om jeg føler skyld, eller bare irritasjon over at alle stadig tar det opp.",
+      "text": "[Fjern] Siden affæren klarer jeg ikke å si om jeg kjenner skyldfølelse eller bare er irritert over at alle stadig tar det opp.",
       "suggestion": "Hva merker du i deg når du prøver å finne ut hva du føler rundt at affæren blir tatt opp?"
     },
     "dp_exploratory-questions_case-david_09": {
@@ -3429,11 +3429,11 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hva vekkes i deg når du ser for deg å gå opp?"
     },
     "dp_exploratory-questions_case-marcus_06": {
-      "text": "[Stille og på vakt] Jeg holder lyset dempet og ignorerer telefonen så verden holder seg langt unna.",
-      "suggestion": "Hva skjer inni deg når du ser for deg å svare på en av telefonene?"
+      "text": "Jeg holder lyset dempet og lar være å svare når noen ringer, så verden holder seg langt unna.",
+      "suggestion": "Hva skjer inni deg når du ser for deg å svare på en av de oppringningene?"
     },
     "dp_exploratory-questions_case-marcus_07": {
-      "text": "[Flatt] Når noe godt skjer, venter jeg på delen der det blir tatt tilbake.",
+      "text": "Når noe godt skjer, venter jeg på at det skal bli tatt tilbake.",
       "suggestion": "Hvilken følelse kommer opp mens du venter på at det skal bli tatt tilbake?"
     },
     "dp_exploratory-questions_case-marcus_08": {
@@ -3441,8 +3441,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hva merker du nå når du husker den plutselige lyden og at du skvatt?"
     },
     "dp_exploratory-questions_case-marcus_09": {
-      "text": "[Stille og på vakt] Jeg husker ikke sist jeg lo ordentlig uten å stoppe meg selv.",
-      "suggestion": "Hvordan er det å ikke huske sist du lo ordentlig uten å stoppe deg selv?"
+      "text": "Jeg husker ikke sist jeg lo ordentlig uten å holde igjen.",
+      "suggestion": "Hvordan er det å ikke huske sist du lo ordentlig uten å holde igjen?"
     },
     "dp_exploratory-questions_case-marcus_10": {
       "text": "[Flatt] Jeg sier til meg selv at jeg har det best alene, fordi nærhet alltid koster noe.",
@@ -6549,7 +6549,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hva merker du nå når du husker at du lukket bestillingssiden?"
     },
     "dp_exploratory-questions_case-sara_12": {
-      "text": "[Lavt] Jeg var trist da jeg kom hjem. Jeg vet at det var tristhet. Jeg har sagt det mange ganger, men har ikke egentlig stoppet ved hvordan det øyeblikket var.",
+      "text": "[Lavt] Jeg var trist da jeg kom hjem. Jeg vet at det var tristhet. Jeg har sagt det mange ganger, men har ikke egentlig stanset opp ved hvordan jeg hadde det akkurat da.",
       "suggestion": "Når du ser for deg å komme hjem, hvordan kjennes den tristheten nå?"
     },
     "dp_exploratory-questions_case-michael_11": {
@@ -6573,7 +6573,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hvordan var det å ha venninnen din ved siden av deg uten at hun stilte spørsmål?"
     },
     "dp_exploratory-questions_case-laura_12": {
-      "text": "[Flatt] Jeg ryddet bort de siste tingene hans. Det var bare en praktisk jobb. Men etterpå fant jeg ikke ro, selv om alt endelig var ryddig.",
+      "text": "[Flatt] Jeg sorterte de siste tingene hans. Det var bare en praktisk jobb. Men etterpå fant jeg ikke ro, selv om alt endelig var ryddig.",
       "suggestion": "Hva merker du i den uroen akkurat nå?"
     },
     "dp_exploratory-questions_case-carlos_11": {
@@ -6597,7 +6597,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hvordan var det for deg etter at jeg sa at jeg ikke hadde bestemt for deg?"
     },
     "dp_exploratory-questions_case-aisha_12": {
-      "text": "[Fort, så med en pause] Jeg ville sende enda en melding, men lot være. Alle kaller det framgang. Jeg prøver fortsatt å finne ut hva jeg satt igjen med.",
+      "text": "[Fort, så med en pause] Jeg ville sende enda en melding, men lot være. Alle kaller det framgang. Jeg prøver fortsatt å finne ut hvordan jeg kjente meg etterpå.",
       "suggestion": "Hva merker du i deg nå når du husker at du lot være å sende enda en melding?"
     },
     "dp_exploratory-questions_case-david_11": {
