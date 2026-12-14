@@ -859,7 +859,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -951,7 +951,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1043,7 +1043,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1135,7 +1135,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1227,7 +1227,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1319,7 +1319,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1411,7 +1411,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1503,7 +1503,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1595,7 +1595,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1687,7 +1687,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1729,10 +1729,10 @@ export const LANGUAGE_OVERRIDES = {
     },
     "marker-recognition-chairwork": {
       "name": "Gjenkjenne markører og etablere stolarbeid",
-      "description": "Gjenkjenn selvkritikk, angstsplitt, selvavbrytelse eller et uoppgjort forhold, og hjelp klienten inn i en passende stoloppgave i samarbeid.",
-      "summary": "Lytt etter hvordan den følelsesmessige vansken skjer. Ved en selvkritisk splitt angriper eller presser klienten seg selv. Ved en angstsplitt skremmer klienten seg selv med forestillinger om hva som kan gå galt. Ved selvavbrytelse stopper hen følelser, behov eller uttrykk. Et uoppgjort forhold innebærer vedvarende uavklarte følelser overfor en viktig annen, også noen klienten fortsatt har i livet sitt.\n\nVed selvkritikk eller bekymring kan en tostolsdialog tydeliggjøre stemmen som angriper eller skremmer, og hvordan den virker på den som hører den. Ved selvavbrytelse inviterer du klienten til å vise hvordan hen stopper uttrykket: strammer seg, svelger ordene eller vender seg bort. Ved et uoppgjort forhold gir en tom stol mulighet til å henvende seg til den forestilte andre. Følelsen kan være sårethet, sinne, frykt, sorg, skyld eller lengsel; det trenger ikke være en klage.\n\nSett ord på det du merker med hverdagsspråk, gi en kort opplevelsesnær begrunnelse, undersøk om klienten vil prøve, og avklar hvem eller hva hver stol representerer. Gi én konkret invitasjon til å begynne, med rom for å si nei eller endre tempo. Selvavbrytelse vises gjennom klientens eget uttrykk; ikke be en annen deltaker holde hen fast. Nummenhet alene viser ikke hvordan klienten avbryter følelser; undersøk prosessen uten å kreve at en skjult følelse skal komme fram. En samtale i fantasien forplikter ikke klienten til å si det samme i virkeligheten og forteller ikke hva den andre faktisk tenker. Her øver dere på å gjenkjenne og starte en oppgave, ikke på hele prosessen frem til en løsning.",
-      "marker": "Selvangrep, forestillinger som skremmer eller presser klienten, en måte å stoppe egne følelser eller uttrykk på, eller uavklarte følelser overfor en viktig annen. Undersøk prosessen og om klienten er klar og villig før du foreslår stoloppgaven.",
-      "aim": "Gjenkjenn den følelsesmessige prosessen og etabler en passende stoloppgave tydelig nok til at klienten kan begynne.",
+      "description": "Gjenkjenn selvkritikk, skremmende bekymringer, selvavbrytelse eller uavklarte følelser overfor en viktig person. Finn sammen med klienten en passende stoloppgave å begynne på.",
+      "summary": "Lytt etter hvordan den følelsesmessige vansken kommer til uttrykk. Ved en selvkritisk splitt angriper eller presser klienten seg selv. Ved en bekymrings- eller angstsplitt skremmer klienten seg selv med forestillinger om hva som kan gå galt. Ved selvavbrytelse stopper hen følelser, behov eller uttrykk. Et uoppgjort forhold innebærer vedvarende uavklarte følelser overfor en viktig person, også noen klienten fortsatt har i livet sitt.\n\nVed selvkritikk eller bekymring kan en tostolsdialog tydeliggjøre stemmen som angriper eller skremmer, og hvordan den virker på den som hører den. Ved selvavbrytelse inviterer du klienten til å vise hvordan hen stopper uttrykket: strammer seg, svelger ordene eller vender seg bort. Ved et uoppgjort forhold gir en tom stol mulighet til å henvende seg til den forestilte andre. Følelsen kan være sårethet, sinne, frykt, sorg, skyldfølelse eller lengsel; det trenger ikke være en klage.\n\nSett ord på det du merker med hverdagsspråk, gi en kort opplevelsesnær begrunnelse, undersøk om klienten vil prøve, og avklar hvem eller hva hver stol representerer. Gi én konkret invitasjon til å begynne, med rom for å si nei eller endre tempo. Selvavbrytelse vises gjennom klientens eget uttrykk; ikke be en annen deltaker holde hen fast. Nummenhet alene viser ikke hvordan klienten avbryter følelser; undersøk prosessen uten å kreve at en skjult følelse skal komme fram. En samtale i fantasien forplikter ikke klienten til å si det samme i virkeligheten og forteller ikke hva den andre faktisk tenker. Her øver dere på å gjenkjenne og starte en oppgave, ikke på hele prosessen frem til en løsning.",
+      "marker": "Selvangrep, forestillinger som skremmer eller presser klienten, en måte å stoppe egne følelser eller uttrykk på, eller uavklarte følelser overfor en viktig person. Undersøk prosessen og om klienten er klar og villig før du foreslår stoloppgaven.",
+      "aim": "Gjenkjenn den følelsesmessige prosessen og etabler sammen med klienten en passende stoloppgave tydelig nok til at klienten kan begynne.",
       "practiceFocus": "Sett ord på prosessen, forklar posisjonene, undersøk om klienten vil prøve, og tilby ett konkret første steg.",
       "commonMiss": "Å behandle bekymring, selvangrep og selvavbrytelse som det samme, eller foreslå stoler uten en passende markør, villighet og en tydelig første invitasjon.",
       "cases": {
@@ -1779,7 +1779,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1871,7 +1871,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -1963,7 +1963,7 @@ export const LANGUAGE_OVERRIDES = {
           "schema": "Hvis jeg ikke er den tøffeste i rommet, blir jeg ikke respektert og kan bli skadet.",
           "practiceEdge": "Vis respekt for stoltheten samtidig som du lytter etter det lille, skamfulle og sårede stedet under trusselreaksjonen.",
           "style": "Kraftig, direkte stemme i korte utbrudd; stram kjeve; brystet fram; rynkede bryn; raske håndbevegelser; snøft; kort glaning før blikket viker.",
-          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo hull i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
+          "voice": "Hei, jeg heter Carlos. Folk sier hele tiden at jeg går fra null til hundre. Jeg tror ikke de skjønner hvordan det er når noen ser på deg som om du er en vits. Kona sier jeg skremmer henne, og ja, jeg slo knyttneven i garasjeveggen forrige måned. På jobb kan jeg styre et helt lag uten problem, helt til en fyr begynner å kjekke seg. Jeg trenger ikke en preken om sinne. Jeg trenger å ikke miste familien min på grunn av det."
         },
         "case-nina": {
           "label": "Nina (Moderat)",
@@ -5610,43 +5610,43 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-sara_01": {
       "text": "[Lavmælt] Jeg sier til meg selv at hvis jeg bare var sterkere, ville jeg vært over ham nå. Det kommer om natten når jeg savner ham: Normale mennesker går videre, du er patetisk som fortsatt trenger noen som dro.",
-      "suggestion": "Her er det en krevende stemme som kaller sorgen patetisk. Kan vi gi den stemmen denne stolen og den sårede siden den andre stolen noen minutter? Sitt her som den krevende stemmen og si setningene direkte; så flytter vi til siden som fortsatt savner ham og hører hvordan det er å få dem rettet mot seg."
+      "suggestion": "Her er det en streng stemme som kaller sorgen patetisk. Kan vi gi den stemmen denne stolen og siden som har det vondt den andre stolen i noen minutter? Hvis du vil prøve, sitt her som den strenge stemmen og si setningene direkte til deg selv i den andre stolen. Så kan vi flytte til siden som fortsatt savner ham og høre hvordan det er å få dem rettet mot seg."
     },
     "dp_marker-recognition-chairwork_case-sara_02": {
-      "text": "[Sint] Jeg fortsetter å spille av det jeg skulle ønske jeg hadde sagt da han dro. Han pakket så rolig, som om jeg allerede var fortid, og jeg frøs. Etterpå hørte jeg stadig: «Du fikk meg til å føle meg som noe som kunne kastes.»",
-      "suggestion": "Det er noe som fortsatt ikke er sagt til ham om å bli behandlet som noe som kunne kastes. Hvis du vil, kan vi hente ham inn i den tomme stolen og begynne med den ene setningen: «Du fikk meg til å føle meg som noe som kunne kastes.» Vi holder det til én eller to linjer om gangen."
+      "text": "[Sint] Jeg går stadig gjennom det jeg skulle ønske jeg hadde sagt da han dro. Han pakket så rolig, som om jeg allerede var fortid, og jeg stivnet. Etterpå hørte jeg stadig: «Du fikk meg til å føle meg som noe du bare kunne kvitte deg med.»",
+      "suggestion": "Det er noe du fortsatt ikke har sagt til ham om å bli behandlet som noe han bare kunne kvitte seg med. Hvis du vil, kan du se ham for deg i den tomme stolen og begynne med: «Du fikk meg til å føle meg som noe du bare kunne kvitte deg med.» Vi holder det til én eller to setninger om gangen."
     },
     "dp_marker-recognition-chairwork_case-sara_03": {
       "text": "[Flau] Når jeg begynner å gråte, svelger jeg hardt og stirrer opp i taket til det går over. Så kommer stemmen: Slutt å lage en scene, ingen orker dette igjen.",
-      "suggestion": "Tårene begynner å komme, og så kommer en annen side som svelger dem og kaller dem en scene. Vil du prøve å vise den stoppingen fra denne stolen: svelge, se bort og si at hun ikke skal gråte? Så flytter vi til den tårevåte siden og lar den svare kort."
+      "suggestion": "Tårene begynner å komme, og du svelger og ser opp i taket til det går over. Vil du utforske det med to stoler? Hvis du vil prøve, bruk denne stolen til siden som stopper gråten, og se for deg deg selv med tårene i den andre. Begynn med å vise hvordan du svelger og ser opp, bare så mye som du selv ønsker."
     },
     "dp_marker-recognition-chairwork_case-sara_04": {
       "text": "[Flau] Jeg ser på gamle bilder og sier til meg selv at jeg var for klengete, for dramatisk, for mye. Jeg zoomer inn på mitt eget ansikt og bygger en hel sak for at han dro fordi det ble utmattende å elske meg.",
-      "suggestion": "Denne gjennomgangen av bildene blir til en hard sak mot delen av deg som ønsket nærhet. Er det greit å gi den anklagende stemmen én stol og delen som ønsket kjærlighet den andre? Start i anklager-stolen og si ordene direkte: «du var for klengete, for dramatisk, for mye.» Så flytter vi til delen som hører det."
+      "suggestion": "Gjennomgangen av bildene blir til en hard anklage mot den siden av deg som ønsket nærhet. Er det greit å gi den anklagende stemmen én stol og siden som ønsket kjærlighet den andre? Hvis du vil prøve, begynn i stolen til den anklagende stemmen og si ordene direkte til deg selv i den andre: «Du var for klengete, for dramatisk, for mye.» Så kan vi flytte til siden som hører det."
     },
     "dp_marker-recognition-chairwork_case-sara_05": {
-      "text": "[Sint] Jeg spiller fortsatt av lunsjen med venninnen min, da hun sa at jeg kanskje bare burde gå videre. Jeg smilte som om jeg forsto, men inni meg ville jeg si: Slutt å skynde på meg, du får meg til å føle meg dum fordi jeg fortsatt elsker ham.",
-      "suggestion": "Det finnes en protest til venninnen din som aldri fikk et sted å lande. Hvis du vil, setter vi henne i den tomme stolen og begynner med linjen du svelget i lunsjen: «Slutt å skynde på meg.» Så stopper vi og ser hva som kommer videre."
+      "text": "[Sint] Jeg går fortsatt gjennom lunsjen med venninnen min, da hun sa at jeg kanskje bare burde gå videre. Jeg smilte som om jeg forsto, men inni meg ville jeg si: Slutt å skynde på meg, du får meg til å føle meg latterlig fordi jeg fortsatt elsker ham.",
+      "suggestion": "Det er en protest du ikke fikk uttrykt til venninnen din. Hvis du vil, se henne for deg i den tomme stolen og begynn med setningen du holdt tilbake i lunsjen: «Slutt å skynde på meg.» Så kan vi stoppe og se hva som kommer videre."
     },
     "dp_marker-recognition-chairwork_case-sara_06": {
       "text": "[Lavmælt] Når jeg begynner å savne ham, tar jeg telefonen og scroller til følelsen blir flat. Tommelen bare fortsetter, og når jeg ser opp igjen, kan jeg si til meg selv at det ikke var så viktig.",
-      "suggestion": "Telefonen blir måten savnet flates ut på før det får snakke. Kan vi sette opp to stoler for det? Fra denne stolen viser du hvordan du skroller følelsen ned; så flytter vi til siden som savner og lar den si noen få ord."
+      "suggestion": "Når du scroller, blir savnet mindre merkbart. Vil du prøve to stoler for å undersøke hvordan det skjer? Hvis du vil, bruk denne stolen til siden som scroller, og se for deg siden som savner ham i den andre. Begynn med å vise bevegelsen; vi kan stoppe der."
     },
     "dp_marker-recognition-chairwork_case-sara_07": {
-      "text": "[På gråten] Jeg tenker stadig at jeg ødela forholdet ved å be om for mye. Jeg spiller av kvelden da han sa at han trengte avstand, og så hører jeg meg selv si: Du presset for hardt, du burde vært lettere å elske.",
-      "suggestion": "En skyldstemme gjør behovet ditt for nærhet til bevis på at du ødela alt. Kan vi gi den skyldstemmen denne stolen og siden som trengte nærhet den andre? Start som skylden og si til henne: «du presset for hardt; du burde vært lettere å elske.» Så flytter vi til siden som trengte nærhet."
+      "text": "[På gråten] Jeg tenker stadig at jeg ødela forholdet ved å be om for mye. Jeg går gjennom kvelden da han sa at han trengte avstand, og så hører jeg meg selv si: Du presset for hardt, du burde vært lettere å elske.",
+      "suggestion": "En stemme som legger skylden på deg, gjør behovet for nærhet til bevis på at du ødela forholdet. Kan vi gi den stemmen denne stolen og siden som trenger nærhet den andre? Hvis du vil prøve, begynn som stemmen som legger skylden på deg, og si til deg selv i den andre stolen: «Du presset for hardt; du burde vært lettere å elske.» Så kan vi flytte til siden som trenger nærhet."
     },
     "dp_marker-recognition-chairwork_case-sara_08": {
       "text": "[Nølende] Jeg ser for meg at jeg sier til ham: «Du lot meg være alene med alt dette», og så stopper jeg meg selv. Halsen lukker seg, og jeg tenker: Ikke send det, ikke vær patetisk, han har allerede valgt å gå.",
-      "suggestion": "Det er ord du ikke har fått sagt til ham. Vil du prøve én setning med ham i tankene i den tomme stolen? Hvis du vil prøve, begynn med: «Du lot meg sitte igjen alene med alt dette». Vi kan stoppe hvis halsen begynner å snøre seg."
+      "suggestion": "Det er ord du ikke har fått sagt til ham. Vil du prøve én setning mens du ser ham for deg i den tomme stolen? Hvis du vil prøve, begynn med: «Du lot meg være alene med alt dette». Vi kan stoppe hvis halsen begynner å snøre seg."
     },
     "dp_marker-recognition-chairwork_case-sara_09": {
-      "text": "[Engstelig] Før en date ser jeg for meg at han legger merke til alt det trengende ved meg. Jeg hører: Ikke slapp av, ikke send melding for fort, ikke la ham se rotet. Hvis han ser det, går han også.",
+      "text": "[Engstelig] Før en date ser jeg for meg at han legger merke til alle tegn på at jeg trenger andre. Jeg hører: Ikke slapp av, ikke send melding for fort, ikke la ham se kaoset. Hvis han ser det, går han også.",
       "suggestion": "Reglene og spådommene skremmer deg før daten skjer. Vil du prøve to stoler for å høre hvordan det skjer? Hvis du vil, sitt her som stemmen som advarer, og se deg selv for deg i den andre stolen. Si den første regelen eller spådommen til henne; så kan vi høre hvordan den virker på henne."
     },
     "dp_marker-recognition-chairwork_case-sara_10": {
       "text": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.»",
-      "suggestion": "Den linjen hører hjemme direkte hos ham. Hvis du vil, henter vi ham inn i den tomme stolen og sier den én gang: «Du fikk gå, men jeg måtte bli igjen med alle minnene.» Så stopper vi før vi legger til noe mer."
+      "suggestion": "Den setningen ønsker du å si direkte til ham. Hvis du vil, kan du se ham for deg i den tomme stolen og si den én gang: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Så stopper vi før vi legger til noe mer."
     },
     "dp_marker-recognition-chairwork_case-michael_01": {
       "text": "[Anspent og skamfull] Hver gang jeg kjenner meg såret, særlig når kona mi sier at jeg virker såret, kommer ordene til faren min tilbake: Slutt å være svak og få kontroll. Da retter jeg meg opp og begynner å snakke som om ingenting traff.",
@@ -5654,23 +5654,23 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-michael_02": {
       "text": "[Anspent og sint] Jeg vil fortsatt fortelle faren min hva det kostet meg at han kalte hver følelse for svakhet.",
-      "suggestion": "Det peker mot et uavsluttet oppgjør med faren din. Hvis du vil, kan du sette ham i denne stolen og si hva det kostet å få sårhet behandlet som svakhet. Jeg holder det strukturert og kort."
+      "suggestion": "Det er fortsatt noe du vil si til faren din om hva dette kostet deg. Hvis du vil prøve, se ham for deg i den tomme stolen og begynn med «Da du kalte hver følelse for svakhet …». Fortell ham litt om hva det kostet deg; vi kan stoppe etter én setning."
     },
     "dp_marker-recognition-chairwork_case-michael_03": {
       "text": "[Anspent] I det sekundet jeg begynner å mykne, hører jeg: «Ta deg sammen», og så begynner jeg å ramse opp alt jeg burde gjort bedre.",
       "suggestion": "Den mykere følelsen begynner å vise seg, og så skjærer kommandoen inn. Vil du prøve to stoler for å se hvordan du stopper følelsen? Hvis du vil, se den mykere siden av deg selv for deg i den andre stolen. Fra denne stolen sier du «ta deg sammen» og ramser opp hva han burde gjort bedre; så flytter vi til den mykere siden."
     },
     "dp_marker-recognition-chairwork_case-michael_04": {
-      "text": "[Skamfull] Etter at jeg smeller, blir alle stille, og senere sitter jeg i bilen og kaller meg idiot for å ha mistet kontrollen igjen. Jeg sier det ikke høyt hjemme, men ordene fortsetter: Du er akkurat som ham, du lærer aldri.",
-      "suggestion": "Scenen i bilen blir til et indre angrep som lar deg sitte alene med skam. Kan vi sette den angripende stemmen i én stol og delen som smalt i den andre? Start som angrepet og si direkte til ham: «du er akkurat som ham; du lærer aldri.» Så flytter vi til siden som får det rettet mot seg."
+      "text": "[Skamfull] Etter at jeg har glefset til noen, blir alle stille, og senere sitter jeg i bilen og kaller meg idiot for å ha mistet kontrollen igjen. Jeg sier det ikke høyt hjemme, men ordene fortsetter: Du er akkurat som ham, du lærer aldri.",
+      "suggestion": "Scenen i bilen blir til et indre angrep som lar deg sitte alene med skam. Kan vi sette den angripende stemmen i én stol og siden som får kritikken rettet mot seg i den andre? Hvis du vil prøve, begynn som den angripende stemmen og si direkte til deg selv i den andre stolen: «Du er akkurat som ham; du lærer aldri.» Så kan vi flytte til siden som får det rettet mot seg."
     },
     "dp_marker-recognition-chairwork_case-michael_05": {
       "text": "[Anspent og sint] Jeg ser stadig for meg faren min sitte der med det blikket etter at jeg kom hjem med enda et trofé. Jeg vil si til ham: «Ingenting jeg gjorde var noen gang nok for deg, og jeg er lei av fortsatt å prøve å vinne.»",
-      "suggestion": "Det finnes fortsatt en direkte protest til faren din om aldri å være nok. Hvis du vil, setter vi ham i den tomme stolen og begynner med én linje: «Ingenting jeg gjorde var noen gang nok for deg.» Vi holder nok kontakt med både sinne og sårhet til å gå langsomt videre."
+      "suggestion": "Det er fortsatt en direkte protest til faren din om aldri å være nok. Hvis du vil, se ham for deg i den tomme stolen og begynn med én setning: «Ingenting jeg gjorde var noen gang nok for deg.» Vi kan ta det langsomt og legge merke til både sinnet og det som gjør vondt."
     },
     "dp_marker-recognition-chairwork_case-michael_06": {
-      "text": "[Anspent] Når kona mi prøver å ta på meg etter en krangel, lager jeg en spøk eller begynner å snakke om det som må fikses.",
-      "suggestion": "Spøken og fiksingen drar deg unna akkurat når noe mykere kommer nær. Vil du prøve to stoler for å se hvordan du vender deg bort? Hvis du vil, se den mykere siden av deg selv for deg i den andre stolen og vis hvordan du får ham til å spøke eller fikse; så flytter vi til den mykere siden og lar den svare."
+      "text": "[Anspent] Når kona mi søker kontakt med meg etter en krangel, spøker jeg eller begynner å snakke om det som må fikses.",
+      "suggestion": "Når hun søker kontakt, spøker du eller snakker om det som må fikses. Kan det stoppe en følelse eller et ønske? Hvis det passer og du vil undersøke det, bruk denne stolen til siden som stopper, og se for deg deg selv som tar imot kontakten hennes i den andre. Begynn med å vise hvordan du vender deg mot spøk eller fiksing."
     },
     "dp_marker-recognition-chairwork_case-michael_07": {
       "text": "[Bekymret] Før en presentasjon sjekker jeg lysbildene hele natten, fordi én feil ville bevise at jeg ikke burde ha ansvar.",
@@ -5678,99 +5678,99 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-michael_08": {
       "text": "[Skamfull] Morgenen etter at jeg har drukket for mye, sitter jeg på sengekanten, og angrepet starter før jeg engang husker alt. Patetisk. Svak. Samme ubrukelige mann, bare med en fasade av kontroll.",
-      "suggestion": "Angrepet morgenen etter er veldig direkte: patetisk, svak, ubrukelig. Kan vi sette den angripende stemmen i én stol og den skamfulle siden i den andre? Start fra angrepsstolen og si ordene til ham, så vi kan høre virkningen i stedet for at de bare går inni deg."
+      "suggestion": "Angrepet morgenen etter er veldig direkte: patetisk, svak, ubrukelig. Kan vi sette den angripende stemmen i én stol og den skamfulle siden i den andre? Hvis du vil prøve, begynn i stolen til den angripende stemmen og si ordene til deg selv i den andre. Da kan vi høre hvordan de virker, i stedet for at de bare fortsetter å gå i hodet ditt."
     },
     "dp_marker-recognition-chairwork_case-michael_09": {
       "text": "[Lav stemme] Jeg skulle ønske jeg kunne si til sønnen min at jeg er redd han lærer frykt av meg. Når han skvetter av stemmen min, vil jeg si: Jeg kjenner det blikket, og jeg hater at det nå henger sammen med meg.",
       "suggestion": "Det er noe du ikke har fått sagt om å se sønnen din skvette til. Vil du undersøke det med ham i tankene i den tomme stolen? Her prøver vi å forstå følelsene dine; sønnen din skal ikke måtte bære dem. Hvis du vil prøve, se ham for deg der og begynn med «Når jeg ser at du skvetter av stemmen min …» Vi kan stoppe etter én setning."
     },
     "dp_marker-recognition-chairwork_case-michael_10": {
-      "text": "[Anspent] Jeg begynner å si unnskyld, og så sier en stemme: «Ikke gi deg.» Den sier at hvis jeg mykner først, vinner kona mi, og jeg mister den siste respekten jeg har. Så svelger jeg unnskyldningen og begynner å snakke om det hun gjorde i stedet.",
-      "suggestion": "«Ikke gi etter»-stemmen stopper unnskyldningen ved å få reparasjon til å kjennes som nederlag. Vil du prøve to stoler for å høre den stemmen og siden som vil reparere? Hvis du vil, begynn som «ikke gi etter»-stemmen og si til den andre siden hvorfor han må holde unnskyldningen tilbake. Så flytter vi til siden som ville reparere og hører hva som blir blokkert."
+      "text": "[Anspent] Jeg begynner å si unnskyld, og så sier en stemme: «Ikke gi etter.» Den sier at hvis jeg mykner først, vinner kona mi, og jeg mister den siste respekten jeg har. Så svelger jeg unnskyldningen og begynner å snakke om det hun gjorde i stedet.",
+      "suggestion": "«Ikke gi etter»-stemmen får det å si unnskyld til å kjennes som nederlag. Vil du prøve to stoler for å undersøke hvordan den stopper deg? Hvis du vil, bruk denne stolen til stemmen som stopper, og se for deg siden som vil gjøre det godt igjen i den andre. Begynn med å si «ikke gi etter» til ham, slik du gjør når du holder unnskyldningen tilbake."
     },
     "dp_marker-recognition-chairwork_case-jason_01": {
-      "text": "[Stille] Jeg sier til meg selv at jeg må holde hodet nede, for hvis folk virkelig ser meg, kommer de til å le. I seminarer kjenner jeg advarselen starte før jeg sier noe: Bli liten, ikke gi dem noe å legge merke til.",
-      "suggestion": "Den advarende stemmen gjemmer deg før noen får sjansen til å le. Er det greit å gi advarselen én stol og den utsatte siden den andre? Start som advarselen og si til ham: «bli liten; ikke gi dem noe å legge merke til.»"
+      "text": "[Lavmælt] Jeg sier til meg selv at jeg må holde hodet nede, for hvis folk virkelig ser meg, kommer de til å le. I seminarer kjenner jeg advarselen starte før jeg sier noe: Hold deg i bakgrunnen, ikke gi dem noe å legge merke til.",
+      "suggestion": "Du advarer deg selv mot å bli synlig, med en forestilling om at folk vil le. Vil du prøve å gi stemmen som advarer én stol og siden av deg som hører den, den andre? Hvis du vil prøve, begynn som stemmen som advarer, og si til deg selv i den andre stolen: «Hold deg i bakgrunnen; ikke gi dem noe å legge merke til.»"
     },
     "dp_marker-recognition-chairwork_case-jason_02": {
       "text": "[Nølende] Jeg lurer fortsatt på hva jeg ville sagt til den vennen fra skolen som bare sluttet å snakke med meg. Den ene uken satt vi sammen i lunsjen, og så så han forbi meg som om jeg ikke var der. Jeg spurte aldri hvorfor.",
-      "suggestion": "Den vennen sitter fortsatt på et vis rett overfor deg i det ubesvarte lunsjøyeblikket. Hvis du vil, kan vi sette ham i den tomme stolen og begynne med spørsmålet du aldri stilte: «Hvorfor sluttet du å snakke med meg?» Vi holder det til noen få linjer om gangen."
+      "suggestion": "Du har fortsatt et spørsmål du aldri stilte den vennen. Hvis du vil, se ham for deg i den tomme stolen og begynn med «Hvorfor sluttet du å snakke med meg?» Vi kan ta noen få setninger om gangen."
     },
     "dp_marker-recognition-chairwork_case-jason_03": {
       "text": "[Engstelig] Når jeg vil bli med i en samtale, strammer halsen seg, og jeg sier til meg selv at jeg må vente på den perfekte åpningen. Så går åpningen forbi, og jeg kjenner meg lettet og ydmyket samtidig.",
       "suggestion": "Strammingen og ventingen ser ut til å stoppe deg fra å bli med. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, sitt her som stemmen som ber deg vente, og se deg selv for deg i den andre stolen, der du ønsker å bli med. Be ham vente på den perfekte åpningen; så kan vi bytte og høre hva det gjør med ham."
     },
     "dp_marker-recognition-chairwork_case-jason_04": {
-      "text": "[Skamfull] Etter at jeg sier hei på en klein måte, spiller jeg det av i timevis og kaller meg creepy. Det er ikke bare: Det var kleint. Det blir til: Folk merker at det er noe rart med deg, og nå vet de at de bør holde avstand.",
+      "text": "[Skamfull] Etter at jeg sier hei på en klein måte, går jeg gjennom det i hodet i timevis og kaller meg creepy. Det er ikke bare: Det var kleint. Det blir til: Folk merker at det er noe rart med deg, og nå vet de at de bør holde avstand.",
       "suggestion": "Én klein hilsen blir til en stemme som avsier en hel dom over deg. Kan vi gi den dømmende stemmen én stol og den flaue siden den andre? Start her og si linjen direkte: «Folk merker at det er noe rart med deg.» Så bytter vi til siden som bare prøvde å si hei."
     },
     "dp_marker-recognition-chairwork_case-jason_05": {
-      "text": "[Stille] Jeg husker fortsatt bordet på ungdomsskolen der de barna lo hver gang jeg snakket. Jeg vil spørre dem: Hva var det som var så morsomt med meg? Jeg spurte aldri; jeg lærte bare å snakke mindre.",
-      "suggestion": "De klassekameratene holder fortsatt på spørsmålet som fikk deg til å snakke mindre. Hvis du vil, kan vi plassere dem i den tomme stolen og spørre direkte, langsomt: «Hva var det som var så morsomt med meg?» Så stopper vi før du legger til mer."
+      "text": "[Lavmælt] Jeg husker fortsatt bordet på ungdomsskolen der de barna lo hver gang jeg snakket. Jeg vil spørre dem: Hva var det som var så morsomt med meg? Jeg spurte aldri; jeg lærte bare å snakke mindre.",
+      "suggestion": "Det er fortsatt et spørsmål du vil stille de klassekameratene om latteren deres. Hvis du vil, se dem for deg i den tomme stolen og spør direkte, langsomt: «Hva var det som var så morsomt med meg?» Så kan vi stoppe før du legger til mer."
     },
     "dp_marker-recognition-chairwork_case-jason_06": {
       "text": "[Nølende] Når noen gir meg et kompliment, trekker jeg på skuldrene og peker på det kleine før de rekker det. Det er som om jeg må komme dit først: Ja, men jeg hørtes rar ut på slutten, så ikke se for nøye.",
-      "suggestion": "Du trekker på skuldrene og peker på det kleine før komplimentet kan nå inn. Vil du prøve to stoler for å undersøke det? Hvis du vil, bruk denne stolen til siden som avleder komplimentet, og se deg selv for deg overfor. Vis skuldertrekket og si hva du sier til ham for å avvise det; så kan vi høre hvordan han tar det imot."
+      "suggestion": "Du trekker på skuldrene og peker på det kleine før komplimentet kan nå inn. Vil du prøve to stoler for å undersøke det? Hvis du vil, bruk denne stolen til siden som avviser komplimentet, og se deg selv for deg i den andre. Vis skuldertrekket og si hva du sier til ham for å avvise det; så kan vi høre hvordan han tar det imot."
     },
     "dp_marker-recognition-chairwork_case-jason_07": {
       "text": "[Bekymret] Før et sosialt arrangement begynner hodet mitt å ramse opp alle måtene jeg kan ydmyke meg på. Det viser meg at jeg står alene, sier feil ting, ler for sent, at alle legger merke til det. Når jeg kommer dit, prøver jeg allerede å ikke bli sett.",
-      "suggestion": "Bekymringen viser deg scener der du blir ydmyket, før du kommer fram. Vil du prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, sitt her som stemmen som bekymrer deg, og se deg selv for deg overfor, på vei til arrangementet. Fortell ham om den første scenen; så kan vi bytte og høre hvordan den virker på ham."
+      "suggestion": "Bekymringen viser deg scener der du blir ydmyket, før du kommer fram. Vil du prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, sitt her som stemmen som skremmer deg med det som kan skje, og se deg selv for deg i den andre stolen, rett før du skal på arrangementet. Fortell ham om den første scenen du frykter; så kan vi bytte og høre hvordan den virker på ham."
     },
     "dp_marker-recognition-chairwork_case-jason_08": {
       "text": "[Skamfull] Når jeg ikke blir invitert, sier jeg til meg selv at ingen ville ha meg der uansett. Så later jeg som jeg ikke bryr meg, men inni meg fortsetter stemmen: Ser du, dette er det som skjer når folk kan velge deg bort.",
-      "suggestion": "Å ikke bli invitert blir til en indre dom før såretheten får snakke. Kan vi sette domsstemmen i én stol og den sårede siden i den andre? Fra denne stolen sier du: «Dette er det som skjer når folk kan velge deg bort.» Så bytter vi, så den sårede siden kan svare."
+      "suggestion": "Når du ikke blir invitert, kommer det en hard indre dom over deg. Vil du bruke to stoler til å høre den dommen og hvordan den virker? Hvis du vil, bruk denne stolen til den dømmende stemmen, og se for deg deg selv som hører den i den andre. Begynn med å si direkte til ham: «Dette er det som skjer når folk kan velge deg bort.»"
     },
     "dp_marker-recognition-chairwork_case-jason_09": {
       "text": "[Nølende] Jeg vil si til den gamle vennen min: «Du forsvant, og jeg fikk aldri vite hvorfor.» Jeg husker fortsatt at jeg sjekket meldinger og lot som jeg hadde det fint på skolen. En del av meg synes det er dumt å bry seg nå, men en annen del vil fortsatt ha et svar.",
-      "suggestion": "Det er fortsatt ord og spørsmål til den vennen. Vil du prøve å si dem med ham i tankene i den tomme stolen? Hvis du vil prøve, se ham for deg der og begynn med «Du forsvant, og jeg fikk aldri vite hvorfor». Så kan vi stoppe og se hva mer du vil si, uten å anta at vi kan vite svaret hans."
+      "suggestion": "Det er fortsatt ord og spørsmål til den vennen. Vil du prøve å si dem mens du ser ham for deg i den tomme stolen? Hvis du vil prøve, se ham for deg der og begynn med «Du forsvant, og jeg fikk aldri vite hvorfor». Så kan vi stoppe og se hva mer du vil si, uten å anta at vi kan vite svaret hans."
     },
     "dp_marker-recognition-chairwork_case-jason_10": {
-      "text": "[Engstelig] Når jeg vil stille et spørsmål i timen, stirrer jeg på notatene til sjansen går forbi. Jeg vet at spørsmålet sikkert er normalt, men jeg får meg selv til å se opptatt ut til læreren går videre.",
-      "suggestion": "Å se opptatt ut stopper spørsmålet fra å bli stilt. Vil du prøve to stoler for å se hvordan du gjør det? Hvis du vil, bruk denne stolen til siden som holder deg taus, og se deg selv for deg i den andre, der du ønsker å spørre. Vis hvordan du holder blikket hans på notatene, eller be ham la være å se opp. Så kan vi bytte og høre hvordan det er for ham."
+      "text": "[Engstelig] Når jeg vil stille et spørsmål i timen, stirrer jeg på notatene til sjansen går forbi. Jeg vet at spørsmålet sikkert er normalt, men jeg får meg selv til å se opptatt ut til professoren går videre.",
+      "suggestion": "Å se opptatt ut stopper spørsmålet fra å bli stilt. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, bruk denne stolen til siden som stopper, og se for deg deg selv som ønsker å spørre i den andre. Begynn med å vise hvordan du holder ditt eget blikk på notatene. Så kan vi høre hvordan det er for siden som ønsker å spørre."
     },
     "dp_marker-recognition-chairwork_case-laura_01": {
       "text": "[Flatt og på vakt] Da mannen min dro, tenkte jeg: selvfølgelig gjorde han det. Hvem blir hos en som er så ødelagt?",
-      "suggestion": "Skilsmissen blir til en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler for å høre dommen og hvordan den virker på deg? Vi trenger ikke gjøre dette nå. Hvis du vil prøve, bruk denne stolen til stemmen som dømmer, og se deg selv for deg i den andre. Si de første ordene til henne; så kan vi høre hvordan hun tar dem imot."
+      "suggestion": "Det at han dro, blir til en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler for å høre dommen og hvordan den virker på deg? Vi trenger ikke gjøre dette nå. Hvis du vil prøve, bruk denne stolen til stemmen som dømmer, og se deg selv for deg i den andre. Si de første ordene til henne; så kan vi høre hvordan hun tar dem imot."
     },
     "dp_marker-recognition-chairwork_case-laura_02": {
-      "text": "[Fjern] Jeg sa aldri til moren min: «Du så hva som skjedde og fortsatte å vaske opp.» Jeg tenker fortsatt mer på det enn jeg vil.",
+      "text": "[Fjernt] Jeg sa aldri til moren min: «Du så hva som skjedde og fortsatte å vaske opp.» Jeg tenker fortsatt mer på det enn jeg vil.",
       "suggestion": "Moren din er i kjøkkenbildet: hun ser det og vasker likevel videre. Hvis du vil, setter vi henne i den tomme stolen, og du sier setningen direkte: «Du så hva som skjedde og fortsatte å vaske opp.» Tempoet er rolig, og du bestemmer hvor vi stopper."
     },
     "dp_marker-recognition-chairwork_case-laura_03": {
       "text": "[Anspent og på gråten] Da eksmannen min flyttet ut, gråt jeg ikke. Jeg vasket kjøkkenet og kjente ingenting, som om jeg burde vært såret, men bare var helt blank.",
-      "suggestion": "Du beskriver at du blir blank og holder deg opptatt. Kan vi først se om du merker noe du gjør for å holde følelser unna? Vi trenger ikke anta at det ligger noe sårt under. Hvis du kjenner igjen at du stopper deg selv og vil undersøke det, kan vi bruke én stol til det som stopper, og se deg selv for deg i den andre. Herfra viser du bare hvordan du vender tilbake til vaskingen; vi kan stoppe uten å få fram en bestemt følelse."
+      "suggestion": "Du beskriver at du blir blank og holder deg opptatt. Kan vi først se om du merker noe du gjør for å holde følelser unna? Vi trenger ikke anta at det ligger noe sårt under. Hvis du kjenner igjen at du stopper deg selv og vil undersøke det, kan vi bruke én stol til det som stopper, og se deg selv for deg i den andre. Herfra viser du bare hvordan du vender tilbake til vaskingen; vi kan stoppe uten at det må komme en følelse."
     },
     "dp_marker-recognition-chairwork_case-laura_04": {
-      "text": "[Fjern] Jeg lurer stadig på om eksen min visste hva som kom til å skje etter at han dro, at jeg kom til å vende alt tilbake mot meg selv. Jeg vil spørre ham: Visste du at jeg kom til å bære skylden for oss begge?",
+      "text": "[Fjernt] Jeg lurer stadig på om eksen min visste hva som kom til å skje etter at han dro, at jeg kom til å vende alt tilbake mot meg selv. Jeg vil spørre ham: Visste du at jeg kom til å bære skylden for oss begge?",
       "suggestion": "Spørsmålet retter seg mot ham, om hvordan du ble sittende igjen med hele skylden. Vil du prøve å spørre ham med den tomme stolen? Hvis du vil prøve, se ham for deg på en avstand du velger og spør: «Visste du at jeg kom til å bære skylden for oss begge?» Vi kan stoppe der."
     },
     "dp_marker-recognition-chairwork_case-laura_05": {
       "text": "[Flatt og på vakt] Jeg sier fortsatt til meg selv at jeg er skadet gods. Det kommer når noen er snille mot meg, eller når jeg tenker på å date igjen. Jeg hører: De ville gått hvis de visste nok, så ikke slipp noen for nær.",
-      "suggestion": "«Skadet gods»-stemmen holder deg unna nærhet før noen rekker å velge deg. Vil du prøve to stoler, én for stemmen og én for siden som hører den? Vi kan stoppe når som helst. Hvis du vil, sier du fra den første stolen: «De ville gått hvis de visste nok.» Så bytter vi og kjenner etter hvordan advarselen treffer."
+      "suggestion": "«Skadet gods»-stemmen forutsier at du blir avvist og sier at du ikke må slippe noen nær. Vil du prøve to stoler for å høre den advarselen og hvordan den virker? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg i den andre. Si til henne hvorfor hun ikke må slippe noen nær; så kan vi bytte og høre hvordan hun tar det imot."
     },
     "dp_marker-recognition-chairwork_case-laura_06": {
-      "text": "[Langsomt og flatt] Når sinnet begynner, vasker jeg benken, sjekker låsene eller skjenker et glass til følelsen forsvinner. Jeg bestemmer meg ikke for å stoppe det; jeg bare blir travel og langt borte før det får ord.",
+      "text": "[Langsomt og flatt] Når sinnet begynner, vasker jeg benken, sjekker låsene eller skjenker et glass til følelsen forsvinner. Jeg bestemmer meg ikke for å stoppe det; jeg bare blir opptatt med noe og fjern før det får ord.",
       "suggestion": "Du merker sinne, og så blir du travel og fjern. Vil du prøve to stoler for å undersøke hvordan det skjer, uten å måtte kjenne mer? Hvis du vil, bruk denne stolen til siden som vender seg bort, og se deg selv for deg overfor. Beskriv eller vis, uten å drikke, hvordan du vender deg mot benken eller låsene i stedet for sinnet. Så kan vi se hva du legger merke til; vi kan stoppe der."
     },
     "dp_marker-recognition-chairwork_case-laura_07": {
       "text": "[Skamfull] Jeg sier til meg selv at jeg burde ha visst bedre enn å stole på ham. Jeg går gjennom små tegn jeg overså og bygger en sak mot meg selv, som om jeg var dum fordi jeg ville tro at han var trygg.",
-      "suggestion": "Skylden fører en sak mot den delen av deg som ville ha trygghet. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Hvis du vil prøve, se den tillitsfulle siden av deg selv for deg i den andre stolen. Fra stolen med den anklagende stemmen sier du: «Du burde ha visst bedre; du var dum som stolte på ham.» Så bytter vi til den tillitsfulle delen som ble såret."
+      "suggestion": "Stemmen som legger skylden på deg, bygger en sak mot den siden som ønsket trygghet. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Hvis du vil prøve, se den tillitsfulle siden av deg selv for deg i den andre stolen. Fra stolen med den anklagende stemmen sier du: «Du burde ha visst bedre; du var dum som stolte på ham.» Så bytter vi til den tillitsfulle delen som ble såret."
     },
     "dp_marker-recognition-chairwork_case-laura_08": {
       "text": "[Lav stemme] Jeg sa aldri til mannen som skadet meg: «Du får ikke bestemme hva jeg er verdt.»",
-      "suggestion": "Den setningen hører direkte til mannen som skadet deg. Vil du prøve den ene setningen med ham i tankene i den tomme stolen? Du velger avstanden og kan stoppe når som helst. Hvis du vil prøve, se ham for deg der og si bare ordene du nettopp brukte."
+      "suggestion": "Det er noe du fortsatt ikke har sagt til mannen som skadet deg. Vil du prøve den ene setningen mens du ser ham for deg i den tomme stolen? Hvis du vil, velg en avstand som kjennes håndterlig og begynn med «Du får ikke bestemme hva jeg er verdt». Vi kan stoppe når som helst."
     },
     "dp_marker-recognition-chairwork_case-laura_09": {
       "text": "[Anspent og skamfull] Når jeg begynner å si at jeg er sint, hører jeg: «Ikke lag bråk.» Skuldrene strammer seg, stemmen blir høflig, og plutselig forklarer jeg hvorfor det sikkert ikke var så farlig.",
-      "suggestion": "«Ikke lag bråk»-stemmen stanser sinnet før det får stå oppreist. Vil du prøve to stoler, én for advarselen og én for sinnet? Hvis du vil, begynn som stemmen som advarer, og si til den sinte siden hvorfor hun må tie. Etterpå flytter vi til den sinte siden og hører én eller to enkle setninger."
+      "suggestion": "«Ikke lag bråk»-stemmen avbryter deg når du begynner å uttrykke sinne. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg med sinnet i den andre. Begynn med den første beskjeden som stopper henne fra å snakke; så kan vi høre fra den sinte siden."
     },
     "dp_marker-recognition-chairwork_case-laura_10": {
-      "text": "[Fjern] Jeg ser fortsatt for meg døren til rommet mitt etter at det skjedde, mens jeg ventet på å høre moren min komme ned gangen. Hun kom aldri. Jeg vil spørre henne: Hvorfor kom du aldri inn på rommet mitt etterpå?",
+      "text": "[Fjernt] Jeg ser fortsatt for meg døren til rommet mitt etter at det skjedde, mens jeg ventet på å høre moren min komme ned gangen. Hun kom aldri. Jeg vil spørre henne: Hvorfor kom du aldri inn på rommet mitt etterpå?",
       "suggestion": "Moren din er fraværende i gangen etterpå, og spørsmålet står fortsatt igjen. Vil du prøve å spørre henne med den tomme stolen? Hvis du vil, se henne for deg på en avstand du velger og begynn med: «Hvorfor kom du aldri inn på rommet mitt etterpå?» Vi kan stoppe etter den ene setningen."
     },
     "dp_marker-recognition-chairwork_case-carlos_01": {
-      "text": "[Sint, med knyttede never] Etter at jeg slo hull i veggen, tenkte jeg hele tiden: Hva slags mann skremmer sin egen familie? Jeg så ansiktet til sønnen min, og så startet angrepet, som om det ikke var noen far igjen, bare en farlig mann på kjøkkenet.",
-      "suggestion": "Hullet i veggen blir til et angrep på faren i deg. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Det unnskylder ikke at du skremte familien. Hvis du vil, se deg selv for deg i den andre stolen og si fra stolen med den anklagende stemmen: «Hva slags mann skremmer sin egen familie?» Så bytter vi og hører hva det gjør med ham."
+      "text": "[Sint, med knyttede never] Etter at jeg slo knyttneven i veggen, tenkte jeg hele tiden: Hva slags mann skremmer sin egen familie? Jeg så ansiktet til sønnen min, og så startet angrepet, som om det ikke var noen far igjen, bare en farlig mann på kjøkkenet.",
+      "suggestion": "Det at du slo i veggen, blir til et angrep på faren i deg. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Det unnskylder ikke at du skremte familien. Hvis du vil, se deg selv for deg i den andre stolen og si fra stolen med den anklagende stemmen: «Hva slags mann skremmer sin egen familie?» Så bytter vi og hører hva det gjør med ham."
     },
     "dp_marker-recognition-chairwork_case-carlos_02": {
       "text": "[Anspent og sint] Jeg vil fortsatt si til faren min at beltet ikke gjorde meg til mann. Det gjorde meg bare redd for ham.",
@@ -5778,7 +5778,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-carlos_03": {
       "text": "[Anspent og skamfull] Jeg begynner å si unnskyld til sønnen min, og så lukker munnen seg. Jeg tenker: ikke vis svakhet, og ansiktet mitt blir hardt.",
-      "suggestion": "Unnskyldningen begynner, og det harde ansiktet legger seg over den før den når sønnen din. Vil du prøve to stoler for å se hvordan du stopper unnskyldningen? Hvis du vil, se siden som ønsket å reparere for deg i den andre stolen. Fra denne stolen sier du at han ikke skal vise svakhet, og forsvarer det harde. Så flytter vi til faren som ville reparere."
+      "suggestion": "Du begynner å si unnskyld, så lukker du munnen og gjør ansiktet hardt. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil, bruk denne stolen til siden som stopper, og se for deg siden som vil be om unnskyldning i den andre. Begynn med å vise hvordan du lukker munnen, eller si «ikke vis svakhet» til den siden."
     },
     "dp_marker-recognition-chairwork_case-carlos_04": {
       "text": "[Skamfull] Etter at jeg roper, kaller jeg meg et monster og blir så sint på meg selv for å tenke det. Alle blir stille, jeg hører det ordet i hodet, og så svarer en annen del: Slutt å sutre og fiks det.",
@@ -5786,43 +5786,43 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-carlos_05": {
       "text": "[Anspent og sint] Jeg vil si til faren min: «Jeg var et barn, ikke en av soldatene dine.» Han fikk meg til å stå rett og tåle det, og selv nå låser ryggen seg før jeg klarer å si hvor redd jeg var.",
-      "suggestion": "Den setningen skal til faren din og måten han behandlet deg på. Hvis du vil, plasserer vi ham i den tomme stolen og lar deg si den direkte, mens jeg hjelper deg å holde rammen avgrenset."
+      "suggestion": "Det er noe du vil si til faren din om hvordan han behandlet deg. Hvis du vil, se ham for deg i den tomme stolen og begynn med «Jeg var et barn, ikke en av soldatene dine». Vi kan ta én setning om gangen og stoppe når du vil."
     },
     "dp_marker-recognition-chairwork_case-carlos_06": {
-      "text": "[Anspent] Når stemmen min skjelver, kremter jeg, retter meg opp og gjør ansiktet hardt. Jeg kan nesten høre faren min si: Ikke la dem se deg sånn, så jeg gjør det om til et blikk.",
-      "suggestion": "Det harde ansiktet gjør skjelvingen usynlig. Vil du prøve to stoler for å se hvordan du stopper skjelvingen? Hvis du vil, får siden med det harde ansiktet én stol og den skjelvende siden den andre. Fra den første stolen gjør du ansiktet hardt og sier: «Ikke la dem se deg sånn.» Så flytter vi til siden som skalv."
+      "text": "[Anspent] Når stemmen min skjelver, hoster jeg, retter meg opp og gjør ansiktet hardt. Jeg kan nesten høre faren min si: Ikke la dem se deg sånn, så jeg erstatter det med et stirrende blikk.",
+      "suggestion": "Når stemmen skjelver, hoster du og gjør ansiktet hardt. Vil du prøve to stoler for å undersøke hvordan du prøver å skjule skjelvingen? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med den skjelvende stemmen i den andre. Begynn med å vise hvordan du gjør ditt eget ansikt hardt."
     },
     "dp_marker-recognition-chairwork_case-carlos_07": {
       "text": "[Bekymret] Hvis jeg lar sønnen min snakke meg imot én gang, ser jeg for meg at jeg mister all respekt i huset. Først himler han med øynene, så ser kona mi at jeg ikke har autoritet, så hører ingen på meg og jeg er ingenting der.",
-      "suggestion": "Bekymringen gjør én himling med øynene til at du mister all respekt hjemme. Vil du prøve to stoler for å høre spådommen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til bekymringen, og se deg selv for deg overfor. Fortell ham hva du tror vil skje etter blikket fra sønnen din; så kan vi bytte og høre hvordan han tar imot presset."
+      "suggestion": "Bekymringen får det til å høres ut som om du vil miste all respekt hjemme hvis han himler med øynene. Vil du prøve to stoler for å høre hvordan den skremmer deg? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg i den andre. Si til ham det første du frykter vil skje; så kan vi høre hvordan det virker på ham."
     },
     "dp_marker-recognition-chairwork_case-carlos_08": {
       "text": "[Defensiv] Jeg sier til meg selv at bare tapere trenger hjelp med sinne. Så ser jeg for meg faren min som ler av en mann som ikke klarer å styre huset sitt, og jeg hører den samme latteren i hodet når kona mi sier at terapi kanskje kan hjelpe.",
-      "suggestion": "Latteren til faren din har blitt en stemme som gjør hjelp ydmykende. Vil du gi den stemmen én stol og siden som vil noe annet for familien den andre? Hvis du vil, la stemmen si «bare tapere trenger hjelp» med tonen hans. Så bytter vi til siden som vil noe annet for familien din."
+      "suggestion": "Minnet om latteren hans blir en del av stemmen som sier at bare tapere trenger hjelp. Vil du prøve to stoler for å høre angrepet og hvordan det virker? Hvis du vil, bruk denne stolen til den angripende stemmen, og se for deg deg selv som hører den i den andre. Begynn med å si «bare tapere trenger hjelp» i tonefallet du hører inni deg."
     },
     "dp_marker-recognition-chairwork_case-carlos_09": {
       "text": "[Lav stemme] Jeg skulle ønske jeg kunne si til kona mi at jeg blir redd når hun ser på meg som om hun er redd.",
-      "suggestion": "Du vil sette ord på det som skjer når du ser at kona di er redd. Vil du undersøke det med henne i tankene i den tomme stolen? Her prøver vi å forstå opplevelsen din; det gjør henne ikke ansvarlig for å roe deg. Hvis du vil prøve, se henne for deg der og begynn med «Når jeg ser at du er redd for meg …» Vi kan stoppe etter én setning."
+      "suggestion": "Du vil sette ord på det som skjer når kona di ser redd ut. Vil du undersøke det med henne i tankene i den tomme stolen? Her prøver vi å forstå opplevelsen din; det gjør henne ikke ansvarlig for å roe deg. Hvis du vil prøve, se henne for deg der og begynn med «Når jeg ser at du virker redd for meg …» Vi kan stoppe etter én setning."
     },
     "dp_marker-recognition-chairwork_case-carlos_10": {
       "text": "[Anspent og sint] Når tårene kommer, strammer jeg kjeven og gjør dem om til varme før noen kan se dem. Hvis sinnet er der, spør ingen hva som gjorde vondt. De rygger bare, og det kjennes tryggere.",
       "suggestion": "Du strammer kjeven og vender deg fra tårene til sinne. Vil du bruke to stoler for å forstå hvordan du stopper deg selv? Vi kan undersøke det uten å rette sinne mot noen her. Hvis du vil, sitt her som siden som stopper tårene, og se deg selv for deg overfor. Beskriv hva du gjør, eller si til ham hvorfor han ikke må gråte; så kan vi høre hvordan det virker på ham."
     },
     "dp_marker-recognition-chairwork_case-nina_01": {
-      "text": "[Sliten] Skilsmissen er sikkert min feil. Jeg hører denne listen om og om igjen: du burde vært søtere, roligere, enklere, mindre utslitt. Hvis du ikke hadde trengt så mye, hadde han kanskje ikke gått.",
-      "suggestion": "Den stemmen gjør utmattelse og behov om til bevis på at skilsmissen var din feil. Vil du gi den anklagende stemmen én stol og den utslitte siden den andre? Hvis du vil, start som skylden og si at hun burde vært søtere, roligere og trengt mindre. Så flytter vi til den utslitte siden."
+      "text": "[Sliten] Skilsmissen er antakelig min feil. Jeg hører denne listen om og om igjen: du burde vært snillere, roligere, lettere å ha med å gjøre, mindre utslitt. Hvis du ikke hadde trengt så mye, hadde han kanskje ikke gått.",
+      "suggestion": "Den stemmen gjør utmattelse og behov om til bevis på at skilsmissen var din feil. Vil du gi den anklagende stemmen én stol og den utslitte siden den andre? Hvis du vil, begynn som den anklagende stemmen og si at hun burde vært snillere, roligere og trengt mindre. Så flytter vi til den utslitte siden."
     },
     "dp_marker-recognition-chairwork_case-nina_02": {
-      "text": "[Unnskyldende] Jeg tenker fortsatt på det jeg aldri sa til eksen min: «Du lot meg bære alt, og så skyldte du på meg for at jeg var sliten.»",
-      "suggestion": "Her ligger det noe usagt til eksen din: du bar for mye og fikk skylden for å være utslitt. Vil du prøve å si det til ham med den tomme stolen? Hvis du vil, plasser ham her, si akkurat den setningen først, og deretter hva det kostet å holde den tilbake."
+      "text": "[Unnskyldende] Jeg tenker fortsatt på det jeg aldri sa til eksen min: «Du lot meg bære alt, og så klandret du meg for at jeg var sliten.»",
+      "suggestion": "Det er fortsatt noe du vil si til eksen din om å bære så mye og bli klandret for å være utslitt. Vil du prøve den tomme stolen? Hvis du vil prøve, se ham for deg der og si setningen du nettopp brukte. Vi kan stoppe før du legger til noe mer."
     },
     "dp_marker-recognition-chairwork_case-nina_03": {
       "text": "[Skyldpreget] Når jeg blir sint for at folk trenger meg, tenker jeg med en gang at jeg er et dårlig menneske. Så smiler jeg og spør hva mer de trenger.",
-      "suggestion": "«Dårlig person»-budskapet stopper sinnet og sender deg rett tilbake til omsorg. Vil du prøve to stoler for å se hvordan sinnet blir stoppet? Hvis du vil, får stemmen som stopper én stol og sinnet den andre. Fra den første stolen sier du til henne at hun er dårlig fordi hun blir sint; så flytter vi til sinnet som aldri får komme til."
+      "suggestion": "Beskjeden om at du er et dårlig menneske, stopper sinnet og får deg tilbake til å ta deg av andre. Vil du bruke to stoler til å undersøke det? Hvis du vil, bruk denne stolen til stemmen som stopper sinnet, og se deg selv for deg med sinnet i den andre. Begynn med å gi henne beskjeden om at hun er et dårlig menneske, slik du gjør når du smiler og går tilbake til å ta deg av andre."
     },
     "dp_marker-recognition-chairwork_case-nina_04": {
       "text": "[Sliten] Jeg sier til meg selv at en god mor ikke ville ønsket seg en time der ingen trenger henne. Når jeg lukker soveromsdøren, starter regelen: egoistisk, lat, hva slags mor gjemmer seg for sin egen familie?",
-      "suggestion": "God-mor-regelen angriper behovet for hvile med én gang døren lukkes. Vil du gi den regelen én stol og den utslitte siden den andre? Hvis du vil, la først regelen si: «Egoistisk, lat, hva slags mor gjemmer seg?» Så bytter vi og hører den trøtte siden."
+      "suggestion": "Regelen om hva en god mor skal være angriper behovet for hvile med én gang døren lukkes. Vil du gi den regelen én stol og den utslitte siden den andre? Hvis du vil, la først regelen si: «Egoistisk, lat, hva slags mor gjemmer seg?» Så bytter vi og hører siden som trenger hvile."
     },
     "dp_marker-recognition-chairwork_case-nina_05": {
       "text": "[Unnskyldende] Jeg vil si til moren min: «Jeg var barnet; du skulle ha lagt merke til meg.» Når hun nå snakker om hvor ensom hun er, vil jeg si: Jeg var også ensom, men så føler jeg meg slem.",
@@ -5830,19 +5830,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-nina_06": {
       "text": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
-      "suggestion": "Du smiler og går over til middagen akkurat når sinnet kommer. Vil du prøve to stoler for å se hvordan det stopper sinnet? Hvis du vil, bruk denne stolen til siden som går over til alles behov, og se deg selv for deg overfor med sinnet. Vis smilet og spørsmålet om middag, eller be henne legge sinnet til side. Så kan vi høre hvordan hun tar det imot."
+      "suggestion": "Du smiler og spør hva andre vil ha til middag akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du setter sinnet til side? Hvis du vil, bruk denne stolen til siden som smiler og skifter tema, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør det når du setter sinnet til side."
     },
     "dp_marker-recognition-chairwork_case-nina_07": {
       "text": "[Skyldpreget] Hvis middagen ikke er klar, kaller jeg meg ubrukelig. Jeg kan ha jobbet hele dagen, svart på alles meldinger, hjulpet guttene, og likevel blir én ting jeg ikke rakk til bevis på at jeg svikter i den eneste jobben som betyr noe.",
-      "suggestion": "Middagen som mangler, blir til en stemme som sier at hele verdien din avhenger av konstant omsorg. Vil du prøve to stoler, én for stemmen som sier «ubrukelig» og én for den slitne siden? Hvis du vil, sier du fra den første stolen at den manglende middagen beviser at hun svikter; så bytter vi og hører den utslitte siden som bærer så mye."
+      "suggestion": "At én middag ikke er klar, blir til en dom om at du er ubrukelig. Vil du prøve to stoler for å høre angrepet og hvordan det virker? Hvis du vil, bruk denne stolen til den angripende stemmen, og se deg selv for deg etter en slik dag i den andre. Si til henne hva middagen som ikke er klar, skal bevise; så kan vi høre hvordan hun tar det imot."
     },
     "dp_marker-recognition-chairwork_case-nina_08": {
       "text": "[På gråten] Jeg vil fortsatt si til eksen min: «Du dro, og likevel er det jeg som fortsatt sier unnskyld.» Jeg håndterer skjemaene, guttene, meldingene, og jeg hører meg fortsatt forklare hvorfor jeg ikke gjør nok.",
-      "suggestion": "Du har fortsatt noe å si til eksen din om å bli sittende igjen med både ansvaret og unnskyldningene. Vil du prøve å si det med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg der og begynn med «Du dro, og likevel er det jeg som fortsatt sier unnskyld». Så kan vi stoppe og merke hva som kommer."
+      "suggestion": "Du har fortsatt noe å si til eksen din om at du bærer så mye og likevel er den som sier unnskyld. Vil du prøve å si det med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg der og begynn med «Du dro, og likevel er det jeg som fortsatt sier unnskyld». Så kan vi stoppe og merke hva som kommer."
     },
     "dp_marker-recognition-chairwork_case-nina_09": {
       "text": "[Unnskyldende] Jeg prøver å si nei, og så forklarer jeg til nei-et blir et ja. Jeg begynner med: Jeg kan ikke i dag, og før de rekker å protestere, ramser jeg opp grunner, gjør stemmen mildere og tilbyr en annen måte å hjelpe på.",
-      "suggestion": "Forklaringen gjør grensen så myk at neiet forsvinner. Vil du prøve to stoler for å se hvordan neiet blir til ja? Hvis du vil, får siden som forklarer én stol og siden som ønsket å si nei den andre. Fra den første stolen viser du hvordan du forklarer til du sier ja. Så flytter vi til siden som ville at neiet skulle holde."
+      "suggestion": "Forklaringen gjør grensen så myk at neiet forsvinner. Vil du prøve to stoler for å se hvordan neiet blir til ja? Hvis du vil, får siden som forklarer én stol og siden som ønsket å si nei den andre. Fra den første stolen viser du hvordan du forklarer til du sier ja. Så flytter vi til siden som ville at neiet skulle gjelde."
     },
     "dp_marker-recognition-chairwork_case-nina_10": {
       "text": "[Bekymret] Når jeg hviler, ramser hodet opp alle som kan falle sammen uten meg. Det begynner med at moren min trenger skyss, så at guttene glemmer noe, så at huset blir kaos, og plutselig føles det å sitte stille som forsømmelse.",
@@ -5850,7 +5850,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-aisha_01": {
       "text": "[Desperat] Hvis noen ikke svarer, går hodet mitt rett til at de er med noen bedre, legger det ut, og at alle ser at jeg er byttet ut. Da må jeg kutte dem ut først.",
-      "suggestion": "Bekymringen er veldig aktiv her: den viser deg scener der du blir byttet ut, helt til det kjennes tryggere å kutte dem av enn å vente. Vil du prøve to stoler for å se hva bekymringen gjør med deg? Hvis du vil, får bekymringen én stol og siden som hører den den andre. Fra den første stolen forteller du henne én scene om gangen; etterpå bytter vi til siden som må høre det."
+      "suggestion": "Bekymringen er veldig aktiv her: den viser deg scener der du blir byttet ut, helt til det kjennes tryggere å kutte dem ut enn å vente. Vil du prøve to stoler for å se hva bekymringen gjør med deg? Hvis du vil, får bekymringen én stol og siden som hører den den andre. Fra den første stolen forteller du henne én scene om gangen; etterpå bytter vi til siden som må høre det."
     },
     "dp_marker-recognition-chairwork_case-aisha_02": {
       "text": "[Rasende] Jeg ser fortsatt for meg eksen min i seng med en annen. Jeg hater ham, og så hater jeg meg selv for at jeg fortsatt vil ha ham.",
@@ -5862,27 +5862,27 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-aisha_04": {
       "text": "[Skamfull] Etter at jeg har tekstet noen altfor mange ganger, kaller jeg meg gal og ekkel. Jeg sletter tråden, åpner den igjen, og sier til meg selv at ingen normal person ville trengt bevis så desperat. Angrepet føles nesten tryggere enn å vente.",
-      "suggestion": "Angrepet prøver å kontrollere panikken i ventingen ved å gå løs på deg først. Vil du prøve å bremse det ned med to stoler? Fra denne stolen lar du den angripende stemmen si hva den kaller deg etter meldingene; så bytter vi til den redde siden i små, støttede steg."
+      "suggestion": "Angrepet kjennes nesten tryggere enn å vente, selv om det kaller deg gal og ekkel. Vil du prøve å ta det langsommere med to stoler? Hvis du vil, bruk denne stolen til den angripende stemmen, og se for deg deg selv som hører den i den andre. Begynn med én setning den sier etter meldingene; så kan vi høre hvordan den virker og stoppe opp."
     },
     "dp_marker-recognition-chairwork_case-aisha_05": {
       "text": "[Rasende] Jeg vil fortsatt si til moren min: «Du lot meg bli igjen hos mennesker som skadet meg.» Jeg var et barn, og du fortsatte å velge dem, og så lot du som om du var sjokkert over at jeg var sint.",
-      "suggestion": "Her er det noe du fortsatt trenger å si til moren din om å bli stående uten beskyttelse, og så få sinnet behandlet som problemet. Vil du prøve én setning til henne med den tomme stolen? Du velger avstanden og kan stoppe. Hvis du vil prøve, se henne for deg der og begynn med: «Du lot meg bli igjen hos mennesker som skadet meg», og så stopper vi opp."
+      "suggestion": "Her er det noe du fortsatt vil si til moren din om å bli stående uten beskyttelse, og så få sinnet behandlet som problemet. Vil du prøve én setning til henne med den tomme stolen? Du velger avstanden og kan stoppe. Hvis du vil prøve, se henne for deg der og begynn med: «Du lot meg bli igjen hos mennesker som skadet meg», og så stopper vi opp."
     },
     "dp_marker-recognition-chairwork_case-aisha_06": {
       "text": "[Panisk] Når jeg kjenner at jeg trenger noen, begynner jeg å anklage dem før de kan dra. Jeg hører meg selv si: Greit, dra da, du brydde deg aldri uansett, mens en annen del trygler dem om å bli.",
-      "suggestion": "Du begynner å trenge nærhet, og så anklager du den andre og skyver dem unna. Vil du prøve to stoler for å forstå hvordan det stopper deg fra å vise behovet? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg overfor, der du ønsker nærhet. Si til henne hvorfor hun ikke må vise at hun vil at noen skal bli; så kan vi høre hva det gjør med henne."
+      "suggestion": "Du begynner å kjenne behov for nærhet, så anklager du den andre og skyver dem unna. Vil du prøve to stoler for å undersøke hvordan det stopper deg fra å vise behovet? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om nærhet i den andre. Begynn med å si «Greit, dra da», slik du gjør når du holder behovet tilbake; så kan vi høre hvordan det virker."
     },
     "dp_marker-recognition-chairwork_case-aisha_07": {
       "text": "[Bekymret] Hvis du ikke svarer, viser hodet mitt ti scener der jeg blir byttet ut og alle vet det. Det går fra én stille telefon til at du bestemmer at jeg er for mye, og så er alle enige om at jeg alltid var for mye.",
-      "suggestion": "Når jeg ikke svarer, viser bekymringen deg scener der du blir byttet ut. Vi kan også snakke om det som skjer mellom oss rundt svar. Vil du først prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til stemmen som bekymrer deg, og se deg selv for deg overfor. Si én spådom til henne; så kan vi bytte. Vi kan stoppe hvis det blir for mye."
+      "suggestion": "Hvis jeg ikke svarer, viser bekymringen deg scener der du blir byttet ut. Vi kan også snakke om det som skjer mellom oss rundt svar. Vil du først prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til stemmen som bekymrer deg, og se deg selv for deg overfor. Fortell henne om den første scenen du frykter; så kan vi bytte. Vi kan stoppe hvis det blir for mye."
     },
     "dp_marker-recognition-chairwork_case-aisha_08": {
       "text": "[Lav stemme] Jeg fikk aldri sagt til personen som skadet meg: «Du får ikke gjøre meg skitten.» Ordene setter seg fast fordi en del av meg ser for seg at han ler, men en annen del vil fortsatt si dem rett til ham.",
-      "suggestion": "Det er noe viktig du aldri fikk sagt til personen som skadet deg. Hvis du velger å prøve, går vi veldig langsomt: Sett ham i den tomme stolen og si bare den ene linjen først, mens vi holder føttene dine i rommet og du bestemmer tempoet."
+      "suggestion": "Det er noe du fortsatt vil si til personen som skadet deg. Vil du prøve én setning mens du ser ham for deg i den tomme stolen, på en avstand du velger? Hvis du vil, begynn med «Du får ikke gjøre meg skitten». Vi kan ta det langsomt, legge merke til at du er her i dette rommet og stoppe når du vil."
     },
     "dp_marker-recognition-chairwork_case-aisha_09": {
       "text": "[Skamfull] Når jeg vil ha nærhet, kaller jeg meg patetisk før noen andre kan gjøre det. Hvis jeg savner noen, sier jeg til meg selv at jeg skal holde kjeft, slutte å tigge, slutte å oppføre meg som et barn. Det er som om jeg angriper behovet før den andre får sjansen.",
-      "suggestion": "Selvangrepet når fram til lengselen før noen andre kan avvise den. Vil du prøve to stoler for å høre angrepet og hvordan det virker på lengselen? Hvis du vil, får den angripende stemmen én stol og den lengtende siden den andre. Først lar vi den angripende stemmen si «slutt å tigge, slutt å oppføre deg som et barn» direkte til den lengtende siden; så bytter vi, så lengselen ikke blir alene med det."
+      "suggestion": "Du angriper lengselen så snart du ønsker nærhet, før du vet hvordan noen andre ville reagere. Vil du prøve to stoler for å høre angrepet og hvordan det virker? Hvis du vil, bruk denne stolen til den angripende stemmen, og se deg selv for deg med ønsket om nærhet i den andre. Begynn med «slutt å tigge, slutt å oppføre deg som et barn»; så kan vi høre hvordan det er å få de ordene rettet mot seg."
     },
     "dp_marker-recognition-chairwork_case-aisha_10": {
       "text": "[På gråten] Når sorgen begynner å synes, ler jeg for høyt og sier: «Glem det, dette er dumt.» Så lager jeg en spøk om at jeg er dramatisk, og den gråtende delen blir stille som om den fikk en ørefik.",
@@ -5890,11 +5890,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-david_01": {
       "text": "[Selvbebreidende] Hvis jeg ikke er eksepsjonell, sier jeg til meg selv at det ikke finnes noen grunn til at noen skulle bli. Ordinær betyr utskiftbar. Utskiftbar betyr at jeg allerede har tapt; de har bare ikke sagt det høyt ennå.",
-      "suggestion": "Kravet gjør verdien din avhengig av å være eksepsjonell, og behandler det ordinære som om det å bli forlatt allerede har begynt. Vil du gi kravet én stol og siden som må leve med det den andre? Hvis du vil, argumenterer du fra den første stolen for at vanlig betyr utskiftbar; så bytter vi og hører virkningen."
+      "suggestion": "Kravet gjør verdien din avhengig av å være eksepsjonell, og får det å være vanlig til å bety at du allerede er i ferd med å bli forlatt. Vil du gi kravet én stol og siden som må leve med det, den andre? Hvis du vil, argumenterer du fra den første stolen for at vanlig betyr utskiftbar; så bytter vi og hører hvordan det virker."
     },
     "dp_marker-recognition-chairwork_case-david_02": {
       "text": "[Avvisende] Kona mi sier at hun kanskje er ferdig, og jeg sier til meg selv at bare en idiot ødelegger sin egen familie og likevel forventer sympati.",
-      "suggestion": "Det er en hard skyldstemme som gjør smerten i ekteskapet til bevis på at du ikke fortjener sympati. Vil du prøve to stoler for å høre angrepet og hvordan det virker på deg? Hvis du vil, se deg selv for deg i den andre stolen. Fra stolen med den angripende stemmen sier du til den siden av deg selv at han er en idiot som ødela familien; så bytter vi og hører hva det gjør med ham."
+      "suggestion": "En hard stemme legger skylden på deg og gjør smerten i ekteskapet til bevis på at du ikke fortjener sympati. Vil du prøve to stoler for å høre angrepet og hvordan det virker på deg? Hvis du vil, se deg selv for deg i den andre stolen. Fra stolen med den angripende stemmen sier du til den siden av deg selv at han er en idiot som ødela familien; så bytter vi og hører hva det gjør med ham."
     },
     "dp_marker-recognition-chairwork_case-david_03": {
       "text": "[Såret, men skarp] Jeg hater hvordan faren min gjorde alt til en prestasjon, men med en gang jeg sier det, begynner jeg å forsvare ham: han presset meg jo fordi han trodde på meg.",
@@ -5906,7 +5906,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-david_05": {
       "text": "[Kontrollert] Jeg vil si til faren min: «Jeg var sønnen din, ikke et prosjekt.» Jeg hører ham fortsatt vurdere karakterene mine, holdningen min, håndtrykket mitt, som om alt ved meg var noe som skulle optimaliseres. Jeg fikk aldri spurt om han noen gang så meg.",
-      "suggestion": "Du fikk aldri sagt til faren din hvordan det var å bli behandlet som et prestasjonsprosjekt, ikke som en sønn. Hvis du vil, setter vi ham i den tomme stolen og lar deg si den første linjen direkte: «Jeg var sønnen din, ikke et prosjekt.» Så stopper vi og ser om spørsmålet om å bli sett vil komme etterpå."
+      "suggestion": "Det er fortsatt noe du vil si til faren din om å bli behandlet som et prosjekt fremfor en sønn. Hvis du vil prøve, se ham for deg i den tomme stolen og begynn med «Jeg var sønnen din, ikke et prosjekt». Vi kan stoppe der og se om du vil stille spørsmålet om å bli sett."
     },
     "dp_marker-recognition-chairwork_case-david_06": {
       "text": "[Kontrollert] Når skammen stiger, begynner jeg å ramse opp prestasjoner til jeg ikke kjenner den. Jeg går gjennom omsetningstall, forfremmelser, ting folk misunner. Det virker et øyeblikk, men så sitter jeg alene med den samme hule følelsen og enda mer forakt for at jeg trengte listen.",
@@ -5918,7 +5918,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-david_08": {
       "text": "[Lav stemme] Jeg vil si til kona mi at jeg er livredd for at hun endelig ser den ekte meg. Etter den siste krangelen så hun på meg som om forestillingen var over, og jeg ville si: Ikke bestem deg for at dette er alt jeg er.",
-      "suggestion": "Det er noe uferdig mellom deg og kona di rundt å bli sett uten forestillingen, og frykten for at hun skal gå. Hvis du vil, henter vi henne inn i den tomme stolen og lar ordene gå direkte til henne: «Ikke bestem deg for at dette er alt jeg er.» Så stopper vi før forsvaret kommer inn."
+      "suggestion": "Det er fortsatt noe du vil si til kona di om å bli sett uten å prestere og om frykten for at hun skal gå. Hvis du vil prøve, se henne for deg i den tomme stolen og si direkte til henne: «Ikke bestem deg for at dette er alt jeg er». Så kan vi stoppe før du legger til noe mer."
     },
     "dp_marker-recognition-chairwork_case-david_09": {
       "text": "[Skamfull] Jeg sier til meg selv at affæren beviser at jeg er søppel. Ikke bare at jeg gjorde noe destruktivt, men at under tittelen, pengene, alt sammen, er dette den jeg egentlig er. Så hater jeg meg selv for å høres dramatisk ut.",
@@ -5929,12 +5929,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Å analysere samtalen tar deg bort fra tristheten og strammingen i halsen. Vil du prøve to stoler for å undersøke hvordan du avbryter deg selv? Hvis du vil, bruk denne stolen til siden som analyserer, og se deg selv for deg overfor med tristheten. Vis hvordan du vender oppmerksomheten hans mot tonefallet hennes, eller be ham analysere i stedet for å kjenne. Så kan vi bytte og høre hvordan det virker."
     },
     "dp_marker-recognition-chairwork_case-marcus_01": {
-      "text": "[Rasende] Faren min hadde sine egne skader, det vet jeg. Men jeg hater ham fortsatt for å ha tatt volden med inn i huset vårt og latt oss leve med den.",
-      "suggestion": "Du har fortsatt noe å si til faren din: du forstår noe av det han bar på, og du hater fortsatt volden han tok med inn i huset. Hvis du vil, henter vi ham inn i den tomme stolen og lar begge deler gå direkte til ham. Begynn med: «Jeg vet at du hadde dine skader, og jeg hater det du tok med hjem.»"
+      "text": "[Rasende] Faren min bar på sine egne vonde erfaringer, det vet jeg. Men jeg hater ham fortsatt for å ha tatt volden med inn i huset vårt og latt oss leve med den.",
+      "suggestion": "Det er fortsatt noe du vil si til faren din: du forstår at han bar på sine egne vonde erfaringer, og du hater fortsatt volden han tok med inn i huset. Hvis du vil prøve, se ham for deg i den tomme stolen og begynn med «Jeg vet at du bar på vonde erfaringer, og jeg hater det du tok med hjem». Vi kan stoppe etter det."
     },
     "dp_marker-recognition-chairwork_case-marcus_02": {
       "text": "[Lav stemme] De låste meg inne i skapet, og jeg tenker fortsatt at jeg må ha vært umulig, ellers hadde de vel ikke gjort det.",
-      "suggestion": "Skylden gjør det som ble gjort mot deg til en dom over barnet som ble låst inne. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Vi kan stoppe når som helst. Hvis du vil prøve, se den yngre siden av deg selv for deg i den andre stolen og si til ham fra stolen med den anklagende stemmen at han må ha vært umulig; så bytter vi og hører fra barnet som ikke hadde noen vei ut."
+      "suggestion": "Stemmen som legger skylden på deg, gjør det som ble gjort mot deg til en dom over barnet som ble låst inne. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Vi kan stoppe når som helst. Hvis du vil prøve, se den yngre siden av deg selv for deg i den andre stolen og si til ham fra stolen med den anklagende stemmen at han må ha vært umulig; så bytter vi og hører fra barnet som ikke hadde noen vei ut."
     },
     "dp_marker-recognition-chairwork_case-marcus_03": {
       "text": "[Rasende] Selv her inne låser kjeven seg når jeg forestiller meg å si til den fosterfaren at jeg hater ham. Jeg hører: «Ikke si det. Ikke gjør det verre.»",
@@ -5946,11 +5946,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-marcus_05": {
       "text": "[Lav stemme] Jeg vil spørre fostermoren min hvorfor ingen kom da jeg banket. Jeg husker at jeg banket stille først, så hardere, og så sluttet fordi jeg tenkte at jeg gjorde det verre. Jeg fikk aldri spurt om hun hørte meg.",
-      "suggestion": "Spørsmålet til fostermoren din er fortsatt der: om hun hørte deg, og hvorfor du ble alene. Hvis du vil, setter vi henne i den tomme stolen og lar deg spørre direkte: «Hørte du at jeg banket?» Vi holder det langsomt, med pauser, så du velger hvor mye du sier."
+      "suggestion": "Spørsmålet til fostermoren din er fortsatt der: om hun hørte deg, og hvorfor du ble alene. Hvis du vil, kan du se henne for deg i den tomme stolen og spørre direkte: «Hørte du at jeg banket?» Vi tar det langsomt, med pauser, så du velger hvor mye du sier."
     },
     "dp_marker-recognition-chairwork_case-marcus_06": {
       "text": "[Stille og på vakt] Når stemmen min skjelver, slutter jeg å snakke og stirrer i gulvet. Det er som om en hånd kommer over munnen min innenfra: Ikke gi dem mer. Ikke gjør det verre.",
-      "suggestion": "Den indre hånden over munnen stopper den skjelvende stemmen før noen kommer nærmere. Vil du prøve to stoler for å se hvordan du stopper deg selv fra å snakke? Hvis du vil prøve, se siden av deg selv som vil snakke for deg i den andre stolen. Fra stolen som stopper, sier du «ikke gi dem mer» til ham; så flytter vi til den skjelvende stemmen for noen få ord."
+      "suggestion": "Du beskriver hvordan du stopper stemmen, som om en indre hånd dekker munnen. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv fra å snakke? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å si «ikke gi dem mer» til ham. Vi kan stoppe der før vi bestemmer om du vil bytte stol."
     },
     "dp_marker-recognition-chairwork_case-marcus_07": {
       "text": "[Bekymret] Hvis jeg sover tungt, er jeg redd jeg våkner tilbake der og ikke vet hvor jeg er. Så jeg lar TV-en stå på og holder meg halvvåken, som om bekymringen står vakt.",
@@ -5958,11 +5958,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-marcus_08": {
       "text": "[Rasende] Jeg vil fortsatt si til faren min: «Du tok krigen med hjem og fikk oss til å leve inni den.» Han snakket om det som hadde skjedd med ham som om det forklarte alt, men det var jeg som lå og lyttet etter støvlene hans om natten.",
-      "suggestion": "Volden og frykten hjemme peker mot noe du fortsatt trenger å si til faren din. Hvis du velger å prøve, henter vi ham inn i den tomme stolen og lar setningen gå til ham, ikke bare bli inni deg: «Du tok krigen med hjem.» Så stopper vi og holder deg forankret."
+      "suggestion": "Det er fortsatt noe du vil si til faren din om volden og frykten hjemme. Hvis du vil prøve, se ham for deg i den tomme stolen på en avstand du velger, og begynn med «Du tok krigen med hjem». Så kan vi stoppe og legge merke til at du er her i dette rommet."
     },
     "dp_marker-recognition-chairwork_case-marcus_09": {
       "text": "[Skamfull] Å trenge hjelp får meg til å si til meg selv at jeg er ubrukelig. Hvis jeg ikke klarer papirarbeid, søvn, telefonsamtaler, vanlige ting, hører jeg: Hva duger du egentlig til? Så slutter jeg å spørre og lar ting hope seg opp.",
-      "suggestion": "Selvangrepet gjør det å trenge hjelp til bevis på at du er ubrukelig, og da blir det stille rundt det å spørre. Vil du prøve to stoler, én for angrepet og én for siden som trenger hjelp? Vi kan stoppe når som helst. Hvis du vil, sier du fra den første stolen «hva duger du egentlig til?»; så bytter vi og lar den trengende siden svare uten å bli presset."
+      "suggestion": "Selvangrepet gjør det å trenge hjelp til bevis på at du er ubrukelig, og da slutter du å be om hjelp. Vil du prøve to stoler, én for angrepet og én for siden som trenger hjelp? Vi kan stoppe når som helst. Hvis du vil, sier du fra den første stolen «hva duger du egentlig til?»; så bytter vi og lar siden som trenger hjelp svare uten å bli presset."
     },
     "dp_marker-recognition-chairwork_case-marcus_10": {
       "text": "[Anspent og på vakt] Når søsteren min spør om fortiden, har jeg lyst til å fortelle henne noe. Så hører jeg «steng av», og bytter tema før jeg får sagt det.",
@@ -7053,8 +7053,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du hadde det vondt, og så gikk du hardt løs på deg selv for det. Vil du prøve to stoler, så vi kan høre kritikken og hva den gjør med deg? Hvis du vil, bruk denne stolen til stemmen som sier «ta deg sammen», og se for deg deg selv i den andre. Begynn med å si kritikken direkte til henne."
     },
     "dp_marker-recognition-chairwork_case-sara_12": {
-      "text": "[Stille sint] Han sa at vi skulle snakke ordentlig om bruddet. Så sendte han en melding om å hente tingene sine. Jeg øver stadig på det jeg aldri fikk sagt.",
-      "suggestion": "Det er noe du fortsatt trenger å si til ham om måten han gikk på. Vil du prøve å si det til ham her, med den tomme stolen? Hvis du vil prøve, se ham for deg der, på en avstand som kjennes riktig. Begynn med «Da du sendte den meldingen i stedet for å snakke med meg …» og fortell ham hvordan det var for deg."
+      "text": "[Sint, med lav stemme] Han sa at vi skulle snakke ordentlig om bruddet. Så sendte han en melding om å hente tingene sine. Jeg øver stadig på det jeg aldri fikk sagt.",
+      "suggestion": "Det er noe du fortsatt vil si til ham om måten han gikk på. Vil du prøve å si det til ham her, med den tomme stolen? Hvis du vil prøve, se ham for deg der, på en avstand som kjennes riktig. Begynn med «Da du sendte den meldingen i stedet for å snakke med meg …» og fortell ham hvordan det var for deg."
     },
     "dp_marker-recognition-chairwork_case-michael_11": {
       "text": "[Rynker pannen] Sjefen sa «bra jobbet», og jeg tenkte med en gang: Ikke slapp av nå. Én bra uke betyr ikke at du ikke er en fiasko.",
@@ -7073,8 +7073,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du har fortsatt noe å si til ham om de vitsene. Vil du prøve å si det her, med den tomme stolen som en plass for ham? Hvis du vil, se ham for deg der og begynn med «Da du tullet med hvor stille jeg var …» Fortell ham det du ikke fikk sagt den gangen."
     },
     "dp_marker-recognition-chairwork_case-laura_11": {
-      "text": "[Blir blank i øynene; presser leppene sammen] Nei. Ikke dette. Hvis jeg begynner å ønske at noen var her, klarer jeg ikke stoppe. Bare svelg det. Bli tom.",
-      "suggestion": "Du presser leppene sammen og ber deg selv bli tom akkurat når ønsket kommer. Vil du undersøke hvordan du stopper deg selv, med to stoler, uten at vi presser oss forbi det? Hvis du velger å prøve, sitt her som stemmen som ber deg svelge det, se deg selv for deg overfor, og si bare den første beskjeden til henne. Vi kan stoppe der."
+      "text": "[Får tårer i øynene; presser leppene sammen] Nei. Ikke dette. Hvis jeg begynner å ønske at noen var her, klarer jeg ikke stoppe. Bare svelg det. Koble ut.",
+      "suggestion": "Du presser leppene sammen og ber deg selv koble ut akkurat når ønsket kommer. Vil du undersøke hvordan du stopper deg selv, med to stoler, uten at vi presser oss forbi det? Hvis du velger å prøve, sitt her som stemmen som ber deg svelge det, se deg selv for deg overfor, og si bare den første beskjeden til henne. Vi kan stoppe der."
     },
     "dp_marker-recognition-chairwork_case-laura_12": {
       "text": "[Lavt, bittert] Han takket meg for at jeg var «så fornuftig» med skilsmissen. Jeg ville si at jeg ikke hadde det bra. Jeg var bare for sliten til å krangle.",
@@ -7086,11 +7086,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-carlos_12": {
       "text": "[Anspent, såret] Den gamle arbeidslederen spøkte med at jeg aldri ville bli mer enn et par hender. Jeg hører det fortsatt når jeg skal lede et møte. Jeg sa aldri hvor mye det gikk inn på meg.",
-      "suggestion": "Ordene hans går fortsatt inn på deg, og det er noe du aldri fortalte ham om hvordan de traff. Vil du prøve å si det til ham med den tomme stolen? Hvis du vil, se ham for deg der på en avstand du velger. Begynn med «Da du kalte meg bare et par hender …» og fortell ham hva du trengte at han skulle høre."
+      "suggestion": "Ordene hans går fortsatt inn på deg, og det er noe du aldri fortalte ham om hvordan de traff. Vil du prøve å si det til ham med den tomme stolen? Hvis du vil, se ham for deg der på en avstand du velger. Begynn med «Da du sa at jeg aldri ville bli mer enn et par hender …» og fortell ham hva du trengte at han skulle høre."
     },
     "dp_marker-recognition-chairwork_case-nina_11": {
       "text": "[Tårene kommer; smiler raskt] Jeg skulle til å si at jeg er sint på henne. Nei, det er ikke rettferdig. Smil, Nina. Hun har nok å stri med. Ikke gjør det verre.",
-      "suggestion": "Du begynte å kjenne sinne, og så smilte du og ba deg selv stoppe. Vil du undersøke hvordan du stopper deg selv, med to stoler, så vi kan forstå hva det gjør? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», se deg selv for deg i den andre stolen, og fortell henne hva hun ikke får uttrykke."
+      "suggestion": "Du skulle til å si at du var sint, og så smilte du og ba deg selv stoppe. Vil du undersøke hvordan du stopper deg selv, med to stoler, så vi kan forstå hva det gjør? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», se deg selv for deg i den andre stolen, og fortell henne hva hun ikke får uttrykke."
     },
     "dp_marker-recognition-chairwork_case-nina_12": {
       "text": "[Stille bitter] Rektor takket meg for at jeg «aldri sier nei». Jeg ville si at det ikke var et kompliment. Jeg hadde bedt om hjelp hele semesteret. Jeg går fortsatt gjennom det jeg burde ha sagt.",
@@ -7109,7 +7109,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du stoppet tårene ved å beordre deg selv til å få kontroll på ansiktet. Vil du prøve to stoler for å forstå den ordren og virkningen av den, uten at du må gråte? Hvis du vil, sitt i denne stolen som stemmen som gir ordren, se deg selv for deg overfor, og si direkte til ham hva han ikke får vise."
     },
     "dp_marker-recognition-chairwork_case-david_12": {
-      "text": "[Presist, stram kjeve] Faren min kalte forfremmelsen «en grei start». Han gjorde alltid sånt. Jeg har fortsatt en tale i hodet om hva det krevde å komme dit. Han får aldri høre den nå.",
+      "text": "[Velger ordene nøye, stram kjeve] Faren min kalte forfremmelsen «en grei start». Han gjorde alltid sånt. Jeg har fortsatt en tale i hodet om hva det krevde å komme dit. Han får aldri høre den nå.",
       "suggestion": "Du ønsker fortsatt at han skal høre hva prestasjonen kostet deg, og hvordan svaret hans traff. Vil du prøve å snakke til ham i den tomme stolen, så ordene kan få et sted å komme frem her? Hvis du vil, se ham for deg der på en avstand du velger. Begynn med «Da du kalte det en grei start …» og si det du ikke fikk sagt."
     },
     "dp_marker-recognition-chairwork_case-marcus_11": {

@@ -191,6 +191,66 @@
   },
   {
     "priority": "critical",
+    "id": "dp_marker-recognition-chairwork_case-carlos_01",
+    "skillId": "marker-recognition-chairwork",
+    "caseId": "case-carlos",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "violence"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_marker-recognition-chairwork_case-laura_06",
+    "skillId": "marker-recognition-chairwork",
+    "caseId": "case-laura",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_marker-recognition-chairwork_case-marcus_01",
+    "skillId": "marker-recognition-chairwork",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "violence"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_marker-recognition-chairwork_case-marcus_05",
+    "skillId": "marker-recognition-chairwork",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_marker-recognition-chairwork_case-marcus_08",
+    "skillId": "marker-recognition-chairwork",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "violence"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_marker-recognition-chairwork_case-michael_08",
+    "skillId": "marker-recognition-chairwork",
+    "caseId": "case-michael",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_providing-treatment-rationale_case-aisha_03",
     "skillId": "providing-treatment-rationale",
     "caseId": "case-aisha",
