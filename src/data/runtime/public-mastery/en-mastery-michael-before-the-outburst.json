@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Michael · Before the outburst",
   "orientation": "Linked moments about correction, shame and taking responsibility without condemning yourself. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -73,10 +73,10 @@
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "bridge": "The next moment slows what happens before sounding certain.",
+      "bridge": "This moment explores tension alongside sounding certain.",
       "prompt": "Explore the tension at that edge.",
       "text": "[Tense] When I do not know the answer, I get tense and start talking like I know anyway.",
-      "suggestion": "You get tense just before you start sounding certain. Could we pause with that tension and notice what it is like not to have the answer?"
+      "suggestion": "You get tense and start sounding certain. Could we pause with that tension and notice what it is like not to have the answer?"
     },
     {
       "id": "mastery_michael_06",

@@ -81,6 +81,16 @@
   },
   {
     "priority": "critical",
+    "id": "dp_empathic-explorations_case-aisha_03",
+    "skillId": "empathic-explorations",
+    "caseId": "case-aisha",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "self_harm"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_empathic-explorations_case-david_08",
     "skillId": "empathic-explorations",
     "caseId": "case-david",

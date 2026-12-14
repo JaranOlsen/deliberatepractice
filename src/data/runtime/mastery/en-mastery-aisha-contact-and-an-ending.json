@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Aisha · Contact and an ending",
   "orientation": "Non-acute moments about wanting contact and facing a bounded ending. No promise of constant availability or deeper disclosure is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -76,7 +76,7 @@
       "bridge": "Another moment stays near the confusion in those wishes.",
       "prompt": "Explore both with room to slow down.",
       "text": "[Confused and embarrassed] I can ask someone not to leave and then want them away from me seconds later. I do not understand which part is actually me.",
-      "suggestion": "Both movements are there: reaching and pushing away. What changes inside in the seconds between asking them to stay and wanting them gone?"
+      "suggestion": "Wanting them to stay, then wanting them gone ... what changes inside in those seconds?"
     },
     {
       "id": "mastery_aisha_06",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -73,10 +73,10 @@
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "bridge": "Et annet øyeblikk blir ved forvirringen i de ønskene.",
+      "bridge": "Et annet øyeblikk handler om forvirringen rundt de to ønskene.",
       "prompt": "Undersøk begge med rom for å senke tempoet.",
       "text": "[Forvirret og flau] Jeg kan be noen om ikke å gå, og noen sekunder senere vil jeg ha dem vekk fra meg. Jeg skjønner ikke hvilken del som egentlig er meg.",
-      "suggestion": "Begge bevegelsene er der: å rekke ut og å skyve bort. Hva endrer seg inni deg i sekundene mellom å be dem bli og ville ha dem vekk?"
+      "suggestion": "Å ville at de skal bli, og så ville ha dem vekk ... hva endrer seg inni deg i de sekundene?"
     },
     {
       "id": "mastery_aisha_06",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -73,7 +73,7 @@
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "bridge": "Et annet øyeblikk rommer å bevise seg og ønske å forsvinne.",
+      "bridge": "Et annet øyeblikk rommer ønsket om å bevise at hun tar feil, og ønsket om å forsvinne.",
       "prompt": "Undersøk de motstridende reaksjonene.",
       "text": "[Kontrollert] Når hun sier at jeg er kald, vil en del av meg bevise at hun tar feil, og en annen del vil forsvinne.",
       "suggestion": "Du vil bevise at hun tar feil, og samtidig forsvinne. Kan vi stoppe opp ved begge de ønskene og merke hvordan de kjennes akkurat nå?"

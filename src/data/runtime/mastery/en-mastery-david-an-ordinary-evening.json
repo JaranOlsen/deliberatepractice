@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "David · An ordinary evening",
   "orientation": "Linked moments about being valued without an exceptional performance. Corrections and a practical direction can be legitimate choices. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -73,7 +73,7 @@
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "bridge": "Another moment holds proving himself and wanting to disappear.",
+      "bridge": "Another moment holds wanting to prove her wrong and wanting to disappear.",
       "prompt": "Explore the competing responses.",
       "text": "[Controlled] When she says I am cold, part of me wants to prove her wrong and another part wants to disappear.",
       "suggestion": "You want to prove her wrong and disappear at the same time. Could we pause with those two pulls and notice how each feels right now?"

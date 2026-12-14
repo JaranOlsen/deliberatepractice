@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Nora · Work and belonging",
   "orientation": "Twelve linked moments about exclusion, valued work and having a voice. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -68,7 +68,7 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "The hurt is present; Nora declines an older explanation for it.",
+      "bridge": "The hurt is present; Nora does not want an older hurt used to explain it.",
       "prompt": "Explore this hurt on her terms.",
       "text": "[Hurt, firm] The hurt is here. I don’t want you finding an older hurt to explain it.",
       "suggestion": "We can stay with this hurt. What do you want heard in it?"

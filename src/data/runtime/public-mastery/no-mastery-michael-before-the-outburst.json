@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -73,10 +73,10 @@
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "bridge": "Neste øyeblikk senker tempoet før han høres sikker ut.",
-      "prompt": "Undersøk spenningen akkurat der.",
+      "bridge": "Her utforskes anspentheten og det å høres sikker ut.",
+      "prompt": "Utforsk anspentheten i det øyeblikket.",
       "text": "[Anspent] Når jeg ikke vet svaret, blir jeg anspent og begynner å snakke som om jeg vet det likevel.",
-      "suggestion": "Du blir anspent rett før du begynner å høres sikker ut. Kan vi stoppe opp ved den spenningen og merke hvordan det er å ikke ha svaret?"
+      "suggestion": "Du blir anspent og begynner å høres sikker ut. Kan vi stoppe opp ved den anspentheten og merke hvordan det er å ikke ha svaret?"
     },
     {
       "id": "mastery_michael_06",
