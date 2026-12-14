@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T10:35:27.714Z",
-  "revision": "2026-12-13-v27",
+  "generatedAt": "2026-12-14T00:19:59.944Z",
+  "revision": "2026-12-14-v28",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -506,7 +506,7 @@
           },
           "no": {
             "statement": "[Skeptisk] Jeg må slutte å glefse. Hvordan hjelper det hjemme at jeg forteller deg at jeg ble flau i et møte?",
-            "response": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på et annet svar, og se om det hjelper hjemme."
+            "response": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på en annen måte å reagere på, og se om det hjelper hjemme."
           }
         }
       ]

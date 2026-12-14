@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -33,7 +33,7 @@
         "legacy_matrix_item"
       ],
       "bridge": "Han spør om arbeid som kan bli for mye.",
-      "prompt": "Forklar valg og en håndterbar mengde.",
+      "prompt": "Forklar valgmuligheter og et omfang klienten kan håndtere.",
       "text": "[Langsomt og flatt] Jeg vil ikke bli oversvømt; når jeg mister kontrollen, forsvinner jeg i flere dager.",
       "suggestion": "Det at du mister dager, må vi ta på alvor. Vi kan begynne med det som hjelper deg å være til stede, og avtale når vi stopper opp. Målet er å forstå litt av opplevelsen din i et håndterbart tempo, ikke presse deg gjennom et minne."
     },

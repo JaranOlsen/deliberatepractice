@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -33,7 +33,7 @@
         "legacy_matrix_item"
       ],
       "bridge": "Hun spør om følelsene hennes kan få plass i arbeidet.",
-      "prompt": "Forklar et lite steg i samarbeid.",
+      "prompt": "Forklar hvordan dere sammen kan finne et håndterbart tempo.",
       "text": "[Bekymret] Hva om følelsene mine er for mye for enhver terapeut å jobbe med?",
       "suggestion": "Du er redd følelsene vil bli for mye, også her. Vi kan begynne med litt og merke hva som hjelper eller gjør det vanskeligere. Det hjelper oss å velge tempoet og støtten du trenger, fremfor å be deg ta frem alt på én gang."
     },

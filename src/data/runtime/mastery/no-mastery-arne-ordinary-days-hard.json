@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -31,7 +31,7 @@
         "normalize_experiential_work"
       ],
       "bridge": "Han spør hva arbeidet kan gi uten et lovet sluttpunkt.",
-      "prompt": "Tilby en avgrenset begrunnelse uten å foreskrive aksept.",
+      "prompt": "Gi en nøktern begrunnelse uten å gjøre aksept til et krav.",
       "text": "[Skeptisk] Forklar hvordan dette hjelper uten å love meg aksept.",
       "suggestion": "Vi kan kanskje forstå et vanskelig øyeblikk og finne hva som ville støtte deg i det. Jeg kan ikke love aksept, og det er ikke et påkrevd resultat."
     },

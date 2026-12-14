@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -32,10 +32,10 @@
         "normalize_experiential_work",
         "legacy_matrix_item"
       ],
-      "bridge": "Han spør om å forstå sinnet betyr å unnskylde det.",
+      "bridge": "Han spør om det å forstå sinnet betyr å bortforklare utbruddene.",
       "prompt": "Forklar forståelse sammen med ansvar.",
       "text": "[Defensiv] Er ikke det å lete etter utløseren bare å bortforklare at jeg eksploderer?",
-      "suggestion": "Å forstå hva som setter i gang sinnet, fritar deg ikke for ansvar for det du gjør. Det kan hjelpe oss å merke reaksjonen tidligere og jobbe med en annen måte å svare på. Målet er å endre det du gjør, ikke bortforklare det."
+      "suggestion": "Å forstå hva som setter i gang sinnet, fritar deg ikke for ansvar for det du gjør. Det kan hjelpe oss å merke reaksjonen tidligere og jobbe med en annen måte å reagere på. Målet er å endre det du gjør, ikke bortforklare det."
     },
     {
       "id": "mastery_michael_03",

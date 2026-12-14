@@ -1364,7 +1364,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_providing-treatment-rationale_case-mia_easy_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-precision",
-    "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation."
+    "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve a particular choice that matters rather than only general freedom of choice, with stopping or resting as valid alternatives. Independent native-language and clinical approval remain pending."
   },
   "dp_providing-treatment-rationale_case-mia_moderate_03": {
     "reviewStatus": "pending",
@@ -1384,7 +1386,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_providing-treatment-rationale_case-nora_easy_01": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-precision",
-    "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation."
+    "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Practical responses include actions and support, not only spoken answers; responsibility for Bens behavior stays with him. Independent native-language and clinical approval remain pending."
   },
   "dp_providing-treatment-rationale_case-nora_easy_06": {
     "reviewStatus": "pending",
@@ -1394,7 +1398,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_providing-treatment-rationale_case-nora_moderate_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-precision",
-    "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation."
+    "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Restore deciding when to speak, not only whether to speak, and repair the modal; neither speech nor silence is a performance test. Independent native-language and clinical approval remain pending."
   },
   "dp_providing-treatment-rationale_case-arne_hard_02": {
     "reviewStatus": "pending",
@@ -7504,5 +7510,642 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Make the next-feeling sequence idiomatic without converting the client correction into guilt as a settled label.",
     "languageReviewPass": "2026-12-13-exploratory-questions",
     "languageReviewFocus": "Make the next-feeling sequence idiomatic without converting the client correction into guilt as a settled label. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-sara_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve sadness about losing him rather than narrowing it to missing him; keep a small optional trial rather than promise a particular outcome.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve sadness about losing him rather than narrowing it to missing him; keep a small optional trial rather than promise a particular outcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-michael_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Keep a different response broad enough for behavior, not only a verbal answer; retain responsibility and the distinction between explanation and excuse.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Keep a different response broad enough for behavior, not only a verbal answer; retain responsibility and the distinction between explanation and excuse. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-michael_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve feeling exposed rather than a generic being at risk, and response rather than only answering verbally; no disclosure to others is required.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve feeling exposed rather than a generic being at risk, and response rather than only answering verbally; no disclosure to others is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-michael_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Response includes a pause or action as well as words; keep the practical tool request and brief rationale without making emotional labeling a prerequisite.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Response includes a pause or action as well as words; keep the practical tool request and brief rationale without making emotional labeling a prerequisite. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-michael_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve reviewing where a different response was possible, rather than limit the work to what he could have said; take the effects of another outburst seriously.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Address the actual fear that another outburst will be taken as proof therapy failed, without promising others verdict or treating an outburst as harmless. Review its effects, feelings and usefulness of the approach before deciding what must change; one episode does not settle the whole outcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-michael_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Keep observable behavioral change and accountability rather than make different spoken replies the sole treatment outcome.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Keep observable behavioral change and accountability rather than make different spoken replies the sole treatment outcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-michael_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make changes with the team idiomatic as interaction, and preserve tone or response rather than require verbal analysis as evidence of success.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make changes with the team idiomatic as interaction, and preserve tone or response rather than require verbal analysis as evidence of success. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-michael_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve practicing a response beyond verbal answers and checking real-world usefulness; do not prescribe a fixed embarrassment-to-anger sequence.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve practicing a response beyond verbal answers and checking real-world usefulness; do not prescribe a fixed embarrassment-to-anger sequence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-jason_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Restore manageable as tolerability for this client rather than only a small amount; do not promise that attention to fear immediately eliminates anxiety.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Restore manageable as tolerability for this client rather than only a small amount; do not promise that attention to fear immediately eliminates anxiety. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-jason_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Retain going blank and loss of words rather than introduce felt emptiness; preserve may-help tentativeness and no pressure to speak.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Retain going blank and loss of words rather than introduce felt emptiness; preserve may-help tentativeness and no pressure to speak. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-jason_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Restore a manageable part and an actual pause; the rationale is understanding at a tolerable pace, not enduring more fear.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Restore a manageable part and an actual pause; the rationale is understanding at a tolerable pace, not enduring more fear. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve feeling exposed in being seen rather than generic discomfort; retain that eye contact is optional and chosen connection is the aim.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve feeling exposed in being seen rather than generic discomfort; retain that eye contact is optional and chosen connection is the aim. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-laura_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make less strain with someone close natural Norwegian without equating progress with more intense emotion or disappearance of numbness.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make less strain with someone close natural Norwegian without equating progress with more intense emotion or disappearance of numbness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-laura_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Give mestre/cope a natural object in Norwegian without adding a diagnosis, a new job, or dismissing practical coping.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Give mestre/cope a natural object in Norwegian without adding a diagnosis, a new job, or dismissing practical coping. Smooth the repeated meeting-a-moment construction into everyday speech about an additional caring response; preserve the earlier clinical-007 language question and resolve it editorially. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-carlos_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make not giving up boundaries natural Norwegian while retaining firm expression without intimidation.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make not giving up boundaries natural Norwegian while retaining firm expression without intimidation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Keep respond broader than speech at the opening, and lash out broad enough for verbal or physical aggression rather than specifically striking back.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Keep respond broader than speech at the opening, and lash out broad enough for verbal or physical aggression rather than specifically striking back. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-carlos_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve non-harmful responses as actions rather than only verbal answers. The established violence history and expectation of being hurt ground the learned danger rule; no new specific event or diagnosis is supplied.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve non-harmful responses as actions rather than only verbal answers. The established violence history and expectation of being hurt ground the learned danger rule; no new specific event or diagnosis is supplied. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-carlos_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Keep practicing another response as behavioral change rather than only a different spoken answer, and retain checking what changes at home.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Keep practicing another response as behavioral change rather than only a different spoken answer, and retain checking what changes at home. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-carlos_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve experienced hurt or threat rather than an established external threat, respond rather than only speak, and responsibility for frightening family rather than locating the issue solely in their fear.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve experienced hurt or threat rather than an established external threat, respond rather than only speak, and responsibility for frightening family rather than locating the issue solely in their fear. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make guilt an experienced feeling rather than actual blame or fault; retain already available bodily noticing without requiring a thought to come first.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make guilt an experienced feeling rather than actual blame or fault; retain already available bodily noticing without requiring a thought to come first. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Restore saying no as the desired outcome, not a completed no that caused guilt; distinguish the feeling from fault and retain a limit that can stand while guilt remains.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Restore saying no as the desired outcome, not a completed no that caused guilt; distinguish the feeling from fault and retain a limit that can stand while guilt remains. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make naming needs natural spoken Norwegian without promising that asking will make someone stay.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make naming needs natural spoken Norwegian without promising that asking will make someone stay. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Leave the difficulty of asking open instead of declaring shame as the feeling. The rationale can still connect experience, a realistic recipient and a small request without prescribing emotional content.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Leave the difficulty of asking open instead of declaring shame as the feeling. The rationale can still connect experience, a realistic recipient and a small request without prescribing emotional content. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Render needy as needing much from others in the clients self-critical fear, not trengende suggesting poverty or destitution, and not a therapist label of demanding behavior.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Render needy as needing much from others in the clients self-critical fear, not trengende suggesting poverty or destitution, and not a therapist label of demanding behavior. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve self-focused without intensifying it into the more pejorative self-absorbed/selvopptatt judgment.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Meet the concern about merely becoming more self-focused before offering concrete progress indicators; do not add a moral warning that her needs must first benefit others. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve resentment as situational bitter feeling, not merely irritation or a bitter personality; make sustainable giving about capacity over time rather than only endurance.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve resentment as situational bitter feeling, not merely irritation or a bitter personality; make sustainable giving about capacity over time rather than only endurance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-aisha_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make naming the alarm natural Norwegian while preserving the clients metaphor and the direct clarification of drastic in the unchanged response.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make naming the alarm natural Norwegian while preserving the clients metaphor and the direct clarification of drastic in the unchanged response. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-aisha_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve distressed neediness in the clients words and urgent reassurance rather than generic need or affirmation/bekreftelse; more sources of support do not remove the need for people.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve distressed neediness in the clients words and urgent reassurance rather than generic need or affirmation/bekreftelse; more sources of support do not remove the need for people. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-aisha_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make becoming attached explicitly relational and natural Norwegian, not merely being tied; retain discussing the ending rather than promising never to end.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make becoming attached explicitly relational and natural Norwegian, not merely being tied; retain discussing the ending rather than promising never to end. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-aisha_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Translate hearing a limit as distance as the clients experience, not a literal hearing construction; retain predictability and clear offers without a promise that fear disappears.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Translate hearing a limit as distance as the clients experience, not a literal hearing construction; retain predictability and clear offers without a promise that fear disappears. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-david_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Respond includes withdrawal and other actions as well as spoken replies; retain checking actual differences in daily life.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Respond includes withdrawal and other actions as well as spoken replies; retain checking actual differences in daily life. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-david_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Present situation need not mean an event today; preserve a broad response and earlier history as optional rather than required.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Present situation need not mean an event today; preserve a broad response and earlier history as optional rather than required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-david_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Keep responses broad enough for withdrawal and sharp speech rather than only verbal answers, without promising his individual work alone will fix the marriage.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Keep responses broad enough for withdrawal and sharp speech rather than only verbal answers, without promising his individual work alone will fix the marriage. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-david_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Clarify the behavior he wants to change as the event being preceded, not an unspecified thing or a deadline; retain knowing theory versus noticing experience.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Clarify the behavior he wants to change as the event being preceded, not an unspecified thing or a deadline; retain knowing theory versus noticing experience. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-david_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Keep a different response broad enough for behavioral change, with usefulness checked rather than insight treated as the outcome.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Keep a different response broad enough for behavioral change, with usefulness checked rather than insight treated as the outcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-david_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve choice in responding, including staying rather than withdrawing, not only a choice of spoken answer.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve choice in responding, including staying rather than withdrawing, not only a choice of spoken answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-david_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve the hurt of criticism explicitly, and diminishing as feeling made small rather than necessarily humiliating; retain dignity and room to flag the therapists impact.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve the hurt of criticism explicitly, and diminishing as feeling made small rather than necessarily humiliating; retain dignity and room to flag the therapists impact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-marcus_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Restore recovering after nightmares rather than unspecified help afterwards; retain checking for adverse effects without requiring retelling.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Add a realistic purpose linking current feelings/needs after nightmares to support for the nights, without promising fewer nightmares, imposing retelling or overlooking adverse effects. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-marcus_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make if any contact natural and unambiguous Norwegian, not noen referring to an unspecified person; retain choice about whether contact is wanted.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make if any contact natural and unambiguous Norwegian, not noen referring to an unspecified person; retain choice about whether contact is wanted. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-marcus_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve off the table as an excluded possibility in the clients question without adding a clinical verdict that feeling normal is unrealistic.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve off the table as an excluded possibility in the clients question without adding a clinical verdict that feeling normal is unrealistic. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Avoid introducing plural therapists/dere; preserve the clients question about crying as an intended outcome.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Avoid introducing plural therapists/dere; preserve the clients question about crying as an intended outcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Retain the present worn-out feeling rather than put it in the past; preserve exhaustion as stronger than ordinary tiredness, with room to notice it without making it evidence against love.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Retain the present worn-out feeling rather than put it in the past; preserve exhaustion as stronger than ordinary tiredness, with room to notice it without making it evidence against love. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make choosing a small amount natural as taking a small part of the work; retain honest possibility of stronger sadness after the session and alternatives.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make choosing a small amount natural as taking a small part of the work; retain honest possibility of stronger sadness after the session and alternatives. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make guilt explicitly the feeling arising, not fault; enjoyment and grief can both matter.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make guilt explicitly the feeling arising, not fault; enjoyment and grief can both matter. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Render practical help in its own right idiomatically, without making emotional insight a requirement before a practical problem merits attention.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Answer directly that concrete planning can be worked on here; retain emotional clarification as sometimes useful and practical work without an emotional prerequisite. Do not promise unlimited medical, legal or practical services. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make hearing anger idiomatic as listening to it; keep possible information rather than blame of Eva as the required meaning.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make hearing anger idiomatic as listening to it; keep possible information rather than blame of Eva as the required meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make hearing the good day and grief together natural Norwegian, and retain guilt as a feeling rather than actual fault.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make hearing the good day and grief together natural Norwegian, and retain guilt as a feeling rather than actual fault. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "A prompt can be an invitation or suggestion, not only a question; preserve correction and the clients own experience rather than producing a feeling.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "A prompt can be an invitation or suggestion, not only a question; preserve correction and the clients own experience rather than producing a feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Translate willingness as freely taking part rather than vilje suggesting willpower; energy and a real choice of less demanding work remain necessary.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Briefly answer why the therapist asked, then accept the tiredness correction as sufficient to change the plan. No new feeling, argument about defense or permission test is required before stopping. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Replace the unnatural deeper-memory construction in both languages; practical support does not require prior memory exploration.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Replace the unnatural deeper-memory construction in both languages; practical support does not require prior memory exploration. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Repair the subordinate clause while retaining a wish for anger itself to be heard, without a required anger-to-sadness sequence.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Repair the subordinate clause while retaining a wish for anger itself to be heard, without a required anger-to-sadness sequence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Repair the Norwegian modal while preserving a request for a concrete invitation rather than a method lecture.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Repair the Norwegian modal while preserving a request for a concrete invitation rather than a method lecture. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Clarify life at home rather than physically changing the home, and support for the client rather than support needed by an abstract gap; retain no immediate-change guarantee.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Clarify life at home rather than physically changing the home, and support for the client rather than support needed by an abstract gap; retain no immediate-change guarantee. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make persuaded out of loving natural Norwegian and guilt explicitly a feeling rather than fault; keep love intact and meaning checked against his own experience.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make persuaded out of loving natural Norwegian and guilt explicitly a feeling rather than fault; keep love intact and meaning checked against his own experience. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make the need for something to be respected natural Norwegian; anger can be useful to hear without having to intensify it.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make the need for something to be respected natural Norwegian; anger can be useful to hear without having to intensify it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve tiredness without automatically intensifying it to exhaustion; the known medical context and energy-led pacing remain intact.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve tiredness without automatically intensifying it to exhaustion; the known medical context and energy-led pacing remain intact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Render being made grateful as an unwanted therapeutic aim, not the unnatural passive made-grateful construction; no gratitude-for-illness lesson is required.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Render being made grateful as an unwanted therapeutic aim, not the unnatural passive made-grateful construction; no gratitude-for-illness lesson is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Use the everyday Norwegian term for her established rheumatoid arthritis; emotional work accompanies medical care and does not establish an emotional cause of the disease.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Use the everyday Norwegian term for her established rheumatoid arthritis; emotional work accompanies medical care and does not establish an emotional cause of the disease. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make not continuing for the therapists sake natural and direct; stopping provides information about pace rather than disappointment.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make not continuing for the therapists sake natural and direct; stopping provides information about pace rather than disappointment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make letting herself miss her old life grammatical and natural, without promising that missing it will end.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make letting herself miss her old life grammatical and natural, without promising that missing it will end. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve not approving the situation rather than only not liking it, and active seeking of changes rather than merely wishing for them.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve not approving the situation rather than only not liking it, and active seeking of changes rather than merely wishing for them. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve the force of self-attack as hard self-criticism, alongside practical help, without promising laundry disappears or asserting a new practical-care requirement.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve the force of self-attack as hard self-criticism, alongside practical help, without promising laundry disappears or asserting a new practical-care requirement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Translate your meaning as personal meaning of experience, not merely your opinion; keep a guess correctable and uncertainty permissible.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Translate your meaning as personal meaning of experience, not merely your opinion; keep a guess correctable and uncertainty permissible. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make imagining away a physical limit natural Norwegian; a request can be practised without denying an established bodily limitation.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make imagining away a physical limit natural Norwegian; a request can be practised without denying an established bodily limitation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve dismissal as being brushed aside, not necessarily relational rejection; retain that fixing it is not her responsibility alone.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve dismissal as being brushed aside, not necessarily relational rejection; retain that fixing it is not her responsibility alone. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Repair the modal in the client boundary; accepting help is not a required progress test.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Repair the modal in the client boundary; accepting help is not a required progress test. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make explaining away hurt natural Norwegian and restore his possible intentions as distinct from her actual felt impact.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make explaining away hurt natural Norwegian and restore his possible intentions as distinct from her actual felt impact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Restore remembering a conversation as the proposed act, not one conversation itself changing everything; keep the larger picture intact.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Restore remembering a conversation as the proposed act, not one conversation itself changing everything; keep the larger picture intact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve a request rather than any message or instruction, and usable language within the clients actual energy.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve a request rather than any message or instruction, and usable language within the clients actual energy. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make the need for something to be respected idiomatic rather than needing respect for an object; feeling anger does not require acting on every impulse.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make the need for something to be respected idiomatic rather than needing respect for an object; feeling anger does not require acting on every impulse. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve others responses as broader reactions, not only what they say; rehearsal does not guarantee how others respond.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve others responses as broader reactions, not only what they say; rehearsal does not guarantee how others respond. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_easy_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make no education burden and what she wants heard natural Norwegian, without turning the session into teaching the therapist about discrimination.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make no education burden and what she wants heard natural Norwegian, without turning the session into teaching the therapist about discrimination. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_easy_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Clarify that today means this session in the treatment-rationale scene, not deciding what to do with the whole day; keep the destination open.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Clarify that today means this session in the treatment-rationale scene, not deciding what to do with the whole day; keep the destination open. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make being spoken for natural Norwegian while retaining both the wish for support and objection to others taking over her voice.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make being spoken for natural Norwegian while retaining both the wish for support and objection to others taking over her voice. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Repair the awkward nominal construction while retaining a question about better explaining hurt, without guaranteeing others will listen.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Repair the awkward nominal construction while retaining a question about better explaining hurt, without guaranteeing others will listen. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make trying a small amount natural as approaching a little and checking the effect; retain pause and another direction rather than a reassurance that hurt cannot increase.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make trying a small amount natural as approaching a little and checking the effect; retain pause and another direction rather than a reassurance that hurt cannot increase. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Clarify whose values must not be assigned from parental background; do not infer the clients values from heritage.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Clarify whose values must not be assigned from parental background; do not infer the clients values from heritage. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve a request rather than a message/instruction, keeping wanted support alongside the desired change.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve a request rather than a message/instruction, keeping wanted support alongside the desired change. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make slowing with a moment and not prescribing a reaction natural spoken Norwegian; follow what the client recognizes.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make slowing with a moment and not prescribing a reaction natural spoken Norwegian; follow what the client recognizes. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make underneath and the hurtful event grammatical and concrete without implying a deeper pain is needed to legitimize the actual event.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make underneath and the hurtful event grammatical and concrete without implying a deeper pain is needed to legitimize the actual event. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Make correctly expressing anger natural and preserve a chosen response beyond a spoken answer; universal acceptance is not a validity test.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Make correctly expressing anger natural and preserve a chosen response beyond a spoken answer; universal acceptance is not a validity test. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Render declining a question naturally as not wanting to answer, preserving a clear boundary rather than an invitation to keep rephrasing.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Render declining a question naturally as not wanting to answer, preserving a clear boundary rather than an invitation to keep rephrasing. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Restore that possible intentions are Maxs, while the experience is hers; neither settles the other.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Restore that possible intentions are Maxs, while the experience is hers; neither settles the other. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Preserve legal judgment as a legal conclusion, not only formally delivering a court verdict; the response offers orientation to qualified advice without deciding legal merits.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Preserve legal judgment as a legal conclusion, not only formally delivering a court verdict; the response offers orientation to qualified advice without deciding legal merits. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Keep an adaptable request rather than a generic message; one useful phrase is not a universal rule for all meetings.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Keep an adaptable request rather than a generic message; one useful phrase is not a universal rule for all meetings. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Replace procedural constant checking with hearing along the way whether he wants to continue; preserve brief slowing and ongoing choice without keeping him in an unwanted feeling. Resolve the earlier clinical-007 language question editorially.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Replace procedural constant checking with hearing along the way whether he wants to continue; preserve brief slowing and ongoing choice without keeping him in an unwanted feeling. Resolve the earlier clinical-007 language question editorially. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nora_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Use everyday words for expectations and actual uncertainty, while taking Bens stated words and others responsibility seriously. Do not ask the client to defend the described exclusion or downgrade facts into imagined discrimination. Resolve the earlier clinical-007 language question editorially.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Use everyday words for expectations and actual uncertainty, while taking Bens stated words and others responsibility seriously. Do not ask the client to defend the described exclusion or downgrade facts into imagined discrimination. Resolve the earlier clinical-007 language question editorially. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Connect checking the meaning of enjoyment to the clients goal of workshop enjoyment; make the benefit possible rather than require guilt to vanish or diminish his love.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Connect checking the meaning of enjoyment to the clients goal of workshop enjoyment; make the benefit possible rather than require guilt to vanish or diminish his love. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Address hesitation about inward work itself, not only unfamiliar vocabulary, with a genuine choice of experiential or practical focus.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Address hesitation about inward work itself, not only unfamiliar vocabulary, with a genuine choice of experiential or practical focus. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Meet the concern about relationships directly, linking understanding anger to choosing how to express needs rather than merely more anger or a blanket warning about harmful anger. Check whether it is useful rather than promise a relational outcome.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Meet the concern about relationships directly, linking understanding anger to choosing how to express needs rather than merely more anger or a blanket warning about harmful anger. Check whether it is useful rather than promise a relational outcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-providing-treatment-rationale",
+    "reviewFocus": "Explain a possible present benefit of finding words while keeping tomorrows fatigue real; words clarify wishes without becoming an obligation to speak or evidence that physical capacity should improve.",
+    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
+    "languageReviewFocus": "Explain a possible present benefit of finding words while keeping tomorrows fatigue real; words clarify wishes without becoming an obligation to speak or evidence that physical capacity should improve. Independent native-language and clinical approval remain pending."
   }
 };

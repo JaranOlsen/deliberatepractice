@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -31,9 +31,9 @@
         "normalize_experiential_work"
       ],
       "bridge": "Hun spør hva det kan gi å undersøke virkningen.",
-      "prompt": "Gi en beskjeden begrunnelse uten å love endring på jobben.",
+      "prompt": "Gi en nøktern begrunnelse uten å love endring på jobben.",
       "text": "[På vakt] Å snakke om følelsene mine endrer ikke det Ben sa.",
-      "suggestion": "Nei. Det kan hjelpe oss å forstå hvordan ordene hans virket på deg, og hva du vil verne om eller be om. Vi kan også se på praktiske svar, uten å gjøre oppførselen hans til ditt ansvar."
+      "suggestion": "Nei. Det kan hjelpe oss å forstå hvordan ordene hans virket på deg, og hva du vil verne om eller be om. Vi kan også se på praktiske måter å håndtere det på, uten å gjøre oppførselen hans til ditt ansvar."
     },
     {
       "id": "mastery_nora_easy_03",

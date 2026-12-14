@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -32,7 +32,7 @@
       ],
       "bridge": "Hun spør om selve hendelsen kan være nok til å såre.",
       "prompt": "Tilby utforskning uten å finne på en dypere årsak.",
-      "text": "[Skeptisk] Leter vi etter den «egentlige smerten» under? Selve hendelsen såret.",
+      "text": "[Skeptisk] Leter vi etter den «egentlige smerten» under det jeg forteller? Selve hendelsen såret meg.",
       "suggestion": "Vi trenger ingen dypere forklaring for å gi det såre gyldighet. Vi kan bli ved det du kjenner igjen i hendelsen."
     },
     {

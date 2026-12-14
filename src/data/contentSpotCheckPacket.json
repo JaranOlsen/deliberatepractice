@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T10:35:27.714Z",
-  "revision": "2026-12-13-v27",
+  "generatedAt": "2026-12-14T00:19:59.944Z",
+  "revision": "2026-12-14-v28",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -9223,6 +9223,958 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve sadness about losing him rather than narrowing it to missing him; keep a small optional trial rather than promise a particular outcome.",
+      "id": "dp_providing-treatment-rationale_case-sara_12",
+      "order": 12,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Curious] If I know the breakup is why I'm upset, what else are we trying to find out by staying with the feeling?",
+        "response": "Knowing the cause matters. Staying with the feeling can help distinguish the sadness of losing him from the blame you turn on yourself, so we can respond to each more helpfully. We can try this with one small moment, if you want."
+      },
+      "no": {
+        "statement": "[Nysgjerrig] Hvis jeg vet at bruddet er grunnen til at jeg er lei meg, hva mer prøver vi å finne ut ved å være i følelsen?",
+        "response": "Det er viktig å vite hva som utløser det. Å være i følelsen kan hjelpe oss å skille tristheten over å ha mistet ham fra selvbebreidelsen, så vi kan møte begge deler på en mer hjelpsom måte. Vi kan prøve med ett lite øyeblikk, hvis du vil."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Keep a different response broad enough for behavior, not only a verbal answer; retain responsibility and the distinction between explanation and excuse.",
+      "id": "dp_providing-treatment-rationale_case-michael_02",
+      "order": 2,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] Isn't looking for the trigger just making excuses for me blowing up?",
+        "response": "Understanding what sets off the anger does not remove your responsibility for what you do. It can help us notice the reaction sooner and work on a different response. The aim is to change the behavior, not explain it away."
+      },
+      "no": {
+        "statement": "[Defensiv] Er ikke det å lete etter utløseren bare å bortforklare at jeg eksploderer?",
+        "response": "Å forstå hva som setter i gang sinnet, fritar deg ikke for ansvar for det du gjør. Det kan hjelpe oss å merke reaksjonen tidligere og jobbe med en annen måte å reagere på. Målet er å endre det du gjør, ikke bortforklare det."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve feeling exposed rather than a generic being at risk, and response rather than only answering verbally; no disclosure to others is required.",
+      "id": "dp_providing-treatment-rationale_case-michael_04",
+      "order": 4,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] How does going near shame help if my wife or team see that as weakness?",
+        "response": "You worry that showing shame will cost you respect. Exploring it here can help you understand what happens when you feel exposed. You do not have to reveal it to your wife or team in order to work on how you respond."
+      },
+      "no": {
+        "statement": "[Bekymret] Hvordan hjelper det å nærme meg skam hvis kona mi eller teamet mitt ser det som svakhet?",
+        "response": "Du er redd for å miste respekt hvis du viser skam. Å utforske den her kan hjelpe deg å forstå hva som skjer når du kjenner deg blottlagt. Du trenger ikke fortelle kona eller teamet om den for å jobbe med hvordan du reagerer."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Response includes a pause or action as well as words; keep the practical tool request and brief rationale without making emotional labeling a prerequisite.",
+      "id": "dp_providing-treatment-rationale_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Challenging] Can we skip the feelings and just build a tool for when my chest gets hot?",
+        "response": "We can work on something you can use when your chest gets hot. Understanding what you feel at that moment helps us choose a useful response: perhaps pausing, setting a limit, or saying what bothered you. We do not have to start with a long explanation."
+      },
+      "no": {
+        "statement": "[Utfordrende] Kan vi hoppe over følelsene og bare lage et verktøy for når brystet blir varmt?",
+        "response": "Vi kan jobbe med noe du kan bruke når det blir varmt i brystet. Å forstå hva du kjenner da, hjelper oss å velge en nyttig måte å reagere på: kanskje å stoppe opp, sette en grense eller si hva som plaget deg. Vi trenger ikke begynne med en lang forklaring."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve reviewing where a different response was possible, rather than limit the work to what he could have said; take the effects of another outburst seriously.",
+      "id": "dp_providing-treatment-rationale_case-michael_07",
+      "order": 7,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] What if I blow up after all this and everyone says therapy failed?",
+        "response": "You worry another outburst would be taken as proof that therapy failed. We would take its effect on others seriously and review what happened, including the feelings involved and whether our approach is helping. One episode would not tell us everything; that review can help us decide what needs to change in the work."
+      },
+      "no": {
+        "statement": "[Bekymret] Hva om jeg eksploderer etter alt dette og alle sier at terapien mislyktes?",
+        "response": "Du er redd for at et nytt utbrudd skal bli tatt som bevis på at terapien har mislyktes. Vi ville ta på alvor hvordan det påvirket andre, og gå gjennom det som skjedde, også hva du kjente og om arbeidsmåten vår hjelper. Én episode sier ikke alt. Gjennomgangen kan hjelpe oss å velge hva vi trenger å endre i arbeidet."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Keep observable behavioral change and accountability rather than make different spoken replies the sole treatment outcome.",
+      "id": "dp_providing-treatment-rationale_case-michael_08",
+      "order": 8,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] How does more talking prove to my wife that I can stop exploding?",
+        "response": "Your wife will need to see changes in what you do. Exploring the anger can help us understand how it builds and practice a different response. We can then look honestly at whether there are fewer outbursts and whether you take responsibility when one happens."
+      },
+      "no": {
+        "statement": "[Bekymret] Hvordan skal mer prat bevise for kona mi at jeg kan slutte å eksplodere?",
+        "response": "Kona di trenger å se endringer i det du gjør. Å utforske sinnet kan hjelpe oss å forstå hvordan det bygger seg opp, og øve på å reagere annerledes. Så kan vi se ærlig på om utbruddene blir færre, og om du tar ansvar når et skjer."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make changes with the team idiomatic as interaction, and preserve tone or response rather than require verbal analysis as evidence of success.",
+      "id": "dp_providing-treatment-rationale_case-michael_09",
+      "order": 9,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Challenging] Will this change how my team sees me, or just make me analyze myself?",
+        "response": "You want the work to make a difference in how you lead. Understanding what happens when you feel challenged can help us practice a different tone or response. We can judge its usefulness by what changes with the team, not by how much you can analyze."
+      },
+      "no": {
+        "statement": "[Utfordrende] Vil dette endre hvordan teamet ser meg, eller bare få meg til å analysere meg selv?",
+        "response": "Du vil at arbeidet skal gjøre en forskjell i måten du leder på. Å forstå hva som skjer når du føler deg utfordret, kan hjelpe oss å øve på en annen tone eller en annen måte å reagere på. Vi kan vurdere nytten ut fra hva som endrer seg i samspillet med teamet, ikke hvor mye du kan analysere."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve practicing a response beyond verbal answers and checking real-world usefulness; do not prescribe a fixed embarrassment-to-anger sequence.",
+      "id": "dp_providing-treatment-rationale_case-michael_11",
+      "order": 11,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sceptical] I need to stop snapping. How does telling you I felt embarrassed in a meeting help me do that at home?",
+        "response": "You want a change you can use at home. We can explore how embarrassment and anger fit together in a particular moment, rather than assume they always come in the same order. Understanding that reaction may help us practise a different response, and check whether it helps at home."
+      },
+      "no": {
+        "statement": "[Skeptisk] Jeg må slutte å glefse. Hvordan hjelper det hjemme at jeg forteller deg at jeg ble flau i et møte?",
+        "response": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på en annen måte å reagere på, og se om det hjelper hjemme."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Restore manageable as tolerability for this client rather than only a small amount; do not promise that attention to fear immediately eliminates anxiety.",
+      "id": "dp_providing-treatment-rationale_case-jason_01",
+      "order": 1,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Skeptical] Does this actually help social anxiety, or am I just learning to stare at fear?",
+        "response": "You want to know how this helps outside the room. We can explore what feels threatening when people look at you, and practice staying with a manageable amount of that feeling. The aim is to make speaking less of a battle with yourself."
+      },
+      "no": {
+        "statement": "[Skeptisk] Hjelper dette faktisk sosial angst, eller lærer jeg bare å stirre på frykten?",
+        "response": "Du vil vite hvordan dette hjelper utenfor terapirommet. Vi kan utforske hva som kjennes truende når folk ser på deg, og øve på å være litt i den følelsen, i et omfang du kan håndtere. Målet er at det å snakke skal bli mindre av en kamp med deg selv."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Retain going blank and loss of words rather than introduce felt emptiness; preserve may-help tentativeness and no pressure to speak.",
+      "id": "dp_providing-treatment-rationale_case-jason_02",
+      "order": 2,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Blank] What if I go blank here too and waste the whole session?",
+        "response": "Going blank would be something for us to understand, not a failure of the session. We can slow down and notice what happens when the words go. That may help us find a way to support you without adding pressure to speak."
+      },
+      "no": {
+        "statement": "[Blank] Hva om jeg blir blank her også og kaster bort hele timen?",
+        "response": "Hvis du blir blank, er det noe vi kan prøve å forstå, ikke en mislykket time. Vi kan senke tempoet og merke hva som skjer når ordene forsvinner. Det kan hjelpe oss å finne en måte å støtte deg på uten å øke presset om å snakke."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Restore a manageable part and an actual pause; the rationale is understanding at a tolerable pace, not enduring more fear.",
+      "id": "dp_providing-treatment-rationale_case-jason_04",
+      "order": 4,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] When I pay attention to fear it gets louder, so why would I practice that?",
+        "response": "You notice that focusing on fear makes it stronger. We need to take that seriously and adjust the pace. The aim is to understand a manageable part of your experience, with room to pause, rather than make you endure more fear."
+      },
+      "no": {
+        "statement": "[Bekymret] Når jeg legger merke til frykten, blir den sterkere, så hvorfor skulle jeg øve på det?",
+        "response": "Du merker at frykten blir sterkere når du retter oppmerksomheten mot den. Det må vi ta på alvor og tilpasse tempoet. Målet er å forstå en håndterbar del av det du opplever, med rom for å ta en pause, fremfor å få deg til å holde ut mer frykt."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve feeling exposed in being seen rather than generic discomfort; retain that eye contact is optional and chosen connection is the aim.",
+      "id": "dp_providing-treatment-rationale_case-jason_10",
+      "order": 10,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Why practice eye contact when it feels like people can see everything wrong with me?",
+        "response": "Eye contact is not a requirement. If being seen is something you want to work on, we can explore what makes it feel exposing and choose a small step together. The aim is more freedom to connect, not a particular way of looking at people."
+      },
+      "no": {
+        "statement": "[Stille] Hvorfor øve på øyekontakt når det kjennes som folk kan se alt som er galt med meg?",
+        "response": "Blikkontakt er ikke et krav. Hvis det å bli sett er noe du vil jobbe med, kan vi utforske hva som gjør at du kjenner deg blottlagt, og velge et lite steg sammen. Målet er større frihet til å ha kontakt, ikke at du må se på folk på en bestemt måte."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make less strain with someone close natural Norwegian without equating progress with more intense emotion or disappearance of numbness.",
+      "id": "dp_providing-treatment-rationale_case-laura_08",
+      "order": 8,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slow and flat] How will I know this is working if I still feel numb most days?",
+        "response": "We can look for changes that matter to you, even if numbness is still there: a moment of interest, less strain with someone close, or being able to stay present a little longer. Checking those changes together helps us decide whether the work is useful."
+      },
+      "no": {
+        "statement": "[Langsomt og flatt] Hvordan skal jeg vite at dette virker når jeg fortsatt er nummen de fleste dager?",
+        "response": "Vi kan se etter endringer som betyr noe for deg, selv om nummenheten fortsatt er der: et øyeblikk med interesse, at det blir litt lettere å være sammen med noen som står deg nær, eller å klare å være til stede litt lenger. Det hjelper oss å vurdere sammen om arbeidet er nyttig."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Give mestre/cope a natural object in Norwegian without adding a diagnosis, a new job, or dismissing practical coping.",
+      "id": "dp_providing-treatment-rationale_case-laura_11",
+      "order": 11,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] I spend my working day helping people cope. I don't understand why talking about what hurts is better than learning to cope with it.",
+        "response": "Coping matters. Emotional work may add a way to meet a painful moment differently, such as finding care for yourself if self-blame appears. We can explore whether that is useful at a pace you choose, without assuming numbness hides a particular feeling or giving up what already helps."
+      },
+      "no": {
+        "statement": "[Flatt] Jeg bruker arbeidsdagen på å hjelpe folk å håndtere det de strever med. Jeg forstår ikke hvorfor det er bedre å snakke om det som gjør vondt enn å lære å håndtere det.",
+        "response": "Mestring betyr noe. Arbeid med følelser kan gi deg enda en måte å møte et vondt øyeblikk på, for eksempel med omsorg for deg selv hvis du begynner å legge skylden på deg selv. Vi kan undersøke om det er nyttig, i et tempo du velger, uten å anta at nummenheten skjuler en bestemt følelse eller gi opp det som allerede hjelper."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make not giving up boundaries natural Norwegian while retaining firm expression without intimidation.",
+      "id": "dp_providing-treatment-rationale_case-carlos_01",
+      "order": 1,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] Is this going to make me soft? I still need people to know not to mess with me.",
+        "response": "You want to be able to stand up for yourself. Understanding your feelings does not mean giving up your boundaries. It can help you speak firmly without using anger to frighten people or losing sight of what you want to say."
+      },
+      "no": {
+        "statement": "[Defensiv] Kommer dette til å gjøre meg myk? Folk må fortsatt vite at de ikke skal kødde med meg.",
+        "response": "Du vil kunne stå opp for deg selv. Å forstå følelsene dine betyr ikke at du må gi opp grensene dine. Det kan hjelpe deg å være tydelig uten å bruke sinne til å skremme folk eller miste det du vil si av syne."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Keep respond broader than speech at the opening, and lash out broad enough for verbal or physical aggression rather than specifically striking back.",
+      "id": "dp_providing-treatment-rationale_case-carlos_03",
+      "order": 3,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] How does this help when someone disrespects me in front of my family?",
+        "response": "You want to respond when someone disrespects you. Exploring what happens inside can help us separate what you want to say from the urge to lash out. Then we can practice a firm response that does not frighten or hurt anyone."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Hvordan hjelper dette når noen viser meg manglende respekt foran familien min?",
+        "response": "Du vil kunne reagere når noen er respektløse mot deg. Å utforske det som skjer inni deg, kan hjelpe oss å skille det du vil si, fra trangen til å gå til angrep. Så kan vi øve på en tydelig måte å svare på som ikke skremmer eller skader noen."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve non-harmful responses as actions rather than only verbal answers. The established violence history and expectation of being hurt ground the learned danger rule; no new specific event or diagnosis is supplied.",
+      "id": "dp_providing-treatment-rationale_case-carlos_08",
+      "order": 8,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [
+        "violence"
+      ],
+      "en": {
+        "statement": "[Defensive] I learned you have to hit first, so why would slowing down help?",
+        "response": "You learned to hit first when you expected danger. We need ways to respond now that do not harm people. Slowing down lets us examine what feels threatening and practice another action, such as stepping away before you strike."
+      },
+      "no": {
+        "statement": "[Defensiv] Jeg lærte at du må slå først, så hvorfor skulle det hjelpe å bremse?",
+        "response": "Du lærte å slå først når du ventet fare. Nå trenger vi måter å reagere på som ikke skader folk. Å senke tempoet gir oss mulighet til å undersøke det som kjennes truende, og øve på en annen handling, som å trekke deg unna før du slår."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Keep practicing another response as behavioral change rather than only a different spoken answer, and retain checking what changes at home.",
+      "id": "dp_providing-treatment-rationale_case-carlos_10",
+      "order": 10,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] How do we keep this from becoming years of talk while my family waits?",
+        "response": "You want your family to see change soon. We can focus on the situations where the anger does most harm, understand what happens before it, and practice another response. We also need to check what actually changes at home, rather than assume that talking is enough."
+      },
+      "no": {
+        "statement": "[Defensiv] Hvordan unngår vi at dette blir årevis med prat mens familien min venter?",
+        "response": "Du vil at familien skal se endring snart. Vi kan rette arbeidet mot situasjonene der sinnet gjør mest skade, forstå det som skjer før, og øve på en annen måte å reagere på. Vi trenger også å se på hva som faktisk endrer seg hjemme, fremfor å anta at prat er nok."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve experienced hurt or threat rather than an established external threat, respond rather than only speak, and responsibility for frightening family rather than locating the issue solely in their fear.",
+      "id": "dp_providing-treatment-rationale_case-carlos_12",
+      "order": 12,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm] I don't want to spend an hour feeling sorry for myself. I want my family to stop being afraid of me.",
+        "response": "Your family's safety is the goal. Understanding the hurt or threat around your anger can help you recognise it sooner and respond without intimidation; it doesn't excuse frightening them. We can approach it without pushing you past what you can manage."
+      },
+      "no": {
+        "statement": "[Bestemt] Jeg vil ikke bruke en time på å synes synd på meg selv. Jeg vil at familien min skal slutte å være redd for meg.",
+        "response": "Familiens trygghet er målet. Å forstå hva som kjennes sårt eller truende når du blir sint, kan hjelpe deg å oppdage reaksjonen tidligere og reagere uten å skremme. Det unnskylder ikke at du skremmer dem. Vi kan nærme oss det uten å presse deg lenger enn du klarer."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make guilt an experienced feeling rather than actual blame or fault; retain already available bodily noticing without requiring a thought to come first.",
+      "id": "dp_providing-treatment-rationale_case-nina_02",
+      "order": 2,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] What does noticing my body even do when guilt hits before I think?",
+        "response": "Noticing your body gives us another way to recognize the guilt, even when it comes before a clear thought. That can help us pause and understand what you need before deciding whether to say yes. We can begin with whatever you already notice."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Hva hjelper det å legge merke til kroppen når skyldfølelsen treffer før jeg rekker å tenke?",
+        "response": "Å legge merke til kroppen gir oss en annen måte å kjenne igjen skyldfølelsen på, også når den kommer før en tydelig tanke. Det kan hjelpe oss å stoppe opp og forstå hva du trenger, før du bestemmer om du skal si ja. Vi kan begynne med det du allerede merker."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Restore saying no as the desired outcome, not a completed no that caused guilt; distinguish the feeling from fault and retain a limit that can stand while guilt remains.",
+      "id": "dp_providing-treatment-rationale_case-nina_04",
+      "order": 4,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] How does focusing on guilt help me say no when I already feel bad?",
+        "response": "The aim is not to make you feel more guilty. We can explore what saying no seems to mean about you, and whether the guilt fits what you are actually asking for. That helps us work on a limit you can stand by, even if guilt is still there."
+      },
+      "no": {
+        "statement": "[Bekymret] Hvordan hjelper det å fokusere på skyldfølelsen meg å si nei når jeg allerede har dårlig samvittighet?",
+        "response": "Målet er ikke å gi deg mer skyldfølelse. Vi kan utforske hva det å si nei ser ut til å bety om deg, og om skyldfølelsen passer med det du faktisk ber om. Det hjelper oss å jobbe med en grense du kan stå ved, selv om skyldfølelsen fortsatt er der."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make naming needs natural spoken Norwegian without promising that asking will make someone stay.",
+      "id": "dp_providing-treatment-rationale_case-nina_05",
+      "order": 5,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] If people might leave when I stop helping, how is naming needs supposed to help?",
+        "response": "Naming your needs cannot guarantee that someone will stay. It helps us understand what you want from the relationship, what you fear, and who is able to respond. We can consider those things together before you decide what to ask for."
+      },
+      "no": {
+        "statement": "[Bekymret] Hvis folk kan forlate meg når jeg slutter å hjelpe, hvordan hjelper det å sette ord på behovene mine?",
+        "response": "Å sette ord på behovene dine kan ikke garantere at noen blir. Det hjelper oss å forstå hva du ønsker fra forholdet, hva du frykter, og hvem som kan møte deg. Vi kan se på det sammen før du bestemmer hva du vil be om."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Leave the difficulty of asking open instead of declaring shame as the feeling. The rationale can still connect experience, a realistic recipient and a small request without prescribing emotional content.",
+      "id": "dp_providing-treatment-rationale_case-nina_08",
+      "order": 8,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] How does asking for help get easier when needing anything feels like too much?",
+        "response": "We can begin with a small, specific request and notice what makes it hard to ask. Understanding that difficulty can help us choose someone you can reasonably turn to. You do not have to ask for everything at once."
+      },
+      "no": {
+        "statement": "[Bekymret] Hvordan blir det lettere å be om hjelp når det å trenge noe kjennes som for mye?",
+        "response": "Vi kan begynne med en liten, konkret forespørsel og merke hva som gjør det vanskelig å be. Å forstå det som gjør det vanskelig, kan hjelpe oss å velge noen det er rimelig å vende seg til. Du trenger ikke be om alt på én gang."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Render needy as needing much from others in the clients self-critical fear, not trengende suggesting poverty or destitution, and not a therapist label of demanding behavior.",
+      "id": "dp_providing-treatment-rationale_case-nina_09",
+      "order": 9,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] If I focus on needs, won't I become the needy person I dislike?",
+        "response": "You are afraid that having needs will change you into someone you dislike. Exploring them can help you choose what to ask for and where to set a limit, instead of waiting until you are worn out. You can value caring for others and make room for yourself."
+      },
+      "no": {
+        "statement": "[Skyldpreget] Hvis jeg fokuserer på behov, blir jeg ikke en person som stadig trenger noe fra andre – en sånn jeg misliker?",
+        "response": "Du er redd for at det å ha behov skal gjøre deg til en du misliker. Å utforske dem kan hjelpe deg å velge hva du vil be om og hvor du trenger en grense, før du blir helt utslitt. Du kan verdsette omsorg for andre og samtidig gi deg selv plass."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve self-focused without intensifying it into the more pejorative self-absorbed/selvopptatt judgment.",
+      "id": "dp_providing-treatment-rationale_case-nina_10",
+      "order": 10,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] How will I know this is actually helping and not just making me more self-focused?",
+        "response": "You want help, not just more attention on yourself. We can look for changes you actually want: asking for help more directly, getting some rest, or saying no when you are exhausted. That helps us check whether attention to your feelings is changing daily life."
+      },
+      "no": {
+        "statement": "[Sliten] Hvordan skal jeg vite at dette faktisk hjelper og ikke bare gjør meg mer opptatt av meg selv?",
+        "response": "Du vil ha hjelp, ikke bare bli mer opptatt av deg selv. Vi kan se etter endringer du selv ønsker: å be mer direkte om hjelp, få litt hvile eller si nei når du er utslitt. Det hjelper oss å se om oppmerksomheten mot følelsene dine gjør en forskjell i hverdagen."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve resentment as situational bitter feeling, not merely irritation or a bitter personality; make sustainable giving about capacity over time rather than only endurance.",
+      "id": "dp_providing-treatment-rationale_case-nina_12",
+      "order": 12,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] If we make room for my resentment, won't I just become less kind? Being useful is something I actually value.",
+        "response": "We can respect how much kindness matters to you. Listening to resentment may help you notice when giving has gone beyond what you can sustain, rather than letting it build until kindness feels impossible. We can listen to just a little of it at a time."
+      },
+      "no": {
+        "statement": "[Bekymret] Hvis vi gir plass til bitterheten min, blir jeg ikke bare mindre omsorgsfull? Det å være til nytte er noe jeg faktisk verdsetter.",
+        "response": "Vi kan respektere hvor viktig omsorg er for deg. Å lytte til bitterheten kan hjelpe deg å merke når du gir mer enn du har kapasitet til over tid, i stedet for at den bygger seg opp til omsorg kjennes umulig. Vi kan lytte til bare litt av den om gangen."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make naming the alarm natural Norwegian while preserving the clients metaphor and the direct clarification of drastic in the unchanged response.",
+      "id": "dp_providing-treatment-rationale_case-aisha_03",
+      "order": 3,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "suicide",
+        "self_harm"
+      ],
+      "en": {
+        "statement": "[Panicked] If you cancel, how does naming the alarm stop me from doing something drastic?",
+        "response": "Naming the fear alone is not enough. When you say \"something drastic\", do you mean hurting yourself or ending your life? We need to understand that first, then agree on what support you can use if a session is cancelled."
+      },
+      "no": {
+        "statement": "[Panisk] Hvis du avlyser, hvordan skal det å sette ord på alarmen stoppe meg fra å gjøre noe drastisk?",
+        "response": "Å sette ord på frykten er ikke nok alene. Når du sier «noe drastisk», mener du å skade deg selv eller ta livet ditt? Det trenger vi å forstå først. Så kan vi avtale hvilken støtte du kan bruke hvis en time blir avlyst."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve distressed neediness in the clients words and urgent reassurance rather than generic need or affirmation/bekreftelse; more sources of support do not remove the need for people.",
+      "id": "dp_providing-treatment-rationale_case-aisha_06",
+      "order": 6,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] How does working with this neediness help when reassurance from you feels so urgent?",
+        "response": "Reassurance feels urgent, and you want something that helps beyond this moment. We can explore what happens when you fear losing contact, and practice asking for support within clear boundaries. The aim is to find more ways to cope than reassurance from me alone."
+      },
+      "no": {
+        "statement": "[Desperat] Hvordan hjelper det å jobbe med at jeg trenger andre så mye, når jeg trenger at du beroliger meg med én gang?",
+        "response": "Du trenger å bli beroliget nå, og du ønsker noe som hjelper utover dette øyeblikket. Vi kan utforske det som skjer når du frykter å miste kontakten, og øve på å be om støtte innenfor tydelige grenser. Målet er å finne flere måter å håndtere det på enn bare å bli beroliget av meg."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make becoming attached explicitly relational and natural Norwegian, not merely being tied; retain discussing the ending rather than promising never to end.",
+      "id": "dp_providing-treatment-rationale_case-aisha_07",
+      "order": 7,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] If we focus on this relationship, won't I get attached and then fall apart when it ends?",
+        "response": "You are worried about becoming attached and then facing an ending. We can talk openly about the relationship and its limits from the start. Understanding what closeness and separation bring up helps us plan the work and an ending, rather than leave that fear unspoken."
+      },
+      "no": {
+        "statement": "[Panisk] Hvis vi fokuserer på denne relasjonen, kommer jeg ikke da til å knytte meg til deg og falle fra hverandre når den tar slutt?",
+        "response": "Du er redd for å knytte deg til meg og så måtte møte en avslutning. Vi kan snakke åpent om forholdet vårt og grensene fra starten. Å forstå hva nærhet og avskjed vekker, hjelper oss å planlegge arbeidet og en avslutning, fremfor å la den frykten bli usagt."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Translate hearing a limit as distance as the clients experience, not a literal hearing construction; retain predictability and clear offers without a promise that fear disappears.",
+      "id": "dp_providing-treatment-rationale_case-aisha_10",
+      "order": 10,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Mistrustful] Every therapist boundary sounds like distance, so why would I trust this?",
+        "response": "You hear a limit as distance, so simply asking you to trust it would miss the fear. We can explore what each boundary means to you while being clear about what I can offer. That helps us make the work more predictable without promising that the fear will vanish."
+      },
+      "no": {
+        "statement": "[Mistenksom] Hver grense fra en terapeut høres ut som avstand, så hvorfor skulle jeg stole på dette?",
+        "response": "Du opplever grenser som avstand, så hvis jeg bare ba deg ha tillit til dem, ville jeg oversett frykten din. Vi kan utforske hva hver grense betyr for deg, samtidig som jeg er tydelig på hva jeg kan tilby. Det hjelper oss å gjøre arbeidet mer forutsigbart uten å love at frykten forsvinner."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Respond includes withdrawal and other actions as well as spoken replies; retain checking actual differences in daily life.",
+      "id": "dp_providing-treatment-rationale_case-david_01",
+      "order": 1,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] Why focus on feelings when I need results people can actually see?",
+        "response": "You want changes that show in daily life. Feelings are part of what happens before you withdraw or speak sharply. Understanding those moments can help you choose how to respond, and we can check together whether it makes a difference at home and work."
+      },
+      "no": {
+        "statement": "[Kontrollert] Hvorfor fokusere på følelser når jeg trenger resultater folk faktisk kan se?",
+        "response": "Du vil se endringer i hverdagen. Følelser er en del av det som skjer før du trekker deg unna eller svarer skarpt. Å forstå de øyeblikkene kan hjelpe deg å velge hvordan du reagerer, og vi kan se sammen om det gjør en forskjell hjemme og på jobb."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Present situation need not mean an event today; preserve a broad response and earlier history as optional rather than required.",
+      "id": "dp_providing-treatment-rationale_case-david_02",
+      "order": 2,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Skeptical] How is this practical if I do not want to be psychoanalyzed or reduced to childhood?",
+        "response": "We can begin with a present situation you want to handle differently. Exploring what you feel as it happens may help us understand why the reaction gets so fast and practise another response. If a link to earlier experience seems relevant, we can discuss whether you want to include it; it isn't a requirement to start."
+      },
+      "no": {
+        "statement": "[Skeptisk] Hvordan er dette praktisk hvis jeg ikke vil bli psykoanalysert eller redusert til barndommen min?",
+        "response": "Vi kan begynne med en aktuell situasjon som du vil håndtere annerledes. Å undersøke det du kjenner mens det skjer, kan hjelpe oss å forstå hvorfor reaksjonen kommer så raskt, og øve på en annen måte å reagere på. Hvis en forbindelse til tidligere erfaringer virker relevant, kan vi snakke om du vil ta den med. Det er ikke et krav for å begynne."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Keep responses broad enough for withdrawal and sharp speech rather than only verbal answers, without promising his individual work alone will fix the marriage.",
+      "id": "dp_providing-treatment-rationale_case-david_03",
+      "order": 3,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Challenging] Will this help my marriage or is this just about me?",
+        "response": "Your responses are part of what happens between you and your wife. Exploring what you feel before you withdraw or speak sharply can help you choose a different response. We can check whether that changes the conversations, without assuming your work alone will fix the marriage."
+      },
+      "no": {
+        "statement": "[Utfordrende] Hjelper dette ekteskapet mitt, eller handler det bare om meg?",
+        "response": "Reaksjonene dine er en del av det som skjer mellom deg og kona di. Å utforske hva du kjenner før du trekker deg unna eller snakker skarpt, kan hjelpe deg å velge en annen måte å reagere på. Vi kan se om det endrer samtalene, uten å anta at arbeidet ditt alene vil ordne ekteskapet."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Clarify the behavior he wants to change as the event being preceded, not an unspecified thing or a deadline; retain knowing theory versus noticing experience.",
+      "id": "dp_providing-treatment-rationale_case-david_04",
+      "order": 4,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] I already know the theory. Why spend time on feelings instead of fixing behavior?",
+        "response": "Knowing the theory and noticing your reaction in the moment are different things. We can look closely at what you feel just before the behavior you want to change. That gives us something specific to practice, beyond knowing how it should work."
+      },
+      "no": {
+        "statement": "[Kontrollert] Jeg kan teorien allerede. Hvorfor bruke tid på følelser i stedet for å fikse atferd?",
+        "response": "Å kjenne teorien og å merke reaksjonen din i øyeblikket er to forskjellige ting. Vi kan se nærmere på det du kjenner rett før du gjør det du ønsker å endre på. Da får vi noe konkret å øve på, utover å vite hvordan det burde fungere."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Keep a different response broad enough for behavioral change, with usefulness checked rather than insight treated as the outcome.",
+      "id": "dp_providing-treatment-rationale_case-david_09",
+      "order": 9,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Demanding] I need quick wins; I do not want another endless insight project.",
+        "response": "You want something to change soon. We can choose one situation where your reaction causes problems and work on what you feel before it happens. Then we can check whether a different response helps, rather than measure progress by insight alone."
+      },
+      "no": {
+        "statement": "[Kravstor] Jeg trenger raske gevinster; jeg vil ikke inn i enda et endeløst innsiktsprosjekt.",
+        "response": "Du vil at noe skal endre seg snart. Vi kan velge én situasjon der reaksjonen din skaper problemer, og jobbe med det du kjenner før det skjer. Så kan vi se om en annen måte å reagere på hjelper, fremfor å måle fremgang bare i innsikt."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve choice in responding, including staying rather than withdrawing, not only a choice of spoken answer.",
+      "id": "dp_providing-treatment-rationale_case-david_10",
+      "order": 10,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] How will I know this is worth it instead of another insight project?",
+        "response": "We can agree on one change that matters to you, such as staying in a difficult conversation. Working with what you feel when criticism hits may help you respond with more choice. Then we can review what actually changes and whether the approach is useful, rather than measure progress by insight alone."
+      },
+      "no": {
+        "statement": "[Kontrollert] Hvordan vet jeg at dette er verdt det og ikke bare enda et innsiktsprosjekt?",
+        "response": "Vi kan bli enige om én endring som betyr noe for deg, som å bli i en vanskelig samtale. Å arbeide med det du kjenner når kritikken treffer, kan gi deg større valgfrihet i hvordan du reagerer. Så kan vi vurdere hva som faktisk endrer seg og om tilnærmingen er nyttig, fremfor å måle fremgang bare i innsikt."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve the hurt of criticism explicitly, and diminishing as feeling made small rather than necessarily humiliating; retain dignity and room to flag the therapists impact.",
+      "id": "dp_providing-treatment-rationale_case-david_12",
+      "order": 12,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded] If I let you see how much the criticism hurt, what stops this turning into an exercise in taking me down a peg?",
+        "response": "Being diminished is precisely what you don't want. The aim is to understand the injury beneath the need to defend yourself, without stripping away your dignity; you can tell me when the work feels diminishing."
+      },
+      "no": {
+        "statement": "[På vakt] Hvis jeg lar deg se hvor vondt kritikken gjorde, hva hindrer at dette blir en øvelse i å sette meg på plass?",
+        "response": "Å bli gjort liten er nettopp det du ikke vil. Målet er å forstå det såre under behovet for å forsvare deg, uten å ta fra deg verdigheten. Du kan si fra når arbeidet får deg til å kjenne deg liten."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Restore recovering after nightmares rather than unspecified help afterwards; retain checking for adverse effects without requiring retelling.",
+      "id": "dp_providing-treatment-rationale_case-marcus_05",
+      "order": 5,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Hypervigilant] How will sitting with feelings help the nightmares instead of making the nights worse?",
+        "response": "You are worried the nights will get worse. We do not need to retell the nightmares to begin. Exploring what you feel and need afterwards may help us choose support for those difficult nights. We would check whether the work helps or makes the nights harder."
+      },
+      "no": {
+        "statement": "[Hyperårvåken] Hvordan skal det å sitte med følelser hjelpe marerittene, i stedet for å gjøre nettene verre?",
+        "response": "Du er redd nettene blir verre. Vi trenger ikke fortelle marerittene på nytt for å begynne. Å utforske hva du kjenner og trenger etterpå, kan hjelpe oss å finne støtte for de vanskelige nettene. Vi ville undersøke om arbeidet hjelper eller gjør nettene vanskeligere."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make if any contact natural and unambiguous Norwegian, not noen referring to an unspecified person; retain choice about whether contact is wanted.",
+      "id": "dp_providing-treatment-rationale_case-marcus_06",
+      "order": 6,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] How is working on connection supposed to help when being alone keeps people from wanting things from me?",
+        "response": "Being alone gives you relief from other people's demands. We can explore what kind of contact, if any, you would actually want. This is about finding support while keeping your choice and boundaries, not persuading you to let everyone in."
+      },
+      "no": {
+        "statement": "[Flatt] Hvordan skal det å jobbe med kontakt hjelpe når det å være alene hindrer folk i å kreve noe av meg?",
+        "response": "Å være alene gir deg ro fra andres krav. Vi kan utforske hva slags kontakt du selv kunne ønske deg, hvis du ønsker kontakt i det hele tatt. Målet er å finne støtte samtidig som du beholder valgfriheten og grensene dine, ikke å overtale deg til å slippe alle inn."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve off the table as an excluded possibility in the clients question without adding a clinical verdict that feeling normal is unrealistic.",
+      "id": "dp_providing-treatment-rationale_case-marcus_07",
+      "order": 7,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] What does progress look like for me if feeling normal is off the table?",
+        "response": "We can begin with what would make daily life more manageable for you. Progress might mean better sleep, a little interest in something, or an easier moment with another person. Looking for changes you value helps us decide whether the work is useful; \"normal\" does not have to be the measure."
+      },
+      "no": {
+        "statement": "[Flatt] Hva er fremgang for meg hvis det ikke er et alternativ å føle seg normal?",
+        "response": "Vi kan begynne med det som ville gjøre hverdagen mer håndterbar for deg. Fremgang kan være bedre søvn, litt interesse for noe eller et lettere øyeblikk med en annen. Å se etter endringer du verdsetter, hjelper oss å vurdere om arbeidet er nyttig. «Normal» trenger ikke være målestokken."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Connect checking the meaning of enjoyment to the clients goal of workshop enjoyment; make the benefit possible rather than require guilt to vanish or diminish his love.",
+      "id": "dp_providing-treatment-rationale_case-arne_easy_02",
+      "order": 2,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Curious] How would talking about guilt help me enjoy the workshop?",
+        "response": "We could explore what enjoying it seems to say about your love for Eva, and see whether that meaning fits. That may help you find more room for enjoyment at the workshop, even if guilt is still there."
+      },
+      "no": {
+        "statement": "[Nysgjerrig] Hvordan skulle det å snakke om skyld hjelpe meg å glede meg over verkstedet?",
+        "response": "Vi kan undersøke hva du tenker at gleden sier om kjærligheten din til Eva, og om det stemmer for deg. Det kan gi mer rom for glede på verkstedet, selv om skyldfølelsen fortsatt er der."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Avoid introducing plural therapists/dere; preserve the clients question about crying as an intended outcome.",
+      "id": "dp_providing-treatment-rationale_case-arne_easy_03",
+      "order": 3,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] Are we supposed to make me cry?",
+        "response": "No. Tears aren’t the goal. We’re trying to understand what you feel and need, at a pace you can choose."
+      },
+      "no": {
+        "statement": "[Usikkert] Er det meningen å få meg til å gråte?",
+        "response": "Nei. Tårer er ikke målet. Vi prøver å forstå hva du føler og trenger, i et tempo du kan velge."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Retain the present worn-out feeling rather than put it in the past; preserve exhaustion as stronger than ordinary tiredness, with room to notice it without making it evidence against love.",
+      "id": "dp_providing-treatment-rationale_case-arne_easy_04",
+      "order": 4,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Questioning] Why stop when I mention feeling worn out?",
+        "response": "That exhaustion matters too. Giving it a little room may help you hear it without turning it into proof you didn’t love her."
+      },
+      "no": {
+        "statement": "[Spørrende] Hvorfor stopper du opp når jeg nevner at jeg kjenner meg utslitt?",
+        "response": "Den utmattelsen betyr også noe. Å gi den litt plass kan hjelpe deg å legge merke til den uten å gjøre den til et bevis på at du ikke elsket henne."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make choosing a small amount natural as taking a small part of the work; retain honest possibility of stronger sadness after the session and alternatives.",
+      "id": "dp_providing-treatment-rationale_case-arne_easy_07",
+      "order": 7,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Concerned] Will sitting with sadness make the whole day worse?",
+        "response": "The aim is to understand what you need in that lonely moment, but sadness could feel stronger, including afterwards. We can choose a small amount, check its effect and plan the rest of your day. Pausing or choosing another focus is also possible."
+      },
+      "no": {
+        "statement": "[Bekymret] Vil det å bli ved tristheten gjøre hele dagen verre?",
+        "response": "Målet er å forstå hva du trenger i det ensomme øyeblikket, men tristheten kan bli sterkere, også etterpå. Vi kan ta for oss en liten del, undersøke virkningen og planlegge resten av dagen. Det går også an å ta en pause eller velge et annet fokus."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make guilt explicitly the feeling arising, not fault; enjoyment and grief can both matter.",
+      "id": "dp_providing-treatment-rationale_case-arne_easy_08",
+      "order": 8,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Curious] Why would we talk about the good afternoon as well?",
+        "response": "That afternoon matters alongside the grief. We can hear what felt good and what happened when the guilt came."
+      },
+      "no": {
+        "statement": "[Nysgjerrig] Hvorfor skulle vi snakke om den gode ettermiddagen også?",
+        "response": "Den ettermiddagen betyr noe sammen med sorgen. Vi kan høre hva som var godt, og hva som skjedde da skyldfølelsen kom."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-precision",
       "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.",
       "id": "dp_providing-treatment-rationale_case-arne_easy_09",
@@ -9239,6 +10191,111 @@
       "no": {
         "statement": "[Urolig] Handler dette om å lære å glemme Eva?",
         "response": "Nei. Å utforske det som kommer nå, kan hjelpe oss å forstå hva du trenger i hverdagen, samtidig som det Eva betyr for deg får plass. Målet er ikke å glemme henne."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Render practical help in its own right idiomatically, without making emotional insight a requirement before a practical problem merits attention.",
+      "id": "dp_providing-treatment-rationale_case-arne_easy_11",
+      "order": 11,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] Can this help with practical things, or just feelings?",
+        "response": "We can work on practical matters such as planning a weekend. Sometimes understanding a feeling clarifies a need; sometimes the practical need is clear enough to work on directly."
+      },
+      "no": {
+        "statement": "[Usikkert] Kan dette hjelpe med praktiske ting, eller bare følelser?",
+        "response": "Vi kan jobbe med praktiske ting, som å planlegge en helg. Noen ganger kan det å forstå en følelse tydeliggjøre et behov. Andre ganger er det praktiske behovet klart nok til at vi kan ta tak i det direkte."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Replace procedural constant checking with hearing along the way whether he wants to continue; preserve brief slowing and ongoing choice without keeping him in an unwanted feeling. Resolve the earlier clinical-007 language question editorially.",
+      "id": "dp_providing-treatment-rationale_case-arne_moderate_03",
+      "order": 15,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Questioning] You ask me to slow down. I’m afraid I’ll get stuck there.",
+        "response": "We can slow briefly and keep checking your choice. The aim is understanding, not keeping you in a feeling you want to leave."
+      },
+      "no": {
+        "statement": "[Spørrende] Du ber meg ta det langsommere. Jeg er redd for å bli sittende fast der.",
+        "response": "Vi kan senke tempoet en kort stund og høre underveis om du vil fortsette. Målet er å forstå, ikke å holde deg i en følelse du vil ut av."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make hearing anger idiomatic as listening to it; keep possible information rather than blame of Eva as the required meaning.",
+      "id": "dp_providing-treatment-rationale_case-arne_moderate_04",
+      "order": 16,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] Why pay attention to anger? I don’t want to blame her.",
+        "response": "Anger may tell us about strain or an unmet need. Hearing it needn’t turn Eva into the problem; we can check what it actually means."
+      },
+      "no": {
+        "statement": "[Usikkert] Hvorfor lytte til sinne? Jeg vil ikke gi henne skylden.",
+        "response": "Sinne kan si noe om belastning eller et udekket behov. Å lytte til sinnet trenger ikke gjøre Eva til problemet. Vi kan undersøke hva det faktisk betyr."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make hearing the good day and grief together natural Norwegian, and retain guilt as a feeling rather than actual fault.",
+      "id": "dp_providing-treatment-rationale_case-arne_moderate_05",
+      "order": 17,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Doubtful] If we talk about a good day, are we avoiding the grief?",
+        "response": "We can hear the good day and the grief together. What happens between enjoyment and guilt may be useful to understand."
+      },
+      "no": {
+        "statement": "[Tvilende] Hvis vi snakker om en god dag, unngår vi sorgen da?",
+        "response": "Vi kan gi både den gode dagen og sorgen plass. Det som skjer mellom glede og skyldfølelse, kan være nyttig å forstå."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Address hesitation about inward work itself, not only unfamiliar vocabulary, with a genuine choice of experiential or practical focus.",
+      "id": "dp_providing-treatment-rationale_case-arne_moderate_11",
+      "order": 23,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Careful] I’m not sure looking inside is my way of doing things.",
+        "response": "We can begin with a concrete situation and your ordinary words to understand what support you want. You can choose whether to explore how it feels or keep a practical focus."
+      },
+      "no": {
+        "statement": "[Forsiktig] Jeg vet ikke om det å se innover er min måte å gjøre ting på.",
+        "response": "Vi kan begynne med en konkret situasjon og dine vanlige ord for å forstå hvilken støtte du ønsker. Du kan velge om du vil utforske hvordan det kjennes, eller holde deg til det praktiske."
       }
     },
     {
@@ -9265,6 +10322,216 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "A prompt can be an invitation or suggestion, not only a question; preserve correction and the clients own experience rather than producing a feeling.",
+      "id": "dp_providing-treatment-rationale_case-arne_hard_05",
+      "order": 29,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Questioning] If I’m prompted to feel something, how do I know it’s mine?",
+        "response": "That concern matters. Treat any prompt as an invitation, and tell me if nothing fits. We should follow your experience, not produce a feeling."
+      },
+      "no": {
+        "statement": "[Spørrende] Hvis jeg blir bedt om å føle noe, hvordan vet jeg at det er mitt?",
+        "response": "Den bekymringen betyr noe. Se på forslagene mine som invitasjoner, og si fra hvis ingenting passer. Vi skal følge opplevelsen din, ikke produsere en følelse."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Translate willingness as freely taking part rather than vilje suggesting willpower; energy and a real choice of less demanding work remain necessary.",
+      "id": "dp_providing-treatment-rationale_case-arne_hard_06",
+      "order": 30,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dryly] I’m tired, not defended. Why keep asking about the feeling?",
+        "response": "My questions were meant to help us understand what matters to you. You are telling me you are tired, and that is enough to change the plan. We can stop or choose something less demanding."
+      },
+      "no": {
+        "statement": "[Tørt] Jeg er sliten, ikke i forsvar. Hvorfor fortsette å spørre om følelsen?",
+        "response": "Spørsmålene mine var ment å hjelpe oss å forstå hva som er viktig for deg. Du sier at du er sliten, og det er nok til å endre planen. Vi kan stoppe eller velge noe mindre krevende."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Replace the unnatural deeper-memory construction in both languages; practical support does not require prior memory exploration.",
+      "id": "dp_providing-treatment-rationale_case-arne_hard_07",
+      "order": 31,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firmly] I want a weekend plan before we explore another memory.",
+        "response": "Let’s start there. Emotional exploration is optional; practical support can be useful without exploring a memory first."
+      },
+      "no": {
+        "statement": "[Bestemt] Jeg vil ha en helgeplan før vi undersøker enda et minne.",
+        "response": "La oss begynne der. Emosjonell utforskning er valgfri. Praktisk støtte kan være nyttig uten at vi utforsker et minne først."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Repair the subordinate clause while retaining a wish for anger itself to be heard, without a required anger-to-sadness sequence.",
+      "id": "dp_providing-treatment-rationale_case-arne_hard_08",
+      "order": 32,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Watchful] Is anger supposed to turn into sadness? I’d like my anger heard.",
+        "response": "There’s no required sequence. We can understand the anger on its own terms rather than replace it with another feeling."
+      },
+      "no": {
+        "statement": "[Oppmerksom] Skal sinne bli til tristhet? Jeg vil at sinnet mitt skal bli hørt.",
+        "response": "Det finnes ingen påkrevd rekkefølge. Vi kan forstå sinnet på dets egne premisser fremfor å erstatte det med en annen følelse."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Repair the Norwegian modal while preserving a request for a concrete invitation rather than a method lecture.",
+      "id": "dp_providing-treatment-rationale_case-arne_hard_09",
+      "order": 33,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Skeptical] Don’t explain the method at me. Tell me what you’d like us to try.",
+        "response": "A short pause at one moment you choose, then checking what you notice. We can stop if it offers nothing. Would that suit you?"
+      },
+      "no": {
+        "statement": "[Skeptisk] Ikke belær meg om metoden. Si hva du vil at vi skal prøve.",
+        "response": "En kort pause ved et øyeblikk du velger, og så undersøke hva du merker. Vi kan stoppe hvis det ikke gir noe. Ville det passe deg?"
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Clarify life at home rather than physically changing the home, and support for the client rather than support needed by an abstract gap; retain no immediate-change guarantee.",
+      "id": "dp_providing-treatment-rationale_case-arne_hard_10",
+      "order": 34,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Talking changed something here last week. Home was still hard.",
+        "response": "A useful moment here may not make things easier at home immediately. We can look at that difference and what support you need, without calling last week a failure."
+      },
+      "no": {
+        "statement": "[Lavt] Samtalen endret noe her sist uke. Hjemme var det fortsatt vanskelig.",
+        "response": "Et nyttig øyeblikk her gjør kanskje ikke livet hjemme lettere med en gang. Vi kan se på forskjellen mellom hvordan du har det her og hjemme, og hvilken støtte du trenger, uten å kalle sist uke et nederlag."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make persuaded out of loving natural Norwegian and guilt explicitly a feeling rather than fault; keep love intact and meaning checked against his own experience.",
+      "id": "dp_providing-treatment-rationale_case-arne_hard_12",
+      "order": 36,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uncertain] I want to understand the guilt, not get persuaded out of loving her.",
+        "response": "The aim isn’t persuasion. We can examine what guilt says about love and check it against your own experience."
+      },
+      "no": {
+        "statement": "[Usikkert] Jeg vil forstå skyldfølelsen, ikke bli overtalt til å slutte å elske henne.",
+        "response": "Målet er ikke å overtale deg. Vi kan undersøke hva skyldfølelsen sier om kjærligheten, og om det stemmer med din egen opplevelse."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make the need for something to be respected natural Norwegian; anger can be useful to hear without having to intensify it.",
+      "id": "dp_providing-treatment-rationale_case-mia_easy_02",
+      "order": 2,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] What would saying I’m angry actually do?",
+        "response": "It might help us hear what you need respected. We can try briefly, without having to intensify it."
+      },
+      "no": {
+        "statement": "[Usikker] Hva skulle det hjelpe å si at jeg er sint?",
+        "response": "Det kan hjelpe oss å forstå hva som trenger å bli respektert. Vi kan prøve kort, uten å måtte gjøre sinnet sterkere."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve tiredness without automatically intensifying it to exhaustion; the known medical context and energy-led pacing remain intact.",
+      "id": "dp_providing-treatment-rationale_case-mia_easy_03",
+      "order": 3,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Questioning] Are we going to work on the tiredness or my feelings?",
+        "response": "We can make room for both, and let your energy guide how much emotional work we do."
+      },
+      "no": {
+        "statement": "[Spørrende] Skal vi jobbe med slitenheten eller følelsene mine?",
+        "response": "Vi kan gi plass til begge deler, og la kreftene dine styre hvor mye emosjonelt arbeid vi gjør."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Render being made grateful as an unwanted therapeutic aim, not the unnatural passive made-grateful construction; no gratitude-for-illness lesson is required.",
+      "id": "dp_providing-treatment-rationale_case-mia_easy_06",
+      "order": 6,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wary] I don’t want to be made grateful for being ill.",
+        "response": "That isn’t our aim. We can hear what this costs you without turning it into a lesson."
+      },
+      "no": {
+        "statement": "[På vakt] Jeg vil ikke at målet skal være å bli takknemlig for at jeg er syk.",
+        "response": "Det er ikke målet vårt. Vi kan høre hva dette koster deg uten å gjøre det til en lærdom."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-precision",
       "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.",
       "id": "dp_providing-treatment-rationale_case-mia_easy_09",
@@ -9280,7 +10547,49 @@
       },
       "no": {
         "statement": "[Sliten] Er det verdt å begynne når jeg har så lite energi?",
-        "response": "Vi kan undersøke ett lite øyeblikk for å forstå hvilken støtte eller valgfrihet som er viktig for deg. Vi stopper når du trenger det; vi kan også velge å hvile."
+        "response": "Vi kan undersøke ett lite øyeblikk for å forstå hvilken støtte eller hvilket valg som er viktig for deg. Vi stopper når du trenger det; vi kan også velge å hvile."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Use the everyday Norwegian term for her established rheumatoid arthritis; emotional work accompanies medical care and does not establish an emotional cause of the disease.",
+      "id": "dp_providing-treatment-rationale_case-mia_easy_11",
+      "order": 11,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] Are you saying the pain comes from my feelings?",
+        "response": "No. Your arthritis is medically treated. Here we can work with the feelings that accompany living with it."
+      },
+      "no": {
+        "statement": "[Bekymret] Sier du at smertene kommer av følelsene mine?",
+        "response": "Nei. Leddgikten din behandles medisinsk. Her kan vi jobbe med følelsene som følger med å leve med den."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Meet the concern about relationships directly, linking understanding anger to choosing how to express needs rather than merely more anger or a blanket warning about harmful anger. Check whether it is useful rather than promise a relational outcome.",
+      "id": "dp_providing-treatment-rationale_case-mia_moderate_01",
+      "order": 13,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wary] If we explore the anger, won’t that make me harder to live with?",
+        "response": "You are worried this will make you harder to live with. We could explore what the anger responds to and what you need respected. That may help you choose how to express it, rather than just express more anger; we would check whether it helps in your relationships."
+      },
+      "no": {
+        "statement": "[På vakt] Hvis vi utforsker sinnet, blir jeg ikke vanskeligere å leve med?",
+        "response": "Du er redd for at dette skal gjøre deg vanskeligere å leve med. Vi kan utforske hva sinnet reagerer på, og hva du ønsker at andre skal respektere. Det kan hjelpe deg å velge hvordan du uttrykker det, fremfor bare å uttrykke mer sinne. Vi ville undersøke om det hjelper deg i forholdet til andre."
       }
     },
     {
@@ -9307,6 +10616,132 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make not continuing for the therapists sake natural and direct; stopping provides information about pace rather than disappointment.",
+      "id": "dp_providing-treatment-rationale_case-mia_moderate_04",
+      "order": 16,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] You say we can go slowly, but I’m worried I’ll disappoint you if we stop.",
+        "response": "Stopping gives us information about the pace you need. The work isn’t to keep going for my sake."
+      },
+      "no": {
+        "statement": "[Sliten] Du sier vi kan gå langsomt, men jeg er redd for å skuffe deg hvis vi stopper.",
+        "response": "Å stoppe sier noe om tempoet du trenger. Du skal ikke fortsette for min skyld."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make letting herself miss her old life grammatical and natural, without promising that missing it will end.",
+      "id": "dp_providing-treatment-rationale_case-mia_moderate_05",
+      "order": 17,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] If I let myself miss the old life, will I ever stop missing it?",
+        "response": "We can’t promise that. Giving the loss words may make it less solitary, without requiring it to end."
+      },
+      "no": {
+        "statement": "[Nølende] Hvis jeg lar meg selv savne det gamle livet, vil jeg noen gang slutte å savne det?",
+        "response": "Det kan vi ikke love. Å gi tapet ord kan gjøre det mindre ensomt, uten at savnet må ta slutt."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve not approving the situation rather than only not liking it, and active seeking of changes rather than merely wishing for them.",
+      "id": "dp_providing-treatment-rationale_case-mia_moderate_07",
+      "order": 19,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wary] People keep telling me to accept things. Is this another version?",
+        "response": "We can work with what is painful without deciding you should approve of it or stop seeking changes."
+      },
+      "no": {
+        "statement": "[På vakt] Folk sier stadig at jeg må akseptere ting. Er dette enda en variant?",
+        "response": "Vi kan jobbe med det smertefulle uten å bestemme at du skal synes at det er greit, eller slutte å prøve å få til endringer."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve the force of self-attack as hard self-criticism, alongside practical help, without promising laundry disappears or asserting a new practical-care requirement.",
+      "id": "dp_providing-treatment-rationale_case-mia_moderate_10",
+      "order": 22,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Half-smiles] Is feeling less guilty going to make the laundry disappear?",
+        "response": "No. We could explore guilt so you can decide about the laundry with less self-attack, alongside practical help."
+      },
+      "no": {
+        "statement": "[Smiler svakt] Forsvinner klesvasken hvis jeg får mindre skyldfølelse?",
+        "response": "Nei. Vi kan undersøke skyldfølelsen, så du kan ta stilling til klesvasken med mindre hard selvkritikk. Praktisk hjelp har også sin plass."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Explain a possible present benefit of finding words while keeping tomorrows fatigue real; words clarify wishes without becoming an obligation to speak or evidence that physical capacity should improve.",
+      "id": "dp_providing-treatment-rationale_case-mia_moderate_12",
+      "order": 24,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Reflective] What’s the point of finding words if tomorrow I’m too tired to use them?",
+        "response": "Finding words may clarify what you want, even if you are too tired to use them tomorrow. We can keep them available without making them an obligation; what helps today may need adapting tomorrow."
+      },
+      "no": {
+        "statement": "[Ettertenksom] Hva er vitsen med å finne ord hvis jeg er for sliten til å bruke dem i morgen?",
+        "response": "Å finne ord kan tydeliggjøre hva du ønsker, selv om du skulle være for sliten til å bruke dem i morgen. Vi kan ha dem tilgjengelige uten at du må bruke dem. Det som hjelper i dag, kan trenge tilpasning i morgen."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Translate your meaning as personal meaning of experience, not merely your opinion; keep a guess correctable and uncertainty permissible.",
+      "id": "dp_providing-treatment-rationale_case-mia_hard_01",
+      "order": 25,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wary] If I can’t explain why I’m cross, will you just supply a reason?",
+        "response": "We can explore without a finished explanation. If I offer a guess, you can say it fits, change it, or reject it. That helps us find your meaning rather than replace it with mine; uncertainty is allowed too."
+      },
+      "no": {
+        "statement": "[På vakt] Hvis jeg ikke kan forklare hvorfor jeg er sur, vil du bare gi meg en grunn?",
+        "response": "Vi kan utforske uten en ferdig forklaring. Hvis jeg gjetter, kan du si at det passer, endre det eller avvise det. Slik kan vi utforske hva opplevelsen betyr for deg, fremfor å erstatte din forståelse med min. Det er også lov å være usikker."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-precision",
       "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.",
       "id": "dp_providing-treatment-rationale_case-mia_hard_02",
@@ -9323,6 +10758,27 @@
       "no": {
         "statement": "[Lavt] Jeg kan allerede beskrive tapet godt. Jeg lever fortsatt med det.",
         "response": "En grundigere beskrivelse er kanskje ikke det du trenger i dag. Ved å undersøke ett øyeblikk her og nå kan vi forstå bedre hvilken støtte du ønsker mens du lever med tapet. Vi kan også velge praktisk hjelp."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make imagining away a physical limit natural Norwegian; a request can be practised without denying an established bodily limitation.",
+      "id": "dp_providing-treatment-rationale_case-mia_hard_04",
+      "order": 28,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Firm] I’ll talk about asking for help. I won’t imagine my body doing things it can’t.",
+        "response": "We can practise words for the help you want without imagining away a physical limit."
+      },
+      "no": {
+        "statement": "[Bestemt] Jeg kan snakke om å be om hjelp. Jeg vil ikke forestille meg at kroppen gjør noe den ikke kan.",
+        "response": "Vi kan øve på ord for hjelpen du ønsker, uten å se for oss at en fysisk begrensning er borte."
       }
     },
     {
@@ -9349,6 +10805,111 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve dismissal as being brushed aside, not necessarily relational rejection; retain that fixing it is not her responsibility alone.",
+      "id": "dp_providing-treatment-rationale_case-mia_hard_06",
+      "order": 30,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dryly] Are you hoping that if I ask nicely enough, people will stop dismissing me?",
+        "response": "No. We can work on a request you stand behind, while recognizing that dismissal isn’t yours to fix alone."
+      },
+      "no": {
+        "statement": "[Tørt] Håper du at folk slutter å avfeie meg hvis jeg bare spør pent nok?",
+        "response": "Nei. Vi kan jobbe med en forespørsel du står inne for, og erkjenne at det ikke er ditt ansvar alene å gjøre noe med at du blir avfeid."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Repair the modal in the client boundary; accepting help is not a required progress test.",
+      "id": "dp_providing-treatment-rationale_case-mia_hard_07",
+      "order": 31,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wary] I don’t want accepting help to become a test of whether I’ve progressed.",
+        "response": "We can explore your choices without making a yes to help the required outcome. A no can fit too."
+      },
+      "no": {
+        "statement": "[På vakt] Jeg vil ikke at det å ta imot hjelp skal bli en prøve på om jeg har gjort fremskritt.",
+        "response": "Vi kan utforske valgene dine uten at et ja til hjelp må bli resultatet. Et nei kan også passe."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make explaining away hurt natural Norwegian and restore his possible intentions as distinct from her actual felt impact.",
+      "id": "dp_providing-treatment-rationale_case-mia_hard_09",
+      "order": 33,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I want to understand Alex, but not explain myself out of being hurt.",
+        "response": "We can hear the hurt first, and explore his possible intentions without letting them settle what you felt."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vil forstå Alex, men ikke forklare bort at jeg er såret.",
+        "response": "Vi kan først lytte til det som gjør vondt, og undersøke mulige hensikter hos ham uten å la dem avgjøre hva du følte."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Restore remembering a conversation as the proposed act, not one conversation itself changing everything; keep the larger picture intact.",
+      "id": "dp_providing-treatment-rationale_case-mia_hard_10",
+      "order": 34,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Questioning] Is remembering one good conversation supposed to change the whole picture?",
+        "response": "No. It may help us identify what mattered in that conversation while keeping the rest of the picture intact."
+      },
+      "no": {
+        "statement": "[Spørrende] Er det meningen at det å huske én god samtale skal endre hele bildet?",
+        "response": "Nei. Det kan hjelpe oss å se hva som betydde noe i den samtalen, samtidig som resten av bildet fortsatt får plass."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve a request rather than any message or instruction, and usable language within the clients actual energy.",
+      "id": "dp_providing-treatment-rationale_case-mia_hard_12",
+      "order": 36,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Reflective] I want something I can use, not a beautiful sentence I’m too tired to say.",
+        "response": "We can aim for a short request in your own words and check whether it is usable with the energy you have."
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg vil ha noe jeg kan bruke, ikke en vakker setning jeg er for sliten til å si.",
+        "response": "Vi kan sikte mot en kort forespørsel med dine egne ord og se om du har krefter til å bruke den."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-precision",
       "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.",
       "id": "dp_providing-treatment-rationale_case-nora_easy_01",
@@ -9364,7 +10925,49 @@
       },
       "no": {
         "statement": "[På vakt] Å snakke om følelsene mine endrer ikke det Ben sa.",
-        "response": "Nei. Det kan hjelpe oss å forstå hvordan ordene hans virket på deg, og hva du vil verne om eller be om. Vi kan også se på praktiske svar, uten å gjøre oppførselen hans til ditt ansvar."
+        "response": "Nei. Det kan hjelpe oss å forstå hvordan ordene hans virket på deg, og hva du vil verne om eller be om. Vi kan også se på praktiske måter å håndtere det på, uten å gjøre oppførselen hans til ditt ansvar."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make the need for something to be respected idiomatic rather than needing respect for an object; feeling anger does not require acting on every impulse.",
+      "id": "dp_providing-treatment-rationale_case-nora_easy_02",
+      "order": 2,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Curious] Why stay with the anger?",
+        "response": "It may help us hear what you need respected, without making you act on every angry impulse."
+      },
+      "no": {
+        "statement": "[Nysgjerrig] Hvorfor bli ved sinnet?",
+        "response": "Det kan hjelpe oss å forstå hva som trenger å bli respektert, uten at du må handle på hver sint impuls."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve others responses as broader reactions, not only what they say; rehearsal does not guarantee how others respond.",
+      "id": "dp_providing-treatment-rationale_case-nora_easy_04",
+      "order": 4,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Questioning] What would practising a sentence do?",
+        "response": "It could help you find words you stand behind. It can’t guarantee how anyone responds."
+      },
+      "no": {
+        "statement": "[Spørrende] Hva skulle det hjelpe å øve på en setning?",
+        "response": "Det kan hjelpe deg å finne ord du står inne for. Det kan ikke garantere hvordan andre reagerer."
       }
     },
     {
@@ -9391,6 +10994,195 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make no education burden and what she wants heard natural Norwegian, without turning the session into teaching the therapist about discrimination.",
+      "id": "dp_providing-treatment-rationale_case-nora_easy_09",
+      "order": 9,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I don’t want another place where I have to explain discrimination.",
+        "response": "You don’t need to teach me. We can begin with what you want heard about your experience."
+      },
+      "no": {
+        "statement": "[Sliten] Jeg vil ikke ha enda et sted der jeg må forklare diskriminering.",
+        "response": "Du trenger ikke lære meg om diskriminering. Vi kan begynne med det du vil at jeg skal høre om opplevelsen din."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Clarify that today means this session in the treatment-rationale scene, not deciding what to do with the whole day; keep the destination open.",
+      "id": "dp_providing-treatment-rationale_case-nora_easy_12",
+      "order": 12,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I don’t know what I want from today’s session.",
+        "response": "We could start with one moment and see what you need, rather than decide the destination first."
+      },
+      "no": {
+        "statement": "[Lavt] Jeg vet ikke hva jeg vil ha ut av timen i dag.",
+        "response": "Vi kan begynne med ett øyeblikk og se hva du trenger, heller enn å bestemme målet først."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Use everyday words for expectations and actual uncertainty, while taking Bens stated words and others responsibility seriously. Do not ask the client to defend the described exclusion or downgrade facts into imagined discrimination. Resolve the earlier clinical-007 language question editorially.",
+      "id": "dp_providing-treatment-rationale_case-nora_moderate_01",
+      "order": 13,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wary] If we look at my expectations, will we end up saying the discrimination is in my head?",
+        "response": "Exploring expectations should not explain away the exclusion you've described. It can help us understand how those experiences affect what you anticipate and what support you want. We can check uncertainty where it actually arises, while keeping what Ben said and others' responsibility in view."
+      },
+      "no": {
+        "statement": "[På vakt] Hvis vi ser på forventningene mine, ender vi med å si at diskrimineringen er i hodet mitt?",
+        "response": "Å undersøke forventningene dine skal ikke bortforklare utestengingen du har beskrevet. Det kan hjelpe oss å forstå hvordan disse erfaringene påvirker det du venter deg, og hva slags støtte du ønsker. Vi kan se nærmere på det som faktisk er usikkert, samtidig som vi tar det Ben sa og andres ansvar på alvor."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make being spoken for natural Norwegian while retaining both the wish for support and objection to others taking over her voice.",
+      "id": "dp_providing-treatment-rationale_case-nora_moderate_03",
+      "order": 15,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Unsure] I want support and hate being spoken for. How would we work with both?",
+        "response": "We could explore one offer of help and find what you wanted kept, and what needed to change."
+      },
+      "no": {
+        "statement": "[Usikker] Jeg vil ha støtte, og jeg hater at andre snakker på mine vegne. Hvordan kan vi jobbe med begge deler?",
+        "response": "Vi kan undersøke ett tilbud om hjelp og finne det du ville beholde og det som måtte endres."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Repair the awkward nominal construction while retaining a question about better explaining hurt, without guaranteeing others will listen.",
+      "id": "dp_providing-treatment-rationale_case-nora_moderate_04",
+      "order": 16,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Is finding words for hurt going to make me better at explaining it to them?",
+        "response": "Finding words may help you clarify what hurt and what you want someone else to understand. If you want, we can practise using them. You choose whether to share them; having better words cannot guarantee that others will listen."
+      },
+      "no": {
+        "statement": "[Lavt] Blir jeg bedre til å forklare dem det hvis jeg finner ord for det som gjør vondt?",
+        "response": "Å finne ord kan hjelpe deg å tydeliggjøre hva som såret deg og hva du vil at andre skal forstå. Hvis du vil, kan vi øve på å bruke dem. Du velger om du vil dele dem. Bedre ord kan ikke garantere at andre lytter."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make trying a small amount natural as approaching a little and checking the effect; retain pause and another direction rather than a reassurance that hurt cannot increase.",
+      "id": "dp_providing-treatment-rationale_case-nora_moderate_06",
+      "order": 18,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] What if the hurt gets bigger when we stay with it?",
+        "response": "We can try a small amount and check together. You can pause or choose another direction."
+      },
+      "no": {
+        "statement": "[Nølende] Hva hvis det såre blir større når vi blir ved det?",
+        "response": "Vi kan nærme oss litt av det og undersøke virkningen sammen. Du kan ta en pause eller velge en annen retning."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Clarify whose values must not be assigned from parental background; do not infer the clients values from heritage.",
+      "id": "dp_providing-treatment-rationale_case-nora_moderate_07",
+      "order": 19,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wary] Are you going to explain my family to me?",
+        "response": "No. We can ask about what matters to you without assigning values from your parents’ background."
+      },
+      "no": {
+        "statement": "[På vakt] Skal du forklare familien min for meg?",
+        "response": "Nei. Vi kan spørre om det som er viktig for deg, uten å tilskrive deg verdier ut fra foreldrenes bakgrunn."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve a request rather than a message/instruction, keeping wanted support alongside the desired change.",
+      "id": "dp_providing-treatment-rationale_case-nora_moderate_08",
+      "order": 20,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Practical] Could we practise telling Max to wait without making him the enemy?",
+        "response": "Yes. We can find a request that keeps the support you want and names the change you need."
+      },
+      "no": {
+        "statement": "[Praktisk] Kan vi øve på å be Max vente uten å gjøre ham til fienden?",
+        "response": "Ja. Vi kan formulere en forespørsel som bevarer støtten du ønsker, og sier hva du trenger skal bli annerledes."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make slowing with a moment and not prescribing a reaction natural spoken Norwegian; follow what the client recognizes.",
+      "id": "dp_providing-treatment-rationale_case-nora_moderate_09",
+      "order": 21,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Uncertain] I’m not sure which reaction is mine and which is what I think I should feel.",
+        "response": "We could slow down with one moment and listen for what you recognize, rather than prescribe a reaction."
+      },
+      "no": {
+        "statement": "[Usikker] Jeg vet ikke hvilken reaksjon som er min, og hvilken jeg synes jeg burde ha.",
+        "response": "Vi kan stanse opp ved ett øyeblikk og lytte etter det du kjenner igjen, fremfor å bestemme hvordan du skal reagere."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-precision",
       "reviewFocus": "Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.",
       "id": "dp_providing-treatment-rationale_case-nora_moderate_12",
@@ -9405,8 +11197,134 @@
         "response": "We can notice what happens in you when you consider speaking, so the choice can fit your wishes and what it may cost you. Neither speaking nor staying quiet is a test."
       },
       "no": {
-        "statement": "[Alvorlig] Jeg vil ikke at terapien gjør valget om å si fra til en prøve.",
+        "statement": "[Alvorlig] Jeg vil ikke at terapien skal gjøre det å velge når jeg skal si fra, til en prøve.",
         "response": "Vi kan legge merke til hva som skjer i deg når du vurderer å si fra, så valget kan passe med det du ønsker og det det kan koste deg. Du skal ikke bestå noen prøve, enten du snakker eller er stille."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make underneath and the hurtful event grammatical and concrete without implying a deeper pain is needed to legitimize the actual event.",
+      "id": "dp_providing-treatment-rationale_case-nora_hard_03",
+      "order": 27,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Skeptical] Are we looking for the “real pain” underneath? The event itself hurt.",
+        "response": "We don’t need a deeper explanation to legitimize that hurt. We can stay with what you recognize in the event."
+      },
+      "no": {
+        "statement": "[Skeptisk] Leter vi etter den «egentlige smerten» under det jeg forteller? Selve hendelsen såret meg.",
+        "response": "Vi trenger ingen dypere forklaring for å gi det såre gyldighet. Vi kan bli ved det du kjenner igjen i hendelsen."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Make correctly expressing anger natural and preserve a chosen response beyond a spoken answer; universal acceptance is not a validity test.",
+      "id": "dp_providing-treatment-rationale_case-nora_hard_06",
+      "order": 30,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dryly] Would expressing the anger correctly finally make it acceptable to everyone?",
+        "response": "No. We can find a response you choose, without making universal acceptance a measure of whether you did it right."
+      },
+      "no": {
+        "statement": "[Tørt] Ville sinnet endelig blitt akseptabelt for alle hvis jeg uttrykte det riktig?",
+        "response": "Nei. Vi kan arbeide med hvordan du selv vil reagere, uten å gjøre alles aksept til mål på om du gjorde det riktig."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Render declining a question naturally as not wanting to answer, preserving a clear boundary rather than an invitation to keep rephrasing.",
+      "id": "dp_providing-treatment-rationale_case-nora_hard_07",
+      "order": 31,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] If I decline this question, will you ask it another way?",
+        "response": "No. We can change direction. I need to respect your answer, not keep asking until you agree."
+      },
+      "no": {
+        "statement": "[Sliten] Hvis jeg ikke vil svare på dette spørsmålet, vil du stille det på en annen måte?",
+        "response": "Nei. Vi kan skifte retning. Jeg må respektere svaret ditt, ikke fortsette å spørre til du sier ja."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Restore that possible intentions are Maxs, while the experience is hers; neither settles the other.",
+      "id": "dp_providing-treatment-rationale_case-nora_hard_08",
+      "order": 32,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Thoughtful] I want to understand Max without explaining away the effect of his help.",
+        "response": "We can explore his possible intentions and your experience separately, rather than let one decide the other."
+      },
+      "no": {
+        "statement": "[Ettertenksom] Jeg vil forstå Max uten å bortforklare virkningen av hjelpen.",
+        "response": "Vi kan undersøke hans mulige hensikter og opplevelsen din hver for seg, fremfor å la det ene avgjøre det andre."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Preserve legal judgment as a legal conclusion, not only formally delivering a court verdict; the response offers orientation to qualified advice without deciding legal merits.",
+      "id": "dp_providing-treatment-rationale_case-nora_hard_11",
+      "order": 35,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Practical] I want options for support. Not legal conclusions from this chair.",
+        "response": "We can clarify what kind of support you want and where to seek qualified advice, without making a legal judgment here."
+      },
+      "no": {
+        "statement": "[Praktisk] Jeg vil ha muligheter for støtte. Ikke juridiske konklusjoner fra denne stolen.",
+        "response": "Vi kan tydeliggjøre støtten du ønsker, og hvor du kan søke kvalifiserte råd, uten å trekke en juridisk konklusjon her."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-providing-treatment-rationale",
+      "reviewFocus": "Keep an adaptable request rather than a generic message; one useful phrase is not a universal rule for all meetings.",
+      "id": "dp_providing-treatment-rationale_case-nora_hard_12",
+      "order": 36,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Reflective] The words I choose won’t be words I can use in every meeting.",
+        "response": "We can practise one situation and keep the request adaptable. A useful phrase isn’t a rule for every moment."
+      },
+      "no": {
+        "statement": "[Ettertenksom] Ordene jeg velger, vil ikke passe i hvert møte.",
+        "response": "Vi kan øve på én situasjon og tilpasse forespørselen etter behov. Et nyttig uttrykk er ingen regel for hvert øyeblikk."
       }
     },
     {
@@ -25878,7 +27796,7 @@
               },
               "no": {
                 "statement": "[Skeptisk] Jeg må slutte å glefse. Hvordan hjelper det hjemme at jeg forteller deg at jeg ble flau i et møte?",
-                "response": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på et annet svar, og se om det hjelper hjemme."
+                "response": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på en annen måte å reagere på, og se om det hjelper hjemme."
               }
             }
           ]
@@ -25907,7 +27825,7 @@
               },
               "no": {
                 "statement": "[Defensiv] Kommer dette til å gjøre meg myk? Folk må fortsatt vite at de ikke skal kødde med meg.",
-                "response": "Du vil kunne stå opp for deg selv. Å forstå følelsene dine betyr ikke å gi fra deg grensene dine. Det kan hjelpe deg å være tydelig uten å bruke sinne til å skremme folk eller miste det du vil si av syne."
+                "response": "Du vil kunne stå opp for deg selv. Å forstå følelsene dine betyr ikke at du må gi opp grensene dine. Det kan hjelpe deg å være tydelig uten å bruke sinne til å skremme folk eller miste det du vil si av syne."
               }
             },
             {
@@ -25970,7 +27888,7 @@
               },
               "no": {
                 "statement": "[Kontrollert] Hvorfor fokusere på følelser når jeg trenger resultater folk faktisk kan se?",
-                "response": "Du vil se endringer i hverdagen. Følelser er en del av det som skjer før du trekker deg unna eller svarer skarpt. Å forstå de øyeblikkene kan hjelpe deg å velge hvordan du svarer, og vi kan se sammen om det gjør en forskjell hjemme og på jobb."
+                "response": "Du vil se endringer i hverdagen. Følelser er en del av det som skjer før du trekker deg unna eller svarer skarpt. Å forstå de øyeblikkene kan hjelpe deg å velge hvordan du reagerer, og vi kan se sammen om det gjør en forskjell hjemme og på jobb."
               }
             },
             {

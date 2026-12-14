@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Michael · Before the outburst",
   "orientation": "Linked moments about correction, shame and taking responsibility without condemning yourself. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -32,7 +32,7 @@
         "normalize_experiential_work",
         "legacy_matrix_item"
       ],
-      "bridge": "He asks whether understanding anger means excusing it.",
+      "bridge": "He asks whether understanding anger means excusing his outbursts.",
       "prompt": "Explain understanding alongside responsibility.",
       "text": "[Defensive] Isn't looking for the trigger just making excuses for me blowing up?",
       "suggestion": "Understanding what sets off the anger does not remove your responsibility for what you do. It can help us notice the reaction sooner and work on a different response. The aim is to change the behavior, not explain it away."

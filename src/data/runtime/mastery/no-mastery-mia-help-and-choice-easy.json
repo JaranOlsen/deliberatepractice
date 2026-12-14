@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -31,7 +31,7 @@
         "normalize_experiential_work"
       ],
       "bridge": "Hun spør hva det kan gi å jobbe med en forespørsel.",
-      "prompt": "Forklar en liten, praktisk nytte av utforskning.",
+      "prompt": "Forklar én konkret måte utforskningen kan være til hjelp på.",
       "text": "[Praktisk] Kan vi jobbe med å be Alex om hjelp?",
       "suggestion": "Ja. Å undersøke hva som er vanskelig ved å spørre, kan hjelpe oss å finne ord som passer for deg."
     },
