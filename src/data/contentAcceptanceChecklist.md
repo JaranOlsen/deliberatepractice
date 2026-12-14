@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-14-v32
-Generated: 2026-12-14T11:54:59.469Z
+Revision: 2026-12-14-v33
+Generated: 2026-12-14T12:16:59.762Z
 
 ## Gate
-- Approved items: 582/2856
+- Approved items: 540/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
@@ -1214,46 +1214,88 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_staying-in-contact-intense-affect_case-nora_hard_10 (pending): Stay with me is bli hos meg, not bli med meg which can imply leaving together. Independent native-language and clinical approval remain pending.
 - dp_self-disclosure_case-sara_02 (pending): Express present engagement without requiring the client to receive a prescribed protective feeling or find different material. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-sara_03 (pending): Hear the actual effect of silence instead of immediately shifting to a presumed part expecting abandonment. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-sara_04 (pending): Make performance of therapy correctly ordinary Norwegian while preserving a bounded offer to help find a beginning.
+- dp_self-disclosure_case-sara_05 (pending): Messy/needy describes exposed personal distress and needs, not literal tidiness or material poverty. Keep the possible expected harshness tentative.
+- dp_self-disclosure_case-sara_07 (pending): Make the therapists present response natural without claiming the client already experiences contact or must believe quickly.
 - dp_self-disclosure_case-sara_08 (pending): Keep a legitimate privacy choice without inadvertently implying a current relationship. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-sara_09 (pending): Is the therapist-initiated disclosure brief, bounded and useful here, with room for impact and no requirement that a trainee copy an untrue feeling?
+- dp_self-disclosure_case-sara_10 (pending): Caring responsibly means responsible care within boundaries, not merely taking responsibility for care as an abstract object.
 - dp_self-disclosure_case-sara_12 (pending): Do not infer an enjoyed evening from going to the cinema; keep therapist pleasure distinct from the client’s experience. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-michael_02 (pending): Make not-above-the-feeling idiomatic; acknowledge anger without equating it with harmful behavior.
 - dp_self-disclosure_case-michael_03 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
+- dp_self-disclosure_case-michael_05 (pending): Make feeling focused and possible greater control natural without turning the disclosure into a guaranteed technique outcome.
 - dp_self-disclosure_case-michael_07 (pending): Share the intended steadiness without defining it as contact rather than distance for the client. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-michael_08 (pending): Clarify that the question concerns respect for the person, not respect for working; leave reception of respect open. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-michael_09 (pending): Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance. Keep privacy about relationship status separate from relevant personal experience, without claiming the disclosure itself proves closeness. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-jason_01 (pending): Quietly specifies vocal delivery while the client talks about silence.
 - dp_self-disclosure_case-jason_02 (pending): Leave the impact of shared experience open rather than implying it will help eventually even if not yet. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-jason_03 (pending): Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance.
+- dp_self-disclosure_case-jason_04 (pending): Make not-knowing/failure clear without the awkward fail-this-with-me construction or a demand for the right answer.
 - dp_self-disclosure_case-jason_05 (pending): Do not claim to know what the whole system experienced at a party the client did not attend. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-jason_06 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
+- dp_self-disclosure_case-jason_07 (pending): Preserve low-volume delivery and the clients direct concern rather than a literal silent utterance.
+- dp_self-disclosure_case-jason_08 (pending): Make protective feeling and expecting ridicule natural; part language is experiential, not a claim about separate entities.
+- dp_self-disclosure_case-jason_09 (pending): Replace menneskelig register with ordinary language about human experience, without claiming identical experience or understanding.
+- dp_self-disclosure_case-jason_10 (pending): Preserve softly spoken concern and make hope in the work and effort toward contact natural, not literal hard stretching.
+- dp_self-disclosure_case-jason_11 (pending): A question not making sense is the clients experience of the question, not necessarily a deficit in understanding.
+- dp_self-disclosure_case-laura_01 (pending): Unreachable means unable to reach her emotionally rather than merely unavailable; no feeling must be produced.
+- dp_self-disclosure_case-laura_02 (pending): Protecting yourself is the clients action, not an unstated history of the therapist protecting her.
+- dp_self-disclosure_case-laura_03 (pending): Keep the possible purpose of calm distinct from an established client experience of safety.
 - dp_self-disclosure_case-laura_04 (pending): Check that the local adaptation note prevents copying professional experience or support arrangements that are untrue for the trainee.
 - dp_self-disclosure_case-laura_05 (pending): Share the present response without inventing how carefully the client survived or making survival a virtue to perform. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-laura_06 (pending): Make pressure to disclose details natural while preserving the clients choice of pace.
+- dp_self-disclosure_case-laura_07 (pending): Make perceiving distance tentative and not judging the client difficult explicit; do not claim objective access to her inner state.
 - dp_self-disclosure_case-laura_08 (pending): Own the purpose of care and leave its impact open without introducing protective parts the client has not named. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-laura_09 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
+- dp_self-disclosure_case-laura_10 (pending): Make patience with the road idiomatic while keeping hope distinct from a guarantee or a requirement to produce feeling.
+- dp_self-disclosure_case-laura_11 (pending): Guarded is wary rather than merely waiting; preserve the observed pen gesture and an open impact check.
+- dp_self-disclosure_case-laura_12 (pending): Work at a manageable distance, not necessarily work on distance as the target; closeness is not demanded.
+- dp_self-disclosure_case-carlos_02 (pending): Make responsible use of strength clear rather than strength becoming safe by itself; respect does not excuse harm.
+- dp_self-disclosure_case-carlos_03 (pending): Own alertness and steadiness without treating them as proof that exploration is safe.
 - dp_self-disclosure_case-carlos_04 (pending): Do not supply hidden pride, hurt and loyalty as facts when answering how the therapist sees the client. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-carlos_05 (pending): Offer bounded willingness without an invulnerability contest or an assumption that anger must protect another feeling. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-carlos_07 (pending): Replace technical activation and literal keeping-choice wording with a personal account of choosing actions; no universal breathing benefit is claimed.
 - dp_self-disclosure_case-carlos_08 (pending): Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance. Add a bounded, explicitly truth-adapted factual/personal option alongside the other legitimate privacy examples; do not equate shared experience with knowing the client. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-carlos_09 (pending): Not a line means not an empty formula, not literally not a spoken reply. Preserve hope as the therapists stance, not a guaranteed outcome.
+- dp_self-disclosure_case-carlos_10 (pending): Make the client-owned armor metaphor natural. Respect attendance without inventing an inner virtue or making further exposure a condition of care.
 - dp_self-disclosure_case-carlos_11 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
 - dp_self-disclosure_case-carlos_12 (pending): Restore the English distinction between moments of connection and moments that go wrong. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-nina_02 (pending): Keep resentment as an expressed feeling, not an unnecessarily harsh character description. Make meeting the burden natural rather than literally meeting an overloaded place.
+- dp_self-disclosure_case-nina_03 (pending): Make the intended meeting of anticipated criticism a natural invitation to receive the disclosure rather than compassion acting on an assumed part.
+- dp_self-disclosure_case-nina_04 (pending): Guilt about rest is a feeling, not established moral fault. Keep relevant personal experience legitimate without an assumed identical experience.
 - dp_self-disclosure_case-nina_05 (pending): Respond to the caretaking concern without making greater emotion seem the way to earn greater closeness; this does not prohibit genuine disclosures of closeness. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-nina_06 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
+- dp_self-disclosure_case-nina_07 (pending): Make gladness meeting an expectation speakable; the possible feared response and actual effect are not asserted as facts.
 - dp_self-disclosure_case-nina_08 (pending): Leave reception of warmth open instead of deciding how hard it is for the client to take in. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-nina_09 (pending): Fail quietly means without an honest response or intervention, not necessarily low-volume failure.
+- dp_self-disclosure_case-nina_10 (pending): I feel clear describes the therapists own position, not merely clear delivery. The client need not immediately agree.
 - dp_self-disclosure_case-nina_11 (pending): Explain a possible actual process reaction without inventing that the client’s tiredness disappeared from the preceding conversation. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-aisha_03 (pending): Check that the established safety assessment and support context permits this later relational or experiential response; do not treat the context as a permanent guarantee. After the already-established safety check, share concern without defining it as closeness from the client’s point of view. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-aisha_06 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
+- dp_self-disclosure_case-aisha_07 (pending): The care has professional limits; the answer itself is not a literal bounded object. Preserve warmth without unlimited availability.
 - dp_self-disclosure_case-aisha_08 (pending): Do not infer how quickly the client expected disappointment or immediately turn the disclosure into a formulation of a pattern. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-aisha_09 (pending): Own repeated therapist lateness and concern about its effect instead of moving straight to a presumed meaning inside the client. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-aisha_10 (pending): Make hope in the work and keeping hope free of pressure natural rather than literally holding it lightly.
+- dp_self-disclosure_case-aisha_11 (pending): Make truthful availability within actual contact arrangements plain without promising a new form of contact.
+- dp_self-disclosure_case-aisha_12 (pending): Sometimes I do feel unsure is an acknowledged occasional reaction, not merely a hypothetical possibility. Preserve therapist responsibility without asking the client to fix it.
 - dp_self-disclosure_case-david_02 (pending): Do not ratify a global facade/arrogance label or require a binary choice about whether interest or doubt lands first. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_03 (pending): Receive the wish to impress without replacing one performance standard with a requirement to be more revealing or honest. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_04 (pending): State the therapist’s view without presenting an interpretation of the client’s rapid shame/defense as the therapist’s own feeling. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_05 (pending): Translate empathic concern here as care rather than necessarily worry. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_07 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
+- dp_self-disclosure_case-david_08 (pending): Keep the clinically reviewed attractiveness answer and explicit professional relationship, without romantic/sexual relating. Remove the ambiguous both-boundaries closing; each distinction is already stated plainly. Use only a true response; privacy remains an alternative.
 - dp_self-disclosure_case-david_09 (pending): Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance. An honest privacy boundary need not imply that the therapist currently has a partner or establish how the client experiences the boundary. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_10 (pending): Do not make respect strongest when the client exposes difficult private material. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_11 (pending): Do not invent loneliness in the client’s unstated account; keep the therapist’s response distinct from the client’s experience. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-marcus_02 (pending): Make patience and attention to pace natural without requiring a feeling performance.
 - dp_self-disclosure_case-marcus_03 (pending): A therapist’s intended steadiness does not establish that the client experiences contact rather than distance. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-marcus_04 (pending): Presence counts is personal valuing, not a literal tally or earned value through explanation.
 - dp_self-disclosure_case-marcus_05 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
+- dp_self-disclosure_case-marcus_07 (pending): Make missing each other and receiving the disclosure slowly ordinary speech, with no immediate answer required.
 - dp_self-disclosure_case-marcus_08 (pending): Describe responsibility and a shared pace instead of a blanket claim of being steady enough for whatever the client brings. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-marcus_09 (pending): Check that the local adaptation note prevents copying professional experience or support arrangements that are untrue for the trainee. Retain truthful adaptation and a direct experience answer without assigning a protective purpose to few words or denying the reality of continued learning. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_self-disclosure_case-marcus_10 (pending): Replace silence testing a claim with an explicit opening for a different or unhelpful client experience. Therapist attention does not establish its impact.
+- dp_self-disclosure_case-marcus_11 (pending): Guarded is wary rather than simply awaiting an answer; preserve honesty about not yet understanding.
 - dp_self-disclosure_case-marcus_12 (pending): Own the visible reaction and caretaking concern without deciding that the room felt less safe for the client. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_alliance-repair_case-sara_12 (pending): Does the therapist check possible quiet compliance without treating a rupture as established or pushing ahead with the task?
 - dp_empathic-refocusing_case-sara_03 (pending): Do not amplify how much she wanted it or prescribe a later shared explanation of his reasons. Independent clinical approval remains pending.

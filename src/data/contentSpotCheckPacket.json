@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:54:59.468Z",
-  "revision": "2026-12-14-v32",
+  "generatedAt": "2026-12-14T12:16:59.761Z",
+  "revision": "2026-12-14-v33",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -24906,6 +24906,69 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make performance of therapy correctly ordinary Norwegian while preserving a bounded offer to help find a beginning.",
+      "id": "dp_self-disclosure_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] This is my first time in therapy. Do you expect me to know where to start?",
+        "response": "No. I do not expect you to know where to start. I can help us find a beginning; you do not have to perform therapy correctly for me."
+      },
+      "no": {
+        "statement": "[Lavmælt] Dette er første gang jeg er i terapi. Forventer du at jeg skal vite hvor jeg skal begynne?",
+        "response": "Nei. Jeg forventer ikke at du vet hvor du skal begynne. Jeg kan hjelpe oss å finne en start. Du trenger ikke gjøre alt «riktig» her for min skyld."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Messy/needy describes exposed personal distress and needs, not literal tidiness or material poverty. Keep the possible expected harshness tentative.",
+      "id": "dp_self-disclosure_case-sara_05",
+      "order": 5,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I am embarrassed that you see me this messy and needy.",
+        "response": "I do not judge the mess or the need. I feel respect for the courage it takes to let me see them. I wonder if you expected something harsher from me."
+      },
+      "no": {
+        "statement": "[Flau] Jeg synes det er flaut at du ser alt dette kaoset og hvor mye jeg trenger andre.",
+        "response": "Jeg dømmer verken kaoset eller behovet. Jeg kjenner respekt for motet det krever å la meg se dette. Jeg lurer på om du ventet en hardere reaksjon fra meg."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make the therapists present response natural without claiming the client already experiences contact or must believe quickly.",
+      "id": "dp_self-disclosure_case-sara_07",
+      "order": 7,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] When I ask if I am too much, I am afraid you will start pulling away.",
+        "response": "You do not feel like too much to me. I feel present and willing to stay close to this fear, without asking you to believe me faster than you can."
+      },
+      "no": {
+        "statement": "[Redd] Når jeg spør om jeg er for mye, er jeg redd du begynner å trekke deg unna.",
+        "response": "Jeg opplever deg ikke som for mye. Jeg kjenner meg til stede og ønsker å bli ved denne frykten sammen med deg, uten å be deg tro på meg fortere enn du klarer."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-4",
       "reviewFocus": "Keep a legitimate privacy choice without inadvertently implying a current relationship. Check the actual background, client purpose, boundaries and room for a different client response.",
       "id": "dp_self-disclosure_case-sara_08",
@@ -24948,6 +25011,27 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Caring responsibly means responsible care within boundaries, not merely taking responsibility for care as an abstract object.",
+      "id": "dp_self-disclosure_case-sara_10",
+      "order": 10,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Do you actually care about me, or is caring just part of your job?",
+        "response": "I do care about you in this therapy relationship. The boundaries are part of caring responsibly, not a sign that the care is fake. Let's notice what hearing both brings up."
+      },
+      "no": {
+        "statement": "[Nølende] Bryr du deg egentlig om meg, eller er omsorg bare en del av jobben din?",
+        "response": "Jeg bryr meg om deg i denne terapirelasjonen. Grensene er en del av å vise omsorg på en ansvarlig måte, ikke et tegn på at omsorgen er falsk. La oss legge merke til hva det vekker å høre begge deler."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-4",
       "reviewFocus": "Do not infer an enjoyed evening from going to the cinema; keep therapist pleasure distinct from the client’s experience. Check the actual background, client purpose, boundaries and room for a different client response.",
       "id": "dp_self-disclosure_case-sara_12",
@@ -24969,6 +25053,27 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make not-above-the-feeling idiomatic; acknowledge anger without equating it with harmful behavior.",
+      "id": "dp_self-disclosure_case-michael_02",
+      "order": 2,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When I ask if you get angry too, I need to know you will not look down on mine.",
+        "response": "I know anger in myself too, and I do not look down on yours. I feel steady enough to stay with it here; I am not above the feeling you are afraid I will judge."
+      },
+      "no": {
+        "statement": "[Anspent] Når jeg spør om du også blir sint, trenger jeg å vite at du ikke ser ned på mitt sinne.",
+        "response": "Jeg kjenner sinne i meg selv også, og jeg ser ikke ned på ditt. Jeg kjenner meg stødig nok til å være med det her. Jeg er ikke hevet over den følelsen du er redd jeg skal dømme."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-variety",
       "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.",
       "id": "dp_self-disclosure_case-michael_03",
@@ -24984,7 +25089,28 @@
       },
       "no": {
         "statement": "[Lavt] Jeg sa til sønnen min at ropingen var mitt ansvar. Jeg ville at han skulle vite at han ikke hadde fått meg til å gjøre det.",
-        "response": "Jeg blir berørt av å høre at du tar ansvar for ropingen uten å legge skylden på ham. Jeg vil at vi tar vare på både tryggheten hans og ønsket ditt om å reagere annerledes."
+        "response": "Jeg blir berørt av å høre at du tar ansvar for ropingen uten å legge skylden på ham. Jeg vil være oppmerksom på både tryggheten hans og ønsket ditt om å reagere annerledes."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make feeling focused and possible greater control natural without turning the disclosure into a guaranteed technique outcome.",
+      "id": "dp_self-disclosure_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Challenging] Do therapists get tired of hearing the same blowup story again?",
+        "response": "I am not tired of hearing it. I feel focused when we come back to the split second it turns, because that is where your control can grow."
+      },
+      "no": {
+        "statement": "[Utfordrende] Blir terapeuter lei av å høre den samme historien om utbrudd igjen?",
+        "response": "Jeg blir ikke lei av å høre det. Jeg kjenner meg fokusert når vi kommer tilbake til splitsekundet der det snur, fordi det er der du kan få mer kontroll."
       }
     },
     {
@@ -25053,6 +25179,27 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Quietly specifies vocal delivery while the client talks about silence.",
+      "id": "dp_self-disclosure_case-jason_01",
+      "order": 1,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] When I go quiet, I worry you are sitting there wishing I would hurry up.",
+        "response": "I am still interested when you are quiet. I do not need you to hurry for my sake. What do you notice as I say that?"
+      },
+      "no": {
+        "statement": "[Lavmælt] Når jeg blir stille, bekymrer jeg meg for at du sitter der og skulle ønske jeg skyndte meg.",
+        "response": "Jeg er fortsatt interessert når du er stille. Du trenger ikke skynde deg for min skyld. Hva merker du når jeg sier det?"
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-4",
       "reviewFocus": "Leave the impact of shared experience open rather than implying it will help eventually even if not yet. Check the actual background, client purpose, boundaries and room for a different client response.",
       "id": "dp_self-disclosure_case-jason_02",
@@ -25088,8 +25235,29 @@
         "response": "I do not experience you as boring. I am curious and here with you, including in the pauses. You do not have to fill them for my sake."
       },
       "no": {
-        "statement": "[Lang pause] Når jeg pauser for lenge, ser jeg for meg at du tenker at jeg er kjedelig.",
+        "statement": "[Lang pause] Når jeg tar for lange pauser, ser jeg for meg at du tenker at jeg er kjedelig.",
         "response": "Jeg opplever deg ikke som kjedelig. Jeg er nysgjerrig på det du forteller og er her med deg, også i pausene. Du trenger ikke fylle dem for min skyld."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make not-knowing/failure clear without the awkward fail-this-with-me construction or a demand for the right answer.",
+      "id": "dp_self-disclosure_case-jason_04",
+      "order": 4,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Is it okay that I do not know what to say?",
+        "response": "It is okay not to know what to say. I feel patient with you here; not knowing is not a failure in our work."
+      },
+      "no": {
+        "statement": "[Nølende] Er det greit at jeg ikke vet hva jeg skal si?",
+        "response": "Det er greit å ikke vite hva du skal si. Jeg har tålmodighet med deg her. Det å ikke vite betyr ikke at du mislykkes i arbeidet vårt."
       }
     },
     {
@@ -25137,6 +25305,174 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Preserve low-volume delivery and the clients direct concern rather than a literal silent utterance.",
+      "id": "dp_self-disclosure_case-jason_07",
+      "order": 7,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] When I get quiet, do you judge me or get annoyed inside?",
+        "response": "I am not judging your quiet, and I do not feel annoyed. I respect the effort it takes to stay here. Your quiet can be part of the work, not something to apologize for."
+      },
+      "no": {
+        "statement": "[Lavmælt] Når jeg blir stille, dømmer du meg eller blir irritert inni deg?",
+        "response": "Jeg dømmer ikke stillheten din, og jeg blir ikke irritert. Jeg respekterer innsatsen det tar å bli her. Stillheten kan være en del av arbeidet, ikke noe du må beklage."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make protective feeling and expecting ridicule natural; part language is experiential, not a claim about separate entities.",
+      "id": "dp_self-disclosure_case-jason_08",
+      "order": 8,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] If I say something awkward here, would you tell me, or just sit there judging it?",
+        "response": "I would try to be honest and kind, not secretly judging you. I feel protective of the part already braced for ridicule."
+      },
+      "no": {
+        "statement": "[Nølende] Hvis jeg sier noe kleint her, ville du sagt fra, eller bare sittet og dømt det inni deg?",
+        "response": "Jeg ville prøvd å være ærlig og vennlig, ikke sitte og dømme deg i det skjulte. Jeg får lyst til å beskytte den siden av deg som allerede forventer å bli latterliggjort."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Replace menneskelig register with ordinary language about human experience, without claiming identical experience or understanding.",
+      "id": "dp_self-disclosure_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Do you ever get nervous in groups, or is that just me?",
+        "response": "Yes, I can get nervous in groups sometimes. I tell you that because I do not see your fear as strange or alien; it belongs to a human range, even if yours is painful."
+      },
+      "no": {
+        "statement": "[Nølende] Blir du noen gang nervøs i grupper, eller er det bare meg?",
+        "response": "Ja, jeg kan også bli nervøs i grupper iblant. Jeg sier det fordi jeg ikke ser på frykten din som rar eller fremmed. Det er menneskelig å ha det sånn, selv om det er vondt for deg."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Preserve softly spoken concern and make hope in the work and effort toward contact natural, not literal hard stretching.",
+      "id": "dp_self-disclosure_case-jason_10",
+      "order": 10,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] When I ask if I will ever be less anxious, I need to know if you actually believe that.",
+        "response": "I do feel hope with you. I feel it because I see how hard you keep reaching for contact even while fear pulls you back."
+      },
+      "no": {
+        "statement": "[Lavmælt] Når jeg spør om jeg noen gang blir mindre engstelig, trenger jeg å vite om du faktisk tror på det.",
+        "response": "Jeg kjenner håp i arbeidet med deg. Det er fordi jeg ser hvor mye du anstrenger deg for å få kontakt, selv når frykten holder deg igjen."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "A question not making sense is the clients experience of the question, not necessarily a deficit in understanding.",
+      "id": "dp_self-disclosure_case-jason_11",
+      "order": 11,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Can I tell you if a question doesn't make sense? I usually just try to answer anyway.",
+        "response": "Yes. I would rather know that my question doesn't make sense than have you struggle to give an answer for me. I'll try saying it differently. It sounds like it takes some courage to ask that here."
+      },
+      "no": {
+        "statement": "[Nølende] Kan jeg si fra hvis et spørsmål ikke gir mening? Jeg prøver vanligvis bare å svare likevel.",
+        "response": "Ja. Jeg vil heller vite at spørsmålet mitt ikke gir mening for deg enn at du strever med å finne et svar for min skyld. Da prøver jeg å formulere det annerledes. Det høres ut som det krever litt mot å spørre om det her."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Unreachable means unable to reach her emotionally rather than merely unavailable; no feeling must be produced.",
+      "id": "dp_self-disclosure_case-laura_01",
+      "order": 1,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slow and flat] When I feel nothing, do you get uncomfortable or think I am unreachable?",
+        "response": "I want to understand what the numbness is like for you, rather than decide you are unreachable. I am choosing to slow down; you do not have to produce a feeling for me. What is it like to hear that?"
+      },
+      "no": {
+        "statement": "[Langsomt og flatt] Når jeg ikke føler noe, blir du utilpass eller tenker at det ikke går an å nå inn til meg?",
+        "response": "Jeg vil forstå hvordan nummenheten er for deg, fremfor å konkludere med at jeg ikke kan nå frem til deg. Jeg velger å senke tempoet. Du trenger ikke få frem en følelse for min skyld. Hvordan er det å høre det?"
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Protecting yourself is the clients action, not an unstated history of the therapist protecting her.",
+      "id": "dp_self-disclosure_case-laura_02",
+      "order": 2,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Are you annoyed that I keep protecting myself instead of opening up?",
+        "response": "I am not annoyed. I feel respect for how much protecting yourself has mattered. You can take in only the part of that that feels true."
+      },
+      "no": {
+        "statement": "[Nølende] Er du irritert over at jeg fortsetter å beskytte meg i stedet for å åpne meg?",
+        "response": "Jeg er ikke irritert. Jeg kjenner respekt for hvor viktig det har vært for deg å beskytte deg selv. Du kan ta inn bare den delen av det som kjennes sann."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Keep the possible purpose of calm distinct from an established client experience of safety.",
+      "id": "dp_self-disclosure_case-laura_03",
+      "order": 3,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and guarded] You seem calm—do you actually get what this is like?",
+        "response": "I do feel the weight of it, and I stay calm on purpose so this can feel safer. My calm is meant as steadiness, not distance."
+      },
+      "no": {
+        "statement": "[Anspent og på vakt] Du virker rolig—skjønner du egentlig hvordan dette er?",
+        "response": "Jeg kjenner tyngden i det, og jeg holder meg rolig med vilje i håp om at dette kan kjennes tryggere. Roen min er ment å gi stødighet, ikke avstand."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-precision",
       "reviewFocus": "Check that the local adaptation note prevents copying professional experience or support arrangements that are untrue for the trainee.",
       "id": "dp_self-disclosure_case-laura_04",
@@ -25154,7 +25490,7 @@
       },
       "no": {
         "statement": "[Langsomt og flatt] Har du jobbet med traumer som mine før, eller er jeg for avstengt for dette?",
-        "response": "[Bruk opplysningene om erfaring og støtte bare hvis de stemmer for deg; ellers svarer du ut fra din faktiske bakgrunn.] Ja, jeg har arbeidet med traumer før, og jeg ser ikke avstengningen din som en feil. Jeg vil også si fra hvis jeg tenker at vi trenger mer støtte. Avstengningen din gjør ikke dette umulig for meg."
+        "response": "[Bruk opplysningene om erfaring og støtte bare hvis de stemmer for deg; ellers svarer du ut fra din faktiske bakgrunn.] Ja, jeg har arbeidet med traumer før, og jeg ser ikke det at du stenger av som et nederlag. Jeg vil også si fra hvis jeg tenker at vi trenger mer støtte. Det at du stenger av, gjør ikke dette umulig for meg."
       }
     },
     {
@@ -25174,8 +25510,50 @@
         "response": "I do not think less of you. I feel sadness hearing what you went through, and I want to understand you without defining you by it."
       },
       "no": {
-        "statement": "[Fjern] Etter at du har hørt hva som skjedde, tenker du mindre om meg eller ser meg som ødelagt?",
-        "response": "Jeg tenker ikke mindre om deg. Jeg blir trist når jeg hører hva du har vært gjennom, og jeg vil forstå deg uten å la det definere hele deg."
+        "statement": "[Fjernt] Etter at du har hørt hva som skjedde, ser du ned på meg eller ser du meg som ødelagt?",
+        "response": "Jeg ser ikke ned på deg. Jeg blir trist når jeg hører hva du har vært gjennom, og jeg vil forstå deg uten å la det definere hele deg."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make pressure to disclose details natural while preserving the clients choice of pace.",
+      "id": "dp_self-disclosure_case-laura_06",
+      "order": 6,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Will you push me into details if I stay quiet too long?",
+        "response": "I do not want to push you into details. I want to understand at a pace you can choose, and you can tell me if I move too fast."
+      },
+      "no": {
+        "statement": "[Nølende] Kommer du til å presse meg til å fortelle detaljer hvis jeg blir stille for lenge?",
+        "response": "Jeg ønsker ikke å presse deg til å fortelle detaljer. Jeg vil forstå i et tempo du selv kan velge, og det er viktig at du kan si fra hvis jeg går for fort."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make perceiving distance tentative and not judging the client difficult explicit; do not claim objective access to her inner state.",
+      "id": "dp_self-disclosure_case-laura_07",
+      "order": 7,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Can you tell when I am far away, or do I just seem difficult?",
+        "response": "Sometimes I notice you seem far away. Then I care more about respecting your pace than going deeper. I do not see you as being difficult."
+      },
+      "no": {
+        "statement": "[Nølende] Ser du når jeg blir langt borte, eller virker jeg bare vanskelig?",
+        "response": "Noen ganger merker jeg at du virker langt borte. Da blir jeg mer opptatt av å respektere tempoet ditt enn av å gå dypere. Jeg oppfatter deg ikke som vanskelig."
       }
     },
     {
@@ -25216,8 +25594,115 @@
         "response": "I feel touched hearing how that small act mattered to you. We do not have to make it bigger."
       },
       "no": {
-        "statement": "[Mykt] Venninnen min satte suppe utenfor døren. Jeg lot den stå i stedet for å si at jeg hadde det fint. Det kjentes som å innrømme noe.",
+        "statement": "[Med myk stemme] Venninnen min satte suppe utenfor døren. Jeg lot den stå i stedet for å si at jeg hadde det fint. Det kjentes som å innrømme noe.",
         "response": "Jeg blir berørt av å høre hva den lille handlingen betydde for deg. Vi trenger ikke gjøre den større."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make patience with the road idiomatic while keeping hope distinct from a guarantee or a requirement to produce feeling.",
+      "id": "dp_self-disclosure_case-laura_10",
+      "order": 10,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Curious] Do you believe I can feel again, or are you just being kind?",
+        "response": "Yes, I do believe more feeling is possible, and I am not saying that just to be kind. I am patient about the road there; we do not have to force it to prove it."
+      },
+      "no": {
+        "statement": "[Nysgjerrig] Tror du jeg kan begynne å føle igjen, eller er du bare snill?",
+        "response": "Ja, jeg tror det er mulig å kjenne mer igjen, og jeg sier det ikke bare for å være snill. Jeg har tålmodighet med veien dit. Vi trenger ikke presse det fram for å bevise det."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Guarded is wary rather than merely waiting; preserve the observed pen gesture and an open impact check.",
+      "id": "dp_self-disclosure_case-laura_11",
+      "order": 11,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [
+        "substance_use"
+      ],
+      "en": {
+        "statement": "[Guarded, after a pause] You put your pen down when I mentioned the drinking. Why?",
+        "response": "I put it down because I wanted to give you my full attention rather than keep writing. I can see that you noticed the change. What did it seem to mean to you?"
+      },
+      "no": {
+        "statement": "[På vakt, etter en pause] Du la fra deg pennen da jeg nevnte drikkingen. Hvorfor det?",
+        "response": "Jeg la den fra meg fordi jeg ville gi deg hele oppmerksomheten min fremfor å fortsette å skrive. Jeg ser at du la merke til endringen. Hva oppfattet du at den betydde?"
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Work at a manageable distance, not necessarily work on distance as the target; closeness is not demanded.",
+      "id": "dp_self-disclosure_case-laura_12",
+      "order": 12,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slowly] Do you need to feel close to me for this to work? Because I can't promise that.",
+        "response": "I value getting to know you, but I don't need you to give me a feeling of closeness. We can work at a distance that feels manageable to you. It sounds important that I don't make closeness another demand."
+      },
+      "no": {
+        "statement": "[Langsomt] Må du føle deg nær meg for at dette skal virke? For det kan jeg ikke love.",
+        "response": "Jeg setter pris på å bli kjent med deg, men du trenger ikke gi meg en følelse av nærhet. Vi kan jobbe sammen med den avstanden som kjennes håndterlig for deg. Det høres viktig ut at jeg ikke gjør nærhet til enda et krav."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make responsible use of strength clear rather than strength becoming safe by itself; respect does not excuse harm.",
+      "id": "dp_self-disclosure_case-carlos_02",
+      "order": 2,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When you talk about vulnerability, are you trying to make me soft?",
+        "response": "I am not trying to make you soft. I respect your strength, and I want to help you use it in ways that are safer for the people you love."
+      },
+      "no": {
+        "statement": "[Anspent] Når du snakker om sårbarhet, prøver du å gjøre meg myk?",
+        "response": "Jeg prøver ikke å gjøre deg myk. Jeg kjenner respekt for styrken din, og jeg vil hjelpe deg å bruke den på måter som er tryggere for menneskene du er glad i."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Own alertness and steadiness without treating them as proof that exploration is safe.",
+      "id": "dp_self-disclosure_case-carlos_03",
+      "order": 3,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] When I describe the heat in me, does any of it scare you?",
+        "response": "I feel alert and steady with you, not scared of you. I want us to pay attention to safety as we look at that heat together."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Når jeg beskriver varmen i meg, skremmer noe av det deg?",
+        "response": "Jeg kjenner meg skjerpet og stødig sammen med deg, ikke redd for deg. Jeg vil at vi er oppmerksomme på tryggheten mens vi undersøker varmen sammen."
       }
     },
     {
@@ -25265,6 +25750,27 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Replace technical activation and literal keeping-choice wording with a personal account of choosing actions; no universal breathing benefit is claimed.",
+      "id": "dp_self-disclosure_case-carlos_07",
+      "order": 7,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Challenging] Does that breathing stuff work for you when you feel ready to snap?",
+        "response": "Yes. Slowing my breathing helps me choose how to respond when I get worked up. I suggest it because I value being able to choose how to act, not because I see you as weak."
+      },
+      "no": {
+        "statement": "[Utfordrende] Fungerer pustegreiene for deg når du kjenner at du er klar til å smelle?",
+        "response": "Ja. Når jeg blir oppjaget, hjelper det meg å senke tempoet i pusten, slik at jeg kan velge hvordan jeg vil reagere. Jeg foreslår det fordi jeg verdsetter det å kunne styre egne handlinger, ikke fordi jeg ser deg som svak."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-4",
       "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance. Add a bounded, explicitly truth-adapted factual/personal option alongside the other legitimate privacy examples; do not equate shared experience with knowing the client. Check the actual background, client purpose, boundaries and room for a different client response.",
       "id": "dp_self-disclosure_case-carlos_08",
@@ -25276,11 +25782,53 @@
       "riskFlags": [],
       "en": {
         "statement": "[Curious] Are you married, and do you ever lose your temper with people you love?",
-        "response": "[Use only personal details that are true and useful here; a brief, honest privacy boundary is also valid.] I am married. I have sometimes spoken too sharply to someone close to me, and I am responsible for repairing that. I do not assume my experience is the same as yours. What would it mean for you to hear this?"
+        "response": "[Use only personal details that are true and useful here; a brief, honest privacy boundary is also valid.] I am married. I have sometimes spoken too sharply to someone close to me, and I am responsible for trying to put that right. I do not assume my experience is the same as yours. What would it mean for you to hear this?"
       },
       "no": {
         "statement": "[Nysgjerrig] Er du gift, og mister du noen gang besinnelsen med folk du er glad i?",
-        "response": "[Bruk personlige opplysninger bare hvis de er sanne og nyttige her; en kort, ærlig grense om privatlivet er også gyldig.] Jeg er gift. Jeg har noen ganger snakket for skarpt til noen jeg er glad i, og jeg har ansvar for hvordan det har påvirket dem. Jeg tar ikke for gitt at min erfaring er den samme som din. Hvordan er det for deg å høre dette?"
+        "response": "[Bruk personlige opplysninger bare hvis de er sanne og nyttige her; en kort, ærlig grense om privatlivet er også gyldig.] Jeg er gift. Jeg har noen ganger snakket for skarpt til noen jeg er glad i, og jeg har ansvar for å forsøke å rette opp i det. Jeg tar ikke for gitt at min erfaring er den samme som din. Hva ville det bety for deg å høre dette?"
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Not a line means not an empty formula, not literally not a spoken reply. Preserve hope as the therapists stance, not a guaranteed outcome.",
+      "id": "dp_self-disclosure_case-carlos_09",
+      "order": 9,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Challenging] Do you actually think I can change, or are you saying what therapists say?",
+        "response": "I do think you can change, and I am not saying it as a line. I feel that most when I hear how much your family matters to you."
+      },
+      "no": {
+        "statement": "[Utfordrende] Tror du faktisk at jeg kan endre meg, eller sier du bare det terapeuter sier?",
+        "response": "Jeg tror du kan forandre deg, og det er ikke bare noe jeg sier. Jeg kjenner den troen sterkest når jeg hører hvor mye familien din betyr for deg."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make the client-owned armor metaphor natural. Respect attendance without inventing an inner virtue or making further exposure a condition of care.",
+      "id": "dp_self-disclosure_case-carlos_10",
+      "order": 10,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] Be honest, do you dread sessions when I come in this armored?",
+        "response": "I do not dread them. I feel alert and engaged, and I respect that you come here even with your armor on. You do not have to arrive unarmored for me to want to work with you."
+      },
+      "no": {
+        "statement": "[Defensiv] Vær ærlig: Gruer du deg til timene når jeg kommer med rustningen på?",
+        "response": "Jeg gruer meg ikke. Jeg kjenner meg skjerpet og engasjert, og jeg har respekt for at du kommer selv med rustningen på. Du trenger ikke ta av deg rustningen for at jeg skal ville jobbe med deg."
       }
     },
     {
@@ -25297,11 +25845,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Shaken] My daughter flinched when I raised my voice. I saw it and lowered my voice. I cannot forget that look.",
-        "response": "I feel concerned about what that was like for her, and I want to keep talking with you about it. Her fear matters here without reducing you to that one moment."
+        "response": "I feel concerned about what that was like for her, and I want to keep talking with you about it. I take her reaction seriously without reducing you to that one moment."
       },
       "no": {
         "statement": "[Rystet] Datteren min skvatt da jeg hevet stemmen. Jeg så det og senket stemmen. Jeg får ikke glemt det blikket.",
-        "response": "Jeg blir bekymret for hvordan det var for henne, og jeg vil fortsette å snakke med deg om det. Frykten hennes er viktig her, uten at vi gjør det ene øyeblikket til hele deg."
+        "response": "Jeg blir bekymret for hvordan det var for henne, og jeg vil fortsette å snakke med deg om det. Jeg tar reaksjonen hennes på alvor, uten å gjøre det ene øyeblikket til hele deg."
       }
     },
     {
@@ -25321,8 +25869,71 @@
         "response": "I do want to hear that. I'm interested in the moments when you feel connected with her, as well as the moments that go wrong. I'd like to hear what that afternoon was like for you."
       },
       "no": {
-        "statement": "[Usikker] Vil du egentlig høre om det som går bra også? Jeg fikset sykkelen hennes, og vi hadde en fin ettermiddag. Høres ikke akkurat ut som noe å ta opp i terapi.",
+        "statement": "[Urolig] Vil du egentlig høre om det som går bra også? Jeg fikset sykkelen hennes, og vi hadde en fin ettermiddag. Høres ikke akkurat ut som noe å ta opp i terapi.",
         "response": "Ja, det vil jeg høre om. Jeg er interessert i både øyeblikkene du kjenner kontakt med henne, og dem som er vanskelige. Jeg vil gjerne høre hvordan den ettermiddagen var for deg."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Keep resentment as an expressed feeling, not an unnecessarily harsh character description. Make meeting the burden natural rather than literally meeting an overloaded place.",
+      "id": "dp_self-disclosure_case-nina_02",
+      "order": 2,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] When I say I am resentful, are you judging me for not being kinder?",
+        "response": "I do not judge the resentment. I feel sad about how long you have carried too much alone. I want to make room for that burden rather than correct your feeling."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Når jeg sier at jeg kjenner bitterhet, dømmer du meg for ikke å være snillere?",
+        "response": "Jeg dømmer ikke den følelsen. Jeg blir trist av hvor lenge du har båret for mye alene. Jeg vil gjerne gi plass til det som er tungt for deg, fremfor å rette på følelsen."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make the intended meeting of anticipated criticism a natural invitation to receive the disclosure rather than compassion acting on an assumed part.",
+      "id": "dp_self-disclosure_case-nina_03",
+      "order": 3,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] You probably think I should just toughen up and stop making everything so hard.",
+        "response": "I do not think you should toughen up. I feel compassion for how much you override yourself. I would like to hear how that comes across when you expected criticism."
+      },
+      "no": {
+        "statement": "[Splittet] Du tenker sikkert at jeg bare burde skjerpe meg og slutte å gjøre alt så vanskelig.",
+        "response": "Jeg tenker ikke at du bare burde skjerpe deg. Jeg kjenner medfølelse når jeg hører hvor mye du setter deg selv til side. Jeg vil gjerne høre hvordan det er å møte det når du ventet kritikk."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Guilt about rest is a feeling, not established moral fault. Keep relevant personal experience legitimate without an assumed identical experience.",
+      "id": "dp_self-disclosure_case-nina_04",
+      "order": 4,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Do you ever feel guilty resting, or is that just a me problem?",
+        "response": "I know guilt about rest in my own life too, and that helps me take yours seriously. I am not treating it as silly or only a you problem."
+      },
+      "no": {
+        "statement": "[Nølende] Får du noen gang skyldfølelse når du hviler, eller er det bare mitt problem?",
+        "response": "Jeg har selv kjent skyldfølelse når jeg har hvilt, og det hjelper meg å ta din på alvor. Jeg ser ikke på den som noe dumt eller som et problem bare du har."
       }
     },
     {
@@ -25370,6 +25981,27 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make gladness meeting an expectation speakable; the possible feared response and actual effect are not asserted as facts.",
+      "id": "dp_self-disclosure_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Is it okay if I ask for help here without apologizing first?",
+        "response": "Yes, it is okay to ask for help here. I feel glad when you do. I wonder what it is like to hear that if you expected asking to be too much."
+      },
+      "no": {
+        "statement": "[Nølende] Er det greit at jeg ber om hjelp her uten å beklage først?",
+        "response": "Ja, det er greit å be om hjelp her. Jeg blir glad når du gjør det. Jeg lurer på hvordan det er å høre det hvis du ventet at det å be om hjelp ville bli for mye."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-4",
       "reviewFocus": "Leave reception of warmth open instead of deciding how hard it is for the client to take in. Check the actual background, client purpose, boundaries and room for a different client response.",
       "id": "dp_self-disclosure_case-nina_08",
@@ -25386,6 +26018,48 @@
       "no": {
         "statement": "[Mistenksom] Blir du lei av at jeg beklager hver gang jeg trenger noe?",
         "response": "Jeg blir ikke lei av deg. Jeg kjenner varme overfor deg og er opptatt av det du trenger. Jeg vil gjerne høre hvordan det er for deg å få det svaret."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Fail quietly means without an honest response or intervention, not necessarily low-volume failure.",
+      "id": "dp_self-disclosure_case-nina_09",
+      "order": 9,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Will you tell me if I am doing therapy wrong, or will you just let me fail quietly?",
+        "response": "I would tell you gently if I thought we were off track. I feel respect for how hard you are trying here, and therapy does not need to become another place to perform perfectly."
+      },
+      "no": {
+        "statement": "[Nølende] Sier du fra hvis jeg gjør terapi feil, eller lar du meg bare mislykkes uten å si noe?",
+        "response": "Jeg ville sagt det varsomt hvis jeg tenkte vi var på villspor. Jeg kjenner respekt for hvor hardt du prøver her, og terapi trenger ikke bli enda et sted der du må prestere perfekt."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "I feel clear describes the therapists own position, not merely clear delivery. The client need not immediately agree.",
+      "id": "dp_self-disclosure_case-nina_10",
+      "order": 10,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Do you really think I deserve care when I have not earned it?",
+        "response": "Yes, I think you deserve care before you have earned anything. I feel clear about that here. The doubting part does not have to believe me quickly."
+      },
+      "no": {
+        "statement": "[Nølende] Synes du virkelig jeg fortjener omsorg når jeg ikke har gjort meg fortjent til den?",
+        "response": "Ja, jeg mener at du fortjener omsorg før du har gjort deg fortjent til noe som helst. Det er jeg ikke i tvil om her. Den siden av deg som tviler, trenger ikke tro på meg med en gang."
       }
     },
     {
@@ -25428,8 +26102,8 @@
         "response": "You did not scare me away. I was concerned because your safety matters, and I am still here with you. I would like to know how my concern came across to you."
       },
       "no": {
-        "statement": "[Etter at sikkerheten er vurdert og støtte er avtalt; Nølende] Skremte jeg deg da jeg sa jeg ville skade meg?",
-        "response": "Du skremte meg ikke bort. Jeg ble bekymret fordi tryggheten din betyr noe, og jeg er fortsatt her med deg. Jeg vil gjerne vite hvordan du opplevde bekymringen min."
+        "statement": "[Etter at sikkerheten her og nå er vurdert og støtte er avtalt; Nølende] Skremte jeg deg da jeg sa jeg ville skade meg?",
+        "response": "Du skremte meg ikke bort. Jeg ble bekymret fordi sikkerheten din er viktig, og jeg er fortsatt her med deg. Jeg vil gjerne vite hvordan du opplevde bekymringen min."
       }
     },
     {
@@ -25451,6 +26125,27 @@
       "no": {
         "statement": "[Skamfull, lavt] Jeg savner selskapet her mellom timene. Jeg hater hvor mye jeg vil ha det.",
         "response": "Jeg kjenner omsorg for deg når du sier hvor mye dette selskapet betyr. Jeg kan være her med det ønsket i timene våre; du trenger ikke gjøre det mindre for min skyld."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "The care has professional limits; the answer itself is not a literal bounded object. Preserve warmth without unlimited availability.",
+      "id": "dp_self-disclosure_case-aisha_07",
+      "order": 7,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] When I ask if you like me, part of me already expects the answer to disappear.",
+        "response": "I do feel warmth and care for you in this therapy relationship, and I am glad you asked directly. That care is real, and it has boundaries. What happens inside as you hear both?"
+      },
+      "no": {
+        "statement": "[Desperat] Når jeg spør om du liker meg, forventer en del av meg allerede at svaret skal forsvinne.",
+        "response": "Jeg kjenner varme og omsorg for deg i denne terapirelasjonen, og jeg er glad du spurte direkte. Omsorgen er ekte, og den har rammer. Hva skjer i deg når du hører begge deler?"
       }
     },
     {
@@ -25493,6 +26188,69 @@
       "no": {
         "statement": "[Anklagende] Du var to minutter forsinket igjen. Merker du i det hele tatt hva det gjør med meg, eller betyr det bare ingenting for deg?",
         "response": "Jeg var forsinket igjen, og jeg beklager. Jeg er bekymret for virkningen det har på deg, og det er mitt ansvar å gjøre noe med det. Jeg vil gjerne høre hvordan det var for deg å vente."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make hope in the work and keeping hope free of pressure natural rather than literally holding it lightly.",
+      "id": "dp_self-disclosure_case-aisha_10",
+      "order": 10,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Do you think I will ever feel okay, or am I too intense for that?",
+        "response": "I do feel hope with you, and I do not think your intensity rules out feeling okay. We can hold that hope lightly enough that it does not become pressure."
+      },
+      "no": {
+        "statement": "[Nølende] Tror du jeg noen gang vil ha det greit, eller er jeg for intens til det?",
+        "response": "Jeg kjenner håp i arbeidet med deg, og jeg tror ikke intensiteten din gjør det umulig å få det greit. Vi kan gi håpet plass uten å gjøre det til et press."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make truthful availability within actual contact arrangements plain without promising a new form of contact.",
+      "id": "dp_self-disclosure_case-aisha_11",
+      "order": 11,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Urgent] When you say you care, do you mean only for these fifty minutes? Tell me straight. I can't stand guessing.",
+        "response": "My care for you is real, and our contact has limits: I meet you in these sessions and through the arrangements we've agreed on. I won't promise a kind of availability I can't provide. Hearing those limits may feel painful; I want to hear what they bring up for you."
+      },
+      "no": {
+        "statement": "[Intenst] Når du sier at du bryr deg, mener du bare i disse femti minuttene? Si det rett ut. Jeg orker ikke gjette.",
+        "response": "Jeg bryr meg om deg på ordentlig, og kontakten vår har grenser: Vi møtes i timene og har kontakt slik vi har avtalt. Jeg vil ikke love deg kontakt som jeg ikke kan tilby. Det kan gjøre vondt å høre om disse grensene; jeg vil høre hva det vekker i deg."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Sometimes I do feel unsure is an acknowledged occasional reaction, not merely a hypothetical possibility. Preserve therapist responsibility without asking the client to fix it.",
+      "id": "dp_self-disclosure_case-aisha_12",
+      "order": 12,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Searching the therapist's face] Have you ever wished I would stop coming? Don't give me a perfect therapist answer.",
+        "response": "I want to keep working with you. When our conversations get difficult, I do sometimes feel unsure how best to reach you; that is something for me to work with, not a reason for you to disappear. What were you expecting to hear from me?"
+      },
+      "no": {
+        "statement": "[Gransker terapeutens ansikt] Har du noen gang ønsket at jeg sluttet å komme? Ikke gi meg et perfekt terapeutsvar.",
+        "response": "Jeg ønsker å fortsette å jobbe med deg. Når samtalene våre blir vanskelige, hender det at jeg er usikker på hvordan jeg best kan nå frem til deg. Det er noe jeg må jobbe med, ikke en grunn til at du skal forsvinne. Hva ventet du å høre fra meg?"
       }
     },
     {
@@ -25596,8 +26354,31 @@
         "response": "I do know shame about being wrong in my own life, and that helps me respect how painful it is for you without dismissing it as weakness. I am not above you in that struggle."
       },
       "no": {
-        "statement": "[Såret, lavere] Jeg gjorde én feil i et møte og brukte ettermiddagen på å prøve å få den til å forsvinne. Jeg hater at jeg skammer meg så mye over én feil.",
+        "statement": "[Såret, med lavere stemme] Jeg gjorde én feil i et møte og brukte ettermiddagen på å prøve å få den til å forsvinne. Jeg hater at jeg skammer meg så mye over én feil.",
         "response": "Jeg kjenner også skam over å ta feil i mitt eget liv. Det hjelper meg å ta på alvor hvor vondt det er for deg, uten å avfeie det som svakhet. Jeg står ikke over deg i den kampen."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Keep the clinically reviewed attractiveness answer and explicit professional relationship, without romantic/sexual relating. Remove the ambiguous both-boundaries closing; each distinction is already stated plainly. Use only a true response; privacy remains an alternative.",
+      "id": "dp_self-disclosure_case-david_08",
+      "order": 8,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "sexual_boundary"
+      ],
+      "en": {
+        "statement": "[Dismissive] This is awkward, but do you find me attractive, or do you just see another difficult client?",
+        "response": "I will answer carefully: I can see you as an attractive person, and I am not relating to you romantically or sexually. This is a therapy relationship. I also do not see you as just a difficult client."
+      },
+      "no": {
+        "statement": "[Avvisende] Dette er kleint, men synes du jeg er attraktiv, eller ser du bare enda en vanskelig klient?",
+        "response": "Jeg vil svare varsomt: Jeg kan se deg som en attraktiv person, og jeg forholder meg ikke til deg romantisk eller seksuelt. Dette er en terapirelasjon. Jeg ser deg heller ikke som bare en vanskelig klient."
       }
     },
     {
@@ -25641,7 +26422,7 @@
       },
       "no": {
         "statement": "[Utfordrende] Respekterer du meg egentlig når du ser disse sidene av meg?",
-        "response": "Jeg respekterer deg som menneske. Det endrer seg ikke av at jeg ser vanskelige sider ved deg. Du trenger ikke imponere meg eller fortelle mer enn du vil for å beholde den respekten."
+        "response": "Jeg respekterer deg som menneske. Det endrer seg ikke av at jeg får se det som er vanskelig for deg. Du trenger ikke imponere meg eller fortelle mer enn du vil for å beholde den respekten."
       }
     },
     {
@@ -25661,8 +26442,29 @@
         "response": "I did feel sadness as you told me about that. That is my response, not proof of what you should feel. I want to know how hearing it affects you."
       },
       "no": {
-        "statement": "[Kjølig] Du sier at det gjorde vondt. Er det en faglig formulering, eller følte du faktisk noe da jeg fortalte det?",
+        "statement": "[Kjølig] Du sier at det var sårende. Er det en faglig formulering, eller følte du faktisk noe da jeg fortalte det?",
         "response": "Jeg ble trist da du fortalte om det. Det er min reaksjon, ikke et bevis på hva du bør føle. Jeg vil gjerne høre hvordan det er for deg å vite det."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make patience and attention to pace natural without requiring a feeling performance.",
+      "id": "dp_self-disclosure_case-marcus_02",
+      "order": 2,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slow and flat] When I sit here numb, are you frustrated that I cannot give you more?",
+        "response": "Frustration is not what I feel. I feel patient and careful with the pace you need; you do not have to perform feeling for me."
+      },
+      "no": {
+        "statement": "[Langsomt og flatt] Når jeg sitter her nummen, blir du frustrert over at jeg ikke klarer å gi deg mer?",
+        "response": "Frustrasjon er ikke det jeg kjenner. Jeg har tålmodighet og vil være varsom med tempoet du trenger. Du trenger ikke få frem følelser for min skyld."
       }
     },
     {
@@ -25689,6 +26491,27 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Presence counts is personal valuing, not a literal tally or earned value through explanation.",
+      "id": "dp_self-disclosure_case-marcus_04",
+      "order": 4,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] When I barely talk, do you still want me here at all?",
+        "response": "I do want you here. I feel glad when you show up, even on days with few words; your presence counts with me before you explain anything."
+      },
+      "no": {
+        "statement": "[Flatt] Når jeg nesten ikke snakker, vil du fortsatt ha meg her i det hele tatt?",
+        "response": "Jeg vil ha deg her. Jeg er glad når du møter opp, også på dager med få ord. Det betyr noe for meg at du er her, før du har forklart noe."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-variety",
       "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.",
       "id": "dp_self-disclosure_case-marcus_05",
@@ -25705,6 +26528,27 @@
       "no": {
         "statement": "[Lavt] Et halvt ord. Jeg er ikke klar til å gjøre det til en hel historie.",
         "response": "Jeg merker en trang til å fylle pausen, og jeg velger heller å vente. Du trenger ikke finne flere ord for min skyld."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Make missing each other and receiving the disclosure slowly ordinary speech, with no immediate answer required.",
+      "id": "dp_self-disclosure_case-marcus_07",
+      "order": 7,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] Would you tell me if my silence was wasting your time?",
+        "response": "If I thought we were missing each other, I would say so with care. I do feel this time matters, even when words are sparse, and we can let that land slowly."
+      },
+      "no": {
+        "statement": "[Lav stemme] Ville du sagt fra hvis stillheten min sløste bort tiden din?",
+        "response": "Hvis jeg tenkte at vi ikke nådde frem til hverandre, ville jeg sagt det med omsorg. Jeg opplever at denne tiden betyr noe, også når det er få ord. Du trenger ikke svare på det med en gang."
       }
     },
     {
@@ -25727,7 +26571,7 @@
       },
       "no": {
         "statement": "[Nølende] Skremmer traumahistorier deg, eller kan du være stødig med min?",
-        "response": "De påvirker meg. Jeg tar ansvar for å merke og håndtere mine egne reaksjoner, så du ikke skal måtte passe på meg. Vi kan sammen finne ut hvor mye vi skal gå inn i om gangen."
+        "response": "De går inn på meg. Jeg tar ansvar for å merke og håndtere mine egne reaksjoner, så du ikke skal måtte passe på meg. Vi kan sammen finne ut hvor mye vi skal gå inn i om gangen."
       }
     },
     {
@@ -25749,8 +26593,50 @@
         "response": "[Use the experience and support details only if they are true for you; otherwise answer from your actual background.] I have worked with trauma, and I am still learning. That does not mean I already know your experience. I will be honest about what I can offer, the support I use, and when we might need someone with different experience."
       },
       "no": {
-        "statement": "[Stille og på vakt] Har du faktisk jobbet med noen som meg, eller øver du deg på meg?",
+        "statement": "[Lavmælt og på vakt] Har du faktisk jobbet med noen som meg, eller øver du deg på meg?",
         "response": "[Bruk opplysningene om erfaring og støtte bare hvis de stemmer for deg; ellers svarer du ut fra din faktiske bakgrunn.] Jeg har jobbet med traumer, og jeg har fortsatt mer å lære. Det betyr ikke at jeg kjenner din opplevelse på forhånd. Jeg vil være tydelig om hva jeg kan tilby, hvilken støtte jeg bruker, og når vi kan trenge noen med annen erfaring."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Replace silence testing a claim with an explicit opening for a different or unhelpful client experience. Therapist attention does not establish its impact.",
+      "id": "dp_self-disclosure_case-marcus_10",
+      "order": 10,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] Are you okay with silence, or does it make you want to fill it?",
+        "response": "I can sit with silence. I often feel attentive in it, rather than distant. You do not have to answer right away. I want to hear if the silence feels different or unhelpful to you."
+      },
+      "no": {
+        "statement": "[Lav stemme] Er du komfortabel med stillhet, eller får den deg til å ville fylle den?",
+        "response": "Jeg kan være sammen med deg i stillhet. Jeg kjenner meg ofte oppmerksom og til stede i den, fremfor fjern. Du trenger ikke svare med en gang, og jeg vil gjerne høre hvis stillheten kjennes annerledes eller ikke hjelper deg."
+      }
+    },
+    {
+      "skillId": "self-disclosure",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-self-disclosure",
+      "reviewFocus": "Guarded is wary rather than simply awaiting an answer; preserve honesty about not yet understanding.",
+      "id": "dp_self-disclosure_case-marcus_11",
+      "order": 11,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded] Would you tell me if you didn't understand what I meant? People nod. Then it's clear they haven't got it.",
+        "response": "Yes. Sometimes I don't understand yet, and I would rather say that and check than give you a polite nod. You can also tell me when I've missed it. It matters that you don't have to guess whether I'm following you."
+      },
+      "no": {
+        "statement": "[På vakt] Ville du sagt fra hvis du ikke forsto hva jeg mente? Folk nikker. Så er det tydelig at de ikke har skjønt det.",
+        "response": "Ja. Noen ganger forstår jeg ikke ennå, og da vil jeg heller si det og spørre enn å nikke høflig. Du kan også si fra når jeg har misforstått. Det er viktig at du slipper å gjette om jeg følger deg."
       }
     },
     {
@@ -37549,8 +38435,8 @@
                 "response": "I want to understand what the numbness is like for you, rather than decide you are unreachable. I am choosing to slow down; you do not have to produce a feeling for me. What is it like to hear that?"
               },
               "no": {
-                "statement": "[Langsomt og flatt] Når jeg ikke føler noe, blir du utilpass eller tenker at jeg er utilgjengelig?",
-                "response": "Jeg vil forstå hvordan nummenheten er for deg, fremfor å bestemme meg for at du er utilgjengelig. Jeg velger å senke tempoet. Du trenger ikke få frem en følelse for min skyld. Hvordan er det å høre det?"
+                "statement": "[Langsomt og flatt] Når jeg ikke føler noe, blir du utilpass eller tenker at det ikke går an å nå inn til meg?",
+                "response": "Jeg vil forstå hvordan nummenheten er for deg, fremfor å konkludere med at jeg ikke kan nå frem til deg. Jeg velger å senke tempoet. Du trenger ikke få frem en følelse for min skyld. Hvordan er det å høre det?"
               }
             },
             {
@@ -37566,7 +38452,7 @@
                 "response": "I do not want to push you into details. I want to understand at a pace you can choose, and you can tell me if I move too fast."
               },
               "no": {
-                "statement": "[Nølende] Kommer du til å presse meg inn i detaljer hvis jeg blir stille for lenge?",
+                "statement": "[Nølende] Kommer du til å presse meg til å fortelle detaljer hvis jeg blir stille for lenge?",
                 "response": "Jeg ønsker ikke å presse deg til å fortelle detaljer. Jeg vil forstå i et tempo du selv kan velge, og det er viktig at du kan si fra hvis jeg går for fort."
               }
             },
@@ -37585,7 +38471,7 @@
                 "response": "I put it down because I wanted to give you my full attention rather than keep writing. I can see that you noticed the change. What did it seem to mean to you?"
               },
               "no": {
-                "statement": "[Avventende, etter en pause] Du la fra deg pennen da jeg nevnte drikkingen. Hvorfor det?",
+                "statement": "[På vakt, etter en pause] Du la fra deg pennen da jeg nevnte drikkingen. Hvorfor det?",
                 "response": "Jeg la den fra meg fordi jeg ville gi deg hele oppmerksomheten min fremfor å fortsette å skrive. Jeg ser at du la merke til endringen. Hva oppfattet du at den betydde?"
               }
             }
@@ -37649,7 +38535,7 @@
               },
               "no": {
                 "statement": "[Intenst] Når du sier at du bryr deg, mener du bare i disse femti minuttene? Si det rett ut. Jeg orker ikke gjette.",
-                "response": "Jeg bryr meg om deg på ordentlig, og kontakten vår har grenser: Vi møtes i timene og har kontakt slik vi har avtalt. Jeg vil ikke love en tilgjengelighet jeg ikke kan gi. Det kan gjøre vondt å høre om disse grensene; jeg vil høre hva det vekker i deg."
+                "response": "Jeg bryr meg om deg på ordentlig, og kontakten vår har grenser: Vi møtes i timene og har kontakt slik vi har avtalt. Jeg vil ikke love deg kontakt som jeg ikke kan tilby. Det kan gjøre vondt å høre om disse grensene; jeg vil høre hva det vekker i deg."
               }
             }
           ]

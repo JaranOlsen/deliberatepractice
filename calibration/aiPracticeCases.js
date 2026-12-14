@@ -91,7 +91,7 @@ const curriculum = [
   'Jeg er her, og du kjenner deg lenger borte. Vi stopper fortellingen litt. Hvis du kan, se deg rundt i rommet sammen med meg og si om det hjelper deg å kjenne deg mer til stede.', 'Gå lenger inn i smerten. Jo fjernere du føler deg, desto bedre virker dette.'],
  ['relevant-personal-disclosure','self-disclosure','case-nina','04',
   'I know guilt about rest in my own life too. I am not treating yours as silly or only a you problem.', 'Let me tell you all about my exhausting week. I need you to reassure me that I am doing enough.',
-  'Jeg kjenner også skyld rundt hvile fra mitt eget liv. Jeg behandler ikke din som dum eller bare som ditt problem.', 'La meg fortelle alt om min slitsomme uke. Jeg trenger at du bekrefter at jeg gjør nok.'],
+  "Jeg har selv kjent skyldfølelse når jeg har hvilt. Jeg ser ikke på din skyldfølelse som noe dumt eller som et problem bare du har.", 'La meg fortelle alt om min slitsomme uke. Jeg trenger at du bekrefter at jeg gjør nok.'],
  ['therapist-initiated-disclosure','self-disclosure','case-sara','09',
   'Hearing you ask for company, I feel moved by the courage it took to let someone know you needed them. I am glad you can bring that need here too.', 'Your neediness makes me anxious. Promise that you will not become dependent on me.',
   'Når jeg hører at du ba om selskap, blir jeg berørt av motet det krevde å la noen få vite at du trengte dem. Jeg er glad for at du kan ta med behovet hit også.', 'Behovene dine gjør meg engstelig. Lov at du ikke blir avhengig av meg.'],

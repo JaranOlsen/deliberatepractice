@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:54:59.469Z",
-  "revision": "2026-12-14-v32",
+  "generatedAt": "2026-12-14T12:16:59.761Z",
+  "revision": "2026-12-14-v33",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -1068,7 +1068,7 @@
             "response": "Yes. Sometimes I don't understand yet, and I would rather say that and check than give you a polite nod. You can also tell me when I've missed it. It matters that you don't have to guess whether I'm following you."
           },
           "no": {
-            "statement": "[Avventende] Ville du sagt fra hvis du ikke forsto hva jeg mente? Folk nikker. Så er det tydelig at de ikke har skjønt det.",
+            "statement": "[På vakt] Ville du sagt fra hvis du ikke forsto hva jeg mente? Folk nikker. Så er det tydelig at de ikke har skjønt det.",
             "response": "Ja. Noen ganger forstår jeg ikke ennå, og da vil jeg heller si det og spørre enn å nikke høflig. Du kan også si fra når jeg har misforstått. Det er viktig at du slipper å gjette om jeg følger deg."
           }
         },
@@ -1083,7 +1083,7 @@
             "response": "I put it down because I wanted to give you my full attention rather than keep writing. I can see that you noticed the change. What did it seem to mean to you?"
           },
           "no": {
-            "statement": "[Avventende, etter en pause] Du la fra deg pennen da jeg nevnte drikkingen. Hvorfor det?",
+            "statement": "[På vakt, etter en pause] Du la fra deg pennen da jeg nevnte drikkingen. Hvorfor det?",
             "response": "Jeg la den fra meg fordi jeg ville gi deg hele oppmerksomheten min fremfor å fortsette å skrive. Jeg ser at du la merke til endringen. Hva oppfattet du at den betydde?"
           }
         }
