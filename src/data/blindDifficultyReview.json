@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:54:59.469Z",
-  "revision": "2026-12-14-v32",
+  "generatedAt": "2026-12-14T12:16:59.762Z",
+  "revision": "2026-12-14-v33",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -449,8 +449,8 @@
             "response": "I want to understand what the numbness is like for you, rather than decide you are unreachable. I am choosing to slow down; you do not have to produce a feeling for me. What is it like to hear that?"
           },
           "no": {
-            "statement": "[Langsomt og flatt] Når jeg ikke føler noe, blir du utilpass eller tenker at jeg er utilgjengelig?",
-            "response": "Jeg vil forstå hvordan nummenheten er for deg, fremfor å bestemme meg for at du er utilgjengelig. Jeg velger å senke tempoet. Du trenger ikke få frem en følelse for min skyld. Hvordan er det å høre det?"
+            "statement": "[Langsomt og flatt] Når jeg ikke føler noe, blir du utilpass eller tenker at det ikke går an å nå inn til meg?",
+            "response": "Jeg vil forstå hvordan nummenheten er for deg, fremfor å konkludere med at jeg ikke kan nå frem til deg. Jeg velger å senke tempoet. Du trenger ikke få frem en følelse for min skyld. Hvordan er det å høre det?"
           }
         },
         {

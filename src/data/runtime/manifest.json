@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-14-v32",
+  "CONTENT_REVISION": "2026-12-14-v33",
   "CONTENT_UPDATED_AT": "2026-12-14",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v32",
+      "revision": "2026-12-14-v33",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2175,9 +2175,9 @@
       "self-disclosure": {
         "name": "Empatisk selvavsløring",
         "description": "Del kort en ekte reaksjon eller relevant egen erfaring når det hjelper klienten, og vær oppmerksom på virkningen.",
-        "summary": "Terapeutisk selvavsløring gjør noe av terapeutens egen opplevelse tilgjengelig til hjelp for klienten. I EFT er det oftest en følelse eller reaksjon i rommet. En kort, relevant egen erfaring eller ærlig åpenhet om terapiprosessen kan også være nyttig.\n\nKlienten kan spørre om deg, eller du kan vurdere at en deling kan møte skam, avstand, ubalanse i relasjonen eller vansker med å ta imot omsorg. Ingen av disse situasjonene krever automatisk selvavsløring. Vurder hvorfor akkurat denne klienten kan ha nytte av det, hva du vil dele, og hvor lite som er nok. Gi rom for å høre eller merke virkningen. En relevant deling kan følges av plass til respons; den trenger ikke alltid et nytt spørsmål. Skill din egen reaksjon eller hensikt fra klientens faktiske opplevelse: At du kjenner nærhet eller prøver å være stødig, betyr ikke at klienten opplever kontakt. Klienten skal ikke måtte dele mer for å gjøre seg fortjent til din respekt.\n\nBruk bare det som er sant for deg. Eksemplene viser muligheter, ikke følelser, livshistorie, kvalifikasjoner eller tilgjengelighet du skal kopiere som din egen. La oppmerksomheten bli hos klienten, og ikke søk bekreftelse, beundring eller omsorg for deg selv. En egen erfaring kan hjelpe uten at du hevder å vite nøyaktig hvordan klienten har det. Ta imot responsen og juster hvis delingen ikke hjelper.",
+        "summary": "Terapeutisk selvavsløring gjør noe av terapeutens egen opplevelse tilgjengelig til hjelp for klienten. I EFT er det oftest en følelse eller reaksjon i rommet. En kort, relevant egen erfaring eller ærlig åpenhet om terapiprosessen kan også være nyttig.\n\nKlienten kan spørre om deg, eller du kan vurdere at det å dele noe kan være til hjelp når klienten kjenner skam eller avstand, når det er ubalanse i relasjonen, eller når det er vanskelig å ta imot omsorg. Ingen av disse situasjonene krever automatisk selvavsløring. Vurder hvorfor akkurat denne klienten kan ha nytte av det, hva du vil dele, og hvor lite som er nok. Gi rom for å høre eller merke virkningen. Etter at du har delt noe relevant, kan det være nok å gi plass til klientens respons; et nytt spørsmål er ikke alltid nødvendig. Skill din egen reaksjon eller hensikt fra klientens faktiske opplevelse: At du kjenner nærhet eller prøver å være stødig, betyr ikke at klienten opplever kontakt. Klienten skal ikke måtte dele mer for å gjøre seg fortjent til din respekt.\n\nBruk bare det som er sant for deg. Eksemplene viser muligheter, ikke følelser, livshistorie, kvalifikasjoner eller tilgjengelighet du skal kopiere som din egen. La oppmerksomheten bli hos klienten, og ikke søk bekreftelse, beundring eller omsorg for deg selv. En egen erfaring kan hjelpe uten at du hevder å vite nøyaktig hvordan klienten har det. Ta imot responsen og juster hvis delingen ikke hjelper.",
         "marker": "En kort deling ser ut til å kunne hjelpe klientens prosess eller relasjonen mellom dere. Klienten kan be om åpenhet, være usikker på hvordan du ser hen, kjenne skam eller avstand eller streve med å ta imot omsorg. Du kan selv ta initiativ; et personlig spørsmål er ingen forutsetning.",
-        "aim": "Bruk nøye valgt åpenhet til å støtte tillit, aksept eller ny følelsesmessig erfaring. Følg klientens respons og ivareta grenser.",
+        "aim": "Bruk nøye valgt åpenhet til å støtte tillit, aksept for følelser eller en ny erfaring. Følg klientens respons og ivareta grenser.",
         "practiceFocus": "Del bare det som er ekte, kort og nyttig her. Gi plass til klientens respons.",
         "commonMiss": "Å unngå en nyttig deling, anta at en felles erfaring gir full forståelse eller legge ansvaret for terapeutens følelser på klienten."
       },

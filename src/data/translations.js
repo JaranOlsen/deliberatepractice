@@ -1638,9 +1638,9 @@ export const LANGUAGE_OVERRIDES = {
     "self-disclosure": {
       "name": "Empatisk selvavsløring",
       "description": "Del kort en ekte reaksjon eller relevant egen erfaring når det hjelper klienten, og vær oppmerksom på virkningen.",
-      "summary": "Terapeutisk selvavsløring gjør noe av terapeutens egen opplevelse tilgjengelig til hjelp for klienten. I EFT er det oftest en følelse eller reaksjon i rommet. En kort, relevant egen erfaring eller ærlig åpenhet om terapiprosessen kan også være nyttig.\n\nKlienten kan spørre om deg, eller du kan vurdere at en deling kan møte skam, avstand, ubalanse i relasjonen eller vansker med å ta imot omsorg. Ingen av disse situasjonene krever automatisk selvavsløring. Vurder hvorfor akkurat denne klienten kan ha nytte av det, hva du vil dele, og hvor lite som er nok. Gi rom for å høre eller merke virkningen. En relevant deling kan følges av plass til respons; den trenger ikke alltid et nytt spørsmål. Skill din egen reaksjon eller hensikt fra klientens faktiske opplevelse: At du kjenner nærhet eller prøver å være stødig, betyr ikke at klienten opplever kontakt. Klienten skal ikke måtte dele mer for å gjøre seg fortjent til din respekt.\n\nBruk bare det som er sant for deg. Eksemplene viser muligheter, ikke følelser, livshistorie, kvalifikasjoner eller tilgjengelighet du skal kopiere som din egen. La oppmerksomheten bli hos klienten, og ikke søk bekreftelse, beundring eller omsorg for deg selv. En egen erfaring kan hjelpe uten at du hevder å vite nøyaktig hvordan klienten har det. Ta imot responsen og juster hvis delingen ikke hjelper.",
+      "summary": "Terapeutisk selvavsløring gjør noe av terapeutens egen opplevelse tilgjengelig til hjelp for klienten. I EFT er det oftest en følelse eller reaksjon i rommet. En kort, relevant egen erfaring eller ærlig åpenhet om terapiprosessen kan også være nyttig.\n\nKlienten kan spørre om deg, eller du kan vurdere at det å dele noe kan være til hjelp når klienten kjenner skam eller avstand, når det er ubalanse i relasjonen, eller når det er vanskelig å ta imot omsorg. Ingen av disse situasjonene krever automatisk selvavsløring. Vurder hvorfor akkurat denne klienten kan ha nytte av det, hva du vil dele, og hvor lite som er nok. Gi rom for å høre eller merke virkningen. Etter at du har delt noe relevant, kan det være nok å gi plass til klientens respons; et nytt spørsmål er ikke alltid nødvendig. Skill din egen reaksjon eller hensikt fra klientens faktiske opplevelse: At du kjenner nærhet eller prøver å være stødig, betyr ikke at klienten opplever kontakt. Klienten skal ikke måtte dele mer for å gjøre seg fortjent til din respekt.\n\nBruk bare det som er sant for deg. Eksemplene viser muligheter, ikke følelser, livshistorie, kvalifikasjoner eller tilgjengelighet du skal kopiere som din egen. La oppmerksomheten bli hos klienten, og ikke søk bekreftelse, beundring eller omsorg for deg selv. En egen erfaring kan hjelpe uten at du hevder å vite nøyaktig hvordan klienten har det. Ta imot responsen og juster hvis delingen ikke hjelper.",
       "marker": "En kort deling ser ut til å kunne hjelpe klientens prosess eller relasjonen mellom dere. Klienten kan be om åpenhet, være usikker på hvordan du ser hen, kjenne skam eller avstand eller streve med å ta imot omsorg. Du kan selv ta initiativ; et personlig spørsmål er ingen forutsetning.",
-      "aim": "Bruk nøye valgt åpenhet til å støtte tillit, aksept eller ny følelsesmessig erfaring. Følg klientens respons og ivareta grenser.",
+      "aim": "Bruk nøye valgt åpenhet til å støtte tillit, aksept for følelser eller en ny erfaring. Følg klientens respons og ivareta grenser.",
       "practiceFocus": "Del bare det som er ekte, kort og nyttig her. Gi plass til klientens respons.",
       "commonMiss": "Å unngå en nyttig deling, anta at en felles erfaring gir full forståelse eller legge ansvaret for terapeutens følelser på klienten.",
       "cases": {
@@ -5262,11 +5262,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-sara_04": {
       "text": "[Lavmælt] Dette er første gang jeg er i terapi. Forventer du at jeg skal vite hvor jeg skal begynne?",
-      "suggestion": "Nei. Jeg forventer ikke at du vet hvor du skal begynne. Jeg kan hjelpe oss å finne en start; du trenger ikke gjøre terapi riktig for meg."
+      "suggestion": "Nei. Jeg forventer ikke at du vet hvor du skal begynne. Jeg kan hjelpe oss å finne en start. Du trenger ikke gjøre alt «riktig» her for min skyld."
     },
     "dp_self-disclosure_case-sara_05": {
-      "text": "[Flau] Jeg synes det er flaut at du ser meg så rotete og trengende.",
-      "suggestion": "Jeg dømmer verken rotet eller behovet. Jeg kjenner respekt for motet det tar å la meg se dem, og jeg vil at vi legger merke til skammen som ventet noe hardere."
+      "text": "[Flau] Jeg synes det er flaut at du ser alt dette kaoset og hvor mye jeg trenger andre.",
+      "suggestion": "Jeg dømmer verken kaoset eller behovet. Jeg kjenner respekt for motet det krever å la meg se dette. Jeg lurer på om du ventet en hardere reaksjon fra meg."
     },
     "dp_self-disclosure_case-sara_06": {
       "text": "[Nølende] Tror du faktisk at jeg ikke fortsatt er alene om et år, eller prøver du bare å trøste meg?",
@@ -5274,7 +5274,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-sara_07": {
       "text": "[Redd] Når jeg spør om jeg er for mye, er jeg redd du begynner å trekke deg unna.",
-      "suggestion": "Du kjennes ikke som for mye for meg. Jeg kjenner meg til stede og villig til å være nær denne frykten, uten å be deg tro meg raskere enn du kan."
+      "suggestion": "Jeg opplever deg ikke som for mye. Jeg kjenner meg til stede og ønsker å bli ved denne frykten sammen med deg, uten å be deg tro på meg fortere enn du klarer."
     },
     "dp_self-disclosure_case-sara_08": {
       "text": "[Nølende] Er du i et forhold? Får det deg til å dømme meg?",
@@ -5286,7 +5286,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-sara_10": {
       "text": "[Nølende] Bryr du deg egentlig om meg, eller er omsorg bare en del av jobben din?",
-      "suggestion": "Jeg bryr meg om deg i denne terapirelasjonen. Grensene er en del av å ta ansvar for omsorgen, ikke et tegn på at omsorgen er falsk. La oss legge merke til hva det vekker å høre begge deler."
+      "suggestion": "Jeg bryr meg om deg i denne terapirelasjonen. Grensene er en del av å vise omsorg på en ansvarlig måte, ikke et tegn på at omsorgen er falsk. La oss legge merke til hva det vekker å høre begge deler."
     },
     "dp_self-disclosure_case-michael_01": {
       "text": "[Utfordrende] Vær ærlig—høres jeg svak ut når jeg snakker om å være såret?",
@@ -5294,11 +5294,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-michael_02": {
       "text": "[Anspent] Når jeg spør om du også blir sint, trenger jeg å vite at du ikke ser ned på mitt sinne.",
-      "suggestion": "Jeg kjenner sinne i meg selv også, og jeg ser ikke ned på ditt. Jeg kjenner meg stødig nok til å være med det her; jeg står ikke over følelsen du er redd jeg skal dømme."
+      "suggestion": "Jeg kjenner sinne i meg selv også, og jeg ser ikke ned på ditt. Jeg kjenner meg stødig nok til å være med det her. Jeg er ikke hevet over den følelsen du er redd jeg skal dømme."
     },
     "dp_self-disclosure_case-michael_03": {
       "text": "[Lavt] Jeg sa til sønnen min at ropingen var mitt ansvar. Jeg ville at han skulle vite at han ikke hadde fått meg til å gjøre det.",
-      "suggestion": "Jeg blir berørt av å høre at du tar ansvar for ropingen uten å legge skylden på ham. Jeg vil at vi tar vare på både tryggheten hans og ønsket ditt om å reagere annerledes."
+      "suggestion": "Jeg blir berørt av å høre at du tar ansvar for ropingen uten å legge skylden på ham. Jeg vil være oppmerksom på både tryggheten hans og ønsket ditt om å reagere annerledes."
     },
     "dp_self-disclosure_case-michael_04": {
       "text": "[Engstelig] Når jeg innrømmer at jeg ropte, leter jeg etter fordømmelse i ansiktet ditt.",
@@ -5306,7 +5306,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-michael_05": {
       "text": "[Utfordrende] Blir terapeuter lei av å høre den samme historien om utbrudd igjen?",
-      "suggestion": "Jeg blir ikke lei av å høre det. Jeg blir fokusert når vi kommer tilbake til splitsekundet der det snur, fordi det er der kontrollen din kan vokse."
+      "suggestion": "Jeg blir ikke lei av å høre det. Jeg kjenner meg fokusert når vi kommer tilbake til splitsekundet der det snur, fordi det er der du kan få mer kontroll."
     },
     "dp_self-disclosure_case-michael_06": {
       "text": "[Utfordrende] Er du sterk nok til å tåle meg når jeg er sint?",
@@ -5329,7 +5329,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg skjønner hvorfor dette er vanskelig. Jeg hører press og sårethet i det, ikke noe latterlig, og jeg vil snakke direkte til delen som forventer forakt fra meg."
     },
     "dp_self-disclosure_case-jason_01": {
-      "text": "[Stille] Når jeg blir stille, bekymrer jeg meg for at du sitter der og skulle ønske jeg skyndte meg.",
+      "text": "[Lavmælt] Når jeg blir stille, bekymrer jeg meg for at du sitter der og skulle ønske jeg skyndte meg.",
       "suggestion": "Jeg er fortsatt interessert når du er stille. Du trenger ikke skynde deg for min skyld. Hva merker du når jeg sier det?"
     },
     "dp_self-disclosure_case-jason_02": {
@@ -5337,12 +5337,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg kjenner også til det å føle seg utilpass, og det gjør at jeg vil gå varsomt fram her sammen med deg. Kanskje gjør det dette litt mindre ensomt, eller kanskje ikke."
     },
     "dp_self-disclosure_case-jason_03": {
-      "text": "[Lang pause] Når jeg pauser for lenge, ser jeg for meg at du tenker at jeg er kjedelig.",
+      "text": "[Lang pause] Når jeg tar for lange pauser, ser jeg for meg at du tenker at jeg er kjedelig.",
       "suggestion": "Jeg opplever deg ikke som kjedelig. Jeg er nysgjerrig på det du forteller og er her med deg, også i pausene. Du trenger ikke fylle dem for min skyld."
     },
     "dp_self-disclosure_case-jason_04": {
       "text": "[Nølende] Er det greit at jeg ikke vet hva jeg skal si?",
-      "suggestion": "Det er greit å ikke vite hva du skal si. Jeg kjenner tålmodighet med deg her; det å ikke vite gjør ikke at du mislykkes med meg."
+      "suggestion": "Det er greit å ikke vite hva du skal si. Jeg har tålmodighet med deg her. Det å ikke vite betyr ikke at du mislykkes i arbeidet vårt."
     },
     "dp_self-disclosure_case-jason_05": {
       "text": "[Nølende] Da jeg droppet festen, ble du skuffet over meg eller tenkte at jeg unngikk for mye igjen?",
@@ -5353,60 +5353,60 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg merker et ønske om å hjelpe deg å finne ordene, men jeg vil ikke at det ønsket blir til press. Jeg velger å gi pausen litt plass."
     },
     "dp_self-disclosure_case-jason_07": {
-      "text": "[Stille] Når jeg blir stille, dømmer du meg eller blir irritert inni deg?",
+      "text": "[Lavmælt] Når jeg blir stille, dømmer du meg eller blir irritert inni deg?",
       "suggestion": "Jeg dømmer ikke stillheten din, og jeg blir ikke irritert. Jeg respekterer innsatsen det tar å bli her. Stillheten kan være en del av arbeidet, ikke noe du må beklage."
     },
     "dp_self-disclosure_case-jason_08": {
       "text": "[Nølende] Hvis jeg sier noe kleint her, ville du sagt fra, eller bare sittet og dømt det inni deg?",
-      "suggestion": "Jeg ville prøvd å være ærlig og vennlig, ikke sitte og dømme deg i det skjulte. Jeg kjenner meg beskyttende overfor delen som allerede venter latterliggjøring."
+      "suggestion": "Jeg ville prøvd å være ærlig og vennlig, ikke sitte og dømme deg i det skjulte. Jeg får lyst til å beskytte den siden av deg som allerede forventer å bli latterliggjort."
     },
     "dp_self-disclosure_case-jason_09": {
       "text": "[Nølende] Blir du noen gang nervøs i grupper, eller er det bare meg?",
-      "suggestion": "Ja, jeg kan også bli nervøs i grupper iblant. Jeg sier det fordi jeg ikke ser frykten din som rar eller fremmed; den hører til et menneskelig register, selv om din er smertefull."
+      "suggestion": "Ja, jeg kan også bli nervøs i grupper iblant. Jeg sier det fordi jeg ikke ser på frykten din som rar eller fremmed. Det er menneskelig å ha det sånn, selv om det er vondt for deg."
     },
     "dp_self-disclosure_case-jason_10": {
-      "text": "[Stille] Når jeg spør om jeg noen gang blir mindre engstelig, trenger jeg å vite om du faktisk tror på det.",
-      "suggestion": "Jeg kjenner håp sammen med deg. Jeg kjenner det fordi jeg ser hvor hardt du fortsetter å strekke deg mot kontakt, selv når frykten trekker deg tilbake."
+      "text": "[Lavmælt] Når jeg spør om jeg noen gang blir mindre engstelig, trenger jeg å vite om du faktisk tror på det.",
+      "suggestion": "Jeg kjenner håp i arbeidet med deg. Det er fordi jeg ser hvor mye du anstrenger deg for å få kontakt, selv når frykten holder deg igjen."
     },
     "dp_self-disclosure_case-laura_01": {
-      "text": "[Langsomt og flatt] Når jeg ikke føler noe, blir du utilpass eller tenker at jeg er utilgjengelig?",
-      "suggestion": "Jeg vil forstå hvordan nummenheten er for deg, fremfor å bestemme meg for at du er utilgjengelig. Jeg velger å senke tempoet. Du trenger ikke få frem en følelse for min skyld. Hvordan er det å høre det?"
+      "text": "[Langsomt og flatt] Når jeg ikke føler noe, blir du utilpass eller tenker at det ikke går an å nå inn til meg?",
+      "suggestion": "Jeg vil forstå hvordan nummenheten er for deg, fremfor å konkludere med at jeg ikke kan nå frem til deg. Jeg velger å senke tempoet. Du trenger ikke få frem en følelse for min skyld. Hvordan er det å høre det?"
     },
     "dp_self-disclosure_case-laura_02": {
       "text": "[Nølende] Er du irritert over at jeg fortsetter å beskytte meg i stedet for å åpne meg?",
-      "suggestion": "Jeg er ikke irritert. Jeg kjenner respekt for hvor viktig det har vært å beskytte deg. Du kan ta inn bare den delen av det som kjennes sann."
+      "suggestion": "Jeg er ikke irritert. Jeg kjenner respekt for hvor viktig det har vært for deg å beskytte deg selv. Du kan ta inn bare den delen av det som kjennes sann."
     },
     "dp_self-disclosure_case-laura_03": {
       "text": "[Anspent og på vakt] Du virker rolig—skjønner du egentlig hvordan dette er?",
-      "suggestion": "Jeg kjenner tyngden i det, og jeg holder meg rolig med vilje for at dette skal føles tryggere. Roen min er ment som stødighet, ikke avstand."
+      "suggestion": "Jeg kjenner tyngden i det, og jeg holder meg rolig med vilje i håp om at dette kan kjennes tryggere. Roen min er ment å gi stødighet, ikke avstand."
     },
     "dp_self-disclosure_case-laura_04": {
       "text": "[Langsomt og flatt] Har du jobbet med traumer som mine før, eller er jeg for avstengt for dette?",
-      "suggestion": "[Bruk opplysningene om erfaring og støtte bare hvis de stemmer for deg; ellers svarer du ut fra din faktiske bakgrunn.] Ja, jeg har arbeidet med traumer før, og jeg ser ikke avstengningen din som en feil. Jeg vil også si fra hvis jeg tenker at vi trenger mer støtte. Avstengningen din gjør ikke dette umulig for meg."
+      "suggestion": "[Bruk opplysningene om erfaring og støtte bare hvis de stemmer for deg; ellers svarer du ut fra din faktiske bakgrunn.] Ja, jeg har arbeidet med traumer før, og jeg ser ikke det at du stenger av som et nederlag. Jeg vil også si fra hvis jeg tenker at vi trenger mer støtte. Det at du stenger av, gjør ikke dette umulig for meg."
     },
     "dp_self-disclosure_case-laura_05": {
-      "text": "[Fjern] Etter at du har hørt hva som skjedde, tenker du mindre om meg eller ser meg som ødelagt?",
-      "suggestion": "Jeg tenker ikke mindre om deg. Jeg blir trist når jeg hører hva du har vært gjennom, og jeg vil forstå deg uten å la det definere hele deg."
+      "text": "[Fjernt] Etter at du har hørt hva som skjedde, ser du ned på meg eller ser du meg som ødelagt?",
+      "suggestion": "Jeg ser ikke ned på deg. Jeg blir trist når jeg hører hva du har vært gjennom, og jeg vil forstå deg uten å la det definere hele deg."
     },
     "dp_self-disclosure_case-laura_06": {
-      "text": "[Nølende] Kommer du til å presse meg inn i detaljer hvis jeg blir stille for lenge?",
+      "text": "[Nølende] Kommer du til å presse meg til å fortelle detaljer hvis jeg blir stille for lenge?",
       "suggestion": "Jeg ønsker ikke å presse deg til å fortelle detaljer. Jeg vil forstå i et tempo du selv kan velge, og det er viktig at du kan si fra hvis jeg går for fort."
     },
     "dp_self-disclosure_case-laura_07": {
       "text": "[Nølende] Ser du når jeg blir langt borte, eller virker jeg bare vanskelig?",
-      "suggestion": "Noen ganger kan jeg merke at du er langt borte, og da blir jeg mer opptatt av tempo enn av å gå dypere. Jeg leser det ikke som vanskelig."
+      "suggestion": "Noen ganger merker jeg at du virker langt borte. Da blir jeg mer opptatt av å respektere tempoet ditt enn av å gå dypere. Jeg oppfatter deg ikke som vanskelig."
     },
     "dp_self-disclosure_case-laura_08": {
       "text": "[Nølende] Tror du vennligheten din vil gjøre meg verre eller mer avhengig?",
       "suggestion": "Jeg ønsker at omsorgen her skal støtte deg, ikke ta valgene fra deg. Jeg vil ikke ta for gitt at den hjelper. Vi kan sammen legge merke til hvordan den virker på deg."
     },
     "dp_self-disclosure_case-laura_09": {
-      "text": "[Mykt] Venninnen min satte suppe utenfor døren. Jeg lot den stå i stedet for å si at jeg hadde det fint. Det kjentes som å innrømme noe.",
+      "text": "[Med myk stemme] Venninnen min satte suppe utenfor døren. Jeg lot den stå i stedet for å si at jeg hadde det fint. Det kjentes som å innrømme noe.",
       "suggestion": "Jeg blir berørt av å høre hva den lille handlingen betydde for deg. Vi trenger ikke gjøre den større."
     },
     "dp_self-disclosure_case-laura_10": {
       "text": "[Nysgjerrig] Tror du jeg kan begynne å føle igjen, eller er du bare snill?",
-      "suggestion": "Ja, jeg tror det er mulig å kjenne mer igjen, og jeg sier det ikke bare for å være snill. Jeg er tålmodig med veien dit; vi trenger ikke presse det fram for å bevise det."
+      "suggestion": "Ja, jeg tror det er mulig å kjenne mer igjen, og jeg sier det ikke bare for å være snill. Jeg har tålmodighet med veien dit. Vi trenger ikke presse det fram for å bevise det."
     },
     "dp_self-disclosure_case-carlos_01": {
       "text": "[Utfordrende] Tror du jeg er en dårlig far fordi jeg mister det?",
@@ -5414,11 +5414,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-carlos_02": {
       "text": "[Anspent] Når du snakker om sårbarhet, prøver du å gjøre meg myk?",
-      "suggestion": "Jeg prøver ikke å gjøre deg myk. Jeg kjenner respekt for styrken din, og jeg vil hjelpe den til å bli tryggere for menneskene du er glad i."
+      "suggestion": "Jeg prøver ikke å gjøre deg myk. Jeg kjenner respekt for styrken din, og jeg vil hjelpe deg å bruke den på måter som er tryggere for menneskene du er glad i."
     },
     "dp_self-disclosure_case-carlos_03": {
       "text": "[Anspent og sint] Når jeg beskriver varmen i meg, skremmer noe av det deg?",
-      "suggestion": "Jeg kjenner meg våken og stødig sammen med deg, ikke redd for deg. Jeg vil at vi bruker den stødigheten til å se trygt på varmen."
+      "suggestion": "Jeg kjenner meg skjerpet og stødig sammen med deg, ikke redd for deg. Jeg vil at vi er oppmerksomme på tryggheten mens vi undersøker varmen sammen."
     },
     "dp_self-disclosure_case-carlos_04": {
       "text": "[Skamfull] Du ser sikkert på meg og ser bare enda en sint fyr.",
@@ -5433,36 +5433,36 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg kan respektere deg og samtidig ta skaden sinnet ditt gjør på alvor. Det betyr noe for meg at du prøver å møte det. Hvordan er det å høre det uten å måtte skjule det som skjedde?"
     },
     "dp_self-disclosure_case-carlos_07": {
-      "text": "[Utfordrende] Fungerer puste-greiene for deg når du kjenner at du er klar til å smelle?",
-      "suggestion": "Ja. Å roe pusten hjelper meg å beholde valg når aktiveringen stiger. Jeg tar det inn fordi jeg respekterer kontroll, ikke fordi jeg ser det som svakhet."
+      "text": "[Utfordrende] Fungerer pustegreiene for deg når du kjenner at du er klar til å smelle?",
+      "suggestion": "Ja. Når jeg blir oppjaget, hjelper det meg å senke tempoet i pusten, slik at jeg kan velge hvordan jeg vil reagere. Jeg foreslår det fordi jeg verdsetter det å kunne styre egne handlinger, ikke fordi jeg ser deg som svak."
     },
     "dp_self-disclosure_case-carlos_08": {
       "text": "[Nysgjerrig] Er du gift, og mister du noen gang besinnelsen med folk du er glad i?",
-      "suggestion": "[Bruk personlige opplysninger bare hvis de er sanne og nyttige her; en kort, ærlig grense om privatlivet er også gyldig.] Jeg er gift. Jeg har noen ganger snakket for skarpt til noen jeg er glad i, og jeg har ansvar for hvordan det har påvirket dem. Jeg tar ikke for gitt at min erfaring er den samme som din. Hvordan er det for deg å høre dette?"
+      "suggestion": "[Bruk personlige opplysninger bare hvis de er sanne og nyttige her; en kort, ærlig grense om privatlivet er også gyldig.] Jeg er gift. Jeg har noen ganger snakket for skarpt til noen jeg er glad i, og jeg har ansvar for å forsøke å rette opp i det. Jeg tar ikke for gitt at min erfaring er den samme som din. Hva ville det bety for deg å høre dette?"
     },
     "dp_self-disclosure_case-carlos_09": {
       "text": "[Utfordrende] Tror du faktisk at jeg kan endre meg, eller sier du bare det terapeuter sier?",
-      "suggestion": "Jeg tror du kan forandre deg, og jeg sier det ikke som en replikk. Jeg kjenner det sterkest når jeg hører hvor mye familien din betyr for deg."
+      "suggestion": "Jeg tror du kan forandre deg, og det er ikke bare noe jeg sier. Jeg kjenner den troen sterkest når jeg hører hvor mye familien din betyr for deg."
     },
     "dp_self-disclosure_case-carlos_10": {
-      "text": "[Defensiv] Vær ærlig, gruer du deg til timene når jeg kommer inn så pansret?",
-      "suggestion": "Jeg gruer meg ikke. Jeg kjenner meg våken, engasjert og respektfull overfor forpliktelsen under rustningen. Du trenger ikke komme uten rustning for at jeg skal ville jobbe med deg."
+      "text": "[Defensiv] Vær ærlig: Gruer du deg til timene når jeg kommer med rustningen på?",
+      "suggestion": "Jeg gruer meg ikke. Jeg kjenner meg skjerpet og engasjert, og jeg har respekt for at du kommer selv med rustningen på. Du trenger ikke ta av deg rustningen for at jeg skal ville jobbe med deg."
     },
     "dp_self-disclosure_case-nina_01": {
       "text": "[Skyldpreget] Jeg føler meg egoistisk bare av å ta plass her i stedet for å hjelpe noen andre.",
       "suggestion": "Jeg vil at det skal være plass til behovene dine her. Jeg opplever ikke at det å lytte til deg tar noe fra andre. Hvordan er det å høre det?"
     },
     "dp_self-disclosure_case-nina_02": {
-      "text": "[Unnskyldende] Når jeg sier at jeg er bitter, dømmer du meg for ikke å være snillere?",
-      "suggestion": "Jeg dømmer ikke bitterheten. Jeg blir trist av hvor lenge du har båret for mye alene, og jeg vil at det overbelastede stedet skal bli møtt heller enn korrigert."
+      "text": "[Unnskyldende] Når jeg sier at jeg kjenner bitterhet, dømmer du meg for ikke å være snillere?",
+      "suggestion": "Jeg dømmer ikke den følelsen. Jeg blir trist av hvor lenge du har båret for mye alene. Jeg vil gjerne gi plass til det som er tungt for deg, fremfor å rette på følelsen."
     },
     "dp_self-disclosure_case-nina_03": {
       "text": "[Splittet] Du tenker sikkert at jeg bare burde skjerpe meg og slutte å gjøre alt så vanskelig.",
-      "suggestion": "Jeg tenker ikke at du bare burde skjerpe deg. Jeg kjenner medfølelse med hvor mye du overstyrer deg selv, og jeg vil at det møter delen som kom forberedt på kritikk."
+      "suggestion": "Jeg tenker ikke at du bare burde skjerpe deg. Jeg kjenner medfølelse når jeg hører hvor mye du setter deg selv til side. Jeg vil gjerne høre hvordan det er å møte det når du ventet kritikk."
     },
     "dp_self-disclosure_case-nina_04": {
-      "text": "[Nølende] Kjenner du noen gang skyld når du hviler, eller er det bare mitt problem?",
-      "suggestion": "Jeg kjenner også skyld rundt hvile fra mitt eget liv, og det hjelper meg å ta din på alvor. Jeg behandler den ikke som dum eller bare som et deg-problem."
+      "text": "[Nølende] Får du noen gang skyldfølelse når du hviler, eller er det bare mitt problem?",
+      "suggestion": "Jeg har selv kjent skyldfølelse når jeg har hvilt, og det hjelper meg å ta din på alvor. Jeg ser ikke på den som noe dumt eller som et problem bare du har."
     },
     "dp_self-disclosure_case-nina_05": {
       "text": "[På gråten] Når jeg gråter sånn, blir du utilpass med meg?",
@@ -5474,19 +5474,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-nina_07": {
       "text": "[Nølende] Er det greit at jeg ber om hjelp her uten å beklage først?",
-      "suggestion": "Ja, det er greit å be om hjelp her. Jeg blir glad når du gjør det, og jeg vil at den gleden møter forventningen om at det å spørre er for mye."
+      "suggestion": "Ja, det er greit å be om hjelp her. Jeg blir glad når du gjør det. Jeg lurer på hvordan det er å høre det hvis du ventet at det å be om hjelp ville bli for mye."
     },
     "dp_self-disclosure_case-nina_08": {
       "text": "[Mistenksom] Blir du lei av at jeg beklager hver gang jeg trenger noe?",
       "suggestion": "Jeg blir ikke lei av deg. Jeg kjenner varme overfor deg og er opptatt av det du trenger. Jeg vil gjerne høre hvordan det er for deg å få det svaret."
     },
     "dp_self-disclosure_case-nina_09": {
-      "text": "[Nølende] Sier du fra hvis jeg gjør terapi feil, eller lar du meg bare mislykkes stille?",
+      "text": "[Nølende] Sier du fra hvis jeg gjør terapi feil, eller lar du meg bare mislykkes uten å si noe?",
       "suggestion": "Jeg ville sagt det varsomt hvis jeg tenkte vi var på villspor. Jeg kjenner respekt for hvor hardt du prøver her, og terapi trenger ikke bli enda et sted der du må prestere perfekt."
     },
     "dp_self-disclosure_case-nina_10": {
       "text": "[Nølende] Synes du virkelig jeg fortjener omsorg når jeg ikke har gjort meg fortjent til den?",
-      "suggestion": "Ja, jeg mener at du fortjener omsorg før du har gjort deg fortjent til noe som helst. Jeg er tydelig på det her. Den tvilende delen trenger ikke tro meg raskt."
+      "suggestion": "Ja, jeg mener at du fortjener omsorg før du har gjort deg fortjent til noe som helst. Det er jeg ikke i tvil om her. Den siden av deg som tviler, trenger ikke tro på meg med en gang."
     },
     "dp_self-disclosure_case-aisha_01": {
       "text": "[Nølende] Bryr du deg egentlig om meg, eller får du betalt for det?",
@@ -5497,8 +5497,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg kjenner kraften i den frykten, og jeg prøver ikke å skape avstand her. Jeg er her for å være tydelig og pålitelig, særlig når frykten sier at jeg allerede er på vei bort."
     },
     "dp_self-disclosure_case-aisha_03": {
-      "text": "[Etter at sikkerheten er vurdert og støtte er avtalt; Nølende] Skremte jeg deg da jeg sa jeg ville skade meg?",
-      "suggestion": "Du skremte meg ikke bort. Jeg ble bekymret fordi tryggheten din betyr noe, og jeg er fortsatt her med deg. Jeg vil gjerne vite hvordan du opplevde bekymringen min."
+      "text": "[Etter at sikkerheten her og nå er vurdert og støtte er avtalt; Nølende] Skremte jeg deg da jeg sa jeg ville skade meg?",
+      "suggestion": "Du skremte meg ikke bort. Jeg ble bekymret fordi sikkerheten din er viktig, og jeg er fortsatt her med deg. Jeg vil gjerne vite hvordan du opplevde bekymringen min."
     },
     "dp_self-disclosure_case-aisha_04": {
       "text": "[Såret] Da du ikke svarte på meldingen min, ble jeg såret og lurte på om grensen betydde mer enn meg.",
@@ -5514,7 +5514,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-aisha_07": {
       "text": "[Desperat] Når jeg spør om du liker meg, forventer en del av meg allerede at svaret skal forsvinne.",
-      "suggestion": "Jeg kjenner varme og omsorg for deg i denne terapirelasjonen, og jeg er glad du spurte direkte. Svaret har grenser, og det er ekte. Hva skjer inni deg når du hører begge deler?"
+      "suggestion": "Jeg kjenner varme og omsorg for deg i denne terapirelasjonen, og jeg er glad du spurte direkte. Omsorgen er ekte, og den har rammer. Hva skjer i deg når du hører begge deler?"
     },
     "dp_self-disclosure_case-aisha_08": {
       "text": "[Nølende] Er du skuffet over meg, eller sier du det bare ikke?",
@@ -5526,7 +5526,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-aisha_10": {
       "text": "[Nølende] Tror du jeg noen gang vil ha det greit, eller er jeg for intens til det?",
-      "suggestion": "Jeg kjenner håp sammen med deg, og jeg tror ikke intensiteten din gjør det umulig å få det greit. Vi kan holde håpet lett nok til at det ikke blir press."
+      "suggestion": "Jeg kjenner håp i arbeidet med deg, og jeg tror ikke intensiteten din gjør det umulig å få det greit. Vi kan gi håpet plass uten å gjøre det til et press."
     },
     "dp_self-disclosure_case-david_01": {
       "text": "[Kontrollert] Når jeg sier at du må overbevise meg, følger jeg med på om du blir defensiv.",
@@ -5553,12 +5553,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg er bekymret for at gjentatt forsinkelse gir oss mindre tid til arbeidet du kom for. Jeg vil at vi tar det opp, fremfor å gå forbi det. Hva gjør det vanskelig å komme til avtalt tid?"
     },
     "dp_self-disclosure_case-david_07": {
-      "text": "[Såret, lavere] Jeg gjorde én feil i et møte og brukte ettermiddagen på å prøve å få den til å forsvinne. Jeg hater at jeg skammer meg så mye over én feil.",
+      "text": "[Såret, med lavere stemme] Jeg gjorde én feil i et møte og brukte ettermiddagen på å prøve å få den til å forsvinne. Jeg hater at jeg skammer meg så mye over én feil.",
       "suggestion": "Jeg kjenner også skam over å ta feil i mitt eget liv. Det hjelper meg å ta på alvor hvor vondt det er for deg, uten å avfeie det som svakhet. Jeg står ikke over deg i den kampen."
     },
     "dp_self-disclosure_case-david_08": {
       "text": "[Avvisende] Dette er kleint, men synes du jeg er attraktiv, eller ser du bare enda en vanskelig klient?",
-      "suggestion": "Jeg vil svare varsomt: Jeg kan se deg som en attraktiv person, og jeg forholder meg ikke til deg romantisk eller seksuelt. Dette er en terapirelasjon. Jeg ser deg heller ikke som bare en vanskelig klient; begge grensene betyr noe her."
+      "suggestion": "Jeg vil svare varsomt: Jeg kan se deg som en attraktiv person, og jeg forholder meg ikke til deg romantisk eller seksuelt. Dette er en terapirelasjon. Jeg ser deg heller ikke som bare en vanskelig klient."
     },
     "dp_self-disclosure_case-david_09": {
       "text": "[Nysgjerrig] Er du gift, og ville det få deg til å dømme affæren min?",
@@ -5566,7 +5566,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-david_10": {
       "text": "[Utfordrende] Respekterer du meg egentlig når du ser disse sidene av meg?",
-      "suggestion": "Jeg respekterer deg som menneske. Det endrer seg ikke av at jeg ser vanskelige sider ved deg. Du trenger ikke imponere meg eller fortelle mer enn du vil for å beholde den respekten."
+      "suggestion": "Jeg respekterer deg som menneske. Det endrer seg ikke av at jeg får se det som er vanskelig for deg. Du trenger ikke imponere meg eller fortelle mer enn du vil for å beholde den respekten."
     },
     "dp_self-disclosure_case-marcus_01": {
       "text": "[Flatt] Når jeg spør om jeg er ødelagt, trenger jeg å vite hva du ser.",
@@ -5574,7 +5574,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-marcus_02": {
       "text": "[Langsomt og flatt] Når jeg sitter her nummen, blir du frustrert over at jeg ikke klarer å gi deg mer?",
-      "suggestion": "Frustrasjon er ikke det jeg kjenner. Jeg kjenner tålmodighet og varsomhet med tempoet du trenger; du trenger ikke å prestere følelse for meg."
+      "suggestion": "Frustrasjon er ikke det jeg kjenner. Jeg har tålmodighet og vil være varsom med tempoet du trenger. Du trenger ikke få frem følelser for min skyld."
     },
     "dp_self-disclosure_case-marcus_03": {
       "text": "[Nølende] Går dette inn på deg, eller holder du deg utenfor det?",
@@ -5582,7 +5582,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-marcus_04": {
       "text": "[Flatt] Når jeg nesten ikke snakker, vil du fortsatt ha meg her i det hele tatt?",
-      "suggestion": "Jeg vil ha deg her. Jeg kjenner meg glad når du møter opp, også på dager med få ord; nærværet ditt teller for meg før du forklarer noe."
+      "suggestion": "Jeg vil ha deg her. Jeg er glad når du møter opp, også på dager med få ord. Det betyr noe for meg at du er her, før du har forklart noe."
     },
     "dp_self-disclosure_case-marcus_05": {
       "text": "[Lavt] Et halvt ord. Jeg er ikke klar til å gjøre det til en hel historie.",
@@ -5594,19 +5594,19 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-marcus_07": {
       "text": "[Lav stemme] Ville du sagt fra hvis stillheten min sløste bort tiden din?",
-      "suggestion": "Hvis jeg tenkte at vi bommet på hverandre, ville jeg sagt det med omsorg. Jeg kjenner at denne tiden betyr noe, også når det er få ord, og vi kan la det lande sakte."
+      "suggestion": "Hvis jeg tenkte at vi ikke nådde frem til hverandre, ville jeg sagt det med omsorg. Jeg opplever at denne tiden betyr noe, også når det er få ord. Du trenger ikke svare på det med en gang."
     },
     "dp_self-disclosure_case-marcus_08": {
       "text": "[Nølende] Skremmer traumahistorier deg, eller kan du være stødig med min?",
-      "suggestion": "De påvirker meg. Jeg tar ansvar for å merke og håndtere mine egne reaksjoner, så du ikke skal måtte passe på meg. Vi kan sammen finne ut hvor mye vi skal gå inn i om gangen."
+      "suggestion": "De går inn på meg. Jeg tar ansvar for å merke og håndtere mine egne reaksjoner, så du ikke skal måtte passe på meg. Vi kan sammen finne ut hvor mye vi skal gå inn i om gangen."
     },
     "dp_self-disclosure_case-marcus_09": {
-      "text": "[Stille og på vakt] Har du faktisk jobbet med noen som meg, eller øver du deg på meg?",
+      "text": "[Lavmælt og på vakt] Har du faktisk jobbet med noen som meg, eller øver du deg på meg?",
       "suggestion": "[Bruk opplysningene om erfaring og støtte bare hvis de stemmer for deg; ellers svarer du ut fra din faktiske bakgrunn.] Jeg har jobbet med traumer, og jeg har fortsatt mer å lære. Det betyr ikke at jeg kjenner din opplevelse på forhånd. Jeg vil være tydelig om hva jeg kan tilby, hvilken støtte jeg bruker, og når vi kan trenge noen med annen erfaring."
     },
     "dp_self-disclosure_case-marcus_10": {
       "text": "[Lav stemme] Er du komfortabel med stillhet, eller får den deg til å ville fylle den?",
-      "suggestion": "Jeg tåler stillhet. Jeg kjenner ofte nærvær i stillhet, ikke avstand. Du kan la stillheten teste det langsomt, i stedet for å svare med en gang."
+      "suggestion": "Jeg kan være sammen med deg i stillhet. Jeg kjenner meg ofte oppmerksom og til stede i den, fremfor fjern. Du trenger ikke svare med en gang, og jeg vil gjerne høre hvis stillheten kjennes annerledes eller ikke hjelper deg."
     },
     "dp_marker-recognition-chairwork_case-sara_01": {
       "text": "[Lavmælt] Jeg sier til meg selv at hvis jeg bare var sterkere, ville jeg vært over ham nå. Det kommer om natten når jeg savner ham: Normale mennesker går videre, du er patetisk som fortsatt trenger noen som dro.",
@@ -6993,27 +6993,27 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Ja, jeg kan respektere deg også når du forteller om sjalusi. Jeg setter pris på at du viser meg noe du synes er ubehagelig. Du virker redd for at denne følelsen skal endre hvordan jeg ser deg."
     },
     "dp_self-disclosure_case-jason_11": {
-      "text": "[Nølende] Kan jeg si fra hvis jeg ikke skjønner et spørsmål? Jeg prøver vanligvis bare å svare likevel.",
-      "suggestion": "Ja. Jeg vil heller vite at spørsmålet mitt er uklart enn at du strever med å finne et svar for min skyld. Da prøver jeg å formulere det annerledes. Det høres ut som det krever litt mot å spørre om det her."
+      "text": "[Nølende] Kan jeg si fra hvis et spørsmål ikke gir mening? Jeg prøver vanligvis bare å svare likevel.",
+      "suggestion": "Ja. Jeg vil heller vite at spørsmålet mitt ikke gir mening for deg enn at du strever med å finne et svar for min skyld. Da prøver jeg å formulere det annerledes. Det høres ut som det krever litt mot å spørre om det her."
     },
     "dp_self-disclosure_case-jason_12": {
       "text": "[Stille] Du virker ikke flau når jeg ikke får frem en setning. Er det virkelig greit for deg å sitte her sånn?",
       "suggestion": "Ja, det er greit for meg å sitte sammen med deg mens ordene er vanskelige å finne. Du trenger ikke snakke flytende for at denne tiden skal ha betydning. Hvordan er det å høre det?"
     },
     "dp_self-disclosure_case-laura_11": {
-      "text": "[Avventende, etter en pause] Du la fra deg pennen da jeg nevnte drikkingen. Hvorfor det?",
+      "text": "[På vakt, etter en pause] Du la fra deg pennen da jeg nevnte drikkingen. Hvorfor det?",
       "suggestion": "Jeg la den fra meg fordi jeg ville gi deg hele oppmerksomheten min fremfor å fortsette å skrive. Jeg ser at du la merke til endringen. Hva oppfattet du at den betydde?"
     },
     "dp_self-disclosure_case-laura_12": {
       "text": "[Langsomt] Må du føle deg nær meg for at dette skal virke? For det kan jeg ikke love.",
-      "suggestion": "Jeg setter pris på å bli kjent med deg, men du trenger ikke gi meg en følelse av nærhet. Vi kan jobbe med en avstand som er håndterlig for deg. Det høres viktig ut at jeg ikke gjør nærhet til enda et krav."
+      "suggestion": "Jeg setter pris på å bli kjent med deg, men du trenger ikke gi meg en følelse av nærhet. Vi kan jobbe sammen med den avstanden som kjennes håndterlig for deg. Det høres viktig ut at jeg ikke gjør nærhet til enda et krav."
     },
     "dp_self-disclosure_case-carlos_11": {
       "text": "[Rystet] Datteren min skvatt da jeg hevet stemmen. Jeg så det og senket stemmen. Jeg får ikke glemt det blikket.",
-      "suggestion": "Jeg blir bekymret for hvordan det var for henne, og jeg vil fortsette å snakke med deg om det. Frykten hennes er viktig her, uten at vi gjør det ene øyeblikket til hele deg."
+      "suggestion": "Jeg blir bekymret for hvordan det var for henne, og jeg vil fortsette å snakke med deg om det. Jeg tar reaksjonen hennes på alvor, uten å gjøre det ene øyeblikket til hele deg."
     },
     "dp_self-disclosure_case-carlos_12": {
-      "text": "[Usikker] Vil du egentlig høre om det som går bra også? Jeg fikset sykkelen hennes, og vi hadde en fin ettermiddag. Høres ikke akkurat ut som noe å ta opp i terapi.",
+      "text": "[Urolig] Vil du egentlig høre om det som går bra også? Jeg fikset sykkelen hennes, og vi hadde en fin ettermiddag. Høres ikke akkurat ut som noe å ta opp i terapi.",
       "suggestion": "Ja, det vil jeg høre om. Jeg er interessert i både øyeblikkene du kjenner kontakt med henne, og dem som er vanskelige. Jeg vil gjerne høre hvordan den ettermiddagen var for deg."
     },
     "dp_self-disclosure_case-nina_11": {
@@ -7026,14 +7026,14 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-aisha_11": {
       "text": "[Intenst] Når du sier at du bryr deg, mener du bare i disse femti minuttene? Si det rett ut. Jeg orker ikke gjette.",
-      "suggestion": "Jeg bryr meg om deg på ordentlig, og kontakten vår har grenser: Vi møtes i timene og har kontakt slik vi har avtalt. Jeg vil ikke love en tilgjengelighet jeg ikke kan gi. Det kan gjøre vondt å høre om disse grensene; jeg vil høre hva det vekker i deg."
+      "suggestion": "Jeg bryr meg om deg på ordentlig, og kontakten vår har grenser: Vi møtes i timene og har kontakt slik vi har avtalt. Jeg vil ikke love deg kontakt som jeg ikke kan tilby. Det kan gjøre vondt å høre om disse grensene; jeg vil høre hva det vekker i deg."
     },
     "dp_self-disclosure_case-aisha_12": {
       "text": "[Gransker terapeutens ansikt] Har du noen gang ønsket at jeg sluttet å komme? Ikke gi meg et perfekt terapeutsvar.",
-      "suggestion": "Jeg ønsker å fortsette å jobbe med deg. Når samtalene blir vanskelige, kan jeg bli usikker på hvordan jeg best kan nå frem til deg; det er noe jeg må jobbe med, ikke en grunn til at du skal forsvinne. Hva ventet du å høre fra meg?"
+      "suggestion": "Jeg ønsker å fortsette å jobbe med deg. Når samtalene våre blir vanskelige, hender det at jeg er usikker på hvordan jeg best kan nå frem til deg. Det er noe jeg må jobbe med, ikke en grunn til at du skal forsvinne. Hva ventet du å høre fra meg?"
     },
     "dp_self-disclosure_case-david_11": {
-      "text": "[Kjølig] Du sier at det gjorde vondt. Er det en faglig formulering, eller følte du faktisk noe da jeg fortalte det?",
+      "text": "[Kjølig] Du sier at det var sårende. Er det en faglig formulering, eller følte du faktisk noe da jeg fortalte det?",
       "suggestion": "Jeg ble trist da du fortalte om det. Det er min reaksjon, ikke et bevis på hva du bør føle. Jeg vil gjerne høre hvordan det er for deg å vite det."
     },
     "dp_self-disclosure_case-david_12": {
@@ -7041,7 +7041,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg kan verdsette det du har fått til, og samtidig undersøke ting kritisk sammen med deg. Jeg merker at jeg får lyst til å bevise at vurderingene mine er gode, og jeg vil ikke at det skal stå i veien for å forstå deg. Det høres ut som begge svarene kan gjøre deg usikker på meg."
     },
     "dp_self-disclosure_case-marcus_11": {
-      "text": "[Avventende] Ville du sagt fra hvis du ikke forsto hva jeg mente? Folk nikker. Så er det tydelig at de ikke har skjønt det.",
+      "text": "[På vakt] Ville du sagt fra hvis du ikke forsto hva jeg mente? Folk nikker. Så er det tydelig at de ikke har skjønt det.",
       "suggestion": "Ja. Noen ganger forstår jeg ikke ennå, og da vil jeg heller si det og spørre enn å nikke høflig. Du kan også si fra når jeg har misforstått. Det er viktig at du slipper å gjette om jeg følger deg."
     },
     "dp_self-disclosure_case-marcus_12": {

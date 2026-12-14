@@ -232,6 +232,16 @@
   },
   {
     "priority": "critical",
+    "id": "dp_self-disclosure_case-david_08",
+    "skillId": "self-disclosure",
+    "caseId": "case-david",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "sexual_boundary"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_self-disclosure_case-david_09",
     "skillId": "self-disclosure",
     "caseId": "case-david",
@@ -248,6 +258,16 @@
     "reason": "high_risk_review_required",
     "riskFlags": [
       "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_self-disclosure_case-laura_11",
+    "skillId": "self-disclosure",
+    "caseId": "case-laura",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
     ]
   },
   {

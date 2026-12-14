@@ -1361,7 +1361,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-aisha_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-4",
-    "reviewFocus": "Check that the established safety assessment and support context permits this later relational or experiential response; do not treat the context as a permanent guarantee. After the already-established safety check, share concern without defining it as closeness from the client’s point of view. Check the actual background, client purpose, boundaries and room for a different client response."
+    "reviewFocus": "Check that the established safety assessment and support context permits this later relational or experiential response; do not treat the context as a permanent guarantee. After the already-established safety check, share concern without defining it as closeness from the client’s point of view. Check the actual background, client purpose, boundaries and room for a different client response.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Retain a current safety check and support agreement before this retrospective disclosure. Safety here concerns her actual welfare, not only felt comfort. Independent native-language and clinical approval remain pending."
   },
   "dp_providing-treatment-rationale_case-mia_easy_09": {
     "reviewStatus": "pending",
@@ -1439,12 +1441,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-laura_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-precision",
-    "reviewFocus": "Check that the local adaptation note prevents copying professional experience or support arrangements that are untrue for the trainee."
+    "reviewFocus": "Check that the local adaptation note prevents copying professional experience or support arrangements that are untrue for the trainee.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Preserve the true-background instruction and limits of support; shutdown is not a deliberate mistake or a moral fault. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-marcus_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-4",
-    "reviewFocus": "Check that the local adaptation note prevents copying professional experience or support arrangements that are untrue for the trainee. Retain truthful adaptation and a direct experience answer without assigning a protective purpose to few words or denying the reality of continued learning. Check the actual background, client purpose, boundaries and room for a different client response."
+    "reviewFocus": "Check that the local adaptation note prevents copying professional experience or support arrangements that are untrue for the trainee. Retain truthful adaptation and a direct experience answer without assigning a protective purpose to few words or denying the reality of continued learning. Check the actual background, client purpose, boundaries and room for a different client response.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Preserve guarded low-volume delivery and the legitimate request for experience information. Independent native-language and clinical approval remain pending."
   },
   "dp_consolidating-emotional-change_case-sara_01": {
     "reviewStatus": "pending",
@@ -1598,7 +1604,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-michael_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact."
+    "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Keeping the childs safety in view is not proof that safety has already been secured. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-jason_06": {
     "reviewStatus": "pending",
@@ -1608,12 +1616,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-laura_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact."
+    "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Softly is a delivery direction; retain the soup gesture without inventing that it was eaten or taken inside. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-carlos_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact."
+    "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "A flinch is an observed reaction; the childs exact feeling is not established by it. Keep concern and responsibility without reducing the father to a moment. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-nina_06": {
     "reviewStatus": "pending",
@@ -1628,7 +1640,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-david_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-variety",
-    "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact."
+    "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Quieter refers to voice volume rather than physical height or rank. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-marcus_05": {
     "reviewStatus": "pending",
@@ -1638,7 +1652,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-jason_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-spoken-language",
-    "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance."
+    "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Replace Når jeg pauser with ordinary spoken Norwegian; too long remains the clients own assessment. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-explorations_case-laura_05": {
     "reviewStatus": "pending",
@@ -1665,7 +1681,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-carlos_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-4",
-    "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance. Add a bounded, explicitly truth-adapted factual/personal option alongside the other legitimate privacy examples; do not equate shared experience with knowing the client. Check the actual background, client purpose, boundaries and room for a different client response."
+    "reviewFocus": "Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance. Add a bounded, explicitly truth-adapted factual/personal option alongside the other legitimate privacy examples; do not equate shared experience with knowing the client. Check the actual background, client purpose, boundaries and room for a different client response.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Responsibility for attempted repair is distinct from guaranteed repair or merely responsibility for impact. Preserve truthful biography and the privacy alternative. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-david_09": {
     "reviewStatus": "pending",
@@ -1838,7 +1856,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-laura_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-4",
-    "reviewFocus": "Share the present response without inventing how carefully the client survived or making survival a virtue to perform. Check the actual background, client purpose, boundaries and room for a different client response."
+    "reviewFocus": "Share the present response without inventing how carefully the client survived or making survival a virtue to perform. Check the actual background, client purpose, boundaries and room for a different client response.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Think less of means look down on, not literally think less about her. Preserve emotionally distant delivery. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-laura_08": {
     "reviewStatus": "pending",
@@ -1853,7 +1873,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-marcus_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-4",
-    "reviewFocus": "Describe responsibility and a shared pace instead of a blanket claim of being steady enough for whatever the client brings. Check the actual background, client purpose, boundaries and room for a different client response."
+    "reviewFocus": "Describe responsibility and a shared pace instead of a blanket claim of being steady enough for whatever the client brings. Check the actual background, client purpose, boundaries and room for a different client response.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Affected means emotionally touched here; keep management of therapist reactions with the therapist and shared pacing with the client. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-marcus_12": {
     "reviewStatus": "pending",
@@ -1893,12 +1915,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-david_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-4",
-    "reviewFocus": "Do not make respect strongest when the client exposes difficult private material. Check the actual background, client purpose, boundaries and room for a different client response."
+    "reviewFocus": "Do not make respect strongest when the client exposes difficult private material. Check the actual background, client purpose, boundaries and room for a different client response.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Difficult parts of experience need not be defective sides of the person; respect remains independent of greater disclosure. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-david_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-4",
-    "reviewFocus": "Do not invent loneliness in the client’s unstated account; keep the therapist’s response distinct from the client’s experience. Check the actual background, client purpose, boundaries and room for a different client response."
+    "reviewFocus": "Do not invent loneliness in the client’s unstated account; keep the therapist’s response distinct from the client’s experience. Check the actual background, client purpose, boundaries and room for a different client response.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Hurtful describes a wounding event or response, rather than only the fact that something felt painful. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-sara_02": {
     "reviewStatus": "pending",
@@ -1953,7 +1979,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_self-disclosure_case-carlos_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-complete-clinical-batch-4",
-    "reviewFocus": "Restore the English distinction between moments of connection and moments that go wrong. Check the actual background, client purpose, boundaries and room for a different client response."
+    "reviewFocus": "Restore the English distinction between moments of connection and moments that go wrong. Check the actual background, client purpose, boundaries and room for a different client response.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Uneasy concerns discomfort rather than only lack of certainty; preserve ordinary positive experience without requiring a breakthrough. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-nina_05": {
     "reviewStatus": "pending",
@@ -11158,5 +11186,299 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Made it this far concerns getting through life, not only arrival here; notice the wish for contact rather than follow it.",
     "languageReviewPass": "2026-12-14-therapist-self-awareness",
     "languageReviewFocus": "Made it this far concerns getting through life, not only arrival here; notice the wish for contact rather than follow it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-sara_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make performance of therapy correctly ordinary Norwegian while preserving a bounded offer to help find a beginning.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make performance of therapy correctly ordinary Norwegian while preserving a bounded offer to help find a beginning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-sara_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Messy/needy describes exposed personal distress and needs, not literal tidiness or material poverty. Keep the possible expected harshness tentative.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Messy/needy describes exposed personal distress and needs, not literal tidiness or material poverty. Keep the possible expected harshness tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-sara_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make the therapists present response natural without claiming the client already experiences contact or must believe quickly.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make the therapists present response natural without claiming the client already experiences contact or must believe quickly. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Caring responsibly means responsible care within boundaries, not merely taking responsibility for care as an abstract object.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Caring responsibly means responsible care within boundaries, not merely taking responsibility for care as an abstract object. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-michael_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make not-above-the-feeling idiomatic; acknowledge anger without equating it with harmful behavior.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make not-above-the-feeling idiomatic; acknowledge anger without equating it with harmful behavior. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-michael_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make feeling focused and possible greater control natural without turning the disclosure into a guaranteed technique outcome.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make feeling focused and possible greater control natural without turning the disclosure into a guaranteed technique outcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-jason_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Quietly specifies vocal delivery while the client talks about silence.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Quietly specifies vocal delivery while the client talks about silence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-jason_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make not-knowing/failure clear without the awkward fail-this-with-me construction or a demand for the right answer.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make not-knowing/failure clear without the awkward fail-this-with-me construction or a demand for the right answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-jason_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Preserve low-volume delivery and the clients direct concern rather than a literal silent utterance.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Preserve low-volume delivery and the clients direct concern rather than a literal silent utterance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-jason_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make protective feeling and expecting ridicule natural; part language is experiential, not a claim about separate entities.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make protective feeling and expecting ridicule natural; part language is experiential, not a claim about separate entities. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-jason_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Replace menneskelig register with ordinary language about human experience, without claiming identical experience or understanding.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Replace menneskelig register with ordinary language about human experience, without claiming identical experience or understanding. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Preserve softly spoken concern and make hope in the work and effort toward contact natural, not literal hard stretching.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Preserve softly spoken concern and make hope in the work and effort toward contact natural, not literal hard stretching. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-jason_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "A question not making sense is the clients experience of the question, not necessarily a deficit in understanding.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "A question not making sense is the clients experience of the question, not necessarily a deficit in understanding. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-laura_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Unreachable means unable to reach her emotionally rather than merely unavailable; no feeling must be produced.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Unreachable means unable to reach her emotionally rather than merely unavailable; no feeling must be produced. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-laura_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Protecting yourself is the clients action, not an unstated history of the therapist protecting her.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Protecting yourself is the clients action, not an unstated history of the therapist protecting her. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-laura_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Keep the possible purpose of calm distinct from an established client experience of safety.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Keep the possible purpose of calm distinct from an established client experience of safety. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-laura_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make pressure to disclose details natural while preserving the clients choice of pace.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make pressure to disclose details natural while preserving the clients choice of pace. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make perceiving distance tentative and not judging the client difficult explicit; do not claim objective access to her inner state.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make perceiving distance tentative and not judging the client difficult explicit; do not claim objective access to her inner state. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-laura_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make patience with the road idiomatic while keeping hope distinct from a guarantee or a requirement to produce feeling.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make patience with the road idiomatic while keeping hope distinct from a guarantee or a requirement to produce feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-laura_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Guarded is wary rather than merely waiting; preserve the observed pen gesture and an open impact check.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Guarded is wary rather than merely waiting; preserve the observed pen gesture and an open impact check. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-laura_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Work at a manageable distance, not necessarily work on distance as the target; closeness is not demanded.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Work at a manageable distance, not necessarily work on distance as the target; closeness is not demanded. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-carlos_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make responsible use of strength clear rather than strength becoming safe by itself; respect does not excuse harm.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make responsible use of strength clear rather than strength becoming safe by itself; respect does not excuse harm. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Own alertness and steadiness without treating them as proof that exploration is safe.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Own alertness and steadiness without treating them as proof that exploration is safe. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-carlos_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Replace technical activation and literal keeping-choice wording with a personal account of choosing actions; no universal breathing benefit is claimed.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Replace technical activation and literal keeping-choice wording with a personal account of choosing actions; no universal breathing benefit is claimed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-carlos_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Not a line means not an empty formula, not literally not a spoken reply. Preserve hope as the therapists stance, not a guaranteed outcome.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Not a line means not an empty formula, not literally not a spoken reply. Preserve hope as the therapists stance, not a guaranteed outcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-carlos_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make the client-owned armor metaphor natural. Respect attendance without inventing an inner virtue or making further exposure a condition of care.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make the client-owned armor metaphor natural. Respect attendance without inventing an inner virtue or making further exposure a condition of care. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Keep resentment as an expressed feeling, not an unnecessarily harsh character description. Make meeting the burden natural rather than literally meeting an overloaded place.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Keep resentment as an expressed feeling, not an unnecessarily harsh character description. Make meeting the burden natural rather than literally meeting an overloaded place. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make the intended meeting of anticipated criticism a natural invitation to receive the disclosure rather than compassion acting on an assumed part.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make the intended meeting of anticipated criticism a natural invitation to receive the disclosure rather than compassion acting on an assumed part. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-nina_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Guilt about rest is a feeling, not established moral fault. Keep relevant personal experience legitimate without an assumed identical experience.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Guilt about rest is a feeling, not established moral fault. Keep relevant personal experience legitimate without an assumed identical experience. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-nina_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make gladness meeting an expectation speakable; the possible feared response and actual effect are not asserted as facts.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make gladness meeting an expectation speakable; the possible feared response and actual effect are not asserted as facts. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Fail quietly means without an honest response or intervention, not necessarily low-volume failure.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Fail quietly means without an honest response or intervention, not necessarily low-volume failure. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-nina_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "I feel clear describes the therapists own position, not merely clear delivery. The client need not immediately agree.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "I feel clear describes the therapists own position, not merely clear delivery. The client need not immediately agree. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-aisha_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "The care has professional limits; the answer itself is not a literal bounded object. Preserve warmth without unlimited availability.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "The care has professional limits; the answer itself is not a literal bounded object. Preserve warmth without unlimited availability. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-aisha_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make hope in the work and keeping hope free of pressure natural rather than literally holding it lightly.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make hope in the work and keeping hope free of pressure natural rather than literally holding it lightly. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-aisha_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make truthful availability within actual contact arrangements plain without promising a new form of contact.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make truthful availability within actual contact arrangements plain without promising a new form of contact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-aisha_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Sometimes I do feel unsure is an acknowledged occasional reaction, not merely a hypothetical possibility. Preserve therapist responsibility without asking the client to fix it.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Sometimes I do feel unsure is an acknowledged occasional reaction, not merely a hypothetical possibility. Preserve therapist responsibility without asking the client to fix it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-marcus_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make patience and attention to pace natural without requiring a feeling performance.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make patience and attention to pace natural without requiring a feeling performance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-marcus_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Presence counts is personal valuing, not a literal tally or earned value through explanation.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Presence counts is personal valuing, not a literal tally or earned value through explanation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-marcus_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Make missing each other and receiving the disclosure slowly ordinary speech, with no immediate answer required.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Make missing each other and receiving the disclosure slowly ordinary speech, with no immediate answer required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-marcus_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Replace silence testing a claim with an explicit opening for a different or unhelpful client experience. Therapist attention does not establish its impact.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Replace silence testing a claim with an explicit opening for a different or unhelpful client experience. Therapist attention does not establish its impact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-marcus_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Guarded is wary rather than simply awaiting an answer; preserve honesty about not yet understanding.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Guarded is wary rather than simply awaiting an answer; preserve honesty about not yet understanding. Independent native-language and clinical approval remain pending."
+  },
+  "dp_self-disclosure_case-david_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-self-disclosure",
+    "reviewFocus": "Keep the clinically reviewed attractiveness answer and explicit professional relationship, without romantic/sexual relating. Remove the ambiguous both-boundaries closing; each distinction is already stated plainly. Use only a true response; privacy remains an alternative.",
+    "languageReviewPass": "2026-12-14-self-disclosure",
+    "languageReviewFocus": "Keep the clinically reviewed attractiveness answer and explicit professional relationship, without romantic/sexual relating. Remove the ambiguous both-boundaries closing; each distinction is already stated plainly. Use only a true response; privacy remains an alternative. Independent native-language and clinical approval remain pending."
   }
 };

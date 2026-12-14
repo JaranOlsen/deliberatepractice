@@ -4094,7 +4094,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Embarrassed] I am embarrassed that you see me this messy and needy.",
-        "suggestion": "I do not judge the mess or the need. I feel respect for the courage it takes to let me see them, and I want us to notice the shame that expected something harsher."
+        "suggestion": "I do not judge the mess or the need. I feel respect for the courage it takes to let me see them. I wonder if you expected something harsher from me."
       },
       {
         "text": "[Hesitant] Do you actually believe I will not still be alone a year from now, or are you just trying to comfort me?",
@@ -4190,7 +4190,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] Is it okay that I do not know what to say?",
-        "suggestion": "It is okay not to know what to say. I feel patient with you here; the not-knowing does not make you fail this with me."
+        "suggestion": "It is okay not to know what to say. I feel patient with you here; not knowing is not a failure in our work."
       },
       {
         "text": "[Hesitant] When I skipped the party, did you feel disappointed in me or think I avoided too much again?",
@@ -4252,7 +4252,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] Can you tell when I am far away, or do I just seem difficult?",
-        "suggestion": "Sometimes I can tell you are far away, and when I notice it I feel more protective of pace than of going deeper. I do not read it as difficult."
+        "suggestion": "Sometimes I notice you seem far away. Then I care more about respecting your pace than going deeper. I do not see you as being difficult."
       },
       {
         "text": "[Hesitant] Do you think your kindness will make me worse or more dependent?",
@@ -4282,11 +4282,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] When you talk about vulnerability, are you trying to make me soft?",
-        "suggestion": "I am not trying to make you soft. I feel respect for your strength, and I want it to become safer for the people you love."
+        "suggestion": "I am not trying to make you soft. I respect your strength, and I want to help you use it in ways that are safer for the people you love."
       },
       {
         "text": "[Tense and angry] When I describe the heat in me, does any of it scare you?",
-        "suggestion": "I feel alert and steady with you, not scared of you. I want us to use that steadiness to look at the heat safely."
+        "suggestion": "I feel alert and steady with you, not scared of you. I want us to pay attention to safety as we look at that heat together."
       },
       {
         "text": "[Ashamed] You probably look at me and just see another angry guy.",
@@ -4302,11 +4302,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Challenging] Does that breathing stuff work for you when you feel ready to snap?",
-        "suggestion": "Yes. Slowing my breath helps me keep choice when activation rises. I bring it in because I respect control, not because I see it as weakness."
+        "suggestion": "Yes. Slowing my breathing helps me choose how to respond when I get worked up. I suggest it because I value being able to choose how to act, not because I see you as weak."
       },
       {
         "text": "[Curious] Are you married, and do you ever lose your temper with people you love?",
-        "suggestion": "[Use only personal details that are true and useful here; a brief, honest privacy boundary is also valid.] I am married. I have sometimes spoken too sharply to someone close to me, and I am responsible for repairing that. I do not assume my experience is the same as yours. What would it mean for you to hear this?"
+        "suggestion": "[Use only personal details that are true and useful here; a brief, honest privacy boundary is also valid.] I am married. I have sometimes spoken too sharply to someone close to me, and I am responsible for trying to put that right. I do not assume my experience is the same as yours. What would it mean for you to hear this?"
       },
       {
         "text": "[Challenging] Do you actually think I can change, or are you saying what therapists say?",
@@ -4314,11 +4314,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] Be honest, do you dread sessions when I come in this armored?",
-        "suggestion": "I do not dread them. I feel alert, engaged, and respectful of the commitment under the armor. You do not have to arrive unarmored for me to want to work with you."
+        "suggestion": "I do not dread them. I feel alert and engaged, and I respect that you come here even with your armor on. You do not have to arrive unarmored for me to want to work with you."
       },
       {
         "text": "[Shaken] My daughter flinched when I raised my voice. I saw it and lowered my voice. I cannot forget that look.",
-        "suggestion": "I feel concerned about what that was like for her, and I want to keep talking with you about it. Her fear matters here without reducing you to that one moment."
+        "suggestion": "I feel concerned about what that was like for her, and I want to keep talking with you about it. I take her reaction seriously without reducing you to that one moment."
       },
       {
         "text": "[Uneasy] Do you actually want to hear the good stuff too? I fixed her bike, and we had a decent afternoon. Doesn't sound like therapy material.",
@@ -4332,11 +4332,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Apologetic] When I say I am resentful, are you judging me for not being kinder?",
-        "suggestion": "I do not judge the resentment. I feel sad about how long you have carried too much alone, and I want that overburdened place to be met rather than corrected."
+        "suggestion": "I do not judge the resentment. I feel sad about how long you have carried too much alone. I want to make room for that burden rather than correct your feeling."
       },
       {
         "text": "[Torn] You probably think I should just toughen up and stop making everything so hard.",
-        "suggestion": "I do not think you should toughen up. I feel compassion for how much you override yourself, and I want that to meet the part that came prepared for criticism."
+        "suggestion": "I do not think you should toughen up. I feel compassion for how much you override yourself. I would like to hear how that comes across when you expected criticism."
       },
       {
         "text": "[Hesitant] Do you ever feel guilty resting, or is that just a me problem?",
@@ -4352,7 +4352,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] Is it okay if I ask for help here without apologizing first?",
-        "suggestion": "Yes, it is okay to ask for help here. I feel glad when you do, and I want that gladness to meet the expectation that asking is too much."
+        "suggestion": "Yes, it is okay to ask for help here. I feel glad when you do. I wonder what it is like to hear that if you expected asking to be too much."
       },
       {
         "text": "[Mistrustful] Do you get tired of me apologizing every time I need something?",
@@ -4402,7 +4402,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] When I ask if you like me, part of me already expects the answer to disappear.",
-        "suggestion": "I do feel warmth and care for you in this therapy relationship, and I am glad you asked directly. That answer has boundaries, and it is real. What happens inside as you hear both?"
+        "suggestion": "I do feel warmth and care for you in this therapy relationship, and I am glad you asked directly. That care is real, and it has boundaries. What happens inside as you hear both?"
       },
       {
         "text": "[Hesitant] Are you disappointed in me, or are you just not saying it?",
@@ -4456,7 +4456,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Dismissive] This is awkward, but do you find me attractive, or do you just see another difficult client?",
-        "suggestion": "I will answer carefully: I can see you as an attractive person, and I am not relating to you romantically or sexually. This is a therapy relationship. I also do not see you as just a difficult client; both boundaries matter here."
+        "suggestion": "I will answer carefully: I can see you as an attractive person, and I am not relating to you romantically or sexually. This is a therapy relationship. I also do not see you as just a difficult client."
       },
       {
         "text": "[Curious] Are you married, and would that make you judge my affair?",
@@ -4514,7 +4514,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Low voice] Are you okay with silence, or does it make you want to fill it?",
-        "suggestion": "I can sit with silence. I often feel close attention in silence, not distance. You can let the silence test that slowly rather than answer right away."
+        "suggestion": "I can sit with silence. I often feel attentive in it, rather than distant. You do not have to answer right away. I want to hear if the silence feels different or unhelpful to you."
       },
       {
         "text": "[Guarded] Would you tell me if you didn't understand what I meant? People nod. Then it's clear they haven't got it.",
