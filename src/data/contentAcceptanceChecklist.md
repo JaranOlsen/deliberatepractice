@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-14-v33
-Generated: 2026-12-14T12:16:59.762Z
+Revision: 2026-12-14-v34
+Generated: 2026-12-14T16:44:10.029Z
 
 ## Gate
-- Approved items: 540/2856
+- Approved items: 468/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
@@ -1297,6 +1297,78 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_self-disclosure_case-marcus_10 (pending): Replace silence testing a claim with an explicit opening for a different or unhelpful client experience. Therapist attention does not establish its impact.
 - dp_self-disclosure_case-marcus_11 (pending): Guarded is wary rather than simply awaiting an answer; preserve honesty about not yet understanding.
 - dp_self-disclosure_case-marcus_12 (pending): Own the visible reaction and caretaking concern without deciding that the room felt less safe for the client. Check the actual background, client purpose, boundaries and room for a different client response.
+- dp_marker-recognition-chairwork_case-sara_01 (pending): Make the chair roles, duration and direct recipient clear in natural Norwegian; the client can choose to try before speaking the criticism.
+- dp_marker-recognition-chairwork_case-sara_02 (pending): Make mental replay and disposable idiomatic; mirror the clients line and explicitly imagine the absent person.
+- dp_marker-recognition-chairwork_case-sara_03 (pending): Keep the actual ceiling/swallowing sequence and clarify both positions before one bounded enactment. Do not require a full dialogue or physical restraint.
+- dp_marker-recognition-chairwork_case-sara_04 (pending): Make harsh case and the accusing-chair label ordinary Norwegian without changing self-attack into an external judgment.
+- dp_marker-recognition-chairwork_case-sara_05 (pending): Mental replay is not a recording; preserve ridiculous and the unexpressed protest without literally landing or swallowing a line.
+- dp_marker-recognition-chairwork_case-sara_06 (pending): Clarify the clients reported way of interrupting missing without scroll-the-feeling-down imagery. Name both chairs before the first enacted movement.
+- dp_marker-recognition-chairwork_case-sara_07 (pending): A blaming voice is not guilt itself. Keep the self-accusation as its message rather than an endorsed fact and identify the recipient.
+- dp_marker-recognition-chairwork_case-sara_08 (pending): Preserve the exact client-owned opening line and an imagined encounter, without requiring actual contact or continuing through throat constriction.
+- dp_marker-recognition-chairwork_case-sara_09 (pending): Needy and mess concern relational need/distress, not material poverty or physical tidiness. The warnings remain predictions, not facts about the date.
+- dp_marker-recognition-chairwork_case-sara_10 (pending): Keep the actual apartment in the clients line and explicitly imagine the other; the first invitation stays bounded.
+- dp_marker-recognition-chairwork_case-sara_12 (pending): Keep the clients wish distinct from an imposed need to disclose or confront; preserve the imagined-other setup and chosen distance.
+- dp_marker-recognition-chairwork_case-michael_02 (pending): Unfinished business is unresolved feeling, not necessarily a confrontation. Preserve every feeling rather than only hurt, with a concrete imagined opening.
+- dp_marker-recognition-chairwork_case-michael_04 (pending): Make snapped natural without implying an added physical act; the attack is a voice rather than a role named as an abstract attack.
+- dp_marker-recognition-chairwork_case-michael_05 (pending): Make the imagined encounter and pacing natural without a promise to maintain a particular amount of emotional contact.
+- dp_marker-recognition-chairwork_case-michael_06 (pending): Reaching for him need not mean actual touch. Confirm possible interruption rather than treating every joke or practical comment as proof of blocked softness.
+- dp_marker-recognition-chairwork_case-michael_08 (pending): Make the attacking-chair label and words continuing inside natural while keeping a clear self-evaluative split and permission.
+- dp_marker-recognition-chairwork_case-michael_10 (pending): Keep do-not-fold wording consistent and show the actual verbal interruption rather than merely explain why the apology is stopped.
+- dp_marker-recognition-chairwork_case-jason_01 (pending): Do not imply ridicule is actually expected from others; the laughter is the clients own prediction. Clarify worrying voice and receiving self.
+- dp_marker-recognition-chairwork_case-jason_02 (pending): The unanswered question remains for the friend; no literal current presence or guaranteed answer is implied.
+- dp_marker-recognition-chairwork_case-jason_04 (pending): Make mental replay explicit; retain the ordinary borrowed creepy as the clients own harsh self-label rather than certify it.
+- dp_marker-recognition-chairwork_case-jason_05 (pending): Do not make the unasked question itself the cause of speaking less or a thing held by classmates; retain unresolved feeling toward others.
+- dp_marker-recognition-chairwork_case-jason_06 (pending): Deflecting a compliment is turning it away, not literally diverting the compliment; keep the clients own shrug and words as the enactment.
+- dp_marker-recognition-chairwork_case-jason_07 (pending): Preserve about-to-go rather than already en route, and make the frightening prediction voice and recipient explicit.
+- dp_marker-recognition-chairwork_case-jason_08 (pending): Hear the self-attacking verdict and its effect without prescribing an unnamed hurt as the receiving feeling.
+- dp_marker-recognition-chairwork_case-jason_09 (pending): Make imagining the absent friend natural; the imagined encounter does not establish his actual answer.
+- dp_marker-recognition-chairwork_case-jason_10 (pending): Preserve professor and enact the clients own gaze rather than seem to ask for physically controlling another persons eyes.
+- dp_marker-recognition-chairwork_case-laura_01 (pending): Do not turn a husband leaving into an unprovided legal divorce; keep the verdict as the clients self-attack.
+- dp_marker-recognition-chairwork_case-laura_02 (pending): Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.
+- dp_marker-recognition-chairwork_case-laura_03 (pending): Keep the possibility of no feeling emerging, rather than implying only a particular feeling is optional. Numbness alone does not establish self-interruption.
+- dp_marker-recognition-chairwork_case-laura_04 (pending): Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.
+- dp_marker-recognition-chairwork_case-laura_05 (pending): Keep rejection as the internal voices prediction rather than imply actual others will choose or reject her.
+- dp_marker-recognition-chairwork_case-laura_06 (pending): Make becoming busy and distant idiomatic without adding physical distance. Retain the explicit no-drinking and no-forced-feeling limits.
+- dp_marker-recognition-chairwork_case-laura_07 (pending): A blaming voice is distinct from guilt or established responsibility. Keep both self-positions and willingness.
+- dp_marker-recognition-chairwork_case-laura_08 (pending): Make the recipient explicitly imagined, with chosen distance and an available stop; no actual contact is required.
+- dp_marker-recognition-chairwork_case-laura_09 (pending): Make the interruption about expressing anger, with a concrete verbal enactment rather than standing-up imagery or only explaining why.
+- dp_marker-recognition-chairwork_case-laura_10 (pending): Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.
+- dp_marker-recognition-chairwork_case-laura_11 (pending): Distinguish tearful eyes from going blank/disconnecting, without requiring more crying or pushing through the stopping.
+- dp_marker-recognition-chairwork_case-carlos_01 (pending): Punching the wall does not establish a hole. Preserve responsibility for frightening behavior without endorsing the global self-condemnation.
+- dp_marker-recognition-chairwork_case-carlos_03 (pending): Enact the actual closing of his own mouth or stopping words, with both roles clear; no full dialogue or restraint of another person is required.
+- dp_marker-recognition-chairwork_case-carlos_05 (pending): Make the imagined recipient and optional first sentence explicit rather than direct a sentence to the actual father.
+- dp_marker-recognition-chairwork_case-carlos_06 (pending): Do not claim the shaking actually stops or becomes invisible. Enact his own facial movement with clear roles and willingness.
+- dp_marker-recognition-chairwork_case-carlos_07 (pending): Keep the feared loss of respect as a prediction and make eye-rolling idiomatic, with the warning voice distinct from the self hearing it.
+- dp_marker-recognition-chairwork_case-carlos_08 (pending): Clarify the receiving chair before the first instruction. A remembered fathers words can function as internal self-attack; do not require empty-chair work or prescribe the receiving sides feeling.
+- dp_marker-recognition-chairwork_case-carlos_09 (pending): Preserve looks-as-if fear as his perception rather than confirm his wifes internal state. Retain responsibility and no obligation for her to soothe him.
+- dp_marker-recognition-chairwork_case-carlos_12 (pending): Preserve the supervisors never-more-than prediction, rather than narrow it to a present label.
+- dp_marker-recognition-chairwork_case-nina_01 (pending): Preserve probably rather than certainly; make sweeter/easier relational and distinguish the accusing voice from guilt itself.
+- dp_marker-recognition-chairwork_case-nina_02 (pending): Make blaming natural and keep the clients wish, imagined recipient and one bounded first line.
+- dp_marker-recognition-chairwork_case-nina_03 (pending): Clarify both chair roles before enacting the stopping message, without making a full task or later resolution mandatory.
+- dp_marker-recognition-chairwork_case-nina_04 (pending): Make the good-mother rule ordinary Norwegian and distinguish exhaustion/need for rest from sleepiness.
+- dp_marker-recognition-chairwork_case-nina_06 (pending): Preserve asking what people want for dinner rather than moving to dinner itself; the first enacted step is her own smile/question.
+- dp_marker-recognition-chairwork_case-nina_07 (pending): Anchor the self-attack to the reported dinner trigger rather than impose a wider theory of worth or invent a particular long day.
+- dp_marker-recognition-chairwork_case-nina_08 (pending): Distinguish apologies from excuses while retaining the imagined recipient and no obligation to confront the actual ex.
+- dp_marker-recognition-chairwork_case-nina_09 (pending): Make holding a no idiomatic while retaining both positions and the enacted explaining sequence.
+- dp_marker-recognition-chairwork_case-nina_11 (pending): She was about to express anger, not necessarily just beginning to feel it. Preserve the actual sequence and optional verbal first step.
+- dp_marker-recognition-chairwork_case-aisha_01 (pending): Clarify both positions before a bounded prediction; imagined replacement remains worry content, not an established event.
+- dp_marker-recognition-chairwork_case-aisha_04 (pending): Do not assert an unseen controlling intention. Stay with the reported safer-than-waiting experience and clarify both roles before one self-attacking sentence.
+- dp_marker-recognition-chairwork_case-aisha_05 (pending): Keep the clients wish distinct from a therapist-imposed need to confront or disclose; retain chosen distance and a single imagined first line.
+- dp_marker-recognition-chairwork_case-aisha_06 (pending): Enact the actual stopping words rather than only explain their purpose, without directing accusations at an actual person in the room.
+- dp_marker-recognition-chairwork_case-aisha_07 (pending): Preserve the clients if rather than assert a particular unanswered message occurred. Keep the therapeutic relationship and reply expectations open for discussion.
+- dp_marker-recognition-chairwork_case-aisha_08 (pending): Replace feet-in-the-room imagery with present-room orientation and actual choice, including stopping. Make the recipient explicitly imagined; do not confirm the feared laughter.
+- dp_marker-recognition-chairwork_case-aisha_09 (pending): Do not imply actual others will reject the longing; clarify both self-positions before the first attacking sentence.
+- dp_marker-recognition-chairwork_case-david_01 (pending): Make ordinary and abandonment idiomatic while keeping their connection inside the harsh demand, not an established fact.
+- dp_marker-recognition-chairwork_case-david_02 (pending): Distinguish a harsh blaming voice from guilt itself; preserve the clients own verdict and both chair positions.
+- dp_marker-recognition-chairwork_case-david_05 (pending): Make the other explicitly imagined and the next question the clients choice, without treating it as an autonomous question that must emerge.
+- dp_marker-recognition-chairwork_case-david_08 (pending): Make the encounter explicitly imagined and the first line bounded, without requiring a defense-free or complete process.
+- dp_marker-recognition-chairwork_case-david_12 (pending): Make precise delivery speakable as a stage direction rather than an adverb labeling the whole statement.
+- dp_marker-recognition-chairwork_case-marcus_01 (pending): Make damage emotional rather than imply physical injuries; keep understanding the fathers past distinct from excusing violence. Explicitly imagine the father.
+- dp_marker-recognition-chairwork_case-marcus_02 (pending): Blame is an accusing self-voice, not established childhood responsibility. Preserve choice, an available stop and no replay of the event.
+- dp_marker-recognition-chairwork_case-marcus_05 (pending): Make the absent foster mother explicitly imagined and slow pacing idiomatic; the exercise does not promise her actual answer.
+- dp_marker-recognition-chairwork_case-marcus_06 (pending): Keep the inner hand as the clients image, not a literal action or inferred motive. Do not require the shaking side to speak next.
+- dp_marker-recognition-chairwork_case-marcus_08 (pending): Replace grounded shorthand with present-room orientation, choice and explicit imagination. Keep the clients wish rather than impose a need to confront.
+- dp_marker-recognition-chairwork_case-marcus_09 (pending): Make stopping requests for help concrete and avoid labeling the person needy; preserve the clients actual need and no pushed answer.
 - dp_alliance-repair_case-sara_12 (pending): Does the therapist check possible quiet compliance without treating a rupture as established or pushing ahead with the task?
 - dp_empathic-refocusing_case-sara_03 (pending): Do not amplify how much she wanted it or prescribe a later shared explanation of his reasons. Independent clinical approval remains pending.
 - dp_empathic-refocusing_case-sara_05 (pending): Do not endorse just a date as objective minimization, equate a forgotten date with forgetting her, or require comparison to stop first. Independent clinical approval remains pending.

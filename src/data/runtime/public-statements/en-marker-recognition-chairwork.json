@@ -3,7 +3,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -15,7 +15,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -27,19 +27,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] When I start to cry, I swallow hard and stare at the ceiling until it passes. Then the voice comes in: Stop making a scene, nobody wants to deal with this again.",
-      "suggestion": "The tears start to come, and then another side swallows them and calls them a scene. Would you try showing that stopping process from this chair: swallow, look away, and tell her not to cry? Then we will move to the tearful side and let it answer briefly."
+      "suggestion": "The tears start, and you swallow and look at the ceiling until they pass. Would you explore that with two chairs? If you want to try, use this chair for the stopping side and imagine your tearful self in the other. Start by showing the swallowing and looking up, only as much as you choose."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -51,31 +51,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Angry] I still replay lunch with my friend, when she said maybe I should just move on. I smiled like I understood, but inside I wanted to say, Stop rushing me, you are making me feel ridiculous for still loving him.",
-      "suggestion": "There is a protest to your friend that never got a place to land. If you are willing, let's put her in the empty chair and begin with the line you swallowed at lunch: 'Stop rushing me.' Then we will pause and see what comes next."
+      "suggestion": "There is a protest you did not get to express to your friend. If you are willing, imagine her in the empty chair and begin with the line you held back at lunch: “Stop rushing me.” Then we can pause and see what comes next."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Softly] When I start to miss him, I grab my phone and scroll until the feeling goes flat. My thumb just keeps moving, and by the time I look up I can tell myself it was not that important.",
-      "suggestion": "The phone becomes the way the missing gets flattened before it can speak. Could we set up two chairs for that? From this chair, show how you scroll the feeling down; then we will move to the missing side and let it say a few words."
+      "suggestion": "Scrolling makes you less aware of how much you miss him. Would you try two chairs to see how that happens? If you agree, use this chair for the side scrolling and picture the side missing him in the other. Begin by showing the scrolling movement; we can pause there."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -87,7 +87,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -99,7 +99,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -111,19 +111,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] I still want to tell him, You got to leave, but I had to stay in the apartment with every memory.",
-      "suggestion": "That line belongs directly with him. If you are willing, let's bring him into the empty chair and say it to him once: 'You got to leave, but I had to stay with every memory.' Then we pause before adding anything more."
+      "suggestion": "That is something you want to say directly to him. If you are willing, imagine him in the empty chair and say it once: “You got to leave, but I had to stay in the apartment with every memory.” Then we pause before adding anything more."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -135,21 +135,21 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
       "text": "[Quietly angry] He said we'd talk properly about the breakup. Then he sent a message about collecting his things. I keep rehearsing what I never got to say.",
-      "suggestion": "There's something you still need to say to him about how he left. Would it help to try saying it to him here, using that empty chair? If you want to try, picture him there, at a distance that feels right. Begin with 'When you sent that message instead of talking to me…' and tell him what that was like for you."
+      "suggestion": "There is something you still want to say to him about how he left. Would it help to try saying it to him here, using that empty chair? If you want to try, picture him there, at a distance that feels right. Begin with “When you sent that message instead of talking to me…” and tell him what that was like for you."
     }
   ],
   "case-michael": [
     {
       "id": "dp_marker-recognition-chairwork_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -161,19 +161,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] I still want to tell my father what it cost me when he called every feeling weakness.",
-      "suggestion": "That points to unfinished business with your father. If you are willing, put him in this chair and tell him what it cost you to have hurt treated as weakness. I will keep it structured and brief."
+      "suggestion": "There is still something you want to tell your father about what this cost you. If you want to try, imagine him in the empty chair and begin with “When you called every feeling weakness…” Tell him a little about what it cost you; we can pause after one sentence."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -185,7 +185,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -197,7 +197,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -209,19 +209,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Tense] When my wife reaches for me after a fight, I make a joke or start talking about what needs fixing.",
-      "suggestion": "The joke and the fixing pull you away just as softness comes close. Would you try two chairs to see how you turn away? If you agree, picture the softer side of yourself opposite and show how you steer him into joking or fixing; then we will move to the softer side and let it answer."
+      "suggestion": "When she reaches for you, you joke or turn to fixing. Could that be stopping a feeling or wish? If that fits and you want to explore it, use this chair for the stopping side and imagine yourself receiving her reach in the other. Begin by showing how you turn toward joking or fixing."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -233,7 +233,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -245,7 +245,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -257,19 +257,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Tense] I start to say sorry, and then a voice says, Do not fold. It tells me that if I soften first, my wife wins and I lose the last bit of respect I have. So I swallow the apology and talk about what she did instead.",
-      "suggestion": "The 'do not fold' voice stops the apology by making repair feel like defeat. Would you try two chairs to hear that voice and the side wanting to repair? If you agree, start as the 'do not fold' voice and tell the other side why he must swallow the apology. Then we will move to the side that wanted to repair and hear what gets blocked."
+      "suggestion": "The “do not fold” voice stops the apology by making repair feel like defeat. Would you try two chairs to explore that? If you agree, use this chair for the stopping voice and imagine the side wanting to repair in the other. Begin by saying “do not fold” to him as you do when you hold the apology back."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -281,7 +281,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -295,31 +295,31 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] I tell myself to keep my head down, because if people really see me they will laugh. In seminars I can feel the warning start before I speak: stay small, do not give them anything to notice.",
-      "suggestion": "That warning voice hides you before anyone has a chance to laugh. Would it be okay to give the warning one chair and the exposed side the other? Start as the warning and tell him, 'stay small; don't give them anything to notice.'"
+      "suggestion": "You warn yourself to stay out of view, with a prediction that people will laugh. Would you try giving the warning voice one chair and the side hearing it the other? If you want to try, begin as the warning voice and tell yourself in the other chair, “stay small; do not give them anything to notice.”"
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] I still wonder what I would say to that friend from school who just stopped talking to me. One week we sat together at lunch, and then he looked past me like I was not there. I never asked why.",
-      "suggestion": "That friend is still sitting across from you in the unanswered lunchroom moment. If you are willing, let's put him in the empty chair and begin with the question you never asked: 'Why did you stop talking to me?' We will keep it to a few lines at a time."
+      "suggestion": "You still have a question you never asked that friend. If you are willing, imagine him in the empty chair and begin with “Why did you stop talking to me?” We can keep it to a few sentences at a time."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -331,7 +331,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -343,19 +343,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] I still remember the table in middle school where those kids laughed every time I talked. I want to ask them, What was so funny about me? I never asked; I just learned to speak less.",
-      "suggestion": "Those classmates still hold the question that made you speak less. If you are willing, let's place them in the empty chair and ask it directly, slowly: 'What was so funny about me?' Then we pause before you add anything more."
+      "suggestion": "There is still a question you want to ask those classmates about their laughter. If you are willing, imagine them in the empty chair and ask it directly, slowly: “What was so funny about me?” Then we can pause before you add anything more."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -367,7 +367,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -379,19 +379,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] When I do not get invited, I tell myself nobody wanted me there anyway. Then I act like I did not care, but inside I keep saying, See, this is what happens when people have a choice about you.",
-      "suggestion": "Not being invited turns into an internal verdict before the hurt can speak. Can we put the verdict voice in one chair and the hurt side in the other? From this chair, say, 'this is what happens when people have a choice about you'; then we will switch so the hurt side can answer."
+      "suggestion": "Not being invited brings a harsh internal verdict about you. Would you use two chairs to hear that verdict and its effect? If you want to, use this chair for the judging voice and imagine yourself hearing it in the other. Begin by saying “this is what happens when people have a choice about you” directly to him."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -403,19 +403,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] When I want to ask a question in class, I stare at my notes until the chance passes. I know the question is probably normal, but I make myself look busy until the professor moves on.",
-      "suggestion": "Looking busy stops the question from being asked. Would you try two chairs to see how you do that? If you want to, use this chair for the side keeping you silent and picture yourself wanting to ask in the other. Show how you keep his eyes on the notes, or tell him not to look up. Then we can switch and hear what that is like for him."
+      "suggestion": "Looking busy stops the question from being asked. Would you try two chairs to see how you do that? If you want to, use this chair for the stopping side and picture yourself wanting to ask in the other. Begin by showing how you keep your own eyes on the notes. Then we can hear how that is for the side wanting to ask."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -427,7 +427,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v33",
+      "revision": "2026-12-14-v34",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",

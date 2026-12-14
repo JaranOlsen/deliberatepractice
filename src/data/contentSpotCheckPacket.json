@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:16:59.761Z",
-  "revision": "2026-12-14-v33",
+  "generatedAt": "2026-12-14T16:44:10.028Z",
+  "revision": "2026-12-14-v34",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -26661,6 +26661,1530 @@
       }
     },
     {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the chair roles, duration and direct recipient clear in natural Norwegian; the client can choose to try before speaking the criticism.",
+      "id": "dp_marker-recognition-chairwork_case-sara_01",
+      "order": 1,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] I keep telling myself that if I were stronger, I would be over him by now. It comes at night when I miss him: normal people move on, you are pathetic for still needing someone who left.",
+        "response": "There is a demanding voice here calling the grief pathetic. Can we give that voice this chair and the hurting side the other chair for a few minutes? Sit here as the demanding voice and say the lines directly; then we will move to the side that still misses him and hear what it is like to receive them."
+      },
+      "no": {
+        "statement": "[Lavmælt] Jeg sier til meg selv at hvis jeg bare var sterkere, ville jeg vært over ham nå. Det kommer om natten når jeg savner ham: Normale mennesker går videre, du er patetisk som fortsatt trenger noen som dro.",
+        "response": "Her er det en streng stemme som kaller sorgen patetisk. Kan vi gi den stemmen denne stolen og siden som har det vondt den andre stolen i noen minutter? Hvis du vil prøve, sitt her som den strenge stemmen og si setningene direkte til deg selv i den andre stolen. Så kan vi flytte til siden som fortsatt savner ham og høre hvordan det er å få dem rettet mot seg."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make mental replay and disposable idiomatic; mirror the clients line and explicitly imagine the absent person.",
+      "id": "dp_marker-recognition-chairwork_case-sara_02",
+      "order": 2,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry] I keep replaying what I wish I had said when he left. He packed so calmly, like I was already in the past, and I froze. Later I kept hearing: You made me feel disposable.",
+        "response": "There is something still unsaid to him about being treated as disposable. If you are willing, let's bring him into the empty chair and start with that one line: 'You made me feel disposable.' We will keep it to one or two lines at a time."
+      },
+      "no": {
+        "statement": "[Sint] Jeg går stadig gjennom det jeg skulle ønske jeg hadde sagt da han dro. Han pakket så rolig, som om jeg allerede var fortid, og jeg stivnet. Etterpå hørte jeg stadig: «Du fikk meg til å føle meg som noe du bare kunne kvitte deg med.»",
+        "response": "Det er noe du fortsatt ikke har sagt til ham om å bli behandlet som noe han bare kunne kvitte seg med. Hvis du vil, kan du se ham for deg i den tomme stolen og begynne med: «Du fikk meg til å føle meg som noe du bare kunne kvitte deg med.» Vi holder det til én eller to setninger om gangen."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep the actual ceiling/swallowing sequence and clarify both positions before one bounded enactment. Do not require a full dialogue or physical restraint.",
+      "id": "dp_marker-recognition-chairwork_case-sara_03",
+      "order": 3,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] When I start to cry, I swallow hard and stare at the ceiling until it passes. Then the voice comes in: Stop making a scene, nobody wants to deal with this again.",
+        "response": "The tears start, and you swallow and look at the ceiling until they pass. Would you explore that with two chairs? If you want to try, use this chair for the stopping side and imagine your tearful self in the other. Start by showing the swallowing and looking up, only as much as you choose."
+      },
+      "no": {
+        "statement": "[Flau] Når jeg begynner å gråte, svelger jeg hardt og stirrer opp i taket til det går over. Så kommer stemmen: Slutt å lage en scene, ingen orker dette igjen.",
+        "response": "Tårene begynner å komme, og du svelger og ser opp i taket til det går over. Vil du utforske det med to stoler? Hvis du vil prøve, bruk denne stolen til siden som stopper gråten, og se for deg deg selv med tårene i den andre. Begynn med å vise hvordan du svelger og ser opp, bare så mye som du selv ønsker."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make harsh case and the accusing-chair label ordinary Norwegian without changing self-attack into an external judgment.",
+      "id": "dp_marker-recognition-chairwork_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I look at old pictures and tell myself I was too clingy, too dramatic, too much. I zoom in on my own face and make a whole case that he left because loving me became exhausting.",
+        "response": "That photo review turns into a harsh case against the part of you that wanted closeness. Would it be okay to give that prosecuting voice one chair and the part that wanted love the other? Start in the prosecuting chair and say the charge directly: 'you were too clingy, too dramatic, too much.' Then we will move to the part hearing it."
+      },
+      "no": {
+        "statement": "[Flau] Jeg ser på gamle bilder og sier til meg selv at jeg var for klengete, for dramatisk, for mye. Jeg zoomer inn på mitt eget ansikt og bygger en hel sak for at han dro fordi det ble utmattende å elske meg.",
+        "response": "Gjennomgangen av bildene blir til en hard anklage mot den siden av deg som ønsket nærhet. Er det greit å gi den anklagende stemmen én stol og siden som ønsket kjærlighet den andre? Hvis du vil prøve, begynn i stolen til den anklagende stemmen og si ordene direkte til deg selv i den andre: «Du var for klengete, for dramatisk, for mye.» Så kan vi flytte til siden som hører det."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Mental replay is not a recording; preserve ridiculous and the unexpressed protest without literally landing or swallowing a line.",
+      "id": "dp_marker-recognition-chairwork_case-sara_05",
+      "order": 5,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry] I still replay lunch with my friend, when she said maybe I should just move on. I smiled like I understood, but inside I wanted to say, Stop rushing me, you are making me feel ridiculous for still loving him.",
+        "response": "There is a protest you did not get to express to your friend. If you are willing, imagine her in the empty chair and begin with the line you held back at lunch: “Stop rushing me.” Then we can pause and see what comes next."
+      },
+      "no": {
+        "statement": "[Sint] Jeg går fortsatt gjennom lunsjen med venninnen min, da hun sa at jeg kanskje bare burde gå videre. Jeg smilte som om jeg forsto, men inni meg ville jeg si: Slutt å skynde på meg, du får meg til å føle meg latterlig fordi jeg fortsatt elsker ham.",
+        "response": "Det er en protest du ikke fikk uttrykt til venninnen din. Hvis du vil, se henne for deg i den tomme stolen og begynn med setningen du holdt tilbake i lunsjen: «Slutt å skynde på meg.» Så kan vi stoppe og se hva som kommer videre."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Clarify the clients reported way of interrupting missing without scroll-the-feeling-down imagery. Name both chairs before the first enacted movement.",
+      "id": "dp_marker-recognition-chairwork_case-sara_06",
+      "order": 6,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] When I start to miss him, I grab my phone and scroll until the feeling goes flat. My thumb just keeps moving, and by the time I look up I can tell myself it was not that important.",
+        "response": "Scrolling makes you less aware of how much you miss him. Would you try two chairs to see how that happens? If you agree, use this chair for the side scrolling and picture the side missing him in the other. Begin by showing the scrolling movement; we can pause there."
+      },
+      "no": {
+        "statement": "[Lavmælt] Når jeg begynner å savne ham, tar jeg telefonen og scroller til følelsen blir flat. Tommelen bare fortsetter, og når jeg ser opp igjen, kan jeg si til meg selv at det ikke var så viktig.",
+        "response": "Når du scroller, blir savnet mindre merkbart. Vil du prøve to stoler for å undersøke hvordan det skjer? Hvis du vil, bruk denne stolen til siden som scroller, og se for deg siden som savner ham i den andre. Begynn med å vise bevegelsen; vi kan stoppe der."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "A blaming voice is not guilt itself. Keep the self-accusation as its message rather than an endorsed fact and identify the recipient.",
+      "id": "dp_marker-recognition-chairwork_case-sara_07",
+      "order": 7,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I keep thinking I ruined the relationship by asking for too much. I replay the night he said he needed space, and then I hear myself saying, You pushed too hard, you should have been easier to love.",
+        "response": "A blaming voice is making your need for closeness into proof that you ruined things. Could we give that blaming voice this chair and the needing side the other? Start as the blame and tell her, 'you pushed too hard; you should have been easier to love.' Then we will move to the needing side."
+      },
+      "no": {
+        "statement": "[På gråten] Jeg tenker stadig at jeg ødela forholdet ved å be om for mye. Jeg går gjennom kvelden da han sa at han trengte avstand, og så hører jeg meg selv si: Du presset for hardt, du burde vært lettere å elske.",
+        "response": "En stemme som legger skylden på deg, gjør behovet for nærhet til bevis på at du ødela forholdet. Kan vi gi den stemmen denne stolen og siden som trenger nærhet den andre? Hvis du vil prøve, begynn som stemmen som legger skylden på deg, og si til deg selv i den andre stolen: «Du presset for hardt; du burde vært lettere å elske.» Så kan vi flytte til siden som trenger nærhet."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Preserve the exact client-owned opening line and an imagined encounter, without requiring actual contact or continuing through throat constriction.",
+      "id": "dp_marker-recognition-chairwork_case-sara_08",
+      "order": 8,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] I imagine telling him, You left me alone with all of this, and then I stop myself. My throat closes and I think, Do not send that, do not be pathetic, he already chose to go.",
+        "response": "There are words you have not been able to say to him. Would you like to try one sentence with him imagined in the empty chair? If you choose to try, begin with 'You left me alone with all of this,' and we can stop if your throat begins to close."
+      },
+      "no": {
+        "statement": "[Nølende] Jeg ser for meg at jeg sier til ham: «Du lot meg være alene med alt dette», og så stopper jeg meg selv. Halsen lukker seg, og jeg tenker: Ikke send det, ikke vær patetisk, han har allerede valgt å gå.",
+        "response": "Det er ord du ikke har fått sagt til ham. Vil du prøve én setning mens du ser ham for deg i den tomme stolen? Hvis du vil prøve, begynn med: «Du lot meg være alene med alt dette». Vi kan stoppe hvis halsen begynner å snøre seg."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Needy and mess concern relational need/distress, not material poverty or physical tidiness. The warnings remain predictions, not facts about the date.",
+      "id": "dp_marker-recognition-chairwork_case-sara_09",
+      "order": 9,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious] Before a date, I picture him noticing every needy thing about me. I hear, Do not relax, do not text too soon, do not let him see the mess. If he sees it, he will leave too.",
+        "response": "The rules and predictions frighten you before the date happens. Would you try two chairs to hear how that happens? If you want to, sit here as the voice giving the warnings and picture yourself in the other chair. Tell her the first rule or prediction; then we can hear how it affects her."
+      },
+      "no": {
+        "statement": "[Engstelig] Før en date ser jeg for meg at han legger merke til alle tegn på at jeg trenger andre. Jeg hører: Ikke slapp av, ikke send melding for fort, ikke la ham se kaoset. Hvis han ser det, går han også.",
+        "response": "Reglene og spådommene skremmer deg før daten skjer. Vil du prøve to stoler for å høre hvordan det skjer? Hvis du vil, sitt her som stemmen som advarer, og se deg selv for deg i den andre stolen. Si den første regelen eller spådommen til henne; så kan vi høre hvordan den virker på henne."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep the actual apartment in the clients line and explicitly imagine the other; the first invitation stays bounded.",
+      "id": "dp_marker-recognition-chairwork_case-sara_10",
+      "order": 10,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I still want to tell him, You got to leave, but I had to stay in the apartment with every memory.",
+        "response": "That is something you want to say directly to him. If you are willing, imagine him in the empty chair and say it once: “You got to leave, but I had to stay in the apartment with every memory.” Then we pause before adding anything more."
+      },
+      "no": {
+        "statement": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.»",
+        "response": "Den setningen ønsker du å si direkte til ham. Hvis du vil, kan du se ham for deg i den tomme stolen og si den én gang: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Så stopper vi før vi legger til noe mer."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep the clients wish distinct from an imposed need to disclose or confront; preserve the imagined-other setup and chosen distance.",
+      "id": "dp_marker-recognition-chairwork_case-sara_12",
+      "order": 12,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly angry] He said we'd talk properly about the breakup. Then he sent a message about collecting his things. I keep rehearsing what I never got to say.",
+        "response": "There is something you still want to say to him about how he left. Would it help to try saying it to him here, using that empty chair? If you want to try, picture him there, at a distance that feels right. Begin with “When you sent that message instead of talking to me…” and tell him what that was like for you."
+      },
+      "no": {
+        "statement": "[Sint, med lav stemme] Han sa at vi skulle snakke ordentlig om bruddet. Så sendte han en melding om å hente tingene sine. Jeg øver stadig på det jeg aldri fikk sagt.",
+        "response": "Det er noe du fortsatt vil si til ham om måten han gikk på. Vil du prøve å si det til ham her, med den tomme stolen? Hvis du vil prøve, se ham for deg der, på en avstand som kjennes riktig. Begynn med «Da du sendte den meldingen i stedet for å snakke med meg …» og fortell ham hvordan det var for deg."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Unfinished business is unresolved feeling, not necessarily a confrontation. Preserve every feeling rather than only hurt, with a concrete imagined opening.",
+      "id": "dp_marker-recognition-chairwork_case-michael_02",
+      "order": 2,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] I still want to tell my father what it cost me when he called every feeling weakness.",
+        "response": "There is still something you want to tell your father about what this cost you. If you want to try, imagine him in the empty chair and begin with “When you called every feeling weakness…” Tell him a little about what it cost you; we can pause after one sentence."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Jeg vil fortsatt fortelle faren min hva det kostet meg at han kalte hver følelse for svakhet.",
+        "response": "Det er fortsatt noe du vil si til faren din om hva dette kostet deg. Hvis du vil prøve, se ham for deg i den tomme stolen og begynn med «Da du kalte hver følelse for svakhet …». Fortell ham litt om hva det kostet deg; vi kan stoppe etter én setning."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make snapped natural without implying an added physical act; the attack is a voice rather than a role named as an abstract attack.",
+      "id": "dp_marker-recognition-chairwork_case-michael_04",
+      "order": 4,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] After I snap, everyone gets quiet, and later I sit in the car calling myself an idiot for losing control again. I do not say it out loud at home, but the words keep going: You are just like him, you never learn.",
+        "response": "That car scene turns into an internal attack that leaves you alone with shame. Can we put the attacking voice in one chair and the part that snapped in the other? Start as the attack and say, 'you are just like him; you never learn,' directly to him. Then we will move to the side receiving it."
+      },
+      "no": {
+        "statement": "[Skamfull] Etter at jeg har glefset til noen, blir alle stille, og senere sitter jeg i bilen og kaller meg idiot for å ha mistet kontrollen igjen. Jeg sier det ikke høyt hjemme, men ordene fortsetter: Du er akkurat som ham, du lærer aldri.",
+        "response": "Scenen i bilen blir til et indre angrep som lar deg sitte alene med skam. Kan vi sette den angripende stemmen i én stol og siden som får kritikken rettet mot seg i den andre? Hvis du vil prøve, begynn som den angripende stemmen og si direkte til deg selv i den andre stolen: «Du er akkurat som ham; du lærer aldri.» Så kan vi flytte til siden som får det rettet mot seg."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the imagined encounter and pacing natural without a promise to maintain a particular amount of emotional contact.",
+      "id": "dp_marker-recognition-chairwork_case-michael_05",
+      "order": 5,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] I keep imagining my father sitting there with that look on his face after I brought home another trophy. I want to tell him, Nothing I did was ever enough for you, and I am tired of still trying to win.",
+        "response": "There is still a direct protest to your father about never measuring up. If you are willing, let's place him in the empty chair and begin with one line: 'Nothing I did was ever enough for you.' We will keep enough contact with the anger and hurt to continue slowly."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Jeg ser stadig for meg faren min sitte der med det blikket etter at jeg kom hjem med enda et trofé. Jeg vil si til ham: «Ingenting jeg gjorde var noen gang nok for deg, og jeg er lei av fortsatt å prøve å vinne.»",
+        "response": "Det er fortsatt en direkte protest til faren din om aldri å være nok. Hvis du vil, se ham for deg i den tomme stolen og begynn med én setning: «Ingenting jeg gjorde var noen gang nok for deg.» Vi kan ta det langsomt og legge merke til både sinnet og det som gjør vondt."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Reaching for him need not mean actual touch. Confirm possible interruption rather than treating every joke or practical comment as proof of blocked softness.",
+      "id": "dp_marker-recognition-chairwork_case-michael_06",
+      "order": 6,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When my wife reaches for me after a fight, I make a joke or start talking about what needs fixing.",
+        "response": "When she reaches for you, you joke or turn to fixing. Could that be stopping a feeling or wish? If that fits and you want to explore it, use this chair for the stopping side and imagine yourself receiving her reach in the other. Begin by showing how you turn toward joking or fixing."
+      },
+      "no": {
+        "statement": "[Anspent] Når kona mi søker kontakt med meg etter en krangel, spøker jeg eller begynner å snakke om det som må fikses.",
+        "response": "Når hun søker kontakt, spøker du eller snakker om det som må fikses. Kan det stoppe en følelse eller et ønske? Hvis det passer og du vil undersøke det, bruk denne stolen til siden som stopper, og se for deg deg selv som tar imot kontakten hennes i den andre. Begynn med å vise hvordan du vender deg mot spøk eller fiksing."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the attacking-chair label and words continuing inside natural while keeping a clear self-evaluative split and permission.",
+      "id": "dp_marker-recognition-chairwork_case-michael_08",
+      "order": 8,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [
+        "substance_use"
+      ],
+      "en": {
+        "statement": "[Ashamed] The morning after I drink too much, I sit on the edge of the bed and the attack starts before I even remember everything. Pathetic. Weak. Same useless man, just pretending he has control.",
+        "response": "That morning-after attack is very direct: pathetic, weak, useless. Can we put that attacking voice in one chair and the ashamed side in the other? Start from the attack chair and say those words to him, so we can hear their impact rather than leave them running inside."
+      },
+      "no": {
+        "statement": "[Skamfull] Morgenen etter at jeg har drukket for mye, sitter jeg på sengekanten, og angrepet starter før jeg engang husker alt. Patetisk. Svak. Samme ubrukelige mann, bare med en fasade av kontroll.",
+        "response": "Angrepet morgenen etter er veldig direkte: patetisk, svak, ubrukelig. Kan vi sette den angripende stemmen i én stol og den skamfulle siden i den andre? Hvis du vil prøve, begynn i stolen til den angripende stemmen og si ordene til deg selv i den andre. Da kan vi høre hvordan de virker, i stedet for at de bare fortsetter å gå i hodet ditt."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep do-not-fold wording consistent and show the actual verbal interruption rather than merely explain why the apology is stopped.",
+      "id": "dp_marker-recognition-chairwork_case-michael_10",
+      "order": 10,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] I start to say sorry, and then a voice says, Do not fold. It tells me that if I soften first, my wife wins and I lose the last bit of respect I have. So I swallow the apology and talk about what she did instead.",
+        "response": "The “do not fold” voice stops the apology by making repair feel like defeat. Would you try two chairs to explore that? If you agree, use this chair for the stopping voice and imagine the side wanting to repair in the other. Begin by saying “do not fold” to him as you do when you hold the apology back."
+      },
+      "no": {
+        "statement": "[Anspent] Jeg begynner å si unnskyld, og så sier en stemme: «Ikke gi etter.» Den sier at hvis jeg mykner først, vinner kona mi, og jeg mister den siste respekten jeg har. Så svelger jeg unnskyldningen og begynner å snakke om det hun gjorde i stedet.",
+        "response": "«Ikke gi etter»-stemmen får det å si unnskyld til å kjennes som nederlag. Vil du prøve to stoler for å undersøke hvordan den stopper deg? Hvis du vil, bruk denne stolen til stemmen som stopper, og se for deg siden som vil gjøre det godt igjen i den andre. Begynn med å si «ikke gi etter» til ham, slik du gjør når du holder unnskyldningen tilbake."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Do not imply ridicule is actually expected from others; the laughter is the clients own prediction. Clarify worrying voice and receiving self.",
+      "id": "dp_marker-recognition-chairwork_case-jason_01",
+      "order": 1,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I tell myself to keep my head down, because if people really see me they will laugh. In seminars I can feel the warning start before I speak: stay small, do not give them anything to notice.",
+        "response": "You warn yourself to stay out of view, with a prediction that people will laugh. Would you try giving the warning voice one chair and the side hearing it the other? If you want to try, begin as the warning voice and tell yourself in the other chair, “stay small; do not give them anything to notice.”"
+      },
+      "no": {
+        "statement": "[Lavmælt] Jeg sier til meg selv at jeg må holde hodet nede, for hvis folk virkelig ser meg, kommer de til å le. I seminarer kjenner jeg advarselen starte før jeg sier noe: Hold deg i bakgrunnen, ikke gi dem noe å legge merke til.",
+        "response": "Du advarer deg selv mot å bli synlig, med en forestilling om at folk vil le. Vil du prøve å gi stemmen som advarer én stol og siden av deg som hører den, den andre? Hvis du vil prøve, begynn som stemmen som advarer, og si til deg selv i den andre stolen: «Hold deg i bakgrunnen; ikke gi dem noe å legge merke til.»"
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "The unanswered question remains for the friend; no literal current presence or guaranteed answer is implied.",
+      "id": "dp_marker-recognition-chairwork_case-jason_02",
+      "order": 2,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] I still wonder what I would say to that friend from school who just stopped talking to me. One week we sat together at lunch, and then he looked past me like I was not there. I never asked why.",
+        "response": "You still have a question you never asked that friend. If you are willing, imagine him in the empty chair and begin with “Why did you stop talking to me?” We can keep it to a few sentences at a time."
+      },
+      "no": {
+        "statement": "[Nølende] Jeg lurer fortsatt på hva jeg ville sagt til den vennen fra skolen som bare sluttet å snakke med meg. Den ene uken satt vi sammen i lunsjen, og så så han forbi meg som om jeg ikke var der. Jeg spurte aldri hvorfor.",
+        "response": "Du har fortsatt et spørsmål du aldri stilte den vennen. Hvis du vil, se ham for deg i den tomme stolen og begynn med «Hvorfor sluttet du å snakke med meg?» Vi kan ta noen få setninger om gangen."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make mental replay explicit; retain the ordinary borrowed creepy as the clients own harsh self-label rather than certify it.",
+      "id": "dp_marker-recognition-chairwork_case-jason_04",
+      "order": 4,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] After I say hello awkwardly, I replay it for hours and call myself creepy. It is not just, That was awkward. It becomes, People can tell there is something off about you, and now they know to stay away.",
+        "response": "One awkward hello becomes a voice making a whole verdict about you. Can we give that verdict-making voice one chair and the embarrassed side the other? Start here and say the line directly: 'People can tell there is something off about you.' Then we will switch to the side that only tried to say hello."
+      },
+      "no": {
+        "statement": "[Skamfull] Etter at jeg sier hei på en klein måte, går jeg gjennom det i hodet i timevis og kaller meg creepy. Det er ikke bare: Det var kleint. Det blir til: Folk merker at det er noe rart med deg, og nå vet de at de bør holde avstand.",
+        "response": "Én klein hilsen blir til en stemme som avsier en hel dom over deg. Kan vi gi den dømmende stemmen én stol og den flaue siden den andre? Start her og si linjen direkte: «Folk merker at det er noe rart med deg.» Så bytter vi til siden som bare prøvde å si hei."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Do not make the unasked question itself the cause of speaking less or a thing held by classmates; retain unresolved feeling toward others.",
+      "id": "dp_marker-recognition-chairwork_case-jason_05",
+      "order": 5,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] I still remember the table in middle school where those kids laughed every time I talked. I want to ask them, What was so funny about me? I never asked; I just learned to speak less.",
+        "response": "There is still a question you want to ask those classmates about their laughter. If you are willing, imagine them in the empty chair and ask it directly, slowly: “What was so funny about me?” Then we can pause before you add anything more."
+      },
+      "no": {
+        "statement": "[Lavmælt] Jeg husker fortsatt bordet på ungdomsskolen der de barna lo hver gang jeg snakket. Jeg vil spørre dem: Hva var det som var så morsomt med meg? Jeg spurte aldri; jeg lærte bare å snakke mindre.",
+        "response": "Det er fortsatt et spørsmål du vil stille de klassekameratene om latteren deres. Hvis du vil, se dem for deg i den tomme stolen og spør direkte, langsomt: «Hva var det som var så morsomt med meg?» Så kan vi stoppe før du legger til mer."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Deflecting a compliment is turning it away, not literally diverting the compliment; keep the clients own shrug and words as the enactment.",
+      "id": "dp_marker-recognition-chairwork_case-jason_06",
+      "order": 6,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] When someone compliments me, I shrug and point out the awkward part before they can. It is like I have to get there first: Yeah, but I sounded weird at the end, so please do not look too closely.",
+        "response": "You shrug and point out the awkward part before the compliment can reach you. Would you try two chairs to explore that? If you want to, use this chair for the side deflecting the compliment and picture yourself opposite. Show the shrug and say what you tell him to turn it away; then we can hear how he receives that."
+      },
+      "no": {
+        "statement": "[Nølende] Når noen gir meg et kompliment, trekker jeg på skuldrene og peker på det kleine før de rekker det. Det er som om jeg må komme dit først: Ja, men jeg hørtes rar ut på slutten, så ikke se for nøye.",
+        "response": "Du trekker på skuldrene og peker på det kleine før komplimentet kan nå inn. Vil du prøve to stoler for å undersøke det? Hvis du vil, bruk denne stolen til siden som avviser komplimentet, og se deg selv for deg i den andre. Vis skuldertrekket og si hva du sier til ham for å avvise det; så kan vi høre hvordan han tar det imot."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Preserve about-to-go rather than already en route, and make the frightening prediction voice and recipient explicit.",
+      "id": "dp_marker-recognition-chairwork_case-jason_07",
+      "order": 7,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] Before a group event, my mind starts listing every way I could humiliate myself. It shows me standing alone, saying the wrong thing, laughing too late, everyone noticing. By the time I get there, I am already trying not to be seen.",
+        "response": "The worry shows you humiliation scenes before you arrive. Would you try two chairs to hear the worry and its effect? If you agree, sit here as the worrying voice and picture yourself opposite, about to go to the event. Tell him the first feared scene; then we can switch and hear how it affects him."
+      },
+      "no": {
+        "statement": "[Bekymret] Før et sosialt arrangement begynner hodet mitt å ramse opp alle måtene jeg kan ydmyke meg på. Det viser meg at jeg står alene, sier feil ting, ler for sent, at alle legger merke til det. Når jeg kommer dit, prøver jeg allerede å ikke bli sett.",
+        "response": "Bekymringen viser deg scener der du blir ydmyket, før du kommer fram. Vil du prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, sitt her som stemmen som skremmer deg med det som kan skje, og se deg selv for deg i den andre stolen, rett før du skal på arrangementet. Fortell ham om den første scenen du frykter; så kan vi bytte og høre hvordan den virker på ham."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Hear the self-attacking verdict and its effect without prescribing an unnamed hurt as the receiving feeling.",
+      "id": "dp_marker-recognition-chairwork_case-jason_08",
+      "order": 8,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] When I do not get invited, I tell myself nobody wanted me there anyway. Then I act like I did not care, but inside I keep saying, See, this is what happens when people have a choice about you.",
+        "response": "Not being invited brings a harsh internal verdict about you. Would you use two chairs to hear that verdict and its effect? If you want to, use this chair for the judging voice and imagine yourself hearing it in the other. Begin by saying “this is what happens when people have a choice about you” directly to him."
+      },
+      "no": {
+        "statement": "[Skamfull] Når jeg ikke blir invitert, sier jeg til meg selv at ingen ville ha meg der uansett. Så later jeg som jeg ikke bryr meg, men inni meg fortsetter stemmen: Ser du, dette er det som skjer når folk kan velge deg bort.",
+        "response": "Når du ikke blir invitert, kommer det en hard indre dom over deg. Vil du bruke to stoler til å høre den dommen og hvordan den virker? Hvis du vil, bruk denne stolen til den dømmende stemmen, og se for deg deg selv som hører den i den andre. Begynn med å si direkte til ham: «Dette er det som skjer når folk kan velge deg bort.»"
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make imagining the absent friend natural; the imagined encounter does not establish his actual answer.",
+      "id": "dp_marker-recognition-chairwork_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] I want to tell my old friend, You disappeared and I never knew why. I still remember checking messages and pretending I was fine at school. Part of me thinks it is stupid to care now, but another part still wants an answer.",
+        "response": "There are still words and questions for that friend. Would you try saying them with him imagined in the empty chair? If you want to try, picture him there and begin with 'You disappeared and I never knew why.' Then we can pause and see what else you want to say, without assuming we can know his answer."
+      },
+      "no": {
+        "statement": "[Nølende] Jeg vil si til den gamle vennen min: «Du forsvant, og jeg fikk aldri vite hvorfor.» Jeg husker fortsatt at jeg sjekket meldinger og lot som jeg hadde det fint på skolen. En del av meg synes det er dumt å bry seg nå, men en annen del vil fortsatt ha et svar.",
+        "response": "Det er fortsatt ord og spørsmål til den vennen. Vil du prøve å si dem mens du ser ham for deg i den tomme stolen? Hvis du vil prøve, se ham for deg der og begynn med «Du forsvant, og jeg fikk aldri vite hvorfor». Så kan vi stoppe og se hva mer du vil si, uten å anta at vi kan vite svaret hans."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Preserve professor and enact the clients own gaze rather than seem to ask for physically controlling another persons eyes.",
+      "id": "dp_marker-recognition-chairwork_case-jason_10",
+      "order": 10,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious] When I want to ask a question in class, I stare at my notes until the chance passes. I know the question is probably normal, but I make myself look busy until the professor moves on.",
+        "response": "Looking busy stops the question from being asked. Would you try two chairs to see how you do that? If you want to, use this chair for the stopping side and picture yourself wanting to ask in the other. Begin by showing how you keep your own eyes on the notes. Then we can hear how that is for the side wanting to ask."
+      },
+      "no": {
+        "statement": "[Engstelig] Når jeg vil stille et spørsmål i timen, stirrer jeg på notatene til sjansen går forbi. Jeg vet at spørsmålet sikkert er normalt, men jeg får meg selv til å se opptatt ut til professoren går videre.",
+        "response": "Å se opptatt ut stopper spørsmålet fra å bli stilt. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, bruk denne stolen til siden som stopper, og se for deg deg selv som ønsker å spørre i den andre. Begynn med å vise hvordan du holder ditt eget blikk på notatene. Så kan vi høre hvordan det er for siden som ønsker å spørre."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Do not turn a husband leaving into an unprovided legal divorce; keep the verdict as the clients self-attack.",
+      "id": "dp_marker-recognition-chairwork_case-laura_01",
+      "order": 1,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat and guarded] When my husband left, I thought, of course he did. Who would stay with someone this damaged?",
+        "response": "His leaving is followed by a harsh verdict that says you are too damaged for anyone to stay. Would you try two chairs to hear that verdict and its effect? We do not have to do this now. If you want to try, use this chair for the judging voice and picture yourself in the other. Say its first words to her; then we can hear how she receives them."
+      },
+      "no": {
+        "statement": "[Flatt og på vakt] Da mannen min dro, tenkte jeg: selvfølgelig gjorde han det. Hvem blir hos en som er så ødelagt?",
+        "response": "Det at han dro, blir til en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler for å høre dommen og hvordan den virker på deg? Vi trenger ikke gjøre dette nå. Hvis du vil prøve, bruk denne stolen til stemmen som dømmer, og se deg selv for deg i den andre. Si de første ordene til henne; så kan vi høre hvordan hun tar dem imot."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.",
+      "id": "dp_marker-recognition-chairwork_case-laura_02",
+      "order": 2,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I never said to my mother, You saw what was happening and kept washing dishes. I still think about that more than I want to.",
+        "response": "Your mother is there in the kitchen scene, seeing and still washing dishes. If you are willing, let's bring her into the empty chair and say the sentence directly: 'You saw what was happening and kept washing dishes.' We go slowly and stop wherever you need."
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg sa aldri til moren min: «Du så hva som skjedde og fortsatte å vaske opp.» Jeg tenker fortsatt mer på det enn jeg vil.",
+        "response": "Moren din er i kjøkkenbildet: hun ser det og vasker likevel videre. Hvis du vil, setter vi henne i den tomme stolen, og du sier setningen direkte: «Du så hva som skjedde og fortsatte å vaske opp.» Tempoet er rolig, og du bestemmer hvor vi stopper."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep the possibility of no feeling emerging, rather than implying only a particular feeling is optional. Numbness alone does not establish self-interruption.",
+      "id": "dp_marker-recognition-chairwork_case-laura_03",
+      "order": 3,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and tearful] When my ex moved out, I did not cry. I cleaned the kitchen and felt nothing, like I should have been hurt but I was just blank.",
+        "response": "You describe going blank and keeping busy. Could we first check whether you notice anything you do to keep feelings away? We do not have to assume there is hurt underneath. If you recognize a stopping process and want to explore it, we can use one chair for that process and picture yourself in the other. From here, show just how you turn back to the cleaning; we can pause without making a feeling appear."
+      },
+      "no": {
+        "statement": "[Anspent og på gråten] Da eksmannen min flyttet ut, gråt jeg ikke. Jeg vasket kjøkkenet og kjente ingenting, som om jeg burde vært såret, men bare var helt blank.",
+        "response": "Du beskriver at du blir blank og holder deg opptatt. Kan vi først se om du merker noe du gjør for å holde følelser unna? Vi trenger ikke anta at det ligger noe sårt under. Hvis du kjenner igjen at du stopper deg selv og vil undersøke det, kan vi bruke én stol til det som stopper, og se deg selv for deg i den andre. Herfra viser du bare hvordan du vender tilbake til vaskingen; vi kan stoppe uten at det må komme en følelse."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.",
+      "id": "dp_marker-recognition-chairwork_case-laura_04",
+      "order": 4,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I keep wondering whether my ex knew what would happen after he left, that I would turn it all back on myself. I want to ask him, Did you know I would carry the blame for both of us?",
+        "response": "He is the person you want to ask about being left with all the blame. Would you like to try asking him using the empty chair? If you choose to try, imagine him at a distance you choose and ask: 'Did you know I would carry the blame for both of us?' We can pause after that."
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg lurer stadig på om eksen min visste hva som kom til å skje etter at han dro, at jeg kom til å vende alt tilbake mot meg selv. Jeg vil spørre ham: Visste du at jeg kom til å bære skylden for oss begge?",
+        "response": "Spørsmålet retter seg mot ham, om hvordan du ble sittende igjen med hele skylden. Vil du prøve å spørre ham med den tomme stolen? Hvis du vil prøve, se ham for deg på en avstand du velger og spør: «Visste du at jeg kom til å bære skylden for oss begge?» Vi kan stoppe der."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep rejection as the internal voices prediction rather than imply actual others will choose or reject her.",
+      "id": "dp_marker-recognition-chairwork_case-laura_05",
+      "order": 5,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat and guarded] I still tell myself I am damaged goods. It comes up when someone is kind to me or when I think about dating again. I hear, They would leave if they knew enough, so do not let anyone get too close.",
+        "response": "The “damaged goods” voice predicts rejection and tells you not to let anyone close. Would you try two chairs to hear that warning and its effect? If you agree, use this chair for the warning voice and picture yourself in the other. Tell her why she must not let anyone close; then we can switch and hear how she receives it."
+      },
+      "no": {
+        "statement": "[Flatt og på vakt] Jeg sier fortsatt til meg selv at jeg er skadet gods. Det kommer når noen er snille mot meg, eller når jeg tenker på å date igjen. Jeg hører: De ville gått hvis de visste nok, så ikke slipp noen for nær.",
+        "response": "«Skadet gods»-stemmen forutsier at du blir avvist og sier at du ikke må slippe noen nær. Vil du prøve to stoler for å høre den advarselen og hvordan den virker? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg i den andre. Si til henne hvorfor hun ikke må slippe noen nær; så kan vi bytte og høre hvordan hun tar det imot."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make becoming busy and distant idiomatic without adding physical distance. Retain the explicit no-drinking and no-forced-feeling limits.",
+      "id": "dp_marker-recognition-chairwork_case-laura_06",
+      "order": 6,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [
+        "substance_use"
+      ],
+      "en": {
+        "statement": "[Slow and flat] When anger starts, I wipe the counter, check the locks, or pour a drink until the feeling disappears. I do not decide to stop it; I just become busy and far away before it has words.",
+        "response": "You notice anger, then become busy and distant. Would you try two chairs to explore how that happens, without making yourself feel more? If you want to, use this chair for the side that turns away and picture yourself opposite. Describe or show, without drinking, how you turn to the counter or locks instead of the anger. Then we can check what you notice; we can stop there."
+      },
+      "no": {
+        "statement": "[Langsomt og flatt] Når sinnet begynner, vasker jeg benken, sjekker låsene eller skjenker et glass til følelsen forsvinner. Jeg bestemmer meg ikke for å stoppe det; jeg bare blir opptatt med noe og fjern før det får ord.",
+        "response": "Du merker sinne, og så blir du travel og fjern. Vil du prøve to stoler for å undersøke hvordan det skjer, uten å måtte kjenne mer? Hvis du vil, bruk denne stolen til siden som vender seg bort, og se deg selv for deg overfor. Beskriv eller vis, uten å drikke, hvordan du vender deg mot benken eller låsene i stedet for sinnet. Så kan vi se hva du legger merke til; vi kan stoppe der."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "A blaming voice is distinct from guilt or established responsibility. Keep both self-positions and willingness.",
+      "id": "dp_marker-recognition-chairwork_case-laura_07",
+      "order": 7,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] I tell myself I should have known better than to trust him. I go over little signs I ignored and make a case against myself, like I was stupid for wanting to believe he was safe.",
+        "response": "The blame is building a case against the part that wanted safety. Would you try two chairs to hear that blame and its impact? If you choose to try, picture the trusting side of yourself opposite. From the blaming chair, say: 'you should have known better; you were stupid to trust him'. Then we will switch to the trusting part that got hurt."
+      },
+      "no": {
+        "statement": "[Skamfull] Jeg sier til meg selv at jeg burde ha visst bedre enn å stole på ham. Jeg går gjennom små tegn jeg overså og bygger en sak mot meg selv, som om jeg var dum fordi jeg ville tro at han var trygg.",
+        "response": "Stemmen som legger skylden på deg, bygger en sak mot den siden som ønsket trygghet. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Hvis du vil prøve, se den tillitsfulle siden av deg selv for deg i den andre stolen. Fra stolen med den anklagende stemmen sier du: «Du burde ha visst bedre; du var dum som stolte på ham.» Så bytter vi til den tillitsfulle delen som ble såret."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the recipient explicitly imagined, with chosen distance and an available stop; no actual contact is required.",
+      "id": "dp_marker-recognition-chairwork_case-laura_08",
+      "order": 8,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] I never told the man who hurt me, You do not get to decide what I am worth.",
+        "response": "That is unfinished business with the person who hurt you. Would you try that one sentence with him imagined in the empty chair? You can choose the distance and stop at any point. If you want to try, picture him there and say only the words you just used."
+      },
+      "no": {
+        "statement": "[Lav stemme] Jeg sa aldri til mannen som skadet meg: «Du får ikke bestemme hva jeg er verdt.»",
+        "response": "Det er noe du fortsatt ikke har sagt til mannen som skadet deg. Vil du prøve den ene setningen mens du ser ham for deg i den tomme stolen? Hvis du vil, velg en avstand som kjennes håndterlig og begynn med «Du får ikke bestemme hva jeg er verdt». Vi kan stoppe når som helst."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the interruption about expressing anger, with a concrete verbal enactment rather than standing-up imagery or only explaining why.",
+      "id": "dp_marker-recognition-chairwork_case-laura_09",
+      "order": 9,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and ashamed] When I start to say I am angry, I hear, Do not make trouble. My shoulders go tight, my voice gets polite, and suddenly I am explaining why it was probably not a big deal.",
+        "response": "The “do not make trouble” voice interrupts you as you begin to express anger. Would you try two chairs to explore that stopping? If you agree, use this chair for the warning voice and imagine yourself with the anger in the other. Begin by saying the first instruction that stops her from speaking; then we can hear from the angry side."
+      },
+      "no": {
+        "statement": "[Anspent og skamfull] Når jeg begynner å si at jeg er sint, hører jeg: «Ikke lag bråk.» Skuldrene strammer seg, stemmen blir høflig, og plutselig forklarer jeg hvorfor det sikkert ikke var så farlig.",
+        "response": "«Ikke lag bråk»-stemmen avbryter deg når du begynner å uttrykke sinne. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg med sinnet i den andre. Begynn med den første beskjeden som stopper henne fra å snakke; så kan vi høre fra den sinte siden."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.",
+      "id": "dp_marker-recognition-chairwork_case-laura_10",
+      "order": 10,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I still picture my bedroom door after it happened, waiting to hear my mother come down the hall. She never did. I want to ask her, Why did you never come to my room afterward?",
+        "response": "Your mother is missing from the hallway after it happened, and the question is still there. Would you try asking her using the empty chair? If you want to, picture her at a distance you choose and begin with 'Why did you never come to my room afterward?' We can stop after that one sentence."
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg ser fortsatt for meg døren til rommet mitt etter at det skjedde, mens jeg ventet på å høre moren min komme ned gangen. Hun kom aldri. Jeg vil spørre henne: Hvorfor kom du aldri inn på rommet mitt etterpå?",
+        "response": "Moren din er fraværende i gangen etterpå, og spørsmålet står fortsatt igjen. Vil du prøve å spørre henne med den tomme stolen? Hvis du vil, se henne for deg på en avstand du velger og begynn med: «Hvorfor kom du aldri inn på rommet mitt etterpå?» Vi kan stoppe etter den ene setningen."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Distinguish tearful eyes from going blank/disconnecting, without requiring more crying or pushing through the stopping.",
+      "id": "dp_marker-recognition-chairwork_case-laura_11",
+      "order": 11,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Eyes moisten; presses lips together] No. Not this. If I start wanting someone here, I won't be able to stop. Just swallow it. Go blank.",
+        "response": "You press your lips together and tell yourself to go blank just as the wanting appears. Would you be willing to look at that stopping with two chairs, without pushing past it? If you choose to try, sit here as the voice telling you to swallow it, picture yourself opposite, and say only that first instruction to her. We can stop there."
+      },
+      "no": {
+        "statement": "[Får tårer i øynene; presser leppene sammen] Nei. Ikke dette. Hvis jeg begynner å ønske at noen var her, klarer jeg ikke stoppe. Bare svelg det. Koble ut.",
+        "response": "Du presser leppene sammen og ber deg selv koble ut akkurat når ønsket kommer. Vil du undersøke hvordan du stopper deg selv, med to stoler, uten at vi presser oss forbi det? Hvis du velger å prøve, sitt her som stemmen som ber deg svelge det, se deg selv for deg overfor, og si bare den første beskjeden til henne. Vi kan stoppe der."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Punching the wall does not establish a hole. Preserve responsibility for frightening behavior without endorsing the global self-condemnation.",
+      "id": "dp_marker-recognition-chairwork_case-carlos_01",
+      "order": 1,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [
+        "violence"
+      ],
+      "en": {
+        "statement": "[Angry, clenching fists] After I punched the wall, I kept thinking, What kind of man scares his own family? I saw my son's face and then the attack started, like there was no father left, only some dangerous man in the kitchen.",
+        "response": "The wall punch turns into an attack on the father in you. Would you try two chairs to hear the blame and its impact? This does not excuse frightening your family. If you agree, picture yourself opposite and, from the blaming chair, say: 'what kind of man scares his own family?' Then we will switch and hear what that does to him."
+      },
+      "no": {
+        "statement": "[Sint, med knyttede never] Etter at jeg slo knyttneven i veggen, tenkte jeg hele tiden: Hva slags mann skremmer sin egen familie? Jeg så ansiktet til sønnen min, og så startet angrepet, som om det ikke var noen far igjen, bare en farlig mann på kjøkkenet.",
+        "response": "Det at du slo i veggen, blir til et angrep på faren i deg. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Det unnskylder ikke at du skremte familien. Hvis du vil, se deg selv for deg i den andre stolen og si fra stolen med den anklagende stemmen: «Hva slags mann skremmer sin egen familie?» Så bytter vi og hører hva det gjør med ham."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Enact the actual closing of his own mouth or stopping words, with both roles clear; no full dialogue or restraint of another person is required.",
+      "id": "dp_marker-recognition-chairwork_case-carlos_03",
+      "order": 3,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and ashamed] I start to say sorry to my son, and my mouth shuts. I think, don't show weakness, and my face goes hard.",
+        "response": "You start the apology, then close your mouth and harden your face. Would you explore that stopping with two chairs? If you agree, use this chair for the stopping side and picture the side wanting to apologize in the other. Start by showing how you close your mouth or saying “do not show weakness” to that side."
+      },
+      "no": {
+        "statement": "[Anspent og skamfull] Jeg begynner å si unnskyld til sønnen min, og så lukker munnen seg. Jeg tenker: ikke vis svakhet, og ansiktet mitt blir hardt.",
+        "response": "Du begynner å si unnskyld, så lukker du munnen og gjør ansiktet hardt. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil, bruk denne stolen til siden som stopper, og se for deg siden som vil be om unnskyldning i den andre. Begynn med å vise hvordan du lukker munnen, eller si «ikke vis svakhet» til den siden."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the imagined recipient and optional first sentence explicit rather than direct a sentence to the actual father.",
+      "id": "dp_marker-recognition-chairwork_case-carlos_05",
+      "order": 5,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense and angry] I want to tell my father, I was a kid, not one of your soldiers. He made me stand straight and take it, and even now I feel my back lock before I can say how scared I was.",
+        "response": "That is unfinished business with your father around how he treated you. If you are willing, we can place him in the empty chair and have you say that line directly, with me helping keep it contained."
+      },
+      "no": {
+        "statement": "[Anspent og sint] Jeg vil si til faren min: «Jeg var et barn, ikke en av soldatene dine.» Han fikk meg til å stå rett og tåle det, og selv nå låser ryggen seg før jeg klarer å si hvor redd jeg var.",
+        "response": "Det er noe du vil si til faren din om hvordan han behandlet deg. Hvis du vil, se ham for deg i den tomme stolen og begynn med «Jeg var et barn, ikke en av soldatene dine». Vi kan ta én setning om gangen og stoppe når du vil."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Do not claim the shaking actually stops or becomes invisible. Enact his own facial movement with clear roles and willingness.",
+      "id": "dp_marker-recognition-chairwork_case-carlos_06",
+      "order": 6,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When my voice shakes, I cough, sit up straighter, and make my face hard. I can almost hear my father saying, Do not let them see you like that, so I turn it into a stare.",
+        "response": "When your voice shakes, you cough and make your face hard. Would you try two chairs to explore how you try to keep that shaking from being seen? If you agree, use this chair for the stopping side and picture yourself with the shaking voice in the other. Start by showing how you make your own face hard."
+      },
+      "no": {
+        "statement": "[Anspent] Når stemmen min skjelver, hoster jeg, retter meg opp og gjør ansiktet hardt. Jeg kan nesten høre faren min si: Ikke la dem se deg sånn, så jeg erstatter det med et stirrende blikk.",
+        "response": "Når stemmen skjelver, hoster du og gjør ansiktet hardt. Vil du prøve to stoler for å undersøke hvordan du prøver å skjule skjelvingen? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med den skjelvende stemmen i den andre. Begynn med å vise hvordan du gjør ditt eget ansikt hardt."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep the feared loss of respect as a prediction and make eye-rolling idiomatic, with the warning voice distinct from the self hearing it.",
+      "id": "dp_marker-recognition-chairwork_case-carlos_07",
+      "order": 7,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] If I let my son talk back once, I imagine losing all respect in the house. First he rolls his eyes, then my wife sees I have no authority, then nobody listens and I am nothing there.",
+        "response": "The worry turns one eye roll into losing all respect at home. Would you try two chairs to hear that prediction and its effect? If you want to, use this chair for the worry and picture yourself opposite. Tell him what you predict after the eye roll; then we can switch and hear how he receives that pressure."
+      },
+      "no": {
+        "statement": "[Bekymret] Hvis jeg lar sønnen min snakke meg imot én gang, ser jeg for meg at jeg mister all respekt i huset. Først himler han med øynene, så ser kona mi at jeg ikke har autoritet, så hører ingen på meg og jeg er ingenting der.",
+        "response": "Bekymringen får det til å høres ut som om du vil miste all respekt hjemme hvis han himler med øynene. Vil du prøve to stoler for å høre hvordan den skremmer deg? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg i den andre. Si til ham det første du frykter vil skje; så kan vi høre hvordan det virker på ham."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Clarify the receiving chair before the first instruction. A remembered fathers words can function as internal self-attack; do not require empty-chair work or prescribe the receiving sides feeling.",
+      "id": "dp_marker-recognition-chairwork_case-carlos_08",
+      "order": 8,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] I tell myself only losers need help with anger. Then I think of my father laughing at a man who could not control his house, and I hear that same laugh in my head when my wife says therapy might help.",
+        "response": "That remembered laugh joins the voice saying only losers need help. Would you try two chairs to hear that attack and its effect? If you want to, use this chair for the attacking voice and imagine yourself hearing it in the other. Begin by saying “only losers need help” in the tone you hear inside."
+      },
+      "no": {
+        "statement": "[Defensiv] Jeg sier til meg selv at bare tapere trenger hjelp med sinne. Så ser jeg for meg faren min som ler av en mann som ikke klarer å styre huset sitt, og jeg hører den samme latteren i hodet når kona mi sier at terapi kanskje kan hjelpe.",
+        "response": "Minnet om latteren hans blir en del av stemmen som sier at bare tapere trenger hjelp. Vil du prøve to stoler for å høre angrepet og hvordan det virker? Hvis du vil, bruk denne stolen til den angripende stemmen, og se for deg deg selv som hører den i den andre. Begynn med å si «bare tapere trenger hjelp» i tonefallet du hører inni deg."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Preserve looks-as-if fear as his perception rather than confirm his wifes internal state. Retain responsibility and no obligation for her to soothe him.",
+      "id": "dp_marker-recognition-chairwork_case-carlos_09",
+      "order": 9,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] I wish I could tell my wife I get scared when she looks at me like she is afraid.",
+        "response": "You want to put words to what happens when you see your wife look afraid. Would you explore that with her imagined in the empty chair? This is for understanding your experience here; it does not make her responsible for calming you. If you want to try, picture her there and begin with 'When I see you looking afraid of me…' We can pause after one sentence."
+      },
+      "no": {
+        "statement": "[Lav stemme] Jeg skulle ønske jeg kunne si til kona mi at jeg blir redd når hun ser på meg som om hun er redd.",
+        "response": "Du vil sette ord på det som skjer når kona di ser redd ut. Vil du undersøke det med henne i tankene i den tomme stolen? Her prøver vi å forstå opplevelsen din; det gjør henne ikke ansvarlig for å roe deg. Hvis du vil prøve, se henne for deg der og begynn med «Når jeg ser at du virker redd for meg …» Vi kan stoppe etter én setning."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Preserve the supervisors never-more-than prediction, rather than narrow it to a present label.",
+      "id": "dp_marker-recognition-chairwork_case-carlos_12",
+      "order": 12,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense, hurt] My old supervisor joked that I'd never be more than a pair of hands. I still hear it when I have to lead a meeting. I never told him how much it got to me.",
+        "response": "His words still get to you, and there is something you never told him about their impact. Would you try saying it to him with the empty chair? If you're willing, picture him there at a distance you choose. Begin with 'When you said I would never be more than a pair of hands…' and tell him what you needed him to hear."
+      },
+      "no": {
+        "statement": "[Anspent, såret] Den gamle arbeidslederen spøkte med at jeg aldri ville bli mer enn et par hender. Jeg hører det fortsatt når jeg skal lede et møte. Jeg sa aldri hvor mye det gikk inn på meg.",
+        "response": "Ordene hans går fortsatt inn på deg, og det er noe du aldri fortalte ham om hvordan de traff. Vil du prøve å si det til ham med den tomme stolen? Hvis du vil, se ham for deg der på en avstand du velger. Begynn med «Da du sa at jeg aldri ville bli mer enn et par hender …» og fortell ham hva du trengte at han skulle høre."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Preserve probably rather than certainly; make sweeter/easier relational and distinguish the accusing voice from guilt itself.",
+      "id": "dp_marker-recognition-chairwork_case-nina_01",
+      "order": 1,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] The divorce is probably my fault. I keep hearing this list: you should have been sweeter, calmer, easier, less exhausted. If you had not needed so much, maybe he would not have left.",
+        "response": "That voice turns exhaustion and need into evidence that the divorce was your fault. Would you give the blaming voice one chair and the exhausted side the other? If you want to try, begin as the blaming voice and say directly to her in the other chair, “you should have been sweeter, calmer, and needed less.” Then we can move to the exhausted side."
+      },
+      "no": {
+        "statement": "[Sliten] Skilsmissen er antakelig min feil. Jeg hører denne listen om og om igjen: du burde vært snillere, roligere, lettere å ha med å gjøre, mindre utslitt. Hvis du ikke hadde trengt så mye, hadde han kanskje ikke gått.",
+        "response": "Den stemmen gjør utmattelse og behov om til bevis på at skilsmissen var din feil. Vil du gi den anklagende stemmen én stol og den utslitte siden den andre? Hvis du vil, begynn som den anklagende stemmen og si at hun burde vært snillere, roligere og trengt mindre. Så flytter vi til den utslitte siden."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make blaming natural and keep the clients wish, imagined recipient and one bounded first line.",
+      "id": "dp_marker-recognition-chairwork_case-nina_02",
+      "order": 2,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] I keep thinking of what I never said to my ex: You left me carrying everything, then blamed me for being tired.",
+        "response": "There is still something you want to say to your ex about carrying so much and being blamed for exhaustion. Would you try the empty chair? If you want to try, imagine him there and say the sentence you just used. We can pause before adding anything more."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Jeg tenker fortsatt på det jeg aldri sa til eksen min: «Du lot meg bære alt, og så klandret du meg for at jeg var sliten.»",
+        "response": "Det er fortsatt noe du vil si til eksen din om å bære så mye og bli klandret for å være utslitt. Vil du prøve den tomme stolen? Hvis du vil prøve, se ham for deg der og si setningen du nettopp brukte. Vi kan stoppe før du legger til noe mer."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Clarify both chair roles before enacting the stopping message, without making a full task or later resolution mandatory.",
+      "id": "dp_marker-recognition-chairwork_case-nina_03",
+      "order": 3,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] When I feel angry about being needed, I immediately think I am a bad person. Then I smile and ask what else they need.",
+        "response": "The bad-person message stops anger and sends you back into caring. Would you use two chairs to explore that? If you want to, use this chair for the voice that stops the anger and imagine yourself with the anger in the other. Begin by saying the bad-person message to her as you do when you smile and return to caring."
+      },
+      "no": {
+        "statement": "[Skyldpreget] Når jeg blir sint for at folk trenger meg, tenker jeg med en gang at jeg er et dårlig menneske. Så smiler jeg og spør hva mer de trenger.",
+        "response": "Beskjeden om at du er et dårlig menneske, stopper sinnet og får deg tilbake til å ta deg av andre. Vil du bruke to stoler til å undersøke det? Hvis du vil, bruk denne stolen til stemmen som stopper sinnet, og se deg selv for deg med sinnet i den andre. Begynn med å gi henne beskjeden om at hun er et dårlig menneske, slik du gjør når du smiler og går tilbake til å ta deg av andre."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the good-mother rule ordinary Norwegian and distinguish exhaustion/need for rest from sleepiness.",
+      "id": "dp_marker-recognition-chairwork_case-nina_04",
+      "order": 4,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] I tell myself a good mother would not want an hour where nobody needs her. When I close the bedroom door, the rule starts up: selfish, lazy, what kind of mother hides from her own family?",
+        "response": "The good-mother rule attacks the need for rest as soon as the door closes. Can we put that rule in one chair and the exhausted side in the other? First let the rule say, 'selfish, lazy, what kind of mother hides?' Then we will switch and hear the tired side."
+      },
+      "no": {
+        "statement": "[Sliten] Jeg sier til meg selv at en god mor ikke ville ønsket seg en time der ingen trenger henne. Når jeg lukker soveromsdøren, starter regelen: egoistisk, lat, hva slags mor gjemmer seg for sin egen familie?",
+        "response": "Regelen om hva en god mor skal være angriper behovet for hvile med én gang døren lukkes. Vil du gi den regelen én stol og den utslitte siden den andre? Hvis du vil, la først regelen si: «Egoistisk, lat, hva slags mor gjemmer seg?» Så bytter vi og hører siden som trenger hvile."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Preserve asking what people want for dinner rather than moving to dinner itself; the first enacted step is her own smile/question.",
+      "id": "dp_marker-recognition-chairwork_case-nina_06",
+      "order": 6,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] When anger rises, I smile and ask what everyone wants for dinner. It happens so fast that I barely notice the anger until later, when I am wiping the counter too hard and imagining what I wish I had said.",
+        "response": "You smile and turn to dinner just as anger appears. Would you try two chairs to see how that stops the anger? If you want to, use this chair for the side turning to everyone's needs and picture yourself with the anger opposite. Show the smile and the dinner question, or tell her to put her anger aside. Then we can hear how she receives that."
+      },
+      "no": {
+        "statement": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
+        "response": "Du smiler og spør hva andre vil ha til middag akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du setter sinnet til side? Hvis du vil, bruk denne stolen til siden som smiler og skifter tema, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør det når du setter sinnet til side."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Anchor the self-attack to the reported dinner trigger rather than impose a wider theory of worth or invent a particular long day.",
+      "id": "dp_marker-recognition-chairwork_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guilty] If dinner is not ready, I call myself useless. I can have worked all day, answered everyone's messages, helped the boys, and still one missed thing becomes proof that I am failing at the only job that matters.",
+        "response": "One dinner not being ready becomes a verdict that you are useless. Would you try two chairs to hear that attack and its effect? If you agree, use this chair for the attacking voice and picture yourself after a day like that in the other. Tell her what the unfinished dinner is supposed to prove; then we can hear how she receives it."
+      },
+      "no": {
+        "statement": "[Skyldpreget] Hvis middagen ikke er klar, kaller jeg meg ubrukelig. Jeg kan ha jobbet hele dagen, svart på alles meldinger, hjulpet guttene, og likevel blir én ting jeg ikke rakk til bevis på at jeg svikter i den eneste jobben som betyr noe.",
+        "response": "At én middag ikke er klar, blir til en dom om at du er ubrukelig. Vil du prøve to stoler for å høre angrepet og hvordan det virker? Hvis du vil, bruk denne stolen til den angripende stemmen, og se deg selv for deg etter en slik dag i den andre. Si til henne hva middagen som ikke er klar, skal bevise; så kan vi høre hvordan hun tar det imot."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Distinguish apologies from excuses while retaining the imagined recipient and no obligation to confront the actual ex.",
+      "id": "dp_marker-recognition-chairwork_case-nina_08",
+      "order": 8,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful] I still want to tell my ex, You left and somehow I am the one still apologizing. I handle the forms, the boys, the messages, and I still hear myself explaining why I am not doing enough.",
+        "response": "You still have something to say to your ex about being left apologizing while carrying so much. Would you try saying it with him imagined in the empty chair? If you want to, picture him there and begin with 'You left, and somehow I am the one still apologizing.' Then we can pause and notice what comes up."
+      },
+      "no": {
+        "statement": "[På gråten] Jeg vil fortsatt si til eksen min: «Du dro, og likevel er det jeg som fortsatt sier unnskyld.» Jeg håndterer skjemaene, guttene, meldingene, og jeg hører meg fortsatt forklare hvorfor jeg ikke gjør nok.",
+        "response": "Du har fortsatt noe å si til eksen din om at du bærer så mye og likevel er den som sier unnskyld. Vil du prøve å si det med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg der og begynn med «Du dro, og likevel er det jeg som fortsatt sier unnskyld». Så kan vi stoppe og merke hva som kommer."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make holding a no idiomatic while retaining both positions and the enacted explaining sequence.",
+      "id": "dp_marker-recognition-chairwork_case-nina_09",
+      "order": 9,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] I try to say no, then explain until the no turns into yes. I start with, I can't today, and before they even argue, I am listing reasons, softening my voice, and offering another way to help.",
+        "response": "The explanation softens the boundary until the no disappears. Would you try two chairs to explore that? If you agree, use this chair for the explaining side and picture yourself wanting the no to hold in the other. Start by showing how you explain until you say yes."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Jeg prøver å si nei, og så forklarer jeg til nei-et blir et ja. Jeg begynner med: Jeg kan ikke i dag, og før de rekker å protestere, ramser jeg opp grunner, gjør stemmen mildere og tilbyr en annen måte å hjelpe på.",
+        "response": "Forklaringen gjør grensen så myk at neiet forsvinner. Vil du prøve to stoler for å se hvordan neiet blir til ja? Hvis du vil, får siden som forklarer én stol og siden som ønsket å si nei den andre. Fra den første stolen viser du hvordan du forklarer til du sier ja. Så flytter vi til siden som ville at neiet skulle gjelde."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "She was about to express anger, not necessarily just beginning to feel it. Preserve the actual sequence and optional verbal first step.",
+      "id": "dp_marker-recognition-chairwork_case-nina_11",
+      "order": 11,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tears rise; gives a quick smile] I was going to say I'm angry with her. No, that's not fair. Smile, Nina. She's got enough to deal with. Don't make it worse.",
+        "response": "You were about to say you were angry, then smiled and told yourself to stop. Would you explore that stopping with two chairs so we can understand what it does? If you're willing, sit here as the voice saying 'don't make it worse,' picture yourself in the other chair, and tell her what she's not allowed to express."
+      },
+      "no": {
+        "statement": "[Tårene kommer; smiler raskt] Jeg skulle til å si at jeg er sint på henne. Nei, det er ikke rettferdig. Smil, Nina. Hun har nok å stri med. Ikke gjør det verre.",
+        "response": "Du skulle til å si at du var sint, og så smilte du og ba deg selv stoppe. Vil du undersøke hvordan du stopper deg selv, med to stoler, så vi kan forstå hva det gjør? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», se deg selv for deg i den andre stolen, og fortell henne hva hun ikke får uttrykke."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Clarify both positions before a bounded prediction; imagined replacement remains worry content, not an established event.",
+      "id": "dp_marker-recognition-chairwork_case-aisha_01",
+      "order": 1,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] If someone does not answer, my mind goes straight to them being with someone better, posting it, everyone seeing I got replaced. Then I have to cut them off first.",
+        "response": "The worry shows you scenes of being replaced until cutting them off feels safer than waiting. Would you try two chairs to see how it affects you? If you want to, use this chair for the voice predicting those scenes and imagine yourself hearing it in the other. Begin by telling her one scene the worry predicts; then we can hear its effect."
+      },
+      "no": {
+        "statement": "[Desperat] Hvis noen ikke svarer, går hodet mitt rett til at de er med noen bedre, legger det ut, og at alle ser at jeg er byttet ut. Da må jeg kutte dem ut først.",
+        "response": "Bekymringen er veldig aktiv her: den viser deg scener der du blir byttet ut, helt til det kjennes tryggere å kutte dem ut enn å vente. Vil du prøve to stoler for å se hva bekymringen gjør med deg? Hvis du vil, får bekymringen én stol og siden som hører den den andre. Fra den første stolen forteller du henne én scene om gangen; etterpå bytter vi til siden som må høre det."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Do not assert an unseen controlling intention. Stay with the reported safer-than-waiting experience and clarify both roles before one self-attacking sentence.",
+      "id": "dp_marker-recognition-chairwork_case-aisha_04",
+      "order": 4,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] After I text someone too many times, I call myself crazy and disgusting. I delete the thread, then reopen it, then tell myself no normal person would need proof this badly. The attack feels almost safer than waiting.",
+        "response": "The attack feels almost safer than waiting, even as it calls you crazy and disgusting. Would you try slowing it down with two chairs? If you want to, use this chair for the attacking voice and imagine yourself hearing it in the other. Begin with one sentence it says after the texts; then we can hear its effect and pause."
+      },
+      "no": {
+        "statement": "[Skamfull] Etter at jeg har tekstet noen altfor mange ganger, kaller jeg meg gal og ekkel. Jeg sletter tråden, åpner den igjen, og sier til meg selv at ingen normal person ville trengt bevis så desperat. Angrepet føles nesten tryggere enn å vente.",
+        "response": "Angrepet kjennes nesten tryggere enn å vente, selv om det kaller deg gal og ekkel. Vil du prøve å ta det langsommere med to stoler? Hvis du vil, bruk denne stolen til den angripende stemmen, og se for deg deg selv som hører den i den andre. Begynn med én setning den sier etter meldingene; så kan vi høre hvordan den virker og stoppe opp."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep the clients wish distinct from a therapist-imposed need to confront or disclose; retain chosen distance and a single imagined first line.",
+      "id": "dp_marker-recognition-chairwork_case-aisha_05",
+      "order": 5,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Furious] I still want to say to my mother, You left me with people who hurt me. I was a kid, and you kept choosing them, then acting shocked that I was angry.",
+        "response": "There is unfinished business with your mother around being left unprotected and then having your anger treated as the problem. Would you try one sentence to her using the empty chair? You can choose the distance and stop. If you want to try, picture her there and begin with 'You left me with people who hurt me,' and we will pause after that."
+      },
+      "no": {
+        "statement": "[Rasende] Jeg vil fortsatt si til moren min: «Du lot meg bli igjen hos mennesker som skadet meg.» Jeg var et barn, og du fortsatte å velge dem, og så lot du som om du var sjokkert over at jeg var sint.",
+        "response": "Her er det noe du fortsatt vil si til moren din om å bli stående uten beskyttelse, og så få sinnet behandlet som problemet. Vil du prøve én setning til henne med den tomme stolen? Du velger avstanden og kan stoppe. Hvis du vil prøve, se henne for deg der og begynn med: «Du lot meg bli igjen hos mennesker som skadet meg», og så stopper vi opp."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Enact the actual stopping words rather than only explain their purpose, without directing accusations at an actual person in the room.",
+      "id": "dp_marker-recognition-chairwork_case-aisha_06",
+      "order": 6,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Panicked] When I feel myself needing someone, I start accusing them before they can leave. I hear myself saying, Fine, go then, you never cared anyway, even while another part is begging them not to go.",
+        "response": "You begin to feel a need for closeness, then accuse the other person and push them away. Would you try two chairs to explore how that stops you showing the need? If you want to, use this chair for the stopping side and picture yourself wanting closeness in the other. Begin by saying “Fine, go then” as you do when you hold the need back; then we can hear its effect."
+      },
+      "no": {
+        "statement": "[Panisk] Når jeg kjenner at jeg trenger noen, begynner jeg å anklage dem før de kan dra. Jeg hører meg selv si: Greit, dra da, du brydde deg aldri uansett, mens en annen del trygler dem om å bli.",
+        "response": "Du begynner å kjenne behov for nærhet, så anklager du den andre og skyver dem unna. Vil du prøve to stoler for å undersøke hvordan det stopper deg fra å vise behovet? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om nærhet i den andre. Begynn med å si «Greit, dra da», slik du gjør når du holder behovet tilbake; så kan vi høre hvordan det virker."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Preserve the clients if rather than assert a particular unanswered message occurred. Keep the therapeutic relationship and reply expectations open for discussion.",
+      "id": "dp_marker-recognition-chairwork_case-aisha_07",
+      "order": 7,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] If you do not answer, my head shows me ten scenes where I am replaced and everyone knows. It goes from one quiet phone to you deciding I am too much, then everyone agreeing I was always too much.",
+        "response": "If I do not answer, the worry shows you scenes of being replaced. We can also talk about what happens between us around replies. Would you first try two chairs to hear that worry and how it affects you? If you want to, use this chair for the worrying voice and picture yourself opposite. Tell her one prediction; then we can switch. We can stop if it feels too much."
+      },
+      "no": {
+        "statement": "[Bekymret] Hvis du ikke svarer, viser hodet mitt ti scener der jeg blir byttet ut og alle vet det. Det går fra én stille telefon til at du bestemmer at jeg er for mye, og så er alle enige om at jeg alltid var for mye.",
+        "response": "Hvis jeg ikke svarer, viser bekymringen deg scener der du blir byttet ut. Vi kan også snakke om det som skjer mellom oss rundt svar. Vil du først prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til stemmen som bekymrer deg, og se deg selv for deg overfor. Fortell henne om den første scenen du frykter; så kan vi bytte. Vi kan stoppe hvis det blir for mye."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Replace feet-in-the-room imagery with present-room orientation and actual choice, including stopping. Make the recipient explicitly imagined; do not confirm the feared laughter.",
+      "id": "dp_marker-recognition-chairwork_case-aisha_08",
+      "order": 8,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] I never got to tell the person who hurt me, You do not get to make me dirty. The words catch because part of me imagines him laughing, but another part still wants to say them to his face.",
+        "response": "There is something you still want to say to the person who hurt you. Would you try one sentence to him imagined in the empty chair, at a distance you choose? If you want to, begin with “You do not get to make me dirty.” We can go slowly, notice that you are here in this room, and stop whenever you choose."
+      },
+      "no": {
+        "statement": "[Lav stemme] Jeg fikk aldri sagt til personen som skadet meg: «Du får ikke gjøre meg skitten.» Ordene setter seg fast fordi en del av meg ser for seg at han ler, men en annen del vil fortsatt si dem rett til ham.",
+        "response": "Det er noe du fortsatt vil si til personen som skadet deg. Vil du prøve én setning mens du ser ham for deg i den tomme stolen, på en avstand du velger? Hvis du vil, begynn med «Du får ikke gjøre meg skitten». Vi kan ta det langsomt, legge merke til at du er her i dette rommet og stoppe når du vil."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Do not imply actual others will reject the longing; clarify both self-positions before the first attacking sentence.",
+      "id": "dp_marker-recognition-chairwork_case-aisha_09",
+      "order": 9,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] When I want closeness, I call myself pathetic before anyone else can. If I miss someone, I tell myself to shut up, stop begging, stop acting like a child. It is like I attack the need before the other person gets the chance.",
+        "response": "You attack the longing as soon as you want closeness, before finding out how anyone else would respond. Would you try two chairs to hear that attack and its effect? If you want to, use this chair for the attacking voice and imagine yourself wanting closeness in the other. Begin with “stop begging, stop acting like a child”; then we can hear what it is like to receive those words."
+      },
+      "no": {
+        "statement": "[Skamfull] Når jeg vil ha nærhet, kaller jeg meg patetisk før noen andre kan gjøre det. Hvis jeg savner noen, sier jeg til meg selv at jeg skal holde kjeft, slutte å tigge, slutte å oppføre meg som et barn. Det er som om jeg angriper behovet før den andre får sjansen.",
+        "response": "Du angriper lengselen så snart du ønsker nærhet, før du vet hvordan noen andre ville reagere. Vil du prøve to stoler for å høre angrepet og hvordan det virker? Hvis du vil, bruk denne stolen til den angripende stemmen, og se deg selv for deg med ønsket om nærhet i den andre. Begynn med «slutt å tigge, slutt å oppføre deg som et barn»; så kan vi høre hvordan det er å få de ordene rettet mot seg."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make ordinary and abandonment idiomatic while keeping their connection inside the harsh demand, not an established fact.",
+      "id": "dp_marker-recognition-chairwork_case-david_01",
+      "order": 1,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Self-blaming] If I am not exceptional, I tell myself there is no reason anyone would stay. Ordinary means replaceable. Replaceable means I have already lost; they just have not said it out loud yet.",
+        "response": "The demand makes your worth depend on being exceptional, and it treats ordinary as if abandonment has already begun. Could we put that demand in one chair and the side paying the price in the other? From this chair, make the case that ordinary means replaceable; then we will switch and hear the impact."
+      },
+      "no": {
+        "statement": "[Selvbebreidende] Hvis jeg ikke er eksepsjonell, sier jeg til meg selv at det ikke finnes noen grunn til at noen skulle bli. Ordinær betyr utskiftbar. Utskiftbar betyr at jeg allerede har tapt; de har bare ikke sagt det høyt ennå.",
+        "response": "Kravet gjør verdien din avhengig av å være eksepsjonell, og får det å være vanlig til å bety at du allerede er i ferd med å bli forlatt. Vil du gi kravet én stol og siden som må leve med det, den andre? Hvis du vil, argumenterer du fra den første stolen for at vanlig betyr utskiftbar; så bytter vi og hører hvordan det virker."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Distinguish a harsh blaming voice from guilt itself; preserve the clients own verdict and both chair positions.",
+      "id": "dp_marker-recognition-chairwork_case-david_02",
+      "order": 2,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dismissive] My wife says she might be done, and I tell myself only an idiot destroys his own family and still expects sympathy.",
+        "response": "There is a harsh blaming voice turning the marriage pain into proof that you deserve no sympathy. Would you try two chairs to hear that attack and its impact? If you agree, picture yourself in the other chair. From the attacking chair, tell that side of yourself he is an idiot who destroyed his family; then we will switch and hear what that does to him."
+      },
+      "no": {
+        "statement": "[Avvisende] Kona mi sier at hun kanskje er ferdig, og jeg sier til meg selv at bare en idiot ødelegger sin egen familie og likevel forventer sympati.",
+        "response": "En hard stemme legger skylden på deg og gjør smerten i ekteskapet til bevis på at du ikke fortjener sympati. Vil du prøve to stoler for å høre angrepet og hvordan det virker på deg? Hvis du vil, se deg selv for deg i den andre stolen. Fra stolen med den angripende stemmen sier du til den siden av deg selv at han er en idiot som ødela familien; så bytter vi og hører hva det gjør med ham."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the other explicitly imagined and the next question the clients choice, without treating it as an autonomous question that must emerge.",
+      "id": "dp_marker-recognition-chairwork_case-david_05",
+      "order": 5,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] I want to tell my father, I was your son, not a project. I still hear him reviewing my grades, my posture, my handshake, like everything about me was something to optimize. I never got to ask whether he ever saw me.",
+        "response": "There is still something you want to tell your father about being treated as a project rather than a son. If you want to try, imagine him in the empty chair and begin with “I was your son, not a project.” We can pause there and see whether you want to ask the question about being seen."
+      },
+      "no": {
+        "statement": "[Kontrollert] Jeg vil si til faren min: «Jeg var sønnen din, ikke et prosjekt.» Jeg hører ham fortsatt vurdere karakterene mine, holdningen min, håndtrykket mitt, som om alt ved meg var noe som skulle optimaliseres. Jeg fikk aldri spurt om han noen gang så meg.",
+        "response": "Det er fortsatt noe du vil si til faren din om å bli behandlet som et prosjekt fremfor en sønn. Hvis du vil prøve, se ham for deg i den tomme stolen og begynn med «Jeg var sønnen din, ikke et prosjekt». Vi kan stoppe der og se om du vil stille spørsmålet om å bli sett."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the encounter explicitly imagined and the first line bounded, without requiring a defense-free or complete process.",
+      "id": "dp_marker-recognition-chairwork_case-david_08",
+      "order": 8,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] I want to tell my wife I am terrified she finally sees the real me. After our last argument she looked at me like the performance was over, and I wanted to say, Please do not decide this is all I am.",
+        "response": "There are words you still want your wife to hear about being seen without the performance and fearing she will leave. If you want to try, imagine her in the empty chair and say “Please do not decide this is all I am” directly to her. Then we can pause before adding anything more."
+      },
+      "no": {
+        "statement": "[Lav stemme] Jeg vil si til kona mi at jeg er livredd for at hun endelig ser den ekte meg. Etter den siste krangelen så hun på meg som om forestillingen var over, og jeg ville si: Ikke bestem deg for at dette er alt jeg er.",
+        "response": "Det er fortsatt noe du vil si til kona di om å bli sett uten å prestere og om frykten for at hun skal gå. Hvis du vil prøve, se henne for deg i den tomme stolen og si direkte til henne: «Ikke bestem deg for at dette er alt jeg er». Så kan vi stoppe før du legger til noe mer."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make precise delivery speakable as a stage direction rather than an adverb labeling the whole statement.",
+      "id": "dp_marker-recognition-chairwork_case-david_12",
+      "order": 12,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Precise, jaw tight] My father called my promotion 'a decent start.' He always did that. There's still a speech in my head about what it took to get there. He'll never hear it now.",
+        "response": "You still want him to hear what your achievement cost you and how his response landed. Would you try speaking to him in the empty chair so those words have somewhere to go here? If you agree, picture him there at a distance you choose. Start with 'When you called it a decent start…' and tell him what you didn't get to say."
+      },
+      "no": {
+        "statement": "[Velger ordene nøye, stram kjeve] Faren min kalte forfremmelsen «en grei start». Han gjorde alltid sånt. Jeg har fortsatt en tale i hodet om hva det krevde å komme dit. Han får aldri høre den nå.",
+        "response": "Du ønsker fortsatt at han skal høre hva prestasjonen kostet deg, og hvordan svaret hans traff. Vil du prøve å snakke til ham i den tomme stolen, så ordene kan få et sted å komme frem her? Hvis du vil, se ham for deg der på en avstand du velger. Begynn med «Da du kalte det en grei start …» og si det du ikke fikk sagt."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make damage emotional rather than imply physical injuries; keep understanding the fathers past distinct from excusing violence. Explicitly imagine the father.",
+      "id": "dp_marker-recognition-chairwork_case-marcus_01",
+      "order": 1,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "violence"
+      ],
+      "en": {
+        "statement": "[Furious] My father had his own damage, I know that. But I still hate him for bringing violence into our house and leaving us to live with it.",
+        "response": "There is still something you want to tell your father: you understand he had his own damage, and you still hate the violence he brought into the house. If you want to try, imagine him in the empty chair and begin with “I know you had damage, and I hate what you brought home.” We can pause after that."
+      },
+      "no": {
+        "statement": "[Rasende] Faren min bar på sine egne vonde erfaringer, det vet jeg. Men jeg hater ham fortsatt for å ha tatt volden med inn i huset vårt og latt oss leve med den.",
+        "response": "Det er fortsatt noe du vil si til faren din: du forstår at han bar på sine egne vonde erfaringer, og du hater fortsatt volden han tok med inn i huset. Hvis du vil prøve, se ham for deg i den tomme stolen og begynn med «Jeg vet at du bar på vonde erfaringer, og jeg hater det du tok med hjem». Vi kan stoppe etter det."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Blame is an accusing self-voice, not established childhood responsibility. Preserve choice, an available stop and no replay of the event.",
+      "id": "dp_marker-recognition-chairwork_case-marcus_02",
+      "order": 2,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] They locked me in the closet, and I still think I must have been impossible, or they would not have done it.",
+        "response": "The blame turns what was done to you into a verdict on the child who was locked in. Would you try two chairs to hear the blame and how it affects you? We can stop at any point. If you choose to try, imagine that younger side of yourself opposite and, from the blaming chair, tell him he must have been impossible; then we will switch and hear from the child who had no way out."
+      },
+      "no": {
+        "statement": "[Lav stemme] De låste meg inne i skapet, og jeg tenker fortsatt at jeg må ha vært umulig, ellers hadde de vel ikke gjort det.",
+        "response": "Stemmen som legger skylden på deg, gjør det som ble gjort mot deg til en dom over barnet som ble låst inne. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Vi kan stoppe når som helst. Hvis du vil prøve, se den yngre siden av deg selv for deg i den andre stolen og si til ham fra stolen med den anklagende stemmen at han må ha vært umulig; så bytter vi og hører fra barnet som ikke hadde noen vei ut."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make the absent foster mother explicitly imagined and slow pacing idiomatic; the exercise does not promise her actual answer.",
+      "id": "dp_marker-recognition-chairwork_case-marcus_05",
+      "order": 5,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Low voice] I want to ask my foster mother why nobody came when I knocked. I remember keeping it quiet at first, then knocking harder, then stopping because I figured I was making it worse. I never got to ask if she heard me.",
+        "response": "That sounds like unfinished business with your foster mother around being left alone and unheard. If you are willing, we can put her in the empty chair and let you ask the question directly: 'did you hear me knocking?' We will keep it slow, with pauses, so you choose how much to say."
+      },
+      "no": {
+        "statement": "[Lav stemme] Jeg vil spørre fostermoren min hvorfor ingen kom da jeg banket. Jeg husker at jeg banket stille først, så hardere, og så sluttet fordi jeg tenkte at jeg gjorde det verre. Jeg fikk aldri spurt om hun hørte meg.",
+        "response": "Spørsmålet til fostermoren din er fortsatt der: om hun hørte deg, og hvorfor du ble alene. Hvis du vil, kan du se henne for deg i den tomme stolen og spørre direkte: «Hørte du at jeg banket?» Vi tar det langsomt, med pauser, så du velger hvor mye du sier."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Keep the inner hand as the clients image, not a literal action or inferred motive. Do not require the shaking side to speak next.",
+      "id": "dp_marker-recognition-chairwork_case-marcus_06",
+      "order": 6,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet and guarded] When my voice shakes, I stop talking and stare at the floor. It is like a hand comes over my mouth from the inside: Do not give them more. Do not make it worse.",
+        "response": "You describe stopping your voice as if an inner hand covers your mouth. Would you try two chairs to explore how you stop speaking? If you want to, use this chair for the stopping side and imagine yourself wanting to speak in the other. Begin by saying “do not give them more” to him. We can pause there before deciding whether to switch."
+      },
+      "no": {
+        "statement": "[Stille og på vakt] Når stemmen min skjelver, slutter jeg å snakke og stirrer i gulvet. Det er som om en hånd kommer over munnen min innenfra: Ikke gi dem mer. Ikke gjør det verre.",
+        "response": "Du beskriver hvordan du stopper stemmen, som om en indre hånd dekker munnen. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv fra å snakke? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å si «ikke gi dem mer» til ham. Vi kan stoppe der før vi bestemmer om du vil bytte stol."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Replace grounded shorthand with present-room orientation, choice and explicit imagination. Keep the clients wish rather than impose a need to confront.",
+      "id": "dp_marker-recognition-chairwork_case-marcus_08",
+      "order": 8,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "violence"
+      ],
+      "en": {
+        "statement": "[Furious] I still want to tell my father, You brought the war home and made us live inside it. He would talk about what happened to him like it explained everything, but I was the one listening for his boots at night.",
+        "response": "There is still something you want to tell your father about the violence and fear at home. If you want to try, imagine him in the empty chair at a distance you choose and begin with “You brought the war home.” Then we can pause and notice that you are here in this room."
+      },
+      "no": {
+        "statement": "[Rasende] Jeg vil fortsatt si til faren min: «Du tok krigen med hjem og fikk oss til å leve inni den.» Han snakket om det som hadde skjedd med ham som om det forklarte alt, men det var jeg som lå og lyttet etter støvlene hans om natten.",
+        "response": "Det er fortsatt noe du vil si til faren din om volden og frykten hjemme. Hvis du vil prøve, se ham for deg i den tomme stolen på en avstand du velger, og begynn med «Du tok krigen med hjem». Så kan vi stoppe og legge merke til at du er her i dette rommet."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-marker-recognition-chairwork",
+      "reviewFocus": "Make stopping requests for help concrete and avoid labeling the person needy; preserve the clients actual need and no pushed answer.",
+      "id": "dp_marker-recognition-chairwork_case-marcus_09",
+      "order": 9,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] Needing help makes me tell myself I am useless. If I cannot handle paperwork, sleep, phone calls, normal things, then I hear, What are you even good for? So I stop asking and let things pile up.",
+        "response": "The self-attack turns needing help into proof that you are useless, and then asking goes silent. Would you try two chairs, one for the attack and one for the side needing help? We can stop at any point. If you agree, from the first chair, say 'what are you even good for?'; then we will switch and let the needing side answer without being pushed."
+      },
+      "no": {
+        "statement": "[Skamfull] Å trenge hjelp får meg til å si til meg selv at jeg er ubrukelig. Hvis jeg ikke klarer papirarbeid, søvn, telefonsamtaler, vanlige ting, hører jeg: Hva duger du egentlig til? Så slutter jeg å spørre og lar ting hope seg opp.",
+        "response": "Selvangrepet gjør det å trenge hjelp til bevis på at du er ubrukelig, og da slutter du å be om hjelp. Vil du prøve to stoler, én for angrepet og én for siden som trenger hjelp? Vi kan stoppe når som helst. Hvis du vil, sier du fra den første stolen «hva duger du egentlig til?»; så bytter vi og lar siden som trenger hjelp svare uten å bli presset."
+      }
+    },
+    {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
       "reviewPass": "2026-12-07-curriculum",
@@ -38584,11 +40108,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Tense] When my wife reaches for me after a fight, I make a joke or start talking about what needs fixing.",
-                "response": "The joke and the fixing pull you away just as softness comes close. Would you try two chairs to see how you turn away? If you agree, picture the softer side of yourself opposite and show how you steer him into joking or fixing; then we will move to the softer side and let it answer."
+                "response": "When she reaches for you, you joke or turn to fixing. Could that be stopping a feeling or wish? If that fits and you want to explore it, use this chair for the stopping side and imagine yourself receiving her reach in the other. Begin by showing how you turn toward joking or fixing."
               },
               "no": {
-                "statement": "[Anspent] Når kona mi prøver å ta på meg etter en krangel, lager jeg en spøk eller begynner å snakke om det som må fikses.",
-                "response": "Spøken og fiksingen drar deg unna akkurat når noe mykere kommer nær. Vil du prøve to stoler for å se hvordan du vender deg bort? Hvis du vil, se den mykere siden av deg selv for deg i den andre stolen og vis hvordan du får ham til å spøke eller fikse; så flytter vi til den mykere siden og lar den svare."
+                "statement": "[Anspent] Når kona mi søker kontakt med meg etter en krangel, spøker jeg eller begynner å snakke om det som må fikses.",
+                "response": "Når hun søker kontakt, spøker du eller snakker om det som må fikses. Kan det stoppe en følelse eller et ønske? Hvis det passer og du vil undersøke det, bruk denne stolen til siden som stopper, og se for deg deg selv som tar imot kontakten hennes i den andre. Begynn med å vise hvordan du vender deg mot spøk eller fiksing."
               }
             },
             {
@@ -38635,8 +40159,8 @@
                 "response": "The wall punch turns into an attack on the father in you. Would you try two chairs to hear the blame and its impact? This does not excuse frightening your family. If you agree, picture yourself opposite and, from the blaming chair, say: 'what kind of man scares his own family?' Then we will switch and hear what that does to him."
               },
               "no": {
-                "statement": "[Sint, med knyttede never] Etter at jeg slo hull i veggen, tenkte jeg hele tiden: Hva slags mann skremmer sin egen familie? Jeg så ansiktet til sønnen min, og så startet angrepet, som om det ikke var noen far igjen, bare en farlig mann på kjøkkenet.",
-                "response": "Hullet i veggen blir til et angrep på faren i deg. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Det unnskylder ikke at du skremte familien. Hvis du vil, se deg selv for deg i den andre stolen og si fra stolen med den anklagende stemmen: «Hva slags mann skremmer sin egen familie?» Så bytter vi og hører hva det gjør med ham."
+                "statement": "[Sint, med knyttede never] Etter at jeg slo knyttneven i veggen, tenkte jeg hele tiden: Hva slags mann skremmer sin egen familie? Jeg så ansiktet til sønnen min, og så startet angrepet, som om det ikke var noen far igjen, bare en farlig mann på kjøkkenet.",
+                "response": "Det at du slo i veggen, blir til et angrep på faren i deg. Vil du prøve to stoler for å høre anklagen og hvordan den virker på deg? Det unnskylder ikke at du skremte familien. Hvis du vil, se deg selv for deg i den andre stolen og si fra stolen med den anklagende stemmen: «Hva slags mann skremmer sin egen familie?» Så bytter vi og hører hva det gjør med ham."
               }
             },
             {
@@ -38649,11 +40173,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Tense] When my voice shakes, I cough, sit up straighter, and make my face hard. I can almost hear my father saying, Do not let them see you like that, so I turn it into a stare.",
-                "response": "The hard face turns the shaking into something no one can see. Would you try two chairs to see how you stop the shaking? If you agree, give the hard-faced side one chair and the shaking side the other. From the first chair, harden the face and say, 'do not let them see you like that'; then we will move to the side that was shaking."
+                "response": "When your voice shakes, you cough and make your face hard. Would you try two chairs to explore how you try to keep that shaking from being seen? If you agree, use this chair for the stopping side and picture yourself with the shaking voice in the other. Start by showing how you make your own face hard."
               },
               "no": {
-                "statement": "[Anspent] Når stemmen min skjelver, kremter jeg, retter meg opp og gjør ansiktet hardt. Jeg kan nesten høre faren min si: Ikke la dem se deg sånn, så jeg gjør det om til et blikk.",
-                "response": "Det harde ansiktet gjør skjelvingen usynlig. Vil du prøve to stoler for å se hvordan du stopper skjelvingen? Hvis du vil, får siden med det harde ansiktet én stol og den skjelvende siden den andre. Fra den første stolen gjør du ansiktet hardt og sier: «Ikke la dem se deg sånn.» Så flytter vi til siden som skalv."
+                "statement": "[Anspent] Når stemmen min skjelver, hoster jeg, retter meg opp og gjør ansiktet hardt. Jeg kan nesten høre faren min si: Ikke la dem se deg sånn, så jeg erstatter det med et stirrende blikk.",
+                "response": "Når stemmen skjelver, hoster du og gjør ansiktet hardt. Vil du prøve to stoler for å undersøke hvordan du prøver å skjule skjelvingen? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med den skjelvende stemmen i den andre. Begynn med å vise hvordan du gjør ditt eget ansikt hardt."
               }
             },
             {
@@ -38699,7 +40223,7 @@
               },
               "no": {
                 "statement": "[Selvbebreidende] Hvis jeg ikke er eksepsjonell, sier jeg til meg selv at det ikke finnes noen grunn til at noen skulle bli. Ordinær betyr utskiftbar. Utskiftbar betyr at jeg allerede har tapt; de har bare ikke sagt det høyt ennå.",
-                "response": "Kravet gjør verdien din avhengig av å være eksepsjonell, og behandler det ordinære som om det å bli forlatt allerede har begynt. Vil du gi kravet én stol og siden som må leve med det den andre? Hvis du vil, argumenterer du fra den første stolen for at vanlig betyr utskiftbar; så bytter vi og hører virkningen."
+                "response": "Kravet gjør verdien din avhengig av å være eksepsjonell, og får det å være vanlig til å bety at du allerede er i ferd med å bli forlatt. Vil du gi kravet én stol og siden som må leve med det, den andre? Hvis du vil, argumenterer du fra den første stolen for at vanlig betyr utskiftbar; så bytter vi og hører hvordan det virker."
               }
             },
             {

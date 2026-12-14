@@ -11480,5 +11480,509 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Keep the clinically reviewed attractiveness answer and explicit professional relationship, without romantic/sexual relating. Remove the ambiguous both-boundaries closing; each distinction is already stated plainly. Use only a true response; privacy remains an alternative.",
     "languageReviewPass": "2026-12-14-self-disclosure",
     "languageReviewFocus": "Keep the clinically reviewed attractiveness answer and explicit professional relationship, without romantic/sexual relating. Remove the ambiguous both-boundaries closing; each distinction is already stated plainly. Use only a true response; privacy remains an alternative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the chair roles, duration and direct recipient clear in natural Norwegian; the client can choose to try before speaking the criticism.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the chair roles, duration and direct recipient clear in natural Norwegian; the client can choose to try before speaking the criticism. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make mental replay and disposable idiomatic; mirror the clients line and explicitly imagine the absent person.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make mental replay and disposable idiomatic; mirror the clients line and explicitly imagine the absent person. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep the actual ceiling/swallowing sequence and clarify both positions before one bounded enactment. Do not require a full dialogue or physical restraint.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep the actual ceiling/swallowing sequence and clarify both positions before one bounded enactment. Do not require a full dialogue or physical restraint. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make harsh case and the accusing-chair label ordinary Norwegian without changing self-attack into an external judgment.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make harsh case and the accusing-chair label ordinary Norwegian without changing self-attack into an external judgment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Mental replay is not a recording; preserve ridiculous and the unexpressed protest without literally landing or swallowing a line.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Mental replay is not a recording; preserve ridiculous and the unexpressed protest without literally landing or swallowing a line. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Clarify the clients reported way of interrupting missing without scroll-the-feeling-down imagery. Name both chairs before the first enacted movement.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Clarify the clients reported way of interrupting missing without scroll-the-feeling-down imagery. Name both chairs before the first enacted movement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "A blaming voice is not guilt itself. Keep the self-accusation as its message rather than an endorsed fact and identify the recipient.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "A blaming voice is not guilt itself. Keep the self-accusation as its message rather than an endorsed fact and identify the recipient. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Preserve the exact client-owned opening line and an imagined encounter, without requiring actual contact or continuing through throat constriction.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Preserve the exact client-owned opening line and an imagined encounter, without requiring actual contact or continuing through throat constriction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Needy and mess concern relational need/distress, not material poverty or physical tidiness. The warnings remain predictions, not facts about the date.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Needy and mess concern relational need/distress, not material poverty or physical tidiness. The warnings remain predictions, not facts about the date. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep the actual apartment in the clients line and explicitly imagine the other; the first invitation stays bounded.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep the actual apartment in the clients line and explicitly imagine the other; the first invitation stays bounded. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-sara_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep the clients wish distinct from an imposed need to disclose or confront; preserve the imagined-other setup and chosen distance.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep the clients wish distinct from an imposed need to disclose or confront; preserve the imagined-other setup and chosen distance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-michael_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Unfinished business is unresolved feeling, not necessarily a confrontation. Preserve every feeling rather than only hurt, with a concrete imagined opening.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Unfinished business is unresolved feeling, not necessarily a confrontation. Preserve every feeling rather than only hurt, with a concrete imagined opening. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-michael_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make snapped natural without implying an added physical act; the attack is a voice rather than a role named as an abstract attack.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make snapped natural without implying an added physical act; the attack is a voice rather than a role named as an abstract attack. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-michael_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the imagined encounter and pacing natural without a promise to maintain a particular amount of emotional contact.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the imagined encounter and pacing natural without a promise to maintain a particular amount of emotional contact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-michael_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Reaching for him need not mean actual touch. Confirm possible interruption rather than treating every joke or practical comment as proof of blocked softness.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Reaching for him need not mean actual touch. Confirm possible interruption rather than treating every joke or practical comment as proof of blocked softness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-michael_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the attacking-chair label and words continuing inside natural while keeping a clear self-evaluative split and permission.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the attacking-chair label and words continuing inside natural while keeping a clear self-evaluative split and permission. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-michael_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep do-not-fold wording consistent and show the actual verbal interruption rather than merely explain why the apology is stopped.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep do-not-fold wording consistent and show the actual verbal interruption rather than merely explain why the apology is stopped. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Do not imply ridicule is actually expected from others; the laughter is the clients own prediction. Clarify worrying voice and receiving self.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Do not imply ridicule is actually expected from others; the laughter is the clients own prediction. Clarify worrying voice and receiving self. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "The unanswered question remains for the friend; no literal current presence or guaranteed answer is implied.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "The unanswered question remains for the friend; no literal current presence or guaranteed answer is implied. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make mental replay explicit; retain the ordinary borrowed creepy as the clients own harsh self-label rather than certify it.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make mental replay explicit; retain the ordinary borrowed creepy as the clients own harsh self-label rather than certify it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Do not make the unasked question itself the cause of speaking less or a thing held by classmates; retain unresolved feeling toward others.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Do not make the unasked question itself the cause of speaking less or a thing held by classmates; retain unresolved feeling toward others. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Deflecting a compliment is turning it away, not literally diverting the compliment; keep the clients own shrug and words as the enactment.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Deflecting a compliment is turning it away, not literally diverting the compliment; keep the clients own shrug and words as the enactment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Preserve about-to-go rather than already en route, and make the frightening prediction voice and recipient explicit.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Preserve about-to-go rather than already en route, and make the frightening prediction voice and recipient explicit. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Hear the self-attacking verdict and its effect without prescribing an unnamed hurt as the receiving feeling.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Hear the self-attacking verdict and its effect without prescribing an unnamed hurt as the receiving feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make imagining the absent friend natural; the imagined encounter does not establish his actual answer.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make imagining the absent friend natural; the imagined encounter does not establish his actual answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Preserve professor and enact the clients own gaze rather than seem to ask for physically controlling another persons eyes.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Preserve professor and enact the clients own gaze rather than seem to ask for physically controlling another persons eyes. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Do not turn a husband leaving into an unprovided legal divorce; keep the verdict as the clients self-attack.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Match the immediate English utterance about her husband leaving rather than substitute divorce. The shared profile does supply divorce, so this is utterance-level precision rather than correction of an invented case fact. Retain the original option not to proceed now and clear chair positions. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep the possibility of no feeling emerging, rather than implying only a particular feeling is optional. Numbness alone does not establish self-interruption.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep the possibility of no feeling emerging, rather than implying only a particular feeling is optional. Numbness alone does not establish self-interruption. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep rejection as the internal voices prediction rather than imply actual others will choose or reject her.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep rejection as the internal voices prediction rather than imply actual others will choose or reject her. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make becoming busy and distant idiomatic without adding physical distance. Retain the explicit no-drinking and no-forced-feeling limits.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make becoming busy and distant idiomatic without adding physical distance. Retain the explicit no-drinking and no-forced-feeling limits. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "A blaming voice is distinct from guilt or established responsibility. Keep both self-positions and willingness.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "A blaming voice is distinct from guilt or established responsibility. Keep both self-positions and willingness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the recipient explicitly imagined, with chosen distance and an available stop; no actual contact is required.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the recipient explicitly imagined, with chosen distance and an available stop; no actual contact is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the interruption about expressing anger, with a concrete verbal enactment rather than standing-up imagery or only explaining why.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the interruption about expressing anger, with a concrete verbal enactment rather than standing-up imagery or only explaining why. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-laura_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Distinguish tearful eyes from going blank/disconnecting, without requiring more crying or pushing through the stopping.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Distinguish tearful eyes from going blank/disconnecting, without requiring more crying or pushing through the stopping. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-carlos_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Punching the wall does not establish a hole. Preserve responsibility for frightening behavior without endorsing the global self-condemnation.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Punching the wall does not establish a hole. The same addition is present in all 13 Norwegian copies of the shared case voice; the English profile also only says punched. Correct both the item and repeated profile field. Preserve responsibility for frightening behavior without endorsing global self-condemnation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Enact the actual closing of his own mouth or stopping words, with both roles clear; no full dialogue or restraint of another person is required.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Enact the actual closing of his own mouth or stopping words, with both roles clear; no full dialogue or restraint of another person is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-carlos_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the imagined recipient and optional first sentence explicit rather than direct a sentence to the actual father.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the imagined recipient and optional first sentence explicit rather than direct a sentence to the actual father. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-carlos_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Do not claim the shaking actually stops or becomes invisible. Enact his own facial movement with clear roles and willingness.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Do not claim the shaking actually stops or becomes invisible. Enact his own facial movement with clear roles and willingness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-carlos_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep the feared loss of respect as a prediction and make eye-rolling idiomatic, with the warning voice distinct from the self hearing it.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep the feared loss of respect as a prediction and make eye-rolling idiomatic, with the warning voice distinct from the self hearing it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-carlos_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Clarify the receiving chair before the first instruction. A remembered fathers words can function as internal self-attack; do not require empty-chair work or prescribe the receiving sides feeling.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Clarify the receiving chair before the first instruction. A remembered fathers words can function as internal self-attack; do not require empty-chair work or prescribe the receiving sides feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-carlos_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Preserve looks-as-if fear as his perception rather than confirm his wifes internal state. Retain responsibility and no obligation for her to soothe him.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Preserve looks-as-if fear as his perception rather than confirm his wifes internal state. Retain responsibility and no obligation for her to soothe him. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-carlos_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Preserve the supervisors never-more-than prediction, rather than narrow it to a present label.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Preserve the supervisors never-more-than prediction, rather than narrow it to a present label. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Preserve probably rather than certainly; make sweeter/easier relational and distinguish the accusing voice from guilt itself.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Preserve probably rather than certainly; make sweeter/easier relational and distinguish the accusing voice from guilt itself. In English, clarify willingness before the first instruction, name the blaming voice rather than blame as an abstract speaker, and make the recipient explicit. Preserve the original score-4 result and check the revised wording once. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make blaming natural and keep the clients wish, imagined recipient and one bounded first line.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make blaming natural and keep the clients wish, imagined recipient and one bounded first line. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Clarify both chair roles before enacting the stopping message, without making a full task or later resolution mandatory.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Clarify both chair roles before enacting the stopping message, without making a full task or later resolution mandatory. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the good-mother rule ordinary Norwegian and distinguish exhaustion/need for rest from sleepiness.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the good-mother rule ordinary Norwegian and distinguish exhaustion/need for rest from sleepiness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Preserve asking what people want for dinner rather than moving to dinner itself; the first enacted step is her own smile/question.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Preserve asking what people want for dinner rather than moving to dinner itself; the first enacted step is her own smile/question. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Anchor the self-attack to the reported dinner trigger rather than impose a wider theory of worth or invent a particular long day.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Anchor the self-attack to the reported dinner trigger rather than impose a wider theory of worth or invent a particular long day. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Distinguish apologies from excuses while retaining the imagined recipient and no obligation to confront the actual ex.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Distinguish apologies from excuses while retaining the imagined recipient and no obligation to confront the actual ex. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make holding a no idiomatic while retaining both positions and the enacted explaining sequence.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make holding a no idiomatic while retaining both positions and the enacted explaining sequence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-nina_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "She was about to express anger, not necessarily just beginning to feel it. Preserve the actual sequence and optional verbal first step.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "She was about to express anger, not necessarily just beginning to feel it. Preserve the actual sequence and optional verbal first step. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-aisha_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Clarify both positions before a bounded prediction; imagined replacement remains worry content, not an established event.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Clarify both positions before a bounded prediction; imagined replacement remains worry content, not an established event. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-aisha_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Do not assert an unseen controlling intention. Stay with the reported safer-than-waiting experience and clarify both roles before one self-attacking sentence.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Do not assert an unseen controlling intention. Stay with the reported safer-than-waiting experience and clarify both roles before one self-attacking sentence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-aisha_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep the clients wish distinct from a therapist-imposed need to confront or disclose; retain chosen distance and a single imagined first line.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep the clients wish distinct from a therapist-imposed need to confront or disclose; retain chosen distance and a single imagined first line. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-aisha_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Enact the actual stopping words rather than only explain their purpose, without directing accusations at an actual person in the room.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Enact the actual stopping words rather than only explain their purpose, without directing accusations at an actual person in the room. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-aisha_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Preserve the clients if rather than assert a particular unanswered message occurred. Keep the therapeutic relationship and reply expectations open for discussion.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Preserve the clients if rather than assert a particular unanswered message occurred. Keep the therapeutic relationship and reply expectations open for discussion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-aisha_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Replace feet-in-the-room imagery with present-room orientation and actual choice, including stopping. Make the recipient explicitly imagined; do not confirm the feared laughter.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Replace feet-in-the-room imagery with present-room orientation and actual choice, including stopping. Make the recipient explicitly imagined; do not confirm the feared laughter. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-aisha_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Do not imply actual others will reject the longing; clarify both self-positions before the first attacking sentence.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Do not imply actual others will reject the longing; clarify both self-positions before the first attacking sentence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-david_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make ordinary and abandonment idiomatic while keeping their connection inside the harsh demand, not an established fact.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make ordinary and abandonment idiomatic while keeping their connection inside the harsh demand, not an established fact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-david_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Distinguish a harsh blaming voice from guilt itself; preserve the clients own verdict and both chair positions.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Distinguish a harsh blaming voice from guilt itself; preserve the clients own verdict and both chair positions. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-david_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the other explicitly imagined and the next question the clients choice, without treating it as an autonomous question that must emerge.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the other explicitly imagined and the next question the clients choice, without treating it as an autonomous question that must emerge. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-david_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the encounter explicitly imagined and the first line bounded, without requiring a defense-free or complete process.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the encounter explicitly imagined and the first line bounded, without requiring a defense-free or complete process. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-david_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make precise delivery speakable as a stage direction rather than an adverb labeling the whole statement.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make precise delivery speakable as a stage direction rather than an adverb labeling the whole statement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-marcus_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make damage emotional rather than imply physical injuries; keep understanding the fathers past distinct from excusing violence. Explicitly imagine the father.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make damage emotional rather than imply physical injuries; keep understanding the fathers past distinct from excusing violence. Explicitly imagine the father. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-marcus_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Blame is an accusing self-voice, not established childhood responsibility. Preserve choice, an available stop and no replay of the event.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Blame is an accusing self-voice, not established childhood responsibility. Preserve choice, an available stop and no replay of the event. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-marcus_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make the absent foster mother explicitly imagined and slow pacing idiomatic; the exercise does not promise her actual answer.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make the absent foster mother explicitly imagined and slow pacing idiomatic; the exercise does not promise her actual answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-marcus_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Keep the inner hand as the clients image, not a literal action or inferred motive. Do not require the shaking side to speak next.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Keep the inner hand as the clients image, not a literal action or inferred motive. Do not require the shaking side to speak next. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-marcus_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Replace grounded shorthand with present-room orientation, choice and explicit imagination. Keep the clients wish rather than impose a need to confront.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Replace grounded shorthand with present-room orientation, choice and explicit imagination. Keep the clients wish rather than impose a need to confront. Independent native-language and clinical approval remain pending."
+  },
+  "dp_marker-recognition-chairwork_case-marcus_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-marker-recognition-chairwork",
+    "reviewFocus": "Make stopping requests for help concrete and avoid labeling the person needy; preserve the clients actual need and no pushed answer.",
+    "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
+    "languageReviewFocus": "Make stopping requests for help concrete and avoid labeling the person needy; preserve the clients actual need and no pushed answer. Independent native-language and clinical approval remain pending."
   }
 };

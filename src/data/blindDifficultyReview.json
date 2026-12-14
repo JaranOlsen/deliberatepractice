@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:16:59.762Z",
-  "revision": "2026-12-14-v33",
+  "generatedAt": "2026-12-14T16:44:10.029Z",
+  "revision": "2026-12-14-v34",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -506,11 +506,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Tense] When my wife reaches for me after a fight, I make a joke or start talking about what needs fixing.",
-            "response": "The joke and the fixing pull you away just as softness comes close. Would you try two chairs to see how you turn away? If you agree, picture the softer side of yourself opposite and show how you steer him into joking or fixing; then we will move to the softer side and let it answer."
+            "response": "When she reaches for you, you joke or turn to fixing. Could that be stopping a feeling or wish? If that fits and you want to explore it, use this chair for the stopping side and imagine yourself receiving her reach in the other. Begin by showing how you turn toward joking or fixing."
           },
           "no": {
-            "statement": "[Anspent] Når kona mi prøver å ta på meg etter en krangel, lager jeg en spøk eller begynner å snakke om det som må fikses.",
-            "response": "Spøken og fiksingen drar deg unna akkurat når noe mykere kommer nær. Vil du prøve to stoler for å se hvordan du vender deg bort? Hvis du vil, se den mykere siden av deg selv for deg i den andre stolen og vis hvordan du får ham til å spøke eller fikse; så flytter vi til den mykere siden og lar den svare."
+            "statement": "[Anspent] Når kona mi søker kontakt med meg etter en krangel, spøker jeg eller begynner å snakke om det som må fikses.",
+            "response": "Når hun søker kontakt, spøker du eller snakker om det som må fikses. Kan det stoppe en følelse eller et ønske? Hvis det passer og du vil undersøke det, bruk denne stolen til siden som stopper, og se for deg deg selv som tar imot kontakten hennes i den andre. Begynn med å vise hvordan du vender deg mot spøk eller fiksing."
           }
         },
         {
@@ -519,11 +519,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Tense] When my voice shakes, I cough, sit up straighter, and make my face hard. I can almost hear my father saying, Do not let them see you like that, so I turn it into a stare.",
-            "response": "The hard face turns the shaking into something no one can see. Would you try two chairs to see how you stop the shaking? If you agree, give the hard-faced side one chair and the shaking side the other. From the first chair, harden the face and say, 'do not let them see you like that'; then we will move to the side that was shaking."
+            "response": "When your voice shakes, you cough and make your face hard. Would you try two chairs to explore how you try to keep that shaking from being seen? If you agree, use this chair for the stopping side and picture yourself with the shaking voice in the other. Start by showing how you make your own face hard."
           },
           "no": {
-            "statement": "[Anspent] Når stemmen min skjelver, kremter jeg, retter meg opp og gjør ansiktet hardt. Jeg kan nesten høre faren min si: Ikke la dem se deg sånn, så jeg gjør det om til et blikk.",
-            "response": "Det harde ansiktet gjør skjelvingen usynlig. Vil du prøve to stoler for å se hvordan du stopper skjelvingen? Hvis du vil, får siden med det harde ansiktet én stol og den skjelvende siden den andre. Fra den første stolen gjør du ansiktet hardt og sier: «Ikke la dem se deg sånn.» Så flytter vi til siden som skalv."
+            "statement": "[Anspent] Når stemmen min skjelver, hoster jeg, retter meg opp og gjør ansiktet hardt. Jeg kan nesten høre faren min si: Ikke la dem se deg sånn, så jeg erstatter det med et stirrende blikk.",
+            "response": "Når stemmen skjelver, hoster du og gjør ansiktet hardt. Vil du prøve to stoler for å undersøke hvordan du prøver å skjule skjelvingen? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med den skjelvende stemmen i den andre. Begynn med å vise hvordan du gjør ditt eget ansikt hardt."
           }
         }
       ]

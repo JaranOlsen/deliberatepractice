@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:16:59.761Z",
-  "revision": "2026-12-14-v33",
+  "generatedAt": "2026-12-14T16:44:10.029Z",
+  "revision": "2026-12-14-v34",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -1103,11 +1103,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Softly] When I start to miss him, I grab my phone and scroll until the feeling goes flat. My thumb just keeps moving, and by the time I look up I can tell myself it was not that important.",
-            "response": "The phone becomes the way the missing gets flattened before it can speak. Could we set up two chairs for that? From this chair, show how you scroll the feeling down; then we will move to the missing side and let it say a few words."
+            "response": "Scrolling makes you less aware of how much you miss him. Would you try two chairs to see how that happens? If you agree, use this chair for the side scrolling and picture the side missing him in the other. Begin by showing the scrolling movement; we can pause there."
           },
           "no": {
             "statement": "[Lavmælt] Når jeg begynner å savne ham, tar jeg telefonen og scroller til følelsen blir flat. Tommelen bare fortsetter, og når jeg ser opp igjen, kan jeg si til meg selv at det ikke var så viktig.",
-            "response": "Telefonen blir måten savnet flates ut på før det får snakke. Kan vi sette opp to stoler for det? Fra denne stolen viser du hvordan du skroller følelsen ned; så flytter vi til siden som savner og lar den si noen få ord."
+            "response": "Når du scroller, blir savnet mindre merkbart. Vil du prøve to stoler for å undersøke hvordan det skjer? Hvis du vil, bruk denne stolen til siden som scroller, og se for deg siden som savner ham i den andre. Begynn med å vise bevegelsen; vi kan stoppe der."
           }
         },
         {
@@ -1120,7 +1120,7 @@
           },
           "no": {
             "statement": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
-            "response": "Du smiler og går over til middagen akkurat når sinnet kommer. Vil du prøve to stoler for å se hvordan det stopper sinnet? Hvis du vil, bruk denne stolen til siden som går over til alles behov, og se deg selv for deg overfor med sinnet. Vis smilet og spørsmålet om middag, eller be henne legge sinnet til side. Så kan vi høre hvordan hun tar det imot."
+            "response": "Du smiler og spør hva andre vil ha til middag akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du setter sinnet til side? Hvis du vil, bruk denne stolen til siden som smiler og skifter tema, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør det når du setter sinnet til side."
           }
         }
       ]
@@ -1175,11 +1175,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Flat and guarded] When my husband left, I thought, of course he did. Who would stay with someone this damaged?",
-            "response": "The divorce becomes a harsh verdict that says you are too damaged for anyone to stay. Would you try two chairs to hear that verdict and its effect? We do not have to do this now. If you want to try, use this chair for the judging voice and picture yourself in the other. Say its first words to her; then we can hear how she receives them."
+            "response": "His leaving is followed by a harsh verdict that says you are too damaged for anyone to stay. Would you try two chairs to hear that verdict and its effect? We do not have to do this now. If you want to try, use this chair for the judging voice and picture yourself in the other. Say its first words to her; then we can hear how she receives them."
           },
           "no": {
             "statement": "[Flatt og på vakt] Da mannen min dro, tenkte jeg: selvfølgelig gjorde han det. Hvem blir hos en som er så ødelagt?",
-            "response": "Skilsmissen blir til en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler for å høre dommen og hvordan den virker på deg? Vi trenger ikke gjøre dette nå. Hvis du vil prøve, bruk denne stolen til stemmen som dømmer, og se deg selv for deg i den andre. Si de første ordene til henne; så kan vi høre hvordan hun tar dem imot."
+            "response": "Det at han dro, blir til en hard dom: at du er for ødelagt til at noen blir. Vil du prøve to stoler for å høre dommen og hvordan den virker på deg? Vi trenger ikke gjøre dette nå. Hvis du vil prøve, bruk denne stolen til stemmen som dømmer, og se deg selv for deg i den andre. Si de første ordene til henne; så kan vi høre hvordan hun tar dem imot."
           }
         },
         {
@@ -1190,11 +1190,11 @@
           ],
           "en": {
             "statement": "[Furious] My father had his own damage, I know that. But I still hate him for bringing violence into our house and leaving us to live with it.",
-            "response": "There is unfinished business with your father: you understand what he carried, and you still hate the violence he brought into the house. If you are willing, we can bring him into the empty chair and let both parts go directly to him. Start with, 'I know you had damage, and I hate what you brought home.'"
+            "response": "There is still something you want to tell your father: you understand he had his own damage, and you still hate the violence he brought into the house. If you want to try, imagine him in the empty chair and begin with “I know you had damage, and I hate what you brought home.” We can pause after that."
           },
           "no": {
-            "statement": "[Rasende] Faren min hadde sine egne skader, det vet jeg. Men jeg hater ham fortsatt for å ha tatt volden med inn i huset vårt og latt oss leve med den.",
-            "response": "Du har fortsatt noe å si til faren din: du forstår noe av det han bar på, og du hater fortsatt volden han tok med inn i huset. Hvis du vil, henter vi ham inn i den tomme stolen og lar begge deler gå direkte til ham. Begynn med: «Jeg vet at du hadde dine skader, og jeg hater det du tok med hjem.»"
+            "statement": "[Rasende] Faren min bar på sine egne vonde erfaringer, det vet jeg. Men jeg hater ham fortsatt for å ha tatt volden med inn i huset vårt og latt oss leve med den.",
+            "response": "Det er fortsatt noe du vil si til faren din: du forstår at han bar på sine egne vonde erfaringer, og du hater fortsatt volden han tok med inn i huset. Hvis du vil prøve, se ham for deg i den tomme stolen og begynn med «Jeg vet at du bar på vonde erfaringer, og jeg hater det du tok med hjem». Vi kan stoppe etter det."
           }
         }
       ]
