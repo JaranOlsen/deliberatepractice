@@ -3,7 +3,7 @@
   "type": "mastery",
   "caseId": "case-sara",
   "difficulty": "easy",
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "supportedLevels": [
     "easy"
   ],
@@ -88,7 +88,7 @@
         "heighten_felt_sense"
       ],
       "bridge": "Gå tilbake til samme øyeblikk og øv på evokativ empati.",
-      "prompt": "Bevar følelsen i hennes egne ord; en ny metafor er valgfri.",
+      "prompt": "Bevar den følelsesmessige kraften i hennes egne ord; en ny metafor er valgfri.",
       "text": "[Såret] Da han avlyste igjen, sa jeg at det var greit. Jeg kjente meg så liten, som om jeg ikke var verdt å sette av tid til.",
       "suggestion": "Så liten ... ikke engang verdt litt plass i dagen hans. De ordene gjør vondt."
     },

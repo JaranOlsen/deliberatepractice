@@ -1430,7 +1430,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-sara_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-precision",
-    "reviewFocus": "Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting."
+    "reviewFocus": "Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep the song reaching grief without requiring that she heard its very first notes. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-laura_04": {
     "reviewStatus": "pending",
@@ -1984,7 +1986,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-sara_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Echo the concrete moment without assigning exposure or the reason for not getting into bed. Independent clinical approval remains pending."
+    "reviewFocus": "Echo the concrete moment without assigning exposure or the reason for not getting into bed. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve nights rather than narrowing to evenings; retain the close-to-bed image without supplying a reason. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-sara_10": {
     "reviewStatus": "pending",
@@ -2014,7 +2018,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-michael_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Develop the reported replay without placing the argument in an unreported kitchen. Independent clinical approval remains pending."
+    "reviewFocus": "Develop the reported replay without placing the argument in an unreported kitchen. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make replaying the argument clearly mental rather than playing back an actual recording. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-jason_03": {
     "reviewStatus": "pending",
@@ -2039,7 +2045,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-jason_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Make the access-to-conversation image tentative without diagnosing avoidance of being seen. Independent clinical approval remains pending."
+    "reviewFocus": "Make the access-to-conversation image tentative without diagnosing avoidance of being seen. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve a simple message rather than assuming its physical length; retain the tentative narrowing-doorway image. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-jason_10": {
     "reviewStatus": "pending",
@@ -2054,22 +2062,30 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-laura_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Hold the expressed blankness and guilt without manufacturing a desired closeness. Independent clinical approval remains pending."
+    "reviewFocus": "Hold the expressed blankness and guilt without manufacturing a desired closeness. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Blankness need not mean emptiness; preserve little feeling followed by guilt and avoid supplying another emotion. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-laura_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Do not portray alcohol as an effective dimmer or decide that sharp pain is hidden underneath. Independent clinical approval remains pending."
+    "reviewFocus": "Do not portray alcohol as an effective dimmer or decide that sharp pain is hidden underneath. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Clarify finding out the avoided thought rather than deciding what to avoid. Keep alcohol as her report, not the therapists endorsed solution. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-laura_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep the small contact and uncertainty without adding prior numbness. Independent clinical approval remains pending."
+    "reviewFocus": "Keep the small contact and uncertainty without adding prior numbness. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Clarify eyes filling with tears and changing the song; keep the unknown meaning open. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-laura_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Use a single stream image rather than infer collapse, futility or a bodily draining. Independent clinical approval remains pending."
+    "reviewFocus": "Use a single stream image rather than infer collapse, futility or a bodily draining. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "The stage direction describes hopeless feeling, not being a hopeless person; preserve his continuing stream and her waiting. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-laura_09": {
     "reviewStatus": "pending",
@@ -2089,7 +2105,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-laura_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep delayed contact as an offered spatial image without deciding she had been guarding an opening. Independent clinical approval remains pending."
+    "reviewFocus": "Keep delayed contact as an offered spatial image without deciding she had been guarding an opening. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Let kindness affect her uses nå inn; gå inn på commonly suggests being upset and misdirects the emotional meaning. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-carlos_02": {
     "reviewStatus": "pending",
@@ -2104,7 +2122,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-carlos_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Hold impact and his self-explanation together without the therapist calling him excusing or endorsing yelling. Independent clinical approval remains pending."
+    "reviewFocus": "Hold impact and his self-explanation together without the therapist calling him excusing or endorsing yelling. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Look on the face is the facial expression, not necessarily eye contact; preserve the fathers self-explanation without endorsing it. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-carlos_05": {
     "reviewStatus": "pending",
@@ -2129,12 +2149,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-nina_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Develop the tired smile without claiming a motive to hide herself. Independent clinical approval remains pending."
+    "reviewFocus": "Develop the tired smile without claiming a motive to hide herself. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep tired rather than silently intensifying it to worn out; the working-smile image remains vivid. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nina_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Remove an invented heavy voice and stay with fatigue plus apology. Independent clinical approval remains pending."
+    "reviewFocus": "Remove an invented heavy voice and stay with fatigue plus apology. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve little remaining energy rather than merely saying tired, and retain the added apology without a therapist demand. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nina_06": {
     "reviewStatus": "pending",
@@ -2144,7 +2168,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-nina_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Do not invent midnight, a counter or a safety/permission function for late cleaning. Independent clinical approval remains pending."
+    "reviewFocus": "Do not invent midnight, a counter or a safety/permission function for late cleaning. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve late at night, exhausted, and cleaning generally rather than only washing; the future kitchen remains an image. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nina_08": {
     "reviewStatus": "pending",
@@ -2154,12 +2180,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-nina_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Use the given sensory sequence without inventing covered sounds or a reason that the household must not pause. Independent clinical approval remains pending."
+    "reviewFocus": "Use the given sensory sequence without inventing covered sounds or a reason that the household must not pause. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve tears and her predicted privacy rather than turning it into a confirmed observation of nobody noticing. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nina_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Reflect the current waiting without deciding what the entire former relationship was like. Independent clinical approval remains pending."
+    "reviewFocus": "Reflect the current waiting without deciding what the entire former relationship was like. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve probably, not certainty that he never noticed; keep the looking-up image as a possible felt scene. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nina_11": {
     "reviewStatus": "pending",
@@ -2169,7 +2199,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-aisha_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Voice both available pulls without supplying a shared survival motive or physical actions. Independent clinical approval remains pending."
+    "reviewFocus": "Voice both available pulls without supplying a shared survival motive or physical actions. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Beg retains desperate force; telling them to leave her alone remains distinct from merely asking. Both wishes can be true. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-aisha_03": {
     "reviewStatus": "pending",
@@ -2189,7 +2221,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-aisha_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Replace the verdict in denial with a descriptive cue and check current suicidal thoughts directly; reassurance does not settle recent risk. Independent clinical approval remains pending."
+    "reviewFocus": "Replace the verdict in denial with a descriptive cue and check current suicidal thoughts directly; reassurance does not settle recent risk. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make texted back ordinary Norwegian; preserve recent suicidal thoughts, uncertainty and the direct current first check. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-aisha_08": {
     "reviewStatus": "pending",
@@ -2199,7 +2233,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-aisha_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep the known sequence and uncertainty without adding bodily bracing or an inferred shame mechanism. Independent clinical approval remains pending."
+    "reviewFocus": "Keep the known sequence and uncertainty without adding bodily bracing or an inferred shame mechanism. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Retain gentleness/mildness rather than replacing it with generic kindness; leave why open and do not require accepting it. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-aisha_10": {
     "reviewStatus": "pending",
@@ -2209,17 +2245,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-aisha_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Evoke the empty chat without assigning a wish for the person to return. Independent clinical approval remains pending."
+    "reviewFocus": "Evoke the empty chat without assigning a wish for the person to return. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Deliberate delivery is measured rather than merely clear; preserve the actual deletion and returning to the empty screen. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-aisha_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Offer watchfulness without declaring an inner calm/alarm structure. Independent clinical approval remains pending."
+    "reviewFocus": "Offer watchfulness without declaring an inner calm/alarm structure. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make watching for the next turn idiomatic without requiring trust in a good day or a promised relapse. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-david_02": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep subjective loss of position without saying he is nothing or inventing others’ judgments. Independent clinical approval remains pending."
+    "reviewFocus": "Keep subjective loss of position without saying he is nothing or inventing others’ judgments. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep subjective worthlessness and best-in-the-room ranking without the awkward best person reading as a moral verdict. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-david_03": {
     "reviewStatus": "pending",
@@ -2229,7 +2271,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-david_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep one offered armour image without an invented attack; correct Norwegian slows voice to pace rather than volume. Independent clinical approval remains pending."
+    "reviewFocus": "Keep one offered armour image without an invented attack; correct Norwegian slows voice to pace rather than volume. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the room-remembers-person metonym natural in Norwegian while preserving his stated aim and the tentative armour image. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-david_05": {
     "reviewStatus": "pending",
@@ -2239,7 +2283,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-david_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Use the actual phone and shift of attention without supplying a trapdoor, cornering or hidden reason. Independent clinical approval remains pending."
+    "reviewFocus": "Use the actual phone and shift of attention without supplying a trapdoor, cornering or hidden reason. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Staying on top of things means keeping track/oversight, not merely following things; retain it as his own explanation. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-david_08": {
     "reviewStatus": "pending",
@@ -2264,7 +2310,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-david_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Respect the completed email; do not describe continued polishing that contradicts the marker. Independent clinical approval remains pending."
+    "reviewFocus": "Respect the completed email; do not describe continued polishing that contradicts the marker. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve sending seeming to expose him to judgment rather than asserting an actual audience response. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-marcus_02": {
     "reviewStatus": "pending",
@@ -2274,7 +2322,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-marcus_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Voice the stated military rule as a message, not a clinical truth or an asserted chest sensation. Independent clinical approval remains pending."
+    "reviewFocus": "Voice the stated military rule as a message, not a clinical truth or an asserted chest sensation. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Retain the force of his reported rule rather than weakening got people killed to might cost lives. The therapist locates it as an old rule, not established truth. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-marcus_04": {
     "reviewStatus": "pending",
@@ -2289,12 +2339,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-marcus_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Offer a restrained visual image without saying the room comes at him. Independent clinical approval remains pending."
+    "reviewFocus": "Offer a restrained visual image without saying the room comes at him. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render exposed as the felt openness of the room without a technical eksponert label or a new safety claim. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-marcus_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Reflect being thrown off without making the unknown person dangerous or adding hammering in the body. Independent clinical approval remains pending."
+    "reviewFocus": "Reflect being thrown off without making the unknown person dangerous or adding hammering in the body. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve fast disruption rather than intensifying it to completely thrown off. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-marcus_09": {
     "reviewStatus": "pending",
@@ -2304,7 +2358,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-marcus_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Stay with waiting and empty time rather than declare that the car is shelter. Independent clinical approval remains pending."
+    "reviewFocus": "Stay with waiting and empty time rather than declare that the car is shelter. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve nights rather than evenings, and the literal quiet return without an invented avoidance motive. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-marcus_11": {
     "reviewStatus": "pending",
@@ -2314,12 +2370,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-arne_easy_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Retain the offered time image but remove an unreported afternoon. Independent clinical approval remains pending."
+    "reviewFocus": "Retain the offered time image but remove an unreported afternoon. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Loosened its grip is partial easing, not the clock letting go completely; preserve the physical workshop. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-arne_easy_11": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Use his stated day and clock rather than add a lost gathering ritual. Independent clinical approval remains pending."
+    "reviewFocus": "Use his stated day and clock rather than add a lost gathering ritual. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Clarify until dinner rather than looking at the clock at dinner; keep the long-Sunday distance image. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-arne_easy_12": {
     "reviewStatus": "pending",
@@ -2329,17 +2389,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-arne_moderate_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Offer the stated noise/quiet contrast without adding voices or nobody answering him. Independent clinical approval remains pending."
+    "reviewFocus": "Offer the stated noise/quiet contrast without adding voices or nobody answering him. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep the sound/space image and tentativeness in idiomatic Norwegian. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-arne_moderate_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Voice the presented capable face without inventing a separate hidden lonely person. Independent clinical approval remains pending."
+    "reviewFocus": "Voice the presented capable face without inventing a separate hidden lonely person. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the capable-face image native without the literal face of another person. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-arne_moderate_08": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep the English no call to get up meaning in Norwegian without making the house shout. Independent clinical approval remains pending."
+    "reviewFocus": "Keep the English no call to get up meaning in Norwegian without making the house shout. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Recognize actual reported sleep, not merely a new ability to sleep. Keep the watch/house image without demanding a positive meaning. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-arne_moderate_10": {
     "reviewStatus": "pending",
@@ -2364,7 +2430,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-arne_hard_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Accept rejection of the wave image without importing a coffee scene from another item. Independent clinical approval remains pending."
+    "reviewFocus": "Accept rejection of the wave image without importing a coffee scene from another item. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Watchful is guarded, not just attentive; ordinary is everyday rather than merely common. Honor the rejected grief-wave image. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-arne_hard_05": {
     "reviewStatus": "pending",
@@ -2394,12 +2462,16 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-mia_easy_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Reflect a changed part of a valued role rather than declare loss of the entire role. Independent clinical approval remains pending."
+    "reviewFocus": "Reflect a changed part of a valued role rather than declare loss of the entire role. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-mia_easy_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep the empty time open to meaning rather than lead immediately to missing company. Independent clinical approval remains pending."
+    "reviewFocus": "Keep the empty time open to meaning rather than lead immediately to missing company. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-mia_easy_11": {
     "reviewStatus": "pending",
@@ -2409,17 +2481,23 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-mia_easy_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep the spatial image without adding a lost-and-restored voice history. Independent clinical approval remains pending."
+    "reviewFocus": "Keep the spatial image without adding a lost-and-restored voice history. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Use an emotional delivery direction and natural stopped-to-listen phrasing, not a physical distance. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-mia_moderate_05": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Remove the invented evening and a fixed goodbye meaning while retaining an offered proximity image. Independent clinical approval remains pending."
+    "reviewFocus": "Remove the invented evening and a fixed goodbye meaning while retaining an offered proximity image. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve even-after emphasis and drawing as an activity, not a picture that literally stopped. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-mia_hard_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Acknowledge the corrected choice directly rather than replace trapped with a new two-cost image. Independent clinical approval remains pending."
+    "reviewFocus": "Acknowledge the corrected choice directly rather than replace trapped with a new two-cost image. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep an actual correction and emotional distance; leaving is possible but costly, not entrapment. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-mia_hard_10": {
     "reviewStatus": "pending",
@@ -2434,7 +2512,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-nora_easy_07": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Develop her own carrying image without asserting why there was no room at work. Independent clinical approval remains pending."
+    "reviewFocus": "Develop her own carrying image without asserting why there was no room at work. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Holding the meeting together is more than keeping it going; preserve her work and carrying the feeling afterward. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nora_moderate_04": {
     "reviewStatus": "pending",
@@ -2444,22 +2524,30 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-nora_moderate_06": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Offer the burden of preparation without labeling every explanation a defense. Independent clinical approval remains pending."
+    "reviewFocus": "Offer the burden of preparation without labeling every explanation a defense. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve always rather than softening it to merely repeated preparation; keep the already-beside-her image tentative. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nora_moderate_09": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Make the stated two-cost dilemma vivid without a confusing promise about leaving everything behind. Independent clinical approval remains pending."
+    "reviewFocus": "Make the stated two-cost dilemma vivid without a confusing promise about leaving everything behind. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make costs on both roads natural without choosing for her or making staying the easy option. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nora_moderate_10": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Use her ordinary-place image without inventing dinner with friends. Independent clinical approval remains pending."
+    "reviewFocus": "Use her ordinary-place image without inventing dinner with friends. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nora_hard_03": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Accept her correction and locate the dilemma in treatment at work rather than a presumed cultural identity conflict. Independent clinical approval remains pending."
+    "reviewFocus": "Accept her correction and locate the dilemma in treatment at work rather than a presumed cultural identity conflict. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Her correction concerns workplace treatment, not a therapist-imposed culture split or necessarily treatment in therapy. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-evocations_case-nora_hard_04": {
     "reviewStatus": "pending",
@@ -2469,7 +2557,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-evocations_case-nora_hard_12": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-10-complete-clinical-batch-11",
-    "reviewFocus": "Keep the irretrievable part of a valued job without prescribing the image of something still behind her. Independent clinical approval remains pending."
+    "reviewFocus": "Keep the irretrievable part of a valued job without prescribing the image of something still behind her. Independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep leaving hypothetical and unable to restore the lost good part; do not recommend leaving or promise recovery. Independent native-language and clinical approval remain pending."
   },
   "dp_empathic-understanding_case-sara_05": {
     "reviewStatus": "pending",
@@ -8987,5 +9077,523 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Keep words-only work and make the English question about what she misses natural rather than the nominal the missing; no body focus or stronger feeling is required.",
     "languageReviewPass": "2026-12-14-empathic-explorations",
     "languageReviewFocus": "Keep words-only work and make the English question about what she misses natural rather than the nominal the missing; no body focus or stronger feeling is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-sara_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the spoken phrase and pale/still metaphor natural in Norwegian without flattening it into generic discomfort.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the spoken phrase and pale/still metaphor natural in Norwegian without flattening it into generic discomfort. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-sara_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Keep the sudden return of loss without the obscure image of weight returning to a bed.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep the sudden return of loss without the obscure image of weight returning to a bed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-sara_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Going to sleep is difficulty falling asleep, not necessarily difficulty getting into bed.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Going to sleep is difficulty falling asleep, not necessarily difficulty getting into bed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-sara_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "A possible wrong action remains possible; do not establish a flaw or actual fault while using the loose-thread image.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "A possible wrong action remains possible; do not establish a flaw or actual fault while using the loose-thread image. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-michael_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make bracing/standing guard natural rather than a literal bodily i spenn; keep the protective image tentative.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make bracing/standing guard natural rather than a literal bodily i spenn; keep the protective image tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-michael_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Retain the damp/clammy sensory force instead of replacing it with generic unpleasantness.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Retain the damp/clammy sensory force instead of replacing it with generic unpleasantness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-michael_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Calm down is two English words but ro deg ned has three; preserve the match image without a false word count.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Calm down is two English words but ro deg ned has three; preserve the match image without a false word count. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-michael_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the exposed-competence image speakable and retain its brief for-a-second scale.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the exposed-competence image speakable and retain its brief for-a-second scale. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-michael_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Resonantly echo the expressed father/son failure feeling rather than adding a small question or generic competence spotlight.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Resonantly echo the expressed father/son failure feeling rather than adding a small question or generic competence spotlight. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-jason_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the echoed greeting natural and recognizably quoted rather than an awkward hei-et nominalization.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the echoed greeting natural and recognizably quoted rather than an awkward hei-et nominalization. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-jason_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make seemed-to-know an explicit impression while retaining the unsent reply and conversational-edge image.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make seemed-to-know an explicit impression while retaining the unsent reply and conversational-edge image. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-jason_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "About five seconds is approximate duration, not an added maybe about whether it happened.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "About five seconds is approximate duration, not an added maybe about whether it happened. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-carlos_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Preserve the next hour, not merely the remainder of the current hour; make the spark/standing-up image natural.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve the next hour, not merely the remainder of the current hour; make the spark/standing-up image natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-carlos_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Stage direction names a felt sense of worthlessness; the fading-father image remains a feeling, not actual lost respect.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Stage direction names a felt sense of worthlessness; the fading-father image remains a feeling, not actual lost respect. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-carlos_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Preserve worry rather than certifying fear and do not add that the son dares to approach. Keep the weather image tentative.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve worry rather than certifying fear and do not add that the son dares to approach. Keep the weather image tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Keep felt worthlessness and needing help; make the worth image natural without adding an audience judging her status.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep felt worthlessness and needing help; make the worth image natural without adding an audience judging her status. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-aisha_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Having no say is influence over how she is seen, not merely no opportunity to utter a word; do not assert an actual privacy breach.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Having no say is influence over how she is seen, not merely no opportunity to utter a word; do not assert an actual privacy breach. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-marcus_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "The direction describes hopeless feeling, not a hopeless person; retain washed-out colour without claiming all talking is useless.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "The direction describes hopeless feeling, not a hopeless person; retain washed-out colour without claiming all talking is useless. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-marcus_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the tentative familiar-writing/drawer image natural while leaving what it brings close unnamed.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the tentative familiar-writing/drawer image natural while leaving what it brings close unnamed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_easy_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Retain a tentative empty-place image and use a natural check of experiential fit.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Retain a tentative empty-place image and use a natural check of experiential fit. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Calling her over is more than calling her name; the moment has nowhere to go, not a literal person to walk to.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Calling her over is more than calling her name; the moment has nowhere to go, not a literal person to walk to. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Keep the waiting personification, not just the cupboards standing in place.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep the waiting personification, not just the cupboards standing in place. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make neat/untouched and fit checking natural without asserting that the bed must symbolize the entire loss.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make neat/untouched and fit checking natural without asserting that the bed must symbolize the entire loss. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the fleeting familiar-sound image speakable and keep almost rather than a claimed presence.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the fleeting familiar-sound image speakable and keep almost rather than a claimed presence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make keeping a place and the offered benefit natural, not a literal ownership claim.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make keeping a place and the offered benefit natural, not a literal ownership claim. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Guilt is a felt reaction, not a statement of actual fault; retain the peace-at-the-door image.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Guilt is a felt reaction, not a statement of actual fault; retain the peace-at-the-door image. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Off duty is a caregiving-watch metaphor; make it natural while keeping being her husband distinct from the ended watch.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Off duty is a caregiving-watch metaphor; make it natural while keeping being her husband distinct from the ended watch. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make room to live a natural image, retaining the offered possibility of keeping something of her nearby and allowing correction.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make room to live a natural image, retaining the offered possibility of keeping something of her nearby and allowing correction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Other parts does not mean all the rest; preserve the handed-over polished story.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Other parts does not mean all the rest; preserve the handed-over polished story. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Keep laughter and felt guilt coexisting rather than actual blame; make the optional shadow-image fit check idiomatic.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep laughter and felt guilt coexisting rather than actual blame; make the optional shadow-image fit check idiomatic. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Hold onto need not mean a literal object in the hands; retain the tentative days-shape image.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Hold onto need not mean a literal object in the hands; retain the tentative days-shape image. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Standing back is holding distance, not being left behind. Keep the client free to distinguish their own leave-the-room image.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Standing back is holding distance, not being left behind. Keep the client free to distinguish their own leave-the-room image. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Preserve the recipe/conversation image and reply having nowhere to reach her, with a genuine fit check.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve the recipe/conversation image and reply having nowhere to reach her, with a genuine fit check. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Keep guarded delivery and the refusal to recreate last days; the optional detail stays only with laughter.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep guarded delivery and the refusal to recreate last days; the optional detail stays only with laughter. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Retain a hypothetical unfamiliar hallway rather than declaring what putting the coat away will mean.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Retain a hypothetical unfamiliar hallway rather than declaring what putting the coat away will mean. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-arne_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the space-in-conversation image natural and leave company distinct from the mere number of visitors.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the space-in-conversation image natural and leave company distinct from the mere number of visitors. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_easy_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Remove the redundant still-continues calque while retaining the tentative pencil/picture contrast.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Remove the redundant still-continues calque while retaining the tentative pencil/picture contrast. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Gets ahead of me is help pre-empting her, not merely being physically in front; retain an optional decision/answer image.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Gets ahead of me is help pre-empting her, not merely being physically in front; retain an optional decision/answer image. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Left the chair need not mean he actively placed it in that moment; keep the possible thought-for-her-place image tentative.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Left the chair need not mean he actively placed it in that moment; keep the possible thought-for-her-place image tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the helpful-action/running-behind image speakable and getting cross an irritated feeling rather than a sulky judgment.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the helpful-action/running-behind image speakable and getting cross an irritated feeling rather than a sulky judgment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Keep room as usable space/capacity while recognizing the lost part of working life; no benefit has to cancel the loss.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep room as usable space/capacity while recognizing the lost part of working life; no benefit has to cancel the loss. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the offered real-place image native, tied to the actual choice of music rather than an abstract job holding a place.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the offered real-place image native, tied to the actual choice of music rather than an abstract job holding a place. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the list leaving out being sisters natural; the conjecture is a question, not a required emotional interpretation.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the list leaving out being sisters natural; the conjecture is a question, not a required emotional interpretation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Supplied for you means others answering for her; make the pause/answer image clear and speakable.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Supplied for you means others answering for her; make the pause/answer image clear and speakable. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Keep the hypothetical clock-in-view image without the stiff literal synlig phrasing.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep the hypothetical clock-in-view image without the stiff literal synlig phrasing. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Use a natural check of matching pace/choosing the route, without turning help into deciding for her.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Use a natural check of matching pace/choosing the route, without turning help into deciding for her. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the physically-fitting tour versus lost loved work contrast natural; keep it an offered image, not a recovered-capacity claim.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the physically-fitting tour versus lost loved work contrast natural; keep it an offered image, not a recovered-capacity claim. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make filling her answer-space everyday Norwegian while retaining others actual intervention.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make filling her answer-space everyday Norwegian while retaining others actual intervention. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_easy_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Design is utformingen, not necessarily drawings; preserve her exclusion from presenting her own work.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Design is utformingen, not necessarily drawings; preserve her exclusion from presenting her own work. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the imposed introduction order natural without changing her parents origin into her own or denying her occupation.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the imposed introduction order natural without changing her parents origin into her own or denying her occupation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make arranging a neat account natural, retaining the room for a messy version rather than requiring one.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make arranging a neat account natural, retaining the room for a messy version rather than requiring one. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Design remains broader than drawings, with the offered place/voice image rather than deciding her next action.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Design remains broader than drawings, with the offered place/voice image rather than deciding her next action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make the parallel work/belonging explanation native; do not treat explaining belonging as a legitimate requirement.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make the parallel work/belonging explanation native; do not treat explaining belonging as a legitimate requirement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Cope is takle rather than a mastery outcome; preserve praise/applause as crowding attention to her work.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Cope is takle rather than a mastery outcome; preserve praise/applause as crowding attention to her work. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Crowd out is fortrenge, not necessarily an active shove. Mirror the exact localized client phrase and keep wanted support distinct from its impact.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Crowd out is fortrenge, not necessarily an active shove. Mirror the exact localized client phrase and keep wanted support distinct from its impact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Line everything up is ordering the account, not literally placing things in a row; make putting down its pieces speakable.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Line everything up is ordering the account, not literally placing things in a row; make putting down its pieces speakable. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Make words needing to be heard unambiguous; it is not her needing to hear someone elses words.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Make words needing to be heard unambiguous; it is not her needing to hear someone elses words. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "A request is a forespørsel, not merely a message/instruction; mirror the same word inside the offered wrapping-in-papers image.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "A request is a forespørsel, not merely a message/instruction; mirror the same word inside the offered wrapping-in-papers image. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Keep the beside/matching-pace image and make its fit check natural without requiring acceptance.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Keep the beside/matching-pace image and make its fit check natural without requiring acceptance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Recognition of the problem is erkjennelse, not necessarily praise. Make the remaining weight of follow-up natural.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Recognition of the problem is erkjennelse, not necessarily praise. Make the remaining weight of follow-up natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "The request is for others to knock, not her own wish to knock; retain the explicit neither-image option after correction.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "The request is for others to knock, not her own wish to knock; retain the explicit neither-image option after correction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Preserve photographs as the topic rather than pictures generally; an ordinary interest need not be preceded by explaining discrimination.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Preserve photographs as the topic rather than pictures generally; an ordinary interest need not be preceded by explaining discrimination. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-mia_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-evocations_case-nora_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-evocations",
+    "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+    "languageReviewPass": "2026-12-14-empathic-evocations",
+    "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
   }
 };

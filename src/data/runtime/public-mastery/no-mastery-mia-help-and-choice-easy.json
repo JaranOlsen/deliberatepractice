@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -94,10 +94,10 @@
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "bridge": "Mia beskriver tidspunktet for hjelpen fra Alex på avstand.",
-      "prompt": "Bruk beskrivelsen hennes til å gjøre øyeblikket nærere, og undersøk om det passer.",
-      "text": "[Flatt] Hjelpen fra Alex kommer foran meg.",
-      "suggestion": "Er det som om han kommer til svaret mens du fortsatt bestemmer hva du vil?"
+      "bridge": "Mia beskriver med følelsesmessig avstand hvordan hjelpen fra Alex kommer henne i forkjøpet.",
+      "prompt": "Bruk beskrivelsen hennes til å gjøre øyeblikket mer levende, og undersøk om det passer.",
+      "text": "[Flatt] Hjelpen fra Alex kommer meg i forkjøpet.",
+      "suggestion": "Er det som om han har svaret klart mens du fortsatt bestemmer deg for hva du vil?"
     },
     {
       "id": "mastery_mia_easy_08",

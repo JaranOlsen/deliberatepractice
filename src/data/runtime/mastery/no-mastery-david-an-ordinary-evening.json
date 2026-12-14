@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -101,9 +101,9 @@
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "bridge": "Han beskriver på avstand hvordan det er å være vanlig.",
-      "prompt": "Gjør det nært uten å ydmyke ham.",
-      "text": "[Verdiløs] Hvis jeg ikke er den beste personen i rommet, føler jeg meg vanlig, og vanlig er nesten verre enn å mislykkes.",
+      "bridge": "Med følelsesmessig avstand beskriver han hvordan det kjennes å være vanlig.",
+      "prompt": "Gjør opplevelsen levende uten å ydmyke ham.",
+      "text": "[Føler seg verdiløs] Hvis jeg ikke er best i rommet, føler jeg meg vanlig, og vanlig er nesten verre enn å mislykkes.",
       "suggestion": "Ikke den beste, og plutselig kjennes «vanlig» som et langt fall."
     },
     {

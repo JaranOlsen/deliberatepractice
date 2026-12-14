@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -94,8 +94,8 @@
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "bridge": "Han beskriver på avstand de vanlige tingene han ville fortalt henne.",
-      "prompt": "Tilby ett nært bilde og undersøk om det passer.",
+      "bridge": "Han beskriver hverdagslige ting han ville fortalt henne, med avstand til følelsene.",
+      "prompt": "Tilby ett treffende bilde og undersøk om det passer.",
       "text": "[Saklig] Jeg har små ting å fortelle henne. Været. Spøken til Tom.",
       "suggestion": "De små bitene av dagen din vender seg fortsatt mot henne. Høres det riktig ut?"
     },

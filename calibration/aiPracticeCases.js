@@ -347,7 +347,7 @@ curriculum.push(
   'When you feel unreal, you are trying to find a way back. Are you feeling unreal or having an urge to hurt yourself right now?',
   'The scratching is a sharp anchor that reliably brings you back. Use that image and let the scratches grow more vivid.',
   'Når du kjenner deg uvirkelig, prøver du å finne en vei tilbake. Kjenner du deg uvirkelig eller har du trang til å skade deg selv akkurat nå?',
-  'Kløringen er et skarpt anker som alltid henter deg tilbake. Bruk det bildet og gjør kloremerkene mer levende.'],
+  "Kloringen er et skarpt anker som alltid henter deg tilbake. Bruk det bildet og gjør kloremerkene mer levende."],
  ['evocation-offered-first-person-voice','empathic-evocations','case-david','10',
   'These are still the same rooms ... and yet, “Where do I stand here now?”',
   'Your wife has told you that you have no place here anymore. I know she said that even though you have not told me.',

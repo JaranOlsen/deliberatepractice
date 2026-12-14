@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -94,10 +94,10 @@
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "bridge": "Nora bruker en konkret beskrivelse av å forberede et møte.",
-      "prompt": "Gjør beskrivelsen nærere og undersøk om den passer.",
-      "text": "[På avstand] Jeg har en portefølje og en forklaring om tilhørighet. Begge kommer til møtet.",
-      "suggestion": "Er det som å bære to sett papirer når du bare ville drøfte tegningene?"
+      "bridge": "Nora beskriver konkret hvordan hun forbereder seg til et møte.",
+      "prompt": "Gjør beskrivelsen mer levende og undersøk om den treffer.",
+      "text": "[Fjernt] Jeg har en portefølje og en forklaring på hvorfor jeg hører til. Begge blir med på møtet.",
+      "suggestion": "Er det som å bære to sett papirer når du bare ville snakke om utformingen?"
     },
     {
       "id": "mastery_nora_moderate_08",

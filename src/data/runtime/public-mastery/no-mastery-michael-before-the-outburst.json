@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Michael · Før utbruddet",
   "orientation": "Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -102,7 +102,7 @@
         "legacy_matrix_item"
       ],
       "bridge": "Michael beskriver varmen når han blir rettet foran andre.",
-      "prompt": "Gjør opplevelsen nær uten å overdrive den.",
+      "prompt": "Gjør opplevelsen levende uten å overdrive den.",
       "text": "[Fast] Når noen korrigerer meg foran teamet, blir jeg varm og slutter å høre etter.",
       "suggestion": "Det høres ut som om varmen stiger, som om en lyskaster plutselig rettes mot deg foran alle."
     },

@@ -1361,8 +1361,8 @@ export const LANGUAGE_OVERRIDES = {
     },
     "empathic-evocations": {
       "name": "Evokativ empati",
-      "description": "Bruk levende, treffende språk for å gjøre opplevelsen tydeligere eller fordype kontakten med en følelse som allerede er der.",
-      "summary": "Evokativ empati gjør det viktige i en opplevelse mer levende. Det kan hjelpe både når følelsen er på avstand, og når klienten allerede kjenner noe betydningsfullt. Bruk bilder, et sanselig uttrykk, en levende utdyping eller en treffende gjentakelse av klientens egne ord. En ny metafor er én mulighet, ikke et krav. Du kan også tilby noen få ord i jeg-form for klientens opplevelse. Gjør det tydelig at dette er et mulig uttrykk for opplevelsen, fremfor din egen selvavsløring eller et sitat fra noe som faktisk har skjedd.\n\nLa klientens opplevelse styre dybden og styrken i responsen. Hvis hen beskriver et ønske om å forsvinne, kan en lavmælt gjentakelse av de ordene virke mer evokativt enn et nytt bilde. Å gjøre ordene generelle eller svakere kan miste følelsen; å legge til dramatikk klienten ikke kjenner seg igjen i, kan også bomme. Uttrykksfull formidling kan hjelpe, men virkningen kan ikke vurderes ut fra skrevne ord alene.\n\nMålet er nyttig kontakt med følelsen, ikke mest mulig intensitet. Primær smerte eller en adaptiv reaksjon som vokser frem, kan trenge fordypning. Sekundære reaksjoner kan trenge validering og nyansering, og adaptiv sorg kan først og fremst trenge selskap. Følg det denne klienten kan bruke nå. Ta imot korrigering, tilby bilder varsomt ved behov, og ikke gjør forestilte detaljer til fakta, kroppslige symptomer eller fastslåtte motiver. La det usikre få være usikkert. Hvis klienten avviser et bilde eller ber om vanlige ord, følg korrigeringen uten å kreve et nytt bilde. Akutte sikkerhetsbekymringer eller tap av kontakt må møtes direkte; en treffende første sjekk kan gå foran evokasjon.",
+      "description": "Bruk levende, treffende språk for å gjøre følelsesopplevelsen mer levende eller fordype kontakten med en følelse som allerede er der.",
+      "summary": "Evokativ empati gjør det berørende i en opplevelse mer levende. Det kan hjelpe både når følelsen er på avstand, og når klienten allerede kjenner noe betydningsfullt. Bruk bilder, et sanselig uttrykk, en levende utdyping eller en treffende gjentakelse av klientens egne ord. En ny metafor er én mulighet, ikke et krav. Du kan også tilby noen få ord i jeg-form for klientens opplevelse. Gjør det tydelig at dette er et mulig uttrykk for opplevelsen, fremfor din egen selvavsløring eller et sitat fra noe som faktisk har skjedd.\n\nLa klientens opplevelse styre dybden og styrken i responsen. Hvis hen beskriver et ønske om å forsvinne, kan en lavmælt gjentakelse av de ordene virke mer evokativt enn et nytt bilde. Hvis du gjør ordene mer generelle eller svakere, kan kontakten med følelsen gå tapt. Å legge til dramatikk klienten ikke kjenner seg igjen i, kan også bomme. Uttrykksfull formidling kan hjelpe, men virkningen kan ikke fastslås ut fra skrevne ord alene.\n\nMålet er kontakt med følelsen som klienten kan bruke, ikke mest mulig intensitet. Primær smerte eller en adaptiv reaksjon som vokser frem, kan ha nytte av fordypning. Sekundære reaksjoner kan trenge validering og nyansering, og adaptiv sorg kan først og fremst trenge at du er til stede sammen med klienten. Følg det denne klienten kan bruke nå. Ta imot korrigering, tilby bilder som forslag når det trengs, og ikke gjør forestilte detaljer til fakta, kroppslige symptomer eller fastslåtte motiver. La det usikre få være usikkert. Hvis klienten avviser et bilde eller ber om vanlige ord, følg korrigeringen uten å kreve et nytt bilde. Akutte sikkerhetsbekymringer eller tap av kontakt må møtes direkte; en treffende første sjekk kan gå foran evokasjon.",
       "marker": "Et følelsesmessig viktig øyeblikk kan bli mer levende gjennom treffende ord eller uttrykk. Følelsen kan være svak eller fjern, eller allerede til stede og åpen for mer kontakt. Flat formidling er ingen forutsetning.",
       "aim": "Gjør opplevelsen levende med en dybde og styrke klienten kan bruke. Følg betydningen og klientens respons fremfor å søke intensitet i seg selv.",
       "practiceFocus": "Bruk levende ord, et sanselig uttrykk eller en treffende gjentakelse som passer klientens opplevelse.",
@@ -4174,7 +4174,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-sara_02": {
       "text": "[Nummen] Jeg sier til folk at det går bra, men jeg kjenner meg flat når jeg sier det.",
-      "suggestion": "Det går bra kommer glatt ut, mens noe under har blitt blekt og stille."
+      "suggestion": "«Det går bra» glir lett ut, mens noe under er blitt blekt og stille."
     },
     "dp_empathic-evocations_case-sara_03": {
       "text": "[Trist] Jeg fant jakken hans i skapet og ble stående der lenger enn det ga mening.",
@@ -4182,26 +4182,26 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-sara_04": {
       "text": "[Lavmælt] Noen morgener glemmer jeg det et sekund, og så husker jeg at vi ikke er sammen lenger.",
-      "suggestion": "Det er det ene klare sekundet, og så lander bruddet tilbake på deg som en tyngde i senga."
+      "suggestion": "I det ene klare sekundet er det borte ... så kommer tyngden av bruddet tilbake."
     },
     "dp_empathic-evocations_case-sara_05": {
       "text": "[Flau] Når venner spør hvordan det går, svarer jeg kort og bytter tema.",
       "suggestion": "Et kort svar, så et nytt tema ... som om en dør lukkes før du sier noe mer."
     },
     "dp_empathic-evocations_case-sara_06": {
-      "text": "[Trist] Jeg blir sittende på mobilen sent fordi det er vanskelig å legge seg nå.",
+      "text": "[Trist] Jeg blir sittende med mobilen til sent fordi det er vanskelig å sovne nå.",
       "suggestion": "Det er som om det lille lyset fra mobilen holder deg med selskap når natten kjennes vanskelig å møte."
     },
     "dp_empathic-evocations_case-sara_07": {
       "text": "[Lavmælt] En sang kom på i en butikk, og jeg måtte gå ut før jeg begynte å gråte.",
-      "suggestion": "De første tonene treffer deg der i butikken, og plutselig kommer sorgen helt nær."
+      "suggestion": "Den sangen treffer deg der i butikken, og plutselig kommer sorgen helt nær."
     },
     "dp_empathic-evocations_case-sara_08": {
       "text": "[Flau] Jeg tenker stadig at jeg kanskje gjorde noe galt, men jeg finner ikke ut hva.",
-      "suggestion": "Tankene leter etter feilen, som om én løs tråd kan få hele bruddet til å gi mening."
+      "suggestion": "Tankene leter etter hva du kan ha gjort galt, som om én løs tråd kunne få bruddet til å gi mening."
     },
     "dp_empathic-evocations_case-sara_09": {
-      "text": "[Trist] Noen kvelder sitter jeg på gulvet ved siden av senga en stund i stedet for å legge meg.",
+      "text": "[Trist] Noen netter sitter jeg på gulvet ved siden av senga en stund i stedet for å legge meg.",
       "suggestion": "På gulvet ved siden av senga ... så nær, og likevel blir du sittende der."
     },
     "dp_empathic-evocations_case-sara_10": {
@@ -4214,7 +4214,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-michael_02": {
       "text": "[Anspent] Jeg går inn i møter og forventer at folk skal rote det til, og jeg hater at jeg gjør det.",
-      "suggestion": "Du kommer inn allerede i spenn, som om en del av deg står vakt ved døra før noen har sagt noe."
+      "suggestion": "Du kommer inn og er allerede på vakt, som om en del av deg vokter døra før noen har sagt noe."
     },
     "dp_empathic-evocations_case-michael_03": {
       "text": "[Anspent] På slutten av dagen skjønner jeg hvor mange kommentarer jeg ikke sa.",
@@ -4222,7 +4222,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-michael_04": {
       "text": "[Flau] Når jeg har smelt, blir jeg flau etterpå, men jeg prøver mest å ikke tenke på det.",
-      "suggestion": "Flauheten blir liggende der etterpå, tung og ubehagelig, mens du prøver å gå utenom den."
+      "suggestion": "Flauheten ligger der etterpå, tung og klam, mens du prøver å gå utenom den."
     },
     "dp_empathic-evocations_case-michael_05": {
       "text": "[Defensiv] Når kona mi sukker mens jeg forklarer noe, går jeg ut fra at hun allerede har bestemt at jeg tar feil.",
@@ -4230,11 +4230,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-michael_06": {
       "text": "[Anspent] Hvis noen sier ro deg ned midt i en krangel, blir jeg sintere med en gang og slutter å høre resten.",
-      "suggestion": "Det er som om de to ordene tenner en fyrstikk, og sinnet blusser opp før du hører noe mer."
+      "suggestion": "Det er som om de ordene tenner en fyrstikk, og sinnet blusser opp før du hører noe mer."
     },
     "dp_empathic-evocations_case-michael_07": {
       "text": "[Flau] Når jeg ikke vet svaret i et møte, føler jeg meg blottstilt foran alle.",
-      "suggestion": "Å ikke vite åpner et nakent sted, som om all kompetansen du støtter deg på plutselig står uten skjold."
+      "suggestion": "Å ikke vite ... som om kompetansen du vanligvis støtter deg på, et øyeblikk står helt uten skjold."
     },
     "dp_empathic-evocations_case-michael_08": {
       "text": "[Defensiv] Noen ganger smeller jeg med dører fordi jeg ikke vet hva annet jeg skal gjøre med følelsen.",
@@ -4245,8 +4245,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Som om det å si unnskyld først ville sette deg et trinn under henne."
     },
     "dp_empathic-evocations_case-michael_10": {
-      "text": "[Skamfull] Om natten spiller jeg av krangelen og hører hvor skarp jeg hørtes ut.",
-      "suggestion": "Krangelen er over, men den skarpe stemmen din fortsetter å gi gjenlyd utover natten."
+      "text": "[Skamfull] Om natten går jeg gjennom krangelen igjen og hører hvor skarp jeg hørtes ut.",
+      "suggestion": "Krangelen er over, men skarpheten i din egen stemme fortsetter å gi gjenlyd utover natten."
     },
     "dp_empathic-evocations_case-jason_01": {
       "text": "[Stille] Når det er min tur i et møte, mister jeg tråden i det jeg skulle si.",
@@ -4278,11 +4278,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-jason_08": {
       "text": "[Stille og skamfull] Jeg skriver enkle meldinger om og om igjen, og noen ganger sender jeg dem ikke.",
-      "suggestion": "En liten melding, skrevet om og om igjen ... som om døråpningen inn til samtalen blir stadig smalere."
+      "suggestion": "En enkel melding, skrevet om og om igjen ... som om døråpningen inn til samtalen blir stadig smalere."
     },
     "dp_empathic-evocations_case-jason_09": {
       "text": "[Engstelig] Selv det å si hei i gangen kan høres feil ut for meg etterpå.",
-      "suggestion": "Det lille hei-et blir hengende i ørene dine, som om ett vanlig ord har blitt bevis mot deg."
+      "suggestion": "Det lille «hei» blir hengende i ørene dine, som om ett vanlig ord har blitt bevis mot deg."
     },
     "dp_empathic-evocations_case-jason_10": {
       "text": "[Stille] I grupper følger jeg med på hvor utgangen er før jeg blir med i samtalen.",
@@ -4301,11 +4301,11 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Vennligheten hans treffer et sted som allerede har trukket skoddene igjen, et forsøk på å ikke bli lurt to ganger."
     },
     "dp_empathic-evocations_case-laura_04": {
-      "text": "[Skamfull] Datteren min sendte bilder fra en tur, og jeg så jo at det var fint, men jeg kjente meg mest tom og fikk dårlig samvittighet for det.",
-      "suggestion": "De fine bildene, og den tomheten inni deg ... med skyldfølelsen som legger seg oppå."
+      "text": "[Skamfull] Datteren min sendte bilder fra en tur, og jeg så jo at det var fint, men jeg kjente ikke stort og fikk så dårlig samvittighet for det.",
+      "suggestion": "De fine bildene ... du kjenner ikke stort, og så legger skyldfølelsen seg oppå."
     },
     "dp_empathic-evocations_case-laura_05": {
-      "text": "[Fjern] Vin hjelper meg å skru av om kvelden. Jeg heller i glasset før jeg egentlig vet hva jeg prøver å slippe å tenke på.",
+      "text": "[Fjern] Vin hjelper meg å skru av om natten. Jeg heller i glasset før jeg helt har funnet ut hva jeg prøver å slippe å tenke på.",
       "suggestion": "Før du engang vet hva du ikke vil tenke på, er vinen allerede i glasset."
     },
     "dp_empathic-evocations_case-laura_06": {
@@ -4313,11 +4313,11 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Det er som om du legger deg ned, men noe i deg fortsatt står vakt og lytter etter neste lyd."
     },
     "dp_empathic-evocations_case-laura_07": {
-      "text": "[Anspent og på gråten] Noen ganger kommer det en sang på, og øynene fylles, så jeg bytter før jeg egentlig vet hva det handler om.",
-      "suggestion": "Musikken får tårene frem ... og du bytter før du vet hva den har truffet."
+      "text": "[Anspent og på gråten] Noen ganger kommer det en sang på, og øynene fylles med tårer, så jeg bytter sang før jeg egentlig vet hva det handler om.",
+      "suggestion": "Musikken får tårene frem ... og du bytter sang før du vet hva den har truffet."
     },
     "dp_empathic-evocations_case-laura_08": {
-      "text": "[Håpløs] Når eksen min begynner å forklare hvorfor han dro, slutter jeg å prøve å svare og venter bare på at det skal være over.",
+      "text": "[Kjenner håpløshet] Når eksen min begynner å forklare hvorfor han dro, slutter jeg å prøve å svare og venter bare på at det skal være over.",
       "suggestion": "Ordene hans fortsetter å komme, og du slutter å prøve å svare ... venter på at den strømmen skal ta slutt."
     },
     "dp_empathic-evocations_case-laura_09": {
@@ -4329,8 +4329,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Å vite at den står der, ferdigpakket, rett ved døra ... nok til at du sover litt bedre."
     },
     "dp_empathic-evocations_case-carlos_01": {
-      "text": "[Defensiv] Når noen gliser til meg på arbeidslaget, blir jeg fort anspent og bruker resten av timen på å sørge for at ingen tror jeg lot det passere.",
-      "suggestion": "Det gliset ser ut til å treffe som en gnist, og plutselig går den neste timen med til å vise at ingen får tråkke på deg."
+      "text": "[Defensiv] Når noen gliser til meg på arbeidslaget, blir jeg fort anspent og bruker den neste timen på å sørge for at ingen tror jeg lot det passere.",
+      "suggestion": "Det er som om gliset slår en gnist, og den neste timen går med til å vise at du ikke lar noen tråkke på deg."
     },
     "dp_empathic-evocations_case-carlos_02": {
       "text": "[Macho] Faren min pleide å si at bare svake menn snakker om følelser, og jeg hører det fortsatt når folk spør hva som skjer med meg.",
@@ -4341,8 +4341,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Frem og tilbake på kjøkkenet, som om ordene hennes ville ta deg igjen hvis du satte deg."
     },
     "dp_empathic-evocations_case-carlos_04": {
-      "text": "[Skamfull] Jeg husker stadig blikket til sønnen min etter at jeg ropte, men så sier jeg til meg selv at alle fedre mister det av og til.",
-      "suggestion": "Det blikket hans blir hos deg ... selv når du sier til deg selv at alle fedre mister det av og til."
+      "text": "[Skamfull] Jeg husker stadig ansiktsuttrykket til sønnen min etter at jeg ropte, men så sier jeg til meg selv at alle fedre mister det av og til.",
+      "suggestion": "Det uttrykket i ansiktet hans blir værende hos deg ... selv når du sier til deg selv at alle fedre mister det av og til."
     },
     "dp_empathic-evocations_case-carlos_05": {
       "text": "[Defensiv] Når kona mi sier at jeg drikker for mye, begynner jeg å ramse opp alt jeg gjør for familien så hun skal la det ligge.",
@@ -4357,7 +4357,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du slutter å snakke, som om du holder de neste ordene fast bak tennene."
     },
     "dp_empathic-evocations_case-carlos_08": {
-      "text": "[Verdiløs] Hvis jeg gir meg foran sønnen min, føler jeg at jeg har lært ham å ikke respektere meg.",
+      "text": "[Føler seg verdiløs] Hvis jeg gir meg foran sønnen min, føler jeg at jeg har lært ham å ikke respektere meg.",
       "suggestion": "Å gi seg føles som å krympe i øynene hans, som om omrisset ditt som far blekner rett foran ham."
     },
     "dp_empathic-evocations_case-carlos_09": {
@@ -4366,7 +4366,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-carlos_10": {
       "text": "[Bekymret] Jeg er redd sønnen min lærer å sjekke humøret mitt før han bestemmer seg for om det er trygt å snakke.",
-      "suggestion": "Den frykten treffer hardt, tanken på at sinnet ditt kan bli været han sjekker før han våger å komme nær."
+      "suggestion": "Den bekymringen treffer hardt, tanken på at sinnet ditt kan bli været han sjekker før han tar et skritt nærmere."
     },
     "dp_empathic-evocations_case-nina_01": {
       "text": "[Sliten] Idet jeg setter meg ned, kommer jeg på tre ting jeg ikke har gjort, og så reiser jeg meg igjen.",
@@ -4377,43 +4377,43 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Det såre kommer opp et øyeblikk, og så trekkes tanken om at du burde være takknemlig over det som et teppe."
     },
     "dp_empathic-evocations_case-nina_03": {
-      "text": "[Verdiløs] Når jeg trenger hjelp, blir jeg flau, som om jeg har feilet med de grunnleggende tingene alle andre får til.",
-      "suggestion": "Å trenge hjelp får deg til å krympe, som om én forespørsel kan senke hele verdien din i rommet."
+      "text": "[Føler seg verdiløs] Når jeg trenger hjelp, blir jeg flau, som om jeg har mislyktes med de grunnleggende tingene alle andre får til.",
+      "suggestion": "Å trenge hjelp får deg til å krympe, som om selve behovet kunne gjøre deg mindre verdt."
     },
     "dp_empathic-evocations_case-nina_04": {
       "text": "[Sliten] Jeg smiler og fortsetter, for hvis jeg stopper, spør folk om noe er galt, og da må jeg håndtere det også.",
-      "suggestion": "Som om også smilet må fortsette å jobbe når du allerede er utslitt."
+      "suggestion": "Som om også smilet må fortsette å jobbe når du allerede er sliten."
     },
     "dp_empathic-evocations_case-nina_05": {
       "text": "[Unnskyldende] Utover kvelden er jeg så sliten at jeg knapt klarer å svare sønnen min, og så beklager jeg fordi han ikke har bedt om en sliten mor.",
-      "suggestion": "Noen få ord til sønnen din når du er så sliten ... og så kommer unnskyldningen for å være sliten også."
+      "suggestion": "Noen få ord til sønnen din, med så lite energi igjen ... og så en unnskyldning for å være sliten også."
     },
     "dp_empathic-evocations_case-nina_06": {
       "text": "[Splittet] Å si nei gjør meg panisk, selv ved små ting, fordi jeg begynner å se for meg at den andre bestemmer seg for at jeg er egoistisk.",
       "suggestion": "Det lille neiet, med ordet «egoistisk» som plutselig ruver over det."
     },
     "dp_empathic-evocations_case-nina_07": {
-      "text": "[Sliten] Jeg vasker sent på kvelden selv om jeg er helt utslitt, fordi det ødelegger hele morgenen å våkne til et rotete kjøkken.",
-      "suggestion": "Sent på kvelden, utslitt ... og morgendagens rotete kjøkken tar allerede plass."
+      "text": "[Sliten] Jeg gjør rent sent på natten selv når jeg er utslitt, fordi det ødelegger hele morgenen å våkne til et rotete kjøkken.",
+      "suggestion": "Sent på natten, utslitt ... og morgendagens rotete kjøkken tar allerede plass."
     },
     "dp_empathic-evocations_case-nina_08": {
       "text": "[Skyldpreget] Hvis huset er rotete, skammer jeg meg før noen sier noe, og begynner å forklare hva som kom i veien.",
       "suggestion": "Skammen kommer før noen har sagt noe, og forklaringene reiser seg foran deg som et skjold."
     },
     "dp_empathic-evocations_case-nina_09": {
-      "text": "[På gråten] Jeg gråter på kjøkkenet der ingen legger merke til det, skyller ansiktet og går ut igjen.",
+      "text": "[Med tårer] Jeg gråter på kjøkkenet der ingen kommer til å legge merke til det, skyller ansiktet og går ut igjen.",
       "suggestion": "Tårer på kjøkkenet, vann i ansiktet ... og så ut igjen."
     },
     "dp_empathic-evocations_case-nina_10": {
-      "text": "[Ensom] Jeg venter fortsatt på at eksen min skal legge merke til hvor sliten jeg er, selv om han ikke bor her lenger og sikkert aldri la merke til det.",
+      "text": "[Ensom] Jeg venter fortsatt på at eksen min skal legge merke til hvor sliten jeg er, selv om han ikke bor her lenger og antakelig aldri la merke til det.",
       "suggestion": "Han bor ikke der lenger, og likevel er det som om du venter på at han skal løfte blikket og se hvor sliten du er."
     },
     "dp_empathic-evocations_case-aisha_01": {
       "text": "[Mistroisk] Du sier at notatene dine er private, men hvis du skriver at jeg er ustabil, får jeg ikke vite det før det allerede er der ute.",
-      "suggestion": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får sagt noe om hvordan andre ser deg."
+      "suggestion": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får være med og påvirke bildet andre får av deg."
     },
     "dp_empathic-evocations_case-aisha_02": {
-      "text": "[Desperat] Jeg kan be noen om å bli og så be dem la meg være i fred i samme samtale, og akkurat da mener jeg begge deler.",
+      "text": "[Desperat] Jeg kan trygle noen om å bli og så si at de skal la meg være i fred i samme samtale, og akkurat da mener jeg begge deler.",
       "suggestion": "Nesten i samme åndedrag: «Bli hos meg» og «La meg være i fred» ... og begge kjennes sanne."
     },
     "dp_empathic-evocations_case-aisha_03": {
@@ -4433,7 +4433,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Det høres ut som om «ha det» begynner å lukke en dør, og du strekker deg allerede etter å holde den åpen litt lenger."
     },
     "dp_empathic-evocations_case-aisha_07": {
-      "text": "[På vakt, usikker] Forrige uke fikk jeg selvmordstanker da han forsvant, men så tekstet han tilbake, så kanskje jeg har det greit nå og vi ikke trenger å gjøre det til en stor greie.",
+      "text": "[På vakt, usikker] Forrige uke fikk jeg selvmordstanker da han forsvant, men så sendte han meg en melding tilbake, så kanskje jeg har det greit nå og vi ikke trenger å gjøre det til en stor greie.",
       "suggestion": "Å få svar kan ha gitt lettelse. Har du tanker om å ta livet ditt nå?"
     },
     "dp_empathic-evocations_case-aisha_08": {
@@ -4442,7 +4442,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-aisha_09": {
       "text": "[På gråten] Når noen er milde med meg, gråter jeg før jeg skjønner hvorfor, og så blir jeg flau og vil at de skal slutte å være snille.",
-      "suggestion": "Vennligheten vekker tårer før du vet hvorfor ... så kommer flauheten, og du vil at de skal slutte å være snille."
+      "suggestion": "Mildheten vekker tårer før du vet hvorfor ... så kommer flauheten, og du vil at de skal slutte å møte deg så mildt."
     },
     "dp_empathic-evocations_case-aisha_10": {
       "text": "[Panisk] Jeg sjekker døra mens vi snakker, fordi en del av meg forventer at du reiser deg og går hvis jeg sier for mye.",
@@ -4453,7 +4453,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Det høres ut som om «kald» treffer som et slag, og ordene dine slår tilbake."
     },
     "dp_empathic-evocations_case-david_02": {
-      "text": "[Verdiløs] Hvis jeg ikke er den beste personen i rommet, føler jeg meg vanlig, og vanlig er nesten verre enn å mislykkes.",
+      "text": "[Føler seg verdiløs] Hvis jeg ikke er best i rommet, føler jeg meg vanlig, og vanlig er nesten verre enn å mislykkes.",
       "suggestion": "Ikke den beste, og plutselig kjennes «vanlig» som et langt fall."
     },
     "dp_empathic-evocations_case-david_03": {
@@ -4461,7 +4461,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Å kjenne seg liten, og så alle prestasjonene ... som om listen kunne gjøre deg litt høyere."
     },
     "dp_empathic-evocations_case-david_04": {
-      "text": "[Kontrollert] Når jeg føler meg presset opp i et hjørne, retter jeg på skjorta, snakker langsommere og begynner å forklare merittene mine så rommet husker hvem jeg er.",
+      "text": "[Kontrollert] Når jeg føler meg presset opp i et hjørne, retter jeg på skjorta, snakker langsommere og begynner å forklare merittene mine så folk i rommet husker hvem jeg er.",
       "suggestion": "Du retter på skjorta, senker tempoet i stemmen og legger frem merittene ... nesten som å ta på en rustning i samtalen."
     },
     "dp_empathic-evocations_case-david_05": {
@@ -4473,7 +4473,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Det er som om ansiktet til barnet ditt blir stående mellom deg og alle argumentene du griper etter."
     },
     "dp_empathic-evocations_case-david_07": {
-      "text": "[Unnvikende] I vanskelige samtaler sjekker jeg telefonen når det blir for personlig, og sier til meg selv at jeg bare følger med på ting.",
+      "text": "[Unnvikende] I vanskelige samtaler sjekker jeg telefonen når det blir for personlig, og sier til meg selv at jeg bare holder oversikten.",
       "suggestion": "Samtalen blir personlig, og den lille skjermen gir blikket et annet sted å gå."
     },
     "dp_empathic-evocations_case-david_08": {
@@ -4489,7 +4489,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Det er fortsatt de samme rommene ... og likevel: «Hvor står jeg her nå?»"
     },
     "dp_empathic-evocations_case-marcus_01": {
-      "text": "[Håpløs] De fleste dager går jeg bare gjennom rutinene, møter opp der jeg skal, og ser fortsatt ikke poenget med å snakke om det.",
+      "text": "[Kjenner håpløshet] De fleste dager går jeg bare gjennom rutinene, møter opp der jeg skal, og ser fortsatt ikke poenget med å snakke om det.",
       "suggestion": "Det høres ut som å komme seg gjennom en dag der alle fargene er borte, og praten kjennes som enda en anstrengelse som ikke fører noe sted."
     },
     "dp_empathic-evocations_case-marcus_02": {
@@ -4497,8 +4497,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Utganger, hender, hver lyd ... som om noe i deg står vakt mens folk rundt deg bare handler."
     },
     "dp_empathic-evocations_case-marcus_03": {
-      "text": "[Macho] I avdelingen kunne følelser koste liv, så jeg lærte å ikke ha dem, og jeg vet fortsatt ikke hva godt de skal gjøre.",
-      "suggestion": "Nesten som om den gamle regelen fortsatt lyder som en ordre: «Følelser kan koste liv.»"
+      "text": "[Macho] I avdelingen fikk følelser folk drept, så jeg lærte å ikke ha dem, og jeg vet fortsatt ikke hva godt de skal gjøre.",
+      "suggestion": "Nesten som om den gamle regelen fortsatt lyder som en ordre: «Følelser får folk drept.»"
     },
     "dp_empathic-evocations_case-marcus_04": {
       "text": "[Hyperårvåken] Mareritt vekker meg, og så kjennes ikke rommet normalt på en stund; jeg sjekker hjørnene selv om jeg vet hvor jeg er.",
@@ -4513,19 +4513,19 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Det er som om noe godt er rett foran deg, men det er en glassrute mellom deg og følelsen."
     },
     "dp_empathic-evocations_case-marcus_07": {
-      "text": "[Flatt] Jeg holder lyset dempet hjemme fordi sterkt lys plager meg og får stedet til å kjennes for eksponert.",
+      "text": "[Flatt] Jeg holder lyset dempet hjemme fordi sterkt lys plager meg og får det til å kjennes som om rommet ligger for åpent.",
       "suggestion": "Dempet lys, mykere kanter ... som om rommet ikke ligger så åpent."
     },
     "dp_empathic-evocations_case-marcus_08": {
-      "text": "[Lav stemme] Hvis noen banker på uventet, blir jeg satt helt ut, selv om det viser seg å være en nabo som har gått feil.",
-      "suggestion": "Som om én banking kan sette hele øyeblikket ut av balanse, før du vet hvem som står der."
+      "text": "[Lav stemme] Hvis noen banker på uventet, blir jeg fort satt ut, selv om det viser seg å være en nabo som har gått feil.",
+      "suggestion": "Som om et bank på døra kan vippe hele øyeblikket ut av balanse, før du vet hvem som står der."
     },
     "dp_empathic-evocations_case-marcus_09": {
       "text": "[Forvirret] Når jeg prøver å snakke om det, vet jeg ikke hvilken følelse som skal komme først, så jeg slutter som regel å snakke.",
       "suggestion": "Som om det må finnes en «riktig» første følelse, og uten den stopper hele setningen."
     },
     "dp_empathic-evocations_case-marcus_10": {
-      "text": "[Flatt] Noen kvelder sitter jeg i bilen før jeg går opp, fordi når jeg først åpner leilighetsdøra, er det ingenting å gjøre annet enn å være der.",
+      "text": "[Flatt] Noen netter sitter jeg i bilen før jeg går opp, fordi når jeg først åpner leilighetsdøra, er det ingenting å gjøre annet enn å være der.",
       "suggestion": "En liten stund til i bilen ... før leiligheten der det ikke er noe å gjøre, annet enn å være der."
     },
     "dp_empathic-conjectures_case-sara_01": {
@@ -6774,14 +6774,14 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-michael_12": {
       "text": "[Behersket] Jeg vet at sønnen min bare ber om hjelp. Likevel føler jeg at jeg har sviktet ham når jeg ikke kan svare med en gang.",
-      "suggestion": "Selv et lite spørsmål setter deg liksom i et skarpt lys der du må ha svaret med en gang."
+      "suggestion": "Ikke noe svar med en gang ... og så følelsen av å ha sviktet sønnen din."
     },
     "dp_empathic-evocations_case-jason_11": {
-      "text": "[Flatt] Alle i gruppechatten visste visst hva de skulle si. Jeg skrev et svar, så på det og lot være å sende.",
+      "text": "[Flatt] Alle i gruppechatten så ut til å vite hva de skulle si. Jeg skrev et svar, så på det og lot være å sende.",
       "suggestion": "Samtalen går videre, og du står i utkanten med ord du ikke helt får sluppet ut."
     },
     "dp_empathic-evocations_case-jason_12": {
-      "text": "[Saklig] Jeg gikk gjennom hilsenen hele kvelden. Den varte i kanskje fem sekunder. Det er irriterende at jeg ikke klarer å la den være.",
+      "text": "[Saklig] Jeg gikk gjennom hilsenen hele kvelden. Den varte i omtrent fem sekunder. Det er irriterende at jeg ikke klarer å la den være.",
       "suggestion": "De fem sekundene kommer stadig tilbake, som et lite klipp du ikke får stoppet."
     },
     "dp_empathic-evocations_case-laura_11": {
@@ -6789,7 +6789,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Tingene hans er pakket bort, leiligheten er ryddig ... og du vet ikke hvor du skal gjøre av deg nå."
     },
     "dp_empathic-evocations_case-laura_12": {
-      "text": "[På vakt] Venninnen min var snill. Jeg sa takk. Jeg lot det egentlig ikke gå inn på meg før hun hadde gått.",
+      "text": "[På vakt] Venninnen min var snill. Jeg sa takk. Jeg lot egentlig ikke vennligheten nå inn før hun hadde gått.",
       "suggestion": "Først etter at hun har gått, begynner vennligheten å nå inn ... som om den trenger litt rom før du kan kjenne den."
     },
     "dp_empathic-evocations_case-carlos_11": {
@@ -6809,19 +6809,19 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Komplimentet lander nesten som enda en byrde i armene som allerede bærer alt."
     },
     "dp_empathic-evocations_case-aisha_11": {
-      "text": "[Flatt, tydelig] Jeg sletter samtalen for å ikke sjekke den. Så åpner jeg den tomme skjermen. Det gjør jeg også.",
+      "text": "[Flatt, avmålt] Jeg sletter samtalen for å ikke sjekke den. Så åpner jeg den tomme skjermen. Det gjør jeg også.",
       "suggestion": "Meldingene er borte, og likevel vender du tilbake til den samme tomme plassen på skjermen."
     },
     "dp_empathic-evocations_case-aisha_12": {
       "text": "[På vakt] Det er greit i dag. Jeg vil ikke venne meg til det. Det er som regel da noe endrer seg.",
-      "suggestion": "Det er greit i dag ... nesten som om du fortsatt følger med på den neste vendingen."
+      "suggestion": "Det er greit i dag ... nesten som om du fortsatt følger med på om noe snart snur igjen."
     },
     "dp_empathic-evocations_case-david_11": {
       "text": "[Kjølig] Middagen var vellykket. Alle roste huset. Da de gikk, føltes det påfallende tomt. Det er ingen klage, bare en observasjon.",
       "suggestion": "Gjestene går, rosen følger dem ut ... og så den påfallende tomheten."
     },
     "dp_empathic-evocations_case-david_12": {
-      "text": "[Behersket] Jeg har skrevet om e-posten flere ganger. Det er ikke noe galt med den nå. Å sende den gir dem likevel for mye mulighet til å bedømme meg.",
+      "text": "[Behersket] Jeg har skrevet om e-posten flere ganger. Det er ikke noe galt med den nå. Det virker likevel som om det å sende den gir dem for stor mulighet til å bedømme meg.",
       "suggestion": "E-posten er klar, og likevel kjennes det å sende den nesten som å tre frem i fullt lys."
     },
     "dp_empathic-evocations_case-marcus_11": {
@@ -6830,7 +6830,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-evocations_case-marcus_12": {
       "text": "[På vakt] Jeg kjente igjen håndskriften på konvolutten. La den i en skuff. Har ikke åpnet den. Vil ikke se den heller.",
-      "suggestion": "Den kjente håndskriften ser ut til å bringe noe så nær at du trenger en skuff mellom deg og det."
+      "suggestion": "Det er som om den kjente håndskriften bringer noe så nær at du trenger en skuff mellom deg og det."
     },
     "dp_empathic-conjectures_case-sara_11": {
       "text": "[Avvisende, så stille] Han kan beholde bildene. Jeg trenger dem ikke. Jeg sjekket likevel om han hadde tatt ned bildene av oss.",

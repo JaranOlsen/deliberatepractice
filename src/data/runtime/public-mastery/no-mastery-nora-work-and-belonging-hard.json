@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -94,9 +94,9 @@
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "bridge": "Et konkret uttrykk knytter tegnebordet til plassen hennes der.",
-      "prompt": "Bruk uttrykket hennes til å gjøre opplevelsen nær uten overdrivelse.",
-      "text": "[På avstand] Arbeidet ligger på bordet. Plassen min ved bordet blir diskusjonen.",
+      "bridge": "Et konkret uttrykk knytter arbeidet på bordet til hennes egen plass ved bordet.",
+      "prompt": "Bruk uttrykket hennes til å gjøre opplevelsen levende uten å overdrive.",
+      "text": "[Fjernt] Arbeidet ligger på bordet. Plassen min ved bordet blir diskusjonen.",
       "suggestion": "Er det som om tegningene venter mens du må forsvare stolen du sitter på?"
     },
     {

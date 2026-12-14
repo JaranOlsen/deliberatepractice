@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -94,9 +94,9 @@
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "bridge": "Hun beskriver utestengingen på avstand.",
+      "bridge": "Hun beskriver utestengingen med følelsesmessig avstand.",
       "prompt": "Bruk levende, treffende ord og gi rom for korrigering.",
-      "text": "[På avstand] De ville ha tegningene, bare ikke at jeg presenterte dem.",
+      "text": "[Fjernt] De ville ha utformingen, bare ikke at jeg presenterte den.",
       "suggestion": "Er det som om arbeidet ditt fikk komme inn i rommet mens du ble holdt ved døren?"
     },
     {

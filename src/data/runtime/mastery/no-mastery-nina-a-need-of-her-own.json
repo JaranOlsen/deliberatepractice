@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Nina · Et eget behov",
   "orientation": "Øyeblikk om utmattelse, bitterhet og å be om omsorg mens dårlig samvittighet er der. Et tydeligere ønske trenger ikke bli en umiddelbar livsendring. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -102,7 +102,7 @@
         "legacy_matrix_item"
       ],
       "bridge": "Et øyeblikk av å føle seg brukt blir til grunner for takknemlighet.",
-      "prompt": "Gjør følelsen som forsvant synlig uten å fordømme omsorg.",
+      "prompt": "La følelsen som dekkes til, komme frem uten å fordømme omsorg.",
       "text": "[Såret] Noen ganger føler jeg meg brukt, og så tenker jeg med en gang på alle grunnene til at jeg burde være mer takknemlig.",
       "suggestion": "Det såre kommer opp et øyeblikk, og så trekkes tanken om at du burde være takknemlig over det som et teppe."
     },

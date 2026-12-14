@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -94,9 +94,9 @@
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "bridge": "Hun beskriver å være bak den hjelpsomme handlingen.",
-      "prompt": "Gjør beskrivelsen nærere uten å gjøre den større.",
-      "text": "[På avstand] Alex gjør det hjelpsomme. Jeg er et sted bak det og blir sur.",
+      "bridge": "Hun beskriver å bli hengende etter det Alex gjør for å hjelpe.",
+      "prompt": "Gjør beskrivelsen mer levende uten å forstørre den.",
+      "text": "[Fjernt] Alex gjør det som skal være til hjelp. Jeg henger et sted etter og blir irritert.",
       "suggestion": "Er det som om oppgaven går videre mens muligheten din til å velge blir liggende igjen?"
     },
     {

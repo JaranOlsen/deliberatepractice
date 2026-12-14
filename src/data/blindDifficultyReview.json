@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T01:01:44.407Z",
-  "revision": "2026-12-14-v29",
+  "generatedAt": "2026-12-14T10:47:13.833Z",
+  "revision": "2026-12-14-v30",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -331,7 +331,7 @@
           },
           "no": {
             "statement": "[Mistroisk] Du sier at notatene dine er private, men hvis du skriver at jeg er ustabil, får jeg ikke vite det før det allerede er der ute.",
-            "response": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får sagt noe om hvordan andre ser deg."
+            "response": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får være med og påvirke bildet andre får av deg."
           }
         }
       ]
