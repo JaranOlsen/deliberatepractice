@@ -339,5 +339,95 @@
     "riskFlags": [
       "suicide"
     ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-aisha_02",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-aisha",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "self_harm"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-aisha_04",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-aisha",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "self_harm"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-carlos_01",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-carlos",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "culture_religion"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-david_04",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-david",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "sexual_boundary"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-david_10",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-david",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-marcus_03",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-marcus_06",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-marcus_09",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "suicide"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_therapist-self-awareness_case-nina_03",
+    "skillId": "therapist-self-awareness",
+    "caseId": "case-nina",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "culture_religion"
+    ]
   }
 ]

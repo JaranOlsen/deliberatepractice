@@ -10633,5 +10633,530 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Keep the familiar reply and an unfinished choice, without treating privacy as resistance.",
     "languageReviewPass": "2026-12-14-empathic-conjectures",
     "languageReviewFocus": "Keep the familiar reply and an unfinished choice, without treating privacy as resistance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-sara_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make out-of-place and settling into the new setting native, rather than a literal spatial position or only becoming calm.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make out-of-place and settling into a new setting native. Replace en beskyttelse with a wish to protect. In both languages make ownership and the bounded choice to keep listening explicit without ruling out appropriate practical help. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-sara_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make owning an urge ordinary Norwegian without a literal mine-to-hold instruction or required enactment.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make owning an urge ordinary Norwegian without a literal mine-to-hold instruction or required enactment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-sara_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make needy and attached relationally specific without implying material poverty; noticing a wish is distinct from following it into extra contact.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make needy and attached relationally specific without implying material poverty; noticing a wish is distinct from following it into extra contact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-sara_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "A softened face is a softer expression, not a physical change in facial texture.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "A softened face is a softer expression, not a physical change in facial texture. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Clarify quietly as delivery while preserving the actual twenty-minute pause and her own self-judgment.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Clarify quietly as delivery while preserving the actual twenty-minute pause and her own self-judgment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-michael_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Getting louder concerns voice volume, not physical height. Translate the wish to be useful and tracking shoulder pressure naturally.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Getting louder concerns voice volume, not physical height. Translate the wish to be useful and tracking shoulder pressure naturally. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-michael_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Preserve all night rather than only the evening; make snapped/read-the-room/careful-face natural without adding physical violence. Make awareness of a rescuing urge explicit rather than a literal visible impulse.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Preserve all night rather than only the evening; make snapped/read-the-room/careful-face natural without adding physical violence. Make awareness of a rescuing urge explicit rather than a literal visible impulse. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-michael_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Own the therapist reading of possible shame instead of treating the internal reaction as evidence of his emotion.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Own the therapist reading of possible shame instead of treating the internal reaction as evidence of his emotion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-michael_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make warmth toward his effort and awareness of tenderness speakable without a literal holding-in-consciousness instruction.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make warmth toward his effort and awareness of tenderness speakable without a literal holding-in-consciousness instruction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-michael_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make whose assumptions are noticed explicit, while preserving awareness of values without imposing them as a correction.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make whose assumptions are noticed explicit, while preserving awareness of values without imposing them as a correction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-michael_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Feeling tested is the therapists experience, not proof that the client intends a test; name defensiveness privately in ordinary language.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Feeling tested is the therapists experience, not proof that the client intends a test; name defensiveness privately in ordinary language. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-michael_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make walk-over and lost-position idiomatic while keeping them his experienced meaning, not established intentions.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make walk-over and lost-position idiomatic while keeping them his experienced meaning, not established intentions. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Track an urge means notice it, not follow it; noticing does not make filling the silence inevitable.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Track an urge means notice it, not follow it; noticing does not make filling the silence inevitable. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make whose state worsens clear; respect the request for open eyes while recognizing the therapists own reaction.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make whose state worsens clear; respect the request for open eyes while recognizing the therapists own reaction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make internally naming a reaction and letting a pause exist ordinary spoken Norwegian.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make internally naming a reaction and letting a pause exist ordinary spoken Norwegian. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Spiraling is distressing mental escalation, not literal physical spinning; track the therapists rising anxiety rather than follow it.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Spiraling is distressing mental escalation, not literal physical spinning; track the therapists rising anxiety rather than follow it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Translate act from an impulse as allowing it to guide action, retaining noticing rather than a prescribed teaching intervention.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Translate act from an impulse as allowing it to guide action, retaining noticing rather than a prescribed teaching intervention. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "A softened voice is a noticed change in delivery; it is not an instruction to follow the voice.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "A softened voice is a noticed change in delivery; it is not an instruction to follow the voice. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Replaying a meeting is mental review, not necessarily replaying a recording.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Replaying a meeting is mental review, not necessarily replaying a recording. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make curiosity alongside privacy explicit rather than an instruction to pry under a cover; noticing does not require more disclosure.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make curiosity alongside privacy explicit rather than an instruction to pry under a cover; noticing does not require more disclosure. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Uncertainty need not establish failure; make the distinction natural without treating it as an actual mistake.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Uncertainty need not establish failure; make the distinction natural without treating it as an actual mistake. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-jason_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Own the pressure to reassure without claiming control over his next feeling or requiring approval to determine it.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Own the pressure to reassure without claiming control over his next feeling or requiring approval to determine it. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-laura_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make comfort-her-out-of-an-image natural while keeping the therapists inner heaviness and wish distinct from an intervention to move her on.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make comfort-her-out-of-an-image natural while keeping the therapists inner heaviness and wish distinct from an intervention to move her on. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-laura_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Working around medication is working with it, not a physical location; make privately naming concern and avoiding shaming clear. Awareness does not replace timely safety steps.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Working around medication is working with it, not a physical location; make privately naming concern and avoiding shaming clear. Awareness does not replace timely safety steps. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-laura_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Sounds unfair is not a settled moral verdict that it is unfair; preserve emotionally distant delivery and notice rather than follow a wish.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Sounds unfair is not a settled moral verdict that it is unfair; preserve emotionally distant delivery and notice rather than follow a wish. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-laura_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make colluding with distance and bracketing reactions comprehensible without implying that medical treatment or practical information is illegitimate.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make colluding with distance and bracketing reactions comprehensible without implying that medical treatment or practical information is illegitimate. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make differentiating from a prior therapist and avoiding overpromising safety natural.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make differentiating from a prior therapist and avoiding overpromising safety natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-laura_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Own the worry plainly without treating caution as resistance that must be overcome.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Own the worry plainly without treating caution as resistance that must be overcome. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-laura_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Dying describes the present process, not only a future death; retain little reaction as valid awareness.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Dying describes the present process, not only a future death; retain little reaction as valid awareness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Notice pressure to demonstrate cultural competence rather than follow it; retain humility without assigning a group motive.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Notice pressure to demonstrate cultural competence rather than follow it; retain humility without assigning a group motive. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make handle-their-business and the therapists defensive reaction ordinary Norwegian while leaving the clients reported rule as his perspective.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make handle-their-business and the therapists defensive reaction ordinary Norwegian while leaving the clients reported rule as his perspective. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Keep the persuasion impulse noticed rather than acted on; emotional softness is a possible stance, not physical texture or a safety guarantee.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Keep the persuasion impulse noticed rather than acted on; emotional softness is a possible stance, not physical texture or a safety guarantee. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Clarify competence and his impulse to punch something rather than an unspecified blow; retain both therapist reactions without acting them out.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Clarify competence and his impulse to punch something rather than an unspecified blow; retain both therapist reactions without acting them out. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make gets-under-my-skin native while preserving his blame as his view; hardening concerns the therapists facial expression, not a judgment physically stiffening in a face.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make gets-under-my-skin native while preserving his blame as his view; hardening concerns the therapists facial expression, not a judgment physically stiffening in a face. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Clarify the wish to soften his impact while preserving his responsibility rather than implying the therapist can manage it for him.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Clarify the wish to soften his impact while preserving his responsibility rather than implying the therapist can manage it for him. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "More alert refers to activation, not necessarily waking up; retain noticing as the exercise task.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "More alert refers to activation, not necessarily waking up; retain noticing as the exercise task. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make seeking cooperation and privately naming a wish natural, without turning anticipated attack into an established event.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make seeking cooperation and privately naming a wish natural, without turning anticipated attack into an established event. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-carlos_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "A tightening chest need not be an intentional act of tightening it; keep pressure distinct from the pace chosen.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "A tightening chest need not be an intentional act of tightening it; keep pressure distinct from the pace chosen. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Upset can include more than sadness; keep the practical family uncertainties and low breathing as abdominal breathing, not low-volume breathing.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Upset can include more than sadness; keep the practical family uncertainties and low breathing as abdominal breathing, not low-volume breathing. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Clarify whose assumptions are noticed without assigning faith-based beliefs or motives to the client.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Clarify whose assumptions are noticed without assigning faith-based beliefs or motives to the client. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-nina_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make birthdays happening and minimizing family belonging idiomatic while preserving her family context rather than a rule about all women.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make birthdays happening and minimizing family belonging idiomatic while preserving her family context rather than a rule about all women. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-nina_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make holding a wish a private awareness task, without a literal held object or a mandatory argument against her comparison.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make holding a wish a private awareness task, without a literal held object or a mandatory argument against her comparison. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-nina_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make kind-about-it and felt incapacity natural without presenting incapacity or the husbands judgment as an objective finding.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make kind-about-it and felt incapacity natural without presenting incapacity or the husbands judgment as an objective finding. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Remove the unprovided gender of someone in the waiting room; preserve her felt lack of permission and make a little ache idiomatic.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Remove the unprovided gender of someone in the waiting room; preserve her felt lack of permission and make a little ache idiomatic. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-nina_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Covered the class is taking over it; no required explanation is distinct from a categorical claim that no question was asked.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Covered the class is taking over it; no required explanation is distinct from a categorical claim that no question was asked. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make alarm, felt guilt and over-reassurance natural without a literal alarm shock or repair wish becoming reassurance as an object.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make alarm, felt guilt and over-reassurance natural without a literal alarm shock or repair wish becoming reassurance as an object. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make cancellation scheduling natural. Own the therapists fear and pressure without requiring calm or promising never to cancel.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make cancellation scheduling natural. Own the therapists fear and pressure without requiring calm or promising never to cancel. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Tracking a bind means noticing the competing pressures, not remaining stuck in them before choosing words.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Tracking a bind means noticing the competing pressures, not remaining stuck in them before choosing words. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Preserve active attention to risk alongside awareness of ones own urgency; full calm is not a prerequisite for needed safety action.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Preserve active attention to risk alongside awareness of ones own urgency; full calm is not a prerequisite for needed safety action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Done means finished with her, not merely completing a task. Keep the therapists wish for reassurance private.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Done means finished with her, not merely completing a task. Keep the therapists wish for reassurance private. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Translate performance tension as tension from pressure to perform, rather than a coined compound or physical following.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Translate performance tension as tension from pressure to perform, rather than a coined compound or physical following. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Blur a professional boundary does not necessarily mean erase it entirely; preserve private awareness and optional supervision rather than reciprocal disclosure.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Blur a professional boundary does not necessarily mean erase it entirely; preserve private awareness and optional supervision rather than reciprocal disclosure. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Disgusting need not mean specifically dirty or contaminated. Preserve felt self-disgust, uncertainty about the therapists response and no requirement for trauma details.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Disgusting need not mean specifically dirty or contaminated. Preserve felt self-disgust, uncertainty about the therapists response and no requirement for trauma details. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make reduced panic and truthful limits natural rather than panic physically falling or boundaries themselves being honest.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make reduced panic and truthful limits natural rather than panic physically falling or boundaries themselves being honest. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Soft is vocal delivery here, with the abrupt shift retained.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Soft is vocal delivery here, with the abrupt shift retained. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-aisha_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Pulling for disclosure is an urge/pressure, not proof the therapist can make her disclose; privacy remains valid.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Pulling for disclosure is an urge/pressure, not proof the therapist can make her disclose; privacy remains valid. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "For a living refers to his work, not merely frequent evaluation; make private reaction ownership natural.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "For a living refers to his work, not merely frequent evaluation; make private reaction ownership natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Own reactions is recognizing them as ones own, not evidence of the clients character.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Own reactions is recognizing them as ones own, not evidence of the clients character. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make being someones learning experience ordinary Norwegian and keep legitimate competence concerns distinct from the therapists defensive reaction.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make being someones learning experience ordinary Norwegian and keep legitimate competence concerns distinct from the therapists defensive reaction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make lazy with language and convenient dismissal native; preserve them as his claims and the trapped feeling as the therapists own.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make lazy with language and convenient dismissal native; preserve them as his claims and the trapped feeling as the therapists own. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Drop the ball is a figurative mistake, not a literal ball. Make the urge to argue him into humility a noticed impulse rather than an intervention.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Drop the ball is a figurative mistake, not a literal ball. Make the urge to argue him into humility a noticed impulse rather than an intervention. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make exposed and the investment metaphor native, and name the therapists urgency without a literal entering motion.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make exposed and the investment metaphor native, and name the therapists urgency without a literal entering motion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Performative concerns showing oneself, not only artificial wording; make private awareness clear without literally handing fear over.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Performative concerns showing oneself, not only artificial wording; make private awareness clear without literally handing fear over. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Notice the comparison sting without making an attempt to impress an inevitable next action.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Notice the comparison sting without making an attempt to impress an inevitable next action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-david_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Judgment means critical thoughts here, not generic assessment; choosing a boundary or challenge is compatible with awareness rather than a ban on action.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Judgment means critical thoughts here, not generic assessment; choosing a boundary or challenge is compatible with awareness rather than a ban on action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Retain the greit/bra distinction and few words as valid; the sparse-room image concerns verbal/emotional space, not furniture.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Retain the greit/bra distinction and few words as valid; the sparse-room image concerns verbal/emotional space, not furniture. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Hopeless is a felt state rather than a verdict on the person; make the sinking reaction and defending therapy native.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Hopeless is a felt state rather than a verdict on the person; make the sinking reaction and defending therapy native. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Managing others faces means managing their visible reactions, not physically managing faces; preserve no demand for trauma details.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Managing others faces means managing their visible reactions, not physically managing faces; preserve no demand for trauma details. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Keep distance relational and the therapists ache distinct from generalized anxiety; no physical movement toward the client is prescribed.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Keep distance relational and the therapists ache distinct from generalized anxiety; no physical movement toward the client is prescribed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make the reported feel-to-heal slogan understandable without endorsing it; take the safety concern seriously rather than an abstract compound merely mattering.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make the reported feel-to-heal slogan understandable without endorsing it; take the safety concern seriously rather than an abstract compound merely mattering. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Quiet specifies delivery; the sting of distrust is felt by the therapist rather than something located in distrust itself.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Quiet specifies delivery; the sting of distrust is felt by the therapist rather than something located in distrust itself. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Make bodily readiness to lean forward clear without personifying shoulders as independently leaning; respect the clients limit on details.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Make bodily readiness to lean forward clear without personifying shoulders as independently leaning; respect the clients limit on details. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Stay here refers to capacity to remain present, not a future choice of residence; practical structure is legitimate.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Stay here refers to capacity to remain present, not a future choice of residence; practical structure is legitimate. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Preserve the suicidal thought and continued driving without equating still-here with resolved risk; active follow-up accompanies self-awareness.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Preserve the suicidal thought and continued driving without equating still-here with resolved risk; active follow-up accompanies self-awareness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_therapist-self-awareness_case-marcus_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-therapist-self-awareness",
+    "reviewFocus": "Made it this far concerns getting through life, not only arrival here; notice the wish for contact rather than follow it.",
+    "languageReviewPass": "2026-12-14-therapist-self-awareness",
+    "languageReviewFocus": "Made it this far concerns getting through life, not only arrival here; notice the wish for contact rather than follow it. Independent native-language and clinical approval remain pending."
   }
 };

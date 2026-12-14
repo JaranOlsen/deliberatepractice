@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:36:25.602Z",
-  "revision": "2026-12-14-v31",
+  "generatedAt": "2026-12-14T11:54:59.469Z",
+  "revision": "2026-12-14-v32",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -57,11 +57,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Tense and angry] I keep saying I am not angry, just firm, but everyone backs away. My crew does it, my wife does it, even my son sometimes does it. That makes me more angry because I feel like they are treating me like some monster. Then I hear my voice get louder and I still want them to stop looking at me like that.",
-            "response": "[Self-awareness] I notice concern and a wish to soften his impact for him; I would track the concern in my stomach and keep listening."
+            "response": "[Self-awareness] I notice concern and a wish to soften how his reactions affect others. I can notice that concern in my stomach without taking responsibility for his behavior."
           },
           "no": {
             "statement": "[Anspent og sint] Jeg sier hele tiden at jeg ikke er sint, bare bestemt, men alle trekker seg unna. Mannskapet mitt gjør det, kona mi gjør det, til og med sønnen min gjør det noen ganger. Det gjør meg sintere, fordi jeg føler at de behandler meg som et monster. Så hører jeg at stemmen min blir høyere, og jeg vil fortsatt at de skal slutte å se på meg sånn.",
-            "response": "[Selvbevissthet] Jeg merker bekymring og et ønske om å mykne virkningen hans for ham; jeg ville fulgt bekymringen i magen og fortsatt å lytte."
+            "response": "[Selvbevissthet] Jeg merker bekymring og et ønske om å dempe virkningen reaksjonene hans har på andre. Jeg kan legge merke til bekymringen i magen uten å ta over ansvaret for det han gjør."
           }
         },
         {
@@ -74,7 +74,7 @@
           },
           "no": {
             "statement": "[Klein] Jeg er ikke vant til å snakke sånn. På jobb kan jeg lede et møte med ti personer og ta raske beslutninger, men her inne mister jeg ordene og føler meg dum. Hvis jeg blir stille, betyr det ikke at jeg ikke bryr meg. Det betyr at jeg prøver å la være å si noe som får meg til å høres enten svak ut eller som en dust.",
-            "response": "[Selvbevissthet] Jeg merker varme for innsatsen hans og et ønske om å gjøre dette lettere for ham; jeg ville holdt ømheten i bevisstheten uten å ta over."
+            "response": "[Selvbevissthet] Jeg merker varme når jeg hører om innsatsen hans, og et ønske om å gjøre dette lettere for ham. Jeg ville vært oppmerksom på den ømheten uten å ta over."
           }
         }
       ]
@@ -96,7 +96,7 @@
             "response": "[Self-awareness] I notice little feeling in myself at this moment, although I am following what she says. I can remain attentive without manufacturing admiration or sadness to match an example."
           },
           "no": {
-            "statement": "[Flatt] Jeg er sykepleier. Jeg sitter hos folk som skal dø og gjør det som trengs. Her føler jeg meg merkelig ubrukelig når du spør om jeg er trist.",
+            "statement": "[Flatt] Jeg er sykepleier. Jeg sitter hos folk som er døende og gjør det som trengs. Her føler jeg meg merkelig ubrukelig når du spør om jeg er trist.",
             "response": "[Selvbevissthet] Jeg merker lite følelse i meg selv akkurat nå, selv om jeg følger det hun sier. Jeg kan fortsatt være oppmerksom uten å frembringe beundring eller tristhet for å passe med et eksempel."
           }
         },

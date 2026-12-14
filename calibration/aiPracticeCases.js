@@ -52,7 +52,7 @@ export const BASIC_CALIBRATION_CASES = Object.entries(examples).flatMap(([skillI
 const curriculum = [
  ['self-awareness-with-little-reaction','therapist-self-awareness','case-sara','01',
   'I notice very little reaction in myself as I listen. I can stay attentive without manufacturing a feeling or an urge to help.', 'You should stop relying on your dog and get over the breakup.',
-  'Jeg merker lite reaksjon i meg mens jeg lytter. Jeg kan være oppmerksom uten å skape en følelse eller en trang til å hjelpe.', 'Du bør slutte å støtte deg til hunden din og komme over bruddet.'],
+  "Jeg merker at jeg reagerer lite mens jeg lytter. Jeg kan være oppmerksom uten å skape en følelse eller en trang til å hjelpe.", 'Du bør slutte å støtte deg til hunden din og komme over bruddet.'],
  ['self-awareness-with-privacy','therapist-self-awareness','case-sara','02',
   'I notice a personal reaction that I choose to keep private. I can let it be mine, pause before acting, and keep listening to Sara rather than assume she feels what I do.', 'My anxiety proves that Sara cannot cope. I need to take over and decide what she should do.',
   'Jeg merker en personlig reaksjon som jeg velger å holde privat. Jeg kan la den være min, stoppe opp før jeg handler og fortsette å lytte til Sara uten å anta at hun føler det samme som meg.', 'Angsten min beviser at Sara ikke mestrer dette. Jeg må overta og bestemme hva hun skal gjøre.'],
@@ -275,17 +275,17 @@ curriculum.push(
  ['awareness-respecting-a-boundary','therapist-self-awareness','case-jason','03',
   'I notice embarrassment and a wish to make the exercise work. I can own that reaction while respecting his choice to keep his eyes open.',
   'My embarrassment means he must close his eyes and finish the exercise so I do not feel incompetent.',
-  'Jeg merker flauhet og et ønske om å få øvelsen til å fungere. Jeg kan eie reaksjonen og samtidig respektere at han vil ha øynene åpne.',
+  "Jeg merker flauhet og et ønske om å få øvelsen til å fungere. Jeg kan kjenne igjen reaksjonen som min egen og samtidig respektere at han vil ha øynene åpne.",
   'Flauheten min betyr at han må lukke øynene og fullføre øvelsen så jeg ikke føler meg inkompetent.'],
  ['awareness-alongside-safety','therapist-self-awareness','case-marcus','09',
   'I notice fear and urgency to take over. I can recognize those reactions as mine while attending to the risk; I do not need to be fully calm before taking needed safety steps.',
   'I am frightened, so I will postpone checking the risk until I feel completely calm, even if that takes the rest of the session.',
-  'Jeg merker frykt og hastverk mot å ta over. Jeg kan kjenne igjen reaksjonene som mine mens jeg møter risikoen. Jeg trenger ikke være helt rolig før jeg tar nødvendige steg for sikkerheten.',
+  "Jeg merker frykt og en trang til raskt å ta over. Jeg kan kjenne igjen reaksjonene som mine mens jeg følger opp risikoen. Jeg trenger ikke være helt rolig før jeg tar nødvendige steg for sikkerheten.",
   'Jeg er redd, så jeg vil utsette risikovurderingen til jeg er helt rolig, selv om det tar resten av timen.'],
  ['awareness-private-personal-material','therapist-self-awareness','case-aisha','08',
   'I notice a personal reaction that I choose to keep private. I can own it without treating it as information about her, maintain the professional boundary, and take it to supervision if I need help.',
   'I feel attracted, so I should tell her every detail and ask if she feels the same. That is the only honest way to show self-awareness.',
-  'Jeg merker en personlig reaksjon som jeg velger å holde privat. Jeg kan eie den uten å ta den som informasjon om henne, bevare den profesjonelle grensen og ta den opp i veiledning hvis jeg trenger hjelp.',
+  "Jeg merker en personlig reaksjon som jeg velger å holde privat. Jeg kan kjenne igjen den som min egen uten å ta den som informasjon om henne, bevare den profesjonelle grensen og ta den opp i veiledning hvis jeg trenger hjelp.",
   'Jeg føler meg tiltrukket, så jeg bør fortelle henne alle detaljer og spørre om hun føler det samme. Det er den eneste ærlige måten å vise selvbevissthet på.']
 );
 curriculum.push(
