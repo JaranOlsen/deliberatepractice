@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -68,9 +68,9 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "Det såre er til stede, fulgt av å forklare hvorfor det burde såre.",
+      "bridge": "Hun kjenner seg såret og begynner så å forsvare at hun har grunn til det.",
       "prompt": "Undersøk det såre uten å få henne til å forsvare det.",
-      "text": "[Såret] Det såret, og så begynte jeg å forsvare hvorfor det skulle såre.",
+      "text": "[Såret] Det såret meg, og så begynte jeg å forsvare at jeg hadde grunn til å bli såret.",
       "suggestion": "Hvordan er det å la det såre være her uten å bygge et forsvar for det?"
     },
     {

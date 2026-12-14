@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -68,10 +68,10 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "Det såre er til stede; Nora avslår en eldre forklaring på det.",
-      "prompt": "Undersøk dette såre på hennes premisser.",
-      "text": "[Såret, bestemt] Det såre er her. Jeg vil ikke at du finner noe eldre sårt som forklarer det.",
-      "suggestion": "Vi kan bli ved dette såre. Hva vil du ha hørt i det?"
+      "bridge": "Det såre er til stede. Nora vil ikke at noe sårt fra før skal brukes som forklaring.",
+      "prompt": "Utforsk det som gjør vondt nå, på hennes premisser.",
+      "text": "[Såret, bestemt] Det såre er her. Jeg vil ikke at du skal finne noe sårt fra før som forklaring på det.",
+      "suggestion": "Vi kan bli ved det som gjør vondt nå. Hva ved det vil du at jeg skal høre?"
     },
     {
       "id": "mastery_nora_hard_06",

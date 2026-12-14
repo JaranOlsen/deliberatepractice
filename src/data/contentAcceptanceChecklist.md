@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-14-v28
-Generated: 2026-12-14T00:19:59.944Z
+Revision: 2026-12-14-v29
+Generated: 2026-12-14T01:01:44.407Z
 
 ## Gate
-- Approved items: 809/2856
+- Approved items: 747/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
@@ -570,9 +570,128 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_providing-treatment-rationale_case-nora_hard_08 (pending): Restore that possible intentions are Maxs, while the experience is hers; neither settles the other.
 - dp_providing-treatment-rationale_case-nora_hard_11 (pending): Preserve legal judgment as a legal conclusion, not only formally delivering a court verdict; the response offers orientation to qualified advice without deciding legal merits.
 - dp_providing-treatment-rationale_case-nora_hard_12 (pending): Keep an adaptable request rather than a generic message; one useful phrase is not a universal rule for all meetings.
-- dp_empathic-explorations_case-sara_12 (pending): Can the wondering reflection follow emerging relief without an added question or an imposed explanation?
+- dp_empathic-explorations_case-sara_03 (pending): Use radvill for lost in this explicit not-knowing-what-to-do context, rather than a stronger existential fortapt. Cambridge lists lost as an equivalent of radvill. Keep the emotional uncertainty and do not turn the invitation into practical advice. Resolve the clinical-010 language question editorially.
+- dp_empathic-explorations_case-sara_04 (pending): Use ordinary words for fixing something relational and staying with uncertainty; retain that the apologies were written without claiming they were sent or naming their motive.
+- dp_empathic-explorations_case-sara_06 (pending): Preserve the automatic eyes-drop action rather than a chosen lowering of the gaze, and a slowing invitation rather than only closer analysis.
+- dp_empathic-explorations_case-sara_09 (pending): Keep upset broad rather than choose sadness, and remove an unnecessary how-much intensity assumption in both response languages; wanting closeness is enough to explore.
+- dp_empathic-explorations_case-sara_10 (pending): Make quietly wishing idiomatic as i det stille; the imagined reaction remains a feared picture, not established others intent.
+- dp_empathic-explorations_case-sara_11 (pending): Reflect remembering they are not together rather than invent a prohibition or inability to tell her former partner; keep the clients explicitly named sad moment.
+- dp_empathic-explorations_case-sara_12 (pending): Make more-to-it natural Norwegian without deciding what the additional meaning must be.
+- dp_empathic-explorations_case-michael_01 (pending): Called out does not require being publicly shamed/hengt ut; preserve a felt reprimand without adding public humiliation as an event.
+- dp_empathic-explorations_case-michael_06 (pending): Preserve tension and sounding certain without asserting an exact just-before sequence; use anspenthet rather than ambiguous excitement/spenning.
+- dp_empathic-explorations_case-michael_07 (pending): Retain the clients will-bother certainty in his prediction, while the therapist remains tentative; avoid a literal mistake staying beside him or a past-counterfactual translation of could.
+- dp_empathic-explorations_case-michael_08 (pending): Keep weakness as his felt experience rather than an objective weakness appearing, and make the fathers judgment natural Norwegian.
+- dp_empathic-explorations_case-michael_09 (pending): Keep the replayed mistake as something he is looking for and thinks he found, not a therapist-established error; preserve the clients night timing.
+- dp_empathic-explorations_case-michael_10 (pending): Make being safe around him and expressing the wish natural Norwegian; retain a subjective wish and the weak self-judgment rather than claim the child already feels safe.
+- dp_empathic-explorations_case-jason_02 (pending): Render hovering over send as hesitating, without adding a phone/finger gesture; make letting the unsent message exist natural as keeping it, not a claim it was sent.
+- dp_empathic-explorations_case-jason_03 (pending): Preserve positive excitement rather than reduce it to generic gladness or introduce anxious-spent ambiguity; retain the subsequent worry and room for both.
+- dp_empathic-explorations_case-jason_04 (pending): Keep the clients experience of eye contact lasting too long, not a new event in which other people keep their eyes on him; perceived awkwardness is not an objective flaw.
+- dp_empathic-explorations_case-jason_05 (pending): Keep the clients cringe/krympe quality available rather than replace it with only an embarrassment label; preserve others perception as what he thinks, not fact.
+- dp_empathic-explorations_case-jason_06 (pending): Preserve joining anyone as a choice about being with people there, not an added effort to try participating or an assumed precise feeling before the automatic exit-check.
+- dp_empathic-explorations_case-jason_08 (pending): Decide here means conclude, not choose a negative belief deliberately; make the therapist follow his self-view rather than confirm that he actually is least interesting.
+- dp_empathic-explorations_case-jason_10 (pending): Follow loneliness and the actual non-answering without turning behavior into a withdrawal motive or implying the messages must still be unanswered now.
+- dp_empathic-explorations_case-jason_12 (pending): Preserve the past counterfactual had waited rather than a potentially present/future wish; no message or request is said to have been made.
+- dp_empathic-explorations_case-laura_03 (pending): Retain spent the night rather than only evening, and thanking her rather than added politeness or an intensified really-wanted ulterior motive.
+- dp_empathic-explorations_case-laura_04 (pending): Make the loud-quiet metaphor idiomatic and preserve do-not-want rather than cannot-bear; repeat her own phrase without increasing it with so or inventing why she drinks.
 - dp_empathic-explorations_case-laura_05 (pending): Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance.
+- dp_empathic-explorations_case-laura_06 (pending): Preserve her concern about apparent visibility rather than invent that someone actually witnessed the startle; no touch exposure or cause is supplied.
+- dp_empathic-explorations_case-laura_07 (pending): Replace the unnatural nominal almost-nothinget with the clients own quoted words; curiosity does not require a feeling to appear.
+- dp_empathic-explorations_case-laura_08 (pending): Preserve about a minute rather than reduce the duration to an instant; leave almost feeling sadness distinct from a fully accessed emotion.
+- dp_empathic-explorations_case-laura_12 (pending): Do not broaden not wanting to see him into a no-contact boundary; sadness does not decide whether to meet him or erase the limit.
+- dp_empathic-explorations_case-carlos_03 (pending): Make push back idiomatic as resisting, without an added physical pushing/retaliation action; preserve the felt need to resist and his own losing-my-place phrase.
+- dp_empathic-explorations_case-carlos_04 (pending): Translate the flinch staying with him naturally, preserving the reported responsibility without adding a new event or moral verdict.
+- dp_empathic-explorations_case-carlos_07 (pending): Make allowing softness and being exploited natural Norwegian; the therapist stays with uncertainty rather than a passive construction about the client being pushed toward an answer.
+- dp_empathic-explorations_case-carlos_09 (pending): Preserve feeling anger diminish rather than a literal falling anger, while leaving the softer experience unnamed.
+- dp_empathic-explorations_case-carlos_10 (pending): Preserve felt compulsion rather than actual necessity or an already enacted bigger stance. Follow the stated smallness, panic and pressure without inventing an action or an exact order between panic and pressure.
+- dp_empathic-explorations_case-carlos_11 (pending): Make the daughter staying close natural and concrete, without adding a so-close intensity to the original ordinary gladness.
+- dp_empathic-explorations_case-carlos_12 (pending): Keep admitting hurt distinct from showing a feeling visibly; no stronger display or predetermined primary-emotion sequence is required.
+- dp_empathic-explorations_case-nina_01 (pending): Make guilt explicitly an experienced feeling rather than actual fault; retain wanting to retract, not a completed retraction.
+- dp_empathic-explorations_case-nina_03 (pending): Use the clients actual word nei as a quoted focus rather than an awkward nominalization; preserve almost disappearing, not a completed withdrawal.
+- dp_empathic-explorations_case-nina_04 (pending): A ride request is skyss, not a small recreational drive/kjøretur; keep the three apologies and a small practical need. Make the English short ride natural alongside Norwegian skyss et lite stykke; resolve the clinical-010 wording question editorially.
+- dp_empathic-explorations_case-nina_05 (pending): Keep exposure and others seeing failure as her felt meaning, not an established judgment or proof that she is failing to keep up.
+- dp_empathic-explorations_case-nina_07 (pending): Preserve feeling selfish even for picturing care, without turning the image into an already declared wish; let its meaning unfold with the guilt still allowed.
+- dp_empathic-explorations_case-nina_08 (pending): Replace a literal no-place-for-tiredness-to-be-seen construction with ordinary words for her tiredness feeling unnoticed and the cost; do not invent why others failed to notice. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger.
+- dp_empathic-explorations_case-nina_09 (pending): Make shrinking around a feeling natural Norwegian and the small extension toward an outside feeling explicitly tentative and correctable, rather than an established feeling the client must find.
+- dp_empathic-explorations_case-nina_11 (pending): Preserve the particular afternoon off rather than a general rule about any free afternoon; tears remain wanted, not a claim that she cried.
+- dp_empathic-explorations_case-nina_12 (pending): Preserve organizing it rather than being responsible for everything, and guilt as a feeling rather than fault. Clarify that finishing a sentence about anger does not require acting on the anger.
+- dp_empathic-explorations_case-aisha_02 (pending): Follow asking for closeness then wanting distance, without converting wanting someone away into an actual pushing-away behavior or making one part the real self.
+- dp_empathic-explorations_case-aisha_03 (pending): Make scratching explicitly self-directed while retaining the prior safety/support frame. Reflect her two stated responses rather than a literal making-scratching-small or an invented monitoring behavior.
+- dp_empathic-explorations_case-aisha_04 (pending): Preserve wondering whether to stop rather than a presumed wish or action; keep the glance conditional and translate the pull-to-stop idiom naturally.
+- dp_empathic-explorations_case-aisha_05 (pending): Make half-knowing and an answer landing wrong natural Norwegian; right/wrong here is her experience of delivery, not a factual wrong answer.
+- dp_empathic-explorations_case-aisha_06 (pending): Use ordinary goodbye/ha det rather than a potentially final farvel; preserve explicitly simultaneous fear and anger without an imposed sequence.
+- dp_empathic-explorations_case-aisha_10 (pending): Make both pulls idiomatic as both wishes and keep the clients perspective/again timing; cancellation remains a thought rather than a claimed event.
+- dp_empathic-explorations_case-aisha_11 (pending): Make sadness appearing alongside anger natural Norwegian rather than an incomplete beside construction; neither feeling has to replace the other.
+- dp_empathic-explorations_case-aisha_12 (pending): Make relief still available ordinary spoken Norwegian, keeping the small amount and uncertainty about tomorrows actual call.
+- dp_empathic-explorations_case-david_02 (pending): Replace a literal what-to-make-of construction with uncertainty about his own reaction; do not turn respect versus resentment into two known feelings.
+- dp_empathic-explorations_case-david_04 (pending): Replace the unclear where-praise-stops-landing question with an open question at the stated change; no bodily location, fixed explanation or loss of control is required. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger.
+- dp_empathic-explorations_case-david_05 (pending): Preserve checking the phone rather than invent taking it out, and cornered rather than generic pressure; follow his own felt phrase.
+- dp_empathic-explorations_case-david_06 (pending): Keep impatience without adding a surge of intensity, and allow the first noticed cue to be more than an internal bodily location.
 - dp_empathic-explorations_case-david_08 (pending): Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting.
+- dp_empathic-explorations_case-david_09 (pending): Follow asking rather than wanting as the trigger for feeling pathetic; do not preselect shame as the emotion or confirm an actually pathetic self.
+- dp_empathic-explorations_case-david_10 (pending): Make a word staying with him idiomatic; retain fine/fint as a contextually positive appraisal and ordinary as his hearing of it rather than the speakers intended judgment.
+- dp_empathic-explorations_case-david_11 (pending): Preserve being wanted for company rather than an ambiguous for-the-companys-sake phrase that can suggest a business interest; no advice or achievement is required to belong.
+- dp_empathic-explorations_case-marcus_03 (pending): Make not deciding and finding oneself near a wall natural Norwegian; do not add a posture, a sudden movement, or an avoidance explanation.
+- dp_empathic-explorations_case-marcus_04 (pending): Use ordinary speech for after dark and getting worse, rather than a literary phrase or wording that can sound like becoming a worse person.
+- dp_empathic-explorations_case-marcus_06 (pending): Keep explaining why, not only disclosing that he is not okay; avoid inventing an audible ringing event, and make the voicemail sentence ordinary Norwegian.
+- dp_empathic-explorations_case-marcus_08 (pending): Translate thought catching up as keeping up with the automatic scanning, not thoughts recovering from a collapse; do not require an emotion before the automatic action.
+- dp_empathic-explorations_case-marcus_10 (pending): Make the conversation staying with him idiomatic; leave its meaning and whether he wants more contact open.
+- dp_empathic-explorations_case-arne_easy_03 (pending): Make the invitation at his already named ache clear in both languages, without implying a physiological process or requiring the ache to change.
+- dp_empathic-explorations_case-arne_easy_06 (pending): Make the shoulder release idiomatic as something loosening in the shoulders rather than shoulders literally letting go; do not add a deliberate relaxation action.
+- dp_empathic-explorations_case-arne_easy_10 (pending): Keep guilt as a feeling and its message tentative rather than established fault or a disloyalty verdict.
+- dp_empathic-explorations_case-arne_easy_11 (pending): Retain the clients gratitude rather than reduce it to generic gladness; allow both gratitude and sadness. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger.
+- dp_empathic-explorations_case-arne_moderate_01 (pending): Make breakfast peace and subsequent tightening natural, without adding a deliberate self-tightening action or deciding what the tension means.
+- dp_empathic-explorations_case-arne_moderate_02 (pending): Make anger alongside missing her clear rather than losing-the-missing; clarify which experience is being explored and retain the optional invitation.
+- dp_empathic-explorations_case-arne_moderate_05 (pending): Preserve ease as a broader felt easing rather than automatically naming relief; let the client explore what is available without requiring a stronger positive feeling.
+- dp_empathic-explorations_case-arne_moderate_06 (pending): Complete the Norwegian alongside construction while preserving happiness and sadness coexisting, not replacing each other.
+- dp_empathic-explorations_case-arne_moderate_07 (pending): Keep tiredness rather than amplify it to exhaustion, and feeling bad about a wish without preselecting guilt/darlig samvittighet as its emotion.
+- dp_empathic-explorations_case-arne_moderate_08 (pending): Make being needed concrete as her needing him every minute, not existential necessity; retain his own distinction about caregiving.
+- dp_empathic-explorations_case-arne_moderate_09 (pending): Preserve softening in the chest rather than substitute loosening/unblocking, and retain almost crying rather than actual tears.
+- dp_empathic-explorations_case-arne_moderate_12 (pending): Follow what feels true to him rather than declare a true part or imply the other response is false; no separate-parts model is required.
+- dp_empathic-explorations_case-arne_hard_01 (pending): Keep ease as a broader felt easing and the refusal of the freedom-from-Eva label, without requiring a named relief emotion.
+- dp_empathic-explorations_case-arne_hard_02 (pending): Repair the Norwegian clause and retain the choice to explore anger itself without a prescribed sadness underneath.
+- dp_empathic-explorations_case-arne_hard_04 (pending): Preserve leaving the felt experience at its present size rather than imply it should receive no significance; quiet noticing or moving on remain real choices.
+- dp_empathic-explorations_case-arne_hard_05 (pending): Keep perhaps-tenderness provisional, and notice the urge to joke without requiring its removal or declaring tenderness the settled emotion.
+- dp_empathic-explorations_case-arne_hard_06 (pending): Repair the modal and make what he wants heard natural Norwegian; no return to the old scene is required to explore already known sadness.
+- dp_empathic-explorations_case-arne_hard_09 (pending): Own stopping the therapists questions when the client says they increase tightness. Use ordinary language in both versions; quiet or a different focus does not require more inward work first.
+- dp_empathic-explorations_case-arne_hard_10 (pending): Make every friend personal and the invitation to hear a desired kind of company idiomatic; company does not require sharing all details.
+- dp_empathic-explorations_case-mia_easy_02 (pending): Talked over means her speech was overridden, not necessarily that people used incomprehensible language or spoke about her as if absent.
+- dp_empathic-explorations_case-mia_easy_06 (pending): Make saying a wish natural Norwegian without requiring an action or a stronger emotional display.
+- dp_empathic-explorations_case-mia_easy_07 (pending): Keep guilt explicitly as the experienced feeling; exploring regret about snapping does not turn a wish for help or a limit into wrongdoing.
+- dp_empathic-explorations_case-mia_moderate_02 (pending): Make having a say participatory influence rather than merely having something to say; hearing herself as ungrateful remains her judgment, not established ingratitude.
+- dp_empathic-explorations_case-mia_moderate_03 (pending): Preserve guilt beside relief rather than add a then sequence, and distinguish felt guilt from actual fault.
+- dp_empathic-explorations_case-mia_moderate_07 (pending): Clarify the pronoun as the fear without deciding whether a feared loss is certain or assigning a new feeling.
+- dp_empathic-explorations_case-mia_moderate_09 (pending): Preserve a request rather than a generic message/instruction; the client can regret snapping while retaining the request to stop.
+- dp_empathic-explorations_case-mia_moderate_10 (pending): Keep words-only work and make the English question about what she misses natural rather than the nominal the missing; no body focus or stronger feeling is required.
+- dp_empathic-explorations_case-mia_hard_02 (pending): Repair the modal while preserving the explicit no-deeper-sadness boundary; this sadness can be explored as it is.
+- dp_empathic-explorations_case-mia_hard_04 (pending): Repair the modal without making regret cancel anger or require forgiveness.
+- dp_empathic-explorations_case-mia_hard_06 (pending): Clarify that the object of missing is not yet known, without confusing naming the feeling with deciding what she misses.
+- dp_empathic-explorations_case-mia_hard_07 (pending): Repair the modal; hearing the anger does not require turning it into a useful action.
+- dp_empathic-explorations_case-mia_hard_08 (pending): Make the coexistence invitation natural Norwegian without requiring an explanation of why two feelings can both exist.
+- dp_empathic-explorations_case-mia_hard_09 (pending): Make what sadness brings idiomatic while preserving gladness alongside later sadness rather than forcing one emotional endpoint.
+- dp_empathic-explorations_case-mia_hard_10 (pending): Make the few-words-or-pause choice natural, preserving limited energy and no obligation to use the feeling for an action.
+- dp_empathic-explorations_case-mia_hard_11 (pending): Preserve the feared future rather than an asserted current amount of loss; the therapist still offers no prediction.
+- dp_empathic-explorations_case-nora_easy_02 (pending): Make what the anger wants heard natural Norwegian rather than a literal want-have-heard construction.
+- dp_empathic-explorations_case-nora_easy_04 (pending): Repair the reflexive construction while retaining the client-led plain expression and relief.
+- dp_empathic-explorations_case-nora_easy_07 (pending): Preserve design as the wider architectural design, not only drawings; repair the modal without inventing that they actually asked. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger.
+- dp_empathic-explorations_case-nora_easy_11 (pending): Make timing being hers to choose natural Norwegian, preserving the choice of when rather than a requirement to respond.
+- dp_empathic-explorations_case-nora_easy_12 (pending): Repair the client modal and make the invitation about what she wants heard idiomatic; no advice or bodily task is added.
+- dp_empathic-explorations_case-nora_moderate_01 (pending): Preserve own work/authorship and repair the modal, rather than only a generic wish for approval or established selfishness.
+- dp_empathic-explorations_case-nora_moderate_02 (pending): Give hurt its grammatical object and render defending why it should hurt as defending its legitimacy, not a therapist demand to justify the feeling.
+- dp_empathic-explorations_case-nora_moderate_03 (pending): Clarify taking that evening as leaving the story alone tonight, not an ambiguous taking-the-evening phrase; keep guilt as a feeling.
+- dp_empathic-explorations_case-nora_moderate_06 (pending): Repair the modal and preserve wanting Max present rather than assume she wants his help or support; connection is not consent to a particular form of help.
+- dp_empathic-explorations_case-nora_moderate_07 (pending): Make todays-event wording natural and remove an unsupported male actor from the motive question; the client can explore unease while intent remains unknown.
+- dp_empathic-explorations_case-nora_moderate_10 (pending): Repair the modal/word order and retain a words-only choice, without making bodily attention a condition of exploring the hurt.
+- dp_empathic-explorations_case-nora_moderate_11 (pending): Keep the feared future response rather than an established current judgment; preserve shame following fear without deciding what others will do.
+- dp_empathic-explorations_case-nora_moderate_12 (pending): Preserve a no feeling more possible rather than assert objectively greater ability or others guaranteed acceptance.
+- dp_empathic-explorations_case-nora_hard_01 (pending): Make the refusal of an older explanatory hurt and the present invitation natural Norwegian; no old wound is assumed or required.
+- dp_empathic-explorations_case-nora_hard_03 (pending): Keep what is missed open rather than require an emotion name; make the invitation ordinary spoken Norwegian.
+- dp_empathic-explorations_case-nora_hard_04 (pending): Make waiting for the part where idiomatic as anticipating renewed proof demands, without claiming those demands will occur.
+- dp_empathic-explorations_case-nora_hard_05 (pending): Make canceling anger idiomatic as erasing it, while allowing regret and anger rather than a legalistic annulment or required replacement.
+- dp_empathic-explorations_case-nora_hard_07 (pending): Make available-to-put-into-words natural; a partial expression is enough and motive need not be decided.
+- dp_empathic-explorations_case-nora_hard_08 (pending): Preserve what being heard would look like as what it would involve, not only imagining how it would feel; no useful action is required from anger.
+- dp_empathic-explorations_case-nora_hard_09 (pending): Make the few-words-or-pause choice natural and preserve no coherent-account requirement.
+- dp_empathic-explorations_case-nora_hard_11 (pending): Keep others response broad enough for behavior, not only a verbal answer; the explicit no-predictions limit remains intact.
+- dp_empathic-explorations_case-nora_hard_12 (pending): Repair the modal and make the invitation about what she wants heard grammatical; loss is not made the whole identity.
 - dp_empathic-evocations_case-sara_01 (pending): Keep the quiet/screen contrast without deciding whom she is checking for. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-sara_03 (pending): Offer a tactile image of the available jacket rather than inventing a doorway scene. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-sara_05 (pending): Remove an asserted throat sensation and a therapist-defined real answer; preserve an offered image. Independent clinical approval remains pending.

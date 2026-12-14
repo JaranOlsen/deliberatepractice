@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -68,10 +68,10 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "Et ønske om å ha noe å si er til stede, fulgt av selvkritikk.",
+      "bridge": "Ønsket om å være med og bestemme er der, fulgt av selvkritikk.",
       "prompt": "Gi plass til ønsket og hvordan det kjennes å uttrykke det.",
-      "text": "[Sint, nølende] Jeg vil ha noe å si. Så hører jeg meg selv høres utakknemlig ut.",
-      "suggestion": "Å ville ha noe å si, og så høre deg selv som utakknemlig ... hvordan er det å gi det ønsket plass her?"
+      "text": "[Sint, nølende] Jeg vil være med og bestemme. Så synes jeg at jeg høres utakknemlig ut.",
+      "suggestion": "Du vil være med og bestemme, og så synes du at du høres utakknemlig ut ... hvordan er det å gi det ønsket plass her?"
     },
     {
       "id": "mastery_mia_moderate_06",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T00:19:59.944Z",
-  "revision": "2026-12-14-v28",
+  "generatedAt": "2026-12-14T01:01:44.407Z",
+  "revision": "2026-12-14-v29",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -564,7 +564,7 @@
             "response": "The relief in hearing that you did not have to earn it ... could we stay with a little of that?"
           },
           "no": {
-            "statement": "[På gråten, smiler] Kollegaen min sa jeg ikke måtte gjøre meg fortjent til en fri ettermiddag. Jeg lo, men ville gråte. Det var en lettelse å høre det.",
+            "statement": "[På gråten, smiler] Kollegaen min sa at jeg ikke måtte gjøre meg fortjent til å få fri den ettermiddagen. Jeg lo, men ville gråte. Det var en lettelse å høre det.",
             "response": "Lettelsen over å høre at du ikke måtte gjøre deg fortjent til det ... kan vi bli ved litt av den?"
           }
         },
@@ -574,11 +574,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Tearful] I had something funny to tell him on the bus. For a moment I forgot we weren't together. Remembering was the sad part.",
-            "response": "The sadness arrives when you remember you can't tell him. Could we stay for a moment with how that lands now?"
+            "response": "The sadness arrives when you remember you are not together. Could we stay for a moment with how that lands now?"
           },
           "no": {
             "statement": "[På gråten] Jeg hadde noe morsomt å fortelle ham på bussen. Et øyeblikk glemte jeg at vi ikke er sammen. Det triste kom da jeg husket det.",
-            "response": "Tristheten kommer når du husker at du ikke kan fortelle ham det. Kan vi stoppe litt opp ved hvordan det treffer deg nå?"
+            "response": "Tristheten kommer når du husker at dere ikke er sammen. Kan vi stoppe litt opp ved hvordan det treffer deg nå?"
           }
         }
       ]
@@ -600,8 +600,8 @@
             "response": "The correction stays with you as though you were called out. As you say that now, what do you notice in yourself?"
           },
           "no": {
-            "statement": "[Bestemt] Når noen retter på én detalj, hører jeg det om igjen etterpå som om jeg ble hengt ut.",
-            "response": "Korrigeringen blir sittende som om du ble hengt ut. Når du sier det nå, hva merker du i deg selv?"
+            "statement": "[Bestemt] Når noen retter på én detalj, hører jeg det om igjen etterpå som om jeg ble irettesatt.",
+            "response": "Korrigeringen blir sittende som om du ble irettesatt. Når du sier det nå, hva merker du i deg selv?"
           }
         },
         {
@@ -633,11 +633,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Quiet and guarded] I let calls go to voicemail because answering means I might have to explain why I am not okay.",
-            "response": "The phone rings, and answering could mean explaining that you are not okay. Could we stay with what you feel in that moment, without needing to explain it yet?"
+            "response": "Answering could mean explaining why you are not okay. Could we stay with what you feel then, without needing to explain it yet?"
           },
           "no": {
-            "statement": "[Stille og på vakt] Jeg lar telefonen gå til svarer fordi å svare betyr at jeg kanskje må forklare hvorfor jeg ikke har det bra.",
-            "response": "Telefonen ringer, og å svare kan bety å forklare at du ikke har det bra. Kan vi bli litt ved det du kjenner da, uten at du trenger å forklare det ennå?"
+            "statement": "[Stille og på vakt] Jeg lar telefonen gå til svareren fordi jeg kanskje må forklare hvorfor jeg ikke har det bra hvis jeg svarer.",
+            "response": "Å svare kan bety at du må forklare hvorfor du ikke har det bra. Kan vi bli litt ved det du kjenner da, uten at du trenger å forklare det ennå?"
           }
         },
         {
@@ -646,11 +646,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Ashamed] Even gentle touch makes me jump, and then I hate that my reaction is so obvious.",
-            "response": "You startle, and then feel ashamed that someone saw it. Could we stay with what it is like for you just after that reaction?"
+            "response": "You startle, and then feel ashamed of how obvious it seems. Could we stay with what it is like for you just after that reaction?"
           },
           "no": {
             "statement": "[Skamfull] Selv mild berøring får meg til å skvette, og etterpå hater jeg at reaksjonen min er så synlig.",
-            "response": "Du skvetter, og så skammer du deg over at noen så det. Kan vi bli litt ved hvordan det er for deg rett etter den reaksjonen?"
+            "response": "Du skvetter, og så skammer du deg over hvor synlig reaksjonen virker. Kan vi bli litt ved hvordan det er for deg rett etter den reaksjonen?"
           }
         }
       ]

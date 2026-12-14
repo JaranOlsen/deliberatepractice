@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -73,8 +73,8 @@
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "bridge": "Et annet øyeblikk blir ved den uklare opplevelsen.",
-      "prompt": "Undersøk ved kanten fremfor å lete etter traumadetaljer.",
+      "bridge": "Et annet øyeblikk tar utgangspunkt i den uklare opplevelsen.",
+      "prompt": "Utforsk det som er i ferd med å ta form, fremfor å lete etter traumadetaljer.",
       "text": "[Langsomt og flatt] De fleste dager er jeg nummen, og så treffer noe meg, og jeg vet ikke hva det er.",
       "suggestion": "Du kjenner deg nummen, og så kommer det noe du ikke kan sette ord på. Vi kan ta det langsomt. Hva merker du av det mens du forteller nå?"
     },

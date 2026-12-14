@@ -2302,7 +2302,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tearful] When I see couples holding hands, I get upset and then feel childish for wanting that.",
-        "suggestion": "Wanting that closeness, and then feeling childish for wanting it ... what is it like to say how much you want it here?"
+        "suggestion": "Wanting that closeness, and then feeling childish for wanting it ... what is it like to say that here?"
       },
       {
         "text": "[Embarrassed] If I let someone see the whole mess, I imagine them quietly wishing I would stop.",
@@ -2310,7 +2310,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tearful] I had something funny to tell him on the bus. For a moment I forgot we weren't together. Remembering was the sad part.",
-        "suggestion": "The sadness arrives when you remember you can't tell him. Could we stay for a moment with how that lands now?"
+        "suggestion": "The sadness arrives when you remember you are not together. Could we stay for a moment with how that lands now?"
       },
       {
         "text": "[Softly] My sister did not tell me to move on. She just stayed. I felt relieved, and I think there is more to it than that.",
@@ -2340,7 +2340,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] When I do not know the answer, I get tense and start talking like I know anyway.",
-        "suggestion": "You get tense just before you start sounding certain. Could we pause with that tension and notice what it is like not to have the answer?"
+        "suggestion": "You get tense and start sounding certain. Could we pause with that tension and notice what it is like not to have the answer?"
       },
       {
         "text": "[Ashamed] I reread every message before sending because one mistake will bother me all night.",
@@ -2348,11 +2348,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense and angry] The second I feel weak, I get angry and hear my dad saying that is exactly the problem.",
-        "suggestion": "'Weak' brings anger and your father's judgment in very fast. Pause at the instant when weakness first shows up."
+        "suggestion": "'Weak' brings anger and your father's judgment in very fast. Pause at the instant when you first feel weak."
       },
       {
         "text": "[Ashamed] Some nights I replay every word I said, trying to find where I messed it up.",
-        "suggestion": "You replay every word, looking for the moment you got it wrong. Sense what happens inside when you think you have found the mistake."
+        "suggestion": "You replay every word, looking for where you might have got it wrong. Sense what happens inside when you think you have found the mistake."
       },
       {
         "text": "[Vulnerable] I want my son to feel safe around me, and I do not know how to say that without sounding weak.",
@@ -2374,7 +2374,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] I hover over send, then delete the text because wanting contact suddenly feels humiliating.",
-        "suggestion": "The wish for contact is there, and humiliation makes the message hard to let exist. Keep the wanting in focus for a moment before the deleting happens."
+        "suggestion": "Wanting contact suddenly feels humiliating ... we can take a little time with what that is like."
       },
       {
         "text": "[Fearful] I got invited to a birthday party, and part of me was excited, but then I started worrying I would ruin it.",
@@ -2382,11 +2382,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quietly] If I meet someone's eyes too long, I assume they can tell how awkward I am.",
-        "suggestion": "When their eyes stay on you, you imagine they can see how awkward you feel ... could we stay with what that moment is like?"
+        "suggestion": "When eye contact feels too long, you imagine they can see how awkward you feel ... could we stay with what that moment is like?"
       },
       {
         "text": "[Embarrassed] After meetings, one small awkward pause can make me cringe for the rest of the day.",
-        "suggestion": "That one pause keeps coming back long after the meeting. Slow it down and notice what the cringe says about how you think you were seen."
+        "suggestion": "One small awkward pause, and you can cringe for the rest of the day ... could we stay with what that cringe feels like?"
       },
       {
         "text": "[Anxious] When I walk into a room, I look for the exit before I decide whether to join anyone.",
@@ -2406,7 +2406,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quiet and ashamed] I felt lonely on Sunday, but I also ignored two messages.",
-        "suggestion": "Loneliness and pulling back sit side by side. Keep close to the loneliness that is there even while the messages go unanswered."
+        "suggestion": "Feeling lonely, and also not answering the messages ... we can stay with what that loneliness was like."
       },
       {
         "text": "[Quietly pleased] They asked me to join them again. I felt pleased when I read it. Then I started worrying about what I'd say.",
@@ -2440,7 +2440,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Ashamed] Even gentle touch makes me jump, and then I hate that my reaction is so obvious.",
-        "suggestion": "You startle, and then feel ashamed that someone saw it. Could we stay with what it is like for you just after that reaction?"
+        "suggestion": "You startle, and then feel ashamed of how obvious it seems. Could we stay with what it is like for you just after that reaction?"
       },
       {
         "text": "[Slow and flat] When good news comes, I can say the right words, but I feel almost nothing.",
@@ -2464,7 +2464,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Guarded, with a pause] I don't want to see him again. I still felt sad when he said he'd stopped asking. Those two things don't seem to fit.",
-        "suggestion": "Not wanting contact and feeling sad that he stopped asking are both here. Could we make a little room for the sadness without making it a decision to see him?"
+        "suggestion": "Not wanting to see him and feeling sad that he stopped asking are both here. Could we make a little room for the sadness without making it a decision to see him?"
       }
     ],
     "case-carlos": [
@@ -2506,7 +2506,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Fearful] When I start feeling small in an argument, panic hits and I feel like I have to get bigger fast.",
-        "suggestion": "Smallness brings panic, then the pressure to get bigger fast. We can slow the first moment of smallness, before the bigger stance takes over."
+        "suggestion": "Feeling small brings panic and a pressure to get bigger fast. We can take a little time with that first feeling of smallness."
       },
       {
         "text": "[Low voice] My daughter leaned against me watching television. I didn't say anything. I was glad she stayed there. I'm glad again saying it now.",
@@ -2514,7 +2514,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Angry, then slowing] He made the joke in front of everyone. I laughed along. Afterwards I felt hurt, which is harder to admit than being angry.",
-        "suggestion": "The hurt is harder to show than the anger. We can stay with only as much of that hurt as you want to bring here."
+        "suggestion": "The hurt is harder to admit than the anger. We can stay with only as much of that hurt as you want to bring here."
       }
     ],
     "case-nina": [
@@ -2531,12 +2531,12 @@ export const STATEMENT_SETS = {
         "suggestion": "Your “no” almost disappears in the explanations. What is that like for you?"
       },
       {
-        "text": "[Tired] Even asking for a small ride comes out with three apologies.",
+        "text": "[Tired] Even asking for a short ride comes out with three apologies.",
         "suggestion": "The apologies arrive before the ride request can stand by itself. Maybe we can linger with the small need before it has to apologize."
       },
       {
         "text": "[Guilty] If the kitchen is messy when someone stops by, I feel caught, like they can see I am not keeping up.",
-        "suggestion": "The messy kitchen becomes a moment of being caught, of others seeing you are not keeping up. We can pause where ordinary mess turns into exposure."
+        "suggestion": "The messy kitchen feels like being caught, as though others can see you are not keeping up. We can pause where ordinary mess starts to feel exposing."
       },
       {
         "text": "[Torn] When everyone needs me at once, I start saying yes before I know what I actually want.",
@@ -2544,15 +2544,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Guilty] Sometimes I imagine someone making me tea and telling me to sit down, and then I feel selfish for even picturing it.",
-        "suggestion": "You picture being cared for, then feel selfish for wanting it. We can take a little time with that wish, with the guilt still here too."
+        "suggestion": "You picture being cared for, then feel selfish for even picturing it. We can take a little time with what that image brings, with the guilt still here too."
       },
       {
         "text": "[Apologetic] I volunteer before anyone asks, then later I am bitter that nobody sees how tired I am.",
-        "suggestion": "You offer before the request is even spoken, and later the tiredness has nowhere to be seen. I would like to stay with the cost that stayed invisible."
+        "suggestion": "You offer before anyone asks, and later feel that no one sees how tired you are. We can make some room for what it costs you."
       },
       {
         "text": "[Torn] Next to other moms I shrink, like they all know a rule I missed.",
-        "suggestion": "Beside other mothers, you shrink around this sense that there is a rule you missed. Maybe we can stay with that outside feeling a little longer."
+        "suggestion": "Beside other mothers, you shrink, as though they know a rule you missed ... almost like being on the outside. We can stay with that, if it fits."
       },
       {
         "text": "[Tired] By bedtime I can't tell if I am sad, angry, or just completely used up.",
@@ -2574,15 +2574,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Confused and embarrassed] I can ask someone not to leave and then want them away from me seconds later. I do not understand which part is actually me.",
-        "suggestion": "Both movements are there: reaching and pushing away. What changes inside in the seconds between asking them to stay and wanting them gone?"
+        "suggestion": "Wanting them to stay, then wanting them gone ... what changes inside in those seconds?"
       },
       {
-        "text": "[After checking current safety and agreeing on support; Desperate] When I scratch, part of me says it is not a big deal, and another part is scared you will judge me.",
-        "suggestion": "One part makes the scratching small, and another part watches for my judgment. As you say that here, which part feels closer?"
+        "text": "[After checking current safety and agreeing on support; Desperate] When I scratch myself, part of me says it is not a big deal, and another part is scared you will judge me.",
+        "suggestion": "One part says the scratching is not a big deal, and another is scared I will judge you. As you say that here, which part feels closer?"
       },
       {
         "text": "[Hurt and guarded] If you glance at the clock, I start wondering whether I should stop talking before you end it.",
-        "suggestion": "The glance at the clock starts that pull to stop first, before I can end. What is the first feeling that comes up right then?"
+        "suggestion": "If I glance at the clock, you start wondering whether to stop before I end things. What feeling first comes up then?"
       },
       {
         "text": "[Guarded] I ask people things I already half-know, just to see if they will give the answer in the right way.",
@@ -2632,15 +2632,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Controlled] Praise works for maybe ten seconds; then I start looking for the part they missed.",
-        "suggestion": "The praise reaches you briefly, and then the search for what was missed takes over. Where does it stop landing?"
+        "suggestion": "The praise reaches you briefly, and then you start looking for what was missed. What do you notice at that change?"
       },
       {
         "text": "[Dismissive] In hard talks, I check my phone the moment I feel cornered.",
-        "suggestion": "The phone comes out as you feel cornered. What is that cornered feeling like?"
+        "suggestion": "You check your phone as you feel cornered. What is that cornered feeling like?"
       },
       {
         "text": "[Irritated] When my kids cry, I get impatient before I even know why.",
-        "suggestion": "Your kids' tears bring impatience before you even know why. Where do you first notice that impatient surge?"
+        "suggestion": "Your kids' tears bring impatience before you even know why. Where do you first notice that impatience?"
       },
       {
         "text": "[Wounded but sharp] Admitting I am wrong makes my face burn like everyone can see the failure.",
@@ -2652,7 +2652,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Wounded but sharp] I want credit without having to ask, because asking makes me feel pathetic.",
-        "suggestion": "You want the credit, and asking for it immediately brings that pathetic feeling close. Where does wanting recognition turn into shame?"
+        "suggestion": "You want the credit, and asking for it leaves you feeling 'pathetic'. We can stay with what happens in you then."
       },
       {
         "text": "[Controlled] When someone calls my work fine, I hear ordinary, and I cannot let it go.",
@@ -2690,7 +2690,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quiet and guarded] I let calls go to voicemail because answering means I might have to explain why I am not okay.",
-        "suggestion": "The phone rings, and answering could mean explaining that you are not okay. Could we stay with what you feel in that moment, without needing to explain it yet?"
+        "suggestion": "Answering could mean explaining why you are not okay. Could we stay with what you feel then, without needing to explain it yet?"
       },
       {
         "text": "[Flat] Good moments happen, but I don't trust them enough to let them count.",

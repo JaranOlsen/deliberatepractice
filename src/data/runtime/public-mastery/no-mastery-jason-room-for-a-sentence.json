@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -73,8 +73,8 @@
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "bridge": "Neste øyeblikk blir nær ordene som forsvinner.",
-      "prompt": "Undersøk langsomt uten å kreve en ny setning.",
+      "bridge": "Her blir dere ved det at ordene forsvinner.",
+      "prompt": "Utforsk i et rolig tempo uten å kreve en ny setning.",
       "text": "[Stille] Når det er min tur til å snakke, mister jeg tråden i det jeg skulle si.",
       "suggestion": "Ordene forsvinner når det er din tur. Kan vi ta det øyeblikket langsomt og merke hva som skjer inni deg før du prøver å finne setningen igjen?"
     },

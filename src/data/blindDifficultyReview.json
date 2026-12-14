@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T00:19:59.944Z",
-  "revision": "2026-12-14-v28",
+  "generatedAt": "2026-12-14T01:01:44.407Z",
+  "revision": "2026-12-14-v29",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -270,7 +270,7 @@
             "response": "The relief in hearing that you did not have to earn it ... could we stay with a little of that?"
           },
           "no": {
-            "statement": "[På gråten, smiler] Kollegaen min sa jeg ikke måtte gjøre meg fortjent til en fri ettermiddag. Jeg lo, men ville gråte. Det var en lettelse å høre det.",
+            "statement": "[På gråten, smiler] Kollegaen min sa at jeg ikke måtte gjøre meg fortjent til å få fri den ettermiddagen. Jeg lo, men ville gråte. Det var en lettelse å høre det.",
             "response": "Lettelsen over å høre at du ikke måtte gjøre deg fortjent til det ... kan vi bli ved litt av den?"
           }
         },

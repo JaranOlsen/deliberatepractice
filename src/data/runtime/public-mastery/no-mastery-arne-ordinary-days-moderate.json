@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -68,10 +68,10 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "Å si at han var utslitt gir litt lettelse og en dom over seg selv.",
-      "prompt": "Gi lettelsen plass uten å kreve at selvkritikken forsvinner.",
-      "text": "[Nølende] Å si at jeg var utslitt gir lettelse, så kommer en stemme som kaller meg egoistisk.",
-      "suggestion": "Det er lettelse i å si at du var utslitt, og så kommer den dømmende stemmen. Vil du bli litt ved det du merker av lettelsen?"
+      "bridge": "Når han sier at han var utslitt, kjennes det litt lettere, og så kommer selvkritikken.",
+      "prompt": "Gi det som kjennes lettere litt plass uten å kreve at selvkritikken forsvinner.",
+      "text": "[Nølende] Å si at jeg var utslitt, gjør at det kjennes lettere. Så kommer en stemme som kaller meg egoistisk.",
+      "suggestion": "Det kjennes lettere når du sier at du var utslitt, og så kommer den dømmende stemmen. Vil du bli litt ved akkurat det som kjennes lettere?"
     },
     {
       "id": "mastery_arne_moderate_06",

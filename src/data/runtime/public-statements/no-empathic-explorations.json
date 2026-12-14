@@ -3,7 +3,7 @@
     {
       "id": "dp_empathic-explorations_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -15,7 +15,7 @@
     {
       "id": "dp_empathic-explorations_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -27,31 +27,31 @@
     {
       "id": "dp_empathic-explorations_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Jeg føler meg fortapt etter bruddet, som om jeg ikke vet hva jeg skal gjøre med kveldene.",
-      "suggestion": "Den fortapte følelsen om kveldene ... hvordan er den når du snakker om den her?"
+      "text": "[På gråten] Jeg føler meg rådvill etter bruddet, som om jeg ikke vet hva jeg skal gjøre med kveldene.",
+      "suggestion": "Den følelsen av å være rådvill om kveldene ... hvordan er det når du snakker om den her?"
     },
     {
       "id": "dp_empathic-explorations_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Lavmælt] Jeg skrev «unnskyld» til ham tre ganger, og så skjønte jeg at jeg ikke vet hva jeg prøvde å reparere.",
-      "suggestion": "Det er noe uklart ved hva du ville reparere ... vi kan bruke et øyeblikk på den uvissheten."
+      "text": "[Lavmælt] Jeg skrev «unnskyld» til ham tre ganger, og så skjønte jeg at jeg ikke vet hva jeg prøvde å ordne opp i.",
+      "suggestion": "Det er noe uklart ved det du ville ordne opp i ... vi kan bli litt ved den usikkerheten."
     },
     {
       "id": "dp_empathic-explorations_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -63,19 +63,19 @@
     {
       "id": "dp_empathic-explorations_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Når noen er snille mot meg, faller blikket før jeg rekker å stoppe det.",
-      "suggestion": "Du senker blikket straks noen er vennlige. Kan vi se litt nærmere på det øyeblikket og merke hva du kjenner når du tar imot vennligheten?"
+      "suggestion": "Blikket senker seg straks noen er vennlige. Kan vi stoppe litt opp ved det øyeblikket og merke hva du kjenner når du tar imot vennligheten?"
     },
     {
       "id": "dp_empathic-explorations_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -87,7 +87,7 @@
     {
       "id": "dp_empathic-explorations_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -99,49 +99,49 @@
     {
       "id": "dp_empathic-explorations_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Når jeg ser par holde hender, blir jeg lei meg, og så føler jeg meg barnslig for å ville ha det.",
-      "suggestion": "Å ønske den nærheten, og så føle deg barnslig for å ønske den ... hvordan er det å si her hvor mye du ønsker den?"
+      "text": "[På gråten] Når jeg ser par holde hender, blir jeg opprørt, og så føler jeg meg barnslig for å ville ha det.",
+      "suggestion": "Å ønske den nærheten, og så føle deg barnslig for å ønske den ... hvordan er det å si det her?"
     },
     {
       "id": "dp_empathic-explorations_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Flau] Hvis jeg lar noen se hele rotet, ser jeg for meg at de stille ønsker at jeg skal slutte.",
+      "text": "[Flau] Hvis jeg lar noen se hele rotet, ser jeg for meg at de i det stille ønsker at jeg skal slutte.",
       "suggestion": "Du ser for deg at noen ønsker at du skal slutte ... hvordan er det å ha det bildet av reaksjonen deres?"
     },
     {
       "id": "dp_empathic-explorations_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "case_matrix_expansion"
       ],
       "text": "[På gråten] Jeg hadde noe morsomt å fortelle ham på bussen. Et øyeblikk glemte jeg at vi ikke er sammen. Det triste kom da jeg husket det.",
-      "suggestion": "Tristheten kommer når du husker at du ikke kan fortelle ham det. Kan vi stoppe litt opp ved hvordan det treffer deg nå?"
+      "suggestion": "Tristheten kommer når du husker at dere ikke er sammen. Kan vi stoppe litt opp ved hvordan det treffer deg nå?"
     },
     {
       "id": "dp_empathic-explorations_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Mykt] Søsteren min ba meg ikke gå videre. Hun bare ble. Jeg kjente lettelse, og jeg tror det er mer ved det enn det.",
+      "text": "[Mykt] Søsteren min ba meg ikke gå videre. Hun bare ble. Jeg kjente lettelse, og jeg tror det ligger noe mer i det.",
       "suggestion": "Lettelse over at hun bare ble ... som om du ikke måtte skynde deg forbi det du kjente."
     }
   ],
@@ -149,19 +149,19 @@
     {
       "id": "dp_empathic-explorations_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Bestemt] Når noen retter på én detalj, hører jeg det om igjen etterpå som om jeg ble hengt ut.",
-      "suggestion": "Korrigeringen blir sittende som om du ble hengt ut. Når du sier det nå, hva merker du i deg selv?"
+      "text": "[Bestemt] Når noen retter på én detalj, hører jeg det om igjen etterpå som om jeg ble irettesatt.",
+      "suggestion": "Korrigeringen blir sittende som om du ble irettesatt. Når du sier det nå, hva merker du i deg selv?"
     },
     {
       "id": "dp_empathic-explorations_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -173,7 +173,7 @@
     {
       "id": "dp_empathic-explorations_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -185,7 +185,7 @@
     {
       "id": "dp_empathic-explorations_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -197,7 +197,7 @@
     {
       "id": "dp_empathic-explorations_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -209,67 +209,67 @@
     {
       "id": "dp_empathic-explorations_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Når jeg ikke vet svaret, blir jeg anspent og begynner å snakke som om jeg vet det likevel.",
-      "suggestion": "Du blir anspent rett før du begynner å høres sikker ut. Kan vi stoppe opp ved den spenningen og merke hvordan det er å ikke ha svaret?"
+      "suggestion": "Du blir anspent og begynner å høres sikker ut. Kan vi stoppe opp ved den anspentheten og merke hvordan det er å ikke ha svaret?"
     },
     {
       "id": "dp_empathic-explorations_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Jeg leser hver melding om igjen før jeg sender, fordi én feil kan plage meg hele natten.",
-      "suggestion": "En feil som kunne blitt hos deg hele natten ... det virker som mye står på spill i å få meldingen riktig."
+      "text": "[Skamfull] Jeg leser hver melding om igjen før jeg sender, fordi én feil vil plage meg hele natten.",
+      "suggestion": "En feil som kan plage deg hele natten ... det virker som mye står på spill når du skal formulere meldingen riktig."
     },
     {
       "id": "dp_empathic-explorations_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] I det øyeblikket jeg føler meg svak, blir jeg sint og hører faren min si at det nettopp er problemet.",
-      "suggestion": "«Svak» henter sinnet og farens dom inn veldig fort. Stopp ved øyeblikket der svakhet først viser seg."
+      "suggestion": "«Svak» får frem sinnet og dommen fra faren din veldig fort. Stopp opp ved øyeblikket der du først kjenner deg svak."
     },
     {
       "id": "dp_empathic-explorations_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Noen netter spiller jeg av hvert ord jeg sa, og prøver å finne hvor jeg rotet det til.",
-      "suggestion": "Du spiller av hvert ord og leter etter øyeblikket der du gjorde feil. Kjenn etter hva som skjer inni deg når du tror du har funnet feilen."
+      "suggestion": "Du spiller av hvert ord og leter etter hvor du kan ha gjort en feil. Kjenn etter hva som skjer inni deg når du tror du har funnet feilen."
     },
     {
       "id": "dp_empathic-explorations_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Sårbar] Jeg vil at sønnen min skal føle seg trygg rundt meg, og jeg vet ikke hvordan jeg skal si det uten å høres svak ut.",
-      "suggestion": "Du vil at han skal føle seg trygg, og det er vanskelig å si det ønsket uten å høre «svak». Vi kan bli ved hvordan det er å si det her."
+      "text": "[Sårbar] Jeg vil at sønnen min skal kjenne seg trygg sammen med meg, og jeg vet ikke hvordan jeg skal si det uten å høres svak ut.",
+      "suggestion": "Du vil at han skal kjenne seg trygg, og det er vanskelig å uttrykke det ønsket uten å høre «svak». Vi kan bli ved hvordan det er å si det her."
     },
     {
       "id": "dp_empathic-explorations_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -281,7 +281,7 @@
     {
       "id": "dp_empathic-explorations_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -295,7 +295,7 @@
     {
       "id": "dp_empathic-explorations_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -307,67 +307,67 @@
     {
       "id": "dp_empathic-explorations_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Nølende] Jeg holder fingeren over «send», og så sletter jeg meldingen fordi det å ville ha kontakt plutselig kjennes ydmykende.",
-      "suggestion": "Ønsket om kontakt er der, og ydmykelsen gjør det vanskelig å la meldingen finnes. Hold ønsket i fokus et øyeblikk før slettingen skjer."
+      "text": "[Nølende] Jeg nøler med å trykke på «send» og sletter så meldingen, fordi det å ville ha kontakt plutselig kjennes ydmykende.",
+      "suggestion": "Å ønske kontakt kjennes plutselig ydmykende ... vi kan bli litt ved hvordan det er."
     },
     {
       "id": "dp_empathic-explorations_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Redd] Jeg ble invitert i bursdag, og en del av meg ble glad, men så begynte jeg å bekymre meg for at jeg kom til å ødelegge det.",
-      "suggestion": "Det var glede over å bli invitert, sammen med frykt for å ødelegge det. Hvordan er det å merke begge deler mens du snakker om det?"
+      "text": "[Redd] Jeg ble invitert i bursdag, og en del av meg ble begeistret, men så begynte jeg å bekymre meg for at jeg kom til å ødelegge det.",
+      "suggestion": "Det var begeistring over å bli invitert, sammen med frykt for å ødelegge det. Hvordan er det å merke begge deler mens du snakker om det?"
     },
     {
       "id": "dp_empathic-explorations_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
       "text": "[Stille] Hvis jeg møter blikket til noen for lenge, antar jeg at de kan se hvor klein jeg er.",
-      "suggestion": "Når blikket deres blir hos deg, ser du for deg at de kan se hvor klein du føler deg ... kan vi bli ved hvordan det øyeblikket er?"
+      "suggestion": "Når du synes blikkontakten varer for lenge, ser du for deg at de kan se hvor klein du føler deg ... kan vi bli ved hvordan det øyeblikket er?"
     },
     {
       "id": "dp_empathic-explorations_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Etter møter kan én liten pinlig pause få meg til å krympe meg resten av dagen.",
-      "suggestion": "Den ene pausen kommer tilbake lenge etter møtet. Senk tempoet og merk hva flauheten sier om hvordan du tror du ble sett."
+      "suggestion": "Én liten pinlig pause, og du kan krympe deg resten av dagen ... kan vi bli litt ved hvordan det kjennes?"
     },
     {
       "id": "dp_empathic-explorations_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Engstelig] Når jeg går inn i et rom, ser jeg etter utgangen før jeg bestemmer meg for om jeg skal prøve å delta.",
-      "suggestion": "Du ser etter utgangen før du bestemmer deg for om du vil være med noen. Kan vi stoppe opp der og merke hva du kjenner mens du ser deg rundt?"
+      "text": "[Engstelig] Når jeg går inn i et rom, ser jeg etter utgangen før jeg bestemmer meg for om jeg skal være sammen med noen der.",
+      "suggestion": "Du ser etter utgangen før du bestemmer deg for om du vil være sammen med noen der. Kan vi stoppe opp i det øyeblikket og merke hva du kjenner mens du ser deg rundt?"
     },
     {
       "id": "dp_empathic-explorations_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -379,19 +379,19 @@
     {
       "id": "dp_empathic-explorations_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
-      "text": "[Nølende] Jeg sammenligner meg med alle der og bestemmer alltid at jeg er den minst interessante personen.",
-      "suggestion": "Du ender alltid som «den minst interessante» ... hvordan er det å finne deg selv der?"
+      "text": "[Nølende] Jeg sammenligner meg med alle der og konkluderer alltid med at jeg er den minst interessante personen.",
+      "suggestion": "Du ender alltid opp med å se deg selv som «den minst interessante» ... hvordan er det å ende der?"
     },
     {
       "id": "dp_empathic-explorations_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -403,19 +403,19 @@
     {
       "id": "dp_empathic-explorations_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "legacy_matrix_item"
       ],
       "text": "[Stille og skamfull] Jeg følte meg ensom på søndag, men jeg ignorerte også to meldinger.",
-      "suggestion": "Ensomheten og tilbaketrekkingen sitter side om side. Hold deg nær ensomheten som er der, selv mens meldingene blir stående ubesvart."
+      "suggestion": "Å kjenne seg ensom og samtidig ikke svare på meldingene ... vi kan bli ved hvordan den ensomheten kjentes."
     },
     {
       "id": "dp_empathic-explorations_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
@@ -427,13 +427,13 @@
     {
       "id": "dp_empathic-explorations_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge",
         "case_matrix_expansion"
       ],
-      "text": "[Nølende] Jeg skulle ønske vennen min ventet på meg etter møtet. Jeg innrømmer vanligvis ikke slike ønsker. Det kjennes litt trist å si det.",
+      "text": "[Nølende] Jeg skulle ønske vennen min hadde ventet på meg etter møtet. Jeg innrømmer vanligvis ikke slike ønsker. Det kjennes litt trist å si det.",
       "suggestion": "Det kommer litt tristhet når du sier at du ønsket at han skulle vente. Du trenger ikke forklare den bort. Vi kan lytte til hvordan den kjennes."
     }
   ],
@@ -441,7 +441,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -453,7 +453,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -465,19 +465,19 @@
     {
       "id": "dp_empathic-explorations_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Lavt] Det verker i brystet når jeg husker latteren hennes.",
-      "suggestion": "Når du husker den latteren, hva skjer i det som verker?",
+      "suggestion": "Når du husker den latteren, hva legger du merke til i verkingen?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -489,7 +489,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -501,19 +501,19 @@
     {
       "id": "dp_empathic-explorations_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Mykt] Skuldrene slipper litt når jeg sier at jeg også var sliten.",
+      "text": "[Mykt] Det slipper litt i skuldrene når jeg sier at jeg også var sliten.",
       "suggestion": "Kan du legge merke til at det slipper litt? Hva kjennes annerledes?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -525,7 +525,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -537,7 +537,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -549,31 +549,31 @@
     {
       "id": "dp_empathic-explorations_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Lavt] Skylden kommer så snart jeg husker at jeg hadde det hyggelig.",
-      "suggestion": "Når skylden kommer, hva ser den ut til å si om det å ha det hyggelig?",
+      "text": "[Lavt] Skyldfølelsen kommer så snart jeg husker at jeg hadde det hyggelig.",
+      "suggestion": "Når skyldfølelsen kommer, hva ser den ut til å si om det å ha det hyggelig?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Mykt] Jeg er takknemlig for at Tom ble, og trist over at jeg trengte det.",
-      "suggestion": "Kan vi høre begge deler—gleden over at han ble, og tristheten ved siden av?",
+      "suggestion": "Kan vi gi plass til både takknemligheten for at han ble, og tristheten som også er der?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -585,31 +585,31 @@
     {
       "id": "dp_empathic-explorations_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Mykt] Freden til frokost er god, så strammer jeg meg.",
-      "suggestion": "Kan vi stoppe ved den strammingen og merke hva som kommer med den?",
+      "text": "[Mykt] Roen ved frokosten kjennes god, og så strammer det seg i meg.",
+      "suggestion": "Kan vi stoppe litt opp ved den strammingen og merke hva som følger med den?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Stemmen blir lavere] Jeg savner henne, men sykehusnettene—det er sinne der også.",
-      "suggestion": "Hvis du vil, kan vi gi sinnet plass uten å miste savnet. Hva handler det om?",
+      "suggestion": "Hvis du vil, kan vi gi plass til sinnet og samtidig ha rom for savnet. Hva handler sinnet om?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -621,7 +621,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -633,67 +633,67 @@
     {
       "id": "dp_empathic-explorations_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Nølende] Å si at jeg var utslitt gir lettelse, så kommer en stemme som kaller meg egoistisk.",
-      "suggestion": "Det er lettelse i å si at du var utslitt, og så kommer den dømmende stemmen. Vil du bli litt ved det du merker av lettelsen?",
+      "text": "[Nølende] Å si at jeg var utslitt, gjør at det kjennes lettere. Så kommer en stemme som kaller meg egoistisk.",
+      "suggestion": "Det kjennes lettere når du sier at du var utslitt, og så kommer den dømmende stemmen. Vil du bli litt ved akkurat det som kjennes lettere?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Smiler med tårer] Jeg var glad på verkstedet. Tristheten står rett ved siden av.",
+      "text": "[Smiler med tårer] Jeg var glad på verkstedet. Tristheten er der rett ved siden av gleden.",
       "suggestion": "Hvordan er det å la gleden og tristheten være her sammen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Rynker pannen] Jeg ville at hun skulle forstå hvor sliten jeg var. Jeg får dårlig samvittighet for det ønsket.",
-      "suggestion": "Å ønske at hun forsto hvor utslitt du var, og få dårlig samvittighet for det ønsket ... hvordan er det å si det her?",
+      "text": "[Rynker pannen] Jeg ville at hun skulle forstå hvor sliten jeg var. Det kjennes vondt å ønske det.",
+      "suggestion": "Å ønske at hun forsto hvor sliten du var, og kjenne at det er vondt å ha det ønsket ... hvordan er det å si det her?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Lavt] Jeg savner å være til nytte for henne. Ikke å være nødvendig hvert minutt.",
+      "text": "[Lavt] Jeg savner å være til nytte for henne. Jeg savner ikke at hun trengte meg hvert minutt.",
       "suggestion": "Hvordan er det å høre den forskjellen med dine egne ord?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Ser ned] Tom ble uten å spørre om noe. Det løsnet litt i brystet, så gråt jeg nesten.",
-      "suggestion": "Kan vi stoppe litt ved at det løsnet, og hva det betydde at han ble? Vi tar det i ditt tempo.",
+      "text": "[Ser ned] Tom ble uten å spørre om noe. Det myknet i brystet, og så gråt jeg nesten.",
+      "suggestion": "Kan vi stoppe litt opp ved at det myknet i brystet, og hva det betydde at han ble? Vi tar det i ditt tempo.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -705,7 +705,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -717,43 +717,43 @@
     {
       "id": "dp_empathic-explorations_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Lavt] «Jeg er ensom» kjennes sant. Det høres også ut som å be om for mye.",
-      "suggestion": "Kan vi gi den sanne delen et øyeblikk? Hvordan er det å si her at du er ensom?",
+      "suggestion": "Kan vi gi litt tid til det som kjennes sant? Hvordan er det å si her at du er ensom?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Lavt] Den lettelsen er virkelig, men jeg vil ikke kalle den frihet fra Eva.",
-      "suggestion": "Hvordan er lettelsen med dine egne ord, uten den merkelappen?",
+      "text": "[Lavt] Det kjennes faktisk lettere, men jeg vil ikke at det skal kalles frihet fra Eva.",
+      "suggestion": "Hvordan vil du beskrive det som kjennes lettere, uten den merkelappen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Bestemt] Det er sinne her. Jeg er ikke klar til å finne tristheten under.",
-      "suggestion": "Vi kan bli ved selve sinnet. Hva vil det at blir hørt, hvis du vil undersøke det?",
+      "suggestion": "Vi kan bli ved selve sinnet. Hva vil sinnet at vi skal høre, hvis du har lyst til å utforske det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -765,43 +765,43 @@
     {
       "id": "dp_empathic-explorations_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Oppmerksom] Minnet berører meg. Ikke be meg gjøre det større.",
-      "suggestion": "Vi trenger ikke gjøre mer ut av det. Vil du ha en stille stund med minnet, eller heller gå videre?",
+      "suggestion": "Vi kan la det være akkurat slik det er. Vil du ha en stille stund med minnet, eller vil du heller gå videre?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Lavt] Det er ømhet, kanskje. Å si det får meg til å ville spøke.",
-      "suggestion": "Vi kan merke den trangen uten å fjerne den. Er et lite øyeblikk med ømheten velkomment?",
+      "suggestion": "Vi kan merke den trangen uten å fjerne den. Vil du bli et lite øyeblikk ved det som kanskje er ømhet?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Stødig] Jeg er trist, og trenger ikke gå inn i den gamle scenen for å vite det.",
-      "suggestion": "Vi kan bli ved tristheten her, uten scenen. Hva vil du at jeg hører av den?",
+      "suggestion": "Vi kan bli ved tristheten her, uten scenen. Hva vil du at jeg skal høre om den?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -813,7 +813,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -825,31 +825,31 @@
     {
       "id": "dp_empathic-explorations_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Rynker pannen] Jeg kjenner strammingen. Å spørre om den igjen gjør den strammere.",
-      "suggestion": "Vi slutter å spørre inn i den. Vil du ha stillhet, eller vende deg mot noe annet?",
+      "text": "[Rynker pannen] Jeg kjenner at det strammer seg. Når du spør om det igjen, strammer det seg mer.",
+      "suggestion": "Da slutter jeg å spørre mer om strammingen. Vil du ha stillhet, eller vil du vende oppmerksomheten mot noe annet?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Mykt] Jeg vil ha selskap. Det betyr ikke at jeg vil at alle venner skal vite detaljene.",
-      "suggestion": "Kan vi høre hva slags selskap du ønsker, og la de detaljene være private?",
+      "text": "[Mykt] Jeg vil ha selskap. Det betyr ikke at jeg vil at alle vennene mine skal vite detaljene.",
+      "suggestion": "Kan vi bli litt ved hva slags selskap du ønsker, og la de detaljene være private?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -861,7 +861,7 @@
     {
       "id": "dp_empathic-explorations_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -875,7 +875,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -887,19 +887,19 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Sint] Sinnet er her når jeg husker at de snakket over hodet på meg.",
+      "text": "[Sint] Sinnet er her når jeg husker at de snakket i munnen på meg.",
       "suggestion": "Kan vi høre hva det sinnet vil at de skal forstå?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -911,7 +911,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -923,7 +923,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -935,31 +935,31 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Trist] Jeg vil at noen skal forstå hvor mye de vanlige tingene krever.",
-      "suggestion": "Hva legger du merke til når du sier det ønsket her?",
+      "suggestion": "Hva legger du merke til når du setter ord på det ønsket her?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Skyldfull] Skylden kommer når jeg husker at jeg glefset til Alex.",
-      "suggestion": "Hva sier skylden at du skulle ønske du hadde gjort annerledes?",
+      "text": "[Skyldfull] Skyldfølelsen kommer når jeg husker at jeg glefset til Alex.",
+      "suggestion": "Hva sier skyldfølelsen at du skulle ønske du hadde gjort annerledes?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -971,7 +971,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -983,7 +983,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -995,7 +995,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1007,7 +1007,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1019,7 +1019,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1031,31 +1031,31 @@
     {
       "id": "dp_empathic-explorations_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Sint, nølende] Jeg vil ha noe å si. Så hører jeg meg selv høres utakknemlig ut.",
-      "suggestion": "Å ville ha noe å si, og så høre deg selv som utakknemlig ... hvordan er det å gi det ønsket plass her?",
+      "text": "[Sint, nølende] Jeg vil være med og bestemme. Så synes jeg at jeg høres utakknemlig ut.",
+      "suggestion": "Du vil være med og bestemme, og så synes du at du høres utakknemlig ut ... hvordan er det å gi det ønsket plass her?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Lettet, urolig] Det er en lettelse å hvile. Og så er skylden der ved siden av.",
-      "suggestion": "Hva sier skylden om hvilen du trenger?",
+      "text": "[Lettet, urolig] Det er en lettelse å hvile. Og skyldfølelsen er der samtidig.",
+      "suggestion": "Hva sier skyldfølelsen om hvilen du trenger?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1067,7 +1067,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1079,7 +1079,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1091,19 +1091,19 @@
     {
       "id": "dp_empathic-explorations_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Redd] Jeg er redd for å miste mer. Jeg vet at bekymring ikke hindrer det.",
-      "suggestion": "Det tar ikke bort frykten å vite det. Hvilket tap kjennes nærmest i den i dag?",
+      "suggestion": "Det å vite det tar ikke bort frykten. Hvilket tap kjennes nærmest i den frykten i dag?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1115,19 +1115,19 @@
     {
       "id": "dp_empathic-explorations_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Skyldfull] Jeg angrer på at jeg glefset, men ikke på at jeg ba ham stoppe.",
-      "suggestion": "Hva blir tydeligere når du skiller beskjeden fra måten den kom på?",
+      "suggestion": "Hva blir tydeligere når du skiller det du ba om, fra måten du sa det på?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1139,7 +1139,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1151,7 +1151,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1163,7 +1163,7 @@
     {
       "id": "dp_empathic-explorations_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1175,19 +1175,19 @@
     {
       "id": "dp_empathic-explorations_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Trist, bestemt] Tristheten er her. Jeg vil ikke at vi finner en dypere tristhet under den.",
+      "text": "[Trist, bestemt] Tristheten er her. Jeg vil ikke at vi skal finne en dypere tristhet under den.",
       "suggestion": "Vi kan bli ved denne tristheten som den er. Hva ønsker du at jeg skal forstå om den?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1199,19 +1199,19 @@
     {
       "id": "dp_empathic-explorations_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Lavt] Angeren er tydelig. Jeg vil ikke at den blir en grunn til å slutte å være sint.",
+      "text": "[Lavt] Angeren er tydelig. Jeg vil ikke at den skal bli en grunn til å slutte å være sint.",
       "suggestion": "Vi kan høre angeren uten å legge sinnet til side. Hvordan er det å ha begge deler her?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1223,79 +1223,79 @@
     {
       "id": "dp_empathic-explorations_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Trist, tar en pause] Jeg savner det. Jeg vet ikke engang hva «det» er i dag.",
-      "suggestion": "Kan vi bli ved savnet uten å navngi det for fort? Hva kommer frem?",
+      "suggestion": "Kan vi bli litt ved følelsen av å savne noe uten å bestemme for fort hva det er? Hva dukker opp?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Sint, stødig] Jeg vil at sinnet blir hørt, ikke gjort nyttig.",
+      "text": "[Sint, stødig] Jeg vil at sinnet skal bli hørt, ikke gjort nyttig.",
       "suggestion": "Vi kan la sinnet bli hørt her uten å be det gjøre noe. Hva vil du at jeg skal høre?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Lettet, forvirret] Det er lettelse når Alex går, og det får meg til å savne ham.",
-      "suggestion": "Hvordan finnes lettelsen og savnet sammen i det øyeblikket?",
+      "suggestion": "Hvordan er det å kjenne både lettelse og savn i det øyeblikket?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Mykt] Jeg er glad jeg sa noe i møtet. Tristheten kom etterpå.",
-      "suggestion": "Hva kommer tristheten med, sammen med gleden over å ha sagt noe?",
+      "suggestion": "Hva har tristheten med seg, samtidig som du er glad for at du sa noe?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Sliten, berørt] Jeg kan kjenne dette, men kan ikke gjøre så mye med det i dag.",
-      "suggestion": "Vi trenger ikke gjøre mer med det. Passer noen få ord om det som er her, eller en pause?",
+      "suggestion": "Vi trenger ikke gjøre mer med det. Ville det passe med noen få ord om det som er her, eller med en pause?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Redd] Jeg er redd for å miste mer. Jeg vil ikke ha gjetninger om hvor mye jeg mister.",
+      "text": "[Redd] Jeg er redd for å miste mer. Jeg vil ikke ha gjetninger om hvor mye jeg kommer til å miste.",
       "suggestion": "Vi kan bli ved frykten uten å forutsi tap. Hva er vanskelig ved å ha den i dag?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1309,7 +1309,7 @@
     {
       "id": "dp_empathic-explorations_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1321,19 +1321,19 @@
     {
       "id": "dp_empathic-explorations_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Sint] Sinnet er her når jeg sier «mitt arbeid».",
-      "suggestion": "Hva vil det sinnet ha hørt om arbeidet ditt?",
+      "suggestion": "Hva vil sinnet at vi skal høre om arbeidet ditt?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1345,19 +1345,19 @@
     {
       "id": "dp_empathic-explorations_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Lettet] Det er en lettelse å si det rett ut.",
-      "suggestion": "Hva er annerledes når du lar deg si det rett ut?",
+      "suggestion": "Hva er annerledes når du lar deg selv si det rett ut?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1369,7 +1369,7 @@
     {
       "id": "dp_empathic-explorations_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1381,19 +1381,19 @@
     {
       "id": "dp_empathic-explorations_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Trist] Jeg ville at de spurte meg om tegningene.",
+      "text": "[Trist] Jeg ville at de skulle spørre meg om utformingen.",
       "suggestion": "Hvordan er det å gi det ønsket en stemme her?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1405,7 +1405,7 @@
     {
       "id": "dp_empathic-explorations_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1417,7 +1417,7 @@
     {
       "id": "dp_empathic-explorations_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1429,67 +1429,67 @@
     {
       "id": "dp_empathic-explorations_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Stødig] Jeg blir roligere når jeg sier at jeg kan velge når jeg svarer.",
-      "suggestion": "Hva endrer seg når tidspunktet blir ditt å velge?",
+      "suggestion": "Hva endrer seg når du selv kan velge tidspunktet?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Trist] Jeg er trist, og vil at det blir hørt uten råd.",
-      "suggestion": "Vi kan la rådene ligge. Hva vil du ha hørt i tristheten?",
+      "text": "[Trist] Jeg er trist, og vil at det skal bli hørt uten råd.",
+      "suggestion": "Vi kan la rådene ligge. Hva er det ved tristheten du vil at jeg skal høre?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-explorations_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Sint, så tviler] Jeg vil at arbeidet mitt blir sett. Kanskje jeg får alt til å handle om meg.",
-      "suggestion": "Et ønske om at arbeidet ditt blir sett, og så «kanskje jeg får alt til å handle om meg» ... hvordan er det å la det ønsket bli hørt her?",
+      "text": "[Sint, så tviler] Jeg vil at mitt eget arbeid skal bli sett. Kanskje jeg får alt til å handle om meg.",
+      "suggestion": "Et ønske om at ditt eget arbeid skal bli sett, og så «kanskje jeg får alt til å handle om meg» ... hvordan er det å la det ønsket bli hørt her?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Såret] Det såret, og så begynte jeg å forsvare hvorfor det skulle såre.",
+      "text": "[Såret] Det såret meg, og så begynte jeg å forsvare at jeg hadde grunn til å bli såret.",
       "suggestion": "Hvordan er det å la det såre være her uten å bygge et forsvar for det?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Lettet, skyldfull] Å la historien ligge i kveld kjennes godt og feil.",
-      "suggestion": "Hva sier skylden at er feil ved å ta den kvelden?",
+      "suggestion": "Hva sier skyldfølelsen er galt med å la historien ligge i kveld?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1501,7 +1501,7 @@
     {
       "id": "dp_empathic-explorations_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1513,31 +1513,31 @@
     {
       "id": "dp_empathic-explorations_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Sint, lavere] Jeg er sint på Max. Jeg vil ikke at han blir borte.",
-      "suggestion": "Hva ber sinnet ham endre mens du fortsatt ønsker støtten?",
+      "text": "[Sint, lavere] Jeg er sint på Max. Jeg vil ikke at han skal bli borte.",
+      "suggestion": "Hva vil sinnet at han skal endre, samtidig som du fortsatt vil ha ham i nærheten?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Urolig] Jeg er urolig over i dag, selv med uklart motiv.",
-      "suggestion": "Hvilken del av uroen kan du sette ord på uten å avgjøre motivet hans?",
+      "text": "[Urolig] Jeg er urolig over det som skjedde i dag, selv om motivet er uklart.",
+      "suggestion": "Hvilken del av uroen kan du sette ord på uten å avgjøre motivet?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1549,7 +1549,7 @@
     {
       "id": "dp_empathic-explorations_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1561,55 +1561,55 @@
     {
       "id": "dp_empathic-explorations_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Trist, bestemt] Jeg vil snakke om det såre, ikke lete i kroppen etter det.",
-      "suggestion": "Vi kan bruke ord. Hva vil du at vi hører i det såre?",
+      "suggestion": "Vi kan bruke ord. Hva ved det såre vil du at vi skal høre?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Redd] Jeg er redd de bare ser en klage. Så skammer jeg meg over frykten.",
+      "text": "[Redd] Jeg er redd for at de bare kommer til å se en klage. Så skammer jeg meg over frykten.",
       "suggestion": "Frykten er der, og så skammer du deg over den. Vi kan bruke litt tid på hva som står på spill for deg.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Stødig, berørt] Å si nei til å forklare kjennes bedre her enn på jobb.",
-      "suggestion": "Hva gjør det neiet mer mulig her?",
+      "suggestion": "Hva gjør at det kjennes mer mulig å si nei her?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Såret, bestemt] Det såre er her. Jeg vil ikke at du finner noe eldre sårt som forklarer det.",
-      "suggestion": "Vi kan bli ved dette såre. Hva vil du ha hørt i det?",
+      "text": "[Såret, bestemt] Det såre er her. Jeg vil ikke at du skal finne noe sårt fra før som forklaring på det.",
+      "suggestion": "Vi kan bli ved det som gjør vondt nå. Hva ved det vil du at jeg skal høre?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1621,43 +1621,43 @@
     {
       "id": "dp_empathic-explorations_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Trist, tar en pause] Jeg savner noe på jobb. Jeg vet ikke hva jeg skal kalle det.",
-      "suggestion": "Kan vi gi det savnet et øyeblikk uten å navngi det for raskt?",
+      "suggestion": "Kan vi gi savnet litt rom uten å bestemme for fort hva det gjelder?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Lettet, på vakt] Jeg føler meg trodd. Jeg venter på delen der jeg må bevise det igjen.",
+      "text": "[Lettet, på vakt] Jeg føler meg trodd. Jeg venter på at jeg skal måtte bevise det igjen.",
       "suggestion": "Hvordan er det å føle deg trodd her mens du fortsatt venter på den vendingen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Lavt] Angeren er der. Jeg vil ikke at den brukes til å oppheve sinnet.",
-      "suggestion": "Vi kan høre angeren uten å oppheve sinnet. Hva merker du når du sier det her?",
+      "text": "[Lavt] Angeren er der. Jeg vil ikke at den skal brukes til å viske ut sinnet.",
+      "suggestion": "Vi kan lytte til angeren uten å viske ut sinnet. Hva merker du når du sier det her?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1669,43 +1669,43 @@
     {
       "id": "dp_empathic-explorations_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Urolig] Jeg er urolig. Jeg kan undersøke det uten å gjette hvorfor han gjorde det.",
-      "suggestion": "Hvilken del av uroen er mulig å gi ord nå?",
+      "suggestion": "Hva av uroen kan du sette ord på nå?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Sint, stødig] Ikke gjør sinnet nyttig ennå. Hør det først.",
-      "suggestion": "Hvordan ville det være å bli hørt her før vi ber sinnet om mer?",
+      "suggestion": "Hva ville det innebære å bli hørt her, før vi ber sinnet om noe mer?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
       "text": "[Sliten, berørt] Jeg kan kjenne det. Jeg kan ikke lage en sammenhengende fortelling om det.",
-      "suggestion": "Du trenger ingen sammenhengende fortelling. Passer noen få ord, eller en pause?",
+      "suggestion": "Du trenger ikke en sammenhengende fortelling. Ville noen få ord passe, eller vil du heller ta en pause?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
@@ -1717,25 +1717,25 @@
     {
       "id": "dp_empathic-explorations_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Redd] Jeg er redd for svaret deres. Jeg vil ikke ha spådommer.",
+      "text": "[Redd] Jeg er redd for hvordan de vil reagere. Jeg vil ikke ha spådommer.",
       "suggestion": "Vi lar spådommene ligge. Hva er vanskeligst ved å ha den usikkerheten i dag?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-explorations_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v28",
+      "revision": "2026-12-14-v29",
       "criteriaTags": [
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "text": "[Trist, stødig] Jeg vil at du hører tapet uten å gjøre det til hele identiteten min.",
-      "suggestion": "Hvilken del av tapet vil du ha hørt på de premissene?",
+      "text": "[Trist, stødig] Jeg vil at du skal høre tapet uten å gjøre det til hele identiteten min.",
+      "suggestion": "Hvilken del av tapet vil du at jeg skal høre om på de premissene?",
       "difficulty": "hard"
     }
   ]

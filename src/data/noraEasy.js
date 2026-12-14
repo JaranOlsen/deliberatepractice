@@ -57,17 +57,17 @@ export const NORA_EASY={
  ],
  'empathic-explorations':[
   ['[Hurt] It hurts when I remember him saying that about my face.','What is the most painful part as you remember it now?','[Såret] Det gjør vondt når jeg husker at han sa det om ansiktet mitt.','Hva er den mest smertefulle delen når du husker det nå?'],
-  ['[Angry] The anger is here when I say “my work.”','What does that anger want heard about your work?','[Sint] Sinnet er her når jeg sier «mitt arbeid».','Hva vil det sinnet ha hørt om arbeidet ditt?'],
+  ['[Angry] The anger is here when I say “my work.”','What does that anger want heard about your work?','[Sint] Sinnet er her når jeg sier «mitt arbeid».','Hva vil sinnet at vi skal høre om arbeidet ditt?'],
   ['[Sad] I miss looking forward to those meetings.','Could we hear what you miss about going into them?','[Trist] Jeg savner å glede meg til de møtene.','Kan vi høre hva du savner ved å gå inn i dem?'],
-  ['[Relieved] Saying it plainly feels like a relief.','What is different when you let yourself say it plainly?','[Lettet] Det er en lettelse å si det rett ut.','Hva er annerledes når du lar deg si det rett ut?'],
+  ['[Relieved] Saying it plainly feels like a relief.','What is different when you let yourself say it plainly?','[Lettet] Det er en lettelse å si det rett ut.','Hva er annerledes når du lar deg selv si det rett ut?'],
   ['[Warm] I feel warm remembering Lina just staying with me.','What did her staying give you in that moment?','[Varm] Jeg kjenner varme når jeg husker at Lina bare ble hos meg.','Hva ga det deg i det øyeblikket at hun ble?'],
   ['[Fearful] I’m afraid I’ll become the complaint instead of the architect.','What is frightening about being seen that way?','[Redd] Jeg er redd jeg blir klagen i stedet for arkitekten.','Hva er skremmende ved å bli sett slik?'],
-  ['[Sad] I wanted them to ask me about the design.','What is it like to give that wish a voice here?','[Trist] Jeg ville at de spurte meg om tegningene.','Hvordan er det å gi det ønsket en stemme her?'],
+  ['[Sad] I wanted them to ask me about the design.','What is it like to give that wish a voice here?','[Trist] Jeg ville at de skulle spørre meg om utformingen.','Hvordan er det å gi det ønsket en stemme her?'],
   ['[Angry] I’m angry that I have to explain my first answer.','Could we stay with what the repeated question does to you?','[Sint] Jeg er sint over å måtte forklare det første svaret mitt.','Kan vi bli ved det det gjentatte spørsmålet gjør med deg?'],
   ['[Quietly] I’m ashamed of being upset.','What does the shame say being upset means about you?','[Lavt] Jeg skammer meg over å være opprørt.','Hva sier skammen at det å være opprørt betyr om deg?'],
   ['[Moved] I felt seen when someone asked for my opinion.','What part of you felt seen in being asked?','[Berørt] Jeg følte meg sett da noen spurte om meningen min.','Hvilken del av deg kjentes sett ved å bli spurt?'],
-  ['[Steady] I feel calmer when I say I can choose when to respond.','What changes when the timing becomes yours to choose?','[Stødig] Jeg blir roligere når jeg sier at jeg kan velge når jeg svarer.','Hva endrer seg når tidspunktet blir ditt å velge?'],
-  ['[Sad] I’m sad, and I want it heard without advice.','We can leave advice aside. What do you want heard in the sadness?','[Trist] Jeg er trist, og vil at det blir hørt uten råd.','Vi kan la rådene ligge. Hva vil du ha hørt i tristheten?']
+  ['[Steady] I feel calmer when I say I can choose when to respond.','What changes when the timing becomes yours to choose?','[Stødig] Jeg blir roligere når jeg sier at jeg kan velge når jeg svarer.','Hva endrer seg når du selv kan velge tidspunktet?'],
+  ['[Sad] I’m sad, and I want it heard without advice.','We can leave advice aside. What do you want heard in the sadness?','[Trist] Jeg er trist, og vil at det skal bli hørt uten råd.','Vi kan la rådene ligge. Hva er det ved tristheten du vil at jeg skal høre?']
  ],
  'empathic-conjectures':[
   ['[Quietly] After the meeting where Ben made that comment, I straightened the drawings. I could not start working.','I wonder if the comment had made it hard to feel at home with your own work?','[Lavmælt] Etter møtet der Ben kom med den kommentaren, rettet jeg på tegningene. Jeg klarte ikke begynne å jobbe.','Jeg lurer på om kommentaren gjorde det vanskelig å kjenne deg hjemme i ditt eget arbeid?'],

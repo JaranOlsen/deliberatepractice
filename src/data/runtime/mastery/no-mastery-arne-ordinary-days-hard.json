@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -68,10 +68,10 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "Lettelsen er til stede, men en vid merkelapp ville bomme.",
+      "bridge": "Det kjennes lettere, men en generell merkelapp ville ikke fange opplevelsen.",
       "prompt": "Undersøk opplevelsen med hans ord.",
-      "text": "[Lavt] Den lettelsen er virkelig, men jeg vil ikke kalle den frihet fra Eva.",
-      "suggestion": "Hvordan er lettelsen med dine egne ord, uten den merkelappen?"
+      "text": "[Lavt] Det kjennes faktisk lettere, men jeg vil ikke at det skal kalles frihet fra Eva.",
+      "suggestion": "Hvordan vil du beskrive det som kjennes lettere, uten den merkelappen?"
     },
     {
       "id": "mastery_arne_hard_06",

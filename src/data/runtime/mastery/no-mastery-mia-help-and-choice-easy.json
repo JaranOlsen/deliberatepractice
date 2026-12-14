@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v28",
+  "revision": "2026-12-14-v29",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -68,9 +68,9 @@
         "deepen_contact",
         "follow_leading_edge"
       ],
-      "bridge": "I dette øyeblikket er sinnet over å bli snakket over hodet på allerede til stede.",
-      "prompt": "Undersøk hva sinnet vil ha hørt.",
-      "text": "[Sint] Sinnet er her når jeg husker at de snakket over hodet på meg.",
+      "bridge": "I dette øyeblikket er hun allerede sint over at andre snakket i munnen på henne.",
+      "prompt": "Utforsk hva sinnet vil uttrykke.",
+      "text": "[Sint] Sinnet er her når jeg husker at de snakket i munnen på meg.",
       "suggestion": "Kan vi høre hva det sinnet vil at de skal forstå?"
     },
     {

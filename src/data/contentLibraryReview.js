@@ -8147,5 +8147,845 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Explain a possible present benefit of finding words while keeping tomorrows fatigue real; words clarify wishes without becoming an obligation to speak or evidence that physical capacity should improve.",
     "languageReviewPass": "2026-12-14-providing-treatment-rationale",
     "languageReviewFocus": "Explain a possible present benefit of finding words while keeping tomorrows fatigue real; words clarify wishes without becoming an obligation to speak or evidence that physical capacity should improve. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-sara_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Use radvill for lost in this explicit not-knowing-what-to-do context, rather than a stronger existential fortapt. Cambridge lists lost as an equivalent of radvill. Keep the emotional uncertainty and do not turn the invitation into practical advice. Resolve the clinical-010 language question editorially.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Use radvill for lost in this explicit not-knowing-what-to-do context, rather than a stronger existential fortapt. Cambridge lists lost as an equivalent of radvill. Keep the emotional uncertainty and do not turn the invitation into practical advice. Resolve the clinical-010 language question editorially. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-sara_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Use ordinary words for fixing something relational and staying with uncertainty; retain that the apologies were written without claiming they were sent or naming their motive.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Use ordinary words for fixing something relational and staying with uncertainty; retain that the apologies were written without claiming they were sent or naming their motive. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-sara_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve the automatic eyes-drop action rather than a chosen lowering of the gaze, and a slowing invitation rather than only closer analysis.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve the automatic eyes-drop action rather than a chosen lowering of the gaze, and a slowing invitation rather than only closer analysis. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-sara_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep upset broad rather than choose sadness, and remove an unnecessary how-much intensity assumption in both response languages; wanting closeness is enough to explore.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep upset broad rather than choose sadness, and remove an unnecessary how-much intensity assumption in both response languages; wanting closeness is enough to explore. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make quietly wishing idiomatic as i det stille; the imagined reaction remains a feared picture, not established others intent.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make quietly wishing idiomatic as i det stille; the imagined reaction remains a feared picture, not established others intent. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-sara_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Reflect remembering they are not together rather than invent a prohibition or inability to tell her former partner; keep the clients explicitly named sad moment.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Reflect remembering they are not together rather than invent a prohibition or inability to tell her former partner; keep the clients explicitly named sad moment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-sara_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make more-to-it natural Norwegian without deciding what the additional meaning must be.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make more-to-it natural Norwegian without deciding what the additional meaning must be. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-michael_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Called out does not require being publicly shamed/hengt ut; preserve a felt reprimand without adding public humiliation as an event.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Called out does not require being publicly shamed/hengt ut; preserve a felt reprimand without adding public humiliation as an event. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-michael_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve tension and sounding certain without asserting an exact just-before sequence; use anspenthet rather than ambiguous excitement/spenning.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve tension and sounding certain without asserting an exact just-before sequence; use anspenthet rather than ambiguous excitement/spenning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-michael_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Retain the clients will-bother certainty in his prediction, while the therapist remains tentative; avoid a literal mistake staying beside him or a past-counterfactual translation of could.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Retain the clients will-bother certainty in his prediction, while the therapist remains tentative; avoid a literal mistake staying beside him or a past-counterfactual translation of could. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-michael_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep weakness as his felt experience rather than an objective weakness appearing, and make the fathers judgment natural Norwegian.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep weakness as his felt experience rather than an objective weakness appearing, and make the fathers judgment natural Norwegian. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-michael_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep the replayed mistake as something he is looking for and thinks he found, not a therapist-established error; preserve the clients night timing.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep the replayed mistake as something he is looking for and thinks he found, not a therapist-established error; preserve the clients night timing. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-michael_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make being safe around him and expressing the wish natural Norwegian; retain a subjective wish and the weak self-judgment rather than claim the child already feels safe.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make being safe around him and expressing the wish natural Norwegian; retain a subjective wish and the weak self-judgment rather than claim the child already feels safe. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-jason_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Render hovering over send as hesitating, without adding a phone/finger gesture; make letting the unsent message exist natural as keeping it, not a claim it was sent.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Follow contact wanting feeling humiliating without directing him to hold on to a wish or change the feeling; an open reflection and room are enough. Keep the previously revised device-neutral hesitation and no claim the message was sent. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-jason_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve positive excitement rather than reduce it to generic gladness or introduce anxious-spent ambiguity; retain the subsequent worry and room for both.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve positive excitement rather than reduce it to generic gladness or introduce anxious-spent ambiguity; retain the subsequent worry and room for both. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-jason_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep the clients experience of eye contact lasting too long, not a new event in which other people keep their eyes on him; perceived awkwardness is not an objective flaw.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep the clients experience of eye contact lasting too long, not a new event in which other people keep their eyes on him; perceived awkwardness is not an objective flaw. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-jason_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep the clients cringe/krympe quality available rather than replace it with only an embarrassment label; preserve others perception as what he thinks, not fact.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Stay with the cringe and its stated rest-of-day duration without preselecting others perception as its meaning; preserve the embodied krympe quality and allow discovery. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-jason_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve joining anyone as a choice about being with people there, not an added effort to try participating or an assumed precise feeling before the automatic exit-check.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve joining anyone as a choice about being with people there, not an added effort to try participating or an assumed precise feeling before the automatic exit-check. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-jason_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Decide here means conclude, not choose a negative belief deliberately; make the therapist follow his self-view rather than confirm that he actually is least interesting.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Decide here means conclude, not choose a negative belief deliberately; make the therapist follow his self-view rather than confirm that he actually is least interesting. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Follow loneliness and the actual non-answering without turning behavior into a withdrawal motive or implying the messages must still be unanswered now.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Follow loneliness and the actual non-answering without turning behavior into a withdrawal motive or implying the messages must still be unanswered now. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-jason_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve the past counterfactual had waited rather than a potentially present/future wish; no message or request is said to have been made.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve the past counterfactual had waited rather than a potentially present/future wish; no message or request is said to have been made. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-laura_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Retain spent the night rather than only evening, and thanking her rather than added politeness or an intensified really-wanted ulterior motive.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Retain spent the night rather than only evening, and thanking her rather than added politeness or an intensified really-wanted ulterior motive. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-laura_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the loud-quiet metaphor idiomatic and preserve do-not-want rather than cannot-bear; repeat her own phrase without increasing it with so or inventing why she drinks.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the loud-quiet metaphor idiomatic and preserve do-not-want rather than cannot-bear; repeat her own phrase without increasing it with so or inventing why she drinks. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-laura_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve her concern about apparent visibility rather than invent that someone actually witnessed the startle; no touch exposure or cause is supplied.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve her concern about apparent visibility rather than invent that someone actually witnessed the startle; no touch exposure or cause is supplied. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Replace the unnatural nominal almost-nothinget with the clients own quoted words; curiosity does not require a feeling to appear.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Replace the unnatural nominal almost-nothinget with the clients own quoted words; curiosity does not require a feeling to appear. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-laura_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve about a minute rather than reduce the duration to an instant; leave almost feeling sadness distinct from a fully accessed emotion.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve about a minute rather than reduce the duration to an instant; leave almost feeling sadness distinct from a fully accessed emotion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-laura_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Do not broaden not wanting to see him into a no-contact boundary; sadness does not decide whether to meet him or erase the limit.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Do not broaden not wanting to see him into a no-contact boundary; sadness does not decide whether to meet him or erase the limit. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make push back idiomatic as resisting, without an added physical pushing/retaliation action; preserve the felt need to resist and his own losing-my-place phrase.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make push back idiomatic as resisting, without an added physical pushing/retaliation action; preserve the felt need to resist and his own losing-my-place phrase. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-carlos_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Translate the flinch staying with him naturally, preserving the reported responsibility without adding a new event or moral verdict.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Translate the flinch staying with him naturally, preserving the reported responsibility without adding a new event or moral verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-carlos_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make allowing softness and being exploited natural Norwegian; the therapist stays with uncertainty rather than a passive construction about the client being pushed toward an answer.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make allowing softness and being exploited natural Norwegian; the therapist stays with uncertainty rather than a passive construction about the client being pushed toward an answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-carlos_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve feeling anger diminish rather than a literal falling anger, while leaving the softer experience unnamed.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve feeling anger diminish rather than a literal falling anger, while leaving the softer experience unnamed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-carlos_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve felt compulsion rather than actual necessity or an already enacted bigger stance. Follow the stated smallness, panic and pressure without inventing an action or an exact order between panic and pressure.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve felt compulsion rather than actual necessity or an already enacted bigger stance. Follow the stated smallness, panic and pressure without inventing an action or an exact order between panic and pressure. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-carlos_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the daughter staying close natural and concrete, without adding a so-close intensity to the original ordinary gladness.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the daughter staying close natural and concrete, without adding a so-close intensity to the original ordinary gladness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-carlos_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep admitting hurt distinct from showing a feeling visibly; no stronger display or predetermined primary-emotion sequence is required.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep admitting hurt distinct from showing a feeling visibly; no stronger display or predetermined primary-emotion sequence is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make guilt explicitly an experienced feeling rather than actual fault; retain wanting to retract, not a completed retraction.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make guilt explicitly an experienced feeling rather than actual fault; retain wanting to retract, not a completed retraction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Use the clients actual word nei as a quoted focus rather than an awkward nominalization; preserve almost disappearing, not a completed withdrawal.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Use the clients actual word nei as a quoted focus rather than an awkward nominalization; preserve almost disappearing, not a completed withdrawal. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "A ride request is skyss, not a small recreational drive/kjøretur; keep the three apologies and a small practical need. Make the English short ride natural alongside Norwegian skyss et lite stykke; resolve the clinical-010 wording question editorially.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "A ride request is skyss, not a small recreational drive/kjøretur; keep the three apologies and a small practical need. Make the English short ride natural alongside Norwegian skyss et lite stykke; resolve the clinical-010 wording question editorially. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep exposure and others seeing failure as her felt meaning, not an established judgment or proof that she is failing to keep up.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep exposure and others seeing failure as her felt meaning, not an established judgment or proof that she is failing to keep up. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve feeling selfish even for picturing care, without turning the image into an already declared wish; let its meaning unfold with the guilt still allowed.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve feeling selfish even for picturing care, without turning the image into an already declared wish; let its meaning unfold with the guilt still allowed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Replace a literal no-place-for-tiredness-to-be-seen construction with ordinary words for her tiredness feeling unnoticed and the cost; do not invent why others failed to notice. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Replace a literal no-place-for-tiredness-to-be-seen construction with ordinary words for her tiredness feeling unnoticed and the cost; do not invent why others failed to notice. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make shrinking around a feeling natural Norwegian and the small extension toward an outside feeling explicitly tentative and correctable, rather than an established feeling the client must find.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make shrinking around a feeling natural Norwegian and the small extension toward an outside feeling explicitly tentative and correctable, rather than an established feeling the client must find. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve the particular afternoon off rather than a general rule about any free afternoon; tears remain wanted, not a claim that she cried.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve the particular afternoon off rather than a general rule about any free afternoon; tears remain wanted, not a claim that she cried. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nina_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve organizing it rather than being responsible for everything, and guilt as a feeling rather than fault. Clarify that finishing a sentence about anger does not require acting on the anger.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve organizing it rather than being responsible for everything, and guilt as a feeling rather than fault. Clarify that finishing a sentence about anger does not require acting on the anger. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-aisha_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Follow asking for closeness then wanting distance, without converting wanting someone away into an actual pushing-away behavior or making one part the real self.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Follow asking for closeness then wanting distance, without converting wanting someone away into an actual pushing-away behavior or making one part the real self. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-aisha_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make scratching explicitly self-directed while retaining the prior safety/support frame. Reflect her two stated responses rather than a literal making-scratching-small or an invented monitoring behavior.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make scratching explicitly self-directed while retaining the prior safety/support frame. Reflect her two stated responses rather than a literal making-scratching-small or an invented monitoring behavior. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-aisha_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve wondering whether to stop rather than a presumed wish or action; keep the glance conditional and translate the pull-to-stop idiom naturally.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve wondering whether to stop rather than a presumed wish or action; keep the glance conditional and translate the pull-to-stop idiom naturally. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-aisha_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make half-knowing and an answer landing wrong natural Norwegian; right/wrong here is her experience of delivery, not a factual wrong answer.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make half-knowing and an answer landing wrong natural Norwegian; right/wrong here is her experience of delivery, not a factual wrong answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-aisha_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Use ordinary goodbye/ha det rather than a potentially final farvel; preserve explicitly simultaneous fear and anger without an imposed sequence.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Use ordinary goodbye/ha det rather than a potentially final farvel; preserve explicitly simultaneous fear and anger without an imposed sequence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-aisha_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make both pulls idiomatic as both wishes and keep the clients perspective/again timing; cancellation remains a thought rather than a claimed event.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make both pulls idiomatic as both wishes and keep the clients perspective/again timing; cancellation remains a thought rather than a claimed event. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-aisha_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make sadness appearing alongside anger natural Norwegian rather than an incomplete beside construction; neither feeling has to replace the other.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make sadness appearing alongside anger natural Norwegian rather than an incomplete beside construction; neither feeling has to replace the other. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-aisha_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make relief still available ordinary spoken Norwegian, keeping the small amount and uncertainty about tomorrows actual call.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make relief still available ordinary spoken Norwegian, keeping the small amount and uncertainty about tomorrows actual call. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-david_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Replace a literal what-to-make-of construction with uncertainty about his own reaction; do not turn respect versus resentment into two known feelings.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Replace a literal what-to-make-of construction with uncertainty about his own reaction; do not turn respect versus resentment into two known feelings. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-david_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Replace the unclear where-praise-stops-landing question with an open question at the stated change; no bodily location, fixed explanation or loss of control is required. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Replace the unclear where-praise-stops-landing question with an open question at the stated change; no bodily location, fixed explanation or loss of control is required. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-david_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve checking the phone rather than invent taking it out, and cornered rather than generic pressure; follow his own felt phrase.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve checking the phone rather than invent taking it out, and cornered rather than generic pressure; follow his own felt phrase. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-david_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep impatience without adding a surge of intensity, and allow the first noticed cue to be more than an internal bodily location.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep impatience without adding a surge of intensity, and allow the first noticed cue to be more than an internal bodily location. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-david_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Follow asking rather than wanting as the trigger for feeling pathetic; do not preselect shame as the emotion or confirm an actually pathetic self.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Follow asking rather than wanting as the trigger for feeling pathetic; do not preselect shame as the emotion or confirm an actually pathetic self. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-david_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make a word staying with him idiomatic; retain fine/fint as a contextually positive appraisal and ordinary as his hearing of it rather than the speakers intended judgment.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make a word staying with him idiomatic; retain fine/fint as a contextually positive appraisal and ordinary as his hearing of it rather than the speakers intended judgment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-david_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve being wanted for company rather than an ambiguous for-the-companys-sake phrase that can suggest a business interest; no advice or achievement is required to belong.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve being wanted for company rather than an ambiguous for-the-companys-sake phrase that can suggest a business interest; no advice or achievement is required to belong. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-marcus_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make not deciding and finding oneself near a wall natural Norwegian; do not add a posture, a sudden movement, or an avoidance explanation.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make not deciding and finding oneself near a wall natural Norwegian; do not add a posture, a sudden movement, or an avoidance explanation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-marcus_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Use ordinary speech for after dark and getting worse, rather than a literary phrase or wording that can sound like becoming a worse person.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Use ordinary speech for after dark and getting worse, rather than a literary phrase or wording that can sound like becoming a worse person. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-marcus_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep explaining why, not only disclosing that he is not okay; avoid inventing an audible ringing event, and make the voicemail sentence ordinary Norwegian.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep explaining why, not only disclosing that he is not okay; avoid inventing an audible ringing event, and make the voicemail sentence ordinary Norwegian. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-marcus_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Translate thought catching up as keeping up with the automatic scanning, not thoughts recovering from a collapse; do not require an emotion before the automatic action.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Translate thought catching up as keeping up with the automatic scanning, not thoughts recovering from a collapse; do not require an emotion before the automatic action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-marcus_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the conversation staying with him idiomatic; leave its meaning and whether he wants more contact open.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the conversation staying with him idiomatic; leave its meaning and whether he wants more contact open. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the invitation at his already named ache clear in both languages, without implying a physiological process or requiring the ache to change.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the invitation at his already named ache clear in both languages, without implying a physiological process or requiring the ache to change. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the shoulder release idiomatic as something loosening in the shoulders rather than shoulders literally letting go; do not add a deliberate relaxation action.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the shoulder release idiomatic as something loosening in the shoulders rather than shoulders literally letting go; do not add a deliberate relaxation action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_easy_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep guilt as a feeling and its message tentative rather than established fault or a disloyalty verdict.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep guilt as a feeling and its message tentative rather than established fault or a disloyalty verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Retain the clients gratitude rather than reduce it to generic gladness; allow both gratitude and sadness. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Retain the clients gratitude rather than reduce it to generic gladness; allow both gratitude and sadness. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make breakfast peace and subsequent tightening natural, without adding a deliberate self-tightening action or deciding what the tension means.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make breakfast peace and subsequent tightening natural, without adding a deliberate self-tightening action or deciding what the tension means. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make anger alongside missing her clear rather than losing-the-missing; clarify which experience is being explored and retain the optional invitation.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make anger alongside missing her clear rather than losing-the-missing; clarify which experience is being explored and retain the optional invitation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve ease as a broader felt easing rather than automatically naming relief; let the client explore what is available without requiring a stronger positive feeling.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve ease as a broader felt easing rather than automatically naming relief; let the client explore what is available without requiring a stronger positive feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Complete the Norwegian alongside construction while preserving happiness and sadness coexisting, not replacing each other.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Complete the Norwegian alongside construction while preserving happiness and sadness coexisting, not replacing each other. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep tiredness rather than amplify it to exhaustion, and feeling bad about a wish without preselecting guilt/darlig samvittighet as its emotion.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep tiredness rather than amplify it to exhaustion, and feeling bad about a wish without preselecting guilt/darlig samvittighet as its emotion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make being needed concrete as her needing him every minute, not existential necessity; retain his own distinction about caregiving.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make being needed concrete as her needing him every minute, not existential necessity; retain his own distinction about caregiving. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve softening in the chest rather than substitute loosening/unblocking, and retain almost crying rather than actual tears.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve softening in the chest rather than substitute loosening/unblocking, and retain almost crying rather than actual tears. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Follow what feels true to him rather than declare a true part or imply the other response is false; no separate-parts model is required.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Follow what feels true to him rather than declare a true part or imply the other response is false; no separate-parts model is required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep ease as a broader felt easing and the refusal of the freedom-from-Eva label, without requiring a named relief emotion.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep ease as a broader felt easing and the refusal of the freedom-from-Eva label, without requiring a named relief emotion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the Norwegian clause and retain the choice to explore anger itself without a prescribed sadness underneath.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the Norwegian clause and retain the choice to explore anger itself without a prescribed sadness underneath. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve leaving the felt experience at its present size rather than imply it should receive no significance; quiet noticing or moving on remain real choices.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve leaving the felt experience at its present size rather than imply it should receive no significance; quiet noticing or moving on remain real choices. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep perhaps-tenderness provisional, and notice the urge to joke without requiring its removal or declaring tenderness the settled emotion.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep perhaps-tenderness provisional, and notice the urge to joke without requiring its removal or declaring tenderness the settled emotion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the modal and make what he wants heard natural Norwegian; no return to the old scene is required to explore already known sadness.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the modal and make what he wants heard natural Norwegian; no return to the old scene is required to explore already known sadness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Own stopping the therapists questions when the client says they increase tightness. Use ordinary language in both versions; quiet or a different focus does not require more inward work first.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Own stopping the therapists questions when the client says they increase tightness. Use ordinary language in both versions; quiet or a different focus does not require more inward work first. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-arne_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make every friend personal and the invitation to hear a desired kind of company idiomatic; company does not require sharing all details.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make every friend personal and the invitation to hear a desired kind of company idiomatic; company does not require sharing all details. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Talked over means her speech was overridden, not necessarily that people used incomprehensible language or spoke about her as if absent.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Talked over means her speech was overridden, not necessarily that people used incomprehensible language or spoke about her as if absent. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make saying a wish natural Norwegian without requiring an action or a stronger emotional display.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make saying a wish natural Norwegian without requiring an action or a stronger emotional display. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep guilt explicitly as the experienced feeling; exploring regret about snapping does not turn a wish for help or a limit into wrongdoing.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep guilt explicitly as the experienced feeling; exploring regret about snapping does not turn a wish for help or a limit into wrongdoing. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make having a say participatory influence rather than merely having something to say; hearing herself as ungrateful remains her judgment, not established ingratitude.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make having a say participatory influence rather than merely having something to say; hearing herself as ungrateful remains her judgment, not established ingratitude. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve guilt beside relief rather than add a then sequence, and distinguish felt guilt from actual fault.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve guilt beside relief rather than add a then sequence, and distinguish felt guilt from actual fault. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Clarify the pronoun as the fear without deciding whether a feared loss is certain or assigning a new feeling.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Clarify the pronoun as the fear without deciding whether a feared loss is certain or assigning a new feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve a request rather than a generic message/instruction; the client can regret snapping while retaining the request to stop.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve a request rather than a generic message/instruction; the client can regret snapping while retaining the request to stop. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the modal while preserving the explicit no-deeper-sadness boundary; this sadness can be explored as it is.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the modal while preserving the explicit no-deeper-sadness boundary; this sadness can be explored as it is. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the modal without making regret cancel anger or require forgiveness.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the modal without making regret cancel anger or require forgiveness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Clarify that the object of missing is not yet known, without confusing naming the feeling with deciding what she misses.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Clarify that the object of missing is not yet known, without confusing naming the feeling with deciding what she misses. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the modal; hearing the anger does not require turning it into a useful action.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the modal; hearing the anger does not require turning it into a useful action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the coexistence invitation natural Norwegian without requiring an explanation of why two feelings can both exist.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the coexistence invitation natural Norwegian without requiring an explanation of why two feelings can both exist. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make what sadness brings idiomatic while preserving gladness alongside later sadness rather than forcing one emotional endpoint.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make what sadness brings idiomatic while preserving gladness alongside later sadness rather than forcing one emotional endpoint. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the few-words-or-pause choice natural, preserving limited energy and no obligation to use the feeling for an action.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the few-words-or-pause choice natural, preserving limited energy and no obligation to use the feeling for an action. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve the feared future rather than an asserted current amount of loss; the therapist still offers no prediction.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve the feared future rather than an asserted current amount of loss; the therapist still offers no prediction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make what the anger wants heard natural Norwegian rather than a literal want-have-heard construction.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make what the anger wants heard natural Norwegian rather than a literal want-have-heard construction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the reflexive construction while retaining the client-led plain expression and relief.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the reflexive construction while retaining the client-led plain expression and relief. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve design as the wider architectural design, not only drawings; repair the modal without inventing that they actually asked. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve design as the wider architectural design, not only drawings; repair the modal without inventing that they actually asked. Resolve the corresponding clinical-010 language question editorially, preserving its original question in the review ledger. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make timing being hers to choose natural Norwegian, preserving the choice of when rather than a requirement to respond.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make timing being hers to choose natural Norwegian, preserving the choice of when rather than a requirement to respond. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_easy_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the client modal and make the invitation about what she wants heard idiomatic; no advice or bodily task is added.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the client modal and make the invitation about what she wants heard idiomatic; no advice or bodily task is added. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve own work/authorship and repair the modal, rather than only a generic wish for approval or established selfishness.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve own work/authorship and repair the modal, rather than only a generic wish for approval or established selfishness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Give hurt its grammatical object and render defending why it should hurt as defending its legitimacy, not a therapist demand to justify the feeling.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Give hurt its grammatical object and render defending why it should hurt as defending its legitimacy, not a therapist demand to justify the feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Clarify taking that evening as leaving the story alone tonight, not an ambiguous taking-the-evening phrase; keep guilt as a feeling.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Clarify taking that evening as leaving the story alone tonight, not an ambiguous taking-the-evening phrase; keep guilt as a feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the modal and preserve wanting Max present rather than assume she wants his help or support; connection is not consent to a particular form of help.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the modal and preserve wanting Max present rather than assume she wants his help or support; connection is not consent to a particular form of help. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make todays-event wording natural and remove an unsupported male actor from the motive question; the client can explore unease while intent remains unknown.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make todays-event wording natural and remove an unsupported male actor from the motive question; the client can explore unease while intent remains unknown. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the modal/word order and retain a words-only choice, without making bodily attention a condition of exploring the hurt.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the modal/word order and retain a words-only choice, without making bodily attention a condition of exploring the hurt. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep the feared future response rather than an established current judgment; preserve shame following fear without deciding what others will do.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep the feared future response rather than an established current judgment; preserve shame following fear without deciding what others will do. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve a no feeling more possible rather than assert objectively greater ability or others guaranteed acceptance.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve a no feeling more possible rather than assert objectively greater ability or others guaranteed acceptance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the refusal of an older explanatory hurt and the present invitation natural Norwegian; no old wound is assumed or required.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the refusal of an older explanatory hurt and the present invitation natural Norwegian; no old wound is assumed or required. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep what is missed open rather than require an emotion name; make the invitation ordinary spoken Norwegian.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep what is missed open rather than require an emotion name; make the invitation ordinary spoken Norwegian. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make waiting for the part where idiomatic as anticipating renewed proof demands, without claiming those demands will occur.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make waiting for the part where idiomatic as anticipating renewed proof demands, without claiming those demands will occur. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make canceling anger idiomatic as erasing it, while allowing regret and anger rather than a legalistic annulment or required replacement.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make canceling anger idiomatic as erasing it, while allowing regret and anger rather than a legalistic annulment or required replacement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make available-to-put-into-words natural; a partial expression is enough and motive need not be decided.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make available-to-put-into-words natural; a partial expression is enough and motive need not be decided. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Preserve what being heard would look like as what it would involve, not only imagining how it would feel; no useful action is required from anger.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Preserve what being heard would look like as what it would involve, not only imagining how it would feel; no useful action is required from anger. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Make the few-words-or-pause choice natural and preserve no coherent-account requirement.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Make the few-words-or-pause choice natural and preserve no coherent-account requirement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep others response broad enough for behavior, not only a verbal answer; the explicit no-predictions limit remains intact.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep others response broad enough for behavior, not only a verbal answer; the explicit no-predictions limit remains intact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-nora_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Repair the modal and make the invitation about what she wants heard grammatical; loss is not made the whole identity.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Repair the modal and make the invitation about what she wants heard grammatical; loss is not made the whole identity. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-explorations_case-mia_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-explorations",
+    "reviewFocus": "Keep words-only work and make the English question about what she misses natural rather than the nominal the missing; no body focus or stronger feeling is required.",
+    "languageReviewPass": "2026-12-14-empathic-explorations",
+    "languageReviewFocus": "Keep words-only work and make the English question about what she misses natural rather than the nominal the missing; no body focus or stronger feeling is required. Independent native-language and clinical approval remain pending."
   }
 };

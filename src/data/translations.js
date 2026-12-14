@@ -1270,9 +1270,9 @@ export const LANGUAGE_OVERRIDES = {
     "empathic-explorations": {
       "name": "Empatisk utforskning",
       "description": "Bli ved det som er i ferd med å komme frem, og hjelp klienten å oppdage mer av følelsen og betydningen i det.",
-      "summary": "Empatisk utforskning følger det som er i ferd med å ta form i klientens ord, uttrykk eller kroppslige fornemmelse. Noe kan være tydelig, annet bare svakt anet. Dere leter sammen etter ord som passer, uten å bestemme på forhånd hva som må ligge under.\n\nEn undrende speiling, gjentakelse av et viktig uttrykk, «det er noe ved …» eller «en del av deg …» kan invitere til å oppdage mer. En speiling fulgt av lyttende stillhet kan være nok; utforskning krever ikke et nytt spørsmål. Bruk delspråk bare når det passer klienten, uten å påføre en modell om at hen består av bestemte deler.\n\nFølg klientens tempo, også ved korrigering, pause eller ønske om å stoppe. Utforskning følger en opplevelse som folder seg ut; gjetning foreslår en bestemt følelse eller betydning som ennå ikke er uttalt. Responsene kan overlappe. Forskjellen ligger i hovedhensikten, ikke i en regel om at utforskning bare gjelder det som allerede er helt bevisst.\n\nEn uklar opplevelse trenger ikke få et følelsesnavn før den kan utforskes. Ord kan være nok; oppmerksomhet mot kroppen, en sterkere følelse, detaljert gjenfortelling eller en nyttig handling er valgfritt. Respekter ønsker om å ta pause eller stoppe. Hvis sikkerhet eller kontakt trenger oppmerksomhet, la det styre neste svar fremfor å presse frem mer følelse.",
+      "summary": "Empatisk utforskning følger betydningen som er i ferd med å ta form i klientens ord, uttrykk eller kroppslige fornemmelse. Noe kan være tydelig, annet bare svakt anet. Dere leter sammen etter ord som passer, uten å bestemme på forhånd hva som må ligge under.\n\nEn undrende speiling, gjentakelse av et uttrykk som berører, «det er noe ved …» eller «en del av deg …» kan invitere til å oppdage mer. En speiling fulgt av lyttende stillhet kan være nok; utforskning krever ikke et nytt spørsmål. Bruk formuleringer som «en del av deg» bare når de passer klienten, uten å påføre klienten en modell med atskilte deler.\n\nFølg klientens tempo, også ved korrigering, pause eller ønske om å stoppe. Utforskning følger en opplevelse som folder seg ut; gjetning foreslår en bestemt følelse eller betydning som ennå ikke er uttalt. Responsene kan overlappe. Forskjellen ligger i hovedhensikten, ikke i en regel om at utforskning bare gjelder det som allerede er helt bevisst.\n\nEn uklar opplevelse trenger ikke få et følelsesnavn før den kan utforskes. Ord kan være nok; oppmerksomhet mot kroppen, en sterkere følelse, detaljert gjenfortelling eller en nyttig handling er valgfritt. Respekter ønsker om å ta pause eller stoppe. Hvis sikkerhet eller kontakt trenger oppmerksomhet, la det styre neste svar fremfor å presse frem mer følelse.",
       "marker": "Klienten er i kontakt med en følelsesmessig viktig opplevelse som det er mer å oppdage i. Et ord, en pause, et uttrykk eller en kroppslig fornemmelse peker mot mening som er på vei frem, men ennå ikke fullt uttrykt.",
-      "aim": "Hjelp det som kommer frem å folde seg ut til tydeligere følelse og personlig forståelse, uten å gi et forhåndsbestemt svar.",
+      "aim": "Hjelp opplevelsen å folde seg ut, slik at klienten får mer kontakt med følelsen og en forståelse som gir personlig mening, uten et forhåndsbestemt svar.",
       "practiceFocus": "Bli ved det som kommer frem. Tilby en undrende speiling eller en liten invitasjon, og gi rom.",
       "commonMiss": "Å gjøre all utforskning til nye spørsmål, påføre en tolkning eller gå fortere frem enn klienten kan følge.",
       "cases": {
@@ -3817,12 +3817,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Å si «det går bra», og samtidig være redd for at de hører at det ikke gjør det ... det er noe vanskelig ved å bli hørt."
     },
     "dp_empathic-explorations_case-sara_03": {
-      "text": "[På gråten] Jeg føler meg fortapt etter bruddet, som om jeg ikke vet hva jeg skal gjøre med kveldene.",
-      "suggestion": "Den fortapte følelsen om kveldene ... hvordan er den når du snakker om den her?"
+      "text": "[På gråten] Jeg føler meg rådvill etter bruddet, som om jeg ikke vet hva jeg skal gjøre med kveldene.",
+      "suggestion": "Den følelsen av å være rådvill om kveldene ... hvordan er det når du snakker om den her?"
     },
     "dp_empathic-explorations_case-sara_04": {
-      "text": "[Lavmælt] Jeg skrev «unnskyld» til ham tre ganger, og så skjønte jeg at jeg ikke vet hva jeg prøvde å reparere.",
-      "suggestion": "Det er noe uklart ved hva du ville reparere ... vi kan bruke et øyeblikk på den uvissheten."
+      "text": "[Lavmælt] Jeg skrev «unnskyld» til ham tre ganger, og så skjønte jeg at jeg ikke vet hva jeg prøvde å ordne opp i.",
+      "suggestion": "Det er noe uklart ved det du ville ordne opp i ... vi kan bli litt ved den usikkerheten."
     },
     "dp_empathic-explorations_case-sara_05": {
       "text": "[Panisk] Jeg sletter bilder for å bevise at jeg er ferdig, får panikk og leter etter dem igjen.",
@@ -3830,7 +3830,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-sara_06": {
       "text": "[Flau] Når noen er snille mot meg, faller blikket før jeg rekker å stoppe det.",
-      "suggestion": "Du senker blikket straks noen er vennlige. Kan vi se litt nærmere på det øyeblikket og merke hva du kjenner når du tar imot vennligheten?"
+      "suggestion": "Blikket senker seg straks noen er vennlige. Kan vi stoppe litt opp ved det øyeblikket og merke hva du kjenner når du tar imot vennligheten?"
     },
     "dp_empathic-explorations_case-sara_07": {
       "text": "[Lavmælt] I noen sekunder etter at jeg våkner, glemmer jeg at han er borte, og så husker jeg det.",
@@ -3841,16 +3841,16 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Tristheten er her, og flauheten spør raskt om du fortsatt burde snakke om dette. Gi begge litt plass og merk hvilken som kjennes sterkest nå."
     },
     "dp_empathic-explorations_case-sara_09": {
-      "text": "[På gråten] Når jeg ser par holde hender, blir jeg lei meg, og så føler jeg meg barnslig for å ville ha det.",
-      "suggestion": "Å ønske den nærheten, og så føle deg barnslig for å ønske den ... hvordan er det å si her hvor mye du ønsker den?"
+      "text": "[På gråten] Når jeg ser par holde hender, blir jeg opprørt, og så føler jeg meg barnslig for å ville ha det.",
+      "suggestion": "Å ønske den nærheten, og så føle deg barnslig for å ønske den ... hvordan er det å si det her?"
     },
     "dp_empathic-explorations_case-sara_10": {
-      "text": "[Flau] Hvis jeg lar noen se hele rotet, ser jeg for meg at de stille ønsker at jeg skal slutte.",
+      "text": "[Flau] Hvis jeg lar noen se hele rotet, ser jeg for meg at de i det stille ønsker at jeg skal slutte.",
       "suggestion": "Du ser for deg at noen ønsker at du skal slutte ... hvordan er det å ha det bildet av reaksjonen deres?"
     },
     "dp_empathic-explorations_case-michael_01": {
-      "text": "[Bestemt] Når noen retter på én detalj, hører jeg det om igjen etterpå som om jeg ble hengt ut.",
-      "suggestion": "Korrigeringen blir sittende som om du ble hengt ut. Når du sier det nå, hva merker du i deg selv?"
+      "text": "[Bestemt] Når noen retter på én detalj, hører jeg det om igjen etterpå som om jeg ble irettesatt.",
+      "suggestion": "Korrigeringen blir sittende som om du ble irettesatt. Når du sier det nå, hva merker du i deg selv?"
     },
     "dp_empathic-explorations_case-michael_02": {
       "text": "[Anspent og sint] Jeg går inn i møter allerede klar for at noen skal vise meg manglende respekt.",
@@ -3870,55 +3870,55 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-michael_06": {
       "text": "[Anspent] Når jeg ikke vet svaret, blir jeg anspent og begynner å snakke som om jeg vet det likevel.",
-      "suggestion": "Du blir anspent rett før du begynner å høres sikker ut. Kan vi stoppe opp ved den spenningen og merke hvordan det er å ikke ha svaret?"
+      "suggestion": "Du blir anspent og begynner å høres sikker ut. Kan vi stoppe opp ved den anspentheten og merke hvordan det er å ikke ha svaret?"
     },
     "dp_empathic-explorations_case-michael_07": {
-      "text": "[Skamfull] Jeg leser hver melding om igjen før jeg sender, fordi én feil kan plage meg hele natten.",
-      "suggestion": "En feil som kunne blitt hos deg hele natten ... det virker som mye står på spill i å få meldingen riktig."
+      "text": "[Skamfull] Jeg leser hver melding om igjen før jeg sender, fordi én feil vil plage meg hele natten.",
+      "suggestion": "En feil som kan plage deg hele natten ... det virker som mye står på spill når du skal formulere meldingen riktig."
     },
     "dp_empathic-explorations_case-michael_08": {
       "text": "[Anspent og sint] I det øyeblikket jeg føler meg svak, blir jeg sint og hører faren min si at det nettopp er problemet.",
-      "suggestion": "«Svak» henter sinnet og farens dom inn veldig fort. Stopp ved øyeblikket der svakhet først viser seg."
+      "suggestion": "«Svak» får frem sinnet og dommen fra faren din veldig fort. Stopp opp ved øyeblikket der du først kjenner deg svak."
     },
     "dp_empathic-explorations_case-michael_09": {
       "text": "[Skamfull] Noen netter spiller jeg av hvert ord jeg sa, og prøver å finne hvor jeg rotet det til.",
-      "suggestion": "Du spiller av hvert ord og leter etter øyeblikket der du gjorde feil. Kjenn etter hva som skjer inni deg når du tror du har funnet feilen."
+      "suggestion": "Du spiller av hvert ord og leter etter hvor du kan ha gjort en feil. Kjenn etter hva som skjer inni deg når du tror du har funnet feilen."
     },
     "dp_empathic-explorations_case-michael_10": {
-      "text": "[Sårbar] Jeg vil at sønnen min skal føle seg trygg rundt meg, og jeg vet ikke hvordan jeg skal si det uten å høres svak ut.",
-      "suggestion": "Du vil at han skal føle seg trygg, og det er vanskelig å si det ønsket uten å høre «svak». Vi kan bli ved hvordan det er å si det her."
+      "text": "[Sårbar] Jeg vil at sønnen min skal kjenne seg trygg sammen med meg, og jeg vet ikke hvordan jeg skal si det uten å høres svak ut.",
+      "suggestion": "Du vil at han skal kjenne seg trygg, og det er vanskelig å uttrykke det ønsket uten å høre «svak». Vi kan bli ved hvordan det er å si det her."
     },
     "dp_empathic-explorations_case-jason_01": {
       "text": "[Stille] Når det er min tur til å snakke, mister jeg tråden i det jeg skulle si.",
       "suggestion": "Ordene forsvinner når det er din tur. Kan vi ta det øyeblikket langsomt og merke hva som skjer inni deg før du prøver å finne setningen igjen?"
     },
     "dp_empathic-explorations_case-jason_02": {
-      "text": "[Nølende] Jeg holder fingeren over «send», og så sletter jeg meldingen fordi det å ville ha kontakt plutselig kjennes ydmykende.",
-      "suggestion": "Ønsket om kontakt er der, og ydmykelsen gjør det vanskelig å la meldingen finnes. Hold ønsket i fokus et øyeblikk før slettingen skjer."
+      "text": "[Nølende] Jeg nøler med å trykke på «send» og sletter så meldingen, fordi det å ville ha kontakt plutselig kjennes ydmykende.",
+      "suggestion": "Å ønske kontakt kjennes plutselig ydmykende ... vi kan bli litt ved hvordan det er."
     },
     "dp_empathic-explorations_case-jason_03": {
-      "text": "[Redd] Jeg ble invitert i bursdag, og en del av meg ble glad, men så begynte jeg å bekymre meg for at jeg kom til å ødelegge det.",
-      "suggestion": "Det var glede over å bli invitert, sammen med frykt for å ødelegge det. Hvordan er det å merke begge deler mens du snakker om det?"
+      "text": "[Redd] Jeg ble invitert i bursdag, og en del av meg ble begeistret, men så begynte jeg å bekymre meg for at jeg kom til å ødelegge det.",
+      "suggestion": "Det var begeistring over å bli invitert, sammen med frykt for å ødelegge det. Hvordan er det å merke begge deler mens du snakker om det?"
     },
     "dp_empathic-explorations_case-jason_04": {
       "text": "[Stille] Hvis jeg møter blikket til noen for lenge, antar jeg at de kan se hvor klein jeg er.",
-      "suggestion": "Når blikket deres blir hos deg, ser du for deg at de kan se hvor klein du føler deg ... kan vi bli ved hvordan det øyeblikket er?"
+      "suggestion": "Når du synes blikkontakten varer for lenge, ser du for deg at de kan se hvor klein du føler deg ... kan vi bli ved hvordan det øyeblikket er?"
     },
     "dp_empathic-explorations_case-jason_05": {
       "text": "[Flau] Etter møter kan én liten pinlig pause få meg til å krympe meg resten av dagen.",
-      "suggestion": "Den ene pausen kommer tilbake lenge etter møtet. Senk tempoet og merk hva flauheten sier om hvordan du tror du ble sett."
+      "suggestion": "Én liten pinlig pause, og du kan krympe deg resten av dagen ... kan vi bli litt ved hvordan det kjennes?"
     },
     "dp_empathic-explorations_case-jason_06": {
-      "text": "[Engstelig] Når jeg går inn i et rom, ser jeg etter utgangen før jeg bestemmer meg for om jeg skal prøve å delta.",
-      "suggestion": "Du ser etter utgangen før du bestemmer deg for om du vil være med noen. Kan vi stoppe opp der og merke hva du kjenner mens du ser deg rundt?"
+      "text": "[Engstelig] Når jeg går inn i et rom, ser jeg etter utgangen før jeg bestemmer meg for om jeg skal være sammen med noen der.",
+      "suggestion": "Du ser etter utgangen før du bestemmer deg for om du vil være sammen med noen der. Kan vi stoppe opp i det øyeblikket og merke hva du kjenner mens du ser deg rundt?"
     },
     "dp_empathic-explorations_case-jason_07": {
       "text": "[Stille] Før jeg presenterer meg, begynner jeg å se for meg hvor rar jeg kommer til å høres ut.",
       "suggestion": "Å se for deg hvordan du vil høres ut før du har sagt et ord ... hva merker du i deg når du ser det for deg?"
     },
     "dp_empathic-explorations_case-jason_08": {
-      "text": "[Nølende] Jeg sammenligner meg med alle der og bestemmer alltid at jeg er den minst interessante personen.",
-      "suggestion": "Du ender alltid som «den minst interessante» ... hvordan er det å finne deg selv der?"
+      "text": "[Nølende] Jeg sammenligner meg med alle der og konkluderer alltid med at jeg er den minst interessante personen.",
+      "suggestion": "Du ender alltid opp med å se deg selv som «den minst interessante» ... hvordan er det å ende der?"
     },
     "dp_empathic-explorations_case-jason_09": {
       "text": "[Blank] Noen ganger later jeg som jeg skriver melding, så småpraten ikke trenger å begynne.",
@@ -3926,7 +3926,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-jason_10": {
       "text": "[Stille og skamfull] Jeg følte meg ensom på søndag, men jeg ignorerte også to meldinger.",
-      "suggestion": "Ensomheten og tilbaketrekkingen sitter side om side. Hold deg nær ensomheten som er der, selv mens meldingene blir stående ubesvart."
+      "suggestion": "Å kjenne seg ensom og samtidig ikke svare på meldingene ... vi kan bli ved hvordan den ensomheten kjentes."
     },
     "dp_empathic-explorations_case-laura_01": {
       "text": "[Langsomt og flatt] De fleste dager er flate, men hvis tristheten flimrer til, presser jeg den ned før den får bre seg.",
@@ -3937,12 +3937,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Når stemmer heves, blir du stille og venter. Hvordan er den ventingen for deg?"
     },
     "dp_empathic-explorations_case-laura_03": {
-      "text": "[Anspent og på vakt] Da naboen kom med suppe, takket jeg pent, og så brukte jeg kvelden på å lure på hva hun egentlig ville.",
+      "text": "[Anspent og på vakt] Da naboen kom med suppe, takket jeg henne og brukte så natten på å lure på hva hun ville.",
       "suggestion": "Du fortsatte å lure på hva hun ville ... hva skjer i deg når du sier det nå?"
     },
     "dp_empathic-explorations_case-laura_04": {
-      "text": "[Flatt og på vakt] Jeg heller opp vin etter oppvasken fordi stillheten blir så høy, og jeg orker ikke høre mine egne tanker.",
-      "suggestion": "«Stillheten blir så høy» ... kan vi bli ved litt av hvordan det er, uten å gå lenger enn du ønsker?"
+      "text": "[Flatt og på vakt] Jeg heller opp vin etter oppvasken fordi stillheten blir høylytt, og jeg vil ikke høre mine egne tanker.",
+      "suggestion": "«Stillheten blir høylytt» ... kan vi bli ved litt av hvordan det er, uten å gå lenger enn du ønsker?"
     },
     "dp_empathic-explorations_case-laura_05": {
       "text": "[Fjern] Jeg sjekker låsene to ganger også om morgenen, og etterpå føler jeg meg dum fordi ingenting har skjedd.",
@@ -3950,14 +3950,14 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-laura_06": {
       "text": "[Skamfull] Selv mild berøring får meg til å skvette, og etterpå hater jeg at reaksjonen min er så synlig.",
-      "suggestion": "Du skvetter, og så skammer du deg over at noen så det. Kan vi bli litt ved hvordan det er for deg rett etter den reaksjonen?"
+      "suggestion": "Du skvetter, og så skammer du deg over hvor synlig reaksjonen virker. Kan vi bli litt ved hvordan det er for deg rett etter den reaksjonen?"
     },
     "dp_empathic-explorations_case-laura_07": {
       "text": "[Langsomt og flatt] Når gode nyheter kommer, kan jeg si de riktige ordene, men jeg kjenner nesten ingenting.",
-      "suggestion": "Du finner ordene, og det er nesten ingen følelse sammen med dem. Vi kan være nysgjerrige på det nesten-ingentinget uten å prøve å få frem en følelse."
+      "suggestion": "Du finner ordene, og det følger nesten ingen følelse med dem. Vi kan være nysgjerrige på dette «nesten ingenting», uten å prøve å få frem en følelse."
     },
     "dp_empathic-explorations_case-laura_08": {
-      "text": "[Fjern] Noen ganger åpner en sang noe i meg, og et øyeblikk kan jeg nesten kjenne tristheten.",
+      "text": "[Fjern] Noen ganger åpner en sang noe i meg, og i et minutts tid kan jeg nesten kjenne tristheten.",
       "suggestion": "En tristhet du nesten kunne kjenne ... vi kan ta oss tid med det «nesten»."
     },
     "dp_empathic-explorations_case-laura_09": {
@@ -3977,12 +3977,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Den uvissheten i gangen ... hvordan er det å stå der med begge mulighetene i tankene?"
     },
     "dp_empathic-explorations_case-carlos_03": {
-      "text": "[Redd] Hvis jeg trekker meg i en krangel, begynner jeg å føle at jeg mister plassen min, og da må jeg presse tilbake.",
+      "text": "[Redd] Hvis jeg trekker meg i en krangel, begynner jeg å føle at jeg mister plassen min, og da kjenner jeg at jeg må stå imot.",
       "suggestion": "Å trekke deg begynner å kjennes som å miste plassen din ... hvordan er den følelsen av å miste plassen?"
     },
     "dp_empathic-explorations_case-carlos_04": {
       "text": "[Skamfull] Jeg ser for meg igjen og igjen at gutten min skvetter, og jeg hater at han lærte den frykten av meg.",
-      "suggestion": "At han skvatt, blir hos deg, og du hater at han lærte den frykten av deg ... hvordan er det å si det her?"
+      "suggestion": "Det at han skvatt, blir sittende i deg, og du hater at han lærte den frykten av deg ... hvordan er det å si det her?"
     },
     "dp_empathic-explorations_case-carlos_05": {
       "text": "[Anspent] Når det blir rolig etter en krangel, begynner jeg å vente på at noen skal ta det opp igjen.",
@@ -3993,23 +3993,23 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du husker at trykket bygget seg opp, og i det øyeblikket kjentes det umulig å stoppe. Hva merker du når du snakker om det trykket her?"
     },
     "dp_empathic-explorations_case-carlos_07": {
-      "text": "[Defensiv] Hvis jeg lar meg være myk, vet jeg ikke om folk vil respektere meg eller utnytte det.",
-      "suggestion": "Mykhet reiser spørsmålet om respekt eller å bli brukt. Den usikkerheten kan få være der uten at du må skyves mot ett av svarene."
+      "text": "[Defensiv] Hvis jeg lar meg selv være myk, vet jeg ikke om folk vil respektere meg eller utnytte meg.",
+      "suggestion": "Mykhet vekker spørsmålet om respekt eller å bli utnyttet. Jeg vil gjerne bli ved den usikkerheten, uten å presse deg mot ett av svarene."
     },
     "dp_empathic-explorations_case-carlos_08": {
       "text": "[Sint, med knyttede never] Når jeg føler meg behandlet respektløst, snakker jeg høyere fordi jeg trenger at de skjønner at det gikk inn på meg.",
       "suggestion": "Du trenger at de vet at det gikk inn på deg. Vi kan bli ved hvordan «det gikk inn på meg» kjennes for deg."
     },
     "dp_empathic-explorations_case-carlos_09": {
-      "text": "[Redd] Når jeg sier at jeg vil at de skal være trygge, faller sinnet, og noe mykere skremmer meg.",
+      "text": "[Redd] Når jeg sier at jeg vil at de skal være trygge, kjenner jeg at sinnet avtar, og noe mykere skremmer meg.",
       "suggestion": "Å si at du vil at de skal være trygge, vekker noe mykere, og det kjennes skremmende. Vi kan ta det langsomt uten å måtte gjøre det tydeligere med en gang."
     },
     "dp_empathic-explorations_case-carlos_10": {
-      "text": "[Redd] Når jeg begynner å føle meg liten i en krangel, slår panikken inn, og jeg må gjøre meg større fort.",
-      "suggestion": "Å føle deg liten gir panikk, og så kommer presset om å gjøre deg større fort. Det første øyeblikket av litenhet kan senkes i tempo før den større holdningen tar over."
+      "text": "[Redd] Når jeg begynner å føle meg liten i en krangel, slår panikken inn, og det kjennes som om jeg må gjøre meg større fort.",
+      "suggestion": "Når du kjenner deg liten, kommer panikken og presset om å gjøre deg større fort. Vi kan stoppe litt opp ved den første følelsen av å være liten."
     },
     "dp_empathic-explorations_case-nina_01": {
-      "text": "[Sliten] I det øyeblikket jeg ber om hjelp, skyller skylden inn og jeg får lyst til å trekke det tilbake.",
+      "text": "[Sliten] I det øyeblikket jeg ber om hjelp, skyller skyldfølelsen inn og jeg får lyst til å trekke det tilbake.",
       "suggestion": "Du ber om hjelp, og skyldfølelsen kommer så fort at du vil trekke det tilbake. Kan vi bli litt ved det du kjenner idet du ber?"
     },
     "dp_empathic-explorations_case-nina_02": {
@@ -4017,16 +4017,16 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du bretter klær og svarer på meldinger og prøver å slippe å kjenne bitterheten. Vi kan merke akkurat det du allerede kjenner ved det."
     },
     "dp_empathic-explorations_case-nina_03": {
-      "text": "[Splittet] Når jeg sier nei, forklarer jeg meg helt til neiet nesten forsvinner.",
-      "suggestion": "Neiet ditt forsvinner nesten i forklaringene. Hvordan er det for deg?"
+      "text": "[Splittet] Når jeg sier nei, forklarer jeg meg helt til «nei» nesten forsvinner.",
+      "suggestion": "Ditt «nei» forsvinner nesten i forklaringene. Hvordan er det for deg?"
     },
     "dp_empathic-explorations_case-nina_04": {
-      "text": "[Sliten] Selv det å be om en liten kjøretur kommer ut med tre unnskyldninger.",
+      "text": "[Sliten] Selv når jeg ber om skyss et lite stykke, kommer jeg med tre unnskyldninger.",
       "suggestion": "Unnskyldningene kommer før spørsmålet om skyss får stå alene. Kanskje vi kan bli ved det lille behovet før det må be om unnskyldning."
     },
     "dp_empathic-explorations_case-nina_05": {
       "text": "[Skyldpreget] Hvis kjøkkenet er rotete når noen stikker innom, føler jeg meg tatt på fersken, som om de ser at jeg ikke holder tritt.",
-      "suggestion": "Det rotete kjøkkenet blir et øyeblikk av å være tatt på fersken, av at andre ser at du ikke holder tritt. Det er verdt å stoppe der vanlig rot blir til blottstillelse."
+      "suggestion": "Det rotete kjøkkenet kjennes som å bli tatt på fersken, som om andre kan se at du ikke holder tritt. Vi kan stoppe opp ved hvordan vanlig rot får deg til å kjenne deg blottlagt."
     },
     "dp_empathic-explorations_case-nina_06": {
       "text": "[Splittet] Når alle trenger meg samtidig, sier jeg ja før jeg vet hva jeg faktisk vil.",
@@ -4034,15 +4034,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-nina_07": {
       "text": "[Skyldpreget] Noen ganger ser jeg for meg at noen lager te til meg og sier at jeg skal sette meg, og så føler jeg meg egoistisk bare for å se det for meg.",
-      "suggestion": "Du ser for deg å bli tatt vare på, og så føler du deg egoistisk for å ønske det. Vi kan bruke litt tid på det ønsket, selv om skyldfølelsen også er her."
+      "suggestion": "Du ser for deg å bli tatt vare på, og så føler du deg egoistisk bare for å se det for deg. Vi kan bruke litt tid på det bildet vekker, samtidig som skyldfølelsen også får være der."
     },
     "dp_empathic-explorations_case-nina_08": {
       "text": "[Unnskyldende] Jeg melder meg frivillig før noen spør, og senere blir jeg bitter for at ingen ser hvor sliten jeg er.",
-      "suggestion": "Du tilbyr deg før spørsmålet i det hele tatt er sagt, og senere finnes det ikke noe sted for trøttheten å bli sett. Den usynlige prisen kan få litt plass."
+      "suggestion": "Du tilbyr deg før noen spør, og senere opplever du at ingen ser hvor sliten du er. Vi kan gi litt plass til det det koster deg."
     },
     "dp_empathic-explorations_case-nina_09": {
       "text": "[Splittet] Ved siden av andre mødre krymper jeg, som om de alle kan en regel jeg gikk glipp av.",
-      "suggestion": "Ved siden av andre mødre krymper du rundt følelsen av at det finnes en regel du gikk glipp av. Kanskje vi kan bli litt lenger ved følelsen av å stå utenfor."
+      "suggestion": "Ved siden av andre mødre krymper du deg, som om de kjenner en regel du gikk glipp av ... nesten som å stå utenfor. Vi kan bli litt ved det, hvis det passer for deg."
     },
     "dp_empathic-explorations_case-nina_10": {
       "text": "[Sliten] Ved leggetid vet jeg ikke om jeg er trist, sint eller bare helt brukt opp.",
@@ -4054,22 +4054,22 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-aisha_02": {
       "text": "[Forvirret og flau] Jeg kan be noen om ikke å gå, og noen sekunder senere vil jeg ha dem vekk fra meg. Jeg skjønner ikke hvilken del som egentlig er meg.",
-      "suggestion": "Begge bevegelsene er der: å rekke ut og å skyve bort. Hva endrer seg inni deg i sekundene mellom å be dem bli og ville ha dem vekk?"
+      "suggestion": "Å ville at de skal bli, og så ville ha dem vekk ... hva endrer seg inni deg i de sekundene?"
     },
     "dp_empathic-explorations_case-aisha_03": {
-      "text": "[Etter at aktuell sikkerhet er undersøkt og støtte er avtalt; Desperat] Når jeg klorer, sier en del av meg at det ikke er så farlig, og en annen del er redd for at du skal dømme meg.",
-      "suggestion": "Én del gjør kloringen liten, og en annen del følger med på om jeg dømmer. Når du sier det her, hvilken del kjennes nærmest?"
+      "text": "[Etter at aktuell sikkerhet er undersøkt og støtte er avtalt; Desperat] Når jeg klorer meg, sier en del av meg at det ikke er så farlig, og en annen del er redd for at du skal dømme meg.",
+      "suggestion": "Én del sier at kloringen ikke er så farlig, og en annen del er redd for at jeg skal dømme deg. Når du sier det her, hvilken del kjennes nærmest?"
     },
     "dp_empathic-explorations_case-aisha_04": {
       "text": "[Såret og på vakt] Hvis du ser på klokka, begynner jeg å lure på om jeg bør slutte å snakke før du avslutter.",
-      "suggestion": "Blikket mot klokka starter draget mot å stoppe først, før jeg kan avslutte. Hva er den første følelsen som kommer akkurat da?"
+      "suggestion": "Hvis jeg ser på klokka, begynner du å lure på om du skal stoppe først, før jeg avslutter. Hvilken følelse dukker opp først akkurat da?"
     },
     "dp_empathic-explorations_case-aisha_05": {
-      "text": "[På vakt] Jeg spør folk om ting jeg egentlig halvveis vet, bare for å se om de svarer på riktig måte.",
-      "suggestion": "Du lytter ikke bare etter svaret, men etter om det kommer på riktig måte. Hva merker du når det lander bare litt feil?"
+      "text": "[På vakt] Jeg spør folk om ting jeg allerede delvis vet svaret på, bare for å se om de svarer på riktig måte.",
+      "suggestion": "Du lytter ikke bare etter svaret, men etter om det kommer på riktig måte. Hva merker du når måten de svarer på kjennes bare litt feil?"
     },
     "dp_empathic-explorations_case-aisha_06": {
-      "text": "[Desperat] Når noen sier farvel, vet jeg at det er normalt, men jeg blir redd og sint samtidig.",
+      "text": "[Desperat] Når noen sier ha det, vet jeg at det er normalt, men jeg blir redd og sint samtidig.",
       "suggestion": "Du vet at det er normalt å si ha det, og kjenner likevel frykt og sinne. Når du ser for deg det nå, hva merker du først i deg selv?"
     },
     "dp_empathic-explorations_case-aisha_07": {
@@ -4086,7 +4086,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-aisha_10": {
       "text": "[Såret] Hvis du avlyser, sier en del av meg at jeg ikke skal komme tilbake, samtidig som en annen del vil spørre når du er her igjen.",
-      "suggestion": "Tanken på en avlysning vekker både et ønske om å holde seg borte og et ønske om å vite når jeg er her. Hvordan er det å ha begge de dragene?"
+      "suggestion": "Tanken på en avlysning vekker både et ønske om å holde deg borte og et ønske om å vite når jeg er her igjen. Hvordan er det å kjenne begge de ønskene?"
     },
     "dp_empathic-explorations_case-david_01": {
       "text": "[Kontrollert] Når hun sier at jeg er kald, vil en del av meg bevise at hun tar feil, og en annen del vil forsvinne.",
@@ -4094,7 +4094,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-david_02": {
       "text": "[Kontrollert] Du virker rolig når jeg snakker om nederlag, og jeg vet ikke om jeg respekterer det eller misliker det.",
-      "suggestion": "Du er ikke sikker på hva du skal gjøre ut av roen du ser hos meg. Hva merker du når du prøver å sette ord på den reaksjonen?"
+      "suggestion": "Du er usikker på din egen reaksjon på roen du ser hos meg. Hva merker du når du prøver å sette ord på den?"
     },
     "dp_empathic-explorations_case-david_03": {
       "text": "[Defensiv] Når jeg føler meg dømt, glatter jeg skjorten og begynner å ramse opp prestasjoner.",
@@ -4102,15 +4102,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-david_04": {
       "text": "[Kontrollert] Ros virker kanskje i ti sekunder; så begynner jeg å lete etter det de ikke fikk med seg.",
-      "suggestion": "Rosen når deg kort, og så tar letingen etter det som manglet over. Hvor slutter den å lande?"
+      "suggestion": "Rosen når deg en kort stund, og så begynner du å lete etter det de ikke fikk med seg. Hva merker du i den overgangen?"
     },
     "dp_empathic-explorations_case-david_05": {
       "text": "[Avvisende] I vanskelige samtaler sjekker jeg telefonen i det øyeblikket jeg føler meg presset opp i et hjørne.",
-      "suggestion": "Telefonen kommer frem idet du føler deg presset opp i et hjørne. Hvordan er den følelsen av å være presset?"
+      "suggestion": "Du sjekker telefonen idet du føler deg presset opp i et hjørne. Hvordan kjennes det å være «presset opp i et hjørne»?"
     },
     "dp_empathic-explorations_case-david_06": {
       "text": "[Irritert] Når barna gråter, blir jeg utålmodig før jeg engang skjønner hvorfor.",
-      "suggestion": "Barnas gråt vekker utålmodighet før du vet hvorfor. Hvor i deg merker du at utålmodigheten begynner?"
+      "suggestion": "Barnas gråt vekker utålmodighet før du vet hvorfor. Hvor merker du først den utålmodigheten?"
     },
     "dp_empathic-explorations_case-david_07": {
       "text": "[Såret, men skarp] Å innrømme at jeg tar feil får ansiktet til å brenne, som om alle kan se nederlaget.",
@@ -4122,11 +4122,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-david_09": {
       "text": "[Såret, men skarp] Jeg vil ha anerkjennelse uten å måtte be om det, fordi det å be får meg til å føle meg ynkelig.",
-      "suggestion": "Du vil ha anerkjennelsen, og det å be om den henter straks fram den ynkelige følelsen. Hvor blir ønsket om anerkjennelse til skam?"
+      "suggestion": "Du vil ha anerkjennelsen, og når du ber om den, kjenner du deg «ynkelig». Vi kan bli ved det som skjer i deg da."
     },
     "dp_empathic-explorations_case-david_10": {
       "text": "[Kontrollert] Når noen kaller arbeidet mitt fint, hører jeg ordinært, og jeg klarer ikke å slippe det.",
-      "suggestion": "Ordet «fint» blir hos deg som «ordinært» ... vi kan bli ved hva det ordet betyr for deg."
+      "suggestion": "Ordet «fint» blir sittende hos deg som «ordinært» ... vi kan bli ved hva det ordet betyr for deg."
     },
     "dp_empathic-explorations_case-marcus_01": {
       "text": "[Langsomt og flatt] De fleste dager er jeg nummen, og så treffer noe meg, og jeg vet ikke hva det er.",
@@ -4137,11 +4137,11 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Detaljene kjennes langt unna, og du er usikker på hvor du skal begynne. Du trenger ikke fortelle drømmen; vi kan begynne med det du merker mens du snakker om dette."
     },
     "dp_empathic-explorations_case-marcus_03": {
-      "text": "[Stille og på vakt] Folkemengder får skuldrene til å heve seg, og jeg holder meg ved veggen uten å bestemme det.",
-      "suggestion": "Skuldrene hever seg, og du finner deg selv ved veggen. Hvordan er det øyeblikket for deg?"
+      "text": "[Stille og på vakt] Folkemengder får skuldrene til å heve seg, og jeg holder meg ved veggen uten at jeg bestemmer meg for det.",
+      "suggestion": "Skuldrene hever seg, og du holder deg nær veggen. Hvordan er det øyeblikket for deg?"
     },
     "dp_empathic-explorations_case-marcus_04": {
-      "text": "[Lav stemme] Etter mørkets frembrudd begynner jeg å lure på om det å være alene er tryggere, eller om det bare gjør meg verre.",
+      "text": "[Lav stemme] Når det har blitt mørkt, begynner jeg å lure på om det er tryggere å være alene, eller om det bare gjør at jeg får det verre.",
       "suggestion": "Når det blir mørkt, begynner du å lure på om det er tryggere å være alene eller om du får det verre. Hva merker du når det spørsmålet kommer?"
     },
     "dp_empathic-explorations_case-marcus_05": {
@@ -4149,8 +4149,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Leiligheten kjennes for stille til å gå inn i. Kan vi bli ved litt av hvordan «for stille» er for deg?"
     },
     "dp_empathic-explorations_case-marcus_06": {
-      "text": "[Stille og på vakt] Jeg lar telefonen gå til svarer fordi å svare betyr at jeg kanskje må forklare hvorfor jeg ikke har det bra.",
-      "suggestion": "Telefonen ringer, og å svare kan bety å forklare at du ikke har det bra. Kan vi bli litt ved det du kjenner da, uten at du trenger å forklare det ennå?"
+      "text": "[Stille og på vakt] Jeg lar telefonen gå til svareren fordi jeg kanskje må forklare hvorfor jeg ikke har det bra hvis jeg svarer.",
+      "suggestion": "Å svare kan bety at du må forklare hvorfor du ikke har det bra. Kan vi bli litt ved det du kjenner da, uten at du trenger å forklare det ennå?"
     },
     "dp_empathic-explorations_case-marcus_07": {
       "text": "[Flatt] Gode øyeblikk skjer, men jeg stoler ikke nok på dem til å la dem telle.",
@@ -4158,7 +4158,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-marcus_08": {
       "text": "[Lav stemme] En plutselig lyd skjærer gjennom meg, og før jeg rekker å tenke, skanner jeg rommet.",
-      "suggestion": "Lyden skjærer gjennom, og skanningen starter før tankene rekker å hente seg inn. I det første sekundet etter lyden, hvor går oppmerksomheten?"
+      "suggestion": "Lyden skjærer gjennom, og du begynner å skanne rommet før tankene rekker å følge med. Hvor går oppmerksomheten din det første sekundet etter lyden?"
     },
     "dp_empathic-explorations_case-marcus_09": {
       "text": "[Stille og på vakt] Jeg tar ikke telefonen når familien ringer, fordi jeg ikke vil finne ut hva jeg kjenner.",
@@ -4166,7 +4166,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-marcus_10": {
       "text": "[Flatt] Når folk sier at jeg ikke burde være så mye alene, sier jeg at det er bedre sånn, men jeg blir gående og tenke på det etterpå.",
-      "suggestion": "Du sier at det er bedre sånn, og samtalen blir hos deg. Hva merker du når du tenker på den etterpå?"
+      "suggestion": "Du sier at det er bedre sånn, og samtalen blir sittende i deg. Hva merker du når du tenker på den etterpå?"
     },
     "dp_empathic-evocations_case-sara_01": {
       "text": "[Lavmælt] Etter middag merker jeg hvor stille leiligheten er, og så begynner jeg å sjekke mobilen igjen.",
@@ -6690,10 +6690,10 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-sara_11": {
       "text": "[På gråten] Jeg hadde noe morsomt å fortelle ham på bussen. Et øyeblikk glemte jeg at vi ikke er sammen. Det triste kom da jeg husket det.",
-      "suggestion": "Tristheten kommer når du husker at du ikke kan fortelle ham det. Kan vi stoppe litt opp ved hvordan det treffer deg nå?"
+      "suggestion": "Tristheten kommer når du husker at dere ikke er sammen. Kan vi stoppe litt opp ved hvordan det treffer deg nå?"
     },
     "dp_empathic-explorations_case-sara_12": {
-      "text": "[Mykt] Søsteren min ba meg ikke gå videre. Hun bare ble. Jeg kjente lettelse, og jeg tror det er mer ved det enn det.",
+      "text": "[Mykt] Søsteren min ba meg ikke gå videre. Hun bare ble. Jeg kjente lettelse, og jeg tror det ligger noe mer i det.",
       "suggestion": "Lettelse over at hun bare ble ... som om du ikke måtte skynde deg forbi det du kjente."
     },
     "dp_empathic-explorations_case-michael_11": {
@@ -6709,7 +6709,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Før bekymringen kom, var det den gleden. Kan vi gi den litt plass og merke hvordan det var å bli invitert igjen?"
     },
     "dp_empathic-explorations_case-jason_12": {
-      "text": "[Nølende] Jeg skulle ønske vennen min ventet på meg etter møtet. Jeg innrømmer vanligvis ikke slike ønsker. Det kjennes litt trist å si det.",
+      "text": "[Nølende] Jeg skulle ønske vennen min hadde ventet på meg etter møtet. Jeg innrømmer vanligvis ikke slike ønsker. Det kjennes litt trist å si det.",
       "suggestion": "Det kommer litt tristhet når du sier at du ønsket at han skulle vente. Du trenger ikke forklare den bort. Vi kan lytte til hvordan den kjennes."
     },
     "dp_empathic-explorations_case-laura_11": {
@@ -6718,35 +6718,35 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_empathic-explorations_case-laura_12": {
       "text": "[På vakt, med en pause] Jeg vil ikke se ham igjen. Jeg ble likevel trist da han sa han hadde sluttet å spørre. De to tingene passer liksom ikke sammen.",
-      "suggestion": "Du ønsker ikke kontakt, og blir trist over at han sluttet å spørre. Begge deler er her. Kan vi gi tristheten litt plass uten å gjøre den til en beslutning om å møte ham?"
+      "suggestion": "Du vil ikke se ham igjen, og blir trist over at han sluttet å spørre. Begge deler er her. Kan vi gi tristheten litt plass uten å gjøre den til en beslutning om å møte ham?"
     },
     "dp_empathic-explorations_case-carlos_11": {
       "text": "[Lavmælt] Datteren min lente seg inntil meg da vi så på TV. Jeg sa ingenting. Jeg var glad for at hun ble der. Jeg blir glad igjen når jeg sier det nå.",
-      "suggestion": "Gleden er her igjen mens du forteller. Gi deg selv et øyeblikk til å kjenne hvordan det var at hun ble så nær."
+      "suggestion": "Gleden er her igjen mens du forteller. Gi deg selv et øyeblikk til å kjenne hvordan det var at hun ble værende inntil deg."
     },
     "dp_empathic-explorations_case-carlos_12": {
       "text": "[Sint, så langsommere] Han sa vitsen foran alle. Jeg lo med. Etterpå ble jeg såret, og det er vanskeligere å innrømme enn sinne.",
-      "suggestion": "Såretheten er vanskeligere å vise enn sinnet. Vi kan gi plass til bare så mye av den som du vil ta med hit."
+      "suggestion": "Det er vanskeligere å innrømme at du ble såret enn at du ble sint. Vi kan gi plass til bare så mye av det såre som du vil ta med hit."
     },
     "dp_empathic-explorations_case-nina_11": {
-      "text": "[På gråten, smiler] Kollegaen min sa jeg ikke måtte gjøre meg fortjent til en fri ettermiddag. Jeg lo, men ville gråte. Det var en lettelse å høre det.",
+      "text": "[På gråten, smiler] Kollegaen min sa at jeg ikke måtte gjøre meg fortjent til å få fri den ettermiddagen. Jeg lo, men ville gråte. Det var en lettelse å høre det.",
       "suggestion": "Lettelsen over å høre at du ikke måtte gjøre deg fortjent til det ... kan vi bli ved litt av den?"
     },
     "dp_empathic-explorations_case-nina_12": {
-      "text": "[Lavmælt] Jeg ble sint da de tok for gitt at jeg skulle ordne alt igjen. Så fikk jeg skyldfølelse. Også nå kommer skylden før jeg får sagt ferdig at jeg var sint.",
-      "suggestion": "Skylden kommer så fort at sinnet knapt får en hel setning. Vi kan stoppe opp og la deg fullføre den setningen, uten at du trenger å handle på den."
+      "text": "[Lavmælt] Jeg ble sint da de tok for gitt at jeg skulle organisere det igjen. Så fikk jeg skyldfølelse. Også nå kommer skyldfølelsen før jeg får sagt ferdig at jeg var sint.",
+      "suggestion": "Skyldfølelsen kommer så fort at sinnet knapt får en hel setning. Vi kan stoppe opp og la deg fullføre den setningen, uten at du trenger å handle ut fra sinnet."
     },
     "dp_empathic-explorations_case-aisha_11": {
       "text": "[Mykere, følger med på terapeuten] Jeg var sint fordi du ikke var enig med meg. Jeg er fortsatt sint. Men også trist over at jeg så gjerne ville at du skulle være enig.",
-      "suggestion": "Sinnet er fortsatt her, og tristheten kommer ved siden av. Vi kan bruke litt tid på den tristheten uten å kreve at sinnet skal forsvinne."
+      "suggestion": "Sinnet er fortsatt her, og nå er det også tristhet. Vi kan bruke litt tid på den tristheten uten å kreve at sinnet skal forsvinne."
     },
     "dp_empathic-explorations_case-aisha_12": {
       "text": "[Lavmælt, urolig] Jeg ble lettet da hun sa hun skulle ringe i morgen. Så klarte jeg ikke glede meg over det. Men litt av lettelsen er der fortsatt.",
-      "suggestion": "Litt lettelse er fortsatt tilgjengelig, selv med uroen. Kan vi merke bare den lille lettelsen uten å bestemme hva morgendagen vil bringe?"
+      "suggestion": "Litt av lettelsen er fortsatt der, selv om du også kjenner uro. Kan vi legge merke til akkurat den lille lettelsen, uten å bestemme hva morgendagen vil bringe?"
     },
     "dp_empathic-explorations_case-david_11": {
       "text": "[Behersket, senker stemmen] Jeg ble glad da de ba meg bli etter møtet. Ikke for råd. Bare for å ta noe å drikke sammen. Jeg pleier ikke si at det betyr noe.",
-      "suggestion": "Det betydde noe å bli bedt om å bli, bare for selskapets skyld. Hvordan er det å si at det betydde noe?"
+      "suggestion": "Det betydde noe å bli bedt om å bli igjen bare for å være sammen med dem. Hvordan er det å si at det betydde noe?"
     },
     "dp_empathic-explorations_case-david_12": {
       "text": "[Lavmælt, på vakt] Datteren min sier hun savner meg selv når jeg er hjemme. Jeg ble trist av å høre det. Så begynte jeg å forklare hvor mye press jeg står under.",
