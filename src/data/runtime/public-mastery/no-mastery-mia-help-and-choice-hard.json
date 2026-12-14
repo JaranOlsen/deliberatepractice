@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -95,8 +95,8 @@
         "heighten_felt_sense"
       ],
       "bridge": "Hun beskriver pausen før hennes eget svar.",
-      "prompt": "Tilby ett nært bilde og undersøk om det passer.",
-      "text": "[Flatt] Mitt eget svar tar tid. Noen legger vanligvis et svar inn i det rommet.",
+      "prompt": "Tilby ett treffende bilde og undersøk om det passer.",
+      "text": "[Flatt] Mitt eget svar tar tid. Vanligvis fyller noen andre den pausen med et svar.",
       "suggestion": "Er det som om pausen blir fylt før ordene dine rekker å komme?"
     },
     {

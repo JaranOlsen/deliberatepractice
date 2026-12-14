@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-14-v29",
+  "CONTENT_REVISION": "2026-12-14-v30",
   "CONTENT_UPDATED_AT": "2026-12-14",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2147,8 +2147,8 @@
       },
       "empathic-evocations": {
         "name": "Evokativ empati",
-        "description": "Bruk levende, treffende språk for å gjøre opplevelsen tydeligere eller fordype kontakten med en følelse som allerede er der.",
-        "summary": "Evokativ empati gjør det viktige i en opplevelse mer levende. Det kan hjelpe både når følelsen er på avstand, og når klienten allerede kjenner noe betydningsfullt. Bruk bilder, et sanselig uttrykk, en levende utdyping eller en treffende gjentakelse av klientens egne ord. En ny metafor er én mulighet, ikke et krav. Du kan også tilby noen få ord i jeg-form for klientens opplevelse. Gjør det tydelig at dette er et mulig uttrykk for opplevelsen, fremfor din egen selvavsløring eller et sitat fra noe som faktisk har skjedd.\n\nLa klientens opplevelse styre dybden og styrken i responsen. Hvis hen beskriver et ønske om å forsvinne, kan en lavmælt gjentakelse av de ordene virke mer evokativt enn et nytt bilde. Å gjøre ordene generelle eller svakere kan miste følelsen; å legge til dramatikk klienten ikke kjenner seg igjen i, kan også bomme. Uttrykksfull formidling kan hjelpe, men virkningen kan ikke vurderes ut fra skrevne ord alene.\n\nMålet er nyttig kontakt med følelsen, ikke mest mulig intensitet. Primær smerte eller en adaptiv reaksjon som vokser frem, kan trenge fordypning. Sekundære reaksjoner kan trenge validering og nyansering, og adaptiv sorg kan først og fremst trenge selskap. Følg det denne klienten kan bruke nå. Ta imot korrigering, tilby bilder varsomt ved behov, og ikke gjør forestilte detaljer til fakta, kroppslige symptomer eller fastslåtte motiver. La det usikre få være usikkert. Hvis klienten avviser et bilde eller ber om vanlige ord, følg korrigeringen uten å kreve et nytt bilde. Akutte sikkerhetsbekymringer eller tap av kontakt må møtes direkte; en treffende første sjekk kan gå foran evokasjon.",
+        "description": "Bruk levende, treffende språk for å gjøre følelsesopplevelsen mer levende eller fordype kontakten med en følelse som allerede er der.",
+        "summary": "Evokativ empati gjør det berørende i en opplevelse mer levende. Det kan hjelpe både når følelsen er på avstand, og når klienten allerede kjenner noe betydningsfullt. Bruk bilder, et sanselig uttrykk, en levende utdyping eller en treffende gjentakelse av klientens egne ord. En ny metafor er én mulighet, ikke et krav. Du kan også tilby noen få ord i jeg-form for klientens opplevelse. Gjør det tydelig at dette er et mulig uttrykk for opplevelsen, fremfor din egen selvavsløring eller et sitat fra noe som faktisk har skjedd.\n\nLa klientens opplevelse styre dybden og styrken i responsen. Hvis hen beskriver et ønske om å forsvinne, kan en lavmælt gjentakelse av de ordene virke mer evokativt enn et nytt bilde. Hvis du gjør ordene mer generelle eller svakere, kan kontakten med følelsen gå tapt. Å legge til dramatikk klienten ikke kjenner seg igjen i, kan også bomme. Uttrykksfull formidling kan hjelpe, men virkningen kan ikke fastslås ut fra skrevne ord alene.\n\nMålet er kontakt med følelsen som klienten kan bruke, ikke mest mulig intensitet. Primær smerte eller en adaptiv reaksjon som vokser frem, kan ha nytte av fordypning. Sekundære reaksjoner kan trenge validering og nyansering, og adaptiv sorg kan først og fremst trenge at du er til stede sammen med klienten. Følg det denne klienten kan bruke nå. Ta imot korrigering, tilby bilder som forslag når det trengs, og ikke gjør forestilte detaljer til fakta, kroppslige symptomer eller fastslåtte motiver. La det usikre få være usikkert. Hvis klienten avviser et bilde eller ber om vanlige ord, følg korrigeringen uten å kreve et nytt bilde. Akutte sikkerhetsbekymringer eller tap av kontakt må møtes direkte; en treffende første sjekk kan gå foran evokasjon.",
         "marker": "Et følelsesmessig viktig øyeblikk kan bli mer levende gjennom treffende ord eller uttrykk. Følelsen kan være svak eller fjern, eller allerede til stede og åpen for mer kontakt. Flat formidling er ingen forutsetning.",
         "aim": "Gjør opplevelsen levende med en dybde og styrke klienten kan bruke. Følg betydningen og klientens respons fremfor å søke intensitet i seg selv.",
         "practiceFocus": "Bruk levende ord, et sanselig uttrykk eller en treffende gjentakelse som passer klientens opplevelse.",

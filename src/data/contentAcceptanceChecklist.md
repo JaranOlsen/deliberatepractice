@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-14-v29
-Generated: 2026-12-14T01:01:44.407Z
+Revision: 2026-12-14-v30
+Generated: 2026-12-14T10:47:13.833Z
 
 ## Gate
-- Approved items: 747/2856
+- Approved items: 728/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
@@ -693,23 +693,35 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-explorations_case-nora_hard_11 (pending): Keep others response broad enough for behavior, not only a verbal answer; the explicit no-predictions limit remains intact.
 - dp_empathic-explorations_case-nora_hard_12 (pending): Repair the modal and make the invitation about what she wants heard grammatical; loss is not made the whole identity.
 - dp_empathic-evocations_case-sara_01 (pending): Keep the quiet/screen contrast without deciding whom she is checking for. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-sara_02 (pending): Make the spoken phrase and pale/still metaphor natural in Norwegian without flattening it into generic discomfort.
 - dp_empathic-evocations_case-sara_03 (pending): Offer a tactile image of the available jacket rather than inventing a doorway scene. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-sara_04 (pending): Keep the sudden return of loss without the obscure image of weight returning to a bed.
 - dp_empathic-evocations_case-sara_05 (pending): Remove an asserted throat sensation and a therapist-defined real answer; preserve an offered image. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-sara_06 (pending): Going to sleep is difficulty falling asleep, not necessarily difficulty getting into bed.
 - dp_empathic-evocations_case-sara_07 (pending): Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting.
+- dp_empathic-evocations_case-sara_08 (pending): A possible wrong action remains possible; do not establish a flaw or actual fault while using the loose-thread image.
 - dp_empathic-evocations_case-sara_09 (pending): Echo the concrete moment without assigning exposure or the reason for not getting into bed. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-sara_10 (pending): Develop the reported kindness and averted gaze without an invented safe-ground explanation. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-sara_12 (pending): Does resonant repetition preserve the client’s vivid feeling without needing a new metaphor or greater intensity?
+- dp_empathic-evocations_case-michael_02 (pending): Make bracing/standing guard natural rather than a literal bodily i spenn; keep the protective image tentative.
 - dp_empathic-evocations_case-michael_03 (pending): Keep an explicitly figurative sensory phrase without deciding that every withheld comment is sharp. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-michael_04 (pending): Retain the damp/clammy sensory force instead of replacing it with generic unpleasantness.
 - dp_empathic-evocations_case-michael_05 (pending): Reflect his felt verdict as a comparison rather than assert bodily bracing or actual wrongdoing. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-michael_06 (pending): Calm down is two English words but ro deg ned has three; preserve the match image without a false word count.
+- dp_empathic-evocations_case-michael_07 (pending): Make the exposed-competence image speakable and retain its brief for-a-second scale.
 - dp_empathic-evocations_case-michael_08 (pending): Remove a hidden smaller sting and the claim that slamming covers it; do not endorse aggression as regulation. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-michael_09 (pending): Keep the feared position subjective and specific to the expressed relationship. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-michael_10 (pending): Develop the reported replay without placing the argument in an unreported kitchen. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-michael_12 (pending): Resonantly echo the expressed father/son failure feeling rather than adding a small question or generic competence spotlight.
 - dp_empathic-evocations_case-jason_03 (pending): Use one close image instead of several competing images for the freeze. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-jason_04 (pending): Make feared targeting an offered felt image, not evidence that others are mocking him. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-jason_05 (pending): Offer the shrinking image without asserting a new whole-body response. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-jason_07 (pending): Keep the available low feeling and quiet rather than add dread of the coming week. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-jason_08 (pending): Make the access-to-conversation image tentative without diagnosing avoidance of being seen. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-jason_09 (pending): Make the echoed greeting natural and recognizably quoted rather than an awkward hei-et nominalization.
 - dp_empathic-evocations_case-jason_10 (pending): Keep simultaneous approach and retreat without declaring an exit the safest option. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-jason_11 (pending): Make seemed-to-know an explicit impression while retaining the unsent reply and conversational-edge image.
+- dp_empathic-evocations_case-jason_12 (pending): About five seconds is approximate duration, not an added maybe about whether it happened.
 - dp_empathic-evocations_case-laura_02 (pending): Follow the stated lost track of voices without attributing an old alarm, a trauma memory or failed reason. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-laura_04 (pending): Hold the expressed blankness and guilt without manufacturing a desired closeness. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-laura_05 (pending): Do not portray alcohol as an effective dimmer or decide that sharp pain is hidden underneath. Independent clinical approval remains pending.
@@ -719,14 +731,18 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-evocations_case-laura_10 (pending): Reflect the reported sleep change without claiming that she cannot trust her house. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-laura_11 (pending): Stay with the expressed disorientation instead of assigning an identity or ownership loss. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-laura_12 (pending): Keep delayed contact as an offered spatial image without deciding she had been guarding an opening. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-carlos_01 (pending): Preserve the next hour, not merely the remainder of the current hour; make the spark/standing-up image natural.
 - dp_empathic-evocations_case-carlos_02 (pending): Voice the father’s stated rule as an old message rather than diagnose locked-away softness. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-carlos_03 (pending): Keep a tentative pursuit image without portraying pacing as discharging anger or an inevitable explosion. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-carlos_04 (pending): Hold impact and his self-explanation together without the therapist calling him excusing or endorsing yelling. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-carlos_05 (pending): Offer a shield for the spoken list without deciding that the partner is unfairly accusing him. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-carlos_07 (pending): Recognize restraint with one image; do not imply that violence must break loose. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-carlos_08 (pending): Stage direction names a felt sense of worthlessness; the fading-father image remains a feeling, not actual lost respect.
 - dp_empathic-evocations_case-carlos_09 (pending): Explicitly place this drive after a current-safety check and in recalled past context; remove the suggestion that home is a safe place to release anger. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-carlos_10 (pending): Preserve worry rather than certifying fear and do not add that the son dares to approach. Keep the weather image tentative.
 - dp_empathic-evocations_case-carlos_11 (pending): Make the criticism cue explicit so the retained sting image has a clear emotional hook rather than inventing the valence of a neutral comment. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-nina_02 (pending): Does the blanket image evoke Nina’s present hurt and self-imposed gratitude without inventing concealment from other people?
+- dp_empathic-evocations_case-nina_03 (pending): Keep felt worthlessness and needing help; make the worth image natural without adding an audience judging her status.
 - dp_empathic-evocations_case-nina_04 (pending): Develop the tired smile without claiming a motive to hide herself. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-nina_05 (pending): Remove an invented heavy voice and stay with fatigue plus apology. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-nina_06 (pending): Evoke the stated self-judgment without asserting that her whole bond is unraveling. Independent clinical approval remains pending.
@@ -735,6 +751,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-evocations_case-nina_09 (pending): Use the given sensory sequence without inventing covered sounds or a reason that the household must not pause. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-nina_10 (pending): Reflect the current waiting without deciding what the entire former relationship was like. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-nina_11 (pending): Allow not knowing rather than assume that her true wishes are hidden behind a barrier. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-aisha_01 (pending): Having no say is influence over how she is seen, not merely no opportunity to utter a word; do not assert an actual privacy breach.
 - dp_empathic-evocations_case-aisha_02 (pending): Voice both available pulls without supplying a shared survival motive or physical actions. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-aisha_03 (pending): Follow changing uncertainty with one moving image rather than declare all emotions simultaneous. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-aisha_04 (pending): Current unreality plus self-injury calls for a first contact/safety check. Do not turn scratching into an effective sharp grounding signal; this question is not a complete assessment. Independent clinical approval remains pending.
@@ -755,6 +772,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-evocations_case-david_10 (pending): Offer possible first-person words for his changed place without inventing lost warmth as a fact. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-david_11 (pending): Keep praise metaphorical rather than invent actual applause. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-david_12 (pending): Respect the completed email; do not describe continued polishing that contradicts the marker. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-marcus_01 (pending): The direction describes hopeless feeling, not a hopeless person; retain washed-out colour without claiming all talking is useless.
 - dp_empathic-evocations_case-marcus_02 (pending): Develop the stated vigilance without certifying present threat or adding a whole-body military response. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-marcus_03 (pending): Voice the stated military rule as a message, not a clinical truth or an asserted chest sensation. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-marcus_04 (pending): Keep the delayed return to familiarity without adding danger in the corners. Independent clinical approval remains pending.
@@ -764,37 +782,93 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-evocations_case-marcus_09 (pending): Locate the right-first-feeling demand as an experienced barrier, not a requirement or several definite emotions. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-marcus_10 (pending): Stay with waiting and empty time rather than declare that the car is shelter. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-marcus_11 (pending): Use the actual sound/silence contrast without inventing the feeling or memory it suppresses. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-marcus_12 (pending): Make the tentative familiar-writing/drawer image natural while leaving what it brings close unnamed.
+- dp_empathic-evocations_case-arne_easy_01 (pending): Retain a tentative empty-place image and use a natural check of experiential fit.
+- dp_empathic-evocations_case-arne_easy_02 (pending): Calling her over is more than calling her name; the moment has nowhere to go, not a literal person to walk to.
+- dp_empathic-evocations_case-arne_easy_03 (pending): Keep the waiting personification, not just the cupboards standing in place.
+- dp_empathic-evocations_case-arne_easy_06 (pending): Make neat/untouched and fit checking natural without asserting that the bed must symbolize the entire loss.
+- dp_empathic-evocations_case-arne_easy_07 (pending): Make the fleeting familiar-sound image speakable and keep almost rather than a claimed presence.
+- dp_empathic-evocations_case-arne_easy_08 (pending): Make keeping a place and the offered benefit natural, not a literal ownership claim.
 - dp_empathic-evocations_case-arne_easy_09 (pending): Retain the offered time image but remove an unreported afternoon. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-arne_easy_11 (pending): Use his stated day and clock rather than add a lost gathering ritual. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-arne_easy_12 (pending): Correct the physical relation: his handwriting is underneath hers, not side by side. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-arne_moderate_01 (pending): Guilt is a felt reaction, not a statement of actual fault; retain the peace-at-the-door image.
+- dp_empathic-evocations_case-arne_moderate_02 (pending): Off duty is a caregiving-watch metaphor; make it natural while keeping being her husband distinct from the ended watch.
 - dp_empathic-evocations_case-arne_moderate_03 (pending): Offer the stated noise/quiet contrast without adding voices or nobody answering him. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-arne_moderate_04 (pending): Make room to live a natural image, retaining the offered possibility of keeping something of her nearby and allowing correction.
+- dp_empathic-evocations_case-arne_moderate_05 (pending): Other parts does not mean all the rest; preserve the handed-over polished story.
 - dp_empathic-evocations_case-arne_moderate_06 (pending): Voice the presented capable face without inventing a separate hidden lonely person. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-arne_moderate_07 (pending): Keep laughter and felt guilt coexisting rather than actual blame; make the optional shadow-image fit check idiomatic.
 - dp_empathic-evocations_case-arne_moderate_08 (pending): Keep the English no call to get up meaning in Norwegian without making the house shout. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-arne_moderate_09 (pending): Hold onto need not mean a literal object in the hands; retain the tentative days-shape image.
 - dp_empathic-evocations_case-arne_moderate_10 (pending): Keep the client’s own files image without explaining why he separates memories or insisting on integration. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-arne_moderate_12 (pending): Evoke the expressed contrast without assigning a desired comfortable middle. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-arne_hard_01 (pending): Respect the explicitly limited scope instead of enlarging the chair into his whole life. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-arne_hard_02 (pending): Develop his own changing-languages image rather than add an afternoon and voices. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-arne_hard_03 (pending): Accept rejection of the wave image without importing a coffee scene from another item. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-arne_hard_04 (pending): Standing back is holding distance, not being left behind. Keep the client free to distinguish their own leave-the-room image.
 - dp_empathic-evocations_case-arne_hard_05 (pending): Keep his phrase at the size requested without assuming there are no other tasks or promising an unfamiliar pause. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-arne_hard_06 (pending): Preserve the recipe/conversation image and reply having nowhere to reach her, with a genuine fit check.
 - dp_empathic-evocations_case-arne_hard_07 (pending): Stay with his key/lock image instead of substituting an abstract explanation of grief. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-arne_hard_08 (pending): Keep guarded delivery and the refusal to recreate last days; the optional detail stays only with laughter.
+- dp_empathic-evocations_case-arne_hard_09 (pending): Retain a hypothetical unfamiliar hallway rather than declaring what putting the coat away will mean.
 - dp_empathic-evocations_case-arne_hard_10 (pending): Offer one map image without inventing an afternoon or promising the rest of him will catch up. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-arne_hard_11 (pending): Make the space-in-conversation image natural and leave company distinct from the mere number of visitors.
+- dp_empathic-evocations_case-mia_easy_01 (pending): Remove the redundant still-continues calque while retaining the tentative pencil/picture contrast.
 - dp_empathic-evocations_case-mia_easy_03 (pending): Bring repetition alive without deciding that every question is disbelief. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-mia_easy_04 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
 - dp_empathic-evocations_case-mia_easy_05 (pending): Use the concrete distance to the closed book without prescribing missing or a lost part of self. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-mia_easy_06 (pending): Gets ahead of me is help pre-empting her, not merely being physically in front; retain an optional decision/answer image.
 - dp_empathic-evocations_case-mia_easy_07 (pending): Reflect a changed part of a valued role rather than declare loss of the entire role. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-mia_easy_08 (pending): Left the chair need not mean he actively placed it in that moment; keep the possible thought-for-her-place image tentative.
 - dp_empathic-evocations_case-mia_easy_09 (pending): Keep the empty time open to meaning rather than lead immediately to missing company. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-mia_easy_11 (pending): Use the actual scene without assuming that watching means wishing to perform the task herself. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-mia_easy_12 (pending): Keep the spatial image without adding a lost-and-restored voice history. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-mia_moderate_01 (pending): Make the helpful-action/running-behind image speakable and getting cross an irritated feeling rather than a sulky judgment.
+- dp_empathic-evocations_case-mia_moderate_03 (pending): Keep room as usable space/capacity while recognizing the lost part of working life; no benefit has to cancel the loss.
+- dp_empathic-evocations_case-mia_moderate_04 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
 - dp_empathic-evocations_case-mia_moderate_05 (pending): Remove the invented evening and a fixed goodbye meaning while retaining an offered proximity image. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-mia_moderate_07 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
+- dp_empathic-evocations_case-mia_moderate_08 (pending): Make the offered real-place image native, tied to the actual choice of music rather than an abstract job holding a place.
+- dp_empathic-evocations_case-mia_moderate_09 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
+- dp_empathic-evocations_case-mia_moderate_11 (pending): Make the list leaving out being sisters natural; the conjecture is a question, not a required emotional interpretation.
+- dp_empathic-evocations_case-mia_moderate_12 (pending): Supplied for you means others answering for her; make the pause/answer image clear and speakable.
+- dp_empathic-evocations_case-mia_hard_01 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
 - dp_empathic-evocations_case-mia_hard_03 (pending): Acknowledge the corrected choice directly rather than replace trapped with a new two-cost image. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-mia_hard_05 (pending): Keep the hypothetical clock-in-view image without the stiff literal synlig phrasing.
+- dp_empathic-evocations_case-mia_hard_06 (pending): Use a natural check of matching pace/choosing the route, without turning help into deciding for her.
+- dp_empathic-evocations_case-mia_hard_07 (pending): Make the physically-fitting tour versus lost loved work contrast natural; keep it an offered image, not a recovered-capacity claim.
+- dp_empathic-evocations_case-mia_hard_08 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
 - dp_empathic-evocations_case-mia_hard_10 (pending): Own the rejected image and echo her wish; another metaphor is not required. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-mia_hard_11 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
+- dp_empathic-evocations_case-mia_hard_12 (pending): Make filling her answer-space everyday Norwegian while retaining others actual intervention.
+- dp_empathic-evocations_case-nora_easy_01 (pending): Design is utformingen, not necessarily drawings; preserve her exclusion from presenting her own work.
+- dp_empathic-evocations_case-nora_easy_03 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
 - dp_empathic-evocations_case-nora_easy_05 (pending): Keep the visible relationship to the drawings without inventing a desk or prescribing the meaning of distance. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-nora_easy_06 (pending): Make the imposed introduction order natural without changing her parents origin into her own or denying her occupation.
 - dp_empathic-evocations_case-nora_easy_07 (pending): Develop her own carrying image without asserting why there was no room at work. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-nora_easy_08 (pending): Make arranging a neat account natural, retaining the room for a messy version rather than requiring one.
+- dp_empathic-evocations_case-nora_easy_11 (pending): Design remains broader than drawings, with the offered place/voice image rather than deciding her next action.
+- dp_empathic-evocations_case-nora_moderate_01 (pending): Make the parallel work/belonging explanation native; do not treat explaining belonging as a legitimate requirement.
+- dp_empathic-evocations_case-nora_moderate_02 (pending): Cope is takle rather than a mastery outcome; preserve praise/applause as crowding attention to her work.
+- dp_empathic-evocations_case-nora_moderate_03 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
 - dp_empathic-evocations_case-nora_moderate_04 (pending): Keep smooth/rough and the delayed feeling without adding that she is alone or that the feeling is unfinished. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-nora_moderate_05 (pending): Crowd out is fortrenge, not necessarily an active shove. Mirror the exact localized client phrase and keep wanted support distinct from its impact.
 - dp_empathic-evocations_case-nora_moderate_06 (pending): Offer the burden of preparation without labeling every explanation a defense. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-nora_moderate_07 (pending): Line everything up is ordering the account, not literally placing things in a row; make putting down its pieces speakable.
+- dp_empathic-evocations_case-nora_moderate_08 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
 - dp_empathic-evocations_case-nora_moderate_09 (pending): Make the stated two-cost dilemma vivid without a confusing promise about leaving everything behind. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-nora_moderate_10 (pending): Use her ordinary-place image without inventing dinner with friends. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-nora_moderate_12 (pending): Make words needing to be heard unambiguous; it is not her needing to hear someone elses words.
+- dp_empathic-evocations_case-nora_hard_01 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
 - dp_empathic-evocations_case-nora_hard_03 (pending): Accept her correction and locate the dilemma in treatment at work rather than a presumed cultural identity conflict. Independent clinical approval remains pending.
 - dp_empathic-evocations_case-nora_hard_04 (pending): Respect the requested scope without adding a desk or immediately asking for an underlying feeling. Independent clinical approval remains pending.
+- dp_empathic-evocations_case-nora_hard_05 (pending): A request is a forespørsel, not merely a message/instruction; mirror the same word inside the offered wrapping-in-papers image.
+- dp_empathic-evocations_case-nora_hard_06 (pending): Keep the beside/matching-pace image and make its fit check natural without requiring acceptance.
+- dp_empathic-evocations_case-nora_hard_07 (pending): Recognition of the problem is erkjennelse, not necessarily praise. Make the remaining weight of follow-up natural.
+- dp_empathic-evocations_case-nora_hard_08 (pending): Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.
+- dp_empathic-evocations_case-nora_hard_10 (pending): The request is for others to knock, not her own wish to knock; retain the explicit neither-image option after correction.
+- dp_empathic-evocations_case-nora_hard_11 (pending): Preserve photographs as the topic rather than pictures generally; an ordinary interest need not be preceded by explaining discrimination.
 - dp_empathic-evocations_case-nora_hard_12 (pending): Keep the irretrievable part of a valued job without prescribing the image of something still behind her. Independent clinical approval remains pending.
 - dp_empathic-conjectures_case-sara_12 (pending): Does the therapist withdraw the rejected guess and follow the client’s anger without another guess?
 - dp_empathic-conjectures_case-laura_02 (pending): Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting.

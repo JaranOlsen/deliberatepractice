@@ -2734,7 +2734,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] Some mornings I forget for a second, and then I remember we are not together.",
-        "suggestion": "There is that one clear second, then the breakup drops back onto you like weight returning to the bed."
+        "suggestion": "For one clear second, it is gone ... then the weight of the breakup comes back."
       },
       {
         "text": "[Embarrassed] When friends ask how I am, I give a short answer and change the subject.",
@@ -2746,11 +2746,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] A song came on in a store, and I had to leave before I cried.",
-        "suggestion": "The first notes catch you there in the shop, and suddenly the grief is so close."
+        "suggestion": "That song catches you there in the shop, and suddenly the grief is so close."
       },
       {
         "text": "[Embarrassed] I keep thinking maybe I did something wrong, but I can't pin down what.",
-        "suggestion": "The mind keeps searching for the flaw, like if it can find the loose thread, the whole leaving might make sense."
+        "suggestion": "Your mind keeps searching for what you might have done wrong, as if one loose thread could make the leaving make sense."
       },
       {
         "text": "[Sad] Some nights I sit on the floor beside the bed for a while instead of getting in.",
@@ -2816,7 +2816,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Controlled] I know my son is just asking for help. Still, when I can't answer straight away, I feel as if I've failed him.",
-        "suggestion": "Even a small question seems to put you under a spotlight where you have to know the answer immediately."
+        "suggestion": "No answer straight away ... and that feeling of having failed your son."
       }
     ],
     "case-jason": [
@@ -2850,7 +2850,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Quiet and ashamed] I rewrite simple messages over and over, then sometimes don't send them.",
-        "suggestion": "A small message, rewritten again and again ... as though the doorway into the conversation keeps getting narrower."
+        "suggestion": "A simple message, rewritten again and again ... as though the doorway into the conversation keeps getting narrower."
       },
       {
         "text": "[Anxious] Even saying hello in the hallway can sound wrong to me afterward.",
@@ -2887,7 +2887,7 @@ export const STATEMENT_SETS = {
         "suggestion": "Those lovely pictures, and that blankness inside ... with guilt settling on top of it."
       },
       {
-        "text": "[Distant] Wine helps me turn things off at night. I pour it before I have decided what I am trying not to think about.",
+        "text": "[Distant] Wine helps me turn things off at night. I pour it before I have worked out what I am trying not to think about.",
         "suggestion": "Before you even know what you do not want to think about, the wine is already in the glass."
       },
       {
@@ -2980,11 +2980,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worthless] When I need help, I feel embarrassed, like I have failed at the basic things everyone else handles.",
-        "suggestion": "Needing help makes you shrink, as if one request could lower your whole worth in the room."
+        "suggestion": "Needing help makes you shrink, as if that need itself could make you worth less."
       },
       {
         "text": "[Tired] I smile and keep going because if I stop, people ask if something is wrong and then I have to manage that too.",
-        "suggestion": "As though even the smile has to keep working when you are already worn out."
+        "suggestion": "As though even the smile has to keep working when you are already tired."
       },
       {
         "text": "[Apologetic] By evening I am so tired I can barely answer my son, and then I apologize because he did not ask for a tired mother.",

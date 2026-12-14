@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T01:01:44.407Z",
-  "revision": "2026-12-14-v29",
+  "generatedAt": "2026-12-14T10:47:13.832Z",
+  "revision": "2026-12-14-v30",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -13917,6 +13917,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the spoken phrase and pale/still metaphor natural in Norwegian without flattening it into generic discomfort.",
+      "id": "dp_empathic-evocations_case-sara_02",
+      "order": 2,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Numb] I tell people I'm fine, but I feel flat when I say it.",
+        "response": "Fine comes out smooth, while something underneath has gone pale and still."
+      },
+      "no": {
+        "statement": "[Nummen] Jeg sier til folk at det går bra, men jeg kjenner meg flat når jeg sier det.",
+        "response": "«Det går bra» glir lett ut, mens noe under er blitt blekt og stille."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Offer a tactile image of the available jacket rather than inventing a doorway scene. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-sara_03",
@@ -13933,6 +13954,27 @@
       "no": {
         "statement": "[Trist] Jeg fant jakken hans i skapet og ble stående der lenger enn det ga mening.",
         "response": "Jakken hans, rett der i skapet ... som om tapet plutselig er noe du kan ta på."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Keep the sudden return of loss without the obscure image of weight returning to a bed.",
+      "id": "dp_empathic-evocations_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] Some mornings I forget for a second, and then I remember we are not together.",
+        "response": "For one clear second, it is gone ... then the weight of the breakup comes back."
+      },
+      "no": {
+        "statement": "[Lavmælt] Noen morgener glemmer jeg det et sekund, og så husker jeg at vi ikke er sammen lenger.",
+        "response": "I det ene klare sekundet er det borte ... så kommer tyngden av bruddet tilbake."
       }
     },
     {
@@ -13959,6 +14001,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Going to sleep is difficulty falling asleep, not necessarily difficulty getting into bed.",
+      "id": "dp_empathic-evocations_case-sara_06",
+      "order": 6,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Sad] I stay on my phone late because going to sleep feels hard now.",
+        "response": "It is as if the little light of the phone keeps you company when the night feels hard to face."
+      },
+      "no": {
+        "statement": "[Trist] Jeg blir sittende med mobilen til sent fordi det er vanskelig å sovne nå.",
+        "response": "Det er som om det lille lyset fra mobilen holder deg med selskap når natten kjennes vanskelig å møte."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-library-precision",
       "reviewFocus": "Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting.",
       "id": "dp_empathic-evocations_case-sara_07",
@@ -13970,11 +14033,32 @@
       "riskFlags": [],
       "en": {
         "statement": "[Softly] A song came on in a store, and I had to leave before I cried.",
-        "response": "The first notes catch you there in the shop, and suddenly the grief is so close."
+        "response": "That song catches you there in the shop, and suddenly the grief is so close."
       },
       "no": {
         "statement": "[Lavmælt] En sang kom på i en butikk, og jeg måtte gå ut før jeg begynte å gråte.",
-        "response": "De første tonene treffer deg der i butikken, og plutselig kommer sorgen helt nær."
+        "response": "Den sangen treffer deg der i butikken, og plutselig kommer sorgen helt nær."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "A possible wrong action remains possible; do not establish a flaw or actual fault while using the loose-thread image.",
+      "id": "dp_empathic-evocations_case-sara_08",
+      "order": 8,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] I keep thinking maybe I did something wrong, but I can't pin down what.",
+        "response": "Your mind keeps searching for what you might have done wrong, as if one loose thread could make the leaving make sense."
+      },
+      "no": {
+        "statement": "[Flau] Jeg tenker stadig at jeg kanskje gjorde noe galt, men jeg finner ikke ut hva.",
+        "response": "Tankene leter etter hva du kan ha gjort galt, som om én løs tråd kunne få bruddet til å gi mening."
       }
     },
     {
@@ -13994,7 +14078,7 @@
         "response": "On the floor beside the bed ... so close, and still you stay sitting there."
       },
       "no": {
-        "statement": "[Trist] Noen kvelder sitter jeg på gulvet ved siden av senga en stund i stedet for å legge meg.",
+        "statement": "[Trist] Noen netter sitter jeg på gulvet ved siden av senga en stund i stedet for å legge meg.",
         "response": "På gulvet ved siden av senga ... så nær, og likevel blir du sittende der."
       }
     },
@@ -14043,6 +14127,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make bracing/standing guard natural rather than a literal bodily i spenn; keep the protective image tentative.",
+      "id": "dp_empathic-evocations_case-michael_02",
+      "order": 2,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] I go into meetings expecting people to mess up, and I hate that I do that.",
+        "response": "You arrive already braced, like part of you is standing guard at the door before anyone speaks."
+      },
+      "no": {
+        "statement": "[Anspent] Jeg går inn i møter og forventer at folk skal rote det til, og jeg hater at jeg gjør det.",
+        "response": "Du kommer inn og er allerede på vakt, som om en del av deg vokter døra før noen har sagt noe."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Keep an explicitly figurative sensory phrase without deciding that every withheld comment is sharp. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-michael_03",
@@ -14064,6 +14169,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Retain the damp/clammy sensory force instead of replacing it with generic unpleasantness.",
+      "id": "dp_empathic-evocations_case-michael_04",
+      "order": 4,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] After I snap, I feel embarrassed, but I mostly try not to think about it.",
+        "response": "The embarrassment sits there afterward, heavy and damp, while you try to step around it."
+      },
+      "no": {
+        "statement": "[Flau] Når jeg har smelt, blir jeg flau etterpå, men jeg prøver mest å ikke tenke på det.",
+        "response": "Flauheten ligger der etterpå, tung og klam, mens du prøver å gå utenom den."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Reflect his felt verdict as a comparison rather than assert bodily bracing or actual wrongdoing. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-michael_05",
@@ -14080,6 +14206,48 @@
       "no": {
         "statement": "[Defensiv] Når kona mi sukker mens jeg forklarer noe, går jeg ut fra at hun allerede har bestemt at jeg tar feil.",
         "response": "Det lille sukket treffer som en dom, som om du allerede tar feil før du er ferdig med å forklare."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Calm down is two English words but ro deg ned has three; preserve the match image without a false word count.",
+      "id": "dp_empathic-evocations_case-michael_06",
+      "order": 6,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] If someone says calm down during an argument, I get angrier immediately and stop hearing the rest.",
+        "response": "It is as if those two words strike a match, and the anger flares before you can hear anything else."
+      },
+      "no": {
+        "statement": "[Anspent] Hvis noen sier ro deg ned midt i en krangel, blir jeg sintere med en gang og slutter å høre resten.",
+        "response": "Det er som om de ordene tenner en fyrstikk, og sinnet blusser opp før du hører noe mer."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the exposed-competence image speakable and retain its brief for-a-second scale.",
+      "id": "dp_empathic-evocations_case-michael_07",
+      "order": 7,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] When I don't know the answer in a meeting, I feel exposed in front of everyone.",
+        "response": "Not knowing opens a bare place, like all the competence you rely on has lost its cover for a second."
+      },
+      "no": {
+        "statement": "[Flau] Når jeg ikke vet svaret i et møte, føler jeg meg blottstilt foran alle.",
+        "response": "Å ikke vite ... som om kompetansen du vanligvis støtter deg på, et øyeblikk står helt uten skjold."
       }
     },
     {
@@ -14141,8 +14309,29 @@
         "response": "The argument is over, but that sharp edge in your own voice keeps echoing into the night."
       },
       "no": {
-        "statement": "[Skamfull] Om natten spiller jeg av krangelen og hører hvor skarp jeg hørtes ut.",
-        "response": "Krangelen er over, men den skarpe stemmen din fortsetter å gi gjenlyd utover natten."
+        "statement": "[Skamfull] Om natten går jeg gjennom krangelen igjen og hører hvor skarp jeg hørtes ut.",
+        "response": "Krangelen er over, men skarpheten i din egen stemme fortsetter å gi gjenlyd utover natten."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Resonantly echo the expressed father/son failure feeling rather than adding a small question or generic competence spotlight.",
+      "id": "dp_empathic-evocations_case-michael_12",
+      "order": 12,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] I know my son is just asking for help. Still, when I can't answer straight away, I feel as if I've failed him.",
+        "response": "No answer straight away ... and that feeling of having failed your son."
+      },
+      "no": {
+        "statement": "[Behersket] Jeg vet at sønnen min bare ber om hjelp. Likevel føler jeg at jeg har sviktet ham når jeg ikke kan svare med en gang.",
+        "response": "Ikke noe svar med en gang ... og så følelsen av å ha sviktet sønnen din."
       }
     },
     {
@@ -14243,11 +14432,32 @@
       "riskFlags": [],
       "en": {
         "statement": "[Quiet and ashamed] I rewrite simple messages over and over, then sometimes don't send them.",
-        "response": "A small message, rewritten again and again ... as though the doorway into the conversation keeps getting narrower."
+        "response": "A simple message, rewritten again and again ... as though the doorway into the conversation keeps getting narrower."
       },
       "no": {
         "statement": "[Stille og skamfull] Jeg skriver enkle meldinger om og om igjen, og noen ganger sender jeg dem ikke.",
-        "response": "En liten melding, skrevet om og om igjen ... som om døråpningen inn til samtalen blir stadig smalere."
+        "response": "En enkel melding, skrevet om og om igjen ... som om døråpningen inn til samtalen blir stadig smalere."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the echoed greeting natural and recognizably quoted rather than an awkward hei-et nominalization.",
+      "id": "dp_empathic-evocations_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious] Even saying hello in the hallway can sound wrong to me afterward.",
+        "response": "That tiny hello keeps ringing in your ears, as if one ordinary word has become evidence against you."
+      },
+      "no": {
+        "statement": "[Engstelig] Selv det å si hei i gangen kan høres feil ut for meg etterpå.",
+        "response": "Det lille «hei» blir hengende i ørene dine, som om ett vanlig ord har blitt bevis mot deg."
       }
     },
     {
@@ -14269,6 +14479,48 @@
       "no": {
         "statement": "[Stille] I grupper følger jeg med på hvor utgangen er før jeg blir med i samtalen.",
         "response": "Som om du har én fot ved utgangen, selv når du nærmer deg samtalen."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make seemed-to-know an explicit impression while retaining the unsent reply and conversational-edge image.",
+      "id": "dp_empathic-evocations_case-jason_11",
+      "order": 11,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] Everyone in the group chat seemed to know what to say. I wrote a reply, looked at it, and didn't send it.",
+        "response": "The conversation keeps moving, and you're waiting at its edge with words you can't quite let out."
+      },
+      "no": {
+        "statement": "[Flatt] Alle i gruppechatten så ut til å vite hva de skulle si. Jeg skrev et svar, så på det og lot være å sende.",
+        "response": "Samtalen går videre, og du står i utkanten med ord du ikke helt får sluppet ut."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "About five seconds is approximate duration, not an added maybe about whether it happened.",
+      "id": "dp_empathic-evocations_case-jason_12",
+      "order": 12,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Matter-of-fact] I replayed the greeting all evening. It lasted about five seconds. It's annoying that I can't leave it alone.",
+        "response": "Those five seconds keep circling back, like a tiny clip you can't stop playing."
+      },
+      "no": {
+        "statement": "[Saklig] Jeg gikk gjennom hilsenen hele kvelden. Den varte i omtrent fem sekunder. Det er irriterende at jeg ikke klarer å la den være.",
+        "response": "De fem sekundene kommer stadig tilbake, som et lite klipp du ikke får stoppet."
       }
     },
     {
@@ -14309,8 +14561,8 @@
         "response": "Those lovely pictures, and that blankness inside ... with guilt settling on top of it."
       },
       "no": {
-        "statement": "[Skamfull] Datteren min sendte bilder fra en tur, og jeg så jo at det var fint, men jeg kjente meg mest tom og fikk dårlig samvittighet for det.",
-        "response": "De fine bildene, og den tomheten inni deg ... med skyldfølelsen som legger seg oppå."
+        "statement": "[Skamfull] Datteren min sendte bilder fra en tur, og jeg så jo at det var fint, men jeg kjente ikke stort og fikk så dårlig samvittighet for det.",
+        "response": "De fine bildene ... du kjenner ikke stort, og så legger skyldfølelsen seg oppå."
       }
     },
     {
@@ -14326,11 +14578,11 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Distant] Wine helps me turn things off at night. I pour it before I have decided what I am trying not to think about.",
+        "statement": "[Distant] Wine helps me turn things off at night. I pour it before I have worked out what I am trying not to think about.",
         "response": "Before you even know what you do not want to think about, the wine is already in the glass."
       },
       "no": {
-        "statement": "[Fjern] Vin hjelper meg å skru av om kvelden. Jeg heller i glasset før jeg egentlig vet hva jeg prøver å slippe å tenke på.",
+        "statement": "[Fjern] Vin hjelper meg å skru av om natten. Jeg heller i glasset før jeg helt har funnet ut hva jeg prøver å slippe å tenke på.",
         "response": "Før du engang vet hva du ikke vil tenke på, er vinen allerede i glasset."
       }
     },
@@ -14351,8 +14603,8 @@
         "response": "The music brings tears to your eyes ... and you change it before you know what it has touched."
       },
       "no": {
-        "statement": "[Anspent og på gråten] Noen ganger kommer det en sang på, og øynene fylles, så jeg bytter før jeg egentlig vet hva det handler om.",
-        "response": "Musikken får tårene frem ... og du bytter før du vet hva den har truffet."
+        "statement": "[Anspent og på gråten] Noen ganger kommer det en sang på, og øynene fylles med tårer, så jeg bytter sang før jeg egentlig vet hva det handler om.",
+        "response": "Musikken får tårene frem ... og du bytter sang før du vet hva den har truffet."
       }
     },
     {
@@ -14372,7 +14624,7 @@
         "response": "His words keep coming, and you stop trying to answer ... waiting for that stream to run out."
       },
       "no": {
-        "statement": "[Håpløs] Når eksen min begynner å forklare hvorfor han dro, slutter jeg å prøve å svare og venter bare på at det skal være over.",
+        "statement": "[Kjenner håpløshet] Når eksen min begynner å forklare hvorfor han dro, slutter jeg å prøve å svare og venter bare på at det skal være over.",
         "response": "Ordene hans fortsetter å komme, og du slutter å prøve å svare ... venter på at den strømmen skal ta slutt."
       }
     },
@@ -14456,8 +14708,29 @@
         "response": "Only after she has gone, the kindness begins to land ... as if it needs a little space before you can feel it."
       },
       "no": {
-        "statement": "[På vakt] Venninnen min var snill. Jeg sa takk. Jeg lot det egentlig ikke gå inn på meg før hun hadde gått.",
+        "statement": "[På vakt] Venninnen min var snill. Jeg sa takk. Jeg lot egentlig ikke vennligheten nå inn før hun hadde gått.",
         "response": "Først etter at hun har gått, begynner vennligheten å nå inn ... som om den trenger litt rom før du kan kjenne den."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Preserve the next hour, not merely the remainder of the current hour; make the spark/standing-up image natural.",
+      "id": "dp_empathic-evocations_case-carlos_01",
+      "order": 1,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] When someone smirks at me on the crew, I get tense fast and spend the next hour making sure nobody thinks I let it slide.",
+        "response": "That smirk seems to hit like a spark, and suddenly the next hour is spent making sure everyone knows you will not be pushed around."
+      },
+      "no": {
+        "statement": "[Defensiv] Når noen gliser til meg på arbeidslaget, blir jeg fort anspent og bruker den neste timen på å sørge for at ingen tror jeg lot det passere.",
+        "response": "Det er som om gliset slår en gnist, og den neste timen går med til å vise at du ikke lar noen tråkke på deg."
       }
     },
     {
@@ -14519,8 +14792,8 @@
         "response": "That look on his face stays with you ... even when you tell yourself every father loses it sometimes."
       },
       "no": {
-        "statement": "[Skamfull] Jeg husker stadig blikket til sønnen min etter at jeg ropte, men så sier jeg til meg selv at alle fedre mister det av og til.",
-        "response": "Det blikket hans blir hos deg ... selv når du sier til deg selv at alle fedre mister det av og til."
+        "statement": "[Skamfull] Jeg husker stadig ansiktsuttrykket til sønnen min etter at jeg ropte, men så sier jeg til meg selv at alle fedre mister det av og til.",
+        "response": "Det uttrykket i ansiktet hans blir værende hos deg ... selv når du sier til deg selv at alle fedre mister det av og til."
       }
     },
     {
@@ -14570,6 +14843,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Stage direction names a felt sense of worthlessness; the fading-father image remains a feeling, not actual lost respect.",
+      "id": "dp_empathic-evocations_case-carlos_08",
+      "order": 8,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worthless] If I back down in front of my son, I feel like I have taught him not to respect me.",
+        "response": "Backing down feels like shrinking in his eyes, as if your outline as a father fades right there in front of him."
+      },
+      "no": {
+        "statement": "[Føler seg verdiløs] Hvis jeg gir meg foran sønnen min, føler jeg at jeg har lært ham å ikke respektere meg.",
+        "response": "Å gi seg føles som å krympe i øynene hans, som om omrisset ditt som far blekner rett foran ham."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Explicitly place this drive after a current-safety check and in recalled past context; remove the suggestion that home is a safe place to release anger. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-carlos_09",
@@ -14586,6 +14880,27 @@
       "no": {
         "statement": "[Etter at aktuell sikkerhet er undersøkt; Husker en tidligere kjøretur] På en kjøretur etter en krangel holdt jeg hardt i rattet og sa om og om igjen til meg selv at jeg ikke skulle reagere før jeg kom hjem.",
         "response": "Hendene stramt om rattet ... og de ordene, «ikke før jeg kommer hjem», som går om og om igjen."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Preserve worry rather than certifying fear and do not add that the son dares to approach. Keep the weather image tentative.",
+      "id": "dp_empathic-evocations_case-carlos_10",
+      "order": 10,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worried] I worry my son is learning to check my mood before he decides whether it is safe to talk.",
+        "response": "That worry hits hard, the thought that your anger could become the weather he checks before stepping close."
+      },
+      "no": {
+        "statement": "[Bekymret] Jeg er redd sønnen min lærer å sjekke humøret mitt før han bestemmer seg for om det er trygt å snakke.",
+        "response": "Den bekymringen treffer hardt, tanken på at sinnet ditt kan bli været han sjekker før han tar et skritt nærmere."
       }
     },
     {
@@ -14633,6 +14948,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Keep felt worthlessness and needing help; make the worth image natural without adding an audience judging her status.",
+      "id": "dp_empathic-evocations_case-nina_03",
+      "order": 3,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Worthless] When I need help, I feel embarrassed, like I have failed at the basic things everyone else handles.",
+        "response": "Needing help makes you shrink, as if that need itself could make you worth less."
+      },
+      "no": {
+        "statement": "[Føler seg verdiløs] Når jeg trenger hjelp, blir jeg flau, som om jeg har mislyktes med de grunnleggende tingene alle andre får til.",
+        "response": "Å trenge hjelp får deg til å krympe, som om selve behovet kunne gjøre deg mindre verdt."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Develop the tired smile without claiming a motive to hide herself. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-nina_04",
@@ -14644,11 +14980,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tired] I smile and keep going because if I stop, people ask if something is wrong and then I have to manage that too.",
-        "response": "As though even the smile has to keep working when you are already worn out."
+        "response": "As though even the smile has to keep working when you are already tired."
       },
       "no": {
         "statement": "[Sliten] Jeg smiler og fortsetter, for hvis jeg stopper, spør folk om noe er galt, og da må jeg håndtere det også.",
-        "response": "Som om også smilet må fortsette å jobbe når du allerede er utslitt."
+        "response": "Som om også smilet må fortsette å jobbe når du allerede er sliten."
       }
     },
     {
@@ -14669,7 +15005,7 @@
       },
       "no": {
         "statement": "[Unnskyldende] Utover kvelden er jeg så sliten at jeg knapt klarer å svare sønnen min, og så beklager jeg fordi han ikke har bedt om en sliten mor.",
-        "response": "Noen få ord til sønnen din når du er så sliten ... og så kommer unnskyldningen for å være sliten også."
+        "response": "Noen få ord til sønnen din, med så lite energi igjen ... og så en unnskyldning for å være sliten også."
       }
     },
     {
@@ -14710,8 +15046,8 @@
         "response": "Late at night, exhausted ... and tomorrow’s messy kitchen is already taking up space."
       },
       "no": {
-        "statement": "[Sliten] Jeg vasker sent på kvelden selv om jeg er helt utslitt, fordi det ødelegger hele morgenen å våkne til et rotete kjøkken.",
-        "response": "Sent på kvelden, utslitt ... og morgendagens rotete kjøkken tar allerede plass."
+        "statement": "[Sliten] Jeg gjør rent sent på natten selv når jeg er utslitt, fordi det ødelegger hele morgenen å våkne til et rotete kjøkken.",
+        "response": "Sent på natten, utslitt ... og morgendagens rotete kjøkken tar allerede plass."
       }
     },
     {
@@ -14752,7 +15088,7 @@
         "response": "Tears in the kitchen, a splash of water on your face ... and then back out again."
       },
       "no": {
-        "statement": "[På gråten] Jeg gråter på kjøkkenet der ingen legger merke til det, skyller ansiktet og går ut igjen.",
+        "statement": "[Med tårer] Jeg gråter på kjøkkenet der ingen kommer til å legge merke til det, skyller ansiktet og går ut igjen.",
         "response": "Tårer på kjøkkenet, vann i ansiktet ... og så ut igjen."
       }
     },
@@ -14773,7 +15109,7 @@
         "response": "He no longer lives there, and still it is as if you are waiting for him to look up and notice how tired you are."
       },
       "no": {
-        "statement": "[Ensom] Jeg venter fortsatt på at eksen min skal legge merke til hvor sliten jeg er, selv om han ikke bor her lenger og sikkert aldri la merke til det.",
+        "statement": "[Ensom] Jeg venter fortsatt på at eksen min skal legge merke til hvor sliten jeg er, selv om han ikke bor her lenger og antakelig aldri la merke til det.",
         "response": "Han bor ikke der lenger, og likevel er det som om du venter på at han skal løfte blikket og se hvor sliten du er."
       }
     },
@@ -14801,6 +15137,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Having no say is influence over how she is seen, not merely no opportunity to utter a word; do not assert an actual privacy breach.",
+      "id": "dp_empathic-evocations_case-aisha_01",
+      "order": 1,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distrustful] You say your notes are private, but if you write that I am unstable, I will not know until it is already out there.",
+        "response": "It is as if the words on that page could travel somewhere you cannot follow, leaving you with no say in how you are seen."
+      },
+      "no": {
+        "statement": "[Mistroisk] Du sier at notatene dine er private, men hvis du skriver at jeg er ustabil, får jeg ikke vite det før det allerede er der ute.",
+        "response": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får være med og påvirke bildet andre får av deg."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Voice both available pulls without supplying a shared survival motive or physical actions. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-aisha_02",
@@ -14815,7 +15172,7 @@
         "response": "Almost in the same breath: “Stay with me” and “Leave me alone” ... and both feel true."
       },
       "no": {
-        "statement": "[Desperat] Jeg kan be noen om å bli og så be dem la meg være i fred i samme samtale, og akkurat da mener jeg begge deler.",
+        "statement": "[Desperat] Jeg kan trygle noen om å bli og så si at de skal la meg være i fred i samme samtale, og akkurat da mener jeg begge deler.",
         "response": "Nesten i samme åndedrag: «Bli hos meg» og «La meg være i fred» ... og begge kjennes sanne."
       }
     },
@@ -14901,7 +15258,7 @@
         "response": "Hearing back may have brought relief. Are you having thoughts of ending your life now?"
       },
       "no": {
-        "statement": "[På vakt, usikker] Forrige uke fikk jeg selvmordstanker da han forsvant, men så tekstet han tilbake, så kanskje jeg har det greit nå og vi ikke trenger å gjøre det til en stor greie.",
+        "statement": "[På vakt, usikker] Forrige uke fikk jeg selvmordstanker da han forsvant, men så sendte han meg en melding tilbake, så kanskje jeg har det greit nå og vi ikke trenger å gjøre det til en stor greie.",
         "response": "Å få svar kan ha gitt lettelse. Har du tanker om å ta livet ditt nå?"
       }
     },
@@ -14944,7 +15301,7 @@
       },
       "no": {
         "statement": "[På gråten] Når noen er milde med meg, gråter jeg før jeg skjønner hvorfor, og så blir jeg flau og vil at de skal slutte å være snille.",
-        "response": "Vennligheten vekker tårer før du vet hvorfor ... så kommer flauheten, og du vil at de skal slutte å være snille."
+        "response": "Mildheten vekker tårer før du vet hvorfor ... så kommer flauheten, og du vil at de skal slutte å møte deg så mildt."
       }
     },
     {
@@ -14985,7 +15342,7 @@
         "response": "The messages are gone, but you still return to the empty place where they were."
       },
       "no": {
-        "statement": "[Flatt, tydelig] Jeg sletter samtalen for å ikke sjekke den. Så åpner jeg den tomme skjermen. Det gjør jeg også.",
+        "statement": "[Flatt, avmålt] Jeg sletter samtalen for å ikke sjekke den. Så åpner jeg den tomme skjermen. Det gjør jeg også.",
         "response": "Meldingene er borte, og likevel vender du tilbake til den samme tomme plassen på skjermen."
       }
     },
@@ -15007,7 +15364,7 @@
       },
       "no": {
         "statement": "[På vakt] Det er greit i dag. Jeg vil ikke venne meg til det. Det er som regel da noe endrer seg.",
-        "response": "Det er greit i dag ... nesten som om du fortsatt følger med på den neste vendingen."
+        "response": "Det er greit i dag ... nesten som om du fortsatt følger med på om noe snart snur igjen."
       }
     },
     {
@@ -15027,7 +15384,7 @@
         "response": "Not the best, and suddenly “ordinary” feels like a long way down."
       },
       "no": {
-        "statement": "[Verdiløs] Hvis jeg ikke er den beste personen i rommet, føler jeg meg vanlig, og vanlig er nesten verre enn å mislykkes.",
+        "statement": "[Føler seg verdiløs] Hvis jeg ikke er best i rommet, føler jeg meg vanlig, og vanlig er nesten verre enn å mislykkes.",
         "response": "Ikke den beste, og plutselig kjennes «vanlig» som et langt fall."
       }
     },
@@ -15069,7 +15426,7 @@
         "response": "The shirt straightened, the voice measured, the record laid out ... almost like putting on a suit of armour in the conversation."
       },
       "no": {
-        "statement": "[Kontrollert] Når jeg føler meg presset opp i et hjørne, retter jeg på skjorta, snakker langsommere og begynner å forklare merittene mine så rommet husker hvem jeg er.",
+        "statement": "[Kontrollert] Når jeg føler meg presset opp i et hjørne, retter jeg på skjorta, snakker langsommere og begynner å forklare merittene mine så folk i rommet husker hvem jeg er.",
         "response": "Du retter på skjorta, senker tempoet i stemmen og legger frem merittene ... nesten som å ta på en rustning i samtalen."
       }
     },
@@ -15111,7 +15468,7 @@
         "response": "The conversation gets personal, and the small screen offers another place for your eyes to go."
       },
       "no": {
-        "statement": "[Unnvikende] I vanskelige samtaler sjekker jeg telefonen når det blir for personlig, og sier til meg selv at jeg bare følger med på ting.",
+        "statement": "[Unnvikende] I vanskelige samtaler sjekker jeg telefonen når det blir for personlig, og sier til meg selv at jeg bare holder oversikten.",
         "response": "Samtalen blir personlig, og den lille skjermen gir blikket et annet sted å gå."
       }
     },
@@ -15218,8 +15575,29 @@
         "response": "The email is ready, and sending it still feels almost like stepping out into full view."
       },
       "no": {
-        "statement": "[Behersket] Jeg har skrevet om e-posten flere ganger. Det er ikke noe galt med den nå. Å sende den gir dem likevel for mye mulighet til å bedømme meg.",
+        "statement": "[Behersket] Jeg har skrevet om e-posten flere ganger. Det er ikke noe galt med den nå. Det virker likevel som om det å sende den gir dem for stor mulighet til å bedømme meg.",
         "response": "E-posten er klar, og likevel kjennes det å sende den nesten som å tre frem i fullt lys."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "The direction describes hopeless feeling, not a hopeless person; retain washed-out colour without claiming all talking is useless.",
+      "id": "dp_empathic-evocations_case-marcus_01",
+      "order": 1,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hopeless] Most days I go through the motions, show up where I am supposed to, and still do not see the point of talking about it.",
+        "response": "It sounds like moving through a day with all the colour washed out, and talking feels like more effort with nowhere to go."
+      },
+      "no": {
+        "statement": "[Kjenner håpløshet] De fleste dager går jeg bare gjennom rutinene, møter opp der jeg skal, og ser fortsatt ikke poenget med å snakke om det.",
+        "response": "Det høres ut som å komme seg gjennom en dag der alle fargene er borte, og praten kjennes som enda en anstrengelse som ikke fører noe sted."
       }
     },
     {
@@ -15260,8 +15638,8 @@
         "response": "Almost as if that old rule still speaks like an order: “Feelings get people killed.”"
       },
       "no": {
-        "statement": "[Macho] I avdelingen kunne følelser koste liv, så jeg lærte å ikke ha dem, og jeg vet fortsatt ikke hva godt de skal gjøre.",
-        "response": "Nesten som om den gamle regelen fortsatt lyder som en ordre: «Følelser kan koste liv.»"
+        "statement": "[Macho] I avdelingen fikk følelser folk drept, så jeg lærte å ikke ha dem, og jeg vet fortsatt ikke hva godt de skal gjøre.",
+        "response": "Nesten som om den gamle regelen fortsatt lyder som en ordre: «Følelser får folk drept.»"
       }
     },
     {
@@ -15325,7 +15703,7 @@
         "response": "Dimmer light, softer edges ... as if the room is not so exposed."
       },
       "no": {
-        "statement": "[Flatt] Jeg holder lyset dempet hjemme fordi sterkt lys plager meg og får stedet til å kjennes for eksponert.",
+        "statement": "[Flatt] Jeg holder lyset dempet hjemme fordi sterkt lys plager meg og får det til å kjennes som om rommet ligger for åpent.",
         "response": "Dempet lys, mykere kanter ... som om rommet ikke ligger så åpent."
       }
     },
@@ -15346,8 +15724,8 @@
         "response": "As if one knock can tip the whole moment off balance, before you know who is there."
       },
       "no": {
-        "statement": "[Lav stemme] Hvis noen banker på uventet, blir jeg satt helt ut, selv om det viser seg å være en nabo som har gått feil.",
-        "response": "Som om én banking kan sette hele øyeblikket ut av balanse, før du vet hvem som står der."
+        "statement": "[Lav stemme] Hvis noen banker på uventet, blir jeg fort satt ut, selv om det viser seg å være en nabo som har gått feil.",
+        "response": "Som om et bank på døra kan vippe hele øyeblikket ut av balanse, før du vet hvem som står der."
       }
     },
     {
@@ -15388,7 +15766,7 @@
         "response": "In the car a little longer ... before the apartment, where there is nothing to do but be there."
       },
       "no": {
-        "statement": "[Flatt] Noen kvelder sitter jeg i bilen før jeg går opp, fordi når jeg først åpner leilighetsdøra, er det ingenting å gjøre annet enn å være der.",
+        "statement": "[Flatt] Noen netter sitter jeg i bilen før jeg går opp, fordi når jeg først åpner leilighetsdøra, er det ingenting å gjøre annet enn å være der.",
         "response": "En liten stund til i bilen ... før leiligheten der det ikke er noe å gjøre, annet enn å være der."
       }
     },
@@ -15416,6 +15794,153 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the tentative familiar-writing/drawer image natural while leaving what it brings close unnamed.",
+      "id": "dp_empathic-evocations_case-marcus_12",
+      "order": 12,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded] I recognised the handwriting on the envelope. Put it in a drawer. Haven't opened it. Don't want it in sight either.",
+        "response": "That familiar writing seems to bring something close enough that you need a drawer between you and it."
+      },
+      "no": {
+        "statement": "[På vakt] Jeg kjente igjen håndskriften på konvolutten. La den i en skuff. Har ikke åpnet den. Vil ikke se den heller.",
+        "response": "Det er som om den kjente håndskriften bringer noe så nær at du trenger en skuff mellom deg og det."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Retain a tentative empty-place image and use a natural check of experiential fit.",
+      "id": "dp_empathic-evocations_case-arne_easy_01",
+      "order": 1,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] I make coffee. One cup now. That’s how mornings go.",
+        "response": "Almost as though the morning still sets a place for two, and you meet the empty one. Does that capture it?"
+      },
+      "no": {
+        "statement": "[Flatt] Jeg lager kaffe. Én kopp nå. Sånn er morgenene.",
+        "response": "Nesten som om morgenen fortsatt dekker til to, og du møter den tomme plassen. Treffer det noe av opplevelsen?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Calling her over is more than calling her name; the moment has nowhere to go, not a literal person to walk to.",
+      "id": "dp_empathic-evocations_case-arne_easy_02",
+      "order": 2,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] There’s nobody to show the repaired gate to. Just a gate that works.",
+        "response": "The job is finished, but the little moment of calling her over has nowhere to go. Is it like that?"
+      },
+      "no": {
+        "statement": "[Fjernt] Det er ingen å vise den reparerte porten til. Bare en port som virker.",
+        "response": "Jobben er ferdig, men det lille øyeblikket med å rope henne bort for å se, har ikke noe sted å ta veien. Er det sånn?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Keep the waiting personification, not just the cupboards standing in place.",
+      "id": "dp_empathic-evocations_case-arne_easy_03",
+      "order": 3,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Matter-of-fact] Her side of the wardrobe is still full. Mine hasn’t changed either.",
+        "response": "Two sides still waiting there, though only one person gets dressed. What is that like for you?"
+      },
+      "no": {
+        "statement": "[Saklig] Hennes side av skapet er fortsatt full. Min har heller ikke endret seg.",
+        "response": "To sider som fortsatt venter der, selv om bare én kler på seg. Hvordan er det for deg?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make neat/untouched and fit checking natural without asserting that the bed must symbolize the entire loss.",
+      "id": "dp_empathic-evocations_case-arne_easy_06",
+      "order": 6,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] The bed is easier to make. Half of it isn’t used.",
+        "response": "That neat, untouched half can say she’s missing without any words. Is that close to your experience?"
+      },
+      "no": {
+        "statement": "[Flatt] Sengen er enklere å re opp. Halvparten brukes ikke.",
+        "response": "Den ryddige, urørte halvdelen kan si at hun mangler, helt uten ord. Er det i nærheten av det du opplever?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the fleeting familiar-sound image speakable and keep almost rather than a claimed presence.",
+      "id": "dp_empathic-evocations_case-arne_easy_07",
+      "order": 7,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Matter-of-fact] I listen for her when a floorboard creaks. Then I remember.",
+        "response": "For a second, the familiar sound almost brings her into the next room. Then the quiet returns. Does that fit?"
+      },
+      "no": {
+        "statement": "[Saklig] Jeg lytter etter henne når en gulvplanke knirker. Så husker jeg.",
+        "response": "Et øyeblikk er det nesten som den kjente lyden får henne inn i rommet ved siden av. Så kommer stillheten tilbake. Passer det?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make keeping a place and the offered benefit natural, not a literal ownership claim.",
+      "id": "dp_empathic-evocations_case-arne_easy_08",
+      "order": 8,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I keep the photograph where I can see it from the chair.",
+        "response": "A familiar face keeping a place in the room with you. Is that what having it there offers?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg har bildet der jeg kan se det fra stolen.",
+        "response": "Et kjent ansikt som fortsatt har en plass i rommet sammen med deg. Er det noe av det bildet gir deg?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Retain the offered time image but remove an unreported afternoon. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-arne_easy_09",
@@ -15431,7 +15956,7 @@
       },
       "no": {
         "statement": "[Flatt] På verkstedet glemte jeg å se på klokken. Før så jeg på den hele tiden.",
-        "response": "På verkstedet slapp klokken taket en stund. Hvordan er det å si det sånn?"
+        "response": "På verkstedet mistet klokken litt av taket på deg en stund. Hvordan er det å si det sånn?"
       }
     },
     {
@@ -15451,7 +15976,7 @@
         "response": "Sunday stretches out, with the clock marking the distance to dinner."
       },
       "no": {
-        "statement": "[Fjernt] Søndagene er lange. Jeg ser på klokken til middag.",
+        "statement": "[Fjernt] Søndagene er lange. Jeg ser på klokken frem til middag.",
         "response": "Søndagen strekker seg ut, mens klokken måler avstanden til middagen."
       }
     },
@@ -15479,6 +16004,48 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Guilt is a felt reaction, not a statement of actual fault; retain the peace-at-the-door image.",
+      "id": "dp_empathic-evocations_case-arne_moderate_01",
+      "order": 13,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] A quiet breakfast. Nice, objectively. Then the guilt starts.",
+        "response": "Almost as though a small bit of peace is allowed in, then stopped at the door. Does that capture anything?"
+      },
+      "no": {
+        "statement": "[Fjernt] En stille frokost. Hyggelig, objektivt sett. Så begynner skyldfølelsen.",
+        "response": "Nesten som om litt fred slipper inn og så blir stoppet i døra. Treffer det noe av opplevelsen?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Off duty is a caregiving-watch metaphor; make it natural while keeping being her husband distinct from the ended watch.",
+      "id": "dp_empathic-evocations_case-arne_moderate_02",
+      "order": 14,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] I’m off duty now. Strange phrase for your wife, but there it is.",
+        "response": "The watch has ended, while being her husband hasn’t simply ended inside you. Is that close?"
+      },
+      "no": {
+        "statement": "[Flatt] Jeg er ikke på vakt lenger. Rart uttrykk om kona si, men sånn er det.",
+        "response": "Vakten er over, men det å være mannen hennes tar ikke bare slutt inni deg. Er det omtrent sånn?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Offer the stated noise/quiet contrast without adding voices or nobody answering him. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-arne_moderate_03",
@@ -15494,7 +16061,49 @@
       },
       "no": {
         "statement": "[Saklig] Verkstedet bråker. Hjemmet gjør ikke det. Det er forskjellen.",
-        "response": "Lyden fra verkstedet blir borte, og stillheten hjemme ser ut til å fylle rommet."
+        "response": "Lyden fra verkstedet blir borte ... som om stillheten hjemme fyller rommet."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make room to live a natural image, retaining the offered possibility of keeping something of her nearby and allowing correction.",
+      "id": "dp_empathic-evocations_case-arne_moderate_04",
+      "order": 16,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I keep her coat, but move my own things around it.",
+        "response": "You’re making room to live around something of her you want nearby. Does that image fit?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg beholder kåpen hennes, men flytter mine egne ting rundt den.",
+        "response": "Du lager plass til ditt eget liv rundt noe av henne du vil ha i nærheten. Passer det bildet?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Other parts does not mean all the rest; preserve the handed-over polished story.",
+      "id": "dp_empathic-evocations_case-arne_moderate_05",
+      "order": 17,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] I tell the good story about her. People like that one.",
+        "response": "Almost a polished story you can hand over, while other parts stay with you. Is that how it feels?"
+      },
+      "no": {
+        "statement": "[Flatt] Jeg forteller den gode historien om henne. Folk liker den.",
+        "response": "Nesten en polert historie du kan gi videre, mens andre deler blir hos deg. Er det sånn det kjennes?"
       }
     },
     {
@@ -15514,8 +16123,29 @@
         "response": "Emma visits, you have tea ... and the face you put on says, “I’m managing.”"
       },
       "no": {
-        "statement": "[Tørt] Emma kommer. Jeg tar på meg ansiktet til en som klarer seg. Vi drikker te.",
+        "statement": "[Tørt] Emma kommer. Jeg tar på meg et ansikt som sier at jeg klarer meg. Vi drikker te.",
         "response": "Emma kommer, dere drikker te ... og ansiktet du tar på, sier: «Jeg klarer meg.»"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Keep laughter and felt guilt coexisting rather than actual blame; make the optional shadow-image fit check idiomatic.",
+      "id": "dp_empathic-evocations_case-arne_moderate_07",
+      "order": 19,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] The laugh was there, the guilt was there. A busy afternoon.",
+        "response": "Enjoyment with a shadow arriving beside it. Is “shadow” close, or does another image fit better?"
+      },
+      "no": {
+        "statement": "[Fjernt] Latteren var der, skyldfølelsen var der. En travel ettermiddag.",
+        "response": "Glede med en skygge som kommer ved siden av. Treffer «skygge», eller passer et annet bilde bedre?"
       }
     },
     {
@@ -15532,11 +16162,32 @@
       "riskFlags": [],
       "en": {
         "statement": "[Flatly] I sleep now. The house doesn’t need me awake.",
-        "response": "You can sleep now ... a quiet house that no longer needs you awake."
+        "response": "You sleep now ... a quiet house that no longer needs you awake."
       },
       "no": {
         "statement": "[Flatt] Jeg sover nå. Huset trenger ikke at jeg er våken.",
-        "response": "Du kan sove nå ... et stille hus som ikke lenger trenger at du er våken."
+        "response": "Du sover nå ... et stille hus som ikke lenger trenger at du er våken."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Hold onto need not mean a literal object in the hands; retain the tentative days-shape image.",
+      "id": "dp_empathic-evocations_case-arne_moderate_09",
+      "order": 21,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Matter-of-fact] There’s a list of unfinished jobs. Nothing urgent. I read it anyway.",
+        "response": "Almost something to hold onto when the day has lost its familiar shape. Does that come close?"
+      },
+      "no": {
+        "statement": "[Saklig] Jeg har en liste over uferdige jobber. Ingen haster. Jeg leser den likevel.",
+        "response": "Nesten noe å holde fast ved når dagen har mistet sin kjente form. Er det i nærheten av det du opplever?"
       }
     },
     {
@@ -15640,8 +16291,29 @@
         "response": "Then we will leave “waves of grief” aside. We can stay with the ordinary words that fit for you."
       },
       "no": {
-        "statement": "[Oppmerksom] Ingen «sorgbølger», takk. Det er mer vanlig enn det.",
+        "statement": "[På vakt] Ingen «sorgbølger», takk. Det er mer hverdagslig enn det.",
         "response": "Da lar vi «sorgbølger» ligge. Vi kan bli ved de vanlige ordene som passer for deg."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Standing back is holding distance, not being left behind. Keep the client free to distinguish their own leave-the-room image.",
+      "id": "dp_empathic-evocations_case-arne_hard_04",
+      "order": 28,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I tell a cheerful story and feel myself leave the room a little.",
+        "response": "Almost as if the story is present while part of you stands back. Does that fit, or is “leave” different?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg forteller en glad historie og kjenner at jeg forlater rommet litt.",
+        "response": "Nesten som om historien er til stede mens en del av deg holder seg litt på avstand. Passer det, eller blir det annerledes enn å «forlate rommet»?"
       }
     },
     {
@@ -15668,6 +16340,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Preserve the recipe/conversation image and reply having nowhere to reach her, with a genuine fit check.",
+      "id": "dp_empathic-evocations_case-arne_hard_06",
+      "order": 30,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] Her recipe looks like a conversation I can’t finish.",
+        "response": "A line from her still on the page, with your reply having nowhere to reach her. Is that close to your image?"
+      },
+      "no": {
+        "statement": "[Flatt] Oppskriften hennes ser ut som en samtale jeg ikke kan fullføre.",
+        "response": "En linje fra henne står fortsatt på arket, men svaret ditt har ingen vei frem til henne. Er det i nærheten av bildet ditt?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Stay with his key/lock image instead of substituting an abstract explanation of grief. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-arne_hard_07",
@@ -15684,6 +16377,48 @@
       "no": {
         "statement": "[Fjernt] Den gode dagen passer ikke. Som en nøkkel til den gamle låsen.",
         "response": "Den gode dagen ... en nøkkel som ikke passer i den gamle låsen."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Keep guarded delivery and the refusal to recreate last days; the optional detail stays only with laughter.",
+      "id": "dp_empathic-evocations_case-arne_hard_08",
+      "order": 32,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Watchful] I can picture her laughing. I won’t recreate her last days for you.",
+        "response": "We can stay with the laugh only. Is there one ordinary detail of it you want to bring close?"
+      },
+      "no": {
+        "statement": "[På vakt] Jeg kan se for meg at hun ler. Jeg gjenskaper ikke de siste dagene hennes for deg.",
+        "response": "Vi kan holde oss til latteren. Er det én hverdagslig detalj ved den du vil hente frem?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Retain a hypothetical unfamiliar hallway rather than declaring what putting the coat away will mean.",
+      "id": "dp_empathic-evocations_case-arne_hard_09",
+      "order": 33,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] I can put the coat away. It’s the hallway afterward I can’t picture.",
+        "response": "Perhaps the changed hallway feels like stepping into something not yet familiar. Does that capture anything?"
+      },
+      "no": {
+        "statement": "[Flatt] Jeg kan legge bort kåpen. Det er gangen etterpå jeg ikke kan se for meg.",
+        "response": "Kanskje den endrede gangen kjennes som å gå inn i noe som ennå ikke er kjent. Treffer det noe av opplevelsen?"
       }
     },
     {
@@ -15710,6 +16445,48 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the space-in-conversation image natural and leave company distinct from the mere number of visitors.",
+      "id": "dp_empathic-evocations_case-arne_hard_11",
+      "order": 35,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dryly] Visitors fill the room. They don’t always fill the lonely part.",
+        "response": "People all around, with a space in the conversation where you’re still missing company. Is that near it?"
+      },
+      "no": {
+        "statement": "[Tørt] Besøk fyller rommet. De fyller ikke alltid den ensomme delen.",
+        "response": "Folk rundt deg, men et sted i samtalen savner du fortsatt selskap. Er det omtrent sånn?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Remove the redundant still-continues calque while retaining the tentative pencil/picture contrast.",
+      "id": "dp_empathic-evocations_case-mia_easy_01",
+      "order": 1,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] The drawing is unfinished. That’s the situation.",
+        "response": "Is it like the pencil stops while the picture you want to make is still going?"
+      },
+      "no": {
+        "statement": "[Fjernt] Tegningen er uferdig. Sånn er situasjonen.",
+        "response": "Er det som om blyanten stanser, mens bildet du vil lage, fortsetter?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Bring repetition alive without deciding that every question is disbelief. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-mia_easy_03",
@@ -15726,6 +16503,27 @@
       "no": {
         "statement": "[Saklig] Jeg må forklare utmattelsen på nytt hver gang.",
         "response": "Hele forklaringen, tilbake til første side igjen ... hver gang."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-mia_easy_04",
+      "order": 4,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] My good day is the one they remember.",
+        "response": "Is that one day becoming the whole picture they have of you?"
+      },
+      "no": {
+        "statement": "[Fjernt] Det er den gode dagen min de husker.",
+        "response": "Blir den ene dagen hele bildet de har av deg?"
       }
     },
     {
@@ -15752,6 +16550,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Gets ahead of me is help pre-empting her, not merely being physically in front; retain an optional decision/answer image.",
+      "id": "dp_empathic-evocations_case-mia_easy_06",
+      "order": 6,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] Alex’s help gets ahead of me.",
+        "response": "Is it like he reaches the answer while you’re still deciding what you want?"
+      },
+      "no": {
+        "statement": "[Flatt] Hjelpen fra Alex kommer meg i forkjøpet.",
+        "response": "Er det som om han har svaret klart mens du fortsatt bestemmer deg for hva du vil?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Reflect a changed part of a valued role rather than declare loss of the entire role. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-mia_easy_07",
@@ -15766,8 +16585,29 @@
         "response": "Once the whole tour ... now just a part of it."
       },
       "no": {
-        "statement": "[På avstand] Før holdt jeg hele omvisningen. Nå holder jeg en del.",
+        "statement": "[Fjernt] Før holdt jeg hele omvisningen. Nå holder jeg en del.",
         "response": "Før hele omvisningen ... nå bare en del av den."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Left the chair need not mean he actively placed it in that moment; keep the possible thought-for-her-place image tentative.",
+      "id": "dp_empathic-evocations_case-mia_easy_08",
+      "order": 8,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Matter-of-fact] Sam left the chair where I needed it.",
+        "response": "Is it a small sign that your place in the room has been thought about?"
+      },
+      "no": {
+        "statement": "[Saklig] Sam lot stolen stå der jeg trengte den.",
+        "response": "Er det et lite tegn på at noen har tenkt på plassen din i rommet?"
       }
     },
     {
@@ -15787,7 +16627,7 @@
         "response": "The visit cancelled ... and a whole empty afternoon opening up."
       },
       "no": {
-        "statement": "[På avstand] Jeg avlyser besøket, og ettermiddagen er tom.",
+        "statement": "[Fjernt] Jeg avlyser besøket, og ettermiddagen er tom.",
         "response": "Besøket er avlyst ... og en hel tom ettermiddag ligger foran deg."
       }
     },
@@ -15829,8 +16669,71 @@
         "response": "Is it like your voice found room in that moment?"
       },
       "no": {
-        "statement": "[På avstand] Da jeg snakket om maleriet, stoppet de og lyttet.",
+        "statement": "[Fjernt] Da jeg snakket om maleriet, stoppet de opp og lyttet.",
         "response": "Er det som om stemmen din fikk rom i det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the helpful-action/running-behind image speakable and getting cross an irritated feeling rather than a sulky judgment.",
+      "id": "dp_empathic-evocations_case-mia_moderate_01",
+      "order": 13,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] Alex does the helpful thing. I’m somewhere behind it, getting cross.",
+        "response": "Is it like the task moves forward while your chance to choose gets left behind?"
+      },
+      "no": {
+        "statement": "[Fjernt] Alex gjør det som skal være til hjelp. Jeg henger et sted etter og blir irritert.",
+        "response": "Er det som om oppgaven går videre mens muligheten din til å velge blir liggende igjen?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Keep room as usable space/capacity while recognizing the lost part of working life; no benefit has to cancel the loss.",
+      "id": "dp_empathic-evocations_case-mia_moderate_03",
+      "order": 15,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Practical] Three days leaves more room, but less of my old working life.",
+        "response": "Is that extra space also showing you the part of work you miss?"
+      },
+      "no": {
+        "statement": "[Praktisk] Tre dager gir mer rom, men mindre av det gamle arbeidslivet mitt.",
+        "response": "Viser den ekstra plassen deg også den delen av jobben du savner?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-mia_moderate_04",
+      "order": 16,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I say “fine” and the conversation closes. Convenient, I suppose.",
+        "response": "Does “fine” act like closing a door before anyone sees the difficult part?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg sier «greit», og samtalen lukkes. Praktisk, antar jeg.",
+        "response": "Blir «greit» som å lukke en dør før noen ser den vanskelige delen?"
       }
     },
     {
@@ -15850,8 +16753,134 @@
         "response": "The drawing stopped, and still the pencil stayed beside you ... almost as if it was not quite put away."
       },
       "no": {
-        "statement": "[Lavt] Jeg lot blyanten ligge ved siden av meg etter at jeg stoppet.",
-        "response": "Tegningen stoppet, og likevel lå blyanten der ved siden av deg ... nesten som om den ikke helt var lagt bort."
+        "statement": "[Lavt] Jeg lot blyanten ligge ved siden av meg, selv etter at jeg hadde stoppet.",
+        "response": "Du sluttet å tegne, men blyanten ble liggende ved siden av deg ... nesten som om den ikke helt var lagt bort."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-mia_moderate_07",
+      "order": 19,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] There’s help everywhere and not much room for me in it.",
+        "response": "Is it like the room fills with solutions before your own voice has somewhere to sit?"
+      },
+      "no": {
+        "statement": "[Fjernt] Det er hjelp overalt og lite plass til meg i den.",
+        "response": "Er det som om rommet fylles med løsninger før stemmen din får en plass?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the offered real-place image native, tied to the actual choice of music rather than an abstract job holding a place.",
+      "id": "dp_empathic-evocations_case-mia_moderate_08",
+      "order": 20,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] I chose the music. That was my little job.",
+        "response": "When you picture choosing it, does that “little job” hold a real place for you?"
+      },
+      "no": {
+        "statement": "[Flatt] Jeg valgte musikken. Det var min lille jobb.",
+        "response": "Når du ser for deg at du valgte musikken, var det en ordentlig plass for deg i den «lille jobben»?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-mia_moderate_09",
+      "order": 21,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I’m proud of the tour. Also watching the clock the whole time.",
+        "response": "Does the clock sit beside the pride, reminding you that your energy has an end?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg er stolt av omvisningen. Ser også på klokken hele tiden.",
+        "response": "Er klokken der ved siden av stoltheten og minner deg om at kreftene har en grense?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the list leaving out being sisters natural; the conjecture is a question, not a required emotional interpretation.",
+      "id": "dp_empathic-evocations_case-mia_moderate_11",
+      "order": 23,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] Ella’s visit becomes a list of things she can do.",
+        "response": "Is the list leaving out the part where you just get to be sisters?"
+      },
+      "no": {
+        "statement": "[Flatt] Besøket til Ella blir en liste over ting hun kan gjøre.",
+        "response": "Mangler det å bare få være søstre på listen?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Supplied for you means others answering for her; make the pause/answer image clear and speakable.",
+      "id": "dp_empathic-evocations_case-mia_moderate_12",
+      "order": 24,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] Sam waited for my answer. It felt like an unusual amount of time.",
+        "response": "Was that pause a space where your answer could arrive, instead of being supplied for you?"
+      },
+      "no": {
+        "statement": "[Fjernt] Sam ventet på svaret mitt. Det kjentes uvanlig lenge.",
+        "response": "Var den pausen et rom der ditt eget svar kunne komme, i stedet for at noen andre svarte for deg?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-mia_hard_01",
+      "order": 25,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I’m consulted after the practical arrangements are settled. That’s apparently choice.",
+        "response": "Is it like being handed a place in a picture that was drawn before you arrived?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg blir spurt etter at det praktiske er bestemt. Det er visst valgfrihet.",
+        "response": "Er det som å bli gitt en plass i et bilde som ble tegnet før du kom?"
       }
     },
     {
@@ -15871,8 +16900,92 @@
         "response": "You can leave, and leaving costs you something. “Trapped” missed that."
       },
       "no": {
-        "statement": "[Retter, på avstand] Ikke fanget. Jeg kan gå fra møtet. Jeg mister noe hvis jeg gjør det.",
+        "statement": "[Korrigerer, fjern] Ikke fanget. Jeg kan gå fra møtet. Jeg mister noe hvis jeg gjør det.",
         "response": "Du kan gå, og det koster deg noe å gå. «Fanget» traff ikke det."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Keep the hypothetical clock-in-view image without the stiff literal synlig phrasing.",
+      "id": "dp_empathic-evocations_case-mia_hard_05",
+      "order": 29,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] Everyone relaxed on my good day. I had to keep watching the time.",
+        "response": "Is it like they could put the clock away while yours still had to stay in view?"
+      },
+      "no": {
+        "statement": "[Fjernt] Alle slappet av på den gode dagen min. Jeg måtte fortsatt følge med på tiden.",
+        "response": "Er det som om de kunne legge bort klokken, mens du fortsatt måtte ha din foran deg?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Use a natural check of matching pace/choosing the route, without turning help into deciding for her.",
+      "id": "dp_empathic-evocations_case-mia_hard_06",
+      "order": 30,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Matter-of-fact] I want help at my side, not moving out ahead of me.",
+        "response": "“At my side” sounds like someone matching your pace rather than choosing the route. Is that close?"
+      },
+      "no": {
+        "statement": "[Saklig] Jeg vil ha hjelp ved siden av meg, ikke foran meg.",
+        "response": "«Ved siden av» høres ut som at noen følger tempoet ditt heller enn velger ruten. Er det omtrent sånn?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the physically-fitting tour versus lost loved work contrast natural; keep it an offered image, not a recovered-capacity claim.",
+      "id": "dp_empathic-evocations_case-mia_hard_07",
+      "order": 31,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] The shorter tour has space for my body. Less space for the bits I loved.",
+        "response": "Does that version hold you physically, while leaving some loved parts of the work outside it?"
+      },
+      "no": {
+        "statement": "[Flatt] Den kortere omvisningen har plass til kroppen min. Mindre plass til delene jeg var glad i.",
+        "response": "Gir den versjonen plass til kroppen din, mens noen av delene av arbeidet du var glad i, blir stående utenfor?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-mia_hard_08",
+      "order": 32,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] When Ella visits, our old conversations get crowded out by things to do.",
+        "response": "Is it like there’s less room at the table for just the two of you?"
+      },
+      "no": {
+        "statement": "[Fjernt] Når Ella kommer, blir de gamle samtalene fortrengt av ting som må gjøres.",
+        "response": "Er det som om det er mindre plass ved bordet til bare dere to?"
       }
     },
     {
@@ -15899,6 +17012,90 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-mia_hard_11",
+      "order": 35,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I had an ordinary conversation about art. That’s why I remember it.",
+        "response": "Was there a moment where you could be in the conversation without the illness introducing you?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg hadde en vanlig samtale om kunst. Derfor husker jeg den.",
+        "response": "Var det et øyeblikk der du kunne være i samtalen uten at sykdommen presenterte deg?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make filling her answer-space everyday Norwegian while retaining others actual intervention.",
+      "id": "dp_empathic-evocations_case-mia_hard_12",
+      "order": 36,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] My own answer takes time. Someone usually puts an answer in that space.",
+        "response": "Is it like the pause gets filled before your words have a chance to arrive?"
+      },
+      "no": {
+        "statement": "[Flatt] Mitt eget svar tar tid. Vanligvis fyller noen andre den pausen med et svar.",
+        "response": "Er det som om pausen blir fylt før ordene dine rekker å komme?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Design is utformingen, not necessarily drawings; preserve her exclusion from presenting her own work.",
+      "id": "dp_empathic-evocations_case-nora_easy_01",
+      "order": 1,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] They wanted the design, just not me presenting it.",
+        "response": "Is it like your work could enter the room while you were kept at the door?"
+      },
+      "no": {
+        "statement": "[Fjernt] De ville ha utformingen, bare ikke at jeg presenterte den.",
+        "response": "Er det som om arbeidet ditt fikk komme inn i rommet mens du ble holdt ved døren?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-nora_easy_03",
+      "order": 3,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] Max’s words take up the space before mine arrive.",
+        "response": "Is it like the pause for your answer gets filled before you can use it?"
+      },
+      "no": {
+        "statement": "[Fjernt] Ordene til Max fyller rommet før mine kommer.",
+        "response": "Er det som om pausen til svaret ditt fylles før du får brukt den?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Keep the visible relationship to the drawings without inventing a desk or prescribing the meaning of distance. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-nora_easy_05",
@@ -15920,6 +17117,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the imposed introduction order natural without changing her parents origin into her own or denying her occupation.",
+      "id": "dp_empathic-evocations_case-nora_easy_06",
+      "order": 6,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I’m introduced by where my parents came from before what I do.",
+        "response": "Is it like the first page of your introduction is being written for you?"
+      },
+      "no": {
+        "statement": "[Fjernt] Når folk presenterer meg, sier de hvor foreldrene mine kom fra før de sier hva jeg driver med.",
+        "response": "Er det som om første side av presentasjonen din blir skrevet for deg?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Develop her own carrying image without asserting why there was no room at work. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-nora_easy_07",
@@ -15934,8 +17152,113 @@
         "response": "You hold the meeting together ... and carry the feeling home with you."
       },
       "no": {
-        "statement": "[Flatt] Jeg holdt møtet i gang og tok følelsen med hjem.",
-        "response": "Du holder møtet i gang ... og bærer følelsen med deg hjem."
+        "statement": "[Flatt] Jeg fikk møtet til å henge sammen og tok følelsen med hjem.",
+        "response": "Du får møtet til å henge sammen ... og bærer følelsen med deg hjem."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make arranging a neat account natural, retaining the room for a messy version rather than requiring one.",
+      "id": "dp_empathic-evocations_case-nora_easy_08",
+      "order": 8,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] Lina listened. I didn’t have to arrange the story neatly.",
+        "response": "Was there room to put down the messy version with her?"
+      },
+      "no": {
+        "statement": "[Fjernt] Lina lyttet. Jeg trengte ikke gjøre historien så ryddig.",
+        "response": "Var det plass til å legge frem den rotete versjonen hos henne?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Design remains broader than drawings, with the offered place/voice image rather than deciding her next action.",
+      "id": "dp_empathic-evocations_case-nora_easy_11",
+      "order": 11,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I want my own voice in the room.",
+        "response": "When you picture speaking about the design, is that the place you want back?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg vil ha min egen stemme i rommet.",
+        "response": "Når du ser for deg å snakke om utformingen, er det den plassen du vil ha tilbake?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make the parallel work/belonging explanation native; do not treat explaining belonging as a legitimate requirement.",
+      "id": "dp_empathic-evocations_case-nora_moderate_01",
+      "order": 13,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I have a portfolio and an explanation of belonging. Both come to the meeting.",
+        "response": "Is it like carrying two sets of papers when you only wanted to discuss the design?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg har en portefølje og en forklaring på hvorfor jeg hører til. Begge blir med på møtet.",
+        "response": "Er det som å bære to sett papirer når du bare ville snakke om utformingen?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Cope is takle rather than a mastery outcome; preserve praise/applause as crowding attention to her work.",
+      "id": "dp_empathic-evocations_case-nora_moderate_02",
+      "order": 14,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] They applaud how I cope. The work gets less attention.",
+        "response": "Is the applause standing in front of the work you wanted them to see?"
+      },
+      "no": {
+        "statement": "[Flatt] De roser hvordan jeg takler det. Arbeidet får mindre oppmerksomhet.",
+        "response": "Står applausen foran arbeidet du ville at de skulle se?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-nora_moderate_03",
+      "order": 15,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] “Norway” opens the next question instead of closing the first.",
+        "response": "Does it feel like the doorway moves each time you reach it?"
+      },
+      "no": {
+        "statement": "[Fjernt] «Norge» åpner neste spørsmål i stedet for å avslutte det første.",
+        "response": "Kjennes det som om døråpningen flyttes hver gang du når den?"
       }
     },
     {
@@ -15962,6 +17285,27 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Crowd out is fortrenge, not necessarily an active shove. Mirror the exact localized client phrase and keep wanted support distinct from its impact.",
+      "id": "dp_empathic-evocations_case-nora_moderate_05",
+      "order": 17,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] Max’s help can crowd me out. That’s my phrase.",
+        "response": "“Crowd me out” sounds like less space for you inside the very support you want. Is that close?"
+      },
+      "no": {
+        "statement": "[Lavt] Hjelpen fra Max kan fortrenge meg. Det er mitt uttrykk.",
+        "response": "«Fortrenge meg» ... som om det blir mindre plass til deg i nettopp den støtten du ønsker. Er det omtrent sånn?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Offer the burden of preparation without labeling every explanation a defense. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-nora_moderate_06",
@@ -15976,8 +17320,50 @@
         "response": "Is it like sitting in this conversation with the next explanation already beside you?"
       },
       "no": {
-        "statement": "[På avstand] Jeg forbereder stadig neste forklaring.",
+        "statement": "[Fjernt] Jeg forbereder alltid den neste forklaringen.",
         "response": "Er det som å sitte i denne samtalen med neste forklaring allerede ved siden av deg?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Line everything up is ordering the account, not literally placing things in a row; make putting down its pieces speakable.",
+      "id": "dp_empathic-evocations_case-nora_moderate_07",
+      "order": 19,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] Lina heard the story without making me line everything up.",
+        "response": "Did it give you somewhere to put the pieces down without arranging them first?"
+      },
+      "no": {
+        "statement": "[Flatt] Lina hørte historien uten å få meg til å ordne alt først.",
+        "response": "Ga det deg et sted å legge fra deg delene, uten å måtte ordne dem først?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-nora_moderate_08",
+      "order": 20,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I’ve become the person they ask about diversity before architecture.",
+        "response": "Is one part of your introduction being enlarged until the architect is hard to see?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg har blitt den de spør om mangfold før arkitektur.",
+        "response": "Blir én del av presentasjonen så stor at arkitekten er vanskelig å se?"
       }
     },
     {
@@ -15997,8 +17383,8 @@
         "response": "A cost on each road ... whether you stay or leave."
       },
       "no": {
-        "statement": "[Lavt] Jeg kan bli, med en kostnad. Jeg kan gå, med en kostnad.",
-        "response": "En kostnad på hver vei ... enten du blir eller går."
+        "statement": "[Lavt] Jeg kan bli, men det har en pris. Jeg kan gå, men det har også en pris.",
+        "response": "Begge veiene har en pris ... enten du blir eller går."
       }
     },
     {
@@ -16018,8 +17404,50 @@
         "response": "An ordinary evening ... almost a place you had forgotten could be yours."
       },
       "no": {
-        "statement": "[På avstand] En vanlig kveld kjentes som en plass jeg hadde glemt at jeg kunne ha.",
+        "statement": "[Fjernt] En vanlig kveld kjentes som en plass jeg hadde glemt at jeg kunne ha.",
         "response": "En vanlig kveld ... nesten som et sted du hadde glemt kunne være ditt."
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Make words needing to be heard unambiguous; it is not her needing to hear someone elses words.",
+      "id": "dp_empathic-evocations_case-nora_moderate_12",
+      "order": 24,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I have a voice, and an acceptable version of that voice for meetings.",
+        "response": "Is the meeting version leaving out some words you still need heard?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg har en stemme og en akseptabel utgave av den til møter.",
+        "response": "Er det noen ord møteutgaven utelater, som du fortsatt trenger at andre hører?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-nora_hard_01",
+      "order": 25,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] My work is on the table. My place at the table becomes the discussion.",
+        "response": "Is it like the drawings wait while you have to justify the chair you’re sitting in?"
+      },
+      "no": {
+        "statement": "[Fjernt] Arbeidet ligger på bordet. Plassen min ved bordet blir diskusjonen.",
+        "response": "Er det som om tegningene venter mens du må forsvare stolen du sitter på?"
       }
     },
     {
@@ -16039,8 +17467,8 @@
         "response": "Not between cultures. You want this job, and you want this treatment to stop."
       },
       "no": {
-        "statement": "[Retter, på avstand] Ikke mellom kulturer. Mellom å ville ha jobben og ikke ville ha denne behandlingen.",
-        "response": "Ikke mellom kulturer. Du vil ha denne jobben, og du vil at denne behandlingen skal ta slutt."
+        "statement": "[Korrigerer, fjern] Ikke mellom kulturer. Mellom å ville ha jobben og ikke ville bli behandlet sånn.",
+        "response": "Ikke mellom kulturer. Du vil ha denne jobben, og du vil at de skal slutte å behandle deg sånn."
       }
     },
     {
@@ -16067,6 +17495,132 @@
     {
       "skillId": "empathic-evocations",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "A request is a forespørsel, not merely a message/instruction; mirror the same word inside the offered wrapping-in-papers image.",
+      "id": "dp_empathic-evocations_case-nora_hard_05",
+      "order": 29,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] A simple request becomes a whole presentation about why I’m reasonable.",
+        "response": "Is it like wrapping the request in papers before it’s allowed to stand by itself?"
+      },
+      "no": {
+        "statement": "[Fjernt] En enkel forespørsel blir en hel presentasjon om hvorfor jeg er rimelig.",
+        "response": "Er det som å pakke forespørselen inn i papirer før den får stå for seg selv?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Keep the beside/matching-pace image and make its fit check natural without requiring acceptance.",
+      "id": "dp_empathic-evocations_case-nora_hard_06",
+      "order": 30,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Matter-of-fact] I want Max beside me. He keeps reaching the answer first.",
+        "response": "“Beside me” sounds like matching your pace rather than arriving ahead of your words. Is that close?"
+      },
+      "no": {
+        "statement": "[Saklig] Jeg vil ha Max ved siden av meg. Han kommer stadig først til svaret.",
+        "response": "«Ved siden av» høres ut som å følge tempoet ditt heller enn å komme foran ordene. Er det omtrent sånn?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Recognition of the problem is erkjennelse, not necessarily praise. Make the remaining weight of follow-up natural.",
+      "id": "dp_empathic-evocations_case-nora_hard_07",
+      "order": 31,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flatly] They recognize the problem. I’m still the person doing the follow-up.",
+        "response": "Does the acknowledgment leave the weight of carrying it forward in your hands?"
+      },
+      "no": {
+        "statement": "[Flatt] De erkjenner problemet. Jeg er fortsatt den som følger opp.",
+        "response": "De erkjenner problemet ... og likevel er det du som sitter med tyngden av å følge opp?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
+      "id": "dp_empathic-evocations_case-nora_hard_08",
+      "order": 32,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] I chose silence. It wasn’t an empty silence.",
+        "response": "Did that quiet hold choices and costs the room couldn’t see?"
+      },
+      "no": {
+        "statement": "[Fjernt] Jeg valgte stillhet. Det var ikke en tom stillhet.",
+        "response": "Var det valg og kostnader i stillheten som de andre ikke kunne se?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "The request is for others to knock, not her own wish to knock; retain the explicit neither-image option after correction.",
+      "id": "dp_empathic-evocations_case-nora_hard_10",
+      "order": 34,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Corrects] Not a wall. I want company. I don’t want people walking straight into the story.",
+        "response": "Would an open door with a request to knock fit better, or neither image?"
+      },
+      "no": {
+        "statement": "[Retter] Ikke en vegg. Jeg vil ha selskap. Jeg vil ikke at folk går rett inn i historien.",
+        "response": "Ville en åpen dør med et «bank på først» passe bedre, eller passer ingen av bildene?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-14-empathic-evocations",
+      "reviewFocus": "Preserve photographs as the topic rather than pictures generally; an ordinary interest need not be preceded by explaining discrimination.",
+      "id": "dp_empathic-evocations_case-nora_hard_11",
+      "order": 35,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] We talked about photographs. I didn’t have to introduce the problem first.",
+        "response": "Was there space to enter as the person enjoying the pictures, with no explanation at the door?"
+      },
+      "no": {
+        "statement": "[Fjernt] Vi snakket om fotografier. Jeg måtte ikke presentere problemet først.",
+        "response": "Var det plass til å komme inn som den som likte fotografiene, uten en forklaring i døra?"
+      }
+    },
+    {
+      "skillId": "empathic-evocations",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-complete-clinical-batch-11",
       "reviewFocus": "Keep the irretrievable part of a valued job without prescribing the image of something still behind her. Independent clinical approval remains pending.",
       "id": "dp_empathic-evocations_case-nora_hard_12",
@@ -16082,7 +17636,7 @@
       },
       "no": {
         "statement": "[Flatt] Å slutte ville ikke gi tilbake den delen av jobben jeg likte.",
-        "response": "Å slutte kan ta deg bort fra jobben, uten å gi deg tilbake den delen du likte."
+        "response": "Å slutte kunne ta deg bort fra jobben uten å gi deg tilbake den delen du likte."
       }
     },
     {
@@ -30671,7 +32225,7 @@
                 "response": "It is as if the little light of the phone keeps you company when the night feels hard to face."
               },
               "no": {
-                "statement": "[Trist] Jeg blir sittende på mobilen sent fordi det er vanskelig å legge seg nå.",
+                "statement": "[Trist] Jeg blir sittende med mobilen til sent fordi det er vanskelig å sovne nå.",
                 "response": "Det er som om det lille lyset fra mobilen holder deg med selskap når natten kjennes vanskelig å møte."
               }
             },
@@ -30781,7 +32335,7 @@
               },
               "no": {
                 "statement": "[Mistroisk] Du sier at notatene dine er private, men hvis du skriver at jeg er ustabil, får jeg ikke vite det før det allerede er der ute.",
-                "response": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får sagt noe om hvordan andre ser deg."
+                "response": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får være med og påvirke bildet andre får av deg."
               }
             },
             {
@@ -30814,7 +32368,7 @@
                 "response": "The messages are gone, but you still return to the empty place where they were."
               },
               "no": {
-                "statement": "[Flatt, tydelig] Jeg sletter samtalen for å ikke sjekke den. Så åpner jeg den tomme skjermen. Det gjør jeg også.",
+                "statement": "[Flatt, avmålt] Jeg sletter samtalen for å ikke sjekke den. Så åpner jeg den tomme skjermen. Det gjør jeg også.",
                 "response": "Meldingene er borte, og likevel vender du tilbake til den samme tomme plassen på skjermen."
               }
             }

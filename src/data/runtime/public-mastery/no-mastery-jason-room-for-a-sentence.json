@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v29",
+  "revision": "2026-12-14-v30",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -101,8 +101,8 @@
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "bridge": "Et annet møteøyeblikk beskrives på avstand.",
-      "prompt": "Gjør det nærere og respekter tempoet hans.",
+      "bridge": "Et annet øyeblikk fra et møte beskrives med følelsesmessig avstand.",
+      "prompt": "Gjør øyeblikket mer levende og respekter tempoet hans.",
       "text": "[Stille] Når det er min tur i et møte, mister jeg tråden i det jeg skulle si.",
       "suggestion": "Det er som om alle ansiktene vendes mot deg, og setningen du hadde klar, plutselig er borte."
     },

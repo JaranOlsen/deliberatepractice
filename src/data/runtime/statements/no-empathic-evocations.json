@@ -3,7 +3,7 @@
     {
       "id": "dp_empathic-evocations_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -15,19 +15,19 @@
     {
       "id": "dp_empathic-evocations_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Nummen] Jeg sier til folk at det går bra, men jeg kjenner meg flat når jeg sier det.",
-      "suggestion": "Det går bra kommer glatt ut, mens noe under har blitt blekt og stille."
+      "suggestion": "«Det går bra» glir lett ut, mens noe under er blitt blekt og stille."
     },
     {
       "id": "dp_empathic-evocations_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -39,19 +39,19 @@
     {
       "id": "dp_empathic-evocations_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Noen morgener glemmer jeg det et sekund, og så husker jeg at vi ikke er sammen lenger.",
-      "suggestion": "Det er det ene klare sekundet, og så lander bruddet tilbake på deg som en tyngde i senga."
+      "suggestion": "I det ene klare sekundet er det borte ... så kommer tyngden av bruddet tilbake."
     },
     {
       "id": "dp_empathic-evocations_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -63,55 +63,55 @@
     {
       "id": "dp_empathic-evocations_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Trist] Jeg blir sittende på mobilen sent fordi det er vanskelig å legge seg nå.",
+      "text": "[Trist] Jeg blir sittende med mobilen til sent fordi det er vanskelig å sovne nå.",
       "suggestion": "Det er som om det lille lyset fra mobilen holder deg med selskap når natten kjennes vanskelig å møte."
     },
     {
       "id": "dp_empathic-evocations_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] En sang kom på i en butikk, og jeg måtte gå ut før jeg begynte å gråte.",
-      "suggestion": "De første tonene treffer deg der i butikken, og plutselig kommer sorgen helt nær."
+      "suggestion": "Den sangen treffer deg der i butikken, og plutselig kommer sorgen helt nær."
     },
     {
       "id": "dp_empathic-evocations_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Jeg tenker stadig at jeg kanskje gjorde noe galt, men jeg finner ikke ut hva.",
-      "suggestion": "Tankene leter etter feilen, som om én løs tråd kan få hele bruddet til å gi mening."
+      "suggestion": "Tankene leter etter hva du kan ha gjort galt, som om én løs tråd kunne få bruddet til å gi mening."
     },
     {
       "id": "dp_empathic-evocations_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Trist] Noen kvelder sitter jeg på gulvet ved siden av senga en stund i stedet for å legge meg.",
+      "text": "[Trist] Noen netter sitter jeg på gulvet ved siden av senga en stund i stedet for å legge meg.",
       "suggestion": "På gulvet ved siden av senga ... så nær, og likevel blir du sittende der."
     },
     {
       "id": "dp_empathic-evocations_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -123,7 +123,7 @@
     {
       "id": "dp_empathic-evocations_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -135,7 +135,7 @@
     {
       "id": "dp_empathic-evocations_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -149,7 +149,7 @@
     {
       "id": "dp_empathic-evocations_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -161,19 +161,19 @@
     {
       "id": "dp_empathic-evocations_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Jeg går inn i møter og forventer at folk skal rote det til, og jeg hater at jeg gjør det.",
-      "suggestion": "Du kommer inn allerede i spenn, som om en del av deg står vakt ved døra før noen har sagt noe."
+      "suggestion": "Du kommer inn og er allerede på vakt, som om en del av deg vokter døra før noen har sagt noe."
     },
     {
       "id": "dp_empathic-evocations_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -185,19 +185,19 @@
     {
       "id": "dp_empathic-evocations_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Når jeg har smelt, blir jeg flau etterpå, men jeg prøver mest å ikke tenke på det.",
-      "suggestion": "Flauheten blir liggende der etterpå, tung og ubehagelig, mens du prøver å gå utenom den."
+      "suggestion": "Flauheten ligger der etterpå, tung og klam, mens du prøver å gå utenom den."
     },
     {
       "id": "dp_empathic-evocations_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -209,31 +209,31 @@
     {
       "id": "dp_empathic-evocations_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Hvis noen sier ro deg ned midt i en krangel, blir jeg sintere med en gang og slutter å høre resten.",
-      "suggestion": "Det er som om de to ordene tenner en fyrstikk, og sinnet blusser opp før du hører noe mer."
+      "suggestion": "Det er som om de ordene tenner en fyrstikk, og sinnet blusser opp før du hører noe mer."
     },
     {
       "id": "dp_empathic-evocations_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Når jeg ikke vet svaret i et møte, føler jeg meg blottstilt foran alle.",
-      "suggestion": "Å ikke vite åpner et nakent sted, som om all kompetansen du støtter deg på plutselig står uten skjold."
+      "suggestion": "Å ikke vite ... som om kompetansen du vanligvis støtter deg på, et øyeblikk står helt uten skjold."
     },
     {
       "id": "dp_empathic-evocations_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -245,7 +245,7 @@
     {
       "id": "dp_empathic-evocations_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -257,19 +257,19 @@
     {
       "id": "dp_empathic-evocations_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Om natten spiller jeg av krangelen og hører hvor skarp jeg hørtes ut.",
-      "suggestion": "Krangelen er over, men den skarpe stemmen din fortsetter å gi gjenlyd utover natten."
+      "text": "[Skamfull] Om natten går jeg gjennom krangelen igjen og hører hvor skarp jeg hørtes ut.",
+      "suggestion": "Krangelen er over, men skarpheten i din egen stemme fortsetter å gi gjenlyd utover natten."
     },
     {
       "id": "dp_empathic-evocations_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -281,21 +281,21 @@
     {
       "id": "dp_empathic-evocations_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
       "text": "[Behersket] Jeg vet at sønnen min bare ber om hjelp. Likevel føler jeg at jeg har sviktet ham når jeg ikke kan svare med en gang.",
-      "suggestion": "Selv et lite spørsmål setter deg liksom i et skarpt lys der du må ha svaret med en gang."
+      "suggestion": "Ikke noe svar med en gang ... og så følelsen av å ha sviktet sønnen din."
     }
   ],
   "case-jason": [
     {
       "id": "dp_empathic-evocations_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -307,7 +307,7 @@
     {
       "id": "dp_empathic-evocations_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -319,7 +319,7 @@
     {
       "id": "dp_empathic-evocations_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -331,7 +331,7 @@
     {
       "id": "dp_empathic-evocations_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -343,7 +343,7 @@
     {
       "id": "dp_empathic-evocations_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -355,7 +355,7 @@
     {
       "id": "dp_empathic-evocations_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -367,7 +367,7 @@
     {
       "id": "dp_empathic-evocations_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -379,31 +379,31 @@
     {
       "id": "dp_empathic-evocations_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Stille og skamfull] Jeg skriver enkle meldinger om og om igjen, og noen ganger sender jeg dem ikke.",
-      "suggestion": "En liten melding, skrevet om og om igjen ... som om døråpningen inn til samtalen blir stadig smalere."
+      "suggestion": "En enkel melding, skrevet om og om igjen ... som om døråpningen inn til samtalen blir stadig smalere."
     },
     {
       "id": "dp_empathic-evocations_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Selv det å si hei i gangen kan høres feil ut for meg etterpå.",
-      "suggestion": "Det lille hei-et blir hengende i ørene dine, som om ett vanlig ord har blitt bevis mot deg."
+      "suggestion": "Det lille «hei» blir hengende i ørene dine, som om ett vanlig ord har blitt bevis mot deg."
     },
     {
       "id": "dp_empathic-evocations_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -415,25 +415,25 @@
     {
       "id": "dp_empathic-evocations_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
-      "text": "[Flatt] Alle i gruppechatten visste visst hva de skulle si. Jeg skrev et svar, så på det og lot være å sende.",
+      "text": "[Flatt] Alle i gruppechatten så ut til å vite hva de skulle si. Jeg skrev et svar, så på det og lot være å sende.",
       "suggestion": "Samtalen går videre, og du står i utkanten med ord du ikke helt får sluppet ut."
     },
     {
       "id": "dp_empathic-evocations_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
-      "text": "[Saklig] Jeg gikk gjennom hilsenen hele kvelden. Den varte i kanskje fem sekunder. Det er irriterende at jeg ikke klarer å la den være.",
+      "text": "[Saklig] Jeg gikk gjennom hilsenen hele kvelden. Den varte i omtrent fem sekunder. Det er irriterende at jeg ikke klarer å la den være.",
       "suggestion": "De fem sekundene kommer stadig tilbake, som et lite klipp du ikke får stoppet."
     }
   ],
@@ -441,7 +441,7 @@
     {
       "id": "dp_empathic-evocations_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -453,7 +453,7 @@
     {
       "id": "dp_empathic-evocations_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -465,7 +465,7 @@
     {
       "id": "dp_empathic-evocations_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -477,31 +477,31 @@
     {
       "id": "dp_empathic-evocations_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Datteren min sendte bilder fra en tur, og jeg så jo at det var fint, men jeg kjente meg mest tom og fikk dårlig samvittighet for det.",
-      "suggestion": "De fine bildene, og den tomheten inni deg ... med skyldfølelsen som legger seg oppå."
+      "text": "[Skamfull] Datteren min sendte bilder fra en tur, og jeg så jo at det var fint, men jeg kjente ikke stort og fikk så dårlig samvittighet for det.",
+      "suggestion": "De fine bildene ... du kjenner ikke stort, og så legger skyldfølelsen seg oppå."
     },
     {
       "id": "dp_empathic-evocations_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Fjern] Vin hjelper meg å skru av om kvelden. Jeg heller i glasset før jeg egentlig vet hva jeg prøver å slippe å tenke på.",
+      "text": "[Fjern] Vin hjelper meg å skru av om natten. Jeg heller i glasset før jeg helt har funnet ut hva jeg prøver å slippe å tenke på.",
       "suggestion": "Før du engang vet hva du ikke vil tenke på, er vinen allerede i glasset."
     },
     {
       "id": "dp_empathic-evocations_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -513,31 +513,31 @@
     {
       "id": "dp_empathic-evocations_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent og på gråten] Noen ganger kommer det en sang på, og øynene fylles, så jeg bytter før jeg egentlig vet hva det handler om.",
-      "suggestion": "Musikken får tårene frem ... og du bytter før du vet hva den har truffet."
+      "text": "[Anspent og på gråten] Noen ganger kommer det en sang på, og øynene fylles med tårer, så jeg bytter sang før jeg egentlig vet hva det handler om.",
+      "suggestion": "Musikken får tårene frem ... og du bytter sang før du vet hva den har truffet."
     },
     {
       "id": "dp_empathic-evocations_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Håpløs] Når eksen min begynner å forklare hvorfor han dro, slutter jeg å prøve å svare og venter bare på at det skal være over.",
+      "text": "[Kjenner håpløshet] Når eksen min begynner å forklare hvorfor han dro, slutter jeg å prøve å svare og venter bare på at det skal være over.",
       "suggestion": "Ordene hans fortsetter å komme, og du slutter å prøve å svare ... venter på at den strømmen skal ta slutt."
     },
     {
       "id": "dp_empathic-evocations_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -549,7 +549,7 @@
     {
       "id": "dp_empathic-evocations_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -561,7 +561,7 @@
     {
       "id": "dp_empathic-evocations_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -573,13 +573,13 @@
     {
       "id": "dp_empathic-evocations_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
-      "text": "[På vakt] Venninnen min var snill. Jeg sa takk. Jeg lot det egentlig ikke gå inn på meg før hun hadde gått.",
+      "text": "[På vakt] Venninnen min var snill. Jeg sa takk. Jeg lot egentlig ikke vennligheten nå inn før hun hadde gått.",
       "suggestion": "Først etter at hun har gått, begynner vennligheten å nå inn ... som om den trenger litt rom før du kan kjenne den."
     }
   ],
@@ -587,19 +587,19 @@
     {
       "id": "dp_empathic-evocations_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Defensiv] Når noen gliser til meg på arbeidslaget, blir jeg fort anspent og bruker resten av timen på å sørge for at ingen tror jeg lot det passere.",
-      "suggestion": "Det gliset ser ut til å treffe som en gnist, og plutselig går den neste timen med til å vise at ingen får tråkke på deg."
+      "text": "[Defensiv] Når noen gliser til meg på arbeidslaget, blir jeg fort anspent og bruker den neste timen på å sørge for at ingen tror jeg lot det passere.",
+      "suggestion": "Det er som om gliset slår en gnist, og den neste timen går med til å vise at du ikke lar noen tråkke på deg."
     },
     {
       "id": "dp_empathic-evocations_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -611,7 +611,7 @@
     {
       "id": "dp_empathic-evocations_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -623,19 +623,19 @@
     {
       "id": "dp_empathic-evocations_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Jeg husker stadig blikket til sønnen min etter at jeg ropte, men så sier jeg til meg selv at alle fedre mister det av og til.",
-      "suggestion": "Det blikket hans blir hos deg ... selv når du sier til deg selv at alle fedre mister det av og til."
+      "text": "[Skamfull] Jeg husker stadig ansiktsuttrykket til sønnen min etter at jeg ropte, men så sier jeg til meg selv at alle fedre mister det av og til.",
+      "suggestion": "Det uttrykket i ansiktet hans blir værende hos deg ... selv når du sier til deg selv at alle fedre mister det av og til."
     },
     {
       "id": "dp_empathic-evocations_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -647,7 +647,7 @@
     {
       "id": "dp_empathic-evocations_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -659,7 +659,7 @@
     {
       "id": "dp_empathic-evocations_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -671,19 +671,19 @@
     {
       "id": "dp_empathic-evocations_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Verdiløs] Hvis jeg gir meg foran sønnen min, føler jeg at jeg har lært ham å ikke respektere meg.",
+      "text": "[Føler seg verdiløs] Hvis jeg gir meg foran sønnen min, føler jeg at jeg har lært ham å ikke respektere meg.",
       "suggestion": "Å gi seg føles som å krympe i øynene hans, som om omrisset ditt som far blekner rett foran ham."
     },
     {
       "id": "dp_empathic-evocations_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -695,19 +695,19 @@
     {
       "id": "dp_empathic-evocations_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Jeg er redd sønnen min lærer å sjekke humøret mitt før han bestemmer seg for om det er trygt å snakke.",
-      "suggestion": "Den frykten treffer hardt, tanken på at sinnet ditt kan bli været han sjekker før han våger å komme nær."
+      "suggestion": "Den bekymringen treffer hardt, tanken på at sinnet ditt kan bli været han sjekker før han tar et skritt nærmere."
     },
     {
       "id": "dp_empathic-evocations_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -719,7 +719,7 @@
     {
       "id": "dp_empathic-evocations_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -733,7 +733,7 @@
     {
       "id": "dp_empathic-evocations_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -745,7 +745,7 @@
     {
       "id": "dp_empathic-evocations_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -757,43 +757,43 @@
     {
       "id": "dp_empathic-evocations_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Verdiløs] Når jeg trenger hjelp, blir jeg flau, som om jeg har feilet med de grunnleggende tingene alle andre får til.",
-      "suggestion": "Å trenge hjelp får deg til å krympe, som om én forespørsel kan senke hele verdien din i rommet."
+      "text": "[Føler seg verdiløs] Når jeg trenger hjelp, blir jeg flau, som om jeg har mislyktes med de grunnleggende tingene alle andre får til.",
+      "suggestion": "Å trenge hjelp får deg til å krympe, som om selve behovet kunne gjøre deg mindre verdt."
     },
     {
       "id": "dp_empathic-evocations_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Sliten] Jeg smiler og fortsetter, for hvis jeg stopper, spør folk om noe er galt, og da må jeg håndtere det også.",
-      "suggestion": "Som om også smilet må fortsette å jobbe når du allerede er utslitt."
+      "suggestion": "Som om også smilet må fortsette å jobbe når du allerede er sliten."
     },
     {
       "id": "dp_empathic-evocations_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Unnskyldende] Utover kvelden er jeg så sliten at jeg knapt klarer å svare sønnen min, og så beklager jeg fordi han ikke har bedt om en sliten mor.",
-      "suggestion": "Noen få ord til sønnen din når du er så sliten ... og så kommer unnskyldningen for å være sliten også."
+      "suggestion": "Noen få ord til sønnen din, med så lite energi igjen ... og så en unnskyldning for å være sliten også."
     },
     {
       "id": "dp_empathic-evocations_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -805,19 +805,19 @@
     {
       "id": "dp_empathic-evocations_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Sliten] Jeg vasker sent på kvelden selv om jeg er helt utslitt, fordi det ødelegger hele morgenen å våkne til et rotete kjøkken.",
-      "suggestion": "Sent på kvelden, utslitt ... og morgendagens rotete kjøkken tar allerede plass."
+      "text": "[Sliten] Jeg gjør rent sent på natten selv når jeg er utslitt, fordi det ødelegger hele morgenen å våkne til et rotete kjøkken.",
+      "suggestion": "Sent på natten, utslitt ... og morgendagens rotete kjøkken tar allerede plass."
     },
     {
       "id": "dp_empathic-evocations_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -829,31 +829,31 @@
     {
       "id": "dp_empathic-evocations_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Jeg gråter på kjøkkenet der ingen legger merke til det, skyller ansiktet og går ut igjen.",
+      "text": "[Med tårer] Jeg gråter på kjøkkenet der ingen kommer til å legge merke til det, skyller ansiktet og går ut igjen.",
       "suggestion": "Tårer på kjøkkenet, vann i ansiktet ... og så ut igjen."
     },
     {
       "id": "dp_empathic-evocations_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Ensom] Jeg venter fortsatt på at eksen min skal legge merke til hvor sliten jeg er, selv om han ikke bor her lenger og sikkert aldri la merke til det.",
+      "text": "[Ensom] Jeg venter fortsatt på at eksen min skal legge merke til hvor sliten jeg er, selv om han ikke bor her lenger og antakelig aldri la merke til det.",
       "suggestion": "Han bor ikke der lenger, og likevel er det som om du venter på at han skal løfte blikket og se hvor sliten du er."
     },
     {
       "id": "dp_empathic-evocations_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -865,7 +865,7 @@
     {
       "id": "dp_empathic-evocations_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -879,31 +879,31 @@
     {
       "id": "dp_empathic-evocations_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[Mistroisk] Du sier at notatene dine er private, men hvis du skriver at jeg er ustabil, får jeg ikke vite det før det allerede er der ute.",
-      "suggestion": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får sagt noe om hvordan andre ser deg."
+      "suggestion": "Det er som om ordene på arket kunne havne et sted du ikke kan følge etter, uten at du får være med og påvirke bildet andre får av deg."
     },
     {
       "id": "dp_empathic-evocations_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Desperat] Jeg kan be noen om å bli og så be dem la meg være i fred i samme samtale, og akkurat da mener jeg begge deler.",
+      "text": "[Desperat] Jeg kan trygle noen om å bli og så si at de skal la meg være i fred i samme samtale, og akkurat da mener jeg begge deler.",
       "suggestion": "Nesten i samme åndedrag: «Bli hos meg» og «La meg være i fred» ... og begge kjennes sanne."
     },
     {
       "id": "dp_empathic-evocations_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -915,7 +915,7 @@
     {
       "id": "dp_empathic-evocations_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -927,7 +927,7 @@
     {
       "id": "dp_empathic-evocations_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -939,7 +939,7 @@
     {
       "id": "dp_empathic-evocations_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -951,19 +951,19 @@
     {
       "id": "dp_empathic-evocations_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[På vakt, usikker] Forrige uke fikk jeg selvmordstanker da han forsvant, men så tekstet han tilbake, så kanskje jeg har det greit nå og vi ikke trenger å gjøre det til en stor greie.",
+      "text": "[På vakt, usikker] Forrige uke fikk jeg selvmordstanker da han forsvant, men så sendte han meg en melding tilbake, så kanskje jeg har det greit nå og vi ikke trenger å gjøre det til en stor greie.",
       "suggestion": "Å få svar kan ha gitt lettelse. Har du tanker om å ta livet ditt nå?"
     },
     {
       "id": "dp_empathic-evocations_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -975,19 +975,19 @@
     {
       "id": "dp_empathic-evocations_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Når noen er milde med meg, gråter jeg før jeg skjønner hvorfor, og så blir jeg flau og vil at de skal slutte å være snille.",
-      "suggestion": "Vennligheten vekker tårer før du vet hvorfor ... så kommer flauheten, og du vil at de skal slutte å være snille."
+      "suggestion": "Mildheten vekker tårer før du vet hvorfor ... så kommer flauheten, og du vil at de skal slutte å møte deg så mildt."
     },
     {
       "id": "dp_empathic-evocations_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -999,33 +999,33 @@
     {
       "id": "dp_empathic-evocations_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
-      "text": "[Flatt, tydelig] Jeg sletter samtalen for å ikke sjekke den. Så åpner jeg den tomme skjermen. Det gjør jeg også.",
+      "text": "[Flatt, avmålt] Jeg sletter samtalen for å ikke sjekke den. Så åpner jeg den tomme skjermen. Det gjør jeg også.",
       "suggestion": "Meldingene er borte, og likevel vender du tilbake til den samme tomme plassen på skjermen."
     },
     {
       "id": "dp_empathic-evocations_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
       "text": "[På vakt] Det er greit i dag. Jeg vil ikke venne meg til det. Det er som regel da noe endrer seg.",
-      "suggestion": "Det er greit i dag ... nesten som om du fortsatt følger med på den neste vendingen."
+      "suggestion": "Det er greit i dag ... nesten som om du fortsatt følger med på om noe snart snur igjen."
     }
   ],
   "case-david": [
     {
       "id": "dp_empathic-evocations_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1037,19 +1037,19 @@
     {
       "id": "dp_empathic-evocations_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Verdiløs] Hvis jeg ikke er den beste personen i rommet, føler jeg meg vanlig, og vanlig er nesten verre enn å mislykkes.",
+      "text": "[Føler seg verdiløs] Hvis jeg ikke er best i rommet, føler jeg meg vanlig, og vanlig er nesten verre enn å mislykkes.",
       "suggestion": "Ikke den beste, og plutselig kjennes «vanlig» som et langt fall."
     },
     {
       "id": "dp_empathic-evocations_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1061,19 +1061,19 @@
     {
       "id": "dp_empathic-evocations_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Kontrollert] Når jeg føler meg presset opp i et hjørne, retter jeg på skjorta, snakker langsommere og begynner å forklare merittene mine så rommet husker hvem jeg er.",
+      "text": "[Kontrollert] Når jeg føler meg presset opp i et hjørne, retter jeg på skjorta, snakker langsommere og begynner å forklare merittene mine så folk i rommet husker hvem jeg er.",
       "suggestion": "Du retter på skjorta, senker tempoet i stemmen og legger frem merittene ... nesten som å ta på en rustning i samtalen."
     },
     {
       "id": "dp_empathic-evocations_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1085,7 +1085,7 @@
     {
       "id": "dp_empathic-evocations_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1097,19 +1097,19 @@
     {
       "id": "dp_empathic-evocations_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Unnvikende] I vanskelige samtaler sjekker jeg telefonen når det blir for personlig, og sier til meg selv at jeg bare følger med på ting.",
+      "text": "[Unnvikende] I vanskelige samtaler sjekker jeg telefonen når det blir for personlig, og sier til meg selv at jeg bare holder oversikten.",
       "suggestion": "Samtalen blir personlig, og den lille skjermen gir blikket et annet sted å gå."
     },
     {
       "id": "dp_empathic-evocations_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1121,7 +1121,7 @@
     {
       "id": "dp_empathic-evocations_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1133,7 +1133,7 @@
     {
       "id": "dp_empathic-evocations_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_empathic-evocations_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1157,13 +1157,13 @@
     {
       "id": "dp_empathic-evocations_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
-      "text": "[Behersket] Jeg har skrevet om e-posten flere ganger. Det er ikke noe galt med den nå. Å sende den gir dem likevel for mye mulighet til å bedømme meg.",
+      "text": "[Behersket] Jeg har skrevet om e-posten flere ganger. Det er ikke noe galt med den nå. Det virker likevel som om det å sende den gir dem for stor mulighet til å bedømme meg.",
       "suggestion": "E-posten er klar, og likevel kjennes det å sende den nesten som å tre frem i fullt lys."
     }
   ],
@@ -1171,19 +1171,19 @@
     {
       "id": "dp_empathic-evocations_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Håpløs] De fleste dager går jeg bare gjennom rutinene, møter opp der jeg skal, og ser fortsatt ikke poenget med å snakke om det.",
+      "text": "[Kjenner håpløshet] De fleste dager går jeg bare gjennom rutinene, møter opp der jeg skal, og ser fortsatt ikke poenget med å snakke om det.",
       "suggestion": "Det høres ut som å komme seg gjennom en dag der alle fargene er borte, og praten kjennes som enda en anstrengelse som ikke fører noe sted."
     },
     {
       "id": "dp_empathic-evocations_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1195,19 +1195,19 @@
     {
       "id": "dp_empathic-evocations_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Macho] I avdelingen kunne følelser koste liv, så jeg lærte å ikke ha dem, og jeg vet fortsatt ikke hva godt de skal gjøre.",
-      "suggestion": "Nesten som om den gamle regelen fortsatt lyder som en ordre: «Følelser kan koste liv.»"
+      "text": "[Macho] I avdelingen fikk følelser folk drept, så jeg lærte å ikke ha dem, og jeg vet fortsatt ikke hva godt de skal gjøre.",
+      "suggestion": "Nesten som om den gamle regelen fortsatt lyder som en ordre: «Følelser får folk drept.»"
     },
     {
       "id": "dp_empathic-evocations_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1219,7 +1219,7 @@
     {
       "id": "dp_empathic-evocations_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1231,7 +1231,7 @@
     {
       "id": "dp_empathic-evocations_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1243,31 +1243,31 @@
     {
       "id": "dp_empathic-evocations_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Flatt] Jeg holder lyset dempet hjemme fordi sterkt lys plager meg og får stedet til å kjennes for eksponert.",
+      "text": "[Flatt] Jeg holder lyset dempet hjemme fordi sterkt lys plager meg og får det til å kjennes som om rommet ligger for åpent.",
       "suggestion": "Dempet lys, mykere kanter ... som om rommet ikke ligger så åpent."
     },
     {
       "id": "dp_empathic-evocations_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Lav stemme] Hvis noen banker på uventet, blir jeg satt helt ut, selv om det viser seg å være en nabo som har gått feil.",
-      "suggestion": "Som om én banking kan sette hele øyeblikket ut av balanse, før du vet hvem som står der."
+      "text": "[Lav stemme] Hvis noen banker på uventet, blir jeg fort satt ut, selv om det viser seg å være en nabo som har gått feil.",
+      "suggestion": "Som om et bank på døra kan vippe hele øyeblikket ut av balanse, før du vet hvem som står der."
     },
     {
       "id": "dp_empathic-evocations_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1279,19 +1279,19 @@
     {
       "id": "dp_empathic-evocations_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "legacy_matrix_item"
       ],
-      "text": "[Flatt] Noen kvelder sitter jeg i bilen før jeg går opp, fordi når jeg først åpner leilighetsdøra, er det ingenting å gjøre annet enn å være der.",
+      "text": "[Flatt] Noen netter sitter jeg i bilen før jeg går opp, fordi når jeg først åpner leilighetsdøra, er det ingenting å gjøre annet enn å være der.",
       "suggestion": "En liten stund til i bilen ... før leiligheten der det ikke er noe å gjøre, annet enn å være der."
     },
     {
       "id": "dp_empathic-evocations_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
@@ -1303,57 +1303,57 @@
     {
       "id": "dp_empathic-evocations_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense",
         "case_matrix_expansion"
       ],
       "text": "[På vakt] Jeg kjente igjen håndskriften på konvolutten. La den i en skuff. Har ikke åpnet den. Vil ikke se den heller.",
-      "suggestion": "Den kjente håndskriften ser ut til å bringe noe så nær at du trenger en skuff mellom deg og det."
+      "suggestion": "Det er som om den kjente håndskriften bringer noe så nær at du trenger en skuff mellom deg og det."
     }
   ],
   "case-arne": [
     {
       "id": "dp_empathic-evocations_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Jeg lager kaffe. Én kopp nå. Sånn er morgenene.",
-      "suggestion": "Nesten som om morgenen fortsatt dekker til to, og du møter den tomme plassen. Fanger det noe?",
+      "suggestion": "Nesten som om morgenen fortsatt dekker til to, og du møter den tomme plassen. Treffer det noe av opplevelsen?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Fjernt] Det er ingen å vise den reparerte porten til. Bare en port som virker.",
-      "suggestion": "Jobben er ferdig, men det lille øyeblikket med å rope på henne har ingen å gå til. Er det sånn?",
+      "suggestion": "Jobben er ferdig, men det lille øyeblikket med å rope henne bort for å se, har ikke noe sted å ta veien. Er det sånn?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Saklig] Hennes side av skapet er fortsatt full. Min har heller ikke endret seg.",
-      "suggestion": "To sider står der fortsatt, selv om bare én kler på seg. Hvordan er det for deg?",
+      "suggestion": "To sider som fortsatt venter der, selv om bare én kler på seg. Hvordan er det for deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1365,7 +1365,7 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1377,55 +1377,55 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Sengen er enklere å re opp. Halvparten brukes ikke.",
-      "suggestion": "Den ordentlige, urørte halvdelen kan si at hun mangler, uten noen ord. Er det nær opplevelsen din?",
+      "suggestion": "Den ryddige, urørte halvdelen kan si at hun mangler, helt uten ord. Er det i nærheten av det du opplever?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Saklig] Jeg lytter etter henne når en gulvplanke knirker. Så husker jeg.",
-      "suggestion": "Et sekund bringer den kjente lyden henne nesten inn i rommet ved siden av. Så kommer stillheten tilbake. Passer det?",
+      "suggestion": "Et øyeblikk er det nesten som den kjente lyden får henne inn i rommet ved siden av. Så kommer stillheten tilbake. Passer det?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Fjernt] Jeg har bildet der jeg kan se det fra stolen.",
-      "suggestion": "Et kjent ansikt som beholder en plass i rommet sammen med deg. Er det det bildet gir deg der?",
+      "suggestion": "Et kjent ansikt som fortsatt har en plass i rommet sammen med deg. Er det noe av det bildet gir deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] På verkstedet glemte jeg å se på klokken. Før så jeg på den hele tiden.",
-      "suggestion": "På verkstedet slapp klokken taket en stund. Hvordan er det å si det sånn?",
+      "suggestion": "På verkstedet mistet klokken litt av taket på deg en stund. Hvordan er det å si det sånn?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1437,19 +1437,19 @@
     {
       "id": "dp_empathic-evocations_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Fjernt] Søndagene er lange. Jeg ser på klokken til middag.",
+      "text": "[Fjernt] Søndagene er lange. Jeg ser på klokken frem til middag.",
       "suggestion": "Søndagen strekker seg ut, mens klokken måler avstanden til middagen.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1461,115 +1461,115 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Fjernt] En stille frokost. Hyggelig, objektivt sett. Så begynner skylden.",
-      "suggestion": "Nesten som om litt fred slipper inn, og så blir stoppet i døren. Fanger det noe?",
+      "text": "[Fjernt] En stille frokost. Hyggelig, objektivt sett. Så begynner skyldfølelsen.",
+      "suggestion": "Nesten som om litt fred slipper inn og så blir stoppet i døra. Treffer det noe av opplevelsen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Flatt] Jeg er av vakt nå. Rart uttrykk om kona si, men sånn er det.",
-      "suggestion": "Vakten er slutt, mens det å være mannen hennes ikke bare er slutt inni deg. Er det nært?",
+      "text": "[Flatt] Jeg er ikke på vakt lenger. Rart uttrykk om kona si, men sånn er det.",
+      "suggestion": "Vakten er over, men det å være mannen hennes tar ikke bare slutt inni deg. Er det omtrent sånn?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Saklig] Verkstedet bråker. Hjemmet gjør ikke det. Det er forskjellen.",
-      "suggestion": "Lyden fra verkstedet blir borte, og stillheten hjemme ser ut til å fylle rommet.",
+      "suggestion": "Lyden fra verkstedet blir borte ... som om stillheten hjemme fyller rommet.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Fjernt] Jeg beholder kåpen hennes, men flytter mine egne ting rundt den.",
-      "suggestion": "Du lager plass til å leve rundt noe av henne du vil ha nær. Passer det bildet?",
+      "suggestion": "Du lager plass til ditt eget liv rundt noe av henne du vil ha i nærheten. Passer det bildet?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Jeg forteller den gode historien om henne. Folk liker den.",
-      "suggestion": "Nesten som en ferdig polert historie du kan fortelle, mens resten blir hos deg. Er det sånn det kjennes?",
+      "suggestion": "Nesten en polert historie du kan gi videre, mens andre deler blir hos deg. Er det sånn det kjennes?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Tørt] Emma kommer. Jeg tar på meg ansiktet til en som klarer seg. Vi drikker te.",
+      "text": "[Tørt] Emma kommer. Jeg tar på meg et ansikt som sier at jeg klarer meg. Vi drikker te.",
       "suggestion": "Emma kommer, dere drikker te ... og ansiktet du tar på, sier: «Jeg klarer meg.»",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Fjernt] Latteren var der, skylden var der. En travel ettermiddag.",
-      "suggestion": "Glede med en skygge som kommer ved siden av. Er «skygge» nært, eller passer et annet bilde bedre?",
+      "text": "[Fjernt] Latteren var der, skyldfølelsen var der. En travel ettermiddag.",
+      "suggestion": "Glede med en skygge som kommer ved siden av. Treffer «skygge», eller passer et annet bilde bedre?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Jeg sover nå. Huset trenger ikke at jeg er våken.",
-      "suggestion": "Du kan sove nå ... et stille hus som ikke lenger trenger at du er våken.",
+      "suggestion": "Du sover nå ... et stille hus som ikke lenger trenger at du er våken.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Saklig] Jeg har en liste over uferdige jobber. Ingen haster. Jeg leser den likevel.",
-      "suggestion": "Nesten noe å holde i når dagen har mistet sin kjente form. Er det i nærheten?",
+      "suggestion": "Nesten noe å holde fast ved når dagen har mistet sin kjente form. Er det i nærheten av det du opplever?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1581,7 +1581,7 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1593,7 +1593,7 @@
     {
       "id": "dp_empathic-evocations_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1605,7 +1605,7 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1617,7 +1617,7 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1629,31 +1629,31 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Oppmerksom] Ingen «sorgbølger», takk. Det er mer vanlig enn det.",
+      "text": "[På vakt] Ingen «sorgbølger», takk. Det er mer hverdagslig enn det.",
       "suggestion": "Da lar vi «sorgbølger» ligge. Vi kan bli ved de vanlige ordene som passer for deg.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Fjernt] Jeg forteller en glad historie og kjenner at jeg forlater rommet litt.",
-      "suggestion": "Nesten som om historien er til stede mens en del av deg står tilbake. Passer det, eller er «forlater» noe annet?",
+      "suggestion": "Nesten som om historien er til stede mens en del av deg holder seg litt på avstand. Passer det, eller blir det annerledes enn å «forlate rommet»?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1665,19 +1665,19 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Oppskriften hennes ser ut som en samtale jeg ikke kan fullføre.",
-      "suggestion": "Ordene hennes er fortsatt på arket, men hun er ikke der til å høre svaret ditt. Er det sånn bildet kjennes?",
+      "suggestion": "En linje fra henne står fortsatt på arket, men svaret ditt har ingen vei frem til henne. Er det i nærheten av bildet ditt?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1689,31 +1689,31 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Oppmerksom] Jeg kan se for meg at hun ler. Jeg gjenskaper ikke de siste dagene hennes for deg.",
-      "suggestion": "Vi kan holde oss bare til latteren. Er det én vanlig detalj ved den du vil gjøre nær?",
+      "text": "[På vakt] Jeg kan se for meg at hun ler. Jeg gjenskaper ikke de siste dagene hennes for deg.",
+      "suggestion": "Vi kan holde oss til latteren. Er det én hverdagslig detalj ved den du vil hente frem?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Jeg kan legge bort kåpen. Det er gangen etterpå jeg ikke kan se for meg.",
-      "suggestion": "Kanskje den endrede gangen kjennes som å gå inn i noe som ennå ikke er kjent. Fanger det noe?",
+      "suggestion": "Kanskje den endrede gangen kjennes som å gå inn i noe som ennå ikke er kjent. Treffer det noe av opplevelsen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1725,19 +1725,19 @@
     {
       "id": "dp_empathic-evocations_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Tørt] Besøk fyller rommet. De fyller ikke alltid den ensomme delen.",
-      "suggestion": "Folk rundt deg, med et rom i samtalen der du fortsatt savner selskap. Er det i nærheten?",
+      "suggestion": "Folk rundt deg, men et sted i samtalen savner du fortsatt selskap. Er det omtrent sånn?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1751,19 +1751,19 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Tegningen er uferdig. Sånn er situasjonen.",
-      "suggestion": "Er det som om blyanten stopper mens bildet du vil lage, fortsatt fortsetter?",
+      "text": "[Fjernt] Tegningen er uferdig. Sånn er situasjonen.",
+      "suggestion": "Er det som om blyanten stanser, mens bildet du vil lage, fortsetter?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1775,7 +1775,7 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1787,19 +1787,19 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Det er den gode dagen min de husker.",
+      "text": "[Fjernt] Det er den gode dagen min de husker.",
       "suggestion": "Blir den ene dagen hele bildet de har av deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1811,55 +1811,55 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Flatt] Hjelpen fra Alex kommer foran meg.",
-      "suggestion": "Er det som om han kommer til svaret mens du fortsatt bestemmer hva du vil?",
+      "text": "[Flatt] Hjelpen fra Alex kommer meg i forkjøpet.",
+      "suggestion": "Er det som om han har svaret klart mens du fortsatt bestemmer deg for hva du vil?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Før holdt jeg hele omvisningen. Nå holder jeg en del.",
+      "text": "[Fjernt] Før holdt jeg hele omvisningen. Nå holder jeg en del.",
       "suggestion": "Før hele omvisningen ... nå bare en del av den.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Saklig] Sam satte stolen der jeg trengte den.",
+      "text": "[Saklig] Sam lot stolen stå der jeg trengte den.",
       "suggestion": "Er det et lite tegn på at noen har tenkt på plassen din i rommet?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg avlyser besøket, og ettermiddagen er tom.",
+      "text": "[Fjernt] Jeg avlyser besøket, og ettermiddagen er tom.",
       "suggestion": "Besøket er avlyst ... og en hel tom ettermiddag ligger foran deg.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1871,7 +1871,7 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1883,31 +1883,31 @@
     {
       "id": "dp_empathic-evocations_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Da jeg snakket om maleriet, stoppet de og lyttet.",
+      "text": "[Fjernt] Da jeg snakket om maleriet, stoppet de opp og lyttet.",
       "suggestion": "Er det som om stemmen din fikk rom i det øyeblikket?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Alex gjør det hjelpsomme. Jeg er et sted bak det og blir sur.",
+      "text": "[Fjernt] Alex gjør det som skal være til hjelp. Jeg henger et sted etter og blir irritert.",
       "suggestion": "Er det som om oppgaven går videre mens muligheten din til å velge blir liggende igjen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1919,43 +1919,43 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Praktisk] Tre dager gir mer plass, men mindre av det gamle arbeidslivet mitt.",
+      "text": "[Praktisk] Tre dager gir mer rom, men mindre av det gamle arbeidslivet mitt.",
       "suggestion": "Viser den ekstra plassen deg også den delen av jobben du savner?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg sier «greit», og samtalen lukkes. Praktisk, antar jeg.",
+      "text": "[Fjernt] Jeg sier «greit», og samtalen lukkes. Praktisk, antar jeg.",
       "suggestion": "Blir «greit» som å lukke en dør før noen ser den vanskelige delen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Lavt] Jeg lot blyanten ligge ved siden av meg etter at jeg stoppet.",
-      "suggestion": "Tegningen stoppet, og likevel lå blyanten der ved siden av deg ... nesten som om den ikke helt var lagt bort.",
+      "text": "[Lavt] Jeg lot blyanten ligge ved siden av meg, selv etter at jeg hadde stoppet.",
+      "suggestion": "Du sluttet å tegne, men blyanten ble liggende ved siden av deg ... nesten som om den ikke helt var lagt bort.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -1967,43 +1967,43 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Det er hjelp overalt og lite plass til meg i den.",
+      "text": "[Fjernt] Det er hjelp overalt og lite plass til meg i den.",
       "suggestion": "Er det som om rommet fylles med løsninger før stemmen din får en plass?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Jeg valgte musikken. Det var min lille jobb.",
-      "suggestion": "Når du ser for deg å velge den, rommer den «lille jobben» en ordentlig plass for deg?",
+      "suggestion": "Når du ser for deg at du valgte musikken, var det en ordentlig plass for deg i den «lille jobben»?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg er stolt av omvisningen. Ser også på klokken hele tiden.",
+      "text": "[Fjernt] Jeg er stolt av omvisningen. Ser også på klokken hele tiden.",
       "suggestion": "Er klokken der ved siden av stoltheten og minner deg om at kreftene har en grense?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2015,43 +2015,43 @@
     {
       "id": "dp_empathic-evocations_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Besøket til Ella blir en liste over ting hun kan gjøre.",
-      "suggestion": "Utelater listen den delen der dere bare får være søstre?",
+      "suggestion": "Mangler det å bare få være søstre på listen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Sam ventet på svaret mitt. Det kjentes uvanlig lenge.",
-      "suggestion": "Var pausen et rom der svaret ditt kunne komme, i stedet for å bli gitt for deg?",
+      "text": "[Fjernt] Sam ventet på svaret mitt. Det kjentes uvanlig lenge.",
+      "suggestion": "Var den pausen et rom der ditt eget svar kunne komme, i stedet for at noen andre svarte for deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg blir spurt etter at det praktiske er bestemt. Det er visst valgfrihet.",
+      "text": "[Fjernt] Jeg blir spurt etter at det praktiske er bestemt. Det er visst valgfrihet.",
       "suggestion": "Er det som å bli gitt en plass i et bilde som ble tegnet før du kom?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2063,19 +2063,19 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Retter, på avstand] Ikke fanget. Jeg kan gå fra møtet. Jeg mister noe hvis jeg gjør det.",
+      "text": "[Korrigerer, fjern] Ikke fanget. Jeg kan gå fra møtet. Jeg mister noe hvis jeg gjør det.",
       "suggestion": "Du kan gå, og det koster deg noe å gå. «Fanget» traff ikke det.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2087,55 +2087,55 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Alle slappet av på den gode dagen min. Jeg måtte fortsatt følge med på tiden.",
-      "suggestion": "Er det som om de kunne legge bort klokken mens din fortsatt måtte være synlig?",
+      "text": "[Fjernt] Alle slappet av på den gode dagen min. Jeg måtte fortsatt følge med på tiden.",
+      "suggestion": "Er det som om de kunne legge bort klokken, mens du fortsatt måtte ha din foran deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Saklig] Jeg vil ha hjelp ved siden av meg, ikke foran meg.",
-      "suggestion": "«Ved siden av» høres ut som at noen følger tempoet ditt heller enn velger ruten. Er det nært?",
+      "suggestion": "«Ved siden av» høres ut som at noen følger tempoet ditt heller enn velger ruten. Er det omtrent sånn?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Den kortere omvisningen har plass til kroppen min. Mindre plass til delene jeg var glad i.",
-      "suggestion": "Rommer den versjonen kroppen din, mens noen kjære deler av arbeidet blir stående utenfor?",
+      "suggestion": "Gir den versjonen plass til kroppen din, mens noen av delene av arbeidet du var glad i, blir stående utenfor?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Når Ella kommer, blir de gamle samtalene fortrengt av ting som må gjøres.",
+      "text": "[Fjernt] Når Ella kommer, blir de gamle samtalene fortrengt av ting som må gjøres.",
       "suggestion": "Er det som om det er mindre plass ved bordet til bare dere to?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2147,7 +2147,7 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2159,24 +2159,24 @@
     {
       "id": "dp_empathic-evocations_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg hadde en vanlig samtale om kunst. Derfor husker jeg den.",
+      "text": "[Fjernt] Jeg hadde en vanlig samtale om kunst. Derfor husker jeg den.",
       "suggestion": "Var det et øyeblikk der du kunne være i samtalen uten at sykdommen presenterte deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Flatt] Mitt eget svar tar tid. Noen legger vanligvis et svar inn i det rommet.",
+      "text": "[Flatt] Mitt eget svar tar tid. Vanligvis fyller noen andre den pausen med et svar.",
       "suggestion": "Er det som om pausen blir fylt før ordene dine rekker å komme?",
       "difficulty": "hard"
     }
@@ -2185,19 +2185,19 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] De ville ha tegningene, bare ikke at jeg presenterte dem.",
+      "text": "[Fjernt] De ville ha utformingen, bare ikke at jeg presenterte den.",
       "suggestion": "Er det som om arbeidet ditt fikk komme inn i rommet mens du ble holdt ved døren?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2209,19 +2209,19 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Ordene til Max fyller rommet før mine kommer.",
+      "text": "[Fjernt] Ordene til Max fyller rommet før mine kommer.",
       "suggestion": "Er det som om pausen til svaret ditt fylles før du får brukt den?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2233,7 +2233,7 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2245,43 +2245,43 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg blir presentert med hvor foreldrene kom fra før hva jeg gjør.",
+      "text": "[Fjernt] Når folk presenterer meg, sier de hvor foreldrene mine kom fra før de sier hva jeg driver med.",
       "suggestion": "Er det som om første side av presentasjonen din blir skrevet for deg?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Flatt] Jeg holdt møtet i gang og tok følelsen med hjem.",
-      "suggestion": "Du holder møtet i gang ... og bærer følelsen med deg hjem.",
+      "text": "[Flatt] Jeg fikk møtet til å henge sammen og tok følelsen med hjem.",
+      "suggestion": "Du får møtet til å henge sammen ... og bærer følelsen med deg hjem.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Lina lyttet. Jeg trengte ikke ordne historien pent.",
+      "text": "[Fjernt] Lina lyttet. Jeg trengte ikke gjøre historien så ryddig.",
       "suggestion": "Var det plass til å legge frem den rotete versjonen hos henne?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2293,7 +2293,7 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2305,19 +2305,19 @@
     {
       "id": "dp_empathic-evocations_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg vil ha min egen stemme i rommet.",
-      "suggestion": "Når du ser for deg å snakke om tegningene, er det den plassen du vil ha tilbake?",
+      "text": "[Fjernt] Jeg vil ha min egen stemme i rommet.",
+      "suggestion": "Når du ser for deg å snakke om utformingen, er det den plassen du vil ha tilbake?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-evocations_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2329,43 +2329,43 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg har en portefølje og en forklaring om tilhørighet. Begge kommer til møtet.",
-      "suggestion": "Er det som å bære to sett papirer når du bare ville drøfte tegningene?",
+      "text": "[Fjernt] Jeg har en portefølje og en forklaring på hvorfor jeg hører til. Begge blir med på møtet.",
+      "suggestion": "Er det som å bære to sett papirer når du bare ville snakke om utformingen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Flatt] De applauderer hvordan jeg mestrer det. Arbeidet får mindre oppmerksomhet.",
-      "suggestion": "Står applausen foran arbeidet du ville at de så?",
+      "text": "[Flatt] De roser hvordan jeg takler det. Arbeidet får mindre oppmerksomhet.",
+      "suggestion": "Står applausen foran arbeidet du ville at de skulle se?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] «Norge» åpner neste spørsmål i stedet for å avslutte det første.",
+      "text": "[Fjernt] «Norge» åpner neste spørsmål i stedet for å avslutte det første.",
       "suggestion": "Kjennes det som om døråpningen flyttes hver gang du når den?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2377,79 +2377,79 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Lavt] Hjelpen fra Max kan skyve meg ut. Det er mitt uttrykk.",
-      "suggestion": "«Skyve meg ut» høres ut som mindre plass til deg inni støtten du ønsker. Er det nært?",
+      "text": "[Lavt] Hjelpen fra Max kan fortrenge meg. Det er mitt uttrykk.",
+      "suggestion": "«Fortrenge meg» ... som om det blir mindre plass til deg i nettopp den støtten du ønsker. Er det omtrent sånn?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg forbereder stadig neste forklaring.",
+      "text": "[Fjernt] Jeg forbereder alltid den neste forklaringen.",
       "suggestion": "Er det som å sitte i denne samtalen med neste forklaring allerede ved siden av deg?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Flatt] Lina hørte historien uten å få meg til å stille alt opp på rekke.",
-      "suggestion": "Ga det deg et sted å legge delene ned uten først å ordne dem?",
+      "text": "[Flatt] Lina hørte historien uten å få meg til å ordne alt først.",
+      "suggestion": "Ga det deg et sted å legge fra deg delene, uten å måtte ordne dem først?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg har blitt den de spør om mangfold før arkitektur.",
+      "text": "[Fjernt] Jeg har blitt den de spør om mangfold før arkitektur.",
       "suggestion": "Blir én del av presentasjonen så stor at arkitekten er vanskelig å se?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Lavt] Jeg kan bli, med en kostnad. Jeg kan gå, med en kostnad.",
-      "suggestion": "En kostnad på hver vei ... enten du blir eller går.",
+      "text": "[Lavt] Jeg kan bli, men det har en pris. Jeg kan gå, men det har også en pris.",
+      "suggestion": "Begge veiene har en pris ... enten du blir eller går.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] En vanlig kveld kjentes som en plass jeg hadde glemt at jeg kunne ha.",
+      "text": "[Fjernt] En vanlig kveld kjentes som en plass jeg hadde glemt at jeg kunne ha.",
       "suggestion": "En vanlig kveld ... nesten som et sted du hadde glemt kunne være ditt.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2461,31 +2461,31 @@
     {
       "id": "dp_empathic-evocations_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg har en stemme og en akseptabel utgave av den til møter.",
-      "suggestion": "Utelater møteutgaven noen ord du fortsatt trenger å få hørt?",
+      "text": "[Fjernt] Jeg har en stemme og en akseptabel utgave av den til møter.",
+      "suggestion": "Er det noen ord møteutgaven utelater, som du fortsatt trenger at andre hører?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Arbeidet ligger på bordet. Plassen min ved bordet blir diskusjonen.",
+      "text": "[Fjernt] Arbeidet ligger på bordet. Plassen min ved bordet blir diskusjonen.",
       "suggestion": "Er det som om tegningene venter mens du må forsvare stolen du sitter på?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2497,19 +2497,19 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[Retter, på avstand] Ikke mellom kulturer. Mellom å ville ha jobben og ikke ville ha denne behandlingen.",
-      "suggestion": "Ikke mellom kulturer. Du vil ha denne jobben, og du vil at denne behandlingen skal ta slutt.",
+      "text": "[Korrigerer, fjern] Ikke mellom kulturer. Mellom å ville ha jobben og ikke ville bli behandlet sånn.",
+      "suggestion": "Ikke mellom kulturer. Du vil ha denne jobben, og du vil at de skal slutte å behandle deg sånn.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2521,55 +2521,55 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] En enkel beskjed blir en hel presentasjon om hvorfor jeg er rimelig.",
-      "suggestion": "Er det som å pakke beskjeden inn i papirer før den får stå for seg selv?",
+      "text": "[Fjernt] En enkel forespørsel blir en hel presentasjon om hvorfor jeg er rimelig.",
+      "suggestion": "Er det som å pakke forespørselen inn i papirer før den får stå for seg selv?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Saklig] Jeg vil ha Max ved siden av meg. Han kommer stadig først til svaret.",
-      "suggestion": "«Ved siden av» høres ut som å følge tempoet ditt heller enn å komme foran ordene. Er det nært?",
+      "suggestion": "«Ved siden av» høres ut som å følge tempoet ditt heller enn å komme foran ordene. Er det omtrent sånn?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] De erkjenner problemet. Jeg er fortsatt den som følger opp.",
-      "suggestion": "Lar anerkjennelsen vekten av å føre det videre bli i dine hender?",
+      "suggestion": "De erkjenner problemet ... og likevel er det du som sitter med tyngden av å følge opp?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Jeg valgte stillhet. Det var ikke en tom stillhet.",
+      "text": "[Fjernt] Jeg valgte stillhet. Det var ikke en tom stillhet.",
       "suggestion": "Var det valg og kostnader i stillheten som de andre ikke kunne se?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
@@ -2581,37 +2581,37 @@
     {
       "id": "dp_empathic-evocations_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Retter] Ikke en vegg. Jeg vil ha selskap. Jeg vil ikke at folk går rett inn i historien.",
-      "suggestion": "Passer en åpen dør med et ønske om å banke på bedre, eller passer ingen av bildene?",
+      "suggestion": "Ville en åpen dør med et «bank på først» passe bedre, eller passer ingen av bildene?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
-      "text": "[På avstand] Vi snakket om bilder. Jeg måtte ikke presentere problemet først.",
-      "suggestion": "Var det plass til å komme inn som den som likte bildene, uten en forklaring i døren?",
+      "text": "[Fjernt] Vi snakket om fotografier. Jeg måtte ikke presentere problemet først.",
+      "suggestion": "Var det plass til å komme inn som den som likte fotografiene, uten en forklaring i døra?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-evocations_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v29",
+      "revision": "2026-12-14-v30",
       "criteriaTags": [
         "evoke_experience",
         "heighten_felt_sense"
       ],
       "text": "[Flatt] Å slutte ville ikke gi tilbake den delen av jobben jeg likte.",
-      "suggestion": "Å slutte kan ta deg bort fra jobben, uten å gi deg tilbake den delen du likte.",
+      "suggestion": "Å slutte kunne ta deg bort fra jobben uten å gi deg tilbake den delen du likte.",
       "difficulty": "hard"
     }
   ]

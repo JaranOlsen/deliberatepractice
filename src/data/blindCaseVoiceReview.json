@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T01:01:44.407Z",
-  "revision": "2026-12-14-v29",
+  "generatedAt": "2026-12-14T10:47:13.833Z",
+  "revision": "2026-12-14-v30",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -722,7 +722,7 @@
           },
           "no": {
             "statement": "[Anspent] Hvis noen sier ro deg ned midt i en krangel, blir jeg sintere med en gang og slutter å høre resten.",
-            "response": "Det er som om de to ordene tenner en fyrstikk, og sinnet blusser opp før du hører noe mer."
+            "response": "Det er som om de ordene tenner en fyrstikk, og sinnet blusser opp før du hører noe mer."
           }
         }
       ]
