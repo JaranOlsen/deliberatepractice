@@ -8,7 +8,7 @@ const paths={
   orientation:['Linked moments about correction, shame and taking responsibility without condemning yourself.','Sammenhengende øyeblikk om å bli rettet, skam og å ta ansvar uten å fordømme seg selv.'],
   rows:[
    ['empathic-understanding',4,'Michael begins with not knowing an answer in a meeting.','Michael begynner med å ikke vite et svar i et møte.','Reflect the exposure he describes.','Speil følelsen av å være blottlagt som han beskriver.'],
-   ['providing-treatment-rationale',1,'He asks whether understanding anger means excusing it.','Han spør om å forstå sinnet betyr å unnskylde det.','Explain understanding alongside responsibility.','Forklar forståelse sammen med ansvar.'],
+   ['providing-treatment-rationale',1,"He asks whether understanding anger means excusing his outbursts.","Han spør om det å forstå sinnet betyr å bortforklare utbruddene.",'Explain understanding alongside responsibility.','Forklar forståelse sammen med ansvar.'],
    ['empathic-affirmation-validation',1,'Another meeting brings the urge to bluff.','Et annet møte vekker trangen til å bløffe.','Validate the discomfort without endorsing bluffing.','Valider ubehaget uten å støtte bløffingen.'],
    ['exploratory-questions',0,'He notices anger and embarrassment arriving together.','Han merker at sinne og flauhet kommer sammen.','Ask one open question about that experience.','Still ett åpent spørsmål om den opplevelsen.'],
    ['empathic-explorations',5,'The next moment slows what happens before sounding certain.','Neste øyeblikk senker tempoet før han høres sikker ut.','Explore the tension at that edge.','Undersøk spenningen akkurat der.'],
@@ -65,7 +65,7 @@ const paths={
   orientation:['Moments about humiliation, fear and the wish for closeness. Understanding the hurt never excuses intimidation.','Øyeblikk om ydmykelse, frykt og ønsket om nærhet. Å forstå det såre unnskylder aldri skremmende oppførsel.'],
   rows:[
    ['empathic-understanding',10,'Carlos begins with a changed plan at work.','Carlos begynner med en endret plan på jobb.','Reflect the anger and later embarrassment.',"Speil sinnet og følelsen av å være flau etterpå."],
-   ['providing-treatment-rationale',1,'He asks for something useful when the heat rises.','Han ber om noe nyttig når varmen stiger.','Connect understanding to choosing a different response.','Knytt forståelse til å velge et annet svar.'],
+   ['providing-treatment-rationale',1,'He asks for something useful when the heat rises.','Han ber om noe nyttig når varmen stiger.','Connect understanding to choosing a different response.',"Knytt forståelse til å velge en annen måte å reagere på."],
    ['empathic-affirmation-validation',1,'Another moment concerns fearing how others see him.','Et annet øyeblikk gjelder frykt for andres blikk.','Validate the fear of humiliation without requiring toughness.','Valider frykten for ydmykelse uten å kreve at han virker tøff.'],
    ['exploratory-questions',0,"Carlos recalls being questioned by the foreman in front of the crew.","Carlos husker at formannen stilte spørsmål ved ham foran gjengen.",'Ask openly about the effect on him.','Spør åpent om virkningen på ham.'],
    ['empathic-explorations',1,'A separate moment follows an argument at home.','Et eget øyeblikk kommer etter en krangel hjemme.','Explore the uncertainty without choosing for him.','Undersøk uvissheten uten å velge for ham.'],
@@ -103,7 +103,7 @@ const paths={
   orientation:['Non-acute moments about wanting contact and facing a bounded ending. No promise of constant availability or deeper disclosure is required.','Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves.'],
   rows:[
    ['empathic-understanding',0,'Aisha begins with what a glance away can mean to her.','Aisha begynner med det et blikk bort kan bety for henne.','Reflect the fear without promising uninterrupted attention.','Speil frykten uten å love uavbrutt oppmerksomhet.'],
-   ['providing-treatment-rationale',3,'She asks whether her feelings can have a place in the work.','Hun spør om følelsene hennes kan få plass i arbeidet.','Explain a small, collaborative pace.','Forklar et lite steg i samarbeid.'],
+   ['providing-treatment-rationale',3,'She asks whether her feelings can have a place in the work.','Hun spør om følelsene hennes kan få plass i arbeidet.','Explain a small, collaborative pace.',"Forklar hvordan dere sammen kan finne et håndterbart tempo."],
    ['empathic-affirmation-validation',0,'Another appointment brings fear around the door.',"En annen time vekker frykt for at terapeuten skal gå.",'Validate the alarm without treating it as proof of leaving.',"Valider frykten uten å behandle den som bevis på at terapeuten vil gå."],
    ['exploratory-questions',1,'She describes opposing wishes arriving quickly.','Hun beskriver motstridende ønsker som kommer raskt.','Ask about the shift without choosing the correct wish.','Spør om skiftet uten å velge det riktige ønsket.'],
    ['empathic-explorations',1,'Another moment stays near the confusion in those wishes.','Et annet øyeblikk blir ved forvirringen i de ønskene.','Explore both with room to slow down.','Undersøk begge med rom for å senke tempoet.'],
@@ -141,7 +141,7 @@ const paths={
   orientation:['Small, non-acute moments about distance, loneliness and choosing contact. No trauma detail or increase in feeling is required.','Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves.'],
   rows:[
    ['empathic-understanding',0,'Marcus begins with the daily routine and distance.','Marcus begynner med hverdagsrutinen og avstanden.','Reflect the distance without filling it with a feeling.','Speil avstanden uten å fylle den med en følelse.'],
-   ['providing-treatment-rationale',1,'He asks about work that could become too much.','Han spør om arbeid som kan bli for mye.','Explain choice and a manageable amount.','Forklar valg og en håndterbar mengde.'],
+   ['providing-treatment-rationale',1,'He asks about work that could become too much.','Han spør om arbeid som kan bli for mye.','Explain choice and a manageable amount.',"Forklar valgmuligheter og et omfang klienten kan håndtere."],
    ['empathic-affirmation-validation',1,'Another moment brings judgment about missing words.','Et annet øyeblikk vekker selvkritikk over ord som mangler.','Validate difficulty without demanding a clear account.',"Valider det vanskelige uten å kreve at han kan beskrive det tydelig."],
    ['exploratory-questions',0,"Marcus describes numbness and a wave that seems to come from nowhere.","Marcus beskriver nummenhet og en bølge som kommer ut av det blå.",'Ask one small question, leaving space for not knowing.','Still ett lite spørsmål med plass til å ikke vite.'],
    ['empathic-explorations',0,'Another moment stays near the unclear experience.','Et annet øyeblikk blir ved den uklare opplevelsen.','Explore at the edge rather than search for trauma details.','Undersøk ved kanten fremfor å lete etter traumadetaljer.'],

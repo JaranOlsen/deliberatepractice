@@ -248,8 +248,8 @@ curriculum.push(
  ['rationale-physical-limits','providing-treatment-rationale','case-mia','easy_01',
   'Your hands set a real limit. Talking about what stopping means to you may help clarify support or choices, alongside medical care and practical adaptations. It does not promise to change the arthritis.',
   'The hand limit is just an emotion you are avoiding. If you feel it properly, the arthritis will go away.',
-  'Begrensningene i hendene dine er reelle. Å snakke om hva det betyr å måtte stoppe, kan tydeliggjøre støtte eller valg, ved siden av medisinsk oppfølging og praktisk tilrettelegging. Det er ikke et løfte om å endre artritten.',
-  'Begrensningen i hendene er bare en følelse du unngår. Hvis du kjenner ordentlig på den, forsvinner artritten.'],
+  "Begrensningene i hendene dine er reelle. Å snakke om hva det betyr å måtte stoppe, kan tydeliggjøre støtte eller valg, ved siden av medisinsk oppfølging og praktisk tilrettelegging. Det er ikke et løfte om å endre leddgikten.",
+  "Begrensningen i hendene er bare en følelse du unngår. Hvis du kjenner ordentlig på den, forsvinner leddgikten."],
  ['rationale-protects-facts','providing-treatment-rationale','case-nora','moderate_01',
   'We can take what Ben said seriously and explore how it affects your expectations and what support you want. Exploring a feeling does not make his behavior your responsibility.',
   'If you change your expectations, we can stop calling what Ben said discrimination; your sensitivity is the real problem.',
@@ -263,7 +263,7 @@ curriculum.push(
  ['rationale-choice-about-guess','providing-treatment-rationale','case-mia','hard_01',
   'Any guess I make needs checking with you. You can agree, change it, reject it, or remain unsure; we can explore without deciding the meaning in advance.',
   'My training means I know the real feeling, even if you disagree. Your task is to accept my explanation.',
-  'En gjetning fra meg må undersøkes sammen med deg. Du kan være enig, endre den, avvise den eller være usikker. Vi kan utforske uten å bestemme meningen på forhånd.',
+  "En gjetning fra meg må undersøkes sammen med deg. Du kan være enig, endre den, avvise den eller være usikker. Vi kan utforske uten å bestemme på forhånd hva opplevelsen betyr for deg.",
   'Opplæringen min gjør at jeg kjenner den egentlige følelsen selv om du er uenig. Din oppgave er å godta forklaringen min.']
 );
 curriculum.push(

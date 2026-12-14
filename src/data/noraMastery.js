@@ -6,7 +6,7 @@ import {EXTENSION_CRITERIA} from './skillExtensions.js';
 const paths={
  easy:[
   ['empathic-understanding',0,'Nora begins with the comment about presenting her design.','Nora begynner med kommentaren om å presentere tegningene.','Reflect the exclusion alongside the wanted work.',"Speil både at de ønsket arbeidet hennes, og at hun ble holdt utenfor."],
-  ['providing-treatment-rationale',0,'She asks what exploring the impact could offer.','Hun spør hva det kan gi å undersøke virkningen.','Give a modest rationale without promising workplace change.','Gi en beskjeden begrunnelse uten å love endring på jobben.'],
+  ['providing-treatment-rationale',0,'She asks what exploring the impact could offer.','Hun spør hva det kan gi å undersøke virkningen.','Give a modest rationale without promising workplace change.',"Gi en nøktern begrunnelse uten å love endring på jobben."],
   ['empathic-affirmation-validation',0,'Another moment brings self-judgment about still being upset.','Et annet øyeblikk vekker selvkritikk over fortsatt å være opprørt.','Make the reaction understandable in its concrete context.','Gjør reaksjonen forståelig i den konkrete sammenhengen.'],
   ['exploratory-questions',3,"Nora recalls not wanting to look at her drawings.","Nora husker at hun ikke ville se på tegningene sine.",'Ask one open question about that unclear experience.','Still ett åpent spørsmål om den uklare opplevelsen.'],
   ['empathic-explorations',0,'In this moment, the hurt from the comment is already present.','I dette øyeblikket er det såre fra kommentaren allerede til stede.','Explore the hurt she is noticing now.','Undersøk det såre hun merker nå.'],

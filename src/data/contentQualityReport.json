@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T10:35:27.712Z",
-  "revision": "2026-12-13-v27",
+  "generatedAt": "2026-12-14T00:19:59.943Z",
+  "revision": "2026-12-14-v28",
   "duplicateStatementCount": 0,
   "skillPurityWarningCount": 0,
-  "editorialReviewHintCount": 122,
-  "reviewQueueCount": 27,
+  "editorialReviewHintCount": 120,
+  "reviewQueueCount": 30,
   "duplicateStatements": [],
   "skillPurityWarnings": [],
   "editorialReviewHintNote": "Wording signals only; review the clinical intention and context before deciding whether an edit is needed.",
@@ -752,13 +752,6 @@
       "suggestion": "We can support you in making the choice without celebrating a decision you have not made yet."
     },
     {
-      "id": "dp_providing-treatment-rationale_case-arne_easy_02",
-      "skillId": "providing-treatment-rationale",
-      "caseId": "case-arne",
-      "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "We could explore what enjoying it seems to say about your love for Eva, and see whether that meaning fits."
-    },
-    {
       "id": "dp_providing-treatment-rationale_case-arne_easy_10",
       "skillId": "providing-treatment-rationale",
       "caseId": "case-arne",
@@ -798,14 +791,7 @@
       "skillId": "providing-treatment-rationale",
       "caseId": "case-arne",
       "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "Let’s start there. Emotional exploration is optional; practical support can be useful without a deeper memory first."
-    },
-    {
-      "id": "dp_providing-treatment-rationale_case-mia_moderate_01",
-      "skillId": "providing-treatment-rationale",
-      "caseId": "case-mia",
-      "rule": "treatment_rationale_missing_explanatory_language",
-      "suggestion": "We could understand what it protects or asks for, without treating every angry reaction as helpful."
+      "suggestion": "Let’s start there. Emotional exploration is optional; practical support can be useful without exploring a memory first."
     },
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_04",

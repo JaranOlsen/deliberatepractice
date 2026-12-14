@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -31,9 +31,9 @@
         "normalize_experiential_work"
       ],
       "bridge": "Hun ber om brukbare ord med de kreftene hun har.",
-      "prompt": "Tilby en beskjeden begrunnelse for en kort forespørsel.",
+      "prompt": "Gi en nøktern begrunnelse for en kort forespørsel.",
       "text": "[Ettertenksom] Jeg vil ha noe jeg kan bruke, ikke en vakker setning jeg er for sliten til å si.",
-      "suggestion": "Vi kan sikte mot en kort beskjed med dine ord og se om den kan brukes med kreftene du har."
+      "suggestion": "Vi kan sikte mot en kort forespørsel med dine egne ord og se om du har krefter til å bruke den."
     },
     {
       "id": "mastery_mia_hard_03",

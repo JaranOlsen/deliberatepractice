@@ -1177,9 +1177,9 @@ export const LANGUAGE_OVERRIDES = {
     },
     "providing-treatment-rationale": {
       "name": "Behandlingsrasjonale for emosjonsfokusert terapi",
-      "description": "Forklar hensikten med følelsesarbeid med enkelt språk, knyttet til klientens bekymringer, mål og valgmuligheter.",
-      "summary": "En begrunnelse for behandlingen hjelper klienten å forstå hvorfor du inviterer til å rette oppmerksomheten mot følelser, og hvordan det henger sammen med det de ønsker fra terapien. Begynn med den konkrete bekymringen: Kanskje praten virker meningsløs, følelser kjennes farlige, eller klienten ønsker en praktisk endring. Svar kort på den bekymringen, fremfor å gi en generell innføring i EFT.\n\nFølelser kan hjelpe oss å legge merke til det som gjør vondt, det som betyr noe, og det vi trenger. Å utforske en reaksjon kan også gjøre det lettere å kjenne igjen det som skjer før vi trekker oss unna, angriper oss selv eller får et utbrudd. Beskriv dette som noe dere kan jobbe mot, ikke som et løfte om at én følelse vil gi et bestemt resultat.\n\nGjør arbeidet til et samarbeid. Forklar hvordan dere kan senke tempoet, ta en pause eller begynne med ett lite øyeblikk, og undersøk om begrunnelsen passer for klienten. Akutte behov for sikkerhet kommer først. En god begrunnelse gir oversikt og valgfrihet. Den overtaler ikke klienten til en oppgave og lover ikke hvor lang tid endring vil ta.\n\nÅ forstå en tilbakevendende smertefull reaksjon er ett steg. I EFT kan vi også arbeide med å kjenne en annen reaksjon på den, for eksempel omsorg for en redd side av seg selv eller sinne som hjelper en å verne en grense. Det kan endre hvordan en gammel smerte kjennes. Vi følger det som passer for klienten; ingen bestemt følelsesrekkefølge eller avslutning er et krav. Et tydelig nei er nok til å endre planen; en begrunnelse skal ikke brukes til å fortsette å be om et ja.",
-      "marker": "Klienten spør hvordan terapien virker, uttrykker skepsis eller frykt, eller nøler før en oppgave.",
+      "description": "Forklar med enkle ord hvorfor dere arbeider med følelser, og knytt det til klientens bekymringer, mål og valgmuligheter.",
+      "summary": "En begrunnelse for behandlingen hjelper klienten å forstå hvorfor du inviterer til å rette oppmerksomheten mot følelser, og hvordan det henger sammen med det klienten ønsker fra terapien. Begynn med den konkrete bekymringen: Kanskje praten virker meningsløs, følelser kjennes farlige, eller klienten ønsker en praktisk endring. Svar kort på den bekymringen, fremfor å gi en generell innføring i EFT.\n\nFølelser kan hjelpe oss å legge merke til det som gjør vondt, det som betyr noe, og det vi trenger. Å utforske en følelsesreaksjon kan også gjøre det lettere å kjenne igjen det som skjer før vi trekker oss unna, angriper oss selv eller får et utbrudd. Beskriv dette som noe dere kan jobbe mot, ikke som et løfte om at det å legge merke til én følelse vil gi et bestemt resultat.\n\nÅ forstå en tilbakevendende smertefull reaksjon er ett steg. I EFT kan vi også arbeide med å kjenne en annen reaksjon på den, for eksempel medfølelse med en redd side av seg selv eller sinne som hjelper en å verne en grense. Det kan endre hvordan en gammel smertefull følelse oppleves. Vi følger det som passer for klienten; ingen bestemt følelsesrekkefølge eller avslutning er et krav.\n\nGjør arbeidet til et samarbeid. Forklar hvordan dere kan senke tempoet, ta en pause eller begynne med ett lite øyeblikk, og undersøk om begrunnelsen passer for klienten. Akutte behov for sikkerhet kommer først. En god begrunnelse gir oversikt og valgfrihet. Den overtaler ikke klienten til en oppgave og lover ikke hvor lang tid endring vil ta. Et tydelig nei er nok til å endre planen; en begrunnelse skal ikke brukes til å fortsette å be om et ja.",
+      "marker": "Klienten spør hvordan terapien virker, tviler på nytten av å rette oppmerksomheten mot følelser, uttrykker frykt for å bli overveldet eller nøler før en opplevelsesbasert oppgave. Klienten kan virke undrende, skeptisk eller fjern når du inviterer til oppmerksomhet mot følelser eller kroppen.",
       "aim": "Hjelpe klienten å forstå hensikten med emosjonsarbeidet ut fra sin egen bekymring eller sitt eget mål. Gi en kort, ærlig forklaring med rom for å velge, stille spørsmål eller si nei.",
       "practiceFocus": "Svar på den aktuelle bekymringen om arbeidsmåten med hverdagsspråk. Knytt begrunnelsen til denne klientens mål når det trengs, og respekter valgene og grensene deres.",
       "commonMiss": "Å bli abstrakt, belærende eller for teoritung i stedet for samarbeidende og personlig relevant.",
@@ -3494,7 +3494,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-michael_02": {
       "text": "[Defensiv] Er ikke det å lete etter utløseren bare å bortforklare at jeg eksploderer?",
-      "suggestion": "Å forstå hva som setter i gang sinnet, fritar deg ikke for ansvar for det du gjør. Det kan hjelpe oss å merke reaksjonen tidligere og jobbe med en annen måte å svare på. Målet er å endre det du gjør, ikke bortforklare det."
+      "suggestion": "Å forstå hva som setter i gang sinnet, fritar deg ikke for ansvar for det du gjør. Det kan hjelpe oss å merke reaksjonen tidligere og jobbe med en annen måte å reagere på. Målet er å endre det du gjør, ikke bortforklare det."
     },
     "dp_providing-treatment-rationale_case-michael_03": {
       "text": "[Anspent] Hvorfor bremse når folk ser på og jeg må virke som om jeg har kontroll?",
@@ -3502,11 +3502,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-michael_04": {
       "text": "[Bekymret] Hvordan hjelper det å nærme meg skam hvis kona mi eller teamet mitt ser det som svakhet?",
-      "suggestion": "Du er redd for å miste respekt hvis du viser skam. Å utforske den her kan hjelpe deg å forstå hva som skjer når du kjenner deg utsatt. Du trenger ikke fortelle kona eller teamet om den for å jobbe med hvordan du svarer."
+      "suggestion": "Du er redd for å miste respekt hvis du viser skam. Å utforske den her kan hjelpe deg å forstå hva som skjer når du kjenner deg blottlagt. Du trenger ikke fortelle kona eller teamet om den for å jobbe med hvordan du reagerer."
     },
     "dp_providing-treatment-rationale_case-michael_05": {
       "text": "[Utfordrende] Kan vi hoppe over følelsene og bare lage et verktøy for når brystet blir varmt?",
-      "suggestion": "Vi kan jobbe med noe du kan bruke når det blir varmt i brystet. Å forstå hva du kjenner da, hjelper oss å velge et nyttig svar: kanskje å stoppe opp, sette en grense eller si hva som plaget deg. Vi trenger ikke begynne med en lang forklaring."
+      "suggestion": "Vi kan jobbe med noe du kan bruke når det blir varmt i brystet. Å forstå hva du kjenner da, hjelper oss å velge en nyttig måte å reagere på: kanskje å stoppe opp, sette en grense eller si hva som plaget deg. Vi trenger ikke begynne med en lang forklaring."
     },
     "dp_providing-treatment-rationale_case-michael_06": {
       "text": "[Bekymret] Hvordan hjelper det meg å lede at jeg merker stram kjeve når et møte blir spent?",
@@ -3514,15 +3514,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-michael_07": {
       "text": "[Bekymret] Hva om jeg eksploderer etter alt dette og alle sier at terapien mislyktes?",
-      "suggestion": "Et nytt utbrudd ville være viktig å ta på alvor, også hvordan det påvirket andre. Da ville vi ha noe konkret å gå gjennom: hva som skjedde før det, hva du merket, og hvor du kunne ha svart annerledes. Det hjelper oss å velge hva vi skal jobbe med videre."
+      "suggestion": "Du er redd for at et nytt utbrudd skal bli tatt som bevis på at terapien har mislyktes. Vi ville ta på alvor hvordan det påvirket andre, og gå gjennom det som skjedde, også hva du kjente og om arbeidsmåten vår hjelper. Én episode sier ikke alt. Gjennomgangen kan hjelpe oss å velge hva vi trenger å endre i arbeidet."
     },
     "dp_providing-treatment-rationale_case-michael_08": {
       "text": "[Bekymret] Hvordan skal mer prat bevise for kona mi at jeg kan slutte å eksplodere?",
-      "suggestion": "Kona di trenger å se endringer i det du gjør. Å utforske sinnet kan hjelpe oss å forstå hvordan det bygger seg opp, og øve på å svare annerledes. Så kan vi se ærlig på om utbruddene blir færre, og om du tar ansvar når et skjer."
+      "suggestion": "Kona di trenger å se endringer i det du gjør. Å utforske sinnet kan hjelpe oss å forstå hvordan det bygger seg opp, og øve på å reagere annerledes. Så kan vi se ærlig på om utbruddene blir færre, og om du tar ansvar når et skjer."
     },
     "dp_providing-treatment-rationale_case-michael_09": {
       "text": "[Utfordrende] Vil dette endre hvordan teamet ser meg, eller bare få meg til å analysere meg selv?",
-      "suggestion": "Du vil at arbeidet skal gjøre en forskjell i måten du leder på. Å forstå hva som skjer når du føler deg utfordret, kan hjelpe oss å øve på en annen tone eller et annet svar. Vi kan vurdere nytten ut fra det som endrer seg med teamet, ikke hvor mye du kan analysere."
+      "suggestion": "Du vil at arbeidet skal gjøre en forskjell i måten du leder på. Å forstå hva som skjer når du føler deg utfordret, kan hjelpe oss å øve på en annen tone eller en annen måte å reagere på. Vi kan vurdere nytten ut fra hva som endrer seg i samspillet med teamet, ikke hvor mye du kan analysere."
     },
     "dp_providing-treatment-rationale_case-michael_10": {
       "text": "[Flau] Hva skal jeg gjøre hvis jeg ikke er god på følelser og ikke har ord?",
@@ -3530,11 +3530,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-jason_01": {
       "text": "[Skeptisk] Hjelper dette faktisk sosial angst, eller lærer jeg bare å stirre på frykten?",
-      "suggestion": "Du vil vite hvordan dette hjelper utenfor terapirommet. Vi kan utforske hva som kjennes truende når folk ser på deg, og øve på å være i litt av den følelsen om gangen. Målet er at det å snakke skal bli mindre av en kamp med deg selv."
+      "suggestion": "Du vil vite hvordan dette hjelper utenfor terapirommet. Vi kan utforske hva som kjennes truende når folk ser på deg, og øve på å være litt i den følelsen, i et omfang du kan håndtere. Målet er at det å snakke skal bli mindre av en kamp med deg selv."
     },
     "dp_providing-treatment-rationale_case-jason_02": {
       "text": "[Blank] Hva om jeg blir blank her også og kaster bort hele timen?",
-      "suggestion": "Hvis det blir tomt, er det noe vi kan prøve å forstå, ikke en mislykket time. Vi kan senke tempoet og merke hva som skjer når ordene forsvinner. Da kan vi finne en måte å støtte deg på uten å øke presset om å snakke."
+      "suggestion": "Hvis du blir blank, er det noe vi kan prøve å forstå, ikke en mislykket time. Vi kan senke tempoet og merke hva som skjer når ordene forsvinner. Det kan hjelpe oss å finne en måte å støtte deg på uten å øke presset om å snakke."
     },
     "dp_providing-treatment-rationale_case-jason_03": {
       "text": "[Engstelig] Det er tankene som ødelegger alt, så hvorfor spør du stadig om brystet mitt?",
@@ -3542,7 +3542,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-jason_04": {
       "text": "[Bekymret] Når jeg legger merke til frykten, blir den sterkere, så hvorfor skulle jeg øve på det?",
-      "suggestion": "Du merker at frykten blir sterkere når du retter oppmerksomheten mot den. Det må vi ta på alvor og tilpasse tempoet. Målet er å forstå litt av det du opplever, med rom for å stoppe opp, uten at du må holde ut mer frykt."
+      "suggestion": "Du merker at frykten blir sterkere når du retter oppmerksomheten mot den. Det må vi ta på alvor og tilpasse tempoet. Målet er å forstå en håndterbar del av det du opplever, med rom for å ta en pause, fremfor å få deg til å holde ut mer frykt."
     },
     "dp_providing-treatment-rationale_case-jason_05": {
       "text": "[Nølende] Kan vi ikke bare lage et manus for hva jeg skal si før møter, så jeg ikke stivner?",
@@ -3566,7 +3566,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-jason_10": {
       "text": "[Stille] Hvorfor øve på øyekontakt når det kjennes som folk kan se alt som er galt med meg?",
-      "suggestion": "Blikkontakt er ikke et krav. Hvis det å bli sett er noe du vil jobbe med, kan vi utforske hva som gjør det så ubehagelig, og velge et lite steg sammen. Målet er større frihet til å ha kontakt, ikke at du må se på folk på en bestemt måte."
+      "suggestion": "Blikkontakt er ikke et krav. Hvis det å bli sett er noe du vil jobbe med, kan vi utforske hva som gjør at du kjenner deg blottlagt, og velge et lite steg sammen. Målet er større frihet til å ha kontakt, ikke at du må se på folk på en bestemt måte."
     },
     "dp_providing-treatment-rationale_case-laura_01": {
       "text": "[Bekymret] Hvis dette er hjernekjemi, hvorfor skulle det endre noe å snakke med deg?",
@@ -3598,7 +3598,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-laura_08": {
       "text": "[Langsomt og flatt] Hvordan skal jeg vite at dette virker når jeg fortsatt er nummen de fleste dager?",
-      "suggestion": "Vi kan se etter endringer som betyr noe for deg, selv om nummenheten fortsatt er der: et øyeblikk med interesse, litt mindre anstrengelse med noen som står deg nær, eller å klare å være til stede litt lenger. Det hjelper oss å vurdere sammen om arbeidet er nyttig."
+      "suggestion": "Vi kan se etter endringer som betyr noe for deg, selv om nummenheten fortsatt er der: et øyeblikk med interesse, at det blir litt lettere å være sammen med noen som står deg nær, eller å klare å være til stede litt lenger. Det hjelper oss å vurdere sammen om arbeidet er nyttig."
     },
     "dp_providing-treatment-rationale_case-laura_09": {
       "text": "[Nølende] Kan vi ikke bare snakke om praktiske ting så jeg slipper å kjenne alt dette?",
@@ -3610,7 +3610,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-carlos_01": {
       "text": "[Defensiv] Kommer dette til å gjøre meg myk? Folk må fortsatt vite at de ikke skal kødde med meg.",
-      "suggestion": "Du vil kunne stå opp for deg selv. Å forstå følelsene dine betyr ikke å gi fra deg grensene dine. Det kan hjelpe deg å være tydelig uten å bruke sinne til å skremme folk eller miste det du vil si av syne."
+      "suggestion": "Du vil kunne stå opp for deg selv. Å forstå følelsene dine betyr ikke at du må gi opp grensene dine. Det kan hjelpe deg å være tydelig uten å bruke sinne til å skremme folk eller miste det du vil si av syne."
     },
     "dp_providing-treatment-rationale_case-carlos_02": {
       "text": "[Anspent] Hvorfor snakke om følelser i stedet for å gi meg verktøy jeg kan bruke når jeg blir opphetet?",
@@ -3618,7 +3618,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-carlos_03": {
       "text": "[Anspent og sint] Hvordan hjelper dette når noen viser meg manglende respekt foran familien min?",
-      "suggestion": "Du vil kunne svare når noen er respektløse mot deg. Å utforske det som skjer inni deg, kan hjelpe oss å skille det du vil si, fra trangen til å slå tilbake. Så kan vi øve på et tydelig svar som ikke skremmer eller skader noen."
+      "suggestion": "Du vil kunne reagere når noen er respektløse mot deg. Å utforske det som skjer inni deg, kan hjelpe oss å skille det du vil si, fra trangen til å gå til angrep. Så kan vi øve på en tydelig måte å svare på som ikke skremmer eller skader noen."
     },
     "dp_providing-treatment-rationale_case-carlos_04": {
       "text": "[Skeptisk] Hvordan skal det å kjenne mer hindre meg i å miste brodden og bli overkjørt?",
@@ -3638,7 +3638,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-carlos_08": {
       "text": "[Defensiv] Jeg lærte at du må slå først, så hvorfor skulle det hjelpe å bremse?",
-      "suggestion": "Du lærte å slå først når du ventet fare. Nå trenger vi måter å svare på som ikke skader folk. Å senke tempoet lar oss undersøke det som kjennes truende, og øve på en annen handling, som å trekke deg unna før du slår."
+      "suggestion": "Du lærte å slå først når du ventet fare. Nå trenger vi måter å reagere på som ikke skader folk. Å senke tempoet gir oss mulighet til å undersøke det som kjennes truende, og øve på en annen handling, som å trekke deg unna før du slår."
     },
     "dp_providing-treatment-rationale_case-carlos_09": {
       "text": "[Skyldpreget] Barnet mitt så meg sint. Hvordan hjelper det ham at jeg snakker om følelser?",
@@ -3646,26 +3646,26 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-carlos_10": {
       "text": "[Defensiv] Hvordan unngår vi at dette blir årevis med prat mens familien min venter?",
-      "suggestion": "Du vil at familien skal se endring snart. Vi kan rette arbeidet mot situasjonene der sinnet gjør mest skade, forstå det som skjer før, og øve på et annet svar. Vi trenger også å se på hva som faktisk endrer seg hjemme, fremfor å anta at prat er nok."
+      "suggestion": "Du vil at familien skal se endring snart. Vi kan rette arbeidet mot situasjonene der sinnet gjør mest skade, forstå det som skjer før, og øve på en annen måte å reagere på. Vi trenger også å se på hva som faktisk endrer seg hjemme, fremfor å anta at prat er nok."
     },
     "dp_providing-treatment-rationale_case-nina_01": {
       "text": "[Skyldpreget] Er det ikke egoistisk å fokusere på følelsene mine når alle trenger noe fra meg?",
       "suggestion": "Du er redd for at det er egoistisk å gi følelsene dine oppmerksomhet når andre trenger deg. Følelsene kan hjelpe oss å forstå dine egne behov og grenser, også når du er utslitt. De behovene har verdi i seg selv. Vi kan undersøke hvordan du kan få plass ved siden av omsorgen du verdsetter å gi andre."
     },
     "dp_providing-treatment-rationale_case-nina_02": {
-      "text": "[Unnskyldende] Hva hjelper det å legge merke til kroppen når skylden treffer før jeg rekker å tenke?",
-      "suggestion": "Å legge merke til kroppen gir oss en annen måte å kjenne igjen skylden på, også når den kommer før en tydelig tanke. Det kan hjelpe oss å stoppe opp og forstå hva du trenger, før du bestemmer om du skal si ja. Vi kan begynne med det du allerede merker."
+      "text": "[Unnskyldende] Hva hjelper det å legge merke til kroppen når skyldfølelsen treffer før jeg rekker å tenke?",
+      "suggestion": "Å legge merke til kroppen gir oss en annen måte å kjenne igjen skyldfølelsen på, også når den kommer før en tydelig tanke. Det kan hjelpe oss å stoppe opp og forstå hva du trenger, før du bestemmer om du skal si ja. Vi kan begynne med det du allerede merker."
     },
     "dp_providing-treatment-rationale_case-nina_03": {
       "text": "[Bekymret] Hvordan skal følelsesarbeid hjelpe når jeg trenger konkrete steg før jeg drukner?",
       "suggestion": "Du trenger at noe endrer seg i hverdagen. Å lytte til følelsene dine kan hjelpe oss å forstå hvor belastningen blir for stor, og hvilken støtte eller grense du trenger. Vi kan bruke det til å velge ett konkret steg, fremfor å gi deg enda en liste å håndtere."
     },
     "dp_providing-treatment-rationale_case-nina_04": {
-      "text": "[Bekymret] Hvordan hjelper det å fokusere på skyld når jeg allerede får dårlig samvittighet av å si nei?",
-      "suggestion": "Målet er ikke å gi deg mer skyldfølelse. Vi kan utforske hva det å si nei ser ut til å bety om deg, og om skylden passer med det du faktisk ber om. Det hjelper oss å jobbe med en grense du kan stå ved, selv om skylden fortsatt er der."
+      "text": "[Bekymret] Hvordan hjelper det å fokusere på skyldfølelsen meg å si nei når jeg allerede har dårlig samvittighet?",
+      "suggestion": "Målet er ikke å gi deg mer skyldfølelse. Vi kan utforske hva det å si nei ser ut til å bety om deg, og om skyldfølelsen passer med det du faktisk ber om. Det hjelper oss å jobbe med en grense du kan stå ved, selv om skyldfølelsen fortsatt er der."
     },
     "dp_providing-treatment-rationale_case-nina_05": {
-      "text": "[Bekymret] Hvis folk kan forlate meg når jeg slutter å hjelpe, hvordan hjelper det å navngi behov?",
+      "text": "[Bekymret] Hvis folk kan forlate meg når jeg slutter å hjelpe, hvordan hjelper det å sette ord på behovene mine?",
       "suggestion": "Å sette ord på behovene dine kan ikke garantere at noen blir. Det hjelper oss å forstå hva du ønsker fra forholdet, hva du frykter, og hvem som kan møte deg. Vi kan se på det sammen før du bestemmer hva du vil be om."
     },
     "dp_providing-treatment-rationale_case-nina_06": {
@@ -3678,15 +3678,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-nina_08": {
       "text": "[Bekymret] Hvordan blir det lettere å be om hjelp når det å trenge noe kjennes som for mye?",
-      "suggestion": "Vi kan begynne med en liten, konkret forespørsel og merke hva som gjør det vanskelig å be. Det hjelper oss å forstå skammen og velge noen det er rimelig å vende seg til. Du trenger ikke be om alt på én gang."
+      "suggestion": "Vi kan begynne med en liten, konkret forespørsel og merke hva som gjør det vanskelig å be. Å forstå det som gjør det vanskelig, kan hjelpe oss å velge noen det er rimelig å vende seg til. Du trenger ikke be om alt på én gang."
     },
     "dp_providing-treatment-rationale_case-nina_09": {
-      "text": "[Skyldpreget] Hvis jeg fokuserer på behov, blir jeg ikke den trengende personen jeg misliker?",
+      "text": "[Skyldpreget] Hvis jeg fokuserer på behov, blir jeg ikke en person som stadig trenger noe fra andre – en sånn jeg misliker?",
       "suggestion": "Du er redd for at det å ha behov skal gjøre deg til en du misliker. Å utforske dem kan hjelpe deg å velge hva du vil be om og hvor du trenger en grense, før du blir helt utslitt. Du kan verdsette omsorg for andre og samtidig gi deg selv plass."
     },
     "dp_providing-treatment-rationale_case-nina_10": {
-      "text": "[Sliten] Hvordan skal jeg vite at dette faktisk hjelper og ikke bare gjør meg mer selvopptatt?",
-      "suggestion": "Vi kan se etter endringer du selv ønsker: å be mer direkte om hjelp, få litt hvile eller si nei når du er utslitt. Det hjelper oss å se om oppmerksomheten mot følelsene dine gjør en forskjell i hverdagen."
+      "text": "[Sliten] Hvordan skal jeg vite at dette faktisk hjelper og ikke bare gjør meg mer opptatt av meg selv?",
+      "suggestion": "Du vil ha hjelp, ikke bare bli mer opptatt av deg selv. Vi kan se etter endringer du selv ønsker: å be mer direkte om hjelp, få litt hvile eller si nei når du er utslitt. Det hjelper oss å se om oppmerksomheten mot følelsene dine gjør en forskjell i hverdagen."
     },
     "dp_providing-treatment-rationale_case-aisha_01": {
       "text": "[Bekymret] Hva om det å snakke om å bli forlatt gjør at jeg vil skade meg igjen før jeg klarer å stoppe det?",
@@ -3697,7 +3697,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du trenger å vite hva du kan stole på. Jeg kan ikke love aldri å forlate deg, men jeg kan være tydelig om timene våre, kontakt og en eventuell avslutning. Å utforske hva de grensene vekker, kan hjelpe oss å planlegge støtte til de vanskeligste tidene."
     },
     "dp_providing-treatment-rationale_case-aisha_03": {
-      "text": "[Panisk] Hvis du avlyser, hvordan skal det å navngi alarmen stoppe meg fra å gjøre noe drastisk?",
+      "text": "[Panisk] Hvis du avlyser, hvordan skal det å sette ord på alarmen stoppe meg fra å gjøre noe drastisk?",
       "suggestion": "Å sette ord på frykten er ikke nok alene. Når du sier «noe drastisk», mener du å skade deg selv eller ta livet ditt? Det trenger vi å forstå først. Så kan vi avtale hvilken støtte du kan bruke hvis en time blir avlyst."
     },
     "dp_providing-treatment-rationale_case-aisha_04": {
@@ -3709,12 +3709,12 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg prøver å hjelpe deg å merke noe i rommet mens panikken er sterk. Stolen eller gulvet kan gi deg noe å vende oppmerksomheten tilbake til. Vi kan se om det hjelper. Hvis det blir verre av å fokusere på pusten, trenger vi ikke gjøre det."
     },
     "dp_providing-treatment-rationale_case-aisha_06": {
-      "text": "[Desperat] Hvordan hjelper det å jobbe med behovet når jeg vil ha beroligelse fra deg med én gang?",
-      "suggestion": "Bekreftelse kjennes akutt, og du ønsker noe som hjelper utover dette øyeblikket. Vi kan utforske det som skjer når du frykter å miste kontakten, og øve på å be om støtte innenfor tydelige grenser. Målet er å finne flere måter å håndtere det på enn bekreftelse fra meg alene."
+      "text": "[Desperat] Hvordan hjelper det å jobbe med at jeg trenger andre så mye, når jeg trenger at du beroliger meg med én gang?",
+      "suggestion": "Du trenger å bli beroliget nå, og du ønsker noe som hjelper utover dette øyeblikket. Vi kan utforske det som skjer når du frykter å miste kontakten, og øve på å be om støtte innenfor tydelige grenser. Målet er å finne flere måter å håndtere det på enn bare å bli beroliget av meg."
     },
     "dp_providing-treatment-rationale_case-aisha_07": {
-      "text": "[Panisk] Hvis vi fokuserer på denne relasjonen, blir jeg ikke knyttet og faller fra hverandre når den tar slutt?",
-      "suggestion": "Du er redd for å bli knyttet og så måtte møte en avslutning. Vi kan snakke åpent om forholdet vårt og grensene fra starten. Å forstå hva nærhet og avskjed vekker, hjelper oss å planlegge arbeidet og en avslutning, fremfor å la den frykten bli usagt."
+      "text": "[Panisk] Hvis vi fokuserer på denne relasjonen, kommer jeg ikke da til å knytte meg til deg og falle fra hverandre når den tar slutt?",
+      "suggestion": "Du er redd for å knytte deg til meg og så måtte møte en avslutning. Vi kan snakke åpent om forholdet vårt og grensene fra starten. Å forstå hva nærhet og avskjed vekker, hjelper oss å planlegge arbeidet og en avslutning, fremfor å la den frykten bli usagt."
     },
     "dp_providing-treatment-rationale_case-aisha_08": {
       "text": "[Bekymret] Hvordan skal dette hjelpe relasjonene mine å ikke eksplodere når jeg går fra å trygle til å skyve bort?",
@@ -3726,23 +3726,23 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-aisha_10": {
       "text": "[Mistenksom] Hver grense fra en terapeut høres ut som avstand, så hvorfor skulle jeg stole på dette?",
-      "suggestion": "Du hører en grense som avstand, så det ville overse frykten å bare be deg stole på den. Vi kan utforske hva hver grense betyr for deg, samtidig som jeg er tydelig på hva jeg kan tilby. Det hjelper oss å gjøre arbeidet mer forutsigbart uten å love at frykten forsvinner."
+      "suggestion": "Du opplever grenser som avstand, så hvis jeg bare ba deg ha tillit til dem, ville jeg oversett frykten din. Vi kan utforske hva hver grense betyr for deg, samtidig som jeg er tydelig på hva jeg kan tilby. Det hjelper oss å gjøre arbeidet mer forutsigbart uten å love at frykten forsvinner."
     },
     "dp_providing-treatment-rationale_case-david_01": {
       "text": "[Kontrollert] Hvorfor fokusere på følelser når jeg trenger resultater folk faktisk kan se?",
-      "suggestion": "Du vil se endringer i hverdagen. Følelser er en del av det som skjer før du trekker deg unna eller svarer skarpt. Å forstå de øyeblikkene kan hjelpe deg å velge hvordan du svarer, og vi kan se sammen om det gjør en forskjell hjemme og på jobb."
+      "suggestion": "Du vil se endringer i hverdagen. Følelser er en del av det som skjer før du trekker deg unna eller svarer skarpt. Å forstå de øyeblikkene kan hjelpe deg å velge hvordan du reagerer, og vi kan se sammen om det gjør en forskjell hjemme og på jobb."
     },
     "dp_providing-treatment-rationale_case-david_02": {
       "text": "[Skeptisk] Hvordan er dette praktisk hvis jeg ikke vil bli psykoanalysert eller redusert til barndommen min?",
-      "suggestion": "Vi kan begynne med en situasjon i dag som du vil håndtere annerledes. Å undersøke det du kjenner mens det skjer, kan hjelpe oss å forstå hvorfor reaksjonen kommer så raskt, og øve på et annet svar. Hvis en forbindelse til tidligere erfaringer virker relevant, kan vi snakke om du vil ta den med. Det er ikke et krav for å begynne."
+      "suggestion": "Vi kan begynne med en aktuell situasjon som du vil håndtere annerledes. Å undersøke det du kjenner mens det skjer, kan hjelpe oss å forstå hvorfor reaksjonen kommer så raskt, og øve på en annen måte å reagere på. Hvis en forbindelse til tidligere erfaringer virker relevant, kan vi snakke om du vil ta den med. Det er ikke et krav for å begynne."
     },
     "dp_providing-treatment-rationale_case-david_03": {
       "text": "[Utfordrende] Hjelper dette ekteskapet mitt, eller handler det bare om meg?",
-      "suggestion": "Svarene dine er en del av det som skjer mellom deg og kona di. Å utforske hva du kjenner før du trekker deg unna eller snakker skarpt, kan hjelpe deg å velge et annet svar. Vi kan se om det endrer samtalene, uten å anta at arbeidet ditt alene vil ordne ekteskapet."
+      "suggestion": "Reaksjonene dine er en del av det som skjer mellom deg og kona di. Å utforske hva du kjenner før du trekker deg unna eller snakker skarpt, kan hjelpe deg å velge en annen måte å reagere på. Vi kan se om det endrer samtalene, uten å anta at arbeidet ditt alene vil ordne ekteskapet."
     },
     "dp_providing-treatment-rationale_case-david_04": {
       "text": "[Kontrollert] Jeg kan teorien allerede. Hvorfor bruke tid på følelser i stedet for å fikse atferd?",
-      "suggestion": "Å kjenne teorien og å merke reaksjonen din i øyeblikket er to forskjellige ting. Vi kan se nærmere på det du kjenner rett før det du vil endre. Da får vi noe konkret å øve på, utover å vite hvordan det burde fungere."
+      "suggestion": "Å kjenne teorien og å merke reaksjonen din i øyeblikket er to forskjellige ting. Vi kan se nærmere på det du kjenner rett før du gjør det du ønsker å endre på. Da får vi noe konkret å øve på, utover å vite hvordan det burde fungere."
     },
     "dp_providing-treatment-rationale_case-david_05": {
       "text": "[Såret, men skarp] Følelsene mine er problemet. Hvorfor skal vi fokusere på det som ødelegger alt?",
@@ -3762,11 +3762,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-david_09": {
       "text": "[Kravstor] Jeg trenger raske gevinster; jeg vil ikke inn i enda et endeløst innsiktsprosjekt.",
-      "suggestion": "Du vil at noe skal endre seg snart. Vi kan velge én situasjon der reaksjonen din skaper problemer, og jobbe med det du kjenner før det skjer. Så kan vi se om et annet svar hjelper, fremfor å måle fremgang bare i innsikt."
+      "suggestion": "Du vil at noe skal endre seg snart. Vi kan velge én situasjon der reaksjonen din skaper problemer, og jobbe med det du kjenner før det skjer. Så kan vi se om en annen måte å reagere på hjelper, fremfor å måle fremgang bare i innsikt."
     },
     "dp_providing-treatment-rationale_case-david_10": {
       "text": "[Kontrollert] Hvordan vet jeg at dette er verdt det og ikke bare enda et innsiktsprosjekt?",
-      "suggestion": "Vi kan bli enige om én endring som betyr noe for deg, som å bli i en vanskelig samtale. Å arbeide med det du kjenner når kritikken treffer, kan gi deg større valgfrihet i hvordan du svarer. Så kan vi vurdere hva som faktisk endrer seg og om tilnærmingen er nyttig, fremfor å måle fremgang bare i innsikt."
+      "suggestion": "Vi kan bli enige om én endring som betyr noe for deg, som å bli i en vanskelig samtale. Å arbeide med det du kjenner når kritikken treffer, kan gi deg større valgfrihet i hvordan du reagerer. Så kan vi vurdere hva som faktisk endrer seg og om tilnærmingen er nyttig, fremfor å måle fremgang bare i innsikt."
     },
     "dp_providing-treatment-rationale_case-marcus_01": {
       "text": "[Flatt] Prat endrer ikke det som skjedde, så hvorfor åpne døra til det?",
@@ -3786,14 +3786,14 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-marcus_05": {
       "text": "[Hyperårvåken] Hvordan skal det å sitte med følelser hjelpe marerittene, i stedet for å gjøre nettene verre?",
-      "suggestion": "Du er redd nettene blir verre. Vi trenger ikke fortelle marerittene på nytt for å begynne. Vi kan utforske hvordan de påvirker deg nå, og hva som hjelper deg etterpå. Så kan vi se om videre arbeid hjelper eller gjør det vanskeligere."
+      "suggestion": "Du er redd nettene blir verre. Vi trenger ikke fortelle marerittene på nytt for å begynne. Å utforske hva du kjenner og trenger etterpå, kan hjelpe oss å finne støtte for de vanskelige nettene. Vi ville undersøke om arbeidet hjelper eller gjør nettene vanskeligere."
     },
     "dp_providing-treatment-rationale_case-marcus_06": {
       "text": "[Flatt] Hvordan skal det å jobbe med kontakt hjelpe når det å være alene hindrer folk i å kreve noe av meg?",
-      "suggestion": "Å være alene gir deg ro fra andres krav. Vi kan utforske hva slags kontakt du selv kunne ønske, om du ønsker noen. Målet er å finne støtte samtidig som du beholder valgfriheten og grensene dine, ikke å overtale deg til å slippe alle inn."
+      "suggestion": "Å være alene gir deg ro fra andres krav. Vi kan utforske hva slags kontakt du selv kunne ønske deg, hvis du ønsker kontakt i det hele tatt. Målet er å finne støtte samtidig som du beholder valgfriheten og grensene dine, ikke å overtale deg til å slippe alle inn."
     },
     "dp_providing-treatment-rationale_case-marcus_07": {
-      "text": "[Flatt] Hva er fremgang for meg hvis det å føle seg normal er urealistisk?",
+      "text": "[Flatt] Hva er fremgang for meg hvis det ikke er et alternativ å føle seg normal?",
       "suggestion": "Vi kan begynne med det som ville gjøre hverdagen mer håndterbar for deg. Fremgang kan være bedre søvn, litt interesse for noe eller et lettere øyeblikk med en annen. Å se etter endringer du verdsetter, hjelper oss å vurdere om arbeidet er nyttig. «Normal» trenger ikke være målestokken."
     },
     "dp_providing-treatment-rationale_case-marcus_08": {
@@ -6622,11 +6622,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-sara_12": {
       "text": "[Nysgjerrig] Hvis jeg vet at bruddet er grunnen til at jeg er lei meg, hva mer prøver vi å finne ut ved å være i følelsen?",
-      "suggestion": "Det er viktig å vite hva som utløser det. Å være i følelsen kan hjelpe oss å skille savnet etter ham fra selvbebreidelsen, så vi kan møte hvert av dem på en mer hjelpsom måte. Vi kan prøve med ett lite øyeblikk, hvis du vil."
+      "suggestion": "Det er viktig å vite hva som utløser det. Å være i følelsen kan hjelpe oss å skille tristheten over å ha mistet ham fra selvbebreidelsen, så vi kan møte begge deler på en mer hjelpsom måte. Vi kan prøve med ett lite øyeblikk, hvis du vil."
     },
     "dp_providing-treatment-rationale_case-michael_11": {
       "text": "[Skeptisk] Jeg må slutte å glefse. Hvordan hjelper det hjemme at jeg forteller deg at jeg ble flau i et møte?",
-      "suggestion": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på et annet svar, og se om det hjelper hjemme."
+      "suggestion": "Du vil ha en endring du kan bruke hjemme. Vi kan undersøke hvordan flauhet og sinne henger sammen i et konkret øyeblikk, fremfor å anta at de alltid kommer i samme rekkefølge. Å forstå den reaksjonen kan hjelpe oss å øve på en annen måte å reagere på, og se om det hjelper hjemme."
     },
     "dp_providing-treatment-rationale_case-michael_12": {
       "text": "[Praktisk] Kan vi ikke avtale en regel for krangler? Hvis jeg har en regel, kan jeg følge den. Følelser virker ikke særlig pålitelige.",
@@ -6641,8 +6641,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du vil at dette skal hjelpe i de vanskelige øyeblikkene. Her kan vi rolig merke hva som skjer rett før du blir blank, så du lettere kan kjenne det igjen uten straks å dømme deg selv. Du kan velge hvor vi begynner."
     },
     "dp_providing-treatment-rationale_case-laura_11": {
-      "text": "[Flatt] Jeg bruker arbeidsdagen på å hjelpe folk å mestre. Jeg forstår ikke hvorfor det er bedre å snakke om det som gjør vondt enn å lære å håndtere det.",
-      "suggestion": "Mestring betyr noe. Følelsesarbeid kan gi en annen måte å møte et vondt øyeblikk på, for eksempel å møte deg selv med omsorg hvis du begynner å legge skylden på deg selv. Vi kan undersøke om det er nyttig, i et tempo du velger, uten å anta at nummenheten skjuler en bestemt følelse eller gi opp det som allerede hjelper."
+      "text": "[Flatt] Jeg bruker arbeidsdagen på å hjelpe folk å håndtere det de strever med. Jeg forstår ikke hvorfor det er bedre å snakke om det som gjør vondt enn å lære å håndtere det.",
+      "suggestion": "Mestring betyr noe. Arbeid med følelser kan gi deg enda en måte å møte et vondt øyeblikk på, for eksempel med omsorg for deg selv hvis du begynner å legge skylden på deg selv. Vi kan undersøke om det er nyttig, i et tempo du velger, uten å anta at nummenheten skjuler en bestemt følelse eller gi opp det som allerede hjelper."
     },
     "dp_providing-treatment-rationale_case-laura_12": {
       "text": "[På vakt] Du sier vi ikke må snakke om fortiden. Hvordan kan dette da virke hvis det er fortiden som er problemet med meg?",
@@ -6654,15 +6654,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-carlos_12": {
       "text": "[Bestemt] Jeg vil ikke bruke en time på å synes synd på meg selv. Jeg vil at familien min skal slutte å være redd for meg.",
-      "suggestion": "Familiens trygghet er målet. Å forstå såretheten eller trusselen rundt sinnet kan hjelpe deg å oppdage det tidligere og svare uten å skremme. Det unnskylder ikke at de blir redde. Vi kan nærme oss det uten å presse deg lenger enn du klarer."
+      "suggestion": "Familiens trygghet er målet. Å forstå hva som kjennes sårt eller truende når du blir sint, kan hjelpe deg å oppdage reaksjonen tidligere og reagere uten å skremme. Det unnskylder ikke at du skremmer dem. Vi kan nærme oss det uten å presse deg lenger enn du klarer."
     },
     "dp_providing-treatment-rationale_case-nina_11": {
       "text": "[Unnskyldende] Jeg kan snakke om hva jeg trenger i en hel time. Så går jeg hjem, og alle trenger fortsatt noe. Hva ville egentlig vært annerledes?",
       "suggestion": "Å sette ord på behovene fjerner ikke kravene. Det kan hjelpe deg å kjenne egne grenser før utmattelsen gjør alle valg vanskeligere, slik at omsorg for andre også kan romme omsorg for deg selv. Vi kan begynne med en situasjon du ønsker å forstå."
     },
     "dp_providing-treatment-rationale_case-nina_12": {
-      "text": "[Bekymret] Hvis vi gir plass til irritasjonen min, blir jeg ikke bare mindre omsorgsfull? Det å være til nytte er noe jeg faktisk verdsetter.",
-      "suggestion": "Vi kan respektere hvor viktig omsorg er for deg. Å lytte til irritasjonen kan hjelpe deg å merke når du har gitt mer enn du tåler, i stedet for at den bygger seg opp til omsorg kjennes umulig. Vi kan lytte til bare litt av den om gangen."
+      "text": "[Bekymret] Hvis vi gir plass til bitterheten min, blir jeg ikke bare mindre omsorgsfull? Det å være til nytte er noe jeg faktisk verdsetter.",
+      "suggestion": "Vi kan respektere hvor viktig omsorg er for deg. Å lytte til bitterheten kan hjelpe deg å merke når du gir mer enn du har kapasitet til over tid, i stedet for at den bygger seg opp til omsorg kjennes umulig. Vi kan lytte til bare litt av den om gangen."
     },
     "dp_providing-treatment-rationale_case-aisha_11": {
       "text": "[Intenst] Jeg kan navngi alle følelsene. Det hindrer meg ikke i å få panikk når noen blir stille. Hva skal egentlig skje etter at jeg har satt navn på den?",
@@ -6677,8 +6677,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du vil ha mer enn enda en forklaring. Hvis du vil, kan vi arbeide med ett håndterbart øyeblikk når det såre kommer frem, og hjelpe deg å kjenne en mer omsorgsfull eller respektfull måte å møte deg selv på. Det kan endre hvordan du bærer det vonde, fremfor bare å forklare hvor det kom fra. Vi må undersøke om det er nyttig for deg."
     },
     "dp_providing-treatment-rationale_case-david_12": {
-      "text": "[På vakt] Hvis jeg lar deg se hvor mye kritikken traff, hva hindrer at dette blir en øvelse i å sette meg på plass?",
-      "suggestion": "Å bli gjort liten er nettopp det du ikke vil. Målet er å forstå det såre under behovet for å forsvare deg, uten å ta fra deg verdigheten. Du kan si fra når arbeidet kjennes nedverdigende."
+      "text": "[På vakt] Hvis jeg lar deg se hvor vondt kritikken gjorde, hva hindrer at dette blir en øvelse i å sette meg på plass?",
+      "suggestion": "Å bli gjort liten er nettopp det du ikke vil. Målet er å forstå det såre under behovet for å forsvare deg, uten å ta fra deg verdigheten. Du kan si fra når arbeidet får deg til å kjenne deg liten."
     },
     "dp_providing-treatment-rationale_case-marcus_11": {
       "text": "[Flatt] Det hjalp ikke å fortelle historien før. Jeg fikk bare ikke sove. Det gjør jeg ikke igjen.",

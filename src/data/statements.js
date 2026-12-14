@@ -1892,7 +1892,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worried] What if I blow up after all this and everyone says therapy failed?",
-        "suggestion": "Another outburst would matter, and we would need to take its effect seriously. It would also give us something specific to review: what happened before it, what you noticed, and where a different response was possible. That helps us decide what to work on next."
+        "suggestion": "You worry another outburst would be taken as proof that therapy failed. We would take its effect on others seriously and review what happened, including the feelings involved and whether our approach is helping. One episode would not tell us everything; that review can help us decide what needs to change in the work."
       },
       {
         "text": "[Worried] How does more talking prove to my wife that I can stop exploding?",
@@ -2096,7 +2096,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worried] How does asking for help get easier when needing anything feels like too much?",
-        "suggestion": "We can begin with a small, specific request and notice what makes it hard to ask. That helps us understand the shame and choose someone you can reasonably turn to. You do not have to ask for everything at once."
+        "suggestion": "We can begin with a small, specific request and notice what makes it hard to ask. Understanding that difficulty can help us choose someone you can reasonably turn to. You do not have to ask for everything at once."
       },
       {
         "text": "[Guilty] If I focus on needs, won't I become the needy person I dislike?",
@@ -2104,7 +2104,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tired] How will I know this is actually helping and not just making me more self-focused?",
-        "suggestion": "We can look for changes you actually want: asking for help more directly, getting some rest, or saying no when you are exhausted. That helps us check whether attention to your feelings is changing daily life."
+        "suggestion": "You want help, not just more attention on yourself. We can look for changes you actually want: asking for help more directly, getting some rest, or saying no when you are exhausted. That helps us check whether attention to your feelings is changing daily life."
       },
       {
         "text": "[Apologetic] I could name what I need for a whole hour. Then I go home and everyone still needs things. What would actually be different?",
@@ -2234,7 +2234,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hypervigilant] How will sitting with feelings help the nightmares instead of making the nights worse?",
-        "suggestion": "You are worried the nights will get worse. We do not need to retell the nightmares to begin. We can explore how they affect you now and what helps you recover afterwards, then check whether any further work is helping or making things harder."
+        "suggestion": "You are worried the nights will get worse. We do not need to retell the nightmares to begin. Exploring what you feel and need afterwards may help us choose support for those difficult nights. We would check whether the work helps or makes the nights harder."
       },
       {
         "text": "[Flat] How is working on connection supposed to help when being alone keeps people from wanting things from me?",

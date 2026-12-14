@@ -1,13 +1,13 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-13-v27
-Generated: 2026-12-13T10:35:27.714Z
+Revision: 2026-12-14-v28
+Generated: 2026-12-14T00:19:59.944Z
 
 ## Gate
-- Approved items: 849/2856
+- Approved items: 809/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
-- Editorial wording hints: 122 (signals to inspect, not skill-failure verdicts)
+- Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
 - Automated checks do not grant clinical approval; keep review status and unresolved clinical questions visible.
 
 ## Manual Spot-Check
@@ -470,15 +470,106 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-nora_hard_07 (pending): Do not invent a response becoming closer; explore only the reported change. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_hard_09 (pending): Feeling wrong need not mean an objective cost; let her choose the starting point without deciding either job outcome. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nora_hard_10 (pending): Make the next-feeling sequence idiomatic without converting the client correction into guilt as a settled label.
+- dp_providing-treatment-rationale_case-sara_12 (pending): Preserve sadness about losing him rather than narrowing it to missing him; keep a small optional trial rather than promise a particular outcome.
+- dp_providing-treatment-rationale_case-michael_02 (pending): Keep a different response broad enough for behavior, not only a verbal answer; retain responsibility and the distinction between explanation and excuse.
+- dp_providing-treatment-rationale_case-michael_04 (pending): Preserve feeling exposed rather than a generic being at risk, and response rather than only answering verbally; no disclosure to others is required.
+- dp_providing-treatment-rationale_case-michael_05 (pending): Response includes a pause or action as well as words; keep the practical tool request and brief rationale without making emotional labeling a prerequisite.
+- dp_providing-treatment-rationale_case-michael_07 (pending): Preserve reviewing where a different response was possible, rather than limit the work to what he could have said; take the effects of another outburst seriously.
+- dp_providing-treatment-rationale_case-michael_08 (pending): Keep observable behavioral change and accountability rather than make different spoken replies the sole treatment outcome.
+- dp_providing-treatment-rationale_case-michael_09 (pending): Make changes with the team idiomatic as interaction, and preserve tone or response rather than require verbal analysis as evidence of success.
+- dp_providing-treatment-rationale_case-michael_11 (pending): Preserve practicing a response beyond verbal answers and checking real-world usefulness; do not prescribe a fixed embarrassment-to-anger sequence.
+- dp_providing-treatment-rationale_case-jason_01 (pending): Restore manageable as tolerability for this client rather than only a small amount; do not promise that attention to fear immediately eliminates anxiety.
+- dp_providing-treatment-rationale_case-jason_02 (pending): Retain going blank and loss of words rather than introduce felt emptiness; preserve may-help tentativeness and no pressure to speak.
+- dp_providing-treatment-rationale_case-jason_04 (pending): Restore a manageable part and an actual pause; the rationale is understanding at a tolerable pace, not enduring more fear.
+- dp_providing-treatment-rationale_case-jason_10 (pending): Preserve feeling exposed in being seen rather than generic discomfort; retain that eye contact is optional and chosen connection is the aim.
+- dp_providing-treatment-rationale_case-laura_08 (pending): Make less strain with someone close natural Norwegian without equating progress with more intense emotion or disappearance of numbness.
+- dp_providing-treatment-rationale_case-laura_11 (pending): Give mestre/cope a natural object in Norwegian without adding a diagnosis, a new job, or dismissing practical coping.
+- dp_providing-treatment-rationale_case-carlos_01 (pending): Make not giving up boundaries natural Norwegian while retaining firm expression without intimidation.
+- dp_providing-treatment-rationale_case-carlos_03 (pending): Keep respond broader than speech at the opening, and lash out broad enough for verbal or physical aggression rather than specifically striking back.
+- dp_providing-treatment-rationale_case-carlos_08 (pending): Preserve non-harmful responses as actions rather than only verbal answers. The established violence history and expectation of being hurt ground the learned danger rule; no new specific event or diagnosis is supplied.
+- dp_providing-treatment-rationale_case-carlos_10 (pending): Keep practicing another response as behavioral change rather than only a different spoken answer, and retain checking what changes at home.
+- dp_providing-treatment-rationale_case-carlos_12 (pending): Preserve experienced hurt or threat rather than an established external threat, respond rather than only speak, and responsibility for frightening family rather than locating the issue solely in their fear.
+- dp_providing-treatment-rationale_case-nina_02 (pending): Make guilt an experienced feeling rather than actual blame or fault; retain already available bodily noticing without requiring a thought to come first.
+- dp_providing-treatment-rationale_case-nina_04 (pending): Restore saying no as the desired outcome, not a completed no that caused guilt; distinguish the feeling from fault and retain a limit that can stand while guilt remains.
+- dp_providing-treatment-rationale_case-nina_05 (pending): Make naming needs natural spoken Norwegian without promising that asking will make someone stay.
+- dp_providing-treatment-rationale_case-nina_08 (pending): Leave the difficulty of asking open instead of declaring shame as the feeling. The rationale can still connect experience, a realistic recipient and a small request without prescribing emotional content.
+- dp_providing-treatment-rationale_case-nina_09 (pending): Render needy as needing much from others in the clients self-critical fear, not trengende suggesting poverty or destitution, and not a therapist label of demanding behavior.
+- dp_providing-treatment-rationale_case-nina_10 (pending): Preserve self-focused without intensifying it into the more pejorative self-absorbed/selvopptatt judgment.
+- dp_providing-treatment-rationale_case-nina_12 (pending): Preserve resentment as situational bitter feeling, not merely irritation or a bitter personality; make sustainable giving about capacity over time rather than only endurance.
+- dp_providing-treatment-rationale_case-aisha_03 (pending): Make naming the alarm natural Norwegian while preserving the clients metaphor and the direct clarification of drastic in the unchanged response.
+- dp_providing-treatment-rationale_case-aisha_06 (pending): Preserve distressed neediness in the clients words and urgent reassurance rather than generic need or affirmation/bekreftelse; more sources of support do not remove the need for people.
+- dp_providing-treatment-rationale_case-aisha_07 (pending): Make becoming attached explicitly relational and natural Norwegian, not merely being tied; retain discussing the ending rather than promising never to end.
+- dp_providing-treatment-rationale_case-aisha_10 (pending): Translate hearing a limit as distance as the clients experience, not a literal hearing construction; retain predictability and clear offers without a promise that fear disappears.
+- dp_providing-treatment-rationale_case-david_01 (pending): Respond includes withdrawal and other actions as well as spoken replies; retain checking actual differences in daily life.
+- dp_providing-treatment-rationale_case-david_02 (pending): Present situation need not mean an event today; preserve a broad response and earlier history as optional rather than required.
+- dp_providing-treatment-rationale_case-david_03 (pending): Keep responses broad enough for withdrawal and sharp speech rather than only verbal answers, without promising his individual work alone will fix the marriage.
+- dp_providing-treatment-rationale_case-david_04 (pending): Clarify the behavior he wants to change as the event being preceded, not an unspecified thing or a deadline; retain knowing theory versus noticing experience.
+- dp_providing-treatment-rationale_case-david_09 (pending): Keep a different response broad enough for behavioral change, with usefulness checked rather than insight treated as the outcome.
+- dp_providing-treatment-rationale_case-david_10 (pending): Preserve choice in responding, including staying rather than withdrawing, not only a choice of spoken answer.
+- dp_providing-treatment-rationale_case-david_12 (pending): Preserve the hurt of criticism explicitly, and diminishing as feeling made small rather than necessarily humiliating; retain dignity and room to flag the therapists impact.
+- dp_providing-treatment-rationale_case-marcus_05 (pending): Restore recovering after nightmares rather than unspecified help afterwards; retain checking for adverse effects without requiring retelling.
+- dp_providing-treatment-rationale_case-marcus_06 (pending): Make if any contact natural and unambiguous Norwegian, not noen referring to an unspecified person; retain choice about whether contact is wanted.
+- dp_providing-treatment-rationale_case-marcus_07 (pending): Preserve off the table as an excluded possibility in the clients question without adding a clinical verdict that feeling normal is unrealistic.
+- dp_providing-treatment-rationale_case-arne_easy_02 (pending): Connect checking the meaning of enjoyment to the clients goal of workshop enjoyment; make the benefit possible rather than require guilt to vanish or diminish his love.
+- dp_providing-treatment-rationale_case-arne_easy_03 (pending): Avoid introducing plural therapists/dere; preserve the clients question about crying as an intended outcome.
+- dp_providing-treatment-rationale_case-arne_easy_04 (pending): Retain the present worn-out feeling rather than put it in the past; preserve exhaustion as stronger than ordinary tiredness, with room to notice it without making it evidence against love.
+- dp_providing-treatment-rationale_case-arne_easy_07 (pending): Make choosing a small amount natural as taking a small part of the work; retain honest possibility of stronger sadness after the session and alternatives.
+- dp_providing-treatment-rationale_case-arne_easy_08 (pending): Make guilt explicitly the feeling arising, not fault; enjoyment and grief can both matter.
 - dp_providing-treatment-rationale_case-arne_easy_09 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-arne_easy_11 (pending): Render practical help in its own right idiomatically, without making emotional insight a requirement before a practical problem merits attention.
+- dp_providing-treatment-rationale_case-arne_moderate_03 (pending): Replace procedural constant checking with hearing along the way whether he wants to continue; preserve brief slowing and ongoing choice without keeping him in an unwanted feeling. Resolve the earlier clinical-007 language question editorially.
+- dp_providing-treatment-rationale_case-arne_moderate_04 (pending): Make hearing anger idiomatic as listening to it; keep possible information rather than blame of Eva as the required meaning.
+- dp_providing-treatment-rationale_case-arne_moderate_05 (pending): Make hearing the good day and grief together natural Norwegian, and retain guilt as a feeling rather than actual fault.
+- dp_providing-treatment-rationale_case-arne_moderate_11 (pending): Address hesitation about inward work itself, not only unfamiliar vocabulary, with a genuine choice of experiential or practical focus.
 - dp_providing-treatment-rationale_case-arne_hard_02 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-arne_hard_05 (pending): A prompt can be an invitation or suggestion, not only a question; preserve correction and the clients own experience rather than producing a feeling.
+- dp_providing-treatment-rationale_case-arne_hard_06 (pending): Translate willingness as freely taking part rather than vilje suggesting willpower; energy and a real choice of less demanding work remain necessary.
+- dp_providing-treatment-rationale_case-arne_hard_07 (pending): Replace the unnatural deeper-memory construction in both languages; practical support does not require prior memory exploration.
+- dp_providing-treatment-rationale_case-arne_hard_08 (pending): Repair the subordinate clause while retaining a wish for anger itself to be heard, without a required anger-to-sadness sequence.
+- dp_providing-treatment-rationale_case-arne_hard_09 (pending): Repair the Norwegian modal while preserving a request for a concrete invitation rather than a method lecture.
+- dp_providing-treatment-rationale_case-arne_hard_10 (pending): Clarify life at home rather than physically changing the home, and support for the client rather than support needed by an abstract gap; retain no immediate-change guarantee.
+- dp_providing-treatment-rationale_case-arne_hard_12 (pending): Make persuaded out of loving natural Norwegian and guilt explicitly a feeling rather than fault; keep love intact and meaning checked against his own experience.
+- dp_providing-treatment-rationale_case-mia_easy_02 (pending): Make the need for something to be respected natural Norwegian; anger can be useful to hear without having to intensify it.
+- dp_providing-treatment-rationale_case-mia_easy_03 (pending): Preserve tiredness without automatically intensifying it to exhaustion; the known medical context and energy-led pacing remain intact.
+- dp_providing-treatment-rationale_case-mia_easy_06 (pending): Render being made grateful as an unwanted therapeutic aim, not the unnatural passive made-grateful construction; no gratitude-for-illness lesson is required.
 - dp_providing-treatment-rationale_case-mia_easy_09 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-mia_easy_11 (pending): Use the everyday Norwegian term for her established rheumatoid arthritis; emotional work accompanies medical care and does not establish an emotional cause of the disease.
+- dp_providing-treatment-rationale_case-mia_moderate_01 (pending): Meet the concern about relationships directly, linking understanding anger to choosing how to express needs rather than merely more anger or a blanket warning about harmful anger. Check whether it is useful rather than promise a relational outcome.
 - dp_providing-treatment-rationale_case-mia_moderate_03 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-mia_moderate_04 (pending): Make not continuing for the therapists sake natural and direct; stopping provides information about pace rather than disappointment.
+- dp_providing-treatment-rationale_case-mia_moderate_05 (pending): Make letting herself miss her old life grammatical and natural, without promising that missing it will end.
+- dp_providing-treatment-rationale_case-mia_moderate_07 (pending): Preserve not approving the situation rather than only not liking it, and active seeking of changes rather than merely wishing for them.
+- dp_providing-treatment-rationale_case-mia_moderate_10 (pending): Preserve the force of self-attack as hard self-criticism, alongside practical help, without promising laundry disappears or asserting a new practical-care requirement.
+- dp_providing-treatment-rationale_case-mia_moderate_12 (pending): Explain a possible present benefit of finding words while keeping tomorrows fatigue real; words clarify wishes without becoming an obligation to speak or evidence that physical capacity should improve.
+- dp_providing-treatment-rationale_case-mia_hard_01 (pending): Translate your meaning as personal meaning of experience, not merely your opinion; keep a guess correctable and uncertainty permissible.
 - dp_providing-treatment-rationale_case-mia_hard_02 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-mia_hard_04 (pending): Make imagining away a physical limit natural Norwegian; a request can be practised without denying an established bodily limitation.
 - dp_providing-treatment-rationale_case-mia_hard_05 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-mia_hard_06 (pending): Preserve dismissal as being brushed aside, not necessarily relational rejection; retain that fixing it is not her responsibility alone.
+- dp_providing-treatment-rationale_case-mia_hard_07 (pending): Repair the modal in the client boundary; accepting help is not a required progress test.
+- dp_providing-treatment-rationale_case-mia_hard_09 (pending): Make explaining away hurt natural Norwegian and restore his possible intentions as distinct from her actual felt impact.
+- dp_providing-treatment-rationale_case-mia_hard_10 (pending): Restore remembering a conversation as the proposed act, not one conversation itself changing everything; keep the larger picture intact.
+- dp_providing-treatment-rationale_case-mia_hard_12 (pending): Preserve a request rather than any message or instruction, and usable language within the clients actual energy.
 - dp_providing-treatment-rationale_case-nora_easy_01 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-nora_easy_02 (pending): Make the need for something to be respected idiomatic rather than needing respect for an object; feeling anger does not require acting on every impulse.
+- dp_providing-treatment-rationale_case-nora_easy_04 (pending): Preserve others responses as broader reactions, not only what they say; rehearsal does not guarantee how others respond.
 - dp_providing-treatment-rationale_case-nora_easy_06 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-nora_easy_09 (pending): Make no education burden and what she wants heard natural Norwegian, without turning the session into teaching the therapist about discrimination.
+- dp_providing-treatment-rationale_case-nora_easy_12 (pending): Clarify that today means this session in the treatment-rationale scene, not deciding what to do with the whole day; keep the destination open.
+- dp_providing-treatment-rationale_case-nora_moderate_01 (pending): Use everyday words for expectations and actual uncertainty, while taking Bens stated words and others responsibility seriously. Do not ask the client to defend the described exclusion or downgrade facts into imagined discrimination. Resolve the earlier clinical-007 language question editorially.
+- dp_providing-treatment-rationale_case-nora_moderate_03 (pending): Make being spoken for natural Norwegian while retaining both the wish for support and objection to others taking over her voice.
+- dp_providing-treatment-rationale_case-nora_moderate_04 (pending): Repair the awkward nominal construction while retaining a question about better explaining hurt, without guaranteeing others will listen.
+- dp_providing-treatment-rationale_case-nora_moderate_06 (pending): Make trying a small amount natural as approaching a little and checking the effect; retain pause and another direction rather than a reassurance that hurt cannot increase.
+- dp_providing-treatment-rationale_case-nora_moderate_07 (pending): Clarify whose values must not be assigned from parental background; do not infer the clients values from heritage.
+- dp_providing-treatment-rationale_case-nora_moderate_08 (pending): Preserve a request rather than a message/instruction, keeping wanted support alongside the desired change.
+- dp_providing-treatment-rationale_case-nora_moderate_09 (pending): Make slowing with a moment and not prescribing a reaction natural spoken Norwegian; follow what the client recognizes.
 - dp_providing-treatment-rationale_case-nora_moderate_12 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
+- dp_providing-treatment-rationale_case-nora_hard_03 (pending): Make underneath and the hurtful event grammatical and concrete without implying a deeper pain is needed to legitimize the actual event.
+- dp_providing-treatment-rationale_case-nora_hard_06 (pending): Make correctly expressing anger natural and preserve a chosen response beyond a spoken answer; universal acceptance is not a validity test.
+- dp_providing-treatment-rationale_case-nora_hard_07 (pending): Render declining a question naturally as not wanting to answer, preserving a clear boundary rather than an invitation to keep rephrasing.
+- dp_providing-treatment-rationale_case-nora_hard_08 (pending): Restore that possible intentions are Maxs, while the experience is hers; neither settles the other.
+- dp_providing-treatment-rationale_case-nora_hard_11 (pending): Preserve legal judgment as a legal conclusion, not only formally delivering a court verdict; the response offers orientation to qualified advice without deciding legal merits.
+- dp_providing-treatment-rationale_case-nora_hard_12 (pending): Keep an adaptable request rather than a generic message; one useful phrase is not a universal rule for all meetings.
 - dp_empathic-explorations_case-sara_12 (pending): Can the wondering reflection follow emerging relief without an added question or an imposed explanation?
 - dp_empathic-explorations_case-laura_05 (pending): Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance.
 - dp_empathic-explorations_case-david_08 (pending): Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting.

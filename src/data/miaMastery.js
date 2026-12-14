@@ -6,7 +6,7 @@ import {EXTENSION_CRITERIA} from './skillExtensions.js';
 const paths={
  easy:[
   ['empathic-understanding',1,'Mia begins with a moment of help from Alex.',"Mia begynner med å fortelle om hjelpen fra Alex.",'Reflect her frustration and wish to try for herself.','Speil frustrasjonen og ønsket om å prøve selv.'],
-  ['providing-treatment-rationale',4,'She asks what working on a request could offer.','Hun spør hva det kan gi å jobbe med en forespørsel.','Explain a small, practical use of exploration.','Forklar en liten, praktisk nytte av utforskning.'],
+  ['providing-treatment-rationale',4,'She asks what working on a request could offer.','Hun spør hva det kan gi å jobbe med en forespørsel.','Explain a small, practical use of exploration.',"Forklar én konkret måte utforskningen kan være til hjelp på."],
   ['empathic-affirmation-validation',3,'Another moment brings care and a wish to be asked together.','Et annet øyeblikk rommer omsorg og ønsket om å bli spurt.','Validate both without asking her to choose between them.','Valider begge uten å be henne velge mellom dem.'],
   ['exploratory-questions',0,'The conversation returns to Alex reaching for a bag.','Samtalen vender tilbake til at Alex strekker seg etter en veske.','Ask one open question about the unclear experience.','Still ett åpent spørsmål om den uklare opplevelsen.'],
   ['empathic-explorations',1,'In this moment, anger about being talked over is already present.','I dette øyeblikket er sinnet over å bli snakket over hodet på allerede til stede.','Explore what the anger wants heard.','Undersøk hva sinnet vil ha hørt.'],
@@ -20,7 +20,7 @@ const paths={
  ],
  moderate:[
   ['empathic-understanding',0,'Help from Alex brings gratitude and a lost chance to answer.',"Hjelpen fra Alex vekker takknemlighet, men han tar også fra henne muligheten til å svare selv.",'Reflect both meanings of the help.','Speil begge betydningene av hjelpen.'],
-  ['providing-treatment-rationale',2,'Mia asks how exploration could help with mixed feelings.','Mia spør hvordan utforskning kan hjelpe med blandede følelser.','Explain listening to both wishes without judging one away.','Forklar å lytte til begge ønsker uten å dømme bort det ene.'],
+  ['providing-treatment-rationale',2,'Mia asks how exploration could help with mixed feelings.','Mia spør hvordan utforskning kan hjelpe med blandede følelser.','Explain listening to both wishes without judging one away.',"Forklar hvordan dere kan lytte til begge ønskene uten å dømme ett av dem som feil."],
   ['empathic-affirmation-validation',0,'Another helpful act leaves a choice missing.',"Et annet øyeblikk handler om at Alex hjalp, men at Mia savnet å velge selv.",'Validate appreciation alongside the missing choice.',"Valider både at hun setter pris på hjelpen, og at hun savner å velge selv."],
   ['exploratory-questions',1,"Mia did not want the offer to stop, but something about its manner mattered.","Mia ville fortsatt ha tilbudet om hjelp, men det var noe ved måten det ble gitt på.","Ask what stood out about the way the offer came.","Spør hva hun særlig la merke til ved måten tilbudet ble gitt på."],
   ['empathic-explorations',1,'A wish for a say is present, followed by self-judgment.','Et ønske om å ha noe å si er til stede, fulgt av selvkritikk.','Make room for her wish and how it feels to express it.','Gi plass til ønsket og hvordan det kjennes å uttrykke det.'],
@@ -34,7 +34,7 @@ const paths={
  ],
  hard:[
   ['empathic-understanding',0,'Mia wants company without someone doing everything.','Mia ønsker selskap uten at noen gjør alt.',"Reflect both wishes without composing the message for her.","Speil begge ønskene uten å finne ordene for henne."],
-  ['providing-treatment-rationale',11,'She asks for usable words within her available energy.','Hun ber om brukbare ord med de kreftene hun har.','Offer a modest rationale for a short request.','Tilby en beskjeden begrunnelse for en kort forespørsel.'],
+  ['providing-treatment-rationale',11,'She asks for usable words within her available energy.','Hun ber om brukbare ord med de kreftene hun har.','Offer a modest rationale for a short request.',"Gi en nøktern begrunnelse for en kort forespørsel."],
   ['empathic-affirmation-validation',0,'In another moment, Mia says Ella asked properly and she still felt hurt.','I et annet øyeblikk sier Mia at Ella spurte på en ordentlig måte, og at hun likevel ble såret.','Give the hurt room without deciding who was at fault.','Gi det såre plass uten å avgjøre hvem som hadde skyld.'],
   ['exploratory-questions',6,"Mia knows what she wanted him to stop, but not quite what she wanted instead.","Mia vet hva hun ville at han skulle slutte med, men ikke helt hva hun ønsket i stedet.","Explore what she wanted instead without requiring a finished answer.","Utforsk hva hun ønsket i stedet uten å kreve et ferdig svar."],
   ['empathic-explorations',2,'In another moment, closeness is followed by wanting to hurry Alex.','I et annet øyeblikk kjenner hun seg nær Alex, før hun vil skynde på ham.','Follow the change without deciding what caused it.','Følg endringen uten å bestemme hva som forårsaket den.'],

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-13-v27",
+  "revision": "2026-12-14-v28",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -31,7 +31,7 @@
         "normalize_experiential_work"
       ],
       "bridge": "Mia spør hvordan utforskning kan hjelpe med blandede følelser.",
-      "prompt": "Forklar å lytte til begge ønsker uten å dømme bort det ene.",
+      "prompt": "Forklar hvordan dere kan lytte til begge ønskene uten å dømme ett av dem som feil.",
       "text": "[Usikker] En del av meg vil ha hjelp. En del hater å bli hjulpet. Hvordan rydder samtalen i det?",
       "suggestion": "Vi kan undersøke hva hver side ønsker i ett konkret øyeblikk. Det kan hjelpe oss å finne hvilken hjelp som passer deg, uten å bestemme at ett av ønskene er feil."
     },

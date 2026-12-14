@@ -35,7 +35,7 @@ const paths = {
  ],
  hard:[
   ['empathic-understanding',0,'Leo begins by asking for a careful distinction.',"Leo begynner med å be om at en viktig forskjell blir forstått.",'Hear the relief on his terms; avoid the interpretation he rejects.','Hør lettelsen på hans premisser; unngå tolkningen han avviser.'],
-  ['providing-treatment-rationale',2,'He asks what this work can offer without a promised endpoint.','Han spør hva arbeidet kan gi uten et lovet sluttpunkt.','Offer a bounded rationale without prescribing acceptance.','Tilby en avgrenset begrunnelse uten å foreskrive aksept.'],
+  ['providing-treatment-rationale',2,'He asks what this work can offer without a promised endpoint.','Han spør hva arbeidet kan gi uten et lovet sluttpunkt.','Offer a bounded rationale without prescribing acceptance.',"Gi en nøktern begrunnelse uten å gjøre aksept til et krav."],
   ['empathic-affirmation-validation',0,'In another moment, he wants the caregiving strain heard without absolution.',"I et annet øyeblikk vil han at belastningen ved omsorgen skal bli hørt, uten å bli frikjent.",'Validate the strain without approving every past choice.','Valider belastningen uten å godkjenne alle tidligere valg.'],
   ['exploratory-questions',3,'Leo makes a distinction within the relief itself.','Leo skiller mellom deler av selve lettelsen.','Let him choose which part to clarify first.','La ham velge hvilken del som skal tydeliggjøres først.'],
   ['empathic-explorations',0,'The ease is present, but a broad label would miss it.','Lettelsen er til stede, men en vid merkelapp ville bomme.','Explore the experience in his words.','Undersøk opplevelsen med hans ord.'],

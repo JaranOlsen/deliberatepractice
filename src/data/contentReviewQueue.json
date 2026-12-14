@@ -151,6 +151,37 @@
   },
   {
     "priority": "critical",
+    "id": "dp_providing-treatment-rationale_case-aisha_03",
+    "skillId": "providing-treatment-rationale",
+    "caseId": "case-aisha",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "suicide",
+      "self_harm"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_providing-treatment-rationale_case-carlos_08",
+    "skillId": "providing-treatment-rationale",
+    "caseId": "case-carlos",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "violence"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_providing-treatment-rationale_case-marcus_05",
+    "skillId": "providing-treatment-rationale",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_self-disclosure_case-aisha_03",
     "skillId": "self-disclosure",
     "caseId": "case-aisha",
