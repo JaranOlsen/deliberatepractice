@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T10:47:13.833Z",
-  "revision": "2026-12-14-v30",
+  "generatedAt": "2026-12-14T11:36:25.602Z",
+  "revision": "2026-12-14-v31",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -354,7 +354,7 @@
           },
           "no": {
             "statement": "[Anspent] Jeg tar bare et glass etter jobb fordi kona mi presser på; hvis hun sluttet å mase, hadde jeg ikke trengt det.",
-            "response": "Du knytter drikkingen til presset fra kona di. Jeg lurer på om det er vanskelig å tåle å bli anklaget, og om glasset gir deg litt avstand fra det."
+            "response": "Du knytter drikkingen til at du føler deg presset av kona di. Jeg lurer på om det er vanskelig å tåle å få skylden, og om glasset gir deg litt avstand fra det."
           }
         },
         {
@@ -367,7 +367,7 @@
           },
           "no": {
             "statement": "[Unnvikende] I vanskelige samtaler griper jeg etter telefonen når praten begynner å bli personlig.",
-            "response": "Du vender deg mot telefonen når samtalen blir personlig. Jeg lurer på om du kjenner deg utsatt og venter å bli dømt hvis du blir i samtalen."
+            "response": "Du vender deg mot telefonen når samtalen blir personlig. Jeg lurer på om du føler deg blottstilt og forventer å bli dømt hvis du blir i samtalen."
           }
         },
         {
@@ -380,7 +380,7 @@
           },
           "no": {
             "statement": "[Anspent og sint] Jeg blåser meg opp når noen utfordrer meg, før de kan se at det treffer.",
-            "response": "Du reagerer sterkt før de ser at utfordringen treffer. Jeg lurer på om du kjenner deg liten et øyeblikk som du ikke vil at de skal se."
+            "response": "Du reagerer sterkt før de rekker å se at utfordringen treffer. Jeg lurer på om det er et øyeblikk der du kjenner deg liten, som du ikke vil at de skal se."
           }
         }
       ]

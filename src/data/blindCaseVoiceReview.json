@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T10:47:13.833Z",
-  "revision": "2026-12-14-v30",
+  "generatedAt": "2026-12-14T11:36:25.602Z",
+  "revision": "2026-12-14-v31",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -780,8 +780,8 @@
             "response": "You keep the anger to yourself so you can stay nice. I wonder if you worry that people might pull away if they knew what you wanted."
           },
           "no": {
-            "statement": "[Splittet] Jeg svelger sinnet fordi det ikke er pent, og så bærer jeg bitterhet stille.",
-            "response": "Du holder sinnet for deg selv for å være snill. Jeg lurer på om du er redd folk vil trekke seg unna hvis de får vite hva du selv ønsker."
+            "statement": "[Splittet] Jeg svelger sinnet fordi det ikke er pent, og så kjenner jeg bitterhet mot alle uten å si noe om det.",
+            "response": "Du holder sinnet for deg selv for å være hyggelig. Jeg lurer på om du er redd for at folk kan trekke seg unna hvis de får vite hva du ønsker."
           }
         },
         {
@@ -794,7 +794,7 @@
           },
           "no": {
             "statement": "[På gråten] Jeg sluttet å følge ham, og så lånte jeg telefonen til en venn for å se om han virket lykkeligere.",
-            "response": "Du prøver å slutte å se, og samtidig må du vite; jeg lurer på om en del av deg er redd for at han er lettet over at du er borte."
+            "response": "Du prøver å slutte å følge med, men trenger fortsatt å vite. Jeg lurer på om en del av deg er redd for at han er lettet over at du er borte."
           }
         }
       ]
@@ -817,7 +817,7 @@
           },
           "no": {
             "statement": "[Kort] Jeg kunne ha bedt om hjelp med rapporten. I stedet jobbet jeg til midnatt. Jeg vil ikke at folk skal tro de må bære meg.",
-            "response": "Jeg lurer på om det å trenge hjelp kjennes nært det å bli sett som en som ikke duger."
+            "response": "Jeg lurer på om det å trenge hjelp nesten kjennes som å bli sett som en som ikke er dyktig nok."
           }
         },
         {
@@ -829,7 +829,7 @@
             "response": "Could there be a worry that letting his joke pass would mean losing respect in front of the others?"
           },
           "no": {
-            "statement": "[I forsvar] Gutta kan spøke om meg. Jeg spøker om dem. Men da den nye fyren slengte seg på, måtte jeg sette ham på plass.",
+            "statement": "[I forsvar] De på laget kan spøke om meg. Jeg spøker om dem. Men da den nye fyren slengte seg på, måtte jeg sette ham på plass.",
             "response": "Kan det være en bekymring for at du ville mistet respekt foran de andre hvis du lot vitsen hans passere?"
           }
         }
@@ -853,7 +853,7 @@
           },
           "no": {
             "statement": "[Langsomt og flatt] De fleste dager føler jeg meg avstengt. Folk snakker, og jeg nikker for det meste bare.",
-            "response": "Jeg lurer på om det å nikke kan kjennes som å gjøre det som forventes, uten egentlig å være til stede sammen med dem."
+            "response": "Jeg lurer på om det å nikke kan kjennes som å delta på autopilot, uten egentlig å være til stede sammen med dem."
           }
         },
         {

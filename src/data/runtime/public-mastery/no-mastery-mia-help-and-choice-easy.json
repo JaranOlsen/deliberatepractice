@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -84,7 +84,7 @@
       "bridge": "Et annet tilbud om hjelp vekker en skarp reaksjon.",
       "prompt": "Undersøk tentativt ønsket under reaksjonen.",
       "text": "[Rynker pannen] Ella sier «ikke tenk på det, jeg gjør det», og jeg blir skarp.",
-      "suggestion": "Kan noe av det skarpe være et ønske om å få bestemme hvordan det gjøres?"
+      "suggestion": "Kan noe av skarpheten handle om å ville være med og bestemme hvordan det gjøres?"
     },
     {
       "id": "mastery_mia_easy_07",

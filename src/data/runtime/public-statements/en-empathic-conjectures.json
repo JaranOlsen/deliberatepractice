@@ -3,7 +3,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -15,55 +15,55 @@
     {
       "id": "dp_empathic-conjectures_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] I stay late at work after the breakup, because getting home early feels worse.",
-      "suggestion": "Staying late keeps you away from the quiet apartment; maybe going home early brings the aloneness closer."
+      "suggestion": "Staying late keeps you away from home; maybe going home early brings the aloneness closer."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] I call myself dramatic when I still cry about it, even though I only do it alone.",
-      "suggestion": "Calling yourself dramatic turns the tears into something to hide; I wonder if there is shame about still needing to grieve."
+      "suggestion": "You call yourself dramatic for still crying. I wonder if there is shame about still needing to grieve."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Softly] When someone asks how I'm doing, I smile and change the subject.",
-      "suggestion": "You move away quickly with the smile; I wonder if being honestly seen feels both wanted and too exposed."
+      "suggestion": "You smile and change the subject. I wonder if you want someone to see how you really feel, while that also feels too exposing."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] When couples post anniversary photos, I roll my eyes and scroll past too fast.",
-      "suggestion": "The eye roll helps you get past it quickly; maybe underneath it there is an ache for that kind of closeness."
+      "suggestion": "You roll your eyes and scroll past too quickly; maybe there is an ache for that kind of closeness too."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -75,7 +75,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -87,7 +87,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -99,19 +99,19 @@
     {
       "id": "dp_empathic-conjectures_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Tearful] Nights are the worst; I replay little moments until I find something I could have done differently.",
-      "suggestion": "The replay keeps looking for a handle; maybe blaming yourself gives you a way to feel less powerless with the loss."
+      "suggestion": "You keep going back over those moments. Maybe blaming yourself is a way to feel less powerless with the loss."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -123,7 +123,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -135,7 +135,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -149,7 +149,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -161,19 +161,19 @@
     {
       "id": "dp_empathic-conjectures_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Defensive] When a coworker corrects me in front of the room, I laugh it off and then feel heat shoot up my neck.",
-      "suggestion": "The laugh covers it fast; I wonder if there is a quick flash of humiliation underneath."
+      "suggestion": "You laugh it off; I wonder if there is a quick flash of humiliation underneath."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -185,7 +185,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -197,19 +197,19 @@
     {
       "id": "dp_empathic-conjectures_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Tense and ashamed] When I have to apologize, my jaw tightens and I start explaining the whole situation.",
-      "suggestion": "The explanation comes in quickly; I wonder if apologizing touches shame, almost like losing ground."
+      "suggestion": "You start explaining the whole situation; I wonder if apologizing touches shame, almost like losing ground."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -221,7 +221,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -233,43 +233,43 @@
     {
       "id": "dp_empathic-conjectures_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] After I blow up, my kid looks careful around me, and I cannot meet his eyes.",
-      "suggestion": "His careful look seems to hit hard; I wonder if it touches shame about being scary to him."
+      "suggestion": "You notice that he seems careful around you, and cannot meet his eyes. I wonder if you feel ashamed at the thought that he may be scared of you."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Tense] When someone tells me to calm down, it sounds like they are calling me childish.",
-      "suggestion": "That phrase seems to shrink you quickly; I wonder if the anger protects against feeling dismissed."
+      "suggestion": "You hear “calm down” as being called childish. I wonder if you also feel hurt, as though your side does not matter."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Firm] I do not do feelings; I ask what we are going to do about it.",
-      "suggestion": "You move toward action fast; maybe feelings seem too exposing to stay with for long."
+      "suggestion": "You turn to what can be done; maybe feelings seem too exposing to stay with for long."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -281,7 +281,7 @@
     {
       "id": "dp_empathic-conjectures_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -295,7 +295,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -307,7 +307,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -319,7 +319,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -331,19 +331,19 @@
     {
       "id": "dp_empathic-conjectures_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] After I speak, I cringe for hours and imagine everyone replaying how ridiculous I sounded.",
-      "suggestion": "The cringe keeps replaying the moment; I wonder if being heard feels close to being laughed at."
+      "suggestion": "You cringe for hours afterward. I wonder if being heard feels close to being laughed at."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -355,7 +355,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -367,7 +367,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -379,7 +379,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -391,31 +391,31 @@
     {
       "id": "dp_empathic-conjectures_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] I drink before events because otherwise I stand by the wall checking my phone.",
-      "suggestion": "The drink helps you leave the wall; I wonder if it shields you from feeling exposed."
+      "suggestion": "You say you would otherwise stand by the wall on your phone. I wonder if drinking is a way of trying to feel less exposed."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] I stay quiet even when I have a good idea, and then replay it all day.",
-      "suggestion": "You stay hidden and then keep replaying it; maybe speaking up feels risky, but staying silent brings shame."
+      "suggestion": "You stay quiet and keep going over it; maybe speaking up feels risky, while staying silent brings shame."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -427,7 +427,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -441,7 +441,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -453,7 +453,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -465,19 +465,19 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Looks down] I stopped laughing when I got home. Her photograph was right there.",
-      "suggestion": "I wonder whether enjoying the afternoon suddenly felt disloyal. Or was it something else?",
+      "suggestion": "I wonder whether enjoying yourself suddenly felt disloyal. Or was it something else?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -489,7 +489,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -501,7 +501,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -513,7 +513,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -525,7 +525,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -537,7 +537,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -549,19 +549,19 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Quietly] I’m glad Emma calls. I listen for her name on the phone.",
+      "text": "[Quietly] I’m glad Emma calls. I look out for her name on the phone.",
       "suggestion": "Could those calls give you a welcome feeling of still being part of someone’s day?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -573,19 +573,19 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Softly] I slept through the night, and woke feeling bad about it.",
-      "suggestion": "I wonder if resting seemed to mean you’d stopped caring. Is that what the guilt said?",
+      "suggestion": "I wonder if sleeping through the night brought guilt, as though resting meant you had stopped caring.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -597,7 +597,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -609,7 +609,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -621,7 +621,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -633,7 +633,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -645,7 +645,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -657,7 +657,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -669,7 +669,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -681,7 +681,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -693,7 +693,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -705,7 +705,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -717,7 +717,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -729,7 +729,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -741,7 +741,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -753,7 +753,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -765,7 +765,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -777,7 +777,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -789,7 +789,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -801,7 +801,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -813,7 +813,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -825,7 +825,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -837,7 +837,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -849,7 +849,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -861,7 +861,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -875,7 +875,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -887,7 +887,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -899,7 +899,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -911,7 +911,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -923,7 +923,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -935,7 +935,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -947,7 +947,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -959,7 +959,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -971,7 +971,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -983,7 +983,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -995,7 +995,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1007,7 +1007,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1019,7 +1019,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1031,7 +1031,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1043,7 +1043,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1055,7 +1055,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1067,7 +1067,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1079,7 +1079,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1091,7 +1091,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1103,7 +1103,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1115,7 +1115,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1127,7 +1127,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1139,7 +1139,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1151,7 +1151,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1163,19 +1163,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Quietly] I thanked him twice. Then wished I hadn’t made such a performance of it.",
-      "suggestion": "I wonder if you felt you had to make receiving help easier for him? Or is that off?",
+      "suggestion": "I wonder if you felt you had to help him feel at ease with helping you. Or is that off?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1187,19 +1187,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Correcting the therapist’s guess] I am not ashamed of needing the chair. I just do not want the speech that comes with it.",
-      "suggestion": "Then shame about the chair does not fit. It is the speech that comes with it you do not want.",
+      "suggestion": "Then my guess about shame over needing the chair does not fit. It is the speech that comes with it you do not want.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1211,7 +1211,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1223,7 +1223,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1235,7 +1235,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1247,7 +1247,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1259,19 +1259,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Softly] I stayed quiet because I couldn’t bear another helpful answer.",
-      "suggestion": "Maybe you wanted someone to hear the difficulty without immediately changing it?",
+      "suggestion": "Maybe you wanted someone to hear the difficulty without immediately trying to change it?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1283,7 +1283,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1295,7 +1295,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1309,7 +1309,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1321,7 +1321,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1333,7 +1333,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1345,7 +1345,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1357,7 +1357,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1369,7 +1369,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1381,7 +1381,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1393,7 +1393,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1405,7 +1405,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1417,7 +1417,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1429,7 +1429,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1441,7 +1441,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1453,7 +1453,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1465,7 +1465,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1477,7 +1477,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1489,7 +1489,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1501,7 +1501,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1513,7 +1513,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1525,7 +1525,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1537,7 +1537,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1549,7 +1549,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1561,7 +1561,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1573,7 +1573,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1585,7 +1585,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1597,7 +1597,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1609,7 +1609,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1621,7 +1621,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1633,7 +1633,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1645,7 +1645,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1657,7 +1657,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1669,7 +1669,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1681,7 +1681,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1693,7 +1693,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1705,7 +1705,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1717,7 +1717,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1729,7 +1729,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"

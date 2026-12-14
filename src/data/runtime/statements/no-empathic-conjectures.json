@@ -3,7 +3,7 @@
     {
       "id": "dp_empathic-conjectures_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -15,165 +15,165 @@
     {
       "id": "dp_empathic-conjectures_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Jeg blir lenge på jobb etter bruddet, fordi det kjennes verre å komme tidlig hjem.",
-      "suggestion": "Å bli lenge på jobb holder deg unna den stille leiligheten; kanskje det å komme tidlig hjem bringer ensomheten nærmere."
+      "suggestion": "Du blir værende på jobb i stedet for å dra hjem. Kanskje det å komme tidlig hjem gjør det å være alene mer merkbart."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Jeg kaller meg dramatisk når jeg fortsatt gråter over det, selv om jeg bare gjør det alene.",
-      "suggestion": "Å kalle deg dramatisk gjør tårene til noe du må skjule; jeg lurer på om det finnes skam over at du fortsatt trenger å sørge."
+      "suggestion": "Du kaller deg dramatisk fordi du fortsatt gråter. Jeg lurer på om du kjenner skam over at du fortsatt trenger å sørge."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Når noen spør hvordan jeg har det, smiler jeg og skifter tema.",
-      "suggestion": "Du trekker deg raskt unna med smilet; jeg lurer på om det å bli sett ærlig kjennes både ønsket og for utsatt."
+      "suggestion": "Du smiler og skifter tema. Jeg lurer på om du ønsker at noen skal se hvordan du egentlig har det, samtidig som det kjennes for blottstillende."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Når par legger ut jubileumsbilder, himler jeg med øynene og scroller for fort videre.",
-      "suggestion": "Himlingen hjelper deg raskt forbi det; kanskje det under den finnes en verkende lengsel etter sånn nærhet."
+      "suggestion": "Du himler med øynene og scroller videre for fort. Kanskje det også ligger en sår lengsel etter slik nærhet der."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[På gråten] Jeg sluttet å følge ham, og så lånte jeg telefonen til en venn for å se om han virket lykkeligere.",
-      "suggestion": "Du prøver å slutte å se, og samtidig må du vite; jeg lurer på om en del av deg er redd for at han er lettet over at du er borte."
+      "suggestion": "Du prøver å slutte å følge med, men trenger fortsatt å vite. Jeg lurer på om en del av deg er redd for at han er lettet over at du er borte."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Jeg sier til meg selv at andre har ekte problemer, så jeg burde være takknemlig.",
-      "suggestion": "Du sier til deg selv at andre har ekte problemer. Jeg lurer på om det å la din egen smerte telle vekker en frykt for å bli avfeid."
+      "suggestion": "Du sier til deg selv at andre har ekte problemer. Jeg lurer på om du frykter å bli avfeid hvis du tar din egen smerte på alvor."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Flau] Jeg har skrevet en unnskyldning til ham tre ganger denne uken, selv om jeg ikke vet hva jeg egentlig gjorde galt.",
+      "text": "[Flau] Jeg har skrevet et utkast til en unnskyldning til ham tre ganger denne uken, selv om jeg ikke vet hva jeg har gjort galt.",
       "suggestion": "Jeg lurer på om det å finne noe å be om unnskyldning for ville gi deg en måte å forstå bruddet på, fremfor å bli stående uten å vite."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Nettene er verst; jeg spiller om igjen små øyeblikk til jeg finner noe jeg kunne gjort annerledes.",
-      "suggestion": "Gjennomspillingen leter etter et håndtak; kanskje det å skylde på deg selv gir deg en måte å kjenne deg mindre maktesløs i tapet."
+      "text": "[På gråten] Nettene er verst. Jeg går gjennom små øyeblikk om og om igjen til jeg finner noe jeg kunne gjort annerledes.",
+      "suggestion": "Du går gjennom de øyeblikkene om og om igjen. Kanskje det å legge skylden på deg selv er en måte å kjenne deg mindre maktesløs overfor tapet på."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Når du er snill mot meg, ser jeg ned og vil bytte tema.",
-      "suggestion": "Vennlighet virker vanskelig å ta rett inn; kanskje den berører en lengsel du er redd for å vise."
+      "suggestion": "Vennligheten virker vanskelig å ta imot. Kanskje den berører en lengsel du er redd for å vise."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "case_matrix_expansion"
       ],
       "text": "[Avvisende, så stille] Han kan beholde bildene. Jeg trenger dem ikke. Jeg sjekket likevel om han hadde tatt ned bildene av oss.",
-      "suggestion": "Jeg lurer på om det å se etter bildene også er en måte å sjekke om du fortsatt betyr noe for ham."
+      "suggestion": "Jeg lurer på om det å sjekke om bildene fortsatt er der, også er en måte å finne ut om du fortsatt betyr noe for ham."
     },
     {
       "id": "dp_empathic-conjectures_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Bestemt, etter en gjetning fra terapeuten] Nei, jeg er ikke redd for å være alene. Jeg er sint for at jeg fortsatte å si at det var greit når han avlyste. Det er den delen jeg vil at du hører.",
-      "suggestion": "Der tok jeg feil. Du er sint for at du fortsatte å si at det var greit, og du vil at det sinnet blir hørt. Jeg blir ved det du forteller meg."
+      "text": "[Bestemt, etter en gjetning fra terapeuten] Nei, jeg er ikke redd for å være alene. Jeg er sint for at jeg fortsatte å si at det var greit når han avlyste. Det er den delen jeg vil at du skal høre.",
+      "suggestion": "Der tok jeg feil. Du er sint for at du fortsatte å si at det var greit, og du vil at det sinnet skal bli hørt. Jeg blir ved det du forteller meg."
     }
   ],
   "case-michael": [
     {
       "id": "dp_empathic-conjectures_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Fast] Hvis noen stiller spørsmål ved meg i et møte, svarer jeg raskt og høyere enn jeg mente.",
-      "suggestion": "Du svarer raskt og høyt når noen stiller spørsmål ved deg. Jeg lurer på om du kjenner deg utsatt et øyeblikk før du svarer."
+      "text": "[Fast] Hvis noen stiller spørsmål ved meg i et møte, svarer jeg raskt og mer høylytt enn jeg hadde tenkt.",
+      "suggestion": "Du svarer raskt og høyt når noen stiller spørsmål ved deg. Jeg lurer på om du kjenner deg blottstilt et øyeblikk før du svarer."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Defensiv] Når en kollega retter på meg foran rommet, ler jeg det bort, og så skyter varmen opp i nakken.",
-      "suggestion": "Latteren dekker det raskt; jeg lurer på om det finnes et raskt glimt av ydmykelse under."
+      "text": "[Defensiv] Når en kollega retter på meg foran de andre, ler jeg det bort, og så kjenner jeg varmen skyte opp i nakken.",
+      "suggestion": "Du ler det bort. Jeg lurer på om du et kort øyeblikk også kjenner deg ydmyket."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -185,103 +185,103 @@
     {
       "id": "dp_empathic-conjectures_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Fast] Jeg holder tjenester i balanse. Jeg liker ikke å skylde noen noe.",
-      "suggestion": "Du passer nøye på balansen; jeg lurer på om det å skylde noen noe kjennes som å havne under."
+      "text": "[Fast] Jeg passer på at det blir like mye gi som ta. Jeg liker ikke å skylde noen noe.",
+      "suggestion": "Du passer nøye på balansen. Jeg lurer på om det å skylde noen noe kjennes som å stille svakere enn dem."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og skamfull] Når jeg må be om unnskyldning, strammer kjeven seg og jeg begynner å forklare hele situasjonen.",
-      "suggestion": "Forklaringen kommer raskt inn; jeg lurer på om det å be om unnskyldning berører skam, nesten som å tape terreng."
+      "suggestion": "Du begynner å forklare hele situasjonen. Jeg lurer på om det å be om unnskyldning vekker skam, nesten som å tape terreng."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Jeg tar bare et glass etter jobb fordi kona mi presser på; hvis hun sluttet å mase, hadde jeg ikke trengt det.",
-      "suggestion": "Du knytter drikkingen til presset fra kona di. Jeg lurer på om det er vanskelig å tåle å bli anklaget, og om glasset gir deg litt avstand fra det."
+      "suggestion": "Du knytter drikkingen til at du føler deg presset av kona di. Jeg lurer på om det er vanskelig å tåle å få skylden, og om glasset gir deg litt avstand fra det."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Fast] Jeg leser alles arbeid om igjen før en presentasjon, fordi én feil ville slå tilbake på meg.",
-      "suggestion": "Du vokter deg mot at én feil skal lande på deg; jeg lurer på om skyld allerede kjennes forventet før noe har gått galt."
+      "suggestion": "Du prøver å passe på at én feil ikke skal slå tilbake på deg. Jeg lurer på om du allerede forventer å få skylden, før noe har gått galt."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Etter at jeg eksploderer, blir barnet mitt forsiktig rundt meg, og jeg klarer ikke å møte blikket hans.",
-      "suggestion": "Det forsiktige blikket ser ut til å treffe hardt; jeg lurer på om det berører skam over å være skremmende for ham."
+      "text": "[Skamfull] Etter at jeg eksploderer, virker barnet mitt forsiktig rundt meg, og jeg klarer ikke å møte blikket hans.",
+      "suggestion": "Du merker at han virker forsiktig rundt deg, og klarer ikke å møte blikket hans. Jeg lurer på om du kjenner skam ved tanken på at han kan være redd for deg."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Når noen sier at jeg skal roe meg ned, høres det ut som de kaller meg barnslig.",
-      "suggestion": "Den setningen ser ut til å gjøre deg liten fort; jeg lurer på om sinnet beskytter mot å kjenne seg avfeid."
+      "suggestion": "Du hører «ro deg ned» som om de kaller deg barnslig. Jeg lurer på om du også kjenner deg såret, som om din side ikke betyr noe."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Fast] Jeg driver ikke med følelser; jeg spør hva vi skal gjøre med det.",
-      "suggestion": "Du går raskt mot handling; kanskje følelser kjennes for blottstillende å bli værende med lenge."
+      "suggestion": "Du vender deg mot det som kan gjøres. Kanskje det å bli ved følelsene en stund kjennes for blottstillende."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "case_matrix_expansion"
       ],
       "text": "[Kort] Jeg kunne ha bedt om hjelp med rapporten. I stedet jobbet jeg til midnatt. Jeg vil ikke at folk skal tro de må bære meg.",
-      "suggestion": "Jeg lurer på om det å trenge hjelp kjennes nært det å bli sett som en som ikke duger."
+      "suggestion": "Jeg lurer på om det å trenge hjelp nesten kjennes som å bli sett som en som ikke er dyktig nok."
     },
     {
       "id": "dp_empathic-conjectures_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -295,31 +295,31 @@
     {
       "id": "dp_empathic-conjectures_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Blank] Jeg øver på hver setning før et møte, og så blir hodet likevel blankt når folk vender seg mot meg.",
-      "suggestion": "Du forbereder deg nøye, og så blir det likevel tomt. Jeg lurer på om det å ha blikkene på deg kjennes som å bli vurdert."
+      "suggestion": "Du forbereder deg nøye, og så står det likevel stille i hodet. Jeg lurer på om det å ha blikkene på deg kjennes som å bli vurdert."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Nølende] Når jeg blir invitert ut, sier jeg at jeg er opptatt før jeg rekker å kjenne om jeg vil gå.",
-      "suggestion": "«Opptatt»-svaret kommer fort; jeg lurer på om det beskytter deg mot å finne ut om du ville hørt til."
+      "text": "[Nølende] Når jeg blir invitert ut, sier jeg at jeg er opptatt før jeg rekker å finne ut om jeg vil bli med.",
+      "suggestion": "Svaret om at du er opptatt, kommer fort. Jeg lurer på om det beskytter deg mot å finne ut om du ville høre til."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -331,19 +331,19 @@
     {
       "id": "dp_empathic-conjectures_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Stille] Etter at jeg har snakket, krymper jeg meg i timevis og ser for meg at alle spiller av hvor latterlig jeg hørtes ut.",
-      "suggestion": "Krympingen spiller øyeblikket om igjen; jeg lurer på om det å bli hørt kjennes nært å bli ledd av."
+      "suggestion": "Du krymper deg i timevis etterpå. Jeg lurer på om det å bli hørt nesten kjennes som å bli ledd av."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -355,7 +355,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -367,7 +367,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -379,43 +379,43 @@
     {
       "id": "dp_empathic-conjectures_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Jeg skriver en melding, leser den fem ganger og sletter den før jeg sender.",
-      "suggestion": "Du redigerer deg selv ut av kontakt; jeg lurer på om det å ta kontakt kjennes som å gi noen sjansen til å avvise deg."
+      "suggestion": "Du skriver og leser, men meldingen blir ikke sendt. Jeg lurer på om det å ta kontakt kjennes som å gi noen mulighet til å avvise deg."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Jeg drikker før arrangementer, for ellers står jeg langs veggen og sjekker mobilen.",
-      "suggestion": "Drikken hjelper deg bort fra veggen; jeg lurer på om den skjermer deg mot å føle deg blottstilt."
+      "suggestion": "Du sier at du ellers blir stående ved veggen med telefonen. Jeg lurer på om det å drikke er et forsøk på å kjenne deg mindre blottstilt."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Jeg holder meg stille selv når jeg har en god idé, og så spiller jeg den om igjen hele dagen.",
-      "suggestion": "Du holder deg skjult og fortsetter å spille det om igjen; kanskje det å si noe kjennes risikabelt, men stillheten gir skam."
+      "text": "[Skamfull] Jeg holder meg stille selv når jeg har en god idé, og så går jeg gjennom det om og om igjen hele dagen.",
+      "suggestion": "Du holder deg stille og går gjennom det om og om igjen. Kanskje det kjennes risikabelt å si noe, mens det å tie vekker skam."
     },
     {
       "id": "dp_empathic-conjectures_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -427,7 +427,7 @@
     {
       "id": "dp_empathic-conjectures_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -441,7 +441,7 @@
     {
       "id": "dp_empathic-conjectures_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -453,7 +453,7 @@
     {
       "id": "dp_empathic-conjectures_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -465,7 +465,7 @@
     {
       "id": "dp_empathic-conjectures_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -477,7 +477,7 @@
     {
       "id": "dp_empathic-conjectures_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -489,7 +489,7 @@
     {
       "id": "dp_empathic-conjectures_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -501,43 +501,43 @@
     {
       "id": "dp_empathic-conjectures_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent og på vakt] En snill mann spurte meg ut, og jeg begynte straks å ramse opp alle grunnene til at han sikkert kom til å såre meg.",
-      "suggestion": "Du finner raskt grunner til at han kan såre deg. Jeg lurer på om ønsket om nærhet og frykten for svik kommer nesten samtidig."
+      "text": "[Anspent og på vakt] En snill mann spurte om jeg ville gå ut med ham, og jeg begynte straks å ramse opp alle grunnene til at han antakelig kom til å såre meg.",
+      "suggestion": "Listen kommer fort. Jeg lurer på om ønsket om nærhet og forventningen om å bli sviktet kommer nesten samtidig."
     },
     {
       "id": "dp_empathic-conjectures_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Når noen tar meg på skulderen, skvetter jeg før jeg rekker å kjenne dem igjen, og så skammer jeg meg.",
-      "suggestion": "Skvetten kommer før gjenkjennelsen; jeg lurer på om berøring kan bære fare så raskt, og så kommer skammen over å trenge den beskyttelsen."
+      "text": "[Skamfull] Når noen tar meg på skulderen, skvetter jeg før jeg vet hvem det er, og så skammer jeg meg.",
+      "suggestion": "Du skvetter før du vet hvem det er. Jeg lurer på om berøring kan vekke en følelse av fare så raskt, og om du så skammer deg over den reaksjonen."
     },
     {
       "id": "dp_empathic-conjectures_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Fjern] Når folk sier at traumeoverlevere er sterke, får jeg lyst til å gå ut av rommet.",
+      "text": "[Fjern] Når folk sier at de som har overlevd traumer er sterke, får jeg lyst til å gå ut av rommet.",
       "suggestion": "Jeg lurer på om det å bli kalt sterk gir for lite plass til hvor vanskelig det fortsatt er."
     },
     {
       "id": "dp_empathic-conjectures_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -549,19 +549,19 @@
     {
       "id": "dp_empathic-conjectures_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og skamfull] Hvis jeg gråter, unnskylder jeg meg før noen rekker å reagere.",
-      "suggestion": "Unnskyldningen kommer før noen reagerer. Jeg lurer på om du venter at tårene dine blir for mye for andre."
+      "suggestion": "Unnskyldningen kommer før noen reagerer. Jeg lurer på om du forventer at tårene dine blir for mye for andre."
     },
     {
       "id": "dp_empathic-conjectures_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -573,7 +573,7 @@
     {
       "id": "dp_empathic-conjectures_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -587,19 +587,19 @@
     {
       "id": "dp_empathic-conjectures_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent og sint] En respektløs tone vipper en bryter i meg før jeg vet hva som ble truffet.",
+      "text": "[Anspent og sint] En respektløs tone får noe til å slå om inni meg før jeg vet hva som ble truffet.",
       "suggestion": "Sinnet kommer så fort. Jeg lurer på om du kjenner deg ydmyket et kort øyeblikk rett før det."
     },
     {
       "id": "dp_empathic-conjectures_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -611,19 +611,19 @@
     {
       "id": "dp_empathic-conjectures_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Når noen forteller meg hva jeg skal gjøre, er første tanke: «Hvem tror du at du er?»",
-      "suggestion": "Det spørsmålet kommer fort; jeg gjetter at det å bli instruert kan kjennes som å havne under noen andres makt."
+      "suggestion": "Det spørsmålet kommer først. Jeg lurer på om det å få beskjed om hva du skal gjøre, kan kjennes som at noen får makt over deg."
     },
     {
       "id": "dp_empathic-conjectures_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -635,31 +635,31 @@
     {
       "id": "dp_empathic-conjectures_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent] Etter en krangel blir kona mi stille, og jeg klarer ikke å se ansiktet hennes.",
-      "suggestion": "Jeg lurer på om det å se på henne ville gjort det tydeligere for deg hvor mye krangelen påvirket henne."
+      "text": "[Anspent] Etter en krangel blir kona mi stille, og jeg klarer ikke å se på ansiktet hennes.",
+      "suggestion": "Jeg lurer på om det å se på henne ville få deg til å kjenne mer på hvordan krangelen har påvirket henne."
     },
     {
       "id": "dp_empathic-conjectures_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Jeg blåser meg opp når noen utfordrer meg, før de kan se at det treffer.",
-      "suggestion": "Du reagerer sterkt før de ser at utfordringen treffer. Jeg lurer på om du kjenner deg liten et øyeblikk som du ikke vil at de skal se."
+      "suggestion": "Du reagerer sterkt før de rekker å se at utfordringen treffer. Jeg lurer på om det er et øyeblikk der du kjenner deg liten, som du ikke vil at de skal se."
     },
     {
       "id": "dp_empathic-conjectures_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -671,31 +671,31 @@
     {
       "id": "dp_empathic-conjectures_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Defensiv] Faren min pleide å si at følelser gjør menn svake, og jeg hører det fortsatt i hodet.",
-      "suggestion": "Den regelen er fortsatt høylytt; jeg lurer på om den vokter mot risikoen ved å kjenne noe ømt, eller bli blottstilt og maktesløs."
+      "suggestion": "Den regelen er fortsatt høylytt. Jeg lurer på om den skjermer deg mot risikoen ved å kjenne noe ømt, føle deg blottstilt eller kjenne deg maktesløs."
     },
     {
       "id": "dp_empathic-conjectures_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent og sint] Jeg kverner på respektløsheten i dagevis og planlegger hvordan jeg burde vunnet der og da.",
-      "suggestion": "Du prøver fortsatt å vinne det i etterkant; jeg lurer på om gjennomspillingen hjelper med å holde ydmykelsen over å kjenne seg liten akkurat da på avstand."
+      "text": "[Anspent og sint] Jeg kverner på respektløsheten i dagevis og planlegger hvordan jeg burde ha vunnet der og da.",
+      "suggestion": "Du fortsetter å gå gjennom hvordan du mener du burde ha vunnet. Jeg lurer på om du kjente deg liten eller ydmyket akkurat da."
     },
     {
       "id": "dp_empathic-conjectures_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -707,153 +707,153 @@
     {
       "id": "dp_empathic-conjectures_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "case_matrix_expansion"
       ],
-      "text": "[I forsvar] Gutta kan spøke om meg. Jeg spøker om dem. Men da den nye fyren slengte seg på, måtte jeg sette ham på plass.",
+      "text": "[I forsvar] De på laget kan spøke om meg. Jeg spøker om dem. Men da den nye fyren slengte seg på, måtte jeg sette ham på plass.",
       "suggestion": "Kan det være en bekymring for at du ville mistet respekt foran de andre hvis du lot vitsen hans passere?"
     },
     {
       "id": "dp_empathic-conjectures_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "case_matrix_expansion"
       ],
       "text": "[Anspent, så stille] Datteren min ba onkelen hjelpe i stedet for meg. Jeg sa greit. Så fant jeg en grunn til å dra før han kom.",
-      "suggestion": "Kanskje det gjorde vondt at hun gikk til en annen, og det å dra gjorde at du slapp å vise den såretheten."
+      "suggestion": "Jeg lurer på om det gjorde vondt at hun ba en annen om hjelp, og om det å dra var en måte å slippe å vise det på."
     }
   ],
   "case-nina": [
     {
       "id": "dp_empathic-conjectures_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Skyldpreget] Når jeg hviler, føler jeg meg egoistisk, selv når jeg er så trøtt at jeg nesten ikke klarer å stå.",
-      "suggestion": "Hvile vekker skyld selv når du nesten ikke klarer å stå. Jeg lurer på om du er redd for å bety mindre for folk når du ikke gjør noe for dem."
+      "text": "[Skyldpreget] Når jeg hviler, føler jeg meg egoistisk, selv når jeg er så sliten at jeg nesten ikke klarer å stå.",
+      "suggestion": "Hvile vekker skyldfølelse selv når du nesten ikke klarer å stå. Jeg lurer på om du er redd for å bety mindre for folk når du ikke gjør noe for dem."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Unnskyldende] Jeg sier ja, og så blir jeg bitter, men jeg klarer likevel ikke stoppe.",
-      "suggestion": "Du sier ja, og sinnet kommer etterpå; kanskje bitterheten peker mot behov som fortsatt kjennes for risikable å eie."
+      "text": "[Unnskyldende] Jeg sier ja og blir så bitter over det, men jeg klarer likevel ikke å la være.",
+      "suggestion": "Du sier ja, og så kommer sinnet. Kanskje bitterheten peker mot behov det fortsatt kjennes for risikabelt å stå ved."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Splittet] Når jeg ber om hjelp, unnskylder jeg meg før de rekker å se irritert ut.",
-      "suggestion": "Du unnskylder deg før noen rekker å reagere; jeg lurer på om det finnes en frykt for at det å trenge hjelp kan koste deg aksept."
+      "suggestion": "Du unnskylder deg før de rekker å se irritert ut. Jeg lurer på om du er redd for å miste andres aksept når du trenger hjelp."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Skyldpreget] Hvis huset er rotete når folk stikker innom, begynner jeg å forklare før de sier noe.",
-      "suggestion": "Du begynner å forklare før noen kommenterer. Jeg lurer på om du venter at rotet skal telle mot deg, som om det sier noe om deg som person."
+      "suggestion": "Du begynner å forklare før noen kommenterer. Jeg lurer på om du forventer at rotet skal få dem til å tenke dårligere om deg, som om det sier noe om deg som person."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Unnskyldende] Hvis noen virker skuffet, begynner jeg å ordne opp før jeg vet hva jeg selv vil.",
-      "suggestion": "Jeg lurer på om skuffelsen deres kjennes som et tegn på at du kan miste godkjenningen deres."
+      "suggestion": "Jeg lurer på om det at de virker skuffet, kjennes som et tegn på at de ikke synes like godt om deg lenger."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Splittet] Jeg svelger sinnet fordi det ikke er pent, og så bærer jeg bitterhet stille.",
-      "suggestion": "Du holder sinnet for deg selv for å være snill. Jeg lurer på om du er redd folk vil trekke seg unna hvis de får vite hva du selv ønsker."
+      "text": "[Splittet] Jeg svelger sinnet fordi det ikke er pent, og så kjenner jeg bitterhet mot alle uten å si noe om det.",
+      "suggestion": "Du holder sinnet for deg selv for å være hyggelig. Jeg lurer på om du er redd for at folk kan trekke seg unna hvis de får vite hva du ønsker."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Sliten] Jeg tar vare på alle, og når ingen legger merke til det, blir jeg skarp mot meg selv for at jeg bryr meg.",
-      "suggestion": "Du blir fort hard mot deg selv for at du ønsker å bli sett; jeg lurer på om det finnes en ensom lengsel etter å bli tatt vare på uten å måtte fortjene det."
+      "suggestion": "Du blir hard mot deg selv for at du bryr deg. Jeg lurer på om det ligger en ensom lengsel der etter å bli tatt vare på uten å måtte fortjene det."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Unnskyldende] Jeg prøver å si nei og legger så til tre forklaringer før de svarer.",
-      "suggestion": "Forklaringene skynder seg inn etter nei-et; jeg lurer på om en del av deg prøver å holde aksepten trygg."
+      "suggestion": "Forklaringene kommer i en fart etter neiet. Jeg lurer på om en del av deg prøver å sikre at du fortsatt blir godtatt."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Splittet] Jeg sier til meg selv at andre har det verre, og så fortsetter jeg.",
-      "suggestion": "Du gjør behovene dine mindre og går videre; jeg lurer på om det å forbli akseptabel har betydd å ikke ta mye plass."
+      "suggestion": "Du sier til deg selv at andre har det verre og fortsetter. Jeg lurer på om det kjennes som om du blir godtatt hvis du ikke tar så mye plass."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Sliten] Hvis jeg roer ned etter at alle har sovnet, stiger en klump i halsen.",
-      "suggestion": "Når du endelig roer ned, lurer jeg på om tristheten begynner å kjennes i den klumpen."
+      "suggestion": "Jeg lurer på om tristhet begynner å melde seg i den klumpen når du roer ned."
     },
     {
       "id": "dp_empathic-conjectures_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -865,7 +865,7 @@
     {
       "id": "dp_empathic-conjectures_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -879,31 +879,31 @@
     {
       "id": "dp_empathic-conjectures_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Desperat] Hvis du kaster et blikk på klokka, synker magen som om du allerede er på vei bort fra meg.",
-      "suggestion": "Når jeg ser på klokka, kjennes det som om jeg er på vei bort. Jeg lurer på om det også vekker en frykt for at du slutter å bety noe for meg."
+      "suggestion": "Hvis jeg ser på klokka, kan det kjennes som om jeg allerede er på vei bort fra deg. Jeg lurer på om det også vekker en frykt for at du slutter å bety noe så snart noen vender seg bort."
     },
     {
       "id": "dp_empathic-conjectures_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Rasende] Da han ikke svarte, gikk jeg fra stille til rasende før jeg skjønte hva som skjedde.",
-      "suggestion": "Du svinger fort; kanskje raseriet skynder seg inn for å beskytte den redde, rå delen som føler seg forlatt."
+      "suggestion": "Det gikk fort fra stille til rasende. Kanskje raseriet kommer for å beskytte en redd og sårbar del av deg som kjenner seg forlatt."
     },
     {
       "id": "dp_empathic-conjectures_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -915,79 +915,79 @@
     {
       "id": "dp_empathic-conjectures_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Etter at sikkerheten er vurdert og støtte er avtalt; Desperat] Jeg skremte alle forrige uke da jeg sa at jeg kanskje kom til å ta livet mitt, men han tekstet i dag, så nå er det greit og kanskje jeg ikke trenger å snakke om det.",
-      "suggestion": "Jeg lurer på om det fortsatt kjennes skremmende å tenke på det som skjedde forrige uke, selv om kontakten er gjenopprettet i dag."
+      "text": "[Etter at sikkerheten her og nå er undersøkt og støtte er avtalt; Desperat] Jeg skremte alle forrige uke da jeg sa at jeg kanskje kom til å ta livet mitt, men han sendte meg en melding i dag, så nå er det greit og kanskje jeg ikke trenger å snakke om det.",
+      "suggestion": "Jeg lurer på om det fortsatt kjennes skremmende å snakke om det som skjedde forrige uke, selv om han sendte en melding i dag."
     },
     {
       "id": "dp_empathic-conjectures_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Desperat] Hvis du avlyser, er det en del av meg som aldri vil komme tilbake og late som jeg ikke bryr meg.",
+      "text": "[Desperat] Hvis du avlyser, får en del av meg lyst til å aldri komme tilbake og til å late som jeg ikke bryr meg.",
       "suggestion": "Selv tanken på en avlysning betyr noe her. Jeg lurer på om det å holde seg borte først kunne kjennes mindre vondt enn å vente og se om du kan stole på meg."
     },
     {
       "id": "dp_empathic-conjectures_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Når jeg ber noen bli, hater jeg hvor intens jeg høres ut etterpå.",
-      "suggestion": "Du hater intensiteten akkurat der du trenger nærhet; kanskje skammen sier at behovet ditt er for mye."
+      "text": "[Skamfull] Etter at jeg har bedt noen om å bli, hater jeg hvor intens jeg hørtes ut.",
+      "suggestion": "Du hater hvor intens du hørtes ut. Kanskje skammen sier at behovet ditt for nærhet er for mye."
     },
     {
       "id": "dp_empathic-conjectures_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Panisk] Vennlighet får meg til å hulke, og så vil jeg stikke ut av rommet.",
-      "suggestion": "Det lander stort; jeg gjetter at én del lengter etter vennligheten, mens en annen forventer at det å trenge den blir farlig."
+      "suggestion": "Vennligheten treffer sterkt. Jeg lurer på om en del av deg lengter etter den, mens en annen forventer at det kan bli farlig å trenge den."
     },
     {
       "id": "dp_empathic-conjectures_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Jeg tester folk for å finne ut om de virkelig bryr seg, og så hater jeg hvor trengende det høres ut.",
-      "suggestion": "Du tester og skammer deg etterpå; jeg lurer på om du prøver å bevise at du betyr noe før du våger å stole på."
+      "text": "[Skamfull] Jeg tester folk for å finne ut om de virkelig bryr seg, og så hater jeg at det høres ut som jeg trenger dem så mye.",
+      "suggestion": "Du tester og skammer deg etterpå. Jeg lurer på om du prøver å bevise at du betyr noe før du tar sjansen på å stole på dem."
     },
     {
       "id": "dp_empathic-conjectures_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Etter at jeg har gått hardt ut mot noen, kaller jeg meg ekkel før noen andre rekker å si det.",
-      "suggestion": "Jeg lurer på om det finnes en frykt for at folk ikke vil ha deg nær når de har sett den siden av deg."
+      "text": "[Skamfull] Etter at jeg har hatt et utbrudd mot noen, kaller jeg meg ekkel før andre rekker å si det.",
+      "suggestion": "Jeg lurer på om det ligger en frykt der for at folk ikke lenger vil ha deg rundt seg når de har sett den siden av deg."
     },
     {
       "id": "dp_empathic-conjectures_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -999,7 +999,7 @@
     {
       "id": "dp_empathic-conjectures_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1011,69 +1011,69 @@
     {
       "id": "dp_empathic-conjectures_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "case_matrix_expansion"
       ],
       "text": "[Trassig, ustø stemme] Jeg sa jeg ikke trengte vennskapet lenger. Slettet nummeret hennes. Jeg kan det fortsatt utenat, så det gjorde egentlig ingen forskjell.",
-      "suggestion": "Kanskje det å si at du ikke trengte henne, var en måte å komme frykten for at hun ikke trengte deg i forkjøpet."
+      "suggestion": "Kanskje det å si at du ikke trengte henne, var en måte å komme frykten for at hun kanskje ikke trengte deg i forkjøpet."
     }
   ],
   "case-david": [
     {
       "id": "dp_empathic-conjectures_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Håpløs] Når kona mi kaller meg kald, kommer jeg med en spydig kommentar før hun rekker å se at det såret.",
-      "suggestion": "Kommentaren kommer før hun ser at du er såret. Jeg lurer på om det å bli kalt kald også treffer en frykt for at du svikter henne."
+      "text": "[Kjenner håpløshet] Når kona mi kaller meg kald, kommer jeg med en spydig spøk før hun rekker å se at det gjør vondt.",
+      "suggestion": "Spøken kommer før hun ser at du er såret. Jeg lurer på om det å bli kalt kald også treffer en frykt for at du svikter henne."
     },
     {
       "id": "dp_empathic-conjectures_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Avvisende] Jeg liker ikke å bli fortalt hva jeg skal gjøre; det kjennes som om noen får overtaket.",
-      "suggestion": "Du stritter imot styring; jeg lurer på om det lander som om noen gjør deg liten."
+      "suggestion": "Du liker ikke å bli fortalt hva du skal gjøre. Jeg lurer på om det kjennes som om noen gjør deg liten."
     },
     {
       "id": "dp_empathic-conjectures_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Avvisende] Hvis jeg ikke kan være best, hvorfor prøve i det hele tatt?",
-      "suggestion": "Du sikter mot toppen; jeg lurer på om det ordinære nesten kan kjennes som å forsvinne."
+      "suggestion": "Du sikter mot toppen. Jeg lurer på om det å være vanlig nesten kan kjennes som å forsvinne."
     },
     {
       "id": "dp_empathic-conjectures_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Fjern] Jeg planlegger store gester, folk reagerer bra, og så føler jeg meg tom etterpå.",
-      "suggestion": "Jeg lurer på om det, etter at gesten lander, fortsatt finnes et ensomt sted som spør om de vil ha deg eller bare det du kan gi."
+      "suggestion": "Jeg lurer på om det, når gesten har slått an, fortsatt finnes et ensomt sted i deg som spør om de vil ha deg eller bare det du kan gi."
     },
     {
       "id": "dp_empathic-conjectures_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1085,67 +1085,67 @@
     {
       "id": "dp_empathic-conjectures_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Unnvikende] I vanskelige samtaler griper jeg etter telefonen når praten begynner å bli personlig.",
-      "suggestion": "Du vender deg mot telefonen når samtalen blir personlig. Jeg lurer på om du kjenner deg utsatt og venter å bli dømt hvis du blir i samtalen."
+      "suggestion": "Du vender deg mot telefonen når samtalen blir personlig. Jeg lurer på om du føler deg blottstilt og forventer å bli dømt hvis du blir i samtalen."
     },
     {
       "id": "dp_empathic-conjectures_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Kontrollert] Jeg skryter når jeg føler meg utrygg, før noen kan se glippen.",
-      "suggestion": "Jeg lurer på om du venter at folk vil miste respekten for deg hvis de ser den usikkerheten."
+      "text": "[Kontrollert] Jeg skryter når jeg føler meg usikker, før noen kan se spriket.",
+      "suggestion": "Jeg lurer på om du forventer at folk vil miste respekten for deg hvis de ser den usikkerheten."
     },
     {
       "id": "dp_empathic-conjectures_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Såret, men skarp] Hvis barna sier imot, hører jeg respektløshet og går rett i forelesningsmodus.",
-      "suggestion": "Motstanden deres ser ut til å treffe autoriteten din raskt; jeg lurer på om forelesningen dekker et glimt av skam."
+      "text": "[Såret, men skarp] Hvis barna gjør motstand, hører jeg respektløshet og går rett i belæringsmodus.",
+      "suggestion": "Det er som om motstanden deres straks utfordrer autoriteten din. Jeg lurer på om belæringen dekker over et kort øyeblikk av skam."
     },
     {
       "id": "dp_empathic-conjectures_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Såret, men skarp] Når kona mi misforstår meg, blir jeg skarp og fortsetter å bevise poenget mitt.",
-      "suggestion": "Du fortsetter å bevise poenget; jeg lurer på om det under sinnet ligger en sorg over ikke å bli sett og forstått."
+      "suggestion": "Du fortsetter å prøve å bevise poenget ditt. Jeg lurer på om det bak de skarpe ordene ligger sorg over ikke å bli sett og forstått."
     },
     {
       "id": "dp_empathic-conjectures_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Kontrollert] Hvis kona mi blir, føler jeg meg fanget og kritisert; hvis hun går, føler jeg meg ydmyket. Det finnes ingen måte å vinne på.",
-      "suggestion": "Begge alternativene truer deg; jeg lurer på om de berører den samme frykten for å bli sett som ikke god nok."
+      "suggestion": "Begge alternativene kjennes truende. Jeg lurer på om de berører den samme frykten for å bli sett som ikke god nok."
     },
     {
       "id": "dp_empathic-conjectures_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1157,13 +1157,13 @@
     {
       "id": "dp_empathic-conjectures_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "case_matrix_expansion"
       ],
-      "text": "[Behersket] Jeg trenger ikke konas godkjenning. Men når hun takker naboen for hjelp, tar jeg meg i å ramse opp alt jeg har gjort den uken.",
+      "text": "[Behersket] Jeg trenger ikke at kona mi skal være fornøyd med meg. Men når hun takker naboen for hjelp, tar jeg meg i å ramse opp alt jeg har gjort den uken.",
       "suggestion": "Kanskje takken hennes til ham vekker en frykt for at det du gir, ikke lenger er nok til å bety noe for henne."
     }
   ],
@@ -1171,19 +1171,19 @@
     {
       "id": "dp_empathic-conjectures_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Langsomt og flatt] De fleste dager føler jeg meg avstengt. Folk snakker, og jeg nikker for det meste bare.",
-      "suggestion": "Jeg lurer på om det å nikke kan kjennes som å gjøre det som forventes, uten egentlig å være til stede sammen med dem."
+      "suggestion": "Jeg lurer på om det å nikke kan kjennes som å delta på autopilot, uten egentlig å være til stede sammen med dem."
     },
     {
       "id": "dp_empathic-conjectures_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1195,19 +1195,19 @@
     {
       "id": "dp_empathic-conjectures_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Stille og på vakt] Jeg velger stolen der jeg kan se døra, og blir anspent hvis noen står bak meg.",
-      "suggestion": "Valget av stol ser ut til å organisere trygghet; jeg lurer på om en del av deg fortsatt forventer at rommet kan bli farlig."
+      "suggestion": "Det virker viktig for deg å kunne se døra. Jeg lurer på om en del av deg fortsatt forventer at det kan bli farlig i rommet."
     },
     {
       "id": "dp_empathic-conjectures_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1219,19 +1219,19 @@
     {
       "id": "dp_empathic-conjectures_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Høye lyder får meg til å skvette, og så blir jeg sint på meg selv.",
-      "suggestion": "Du skvetter og dømmer deg selv; jeg lurer på om sinnet dekker over en skam over å være sårbar."
+      "suggestion": "Du skvetter og blir så sint på deg selv. Jeg lurer på om det sinnet dekker over skam over å være sårbar."
     },
     {
       "id": "dp_empathic-conjectures_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_empathic-conjectures_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1255,31 +1255,31 @@
     {
       "id": "dp_empathic-conjectures_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "text": "[Langsomt og flatt] Jeg holder lyset lavt hjemme så ingenting kjennes for skarpt.",
-      "suggestion": "Kan det dempede lyset hjelpe deg å kjenne deg mindre på vakt?"
+      "text": "[Langsomt og flatt] Jeg holder lyset dempet hjemme så ingenting kjennes for skarpt.",
+      "suggestion": "Kan det dempede lyset hjelpe deg til å kjenne deg mindre anspent?"
     },
     {
       "id": "dp_empathic-conjectures_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
       "text": "[Stille og på vakt] Jeg husker ikke sist jeg lo, og selv det å prøve kjennes falskt.",
-      "suggestion": "Du får ikke tak i latteren; jeg lurer på om glede på en eller annen måte kjennes feil etter så mye tap."
+      "suggestion": "Du husker ikke sist du lo, og det å prøve kjennes falskt. Jeg lurer på om glede på en eller annen måte kjennes feil etter så mye tap."
     },
     {
       "id": "dp_empathic-conjectures_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_empathic-conjectures_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1303,7 +1303,7 @@
     {
       "id": "dp_empathic-conjectures_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling",
@@ -1317,7 +1317,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1329,7 +1329,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1341,55 +1341,55 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Ser ned] Jeg sluttet å le da jeg kom hjem. Bildet hennes sto rett der.",
-      "suggestion": "Jeg lurer på om gleden over ettermiddagen plutselig kjentes illojal. Eller var det noe annet?",
+      "suggestion": "Jeg lurer på om gleden plutselig kjentes illojal. Eller var det noe annet?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Sukker] Jeg sier til Emma at hun ikke skal bekymre seg. Så ønsker jeg at hun skal spørre igjen.",
-      "suggestion": "Kanskje du vil at hun skal forstå at du trenger selskap, uten at du må føle deg til bry. Er det sånn?",
+      "suggestion": "Kanskje du vil at hun skal forstå at du trenger selskap, uten å kjenne deg til bry. Er det sånn?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg la bort skjerfet hennes, og så tok jeg det frem igjen.",
-      "suggestion": "Kanskje det å legge det bort kjentes som et større farvel enn du ønsket. Er det i nærheten?",
+      "suggestion": "Kanskje det å legge det bort kjentes som et større farvel enn du ønsket. Er det omtrent sånn?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Stemmen blir lavere] Nettene var utmattende. Den delen forteller jeg vanligvis ikke om.",
-      "suggestion": "Jeg lurer på om du er redd for at folk hører slitenheten og går glipp av kjærligheten.",
+      "suggestion": "Jeg lurer på om du er redd for at folk skal høre om utmattelsen, men gå glipp av kjærligheten.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1401,19 +1401,19 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Mykt] Jeg laget yndlingssuppen hennes. Å spise den alene ble ikke som jeg håpet.",
-      "suggestion": "Kanskje du ønsket litt av følelsen av å dele den med henne, og så gjorde den tomme plassen vondt i stedet. Stemmer det?",
+      "text": "[Lavmælt] Jeg laget yndlingssuppen hennes. Å spise den alene ble ikke som jeg håpet.",
+      "suggestion": "Kanskje du håpet på en liten følelse av å dele den med henne, men så gjorde den tomme plassen vondt i stedet. Stemmer det?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1425,43 +1425,43 @@
     {
       "id": "dp_empathic-conjectures_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Jeg er glad Emma ringer. Jeg venter på at navnet hennes skal dukke opp på mobilen.",
+      "text": "[Lavt] Jeg er glad for at Emma ringer. Jeg følger med på om navnet hennes dukker opp på telefonen.",
       "suggestion": "Kan de samtalene gi en god følelse av fortsatt å være en del av noens dag?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Ser bort] Jeg liker ikke å si hvor mye jeg ønsker selskap.",
-      "suggestion": "Kanskje det kjennes mer sårbart å be om selskap enn å snakke om de praktiske tingene. Gjør det det?",
+      "suggestion": "Kanskje det kjennes mer sårbart å be om selskap enn å snakke om de praktiske tingene. Er det sånn?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Mykt] Jeg sov hele natten og våknet med dårlig samvittighet.",
-      "suggestion": "Jeg lurer på om det å hvile så ut til å bety at du hadde sluttet å bry deg. Var det det skylden sa?",
+      "text": "[Lavmælt] Jeg sov hele natten og våknet med en dårlig følelse.",
+      "suggestion": "Jeg lurer på om det å sove gjennom natten vekket skyldfølelse, som om hvilen betydde at du hadde sluttet å bry deg.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1473,7 +1473,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1485,31 +1485,31 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Jeg kan forklare planen på sykehuset. Slitenheten er vanskeligere å si.",
-      "suggestion": "Kanskje planen kjennes tryggere å dele enn hvor mye den kostet deg. Er det nært?",
+      "text": "[Lavt] Jeg kan forklare tidsskjemaet på sykehuset. Det er vanskeligere å sette ord på slitenheten.",
+      "suggestion": "Kanskje det kjennes tryggere å fortelle om tidsskjemaet enn om hva det hele kostet deg. Er det omtrent sånn?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Ser bort] Jeg takket nei til middag. Jeg ville ikke at de skulle følge med på om jeg lo.",
-      "suggestion": "Jeg lurer på om det å bli fulgt med på får gleden til å kjennes som noe du må forsvare.",
+      "suggestion": "Jeg lurer på om tanken på at andre følger med på deg, gjør at gleden kjennes som noe du må forsvare.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1521,67 +1521,67 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Sukker] Jeg har en liste over ting jeg gjorde for henne. Jeg vet ikke hvorfor.",
-      "suggestion": "Kan listen prøve å forsikre deg om at omsorgen var virkelig, også når du husker slitenheten?",
+      "suggestion": "Kan listen være en måte å forsikre deg om at omsorgen var ekte, også når du husker utmattelsen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Tørr latter] Tom sier at jeg kan ringe når som helst. Det gjør jeg aldri. Sånn er jeg.",
-      "suggestion": "Jeg lurer på om det å bruke tilbudet kjennes annerledes enn å ha det—kanskje mer sårbart. Gjør det det?",
+      "suggestion": "Jeg lurer på om det å benytte seg av tilbudet kjennes annerledes enn bare å ha det – kanskje mer sårbart. Er det sånn?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg hater «Eva ville ønsket at du var glad». De får det til å høres så enkelt ut.",
-      "suggestion": "Kan de ordene hoppe over hvor sammensatt det er for deg å glede deg over livet nå?",
+      "suggestion": "Kan det være at de ordene ikke rommer hvor sammensatt det kjennes for deg å glede deg over livet nå?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Tar en pause] Jeg blir sint på den gamle stolen hennes, så unnskylder jeg meg til bildet.",
-      "suggestion": "Jeg lurer på om det er sinne over å være igjen med dette livet alene. Er det der, eller noe annet?",
+      "suggestion": "Jeg lurer på om det er sinne over å være igjen med dette livet alene. Kjenner du noe av det, eller er det noe annet?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Nølende] Jeg vil ikke ha en ny rutine ennå. Hun finnes fortsatt i den gamle.",
-      "suggestion": "Kanskje det å endre rutinen kjennes som å løsne en tilknytning du vil beholde. Passer det?",
+      "suggestion": "Kanskje det å endre rutinen kjennes som å løsne på et bånd du vil beholde. Passer det?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1593,31 +1593,31 @@
     {
       "id": "dp_empathic-conjectures_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Ser ned] Jeg vil ha hjelp med kveldene, ikke at folk tar styringen over meg.",
-      "suggestion": "Kan det å be om hjelp romme en bekymring for å miste retten til å bestemme over eget liv?",
+      "suggestion": "Kan det å be om hjelp vekke en bekymring for ikke lenger å ha noe å si i ditt eget liv?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Oppmerksom] Jeg ringer ikke Tom. Ikke fordi jeg tror han avviser meg. Det er noe annet.",
+      "text": "[På vakt] Jeg ringer ikke Tom. Ikke fordi jeg tror han kommer til å avvise meg. Det er noe annet.",
       "suggestion": "Kan det å ringe kjennes som å innrømme hvor mye selskap du ønsker? Eller bommer det også?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1629,7 +1629,7 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1641,19 +1641,19 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Tar en pause] Jeg vil ha Emma nær, men ikke at hun ser meg som en jobb.",
-      "suggestion": "Jeg lurer på om bekymringen er å bli en som skal håndteres, fremfor en å være sammen med.",
+      "suggestion": "Jeg lurer på om bekymringen handler om å bli en som skal håndteres, fremfor en å være sammen med.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1665,85 +1665,85 @@
     {
       "id": "dp_empathic-conjectures_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Tørt] Folk roser omsorgen. Jeg skulle heller ønske de spurte hva jeg lager på verkstedet.",
-      "suggestion": "Kanskje du vil møtes som Leo med interesser nå, ikke bare gjennom omsorgen du ga. Passer det?",
+      "suggestion": "Kanskje du vil bli møtt som Leo, med de interessene du har nå, og ikke bare gjennom omsorgen du ga. Passer det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Nølende] Når jeg sier at jeg klarer meg, hører jeg min egen stemme bli stiv.",
-      "suggestion": "Jeg lurer på om «klarer meg» utelater noe du vil ha hørt. Gjør det det, eller handler stivheten om å bli spurt?",
+      "suggestion": "Jeg lurer på om «klarer meg» utelater noe du vil at andre skal høre. Er det sånn, eller handler stivheten om å bli spurt?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg vil ikke endre rommet i dag. I morgen kan det være annerledes.",
-      "suggestion": "Kan det være viktigere å beholde avgjørelsen som din enn å beholde rommet akkurat som det er?",
+      "suggestion": "Kan det være viktigere at du selv får ta avgjørelsen enn at rommet forblir akkurat som det er?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Oppmerksom] Lettelse er ikke én ting. Det var mindre bekymring for henne og færre krav til meg.",
-      "suggestion": "Jeg lurer på om det er vanskeligere å si høyt det som gjelder lettelsen for deg selv enn lettelsen for henne.",
+      "text": "[På vakt] Lettelse er ikke én ting. Det var mindre bekymring for henne og færre krav til meg.",
+      "suggestion": "Jeg lurer på om du nøler mer med å si høyt det som gjelder lettelsen for deg selv enn lettelsen for henne.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Mykt] Tom gjorde ikke ettermiddagen til å handle om Eva. Jeg kunne puste lettere.",
-      "suggestion": "Kan det ha vært plass til å være deg selv uten å forklare tapet? Fanger det noe?",
+      "text": "[Lavmælt] Tom gjorde ikke ettermiddagen til å handle om Eva. Jeg kunne puste lettere.",
+      "suggestion": "Kan det ha vært plass til å være deg selv uten å forklare tapet? Treffer det noe av opplevelsen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Bestemt] Jeg unngår ikke selskap. Jeg velger hvem sitt selskap.",
+      "text": "[Bestemt] Jeg unngår ikke selskap. Jeg velger hvem jeg vil være sammen med.",
       "suggestion": "Kan den viktige forskjellen være å føle seg møtt, fremfor bare å ikke være alene?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Usikkert] Jeg følte ingenting ved bildet, så varme ved oppskriften. Jeg vet ikke hva det betyr.",
-      "suggestion": "Kanskje det vanlige sporet i oppskriften gjorde henne nær på en annen måte. Kjennes det sånn, eller ikke?",
+      "suggestion": "Kanskje det hverdagslige sporet av henne i oppskriften gjorde at hun kjentes nær på en annen måte. Kjennes det sånn, eller ikke?",
       "difficulty": "hard"
     }
   ],
@@ -1751,7 +1751,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1763,7 +1763,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1775,55 +1775,55 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Rynker pannen] Ella sier «ikke tenk på det, jeg gjør det», og jeg blir skarp.",
-      "suggestion": "Kan noe av det skarpe være et ønske om å få bestemme hvordan det gjøres?",
+      "suggestion": "Kan noe av skarpheten handle om å ville være med og bestemme hvordan det gjøres?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Ettertenksom] Jeg tar fortsatt med skisseboken, selv når jeg ikke bruker den.",
-      "suggestion": "Jeg lurer på om det å ha den der lar tegningen høre til i dagen din?",
+      "suggestion": "Jeg lurer på om det å ha den der gjør at det å tegne fortsatt hører med til dagen din.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Jeg ble etter omvisningen bare for å snakke om maleriet.",
+      "text": "[Lavt] Jeg ble igjen etter omvisningen bare for å snakke om maleriet.",
       "suggestion": "Kanskje det betydde noe å være med i samtalen, utover å gjøre jobben ferdig?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Urolig] Jeg sier fort ja når noen spør om det går bra.",
-      "suggestion": "Jeg lurer på om det raske ja-et gjør at du slipper å forklare hvordan du egentlig har det.",
+      "text": "[Urolig] Jeg sier fort at det går bra når noen spør hvordan jeg har det.",
+      "suggestion": "Jeg lurer på om det raske «det går bra» gjør at du slipper å forklare hvordan du egentlig har det.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1835,7 +1835,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1847,7 +1847,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1859,7 +1859,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1871,19 +1871,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Rynker pannen] Jeg misliker ordet «inspirerende» når folk bruker det om meg.",
-      "suggestion": "Kanskje du vil bli møtt som en person, uten å måtte være et budskap?",
+      "text": "[Rynker pannen] Jeg hater ordet «inspirerende» når folk bruker det om meg.",
+      "suggestion": "Kanskje du vil bli møtt som en person, uten å måtte representere et budskap?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1895,19 +1895,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Raskt] Jeg kan liste opp akkurat hva Alex gjorde. Jeg kan ikke forklare hvorfor jeg ble stille.",
-      "suggestion": "Jeg lurer på om det Alex gjorde, fikk deg til å føle at ønskene dine ikke var tatt med i betraktningen.",
+      "suggestion": "Jeg lurer på om det Alex gjorde, fikk deg til å føle at det du ønsket ikke ble tatt hensyn til.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1919,19 +1919,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Ella vannet plantene. Etterpå flyttet jeg på hver eneste potte.",
-      "suggestion": "Kan det å flytte dem ha vært en måte å beholde noe der som ditt eget?",
+      "suggestion": "Kan det å flytte på dem ha vært en måte å kjenne at noe der fortsatt var ditt eget?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1943,7 +1943,7 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1955,19 +1955,19 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Urolig] Jeg utelater det hyggelige når jeg forklarer en dårlig uke.",
-      "suggestion": "Kan du være redd for at glede får folk til å tvile på hvor vanskelig uken var?",
+      "suggestion": "Kan du være redd for at gleden vil få folk til å tvile på hvor vanskelig uken var?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -1979,79 +1979,79 @@
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Raskt] Jeg tilbød meg å velge musikken. Det innebar i det minste ikke å bære ting.",
-      "suggestion": "Jeg lurer på om du fant en måte å bidra på som kjentes som deg?",
+      "suggestion": "Jeg lurer på om du fant en måte å bidra på der du kjente deg som deg selv?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Rynker pannen] Alle sier at jeg mestrer det. Jeg retter dem ikke, men liker det ikke.",
-      "suggestion": "Kanskje den beskrivelsen gjør det vanskelig å si hvor hardt det er?",
+      "text": "[Rynker pannen] Alle sier at jeg klarer meg. Jeg retter ikke på dem, men jeg liker det ikke.",
+      "suggestion": "Kanskje den beskrivelsen gjør det vanskelig å si hvor vanskelig det er?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Usikker] Jeg utsetter å be om hjelp til det blir åpenbart at jeg trenger den.",
-      "suggestion": "Kan ventingen spare deg for det vanskelige øyeblikket der du må si behovet høyt?",
+      "suggestion": "Kan det å vente spare deg for det vanskelige øyeblikket der du må si hva du trenger?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Jeg vil at Alex merker det. Men når han merker for mye, stritter jeg imot.",
-      "suggestion": "Kanskje du vil bli forstått uten å bli fulgt med på hele tiden?",
+      "text": "[Lavt] Jeg vil at Alex skal legge merke til det. Men når han legger merke til for mye, blir jeg piggete.",
+      "suggestion": "Kanskje du vil bli forstått uten at noen følger med på deg hele tiden?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Smiler svakt] Jeg sa til Ella at jeg ikke trengte noe. Så ønsket jeg at hun ble til te.",
+      "text": "[Smiler svakt] Jeg sa til Ella at jeg ikke trengte noe. Så ønsket jeg at hun skulle bli og drikke te.",
       "suggestion": "Jeg lurer på om selskap var vanskelig å be om når det ikke var et praktisk behov?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg takket ham to ganger. Så ønsket jeg at jeg ikke hadde gjort så mye ut av det.",
-      "suggestion": "Jeg lurer på om du følte at du måtte gjøre det lettere for ham at du tok imot hjelp? Eller bommer det?",
+      "suggestion": "Jeg lurer på om du følte at du måtte sørge for at han kjente seg vel med å hjelpe deg. Eller bommer det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2063,55 +2063,55 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Korrigerer terapeutens gjetning] Jeg skammer meg ikke over å trenge stolen. Jeg vil bare ikke ha talen som følger med.",
-      "suggestion": "Da passer ikke skam over stolen. Det er talen som følger med, du ikke vil ha.",
+      "suggestion": "Da passer ikke gjetningen min om skam over å trenge stolen. Det er talen som følger med, du ikke vil ha.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Nøler] Jeg vil at Ella spør. Jeg vet ikke alltid svaret når hun gjør det.",
+      "text": "[Nøler] Jeg vil at Ella skal spørre. Jeg vet ikke alltid svaret når hun gjør det.",
       "suggestion": "Kanskje det å få tid til å finne svaret ditt betyr noe, i tillegg til å bli spurt.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Tørt] Den gode dagen min ble alles gode nyhet. Jeg ble stille.",
+      "text": "[Tørt] Den gode dagen min ble til gode nyheter for alle. Jeg ble stille.",
       "suggestion": "Jeg lurer på om lettelsen deres ga lite plass til det som fortsatt var vanskelig for deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Jeg sier at Alex skal gå ut, og ønsker så at han ser at jeg ville noe annet.",
+      "text": "[Lavt] Jeg sier til Alex at han skal gå ut, og så ønsker jeg at han skal se at jeg ville noe annet.",
       "suggestion": "Kan det kjennes mer sårbart å be direkte om selskap enn å be ham gå?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2123,55 +2123,55 @@
     {
       "id": "dp_empathic-conjectures_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Etter at terapeuten foreslo en lettere hobby; Bestemt] Jeg trenger ikke en lettere hobby. Det var ikke det tegningen handlet om.",
-      "suggestion": "Jeg gikk for raskt til en erstatning. Vi kan bli ved hva tegningen betydde for deg.",
+      "suggestion": "Jeg var for rask med å foreslå en erstatning. Vi kan bli ved hva det å tegne betydde for deg.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Mykt] Jeg var stille fordi jeg ikke orket enda et hjelpsomt svar.",
-      "suggestion": "Kanskje du ville at noen hørte det vanskelige uten straks å endre det?",
+      "text": "[Lavmælt] Jeg var stille fordi jeg ikke orket enda et hjelpsomt svar.",
+      "suggestion": "Kanskje du ville at noen skulle høre det som var vanskelig, uten straks å prøve å endre på det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Ettertenksom] Jeg vet at den kortere omvisningen fungerer. Jeg har ikke sagt til noen hva jeg savner i den.",
-      "suggestion": "Kan det kjennes risikabelt å si hva du savner, som om det høres ut som at du avviser tilpasningen?",
+      "suggestion": "Kan det kjennes risikabelt å si hva du savner, som om det kunne bli oppfattet som at du avviser tilpasningen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg ville at innsatsen ble sett. Da den ble det, ville jeg gjemme meg.",
-      "suggestion": "Jeg lurer på om anerkjennelsen var god til den gjorde deg for synlig? Fanger det noe av det?",
+      "suggestion": "Jeg lurer på om anerkjennelsen kjentes god helt til den gjorde deg for synlig. Treffer det noe av opplevelsen?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2185,103 +2185,103 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavmælt] Etter møtet der Ben kom med den kommentaren, rettet jeg på tegningene. Jeg klarte ikke begynne å jobbe.",
+      "text": "[Lavmælt] Etter møtet der Ben kom med den kommentaren, la jeg tegningene i orden. Jeg klarte ikke å begynne å jobbe.",
       "suggestion": "Jeg lurer på om kommentaren gjorde det vanskelig å kjenne deg hjemme i ditt eget arbeid?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Nølende] Jeg øvde på å forklare Norge igjen, selv om ingen spurte.",
+      "text": "[Nølende] Jeg øvde på å forklare svaret «Norge» igjen, selv om ingen spurte.",
       "suggestion": "Kanskje du forberedte deg på at svaret ditt skulle bli betvilt igjen?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Rynker pannen] Max hjalp, og jeg ble likevel stille.",
-      "suggestion": "Kan hjelpen ha gjort at du savnet mer plass til dine egne ord?",
+      "suggestion": "Kan hjelpen ha gjort at du ønsket mer plass til dine egne ord?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg ville ha Adam ved siden av meg, men fortalte ham ikke historien.",
-      "suggestion": "Kanskje selskap kjentes mer hjelpsomt enn å måtte forklare det én gang til?",
+      "suggestion": "Kanskje det var mer til hjelp å ha ham der enn å måtte forklare det én gang til?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Tørr latter] Jeg spøker med hvor jeg kommer fra før de rekker det.",
-      "suggestion": "Jeg lurer på om spøken gir deg litt valgfrihet i hvordan øyeblikket blir?",
+      "suggestion": "Jeg lurer på om det å spøke gir deg litt innflytelse på hvordan øyeblikket blir?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Ettertenksom] Jeg ble i samtalen da den handlet om bildene.",
+      "text": "[Ettertenksom] Jeg ble i samtalen da den handlet om fotografiene.",
       "suggestion": "Kanskje det var godt å bli møtt gjennom noe du liker?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Jeg retter dem ikke hver gang. Så får jeg dårlig samvittighet.",
-      "suggestion": "Kan du dømme deg selv for å spare krefter du faktisk trenger?",
+      "text": "[Lavt] Jeg retter dem ikke hver gang. Etterpå føles det ikke godt å ha latt være.",
+      "suggestion": "Kan det være at du dømmer deg selv for å spare krefter du faktisk trenger?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Urolig] Jeg forklarer at jeg liker jobben før jeg nevner kommentaren.",
-      "suggestion": "Kanskje du vil sikre at det såre ikke blir hørt som at du avviser alt ved jobben?",
+      "suggestion": "Kanskje du vil sikre at det såre ikke blir oppfattet som at du avviser alt ved jobben?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2293,31 +2293,31 @@
     {
       "id": "dp_empathic-conjectures_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg holdt stemmen rolig, og etterpå skalv jeg.",
-      "suggestion": "Jeg lurer på om du kjente deg mye mer rystet inni deg enn du kunne vise mens du snakket.",
+      "suggestion": "Jeg lurer på om du kjente deg mye mer skjelven inni deg enn du kunne vise mens du snakket.",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Ettertenksom] Jeg vil be Max vente, men gjør stadig beskjeden mildere.",
-      "suggestion": "Kan du være redd for at en tydelig beskjed høres ut som at du avviser støtten hans?",
+      "text": "[Ettertenksom] Jeg vil be Max vente, men gjør stadig forespørselen mildere.",
+      "suggestion": "Kanskje du er redd for at en tydelig forespørsel kan høres ut som at du avviser støtten hans?",
       "difficulty": "easy"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2329,7 +2329,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2341,19 +2341,19 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Tørr latter] Jeg er god til å høres uberørt ut. Jeg føler meg ikke uberørt.",
+      "text": "[Tørr latter] Jeg er veldig god til å høres uberørt ut. Jeg føler meg ikke uberørt.",
       "suggestion": "Kanskje det hjelper deg å beholde litt kontroll over det andre ser?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2365,91 +2365,91 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Urolig] Jeg forklarer hvor glad jeg er i jobben før jeg ber om å bli kreditert for designet mitt.",
-      "suggestion": "Kanskje du er redd kravet om å bli kreditert blir hørt som illojalitet heller enn et rimelig krav.",
+      "suggestion": "Kanskje du er redd for at forespørselen blir oppfattet som illojalitet, heller enn som et rimelig krav?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Nøler] Jeg vil ha en unnskyldning, men gruer meg til møtet de ville laget for den.",
-      "suggestion": "Kan selve oppmerksomheten koste, selv om anerkjennelsen er ønsket?",
+      "text": "[Nøler] Jeg vil ha en unnskyldning, men gruer meg til møtet de ville arrangert for å gi meg den.",
+      "suggestion": "Kan selve oppmerksomheten ha en pris for deg, selv om du ønsker anerkjennelsen?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg ville ha Adam der. Jeg sa det gikk fint før han satte seg.",
-      "suggestion": "Jeg lurer på om det kjente svaret kom før du fikk bedt om selskap?",
+      "suggestion": "Jeg lurer på om det kjente svaret kom før du rakk å be om selskap?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Ettertenksom] Jeg likte middagen, og begynte så å lese møtenotatene igjen.",
-      "suggestion": "Kanskje det å la det ligge vekket en bekymring for at ingen andre ville huske det?",
+      "suggestion": "Kanskje det å la det ligge vekket en bekymring for at ingen andre ville fortsette å ha det i tankene?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Rynker pannen] Jeg vet ikke hvorfor han avbrøt. Jeg har laget tre forklaringer på hvorfor det plaget meg.",
-      "suggestion": "Kan du kjenne at du må være sikker på motivet før reaksjonen får bli hørt?",
+      "suggestion": "Kanskje det kjennes som om du må være sikker på motivet hans før reaksjonen din kan få bli hørt?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Å bli spurt om bildene kjentes nesten overraskende.",
-      "suggestion": "Kanskje du ventet å måtte forklare bakgrunnen, heller enn dele en interesse?",
+      "text": "[Lavt] Å bli spurt om fotografiene kjentes nesten overraskende.",
+      "suggestion": "Kanskje du hadde ventet å måtte forklare bakgrunnen din, heller enn å dele en interesse?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Raskt] Jeg kan forklare kommentaren tydelig. Jeg stopper ved det den gjorde med meg.",
-      "suggestion": "Jeg lurer på om det kjennes mer sårbart å gi det såre ord enn å sitere kommentaren?",
+      "text": "[Raskt] Jeg kan forklare kommentaren tydelig. Jeg står fast når jeg kommer til hva den gjorde med meg.",
+      "suggestion": "Jeg lurer på om det kjennes mer blottstillende å sette ord på det som gjorde vondt enn å sitere kommentaren?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2461,43 +2461,43 @@
     {
       "id": "dp_empathic-conjectures_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg vil at Max merker det, men at han spør før han griper inn.",
-      "suggestion": "Kanskje du vil ha en alliert ved siden av deg, med valget fortsatt ditt?",
+      "suggestion": "Kanskje du vil ha en alliert ved siden av deg, mens avgjørelsen fortsatt er din?",
       "difficulty": "moderate"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg gjør kommentaren mildere når jeg forteller. Selv til Lina.",
-      "suggestion": "Jeg lurer på om du forbereder deg på hvordan hun kan reagere hvis du forteller det uten å gjøre det mildere.",
+      "suggestion": "Jeg lurer på om du stålsetter deg for hvordan hun kan reagere hvis du forteller det uten å gjøre det mildere.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Flatt] Jeg har ikke lagt bort tegningene. Jeg har heller ikke jobbet med dem.",
-      "suggestion": "Kan det å la dem ligge gi deg muligheten til å vende tilbake, uten at du må gjøre det i dag?",
+      "suggestion": "Kan det å la dem ligge gi deg muligheten til å vende tilbake til dem, uten at du må gjøre det i dag?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2509,7 +2509,7 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
@@ -2521,97 +2521,97 @@
     {
       "id": "dp_empathic-conjectures_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Tørt] De roste roen min. Jeg ga enda et rolig svar.",
-      "suggestion": "Jeg lurer på om rosen gjorde det vanskeligere å vise kostnaden under?",
+      "suggestion": "Jeg lurer på om rosen gjorde det vanskeligere å vise hva det kostet deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Lavt] Jeg vil ha anerkjennelse fra Ben. Jeg ser stadig for meg å måtte takke for den.",
-      "suggestion": "Kan det være vanskelig å ta imot den hvis du venter en ny plikt etterpå?",
+      "text": "[Lavt] Jeg vil ha anerkjennelse fra Ben. Jeg ser stadig for meg å måtte takke ham for den.",
+      "suggestion": "Kan det å ta imot den kjennes komplisert hvis du forventer en ny forpliktelse etterpå?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Urolig] Jeg ba Max stoppe. Nå er jeg redd han slutter å merke noe i det hele tatt.",
-      "suggestion": "Kanskje du ønsket en endring i oppmerksomheten, heller enn at støtten ble trukket tilbake?",
+      "text": "[Urolig] Jeg ba Max slutte. Nå er jeg redd han slutter å legge merke til noe i det hele tatt.",
+      "suggestion": "Kanskje du ønsket at oppmerksomheten hans skulle bli annerledes, ikke at støtten skulle bli trukket tilbake?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Etter at terapeuten tolket stillheten som å gi opp; Bestemt] Stillheten var ikke å gi opp. Jeg trengte litt av ettermiddagen til meg.",
-      "suggestion": "Der tok jeg feil. Å være stille var et valg for å beholde litt av ettermiddagen til deg selv.",
+      "text": "[Etter at terapeuten tolket stillheten som å gi opp; Bestemt] Stillheten var ikke å gi opp. Jeg trengte å ha noe av ettermiddagen igjen til meg selv.",
+      "suggestion": "Der tok jeg feil. Å være stille var et valg for å beholde noe av ettermiddagen til deg selv.",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Mykt] Jeg ønsket et enkelt «jeg merket det». Det lange svaret gjorde meg sliten.",
-      "suggestion": "Kunne den enkle anerkjennelsen gitt en følelse av å bli hørt, uten at du måtte ta inn flere ord?",
+      "text": "[Lavmælt] Jeg ønsket et enkelt «jeg la merke til det». Det lange svaret gjorde meg sliten.",
+      "suggestion": "Kunne et enkelt «jeg la merke til det» ha gitt deg en følelse av å bli hørt, uten at du måtte ta inn flere ord?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Ettertenksom] Jeg vil at jobben inkluderer meg. Jeg vil ikke at det kalles behov for godkjenningen deres.",
-      "suggestion": "Kan det være et ønske om en rimelig plass på jobb, heller enn at alle skal godkjenne deg?",
+      "text": "[Ettertenksom] Jeg vil at jobben skal inkludere meg. Jeg vil ikke at det ønsket skal kalles et behov for at de skal synes godt om meg.",
+      "suggestion": "Kan det være et ønske om en likeverdig plass på jobb, heller enn at alle skal synes godt om deg?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
       "text": "[Lavt] Jeg likte middagen og kjente så at jeg hadde latt noe være ubevoktet.",
-      "suggestion": "Jeg lurer på om det var risikabelt å legge det til side, som om hendelsen kunne bli glemt? Passer det?",
+      "suggestion": "Jeg lurer på om det kjentes risikabelt å legge det til side, som om hendelsen kunne bli glemt. Passer det?",
       "difficulty": "hard"
     },
     {
       "id": "dp_empathic-conjectures_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v30",
+      "revision": "2026-12-14-v31",
       "criteriaTags": [
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "text": "[Sliten] Jeg svarer stadig «fint» før jeg har funnet ut om jeg vil svare i det hele tatt.",
-      "suggestion": "Kan det kjente svaret komme før valget ditt har fått tid til å bli til?",
+      "text": "[Sliten] Jeg svarer stadig «det går fint» før jeg har funnet ut om jeg vil svare i det hele tatt.",
+      "suggestion": "Kan det kjente svaret komme før valget ditt har rukket å ta form?",
       "difficulty": "hard"
     }
   ]

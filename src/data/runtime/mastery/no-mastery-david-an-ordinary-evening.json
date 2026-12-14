@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "David · En vanlig kveld",
   "orientation": "Sammenhengende øyeblikk om å bli verdsatt uten en enestående prestasjon. Korrigeringer og en praktisk retning kan være legitime valg. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -89,8 +89,8 @@
       ],
       "bridge": "En skarp spøk kommer før det såre kan bli sett.",
       "prompt": "Undersøk én tentativ betydning av den raske spøken.",
-      "text": "[Håpløs] Når kona mi kaller meg kald, kommer jeg med en spydig kommentar før hun rekker å se at det såret.",
-      "suggestion": "Kommentaren kommer før hun ser at du er såret. Jeg lurer på om det å bli kalt kald også treffer en frykt for at du svikter henne."
+      "text": "[Kjenner håpløshet] Når kona mi kaller meg kald, kommer jeg med en spydig spøk før hun rekker å se at det gjør vondt.",
+      "suggestion": "Spøken kommer før hun ser at du er såret. Jeg lurer på om det å bli kalt kald også treffer en frykt for at du svikter henne."
     },
     {
       "id": "mastery_david_07",

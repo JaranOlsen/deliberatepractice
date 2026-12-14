@@ -1354,7 +1354,9 @@ export const CONTENT_LIBRARY_REVIEW = {
   "dp_empathic-conjectures_case-aisha_04": {
     "reviewStatus": "pending",
     "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check that the established safety assessment and support context permits this later relational or experiential response; do not treat the context as a permanent guarantee."
+    "reviewFocus": "Check that the established safety assessment and support context permits this later relational or experiential response; do not treat the context as a permanent guarantee.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Retain current safety/support framing and a possible frightening meaning. A text today is not necessarily restored relational contact and does not alone settle safety. Independent native-language and clinical approval remain pending."
   },
   "dp_self-disclosure_case-aisha_03": {
     "reviewStatus": "pending",
@@ -9595,5 +9597,1041 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning.",
     "languageReviewPass": "2026-12-14-empathic-evocations",
     "languageReviewFocus": "Render Distant as emotional delivery (Fjernt), not a physical location; retain the client-owned image, actor, degree, uncertainty and response meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not assert an unprovided quiet apartment before the conjecture; aloneness need not already mean loneliness.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not assert an unprovided quiet apartment before the conjecture; aloneness need not already mean loneliness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep self-criticism factual and the possible shame tentative, rather than declaring that calling herself dramatic makes her hide tears.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep self-criticism factual and the possible shame tentative, rather than declaring that calling herself dramatic makes her hide tears. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not add a quick withdrawal as an established observation; make honestly-seen and exposure natural and tentative.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not add a quick withdrawal as an established observation; make honestly-seen and exposure natural and tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not assert the eye roll successfully helps her get past it; offer possible longing alongside the expressed reaction.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not assert the eye roll successfully helps her get past it; offer possible longing alongside the expressed reaction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make trying not to check and still needing to know idiomatic without an external must; keep his possible relief a fear, not a fact.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make trying not to check and still needing to know idiomatic without an external must; keep his possible relief a fear, not a fact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Letting pain count is taking it seriously, not a literal tally; fear of dismissal remains a conjecture.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Letting pain count is taking it seriously, not a literal tally; fear of dismissal remains a conjecture. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Drafting is not necessarily sending or completing an apology; make the written draft explicit without choosing its medium.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Drafting is not necessarily sending or completing an apology; make the written draft explicit without choosing its medium. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Remove the awkward replay-looking-for-a-handle personification; keep the proposed self-blame function tentative rather than a proven cause.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Remove the awkward replay-looking-for-a-handle personification; keep the proposed self-blame function tentative rather than a proven cause. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make taking kindness in native, retaining longing and fear of showing it as a possibility.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make taking kindness in native, retaining longing and fear of showing it as a possibility. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Checking whether photos remain is not merely looking for photographs; no claim is made about what he actually feels.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Checking whether photos remain is not merely looking for photographs; no claim is made about what he actually feels. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-sara_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the explicit correction and wish to be heard natural; receive anger without a new guess.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make the explicit correction and wish to be heard natural; receive anger without a new guess. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Louder than intended is volume, not an incomplete higher-than-I-meant phrase; exposed is blottstilt, not necessarily under physical threat.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Louder than intended is volume, not an incomplete higher-than-I-meant phrase; exposed is blottstilt, not necessarily under physical threat. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "In front of the room means before the others, not physically outside a room; keep laugh then heat and tentative humiliation.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "In front of the room means before the others, not physically outside a room; keep laugh then heat and tentative humiliation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make balanced favors native and one-down an unequal position rather than a vague literal under.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make balanced favors native and one-down an unequal position rather than a vague literal under. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not establish an unreported speed of explaining; keep shame/lost ground as one tentative possibility.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not establish an unreported speed of explaining; keep shame/lost ground as one tentative possibility. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep feeling pressured distinct from established pressure by his wife, and blame distinct from a formal accusation. Alcohols function remains a conjecture, not endorsed coping.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep feeling pressured distinct from established pressure by his wife, and blame distinct from a formal accusation. Alcohols function remains a conjecture, not endorsed coping. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Expected blame means expecting to be blamed, not already being guilty.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Expected blame means expecting to be blamed, not already being guilty. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Looks careful is a perceived cautious manner, not necessarily a gaze or established fear. Keep possible fear/shame tentative.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Looks careful is a perceived cautious manner, not necessarily a gaze or established fear. Keep possible fear/shame tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep the expressed childish meaning factual; anger and its possible protective role are conjectured rather than introduced as a known emotion.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Reflect the stated childish meaning, then offer possible hurt and not mattering rather than explain anger as an established protective function. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not add speed to a stated preference for action; possible exposure does not prove practical action is avoidance.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not add speed to a stated preference for action; possible exposure does not prove practical action is avoidance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-michael_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Not capable enough is limited competence, not the stronger global ikke duger verdict.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Not capable enough is limited competence, not the stronger global ikke duger verdict. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-jason_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Mental blankness need not be emotional emptiness; keep evaluation as the guessed meaning.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Mental blankness need not be emotional emptiness; keep evaluation as the guessed meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-jason_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Finding out whether he wants to join need not require bodily sensing; make the quick answer and possible belonging idiomatic.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Finding out whether he wants to join need not require bodily sensing; make the quick answer and possible belonging idiomatic. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-jason_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep cringing factual without the awkward cringe-replaying personification or an added account of who replays the moment.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep cringing factual without the awkward cringe-replaying personification or an added account of who replays the moment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-jason_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Replace redigerer deg selv ut av kontakt with the actual unsent message; preserve the tentative rejection meaning.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Replace redigerer deg selv ut av kontakt with the actual unsent message; preserve the tentative rejection meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-jason_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not certify alcohol effective at leaving the wall; conjecture an attempted inner function without recommending drinking.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not certify alcohol effective at leaving the wall; conjecture an attempted inner function without recommending drinking. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep replay referent open rather than force it to be the idea itself; silence is not a literal hidden location.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep replay referent open rather than force it to be the idea itself; silence is not a literal hidden location. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-laura_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Asked her out is a date invitation, not spurte meg ut/interrogation; expecting betrayal is not merely fear, and probably stays uncertain.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Asked her out is a date invitation, not spurte meg ut/interrogation; expecting betrayal is not merely fear, and probably stays uncertain. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Clarify identifying who touched her rather than having to know them personally. Do not assert that protection is objectively needed.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Clarify identifying who touched her rather than having to know them personally. Do not assert that protection is objectively needed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-laura_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make trauma survivors ordinary Norwegian while preserving the unwanted strong label and its possible lack of room for ongoing difficulty.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make trauma survivors ordinary Norwegian while preserving the unwanted strong label and its possible lack of room for ongoing difficulty. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-laura_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Expect means forventer, not merely waiting for another person to react.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Expect means forventer, not merely waiting for another person to react. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-carlos_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make flips-a-switch native without literal vipping of a switch; retain the tentative brief humiliation before anger.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make flips-a-switch native without literal vipping of a switch; retain the tentative brief humiliation before anger. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "First thought is not necessarily a measured speed; keep the power meaning a guess rather than an observed subordination.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "First thought is not necessarily a measured speed; keep the power meaning a guess rather than an observed subordination. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-carlos_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Cannot look at her face is emotional looking difficulty, not a physical inability to see it; keep possible felt impact rather than mere cognitive clarity.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Cannot look at her face is emotional looking difficulty, not a physical inability to see it; keep possible felt impact rather than mere cognitive clarity. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-carlos_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Before they can see is not an actual later seeing; make the small-feeling guess grammatical without confirming others knowledge.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Before they can see is not an actual later seeing; make the small-feeling guess grammatical without confirming others knowledge. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-carlos_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve three possible felt states rather than an exposed-and-powerless pair or actual exposure.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve three possible felt states rather than an exposed-and-powerless pair or actual exposure. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-carlos_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the counterfactual grammatical and replay mental; do not imply an actual later victory or endorse the should-win judgment.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve counterfactual mental replay and his should-win judgment as his view. Conjecture possible smallness/humiliation directly rather than presupposing these feelings while explaining the replay function. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-carlos_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Crew does not itself specify an all-male group; keep the new lad and feared loss of respect without an added violent act.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Crew does not itself specify an all-male group; keep the new lad and feared loss of respect without an added violent act. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-carlos_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Turning to someone else means asking for help, not necessarily physically going there; both hurt and the possible hiding function remain conjectured.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Turning to someone else means asking for help, not necessarily physically going there; both hurt and the possible hiding function remain conjectured. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Tired here is physical weariness, not merely sleepiness; guilt is a feeling, not actual fault.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Tired here is physical weariness, not merely sleepiness; guilt is a feeling, not actual fault. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep situational resentment rather than a trait of becoming bitter; claiming needs is standing by them, not literally owning property.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep situational resentment rather than a trait of becoming bitter; claiming needs is standing by them, not literally owning property. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Before annoyed looks is narrower than before any reaction; preserve the acceptance fear as a possibility.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Before annoyed looks is narrower than before any reaction; preserve the acceptance fear as a possibility. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make count-against and expectation native rather than a literal tally, without declaring actual negative judgment.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make count-against and expectation native rather than a literal tally, without declaring actual negative judgment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Approval here is favorable regard, not formal authorization. Preserve seems disappointed and do not convert an impression into known disappointment.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Approval here is favorable regard, not formal authorization. Preserve seems disappointed and do not convert an impression into known disappointment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Retain everyone as the object of resentment, not just a generic quiet bitterness.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Retain everyone as the object of resentment, not just a generic quiet bitterness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not assert an unspoken wish to be seen, speed or a turn against that wish before the conjecture. Preserve caring as expressed and longing as possible.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not assert an unspoken wish to be seen, speed or a turn against that wish before the conjecture. Preserve caring as expressed and longing as possible. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make keeping acceptance safe idiomatic; it is not a literal object to protect, and remains a proposed inner function.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make keeping acceptance safe idiomatic; it is not a literal object to protect, and remains a proposed inner function. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not assert unreported needs being made smaller; keep the possible acceptance/space link current rather than an authoritative history.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not assert unreported needs being made smaller; keep the possible acceptance/space link current rather than an authoritative history. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nina_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Remove finally and make the possible sadness link an open conjecture, not a required accomplished slowing down.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Remove finally and make the possible sadness link an open conjecture, not a required accomplished slowing down. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-aisha_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve if-glance rather than an actual clock glance, and the general someone-turns-away fear rather than only the therapists feelings.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve if-glance rather than an actual clock glance, and the general someone-turns-away fear rather than only the therapists feelings. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-aisha_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the reported quick shift native rather than physical swinging or a trait verdict; raw is vulnerable here, not cruel/uncooked.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make the reported quick shift native rather than physical swinging or a trait verdict; raw is vulnerable here, not cruel/uncooked. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-aisha_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make both wants clear: never return AND pretend not to care, not never wanting to pretend. Keep cancellation hypothetical.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make both wants clear: never return AND pretend not to care, not never wanting to pretend. Keep cancellation hypothetical. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-aisha_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Clarify that she dislikes afterward how she sounded during asking, rather than sounding intense only afterward. Keep the need-for-closeness inference tentative.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Clarify that she dislikes afterward how she sounded during asking, rather than sounding intense only afterward. Keep the need-for-closeness inference tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-aisha_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make lands-big native; part-language offers possible conflicting experience, not a literal structural-parts diagnosis.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make lands-big native; part-language offers possible conflicting experience, not a literal structural-parts diagnosis. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-aisha_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Needy here is interpersonal need, not material poverty or an established dependency diagnosis.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Needy here is interpersonal need, not material poverty or an established dependency diagnosis. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-aisha_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Lashing out is an outburst, not necessarily a considered forceful statement or a physical blow; wanting her around is broader than closeness.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Lashing out is an outburst, not necessarily a considered forceful statement or a physical blow; wanting her around is broader than closeness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-aisha_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Retain might-not-need as an uncertainty about her friend, not an established lack of need.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Retain might-not-need as an uncertainty about her friend, not an established lack of need. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Hopeless is a felt state and cutting joke remains a joke, not a generic comment. Humor alone does not establish its function.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Hopeless is a felt state and cutting joke remains a joke, not a generic comment. Humor alone does not establish its function. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Disliking direction is not evidence of enacted resistance. Keep the possible small feeling tentative.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Disliking direction is not evidence of enacted resistance. Keep the possible small feeling tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Ordinary as a possible self-experience is vaere vanlig, not the abstract det ordinaere.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Ordinary as a possible self-experience is vaere vanlig, not the abstract det ordinaere. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make a gesture landing native and the lonely place clearly experiential, without certifying others motives.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make a gesture landing native and the lonely place clearly experiential, without certifying others motives. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Exposed is not necessarily threatened; expect is a prediction, not waiting for a known judgment.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Exposed is not necessarily threatened; expect is a prediction, not waiting for a known judgment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Insecurity need not be physical unsafety, and a gap/discrepancy is not necessarily an actual mistake.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Insecurity need not be physical unsafety, and a gap/discrepancy is not necessarily an actual mistake. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Pushback can extend beyond verbal contradiction; make lecturing and the proposed shame-covering native without declaring the childrens motives.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Pushback can extend beyond verbal contradiction; make lecturing and the proposed shame-covering native without declaring the childrens motives. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Trying to prove is not certified success, and the expressed sharpness need not be a settled anger label before the conjecture.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Trying to prove is not certified success, and the expressed sharpness need not be a settled anger label before the conjecture. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep felt threat distinct from established external danger or the wife objectively threatening him.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep felt threat distinct from established external danger or the wife objectively threatening him. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-david_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Approval in this relationship means favorable regard, not formal permission. Use a plain contextual phrase without declaring the original broader godkjenning usage invalid.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Approval in this relationship means favorable regard, not formal permission. Use a plain contextual phrase without declaring the original broader godkjenning usage invalid. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-marcus_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Going through the motions need not be normative compliance; keep the unengaged participation as a tentative experience.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Going through the motions need not be normative compliance; keep the unengaged participation as a tentative experience. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-marcus_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not imply the seat choice organizes actual safety. Its apparent importance is grounded; expected danger remains a guess.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not imply the seat choice organizes actual safety. Its apparent importance is grounded; expected danger remains a guess. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-marcus_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Anger at himself is expressed; judging himself is an additional interpretation. Keep the possible shame function tentative.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Anger at himself is expressed; judging himself is an additional interpretation. Keep the possible shame function tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-marcus_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Low light is brightness, not physical height; less on edge need not mean less active vigilance.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Low light is brightness, not physical height; less on edge need not mean less active vigilance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-marcus_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Not remembering laughter is not established inability to laugh; retain the proposed joy/loss meaning without requiring joy.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Not remembering laughter is not established inability to laugh; retain the proposed joy/loss meaning without requiring joy. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Do not add an unprovided afternoon to the proposed enjoyment/disloyalty meaning; allow a different answer.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Do not add an unprovided afternoon to the proposed enjoyment/disloyalty meaning; allow a different answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Without feeling a burden is not without having to feel one; keep the wish for company tentative.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Without feeling a burden is not without having to feel one; keep the wish for company tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_easy_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the fit check native without a literal nearby location or a compulsory goodbye meaning.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make the fit check native without a literal nearby location or a compulsory goodbye meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve exhaustion at its expressed strength and feared missed love rather than simply ordinary tiredness.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve exhaustion at its expressed strength and feared missed love rather than simply ordinary tiredness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make softly an ordinary delivery direction and a little sense of sharing a natural phrase, not an assumed literal presence.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make softly an ordinary delivery direction and a little sense of sharing a natural phrase, not an assumed literal presence. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_easy_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Clarify the awkward authored listening-for-a-name cue as looking out for it, matching the localized phone cue without an invented spoken announcement.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Clarify the awkward authored listening-for-a-name cue as looking out for it, matching the localized phone cue without an invented spoken announcement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Retain interpersonal exposure/vulnerability and make the optional fit question natural.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Retain interpersonal exposure/vulnerability and make the optional fit question natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_easy_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Feeling bad does not already name guilt; offer guilt and the caring meaning together tentatively rather than treating guilt as known.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Feeling bad does not already name guilt; offer guilt and the caring meaning together tentatively rather than treating guilt as known. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Schedule is timing rather than necessarily a treatment plan. Keep tiredness named and the wider cost of the experience rather than only cost of a schedule.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Schedule is timing rather than necessarily a treatment plan. Keep tiredness named and the wider cost of the experience rather than only cost of a schedule. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make being observed native and keep it a feared prospective situation, not proof the declined dinner actually involved observation.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make being observed native and keep it a feared prospective situation, not proof the declined dinner actually involved observation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Care was real means genuine care, not mere existence; preserve exhaustion rather than weakening to tiredness and make list-as-function natural.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Care was real means genuine care, not mere existence; preserve exhaustion rather than weakening to tiredness and make list-as-function natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make using an offer versus merely having it and its fit check native, retaining exposure/vulnerability as a possibility.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make using an offer versus merely having it and its fit check native, retaining exposure/vulnerability as a possibility. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve how complicated it feels, not an objective complexity verdict, and do not claim to know Evas wishes.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve how complicated it feels, not an objective complexity verdict, and do not claim to know Evas wishes. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep the offered anger meaning and a natural alternative-answer question without diagnosing anger at dying.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep the offered anger meaning and a natural alternative-answer question without diagnosing anger at dying. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make loosening a connection native as loosening a bond, not an assumed attachment diagnosis.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make loosening a connection native as loosening a bond, not an assumed attachment diagnosis. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Your say is participation/influence, not necessarily sole control or a formal legal right to decide.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Your say is participation/influence, not necessarily sole control or a formal legal right to decide. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Watchful is guarded rather than merely attentive; preserve future rejection as the declined hypothesis.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Watchful is guarded rather than merely attentive; preserve future rejection as the declined hypothesis. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the management-versus-company worry grammatical, not a claim Emma actually treats him as a job.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make the management-versus-company worry grammatical, not a claim Emma actually treats him as a job. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make being met as present-day Leo native without erasing the caregiving history or requiring a new identity.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make being met as present-day Leo native without erasing the caregiving history or requiring a new identity. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make wanting words heard unambiguous and keep an alternative explanation for the stiff voice open.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make wanting words heard unambiguous and keep an alternative explanation for the stiff voice open. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make keeping this decision his own native, without turning it into a need to preserve the room unchanged.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make keeping this decision his own native, without turning it into a need to preserve the room unchanged. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Watchful is guarded; hesitation is narrower than generalized difficulty and neither kind of relief erases care.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Watchful is guarded; hesitation is narrower than generalized difficulty and neither kind of relief erases care. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the softly direction and experiential fit question native, preserving this actual afternoon rather than inventing one.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make the softly direction and experiential fit question native, preserving this actual afternoon rather than inventing one. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Choosing whose company is choosing companions, not a business or an awkward possessive phrase; retain the corrective distinction.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Choosing whose company is choosing companions, not a business or an awkward possessive phrase; retain the corrective distinction. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-arne_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make ordinary trace and felt nearness native; do not imply literal presence or require a meaning for absent feeling at the photograph.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make ordinary trace and felt nearness native; do not imply literal presence or require a meaning for absent feeling at the photograph. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Having a say means influence and participation, not sole control.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Having a say means influence and participation, not sole control. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Drawing is the activity, not a particular drawing.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Drawing is the activity, not a particular drawing. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_easy_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Staying after the tour means remaining afterward, not an unspecified later return.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Staying after the tour means remaining afterward, not an unspecified later return. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve the open how-are-you question and the habitual quick fine answer.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve the open how-are-you question and the habitual quick fine answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve the strength of hate and the wish to be met as a person, without requiring a symbolic role.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve the strength of hate and the wish to be met as a person, without requiring a symbolic role. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_moderate_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Replace bureaucratic wording with a natural conjecture; do not invent an actual refusal that Alex ignored.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Replace bureaucratic wording with a natural conjecture; do not invent an actual refusal that Alex ignored. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_moderate_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the possible personal meaning of rearranging pots natural without asserting ownership loss as a fact.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make the possible personal meaning of rearranging pots natural without asserting ownership loss as a fact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep doubt as a feared future response, not an actual judgment by other people.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep doubt as a feared future response, not an actual judgment by other people. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make felt like yourself native while preserving contribution and uncertainty.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make felt like yourself native while preserving contribution and uncertainty. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Coping is managing, not demonstrated mastery; the description can conceal difficulty without establishing avoidance.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Coping is managing, not demonstrated mastery; the description can conceal difficulty without establishing avoidance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make naming a need idiomatic; this remains one possible function of waiting.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make naming a need idiomatic; this remains one possible function of waiting. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_moderate_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Bristling need not mean overt resistance; watching need not imply surveillance.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Bristling need not mean overt resistance; watching need not imply surveillance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Stay for tea means share tea, not remain until a later tea time.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Stay for tea means share tea, not remain until a later tea time. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Clarify a possible felt obligation to put the helper at ease; do not establish his discomfort as a fact.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Clarify a possible felt obligation to put the helper at ease; do not establish his discomfort as a fact. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Withdraw this specific shame conjecture after correction without making a general rule about shame or demanding another guess.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Withdraw this specific shame conjecture after correction without making a general rule about shame or demanding another guess. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Use the natural auxiliary for wanting Ella to ask; retain time to answer alongside choice.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Use the natural auxiliary for wanting Ella to ask; retain time to answer alongside choice. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the good-day/good-news contrast natural without certifying why she went quiet.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make the good-day/good-news contrast natural without certifying why she went quiet. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Clarify the addressee and the unspoken different wish without treating practical limits as hidden resistance.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Clarify the addressee and the unspoken different wish without treating practical limits as hidden resistance. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Receive correction about replacing a lost activity; drawing here means the activity, not one artwork.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Receive correction about replacing a lost activity; drawing here means the activity, not one artwork. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Helpful answers may try to change the situation without actually changing it; acknowledge a wish to be heard.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Helpful answers may try to change the situation without actually changing it; acknowledge a wish to be heard. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep the feared interpretation possible, rather than asserting that expressing loss rejects an accommodation.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep the feared interpretation possible, rather than asserting that expressing loss rejects an accommodation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-mia_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve the subjective good feeling and use a natural fit question.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve the subjective good feeling and use a natural fit question. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Straightening drawings is arranging them, not necessarily correcting their design content.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Straightening drawings is arranging them, not necessarily correcting their design content. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "She rehearses explaining her answer, not a lecture about Norway.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "She rehearses explaining her answer, not a lecture about Norway. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Wanting more room need not already mean missing an established former space.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Wanting more room need not already mean missing an established former space. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make helpful company natural without forcing more explanation.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make helpful company natural without forcing more explanation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Some choice is some influence, not unrestricted freedom of choice; a jokes function stays tentative.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Some choice is some influence, not unrestricted freedom of choice; a jokes function stays tentative. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep photographs specific to her interest rather than generic pictures.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep photographs specific to her interest rather than generic pictures. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Feeling bad is not already named guilt; propose possible self-judgment without requiring endless correction of others.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Feeling bad is not already named guilt; propose possible self-judgment without requiring endless correction of others. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Use understood as rather than the literal heard as.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Use understood as rather than the literal heard as. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Shaken can be inwardly unsettled, without requiring the stronger shocked or horrified meaning.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Shaken can be inwardly unsettled, without requiring the stronger shocked or horrified meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_easy_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep a request distinct from an instruction or demand.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep a request distinct from an instruction or demand. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve very good and the contrast between presentation and actual feeling.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve very good and the contrast between presentation and actual feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "The feared misreading concerns her request, not an established demand or disloyal act.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "The feared misreading concerns her request, not an established demand or disloyal act. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make the hypothetical apology meeting and its possible personal cost natural, without rejecting desired acknowledgment.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make the hypothetical apology meeting and its possible personal cost natural, without rejecting desired acknowledgment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Familiar answer is ordinary speech; the wish for company remains a possible meaning.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Familiar answer is ordinary speech; the wish for company remains a possible meaning. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keeping it in view is continued attention, not merely remembering once.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keeping it in view is continued attention, not merely remembering once. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Offer a possible felt condition; do not turn the conjecture into a bodily sensing instruction or demand certainty about motives.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Offer a possible felt condition; do not turn the conjecture into a bodily sensing instruction or demand certainty about motives. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep photographs and the contrast between sharing an interest and explaining background.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep photographs and the contrast between sharing an interest and explaining background. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Getting stuck does not mean choosing to stop; make naming the personal hurt natural.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Getting stuck does not mean choosing to stop; make naming the personal hurt natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_moderate_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make support alongside retained decision-making natural.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make support alongside retained decision-making natural. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Bracing includes emotional preparation; the other persons reaction remains uncertain.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Bracing includes emotional preparation; the other persons reaction remains uncertain. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep the drawings as the object of returning, without requiring work today.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep the drawings as the object of returning, without requiring work today. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_05": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make cost beneath praise idiomatic, rather than a literal underneath location.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make cost beneath praise idiomatic, rather than a literal underneath location. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Preserve a wished-for acknowledgment and an anticipated obligation, not a completed exchange.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Preserve a wished-for acknowledgment and an anticipated obligation, not a completed exchange. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep feared complete withdrawal distinct from the requested change in attention.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep feared complete withdrawal distinct from the requested change in attention. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Receive the correction that silence was an active choice; some afternoon need not mean only a little.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Receive the correction that silence was an active choice; some afternoon need not mean only a little. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Make simple acknowledgment ordinary speech, with no requirement for additional explanation.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Make simple acknowledgment ordinary speech, with no requirement for additional explanation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Approval here is favorable regard, not formal authorization; fair inclusion is distinct from needing everyone to like her.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Approval here is favorable regard, not formal authorization; fair inclusion is distinct from needing everyone to like her. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep subjective risk distinct from an objective risk assessment.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep subjective risk distinct from an objective risk assessment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_empathic-conjectures_case-nora_hard_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-14-empathic-conjectures",
+    "reviewFocus": "Keep the familiar reply and an unfinished choice, without treating privacy as resistance.",
+    "languageReviewPass": "2026-12-14-empathic-conjectures",
+    "languageReviewFocus": "Keep the familiar reply and an unfinished choice, without treating privacy as resistance. Independent native-language and clinical approval remain pending."
   }
 };

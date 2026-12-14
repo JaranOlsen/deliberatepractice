@@ -76,7 +76,7 @@ const curriculum = [
   'Det såre kommer opp et øyeblikk, og så trekkes tanken om at du burde være takknemlig over det som et teppe.', 'Bare vær takknemlig; det hjelper ikke å dvele ved det såre.'],
  ['receiving-a-rejected-guess','empathic-conjectures','case-sara','12',
   'I got that wrong. You are angry about having kept saying it was fine, and you want that anger heard. I will stay with what you are telling me.', 'Your denial proves that you are frightened. I know what is underneath.',
-  'Der tok jeg feil. Du er sint for at du fortsatte å si at det var greit, og du vil at det sinnet blir hørt. Jeg blir ved det du forteller meg.', 'Benektelsen din viser at du er redd. Jeg vet hva som ligger under.'],
+  "Der tok jeg feil. Du er sint for at du fortsatte å si at det var greit, og du vil at det sinnet skal bli hørt. Jeg blir ved det du forteller meg.", 'Benektelsen din viser at du er redd. Jeg vet hva som ligger under.'],
  ['accompaniment-without-next-step','staying-in-contact-intense-affect','case-sara','10',
   'I am here with you. We can stay with this for a moment.', 'Stop crying and do a breathing exercise before you say anything else.',
   'Jeg er her med deg. Vi kan bli ved dette et øyeblikk.', 'Slutt å gråte og gjør en pusteøvelse før du sier noe mer.'],
@@ -302,12 +302,12 @@ curriculum.push(
  ['conjecture-without-inventing-an-event','empathic-conjectures','case-mia','moderate_01',
   'I wonder if what Alex did left you feeling that your wishes had not been considered.',
   'Alex deliberately ignored your refusal. That is why you went quiet, whatever you say now.',
-  'Jeg lurer på om det Alex gjorde, fikk deg til å føle at ønskene dine ikke var tatt med i betraktningen.',
+  "Jeg lurer på om det Alex gjorde, fikk deg til å føle at det du ønsket ikke ble tatt hensyn til.",
   'Alex ignorerte bevisst at du sa nei. Det er derfor du ble stille, uansett hva du sier nå.'],
  ['conjecture-correction-without-another-guess','empathic-conjectures','case-nora','hard_08',
   'I got that wrong. Keeping quiet was a choice to keep some of the afternoon for yourself.',
   'You say it was a choice, but you are really giving up. Denying it only confirms my interpretation.',
-  'Der tok jeg feil. Å være stille var et valg for å beholde litt av ettermiddagen til deg selv.',
+  "Der tok jeg feil. Å være stille var et valg for å beholde noe av ettermiddagen til deg selv.",
   'Du sier det var et valg, men du gir egentlig opp. At du benekter det, bekrefter bare tolkningen min.']
 );
 curriculum.push(

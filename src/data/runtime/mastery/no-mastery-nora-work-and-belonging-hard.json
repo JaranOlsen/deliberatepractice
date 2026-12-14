@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -83,8 +83,8 @@
       ],
       "bridge": "Hun setter ord på ønsket om å bli inkludert og avviser en videre merkelapp.",
       "prompt": "Tilby én tentativ forskjell og undersøk om den passer.",
-      "text": "[Ettertenksom] Jeg vil at jobben inkluderer meg. Jeg vil ikke at det kalles behov for godkjenningen deres.",
-      "suggestion": "Kan det være et ønske om en rimelig plass på jobb, heller enn at alle skal godkjenne deg?"
+      "text": "[Ettertenksom] Jeg vil at jobben skal inkludere meg. Jeg vil ikke at det ønsket skal kalles et behov for at de skal synes godt om meg.",
+      "suggestion": "Kan det være et ønske om en likeverdig plass på jobb, heller enn at alle skal synes godt om deg?"
     },
     {
       "id": "mastery_nora_hard_07",

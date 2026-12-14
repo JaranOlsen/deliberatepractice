@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Aisha · Contact and an ending",
   "orientation": "Non-acute moments about wanting contact and facing a bounded ending. No promise of constant availability or deeper disclosure is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -87,10 +87,10 @@
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "bridge": "A clock glance brings an unspoken meaning.",
+      "bridge": "A possible glance at the clock brings an unspoken meaning.",
       "prompt": "Offer a tentative guess and check fit.",
       "text": "[Desperate] If you glance at the clock, my stomach drops like you are already leaving me.",
-      "suggestion": "That glance becomes a leaving signal; I wonder if underneath the drop is a fear that you stop mattering once someone turns away."
+      "suggestion": "That glance can feel like a signal that I am leaving. I wonder if there is a fear that you stop mattering as soon as someone turns away."
     },
     {
       "id": "mastery_aisha_07",

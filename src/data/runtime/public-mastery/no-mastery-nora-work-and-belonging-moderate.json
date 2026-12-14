@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -83,8 +83,8 @@
       ],
       "bridge": "En annen fortelling stopper ved den personlige virkningen.",
       "prompt": "Undersøk én liten gjetning om det som gjør deling vanskelig.",
-      "text": "[Raskt] Jeg kan forklare kommentaren tydelig. Jeg stopper ved det den gjorde med meg.",
-      "suggestion": "Jeg lurer på om det kjennes mer sårbart å gi det såre ord enn å sitere kommentaren?"
+      "text": "[Raskt] Jeg kan forklare kommentaren tydelig. Jeg står fast når jeg kommer til hva den gjorde med meg.",
+      "suggestion": "Jeg lurer på om det kjennes mer blottstillende å sette ord på det som gjorde vondt enn å sitere kommentaren?"
     },
     {
       "id": "mastery_nora_moderate_07",
