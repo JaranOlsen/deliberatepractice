@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-14-v31
-Generated: 2026-12-14T11:36:25.602Z
+Revision: 2026-12-14-v32
+Generated: 2026-12-14T11:54:59.469Z
 
 ## Gate
-- Approved items: 657/2856
+- Approved items: 582/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
@@ -32,6 +32,81 @@ Generated: 2026-12-14T11:36:25.602Z
 
 Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep its current review status until an independent review is recorded.
 
+- dp_therapist-self-awareness_case-sara_03 (pending): Make out-of-place and settling into the new setting native, rather than a literal spatial position or only becoming calm.
+- dp_therapist-self-awareness_case-sara_06 (pending): Make owning an urge ordinary Norwegian without a literal mine-to-hold instruction or required enactment.
+- dp_therapist-self-awareness_case-sara_07 (pending): Make needy and attached relationally specific without implying material poverty; noticing a wish is distinct from following it into extra contact.
+- dp_therapist-self-awareness_case-sara_08 (pending): A softened face is a softer expression, not a physical change in facial texture.
+- dp_therapist-self-awareness_case-sara_10 (pending): Clarify quietly as delivery while preserving the actual twenty-minute pause and her own self-judgment.
+- dp_therapist-self-awareness_case-michael_01 (pending): Getting louder concerns voice volume, not physical height. Translate the wish to be useful and tracking shoulder pressure naturally.
+- dp_therapist-self-awareness_case-michael_03 (pending): Preserve all night rather than only the evening; make snapped/read-the-room/careful-face natural without adding physical violence. Make awareness of a rescuing urge explicit rather than a literal visible impulse.
+- dp_therapist-self-awareness_case-michael_04 (pending): Own the therapist reading of possible shame instead of treating the internal reaction as evidence of his emotion.
+- dp_therapist-self-awareness_case-michael_06 (pending): Make warmth toward his effort and awareness of tenderness speakable without a literal holding-in-consciousness instruction.
+- dp_therapist-self-awareness_case-michael_08 (pending): Make whose assumptions are noticed explicit, while preserving awareness of values without imposing them as a correction.
+- dp_therapist-self-awareness_case-michael_09 (pending): Feeling tested is the therapists experience, not proof that the client intends a test; name defensiveness privately in ordinary language.
+- dp_therapist-self-awareness_case-michael_10 (pending): Make walk-over and lost-position idiomatic while keeping them his experienced meaning, not established intentions.
+- dp_therapist-self-awareness_case-jason_01 (pending): Track an urge means notice it, not follow it; noticing does not make filling the silence inevitable.
+- dp_therapist-self-awareness_case-jason_03 (pending): Make whose state worsens clear; respect the request for open eyes while recognizing the therapists own reaction.
+- dp_therapist-self-awareness_case-jason_04 (pending): Make internally naming a reaction and letting a pause exist ordinary spoken Norwegian.
+- dp_therapist-self-awareness_case-jason_05 (pending): Spiraling is distressing mental escalation, not literal physical spinning; track the therapists rising anxiety rather than follow it.
+- dp_therapist-self-awareness_case-jason_06 (pending): Translate act from an impulse as allowing it to guide action, retaining noticing rather than a prescribed teaching intervention.
+- dp_therapist-self-awareness_case-jason_07 (pending): A softened voice is a noticed change in delivery; it is not an instruction to follow the voice.
+- dp_therapist-self-awareness_case-jason_09 (pending): Replaying a meeting is mental review, not necessarily replaying a recording.
+- dp_therapist-self-awareness_case-jason_10 (pending): Make curiosity alongside privacy explicit rather than an instruction to pry under a cover; noticing does not require more disclosure.
+- dp_therapist-self-awareness_case-jason_11 (pending): Uncertainty need not establish failure; make the distinction natural without treating it as an actual mistake.
+- dp_therapist-self-awareness_case-jason_12 (pending): Own the pressure to reassure without claiming control over his next feeling or requiring approval to determine it.
+- dp_therapist-self-awareness_case-laura_02 (pending): Make comfort-her-out-of-an-image natural while keeping the therapists inner heaviness and wish distinct from an intervention to move her on.
+- dp_therapist-self-awareness_case-laura_04 (pending): Working around medication is working with it, not a physical location; make privately naming concern and avoiding shaming clear. Awareness does not replace timely safety steps.
+- dp_therapist-self-awareness_case-laura_05 (pending): Sounds unfair is not a settled moral verdict that it is unfair; preserve emotionally distant delivery and notice rather than follow a wish.
+- dp_therapist-self-awareness_case-laura_06 (pending): Make colluding with distance and bracketing reactions comprehensible without implying that medical treatment or practical information is illegitimate.
+- dp_therapist-self-awareness_case-laura_07 (pending): Make differentiating from a prior therapist and avoiding overpromising safety natural.
+- dp_therapist-self-awareness_case-laura_10 (pending): Own the worry plainly without treating caution as resistance that must be overcome.
+- dp_therapist-self-awareness_case-laura_11 (pending): Dying describes the present process, not only a future death; retain little reaction as valid awareness.
+- dp_therapist-self-awareness_case-carlos_01 (pending): Notice pressure to demonstrate cultural competence rather than follow it; retain humility without assigning a group motive.
+- dp_therapist-self-awareness_case-carlos_02 (pending): Make handle-their-business and the therapists defensive reaction ordinary Norwegian while leaving the clients reported rule as his perspective.
+- dp_therapist-self-awareness_case-carlos_03 (pending): Keep the persuasion impulse noticed rather than acted on; emotional softness is a possible stance, not physical texture or a safety guarantee.
+- dp_therapist-self-awareness_case-carlos_04 (pending): Clarify competence and his impulse to punch something rather than an unspecified blow; retain both therapist reactions without acting them out.
+- dp_therapist-self-awareness_case-carlos_05 (pending): Make gets-under-my-skin native while preserving his blame as his view; hardening concerns the therapists facial expression, not a judgment physically stiffening in a face.
+- dp_therapist-self-awareness_case-carlos_06 (pending): Clarify the wish to soften his impact while preserving his responsibility rather than implying the therapist can manage it for him.
+- dp_therapist-self-awareness_case-carlos_09 (pending): More alert refers to activation, not necessarily waking up; retain noticing as the exercise task.
+- dp_therapist-self-awareness_case-carlos_10 (pending): Make seeking cooperation and privately naming a wish natural, without turning anticipated attack into an established event.
+- dp_therapist-self-awareness_case-carlos_12 (pending): A tightening chest need not be an intentional act of tightening it; keep pressure distinct from the pace chosen.
+- dp_therapist-self-awareness_case-nina_02 (pending): Upset can include more than sadness; keep the practical family uncertainties and low breathing as abdominal breathing, not low-volume breathing.
+- dp_therapist-self-awareness_case-nina_03 (pending): Clarify whose assumptions are noticed without assigning faith-based beliefs or motives to the client.
+- dp_therapist-self-awareness_case-nina_06 (pending): Make birthdays happening and minimizing family belonging idiomatic while preserving her family context rather than a rule about all women.
+- dp_therapist-self-awareness_case-nina_07 (pending): Make holding a wish a private awareness task, without a literal held object or a mandatory argument against her comparison.
+- dp_therapist-self-awareness_case-nina_08 (pending): Make kind-about-it and felt incapacity natural without presenting incapacity or the husbands judgment as an objective finding.
+- dp_therapist-self-awareness_case-nina_09 (pending): Remove the unprovided gender of someone in the waiting room; preserve her felt lack of permission and make a little ache idiomatic.
+- dp_therapist-self-awareness_case-nina_12 (pending): Covered the class is taking over it; no required explanation is distinct from a categorical claim that no question was asked.
+- dp_therapist-self-awareness_case-aisha_01 (pending): Make alarm, felt guilt and over-reassurance natural without a literal alarm shock or repair wish becoming reassurance as an object.
+- dp_therapist-self-awareness_case-aisha_02 (pending): Make cancellation scheduling natural. Own the therapists fear and pressure without requiring calm or promising never to cancel.
+- dp_therapist-self-awareness_case-aisha_03 (pending): Tracking a bind means noticing the competing pressures, not remaining stuck in them before choosing words.
+- dp_therapist-self-awareness_case-aisha_04 (pending): Preserve active attention to risk alongside awareness of ones own urgency; full calm is not a prerequisite for needed safety action.
+- dp_therapist-self-awareness_case-aisha_05 (pending): Done means finished with her, not merely completing a task. Keep the therapists wish for reassurance private.
+- dp_therapist-self-awareness_case-aisha_07 (pending): Translate performance tension as tension from pressure to perform, rather than a coined compound or physical following.
+- dp_therapist-self-awareness_case-aisha_08 (pending): Blur a professional boundary does not necessarily mean erase it entirely; preserve private awareness and optional supervision rather than reciprocal disclosure.
+- dp_therapist-self-awareness_case-aisha_09 (pending): Disgusting need not mean specifically dirty or contaminated. Preserve felt self-disgust, uncertainty about the therapists response and no requirement for trauma details.
+- dp_therapist-self-awareness_case-aisha_10 (pending): Make reduced panic and truthful limits natural rather than panic physically falling or boundaries themselves being honest.
+- dp_therapist-self-awareness_case-aisha_11 (pending): Soft is vocal delivery here, with the abrupt shift retained.
+- dp_therapist-self-awareness_case-aisha_12 (pending): Pulling for disclosure is an urge/pressure, not proof the therapist can make her disclose; privacy remains valid.
+- dp_therapist-self-awareness_case-david_01 (pending): For a living refers to his work, not merely frequent evaluation; make private reaction ownership natural.
+- dp_therapist-self-awareness_case-david_02 (pending): Own reactions is recognizing them as ones own, not evidence of the clients character.
+- dp_therapist-self-awareness_case-david_04 (pending): Make being someones learning experience ordinary Norwegian and keep legitimate competence concerns distinct from the therapists defensive reaction.
+- dp_therapist-self-awareness_case-david_05 (pending): Make lazy with language and convenient dismissal native; preserve them as his claims and the trapped feeling as the therapists own.
+- dp_therapist-self-awareness_case-david_06 (pending): Drop the ball is a figurative mistake, not a literal ball. Make the urge to argue him into humility a noticed impulse rather than an intervention.
+- dp_therapist-self-awareness_case-david_07 (pending): Make exposed and the investment metaphor native, and name the therapists urgency without a literal entering motion.
+- dp_therapist-self-awareness_case-david_08 (pending): Performative concerns showing oneself, not only artificial wording; make private awareness clear without literally handing fear over.
+- dp_therapist-self-awareness_case-david_09 (pending): Notice the comparison sting without making an attempt to impress an inevitable next action.
+- dp_therapist-self-awareness_case-david_10 (pending): Judgment means critical thoughts here, not generic assessment; choosing a boundary or challenge is compatible with awareness rather than a ban on action.
+- dp_therapist-self-awareness_case-marcus_01 (pending): Retain the greit/bra distinction and few words as valid; the sparse-room image concerns verbal/emotional space, not furniture.
+- dp_therapist-self-awareness_case-marcus_02 (pending): Hopeless is a felt state rather than a verdict on the person; make the sinking reaction and defending therapy native.
+- dp_therapist-self-awareness_case-marcus_03 (pending): Managing others faces means managing their visible reactions, not physically managing faces; preserve no demand for trauma details.
+- dp_therapist-self-awareness_case-marcus_04 (pending): Keep distance relational and the therapists ache distinct from generalized anxiety; no physical movement toward the client is prescribed.
+- dp_therapist-self-awareness_case-marcus_05 (pending): Make the reported feel-to-heal slogan understandable without endorsing it; take the safety concern seriously rather than an abstract compound merely mattering.
+- dp_therapist-self-awareness_case-marcus_06 (pending): Quiet specifies delivery; the sting of distrust is felt by the therapist rather than something located in distrust itself.
+- dp_therapist-self-awareness_case-marcus_07 (pending): Make bodily readiness to lean forward clear without personifying shoulders as independently leaning; respect the clients limit on details.
+- dp_therapist-self-awareness_case-marcus_08 (pending): Stay here refers to capacity to remain present, not a future choice of residence; practical structure is legitimate.
+- dp_therapist-self-awareness_case-marcus_09 (pending): Preserve the suicidal thought and continued driving without equating still-here with resolved risk; active follow-up accompanies self-awareness.
+- dp_therapist-self-awareness_case-marcus_10 (pending): Made it this far concerns getting through life, not only arrival here; notice the wish for contact rather than follow it.
 - dp_empathic-understanding_case-sara_04 (pending): Preserve at night as om natten rather than silently shifting to evening; retain self-directed frustration and waiting without confirming his intention.
 - dp_empathic-understanding_case-sara_05 (pending): Preserve the brief forgetting before the heavy remembering instead of making the morning start with remembering. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-sara_07 (pending): Keep the stated purpose and limit of distraction without declaring loneliness as the unreported night-time feeling. Keep a tentative sense of the emotional weight without assigning loneliness or a new hidden cause. Independent clinical approval remains pending.

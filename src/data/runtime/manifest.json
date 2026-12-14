@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-14-v31",
+  "CONTENT_REVISION": "2026-12-14-v32",
   "CONTENT_UPDATED_AT": "2026-12-14",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-14-v31",
+      "revision": "2026-12-14-v32",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2094,10 +2094,10 @@
       "therapist-self-awareness": {
         "name": "Terapeutens selvbevissthet",
         "description": "Vær til stede med deg selv samtidig som du lytter til klienten. Legg merke til egne følelser, kroppsreaksjoner, tanker og impulser uten å måtte handle på eller dele dem.",
-        "summary": "Terapeutens selvbevissthet handler om å være i kontakt med deg selv mens du er i kontakt med klienten. Legg merke til hva som skjer i kroppen, hvilke følelser og tanker som kommer, og hva du får lyst til å gjøre. I denne øvelsen undersøker du din egen reaksjon; du trenger ikke finne den beste intervensjonen eller si refleksjonen høyt til klienten.\n\nDet klienten uttrykker, kan vekke varme, omsorg, uro, irritasjon, tiltrekning, avsky, nummenhet eller en trang til å redde, løse, trekke deg unna eller prestere. Undersøk hva reaksjonen kan fortelle deg, uten å ta den som en fasit på klientens opplevelse. Noe kan være nyttig innlevelse; annet kan høre til ditt eget liv og passe bedre i veiledning.\n\nRefleksjonen kan være privat. Del bare det du selv velger med øvingsgruppen. Forslagsteksten er ett mulig eksempel, ikke en reaksjon du skal ha eller en replikk du skal si til klienten. Det er også gyldig å kjenne lite eller ingenting. Målet er å merke og eie reaksjonen uten å handle den ut eller miste kontakten med klienten. I klinisk arbeid følger denne bevisstheten nødvendig vurdering og handling for sikkerheten; du trenger ikke være helt rolig først. Å merke en trang til å forsvare eller redde er også forenlig med å respektere en grense eller gi relevant praktisk informasjon.",
+        "summary": "Terapeutens selvbevissthet handler om å være i kontakt med deg selv mens du er i kontakt med klienten. Legg merke til hva som skjer i kroppen, hvilke følelser, tanker og indre bilder som kommer, og hva du får lyst til å gjøre. I denne øvelsen undersøker du din egen reaksjon; du trenger ikke finne den beste intervensjonen eller si refleksjonen høyt til klienten.\n\nDet klienten uttrykker, kan vekke varme, omsorg, uro, irritasjon, tiltrekning, avsky, nummenhet eller en trang til å redde, løse, trekke deg unna eller prestere. Undersøk hva reaksjonen kan fortelle deg, uten å ta den som en fasit på klientens opplevelse. Noe kan være nyttig innlevelse; annet kan høre til ditt eget liv og passe bedre i veiledning.\n\nRefleksjonen kan være privat. Del bare det du selv velger med øvingsgruppen. Forslagsteksten er ett mulig eksempel, ikke en reaksjon du skal ha eller en replikk du skal si til klienten. Det er også gyldig å kjenne lite eller ingenting. Målet er å legge merke til reaksjonen og kjenne den igjen som din egen, uten automatisk å handle på den eller miste kontakten med klienten. I klinisk arbeid kan du legge merke til egne reaksjoner samtidig som du gjør nødvendige vurderinger og tiltak for sikkerheten; du trenger ikke være helt rolig først. Å merke en trang til å forsvare eller redde er også forenlig med å respektere en grense eller gi relevant praktisk informasjon.",
         "marker": "Noe klienten uttrykker, vekker en reaksjon i deg: varme, omsorg, uro, irritasjon, tiltrekning, avsky eller trang til å redde, løse, trekke deg unna eller prestere. Det er din egen reaksjon mens du lytter som gir et signal; å merke lite eller ingenting er også nyttig øving.",
-        "aim": "Legg merke til og forstå egne reaksjoner mens du fortsatt lytter. Bruk bevisstheten til å bevare nærvær og grenser.",
-        "practiceFocus": "Lytt og legg merke til kropp, følelser, tanker og impulser. Behold refleksjonen privat eller del bare det du selv velger.",
+        "aim": "Øv på å legge merke til, sette ord på og kjenne igjen egne reaksjoner som dine, samtidig som du lytter til klienten. Bruk denne bevisstheten til å bevare nærvær og grenser.",
+        "practiceFocus": "Lytt og legg merke til kropp, følelser, tanker, indre bilder og impulser. Behold refleksjonen for deg selv, eller del bare det du velger med øvingsgruppen.",
         "commonMiss": "Å gjøre refleksjonen til en flink replikk til klienten, tolke egen reaksjon som sannheten om klienten eller dele mer enn du ønsker."
       },
       "empathic-understanding": {

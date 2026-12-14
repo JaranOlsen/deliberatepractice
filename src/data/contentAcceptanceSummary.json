@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T11:36:25.602Z",
-  "revision": "2026-12-14-v31",
+  "generatedAt": "2026-12-14T11:54:59.469Z",
+  "revision": "2026-12-14-v32",
   "status": {
     "totalItems": 2856,
     "translatedCount": 2856,
     "reviewStatusCounts": {
-      "approved": 657,
-      "pending": 2199
+      "approved": 582,
+      "pending": 2274
     },
     "duplicateStatementCount": 0,
     "skillPurityWarningCount": 0,
     "editorialReviewHintCount": 120,
-    "reviewQueueCount": 34,
+    "reviewQueueCount": 43,
     "qaClean": false
   },
   "artifacts": {
