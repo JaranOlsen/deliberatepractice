@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Carlos · Respekt uten trusler",
   "orientation": "Øyeblikk om ydmykelse, frykt og ønsket om nærhet. Å forstå det såre unnskylder aldri skremmende oppførsel. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -89,7 +89,7 @@
       ],
       "bridge": "Han beskriver hvor raskt han reagerer på en tone.",
       "prompt": "Tilby én liten gjetning han kan avvise.",
-      "text": "[Anspent og sint] En respektløs tone vipper en bryter i meg før jeg vet hva som ble truffet.",
+      "text": "[Anspent og sint] En respektløs tone får noe til å slå om inni meg før jeg vet hva som ble truffet.",
       "suggestion": "Sinnet kommer så fort. Jeg lurer på om du kjenner deg ydmyket et kort øyeblikk rett før det."
     },
     {

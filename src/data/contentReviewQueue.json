@@ -41,6 +41,36 @@
   },
   {
     "priority": "critical",
+    "id": "dp_empathic-conjectures_case-jason_09",
+    "skillId": "empathic-conjectures",
+    "caseId": "case-jason",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_empathic-conjectures_case-laura_08",
+    "skillId": "empathic-conjectures",
+    "caseId": "case-laura",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_empathic-conjectures_case-michael_06",
+    "skillId": "empathic-conjectures",
+    "caseId": "case-michael",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_empathic-evocations_case-aisha_07",
     "skillId": "empathic-evocations",
     "caseId": "case-aisha",

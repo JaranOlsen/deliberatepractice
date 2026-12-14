@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -83,8 +83,8 @@
       ],
       "bridge": "Han nevner to former for lettelse, mens betydningen fortsatt er åpen.",
       "prompt": "Tilby én liten gjetning og gi rom for korrigering.",
-      "text": "[Oppmerksom] Lettelse er ikke én ting. Det var mindre bekymring for henne og færre krav til meg.",
-      "suggestion": "Jeg lurer på om det er vanskeligere å si høyt det som gjelder lettelsen for deg selv enn lettelsen for henne."
+      "text": "[På vakt] Lettelse er ikke én ting. Det var mindre bekymring for henne og færre krav til meg.",
+      "suggestion": "Jeg lurer på om du nøler mer med å si høyt det som gjelder lettelsen for deg selv enn lettelsen for henne."
     },
     {
       "id": "mastery_arne_hard_07",

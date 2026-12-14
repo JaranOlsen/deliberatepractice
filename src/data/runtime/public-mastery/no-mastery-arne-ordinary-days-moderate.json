@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -81,10 +81,10 @@
         "tentative_guess",
         "name_underlying_feeling"
       ],
-      "bridge": "Leo beskriver omsorgen gjennom planen.",
+      "bridge": "Leo beskriver omsorgen gjennom tidsskjemaet.",
       "prompt": "Undersøk tentativt hva som er vanskeligere å dele.",
-      "text": "[Lavt] Jeg kan forklare planen på sykehuset. Slitenheten er vanskeligere å si.",
-      "suggestion": "Kanskje planen kjennes tryggere å dele enn hvor mye den kostet deg. Er det nært?"
+      "text": "[Lavt] Jeg kan forklare tidsskjemaet på sykehuset. Det er vanskeligere å sette ord på slitenheten.",
+      "suggestion": "Kanskje det kjennes tryggere å fortelle om tidsskjemaet enn om hva det hele kostet deg. Er det omtrent sånn?"
     },
     {
       "id": "mastery_arne_moderate_07",

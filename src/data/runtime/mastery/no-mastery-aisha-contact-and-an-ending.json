@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -87,10 +87,10 @@
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "bridge": "Et blikk på klokken vekker en usagt betydning.",
+      "bridge": "Et mulig blikk på klokken vekker en usagt betydning.",
       "prompt": "Tilby en tentativ gjetning og undersøk om den passer.",
       "text": "[Desperat] Hvis du kaster et blikk på klokka, synker magen som om du allerede er på vei bort fra meg.",
-      "suggestion": "Når jeg ser på klokka, kjennes det som om jeg er på vei bort. Jeg lurer på om det også vekker en frykt for at du slutter å bety noe for meg."
+      "suggestion": "Hvis jeg ser på klokka, kan det kjennes som om jeg allerede er på vei bort fra deg. Jeg lurer på om det også vekker en frykt for at du slutter å bety noe så snart noen vender seg bort."
     },
     {
       "id": "mastery_aisha_07",

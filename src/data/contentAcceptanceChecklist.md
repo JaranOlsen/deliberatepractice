@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-14-v30
-Generated: 2026-12-14T10:47:13.833Z
+Revision: 2026-12-14-v31
+Generated: 2026-12-14T11:36:25.602Z
 
 ## Gate
-- Approved items: 728/2856
+- Approved items: 657/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
@@ -870,9 +870,156 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-evocations_case-nora_hard_10 (pending): The request is for others to knock, not her own wish to knock; retain the explicit neither-image option after correction.
 - dp_empathic-evocations_case-nora_hard_11 (pending): Preserve photographs as the topic rather than pictures generally; an ordinary interest need not be preceded by explaining discrimination.
 - dp_empathic-evocations_case-nora_hard_12 (pending): Keep the irretrievable part of a valued job without prescribing the image of something still behind her. Independent clinical approval remains pending.
-- dp_empathic-conjectures_case-sara_12 (pending): Does the therapist withdraw the rejected guess and follow the client’s anger without another guess?
+- dp_empathic-conjectures_case-sara_02 (pending): Do not assert an unprovided quiet apartment before the conjecture; aloneness need not already mean loneliness.
+- dp_empathic-conjectures_case-sara_03 (pending): Keep self-criticism factual and the possible shame tentative, rather than declaring that calling herself dramatic makes her hide tears.
+- dp_empathic-conjectures_case-sara_04 (pending): Do not add a quick withdrawal as an established observation; make honestly-seen and exposure natural and tentative.
+- dp_empathic-conjectures_case-sara_05 (pending): Do not assert the eye roll successfully helps her get past it; offer possible longing alongside the expressed reaction.
+- dp_empathic-conjectures_case-sara_06 (pending): Make trying not to check and still needing to know idiomatic without an external must; keep his possible relief a fear, not a fact.
+- dp_empathic-conjectures_case-sara_07 (pending): Letting pain count is taking it seriously, not a literal tally; fear of dismissal remains a conjecture.
+- dp_empathic-conjectures_case-sara_08 (pending): Drafting is not necessarily sending or completing an apology; make the written draft explicit without choosing its medium.
+- dp_empathic-conjectures_case-sara_09 (pending): Remove the awkward replay-looking-for-a-handle personification; keep the proposed self-blame function tentative rather than a proven cause.
+- dp_empathic-conjectures_case-sara_10 (pending): Make taking kindness in native, retaining longing and fear of showing it as a possibility.
+- dp_empathic-conjectures_case-sara_11 (pending): Checking whether photos remain is not merely looking for photographs; no claim is made about what he actually feels.
+- dp_empathic-conjectures_case-sara_12 (pending): Make the explicit correction and wish to be heard natural; receive anger without a new guess.
+- dp_empathic-conjectures_case-michael_01 (pending): Louder than intended is volume, not an incomplete higher-than-I-meant phrase; exposed is blottstilt, not necessarily under physical threat.
+- dp_empathic-conjectures_case-michael_02 (pending): In front of the room means before the others, not physically outside a room; keep laugh then heat and tentative humiliation.
+- dp_empathic-conjectures_case-michael_04 (pending): Make balanced favors native and one-down an unequal position rather than a vague literal under.
+- dp_empathic-conjectures_case-michael_05 (pending): Do not establish an unreported speed of explaining; keep shame/lost ground as one tentative possibility.
+- dp_empathic-conjectures_case-michael_06 (pending): Keep feeling pressured distinct from established pressure by his wife, and blame distinct from a formal accusation. Alcohols function remains a conjecture, not endorsed coping.
+- dp_empathic-conjectures_case-michael_07 (pending): Expected blame means expecting to be blamed, not already being guilty.
+- dp_empathic-conjectures_case-michael_08 (pending): Looks careful is a perceived cautious manner, not necessarily a gaze or established fear. Keep possible fear/shame tentative.
+- dp_empathic-conjectures_case-michael_09 (pending): Keep the expressed childish meaning factual; anger and its possible protective role are conjectured rather than introduced as a known emotion.
+- dp_empathic-conjectures_case-michael_10 (pending): Do not add speed to a stated preference for action; possible exposure does not prove practical action is avoidance.
+- dp_empathic-conjectures_case-michael_11 (pending): Not capable enough is limited competence, not the stronger global ikke duger verdict.
+- dp_empathic-conjectures_case-jason_01 (pending): Mental blankness need not be emotional emptiness; keep evaluation as the guessed meaning.
+- dp_empathic-conjectures_case-jason_02 (pending): Finding out whether he wants to join need not require bodily sensing; make the quick answer and possible belonging idiomatic.
+- dp_empathic-conjectures_case-jason_04 (pending): Keep cringing factual without the awkward cringe-replaying personification or an added account of who replays the moment.
+- dp_empathic-conjectures_case-jason_08 (pending): Replace redigerer deg selv ut av kontakt with the actual unsent message; preserve the tentative rejection meaning.
+- dp_empathic-conjectures_case-jason_09 (pending): Do not certify alcohol effective at leaving the wall; conjecture an attempted inner function without recommending drinking.
+- dp_empathic-conjectures_case-jason_10 (pending): Keep replay referent open rather than force it to be the idea itself; silence is not a literal hidden location.
 - dp_empathic-conjectures_case-laura_02 (pending): Check that the response stays with the current experiential cue without adding an unestablished cause, motive, event or setting.
+- dp_empathic-conjectures_case-laura_06 (pending): Asked her out is a date invitation, not spurte meg ut/interrogation; expecting betrayal is not merely fear, and probably stays uncertain.
+- dp_empathic-conjectures_case-laura_07 (pending): Clarify identifying who touched her rather than having to know them personally. Do not assert that protection is objectively needed.
+- dp_empathic-conjectures_case-laura_08 (pending): Make trauma survivors ordinary Norwegian while preserving the unwanted strong label and its possible lack of room for ongoing difficulty.
+- dp_empathic-conjectures_case-laura_10 (pending): Expect means forventer, not merely waiting for another person to react.
+- dp_empathic-conjectures_case-carlos_01 (pending): Make flips-a-switch native without literal vipping of a switch; retain the tentative brief humiliation before anger.
+- dp_empathic-conjectures_case-carlos_03 (pending): First thought is not necessarily a measured speed; keep the power meaning a guess rather than an observed subordination.
+- dp_empathic-conjectures_case-carlos_05 (pending): Cannot look at her face is emotional looking difficulty, not a physical inability to see it; keep possible felt impact rather than mere cognitive clarity.
+- dp_empathic-conjectures_case-carlos_06 (pending): Before they can see is not an actual later seeing; make the small-feeling guess grammatical without confirming others knowledge.
+- dp_empathic-conjectures_case-carlos_08 (pending): Preserve three possible felt states rather than an exposed-and-powerless pair or actual exposure.
+- dp_empathic-conjectures_case-carlos_09 (pending): Make the counterfactual grammatical and replay mental; do not imply an actual later victory or endorse the should-win judgment.
+- dp_empathic-conjectures_case-carlos_11 (pending): Crew does not itself specify an all-male group; keep the new lad and feared loss of respect without an added violent act.
+- dp_empathic-conjectures_case-carlos_12 (pending): Turning to someone else means asking for help, not necessarily physically going there; both hurt and the possible hiding function remain conjectured.
+- dp_empathic-conjectures_case-nina_01 (pending): Tired here is physical weariness, not merely sleepiness; guilt is a feeling, not actual fault.
+- dp_empathic-conjectures_case-nina_02 (pending): Keep situational resentment rather than a trait of becoming bitter; claiming needs is standing by them, not literally owning property.
+- dp_empathic-conjectures_case-nina_03 (pending): Before annoyed looks is narrower than before any reaction; preserve the acceptance fear as a possibility.
+- dp_empathic-conjectures_case-nina_04 (pending): Make count-against and expectation native rather than a literal tally, without declaring actual negative judgment.
+- dp_empathic-conjectures_case-nina_05 (pending): Approval here is favorable regard, not formal authorization. Preserve seems disappointed and do not convert an impression into known disappointment.
+- dp_empathic-conjectures_case-nina_06 (pending): Retain everyone as the object of resentment, not just a generic quiet bitterness.
+- dp_empathic-conjectures_case-nina_07 (pending): Do not assert an unspoken wish to be seen, speed or a turn against that wish before the conjecture. Preserve caring as expressed and longing as possible.
+- dp_empathic-conjectures_case-nina_08 (pending): Make keeping acceptance safe idiomatic; it is not a literal object to protect, and remains a proposed inner function.
+- dp_empathic-conjectures_case-nina_09 (pending): Do not assert unreported needs being made smaller; keep the possible acceptance/space link current rather than an authoritative history.
+- dp_empathic-conjectures_case-nina_10 (pending): Remove finally and make the possible sadness link an open conjecture, not a required accomplished slowing down.
+- dp_empathic-conjectures_case-aisha_01 (pending): Preserve if-glance rather than an actual clock glance, and the general someone-turns-away fear rather than only the therapists feelings.
+- dp_empathic-conjectures_case-aisha_02 (pending): Make the reported quick shift native rather than physical swinging or a trait verdict; raw is vulnerable here, not cruel/uncooked.
 - dp_empathic-conjectures_case-aisha_04 (pending): Check that the established safety assessment and support context permits this later relational or experiential response; do not treat the context as a permanent guarantee.
+- dp_empathic-conjectures_case-aisha_05 (pending): Make both wants clear: never return AND pretend not to care, not never wanting to pretend. Keep cancellation hypothetical.
+- dp_empathic-conjectures_case-aisha_06 (pending): Clarify that she dislikes afterward how she sounded during asking, rather than sounding intense only afterward. Keep the need-for-closeness inference tentative.
+- dp_empathic-conjectures_case-aisha_07 (pending): Make lands-big native; part-language offers possible conflicting experience, not a literal structural-parts diagnosis.
+- dp_empathic-conjectures_case-aisha_08 (pending): Needy here is interpersonal need, not material poverty or an established dependency diagnosis.
+- dp_empathic-conjectures_case-aisha_09 (pending): Lashing out is an outburst, not necessarily a considered forceful statement or a physical blow; wanting her around is broader than closeness.
+- dp_empathic-conjectures_case-aisha_12 (pending): Retain might-not-need as an uncertainty about her friend, not an established lack of need.
+- dp_empathic-conjectures_case-david_01 (pending): Hopeless is a felt state and cutting joke remains a joke, not a generic comment. Humor alone does not establish its function.
+- dp_empathic-conjectures_case-david_02 (pending): Disliking direction is not evidence of enacted resistance. Keep the possible small feeling tentative.
+- dp_empathic-conjectures_case-david_03 (pending): Ordinary as a possible self-experience is vaere vanlig, not the abstract det ordinaere.
+- dp_empathic-conjectures_case-david_04 (pending): Make a gesture landing native and the lonely place clearly experiential, without certifying others motives.
+- dp_empathic-conjectures_case-david_06 (pending): Exposed is not necessarily threatened; expect is a prediction, not waiting for a known judgment.
+- dp_empathic-conjectures_case-david_07 (pending): Insecurity need not be physical unsafety, and a gap/discrepancy is not necessarily an actual mistake.
+- dp_empathic-conjectures_case-david_08 (pending): Pushback can extend beyond verbal contradiction; make lecturing and the proposed shame-covering native without declaring the childrens motives.
+- dp_empathic-conjectures_case-david_09 (pending): Trying to prove is not certified success, and the expressed sharpness need not be a settled anger label before the conjecture.
+- dp_empathic-conjectures_case-david_10 (pending): Keep felt threat distinct from established external danger or the wife objectively threatening him.
+- dp_empathic-conjectures_case-david_12 (pending): Approval in this relationship means favorable regard, not formal permission. Use a plain contextual phrase without declaring the original broader godkjenning usage invalid.
+- dp_empathic-conjectures_case-marcus_01 (pending): Going through the motions need not be normative compliance; keep the unengaged participation as a tentative experience.
+- dp_empathic-conjectures_case-marcus_03 (pending): Do not imply the seat choice organizes actual safety. Its apparent importance is grounded; expected danger remains a guess.
+- dp_empathic-conjectures_case-marcus_05 (pending): Anger at himself is expressed; judging himself is an additional interpretation. Keep the possible shame function tentative.
+- dp_empathic-conjectures_case-marcus_08 (pending): Low light is brightness, not physical height; less on edge need not mean less active vigilance.
+- dp_empathic-conjectures_case-marcus_09 (pending): Not remembering laughter is not established inability to laugh; retain the proposed joy/loss meaning without requiring joy.
+- dp_empathic-conjectures_case-arne_easy_03 (pending): Do not add an unprovided afternoon to the proposed enjoyment/disloyalty meaning; allow a different answer.
+- dp_empathic-conjectures_case-arne_easy_04 (pending): Without feeling a burden is not without having to feel one; keep the wish for company tentative.
+- dp_empathic-conjectures_case-arne_easy_05 (pending): Make the fit check native without a literal nearby location or a compulsory goodbye meaning.
+- dp_empathic-conjectures_case-arne_easy_06 (pending): Preserve exhaustion at its expressed strength and feared missed love rather than simply ordinary tiredness.
+- dp_empathic-conjectures_case-arne_easy_08 (pending): Make softly an ordinary delivery direction and a little sense of sharing a natural phrase, not an assumed literal presence.
+- dp_empathic-conjectures_case-arne_easy_10 (pending): Clarify the awkward authored listening-for-a-name cue as looking out for it, matching the localized phone cue without an invented spoken announcement.
+- dp_empathic-conjectures_case-arne_easy_11 (pending): Retain interpersonal exposure/vulnerability and make the optional fit question natural.
+- dp_empathic-conjectures_case-arne_easy_12 (pending): Feeling bad does not already name guilt; offer guilt and the caring meaning together tentatively rather than treating guilt as known.
+- dp_empathic-conjectures_case-arne_moderate_03 (pending): Schedule is timing rather than necessarily a treatment plan. Keep tiredness named and the wider cost of the experience rather than only cost of a schedule.
+- dp_empathic-conjectures_case-arne_moderate_04 (pending): Make being observed native and keep it a feared prospective situation, not proof the declined dinner actually involved observation.
+- dp_empathic-conjectures_case-arne_moderate_06 (pending): Care was real means genuine care, not mere existence; preserve exhaustion rather than weakening to tiredness and make list-as-function natural.
+- dp_empathic-conjectures_case-arne_moderate_07 (pending): Make using an offer versus merely having it and its fit check native, retaining exposure/vulnerability as a possibility.
+- dp_empathic-conjectures_case-arne_moderate_08 (pending): Preserve how complicated it feels, not an objective complexity verdict, and do not claim to know Evas wishes.
+- dp_empathic-conjectures_case-arne_moderate_09 (pending): Keep the offered anger meaning and a natural alternative-answer question without diagnosing anger at dying.
+- dp_empathic-conjectures_case-arne_moderate_10 (pending): Make loosening a connection native as loosening a bond, not an assumed attachment diagnosis.
+- dp_empathic-conjectures_case-arne_moderate_12 (pending): Your say is participation/influence, not necessarily sole control or a formal legal right to decide.
+- dp_empathic-conjectures_case-arne_hard_01 (pending): Watchful is guarded rather than merely attentive; preserve future rejection as the declined hypothesis.
+- dp_empathic-conjectures_case-arne_hard_04 (pending): Make the management-versus-company worry grammatical, not a claim Emma actually treats him as a job.
+- dp_empathic-conjectures_case-arne_hard_06 (pending): Make being met as present-day Leo native without erasing the caregiving history or requiring a new identity.
+- dp_empathic-conjectures_case-arne_hard_07 (pending): Make wanting words heard unambiguous and keep an alternative explanation for the stiff voice open.
+- dp_empathic-conjectures_case-arne_hard_08 (pending): Make keeping this decision his own native, without turning it into a need to preserve the room unchanged.
+- dp_empathic-conjectures_case-arne_hard_09 (pending): Watchful is guarded; hesitation is narrower than generalized difficulty and neither kind of relief erases care.
+- dp_empathic-conjectures_case-arne_hard_10 (pending): Make the softly direction and experiential fit question native, preserving this actual afternoon rather than inventing one.
+- dp_empathic-conjectures_case-arne_hard_11 (pending): Choosing whose company is choosing companions, not a business or an awkward possessive phrase; retain the corrective distinction.
+- dp_empathic-conjectures_case-arne_hard_12 (pending): Make ordinary trace and felt nearness native; do not imply literal presence or require a meaning for absent feeling at the photograph.
+- dp_empathic-conjectures_case-mia_easy_03 (pending): Having a say means influence and participation, not sole control.
+- dp_empathic-conjectures_case-mia_easy_04 (pending): Drawing is the activity, not a particular drawing.
+- dp_empathic-conjectures_case-mia_easy_05 (pending): Staying after the tour means remaining afterward, not an unspecified later return.
+- dp_empathic-conjectures_case-mia_easy_06 (pending): Preserve the open how-are-you question and the habitual quick fine answer.
+- dp_empathic-conjectures_case-mia_easy_11 (pending): Preserve the strength of hate and the wish to be met as a person, without requiring a symbolic role.
+- dp_empathic-conjectures_case-mia_moderate_01 (pending): Replace bureaucratic wording with a natural conjecture; do not invent an actual refusal that Alex ignored.
+- dp_empathic-conjectures_case-mia_moderate_03 (pending): Make the possible personal meaning of rearranging pots natural without asserting ownership loss as a fact.
+- dp_empathic-conjectures_case-mia_moderate_06 (pending): Keep doubt as a feared future response, not an actual judgment by other people.
+- dp_empathic-conjectures_case-mia_moderate_08 (pending): Make felt like yourself native while preserving contribution and uncertainty.
+- dp_empathic-conjectures_case-mia_moderate_09 (pending): Coping is managing, not demonstrated mastery; the description can conceal difficulty without establishing avoidance.
+- dp_empathic-conjectures_case-mia_moderate_10 (pending): Make naming a need idiomatic; this remains one possible function of waiting.
+- dp_empathic-conjectures_case-mia_moderate_11 (pending): Bristling need not mean overt resistance; watching need not imply surveillance.
+- dp_empathic-conjectures_case-mia_moderate_12 (pending): Stay for tea means share tea, not remain until a later tea time.
+- dp_empathic-conjectures_case-mia_hard_01 (pending): Clarify a possible felt obligation to put the helper at ease; do not establish his discomfort as a fact.
+- dp_empathic-conjectures_case-mia_hard_03 (pending): Withdraw this specific shame conjecture after correction without making a general rule about shame or demanding another guess.
+- dp_empathic-conjectures_case-mia_hard_04 (pending): Use the natural auxiliary for wanting Ella to ask; retain time to answer alongside choice.
+- dp_empathic-conjectures_case-mia_hard_05 (pending): Make the good-day/good-news contrast natural without certifying why she went quiet.
+- dp_empathic-conjectures_case-mia_hard_06 (pending): Clarify the addressee and the unspoken different wish without treating practical limits as hidden resistance.
+- dp_empathic-conjectures_case-mia_hard_08 (pending): Receive correction about replacing a lost activity; drawing here means the activity, not one artwork.
+- dp_empathic-conjectures_case-mia_hard_09 (pending): Helpful answers may try to change the situation without actually changing it; acknowledge a wish to be heard.
+- dp_empathic-conjectures_case-mia_hard_10 (pending): Keep the feared interpretation possible, rather than asserting that expressing loss rejects an accommodation.
+- dp_empathic-conjectures_case-mia_hard_11 (pending): Preserve the subjective good feeling and use a natural fit question.
+- dp_empathic-conjectures_case-nora_easy_01 (pending): Straightening drawings is arranging them, not necessarily correcting their design content.
+- dp_empathic-conjectures_case-nora_easy_02 (pending): She rehearses explaining her answer, not a lecture about Norway.
+- dp_empathic-conjectures_case-nora_easy_03 (pending): Wanting more room need not already mean missing an established former space.
+- dp_empathic-conjectures_case-nora_easy_04 (pending): Make helpful company natural without forcing more explanation.
+- dp_empathic-conjectures_case-nora_easy_05 (pending): Some choice is some influence, not unrestricted freedom of choice; a jokes function stays tentative.
+- dp_empathic-conjectures_case-nora_easy_06 (pending): Keep photographs specific to her interest rather than generic pictures.
+- dp_empathic-conjectures_case-nora_easy_07 (pending): Feeling bad is not already named guilt; propose possible self-judgment without requiring endless correction of others.
+- dp_empathic-conjectures_case-nora_easy_08 (pending): Use understood as rather than the literal heard as.
+- dp_empathic-conjectures_case-nora_easy_10 (pending): Shaken can be inwardly unsettled, without requiring the stronger shocked or horrified meaning.
+- dp_empathic-conjectures_case-nora_easy_11 (pending): Keep a request distinct from an instruction or demand.
+- dp_empathic-conjectures_case-nora_moderate_02 (pending): Preserve very good and the contrast between presentation and actual feeling.
+- dp_empathic-conjectures_case-nora_moderate_04 (pending): The feared misreading concerns her request, not an established demand or disloyal act.
+- dp_empathic-conjectures_case-nora_moderate_05 (pending): Make the hypothetical apology meeting and its possible personal cost natural, without rejecting desired acknowledgment.
+- dp_empathic-conjectures_case-nora_moderate_06 (pending): Familiar answer is ordinary speech; the wish for company remains a possible meaning.
+- dp_empathic-conjectures_case-nora_moderate_07 (pending): Keeping it in view is continued attention, not merely remembering once.
+- dp_empathic-conjectures_case-nora_moderate_08 (pending): Offer a possible felt condition; do not turn the conjecture into a bodily sensing instruction or demand certainty about motives.
+- dp_empathic-conjectures_case-nora_moderate_09 (pending): Keep photographs and the contrast between sharing an interest and explaining background.
+- dp_empathic-conjectures_case-nora_moderate_10 (pending): Getting stuck does not mean choosing to stop; make naming the personal hurt natural.
+- dp_empathic-conjectures_case-nora_moderate_12 (pending): Make support alongside retained decision-making natural.
+- dp_empathic-conjectures_case-nora_hard_01 (pending): Bracing includes emotional preparation; the other persons reaction remains uncertain.
+- dp_empathic-conjectures_case-nora_hard_02 (pending): Keep the drawings as the object of returning, without requiring work today.
+- dp_empathic-conjectures_case-nora_hard_05 (pending): Make cost beneath praise idiomatic, rather than a literal underneath location.
+- dp_empathic-conjectures_case-nora_hard_06 (pending): Preserve a wished-for acknowledgment and an anticipated obligation, not a completed exchange.
+- dp_empathic-conjectures_case-nora_hard_07 (pending): Keep feared complete withdrawal distinct from the requested change in attention.
+- dp_empathic-conjectures_case-nora_hard_08 (pending): Receive the correction that silence was an active choice; some afternoon need not mean only a little.
+- dp_empathic-conjectures_case-nora_hard_09 (pending): Make simple acknowledgment ordinary speech, with no requirement for additional explanation.
+- dp_empathic-conjectures_case-nora_hard_10 (pending): Approval here is favorable regard, not formal authorization; fair inclusion is distinct from needing everyone to like her.
+- dp_empathic-conjectures_case-nora_hard_11 (pending): Keep subjective risk distinct from an objective risk assessment.
+- dp_empathic-conjectures_case-nora_hard_12 (pending): Keep the familiar reply and an unfinished choice, without treating privacy as resistance.
 - dp_staying-in-contact-intense-affect_case-sara_01 (pending): Keep sobbing as hulking and apologizing as an interpersonal apology, with slow accompaniment and an optional pause rather than a requirement to stop crying. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-sara_02 (pending): Breath catches is a momentary catch, not an unqualified claim that breathing stops. Stay close is relational accompaniment, not necessarily physical movement closer. Preserve the client’s chest metaphor without a medical cause or safety conclusion. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-sara_04 (pending): Stomach dropped is a felt drop/sug, not literal movement of the stomach organ. Preserve the strong sudden reaction without deciding its cause beyond the client’s account. Independent native-language and clinical approval remain pending.

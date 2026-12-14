@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-14-v30",
+  "revision": "2026-12-14-v31",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -87,10 +87,10 @@
         "name_underlying_feeling",
         "legacy_matrix_item"
       ],
-      "bridge": "Han beskriver at forberedelser viker for å bli blank.",
+      "bridge": "Han beskriver hvordan han forbereder seg, men likevel blir blank i hodet.",
       "prompt": "Tilby én tentativ betydning, ikke en diagnose.",
       "text": "[Blank] Jeg øver på hver setning før et møte, og så blir hodet likevel blankt når folk vender seg mot meg.",
-      "suggestion": "Du forbereder deg nøye, og så blir det likevel tomt. Jeg lurer på om det å ha blikkene på deg kjennes som å bli vurdert."
+      "suggestion": "Du forbereder deg nøye, og så står det likevel stille i hodet. Jeg lurer på om det å ha blikkene på deg kjennes som å bli vurdert."
     },
     {
       "id": "mastery_jason_07",
