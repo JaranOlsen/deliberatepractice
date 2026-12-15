@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v34",
+  "revision": "2026-12-15-v35",
   "title": "Marcus · Company with room to stop",
   "orientation": "Small, non-acute moments about distance, loneliness and choosing contact. No trauma detail or increase in feeling is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -131,7 +131,7 @@
         "legacy_matrix_item"
       ],
       "bridge": "He recalls pressure in an earlier therapy conversation.",
-      "prompt": "Acknowledge that numbness was already the limit of what he could manage.",
+      "prompt": "Acknowledge the pressure and respect the limit he describes, without asking for a different feeling.",
       "text": "[Slow and flat] When I said I felt nothing, you kept asking what was under it, and I shut down. Nothing was already the edge; it felt like you wanted me to produce something else.",
       "suggestion": "You told me there was nothing, and I kept asking you to find something else. I am sorry. We can stop that search. I want to take what you actually experience seriously, including feeling nothing."
     },

@@ -3,7 +3,7 @@
     {
       "id": "dp_alliance-repair_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -15,7 +15,7 @@
     {
       "id": "dp_alliance-repair_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -27,31 +27,31 @@
     {
       "id": "dp_alliance-repair_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Engstelig] Da jeg beklaget at jeg gråt, gjorde stillheten din meg redd for at jeg var for trengende for terapi. Jeg begynte å skanne ansiktet ditt for å finne ut om jeg burde ta meg sammen før du ble lei av meg.",
+      "text": "[Engstelig] Da jeg sa unnskyld for at jeg gråt, gjorde stillheten din meg redd for at behovene mine var for store her i terapien. Jeg begynte å granske ansiktet ditt for å finne ut om jeg burde ta meg sammen før du ble lei av meg.",
       "suggestion": "Stillheten min fikk deg til å lure på om tårene var for mye for meg. Unnskyld. Jeg kan si at jeg lytter, i stedet for å la deg prøve å lese ansiktet mitt. Ville det hjelpe når tårene kommer?"
     },
     {
       "id": "dp_alliance-repair_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Flau] Når du stadig kaller det sorg, føles det som om du allerede har bestemt hva dette er. Noe av det er sorg, men noe er sinne, ydmykelse, savn og følelsen av å være dum, og jeg vil ikke at det skal flates ut.",
-      "suggestion": "Jeg har fortsatt å bruke «sorg» på en måte som flatet ut det du prøvde å fortelle. Unnskyld. Jeg kan legge den merkelappen bort og lytte til sinnet, ydmykelsen og savnet også. Har jeg forstått hva som ble borte i det ordet, eller er det mer?"
+      "text": "[Flau] Når du stadig kaller det sorg, føles det som om du allerede har bestemt hva dette er. Noe av det er sorg, men noe er sinne, ydmykelse, savn og følelsen av å være dum, og jeg vil ikke at alt det skal reduseres til bare én følelse.",
+      "suggestion": "Jeg har fortsatt å bruke «sorg» og ikke fått med alt det du prøvde å fortelle. Unnskyld. Jeg kan legge det ordet til side og lytte til sinnet, ydmykelsen og savnet også. Har jeg forstått hva som ble borte i det ordet, eller er det mer?"
     },
     {
       "id": "dp_alliance-repair_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -63,19 +63,19 @@
     {
       "id": "dp_alliance-repair_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Såret] Da du spurte om jeg hadde tenkt på å date igjen, føltes det som om du ville at jeg skulle gå videre allerede.",
-      "suggestion": "Da jeg spurte om dating, kjente du deg presset til å gå videre fra sorgen før du var klar. Unnskyld. Vi kan legge det spørsmålet bort. Hva trenger du at jeg forstår om hvordan du har det nå?"
+      "suggestion": "Da jeg spurte om dating, kjente du deg presset til å gå videre før du var klar. Unnskyld. Vi kan legge det spørsmålet bort. Hva trenger du at jeg forstår om hvordan du har det nå?"
     },
     {
       "id": "dp_alliance-repair_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -87,19 +87,19 @@
     {
       "id": "dp_alliance-repair_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Flau] Da jeg innrømmet at jeg sjekket profilen hans, så ansiktet ditt skuffet ut, og jeg fikk lyst til å ta det tilbake. Jeg kom hit fordi jeg allerede skammer meg over det, så det blikket fikk meg til å ville gjemme meg.",
-      "suggestion": "Du så skuffelse i ansiktet mitt og fikk lyst til å skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil bli ved det som skjedde mellom oss, før jeg spør mer om profilen hans. Hvordan var det å se det blikket hos meg?"
+      "suggestion": "Du så skuffelse i ansiktet mitt og fikk lyst til å skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil forstå det som skjedde mellom oss, før jeg spør mer om profilen hans. Hvordan var det å se det blikket hos meg?"
     },
     {
       "id": "dp_alliance-repair_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -111,37 +111,37 @@
     {
       "id": "dp_alliance-repair_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Lavmælt] Når du ser ned på notatene mens jeg snakker om ham, føles det som om du forsvinner et øyeblikk.",
-      "suggestion": "Da jeg så ned på notatene i et sårt øyeblikk, kjente du at jeg forsvant. Det beklager jeg. Ville det hjelpe om jeg spurte før jeg skrev, eller la notatene bort når du snakker om det vondeste?"
+      "suggestion": "Når jeg ser ned på notatene, føles det som om jeg forsvinner et øyeblikk. Det beklager jeg. Ville det hjelpe om jeg lot notatene ligge mens du snakker om ham, eller spurte deg før jeg skrev?"
     },
     {
       "id": "dp_alliance-repair_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
-      "text": "[Såret, nølende] Du kalte det å «holde øye med ham». Da høres jeg nysgjerrig ut på en dårlig måte. Jeg prøvde å se om noe av det betydde noe for ham.",
+      "text": "[Såret, nølende] Du kalte det å «holde øye med ham». Da høres det ut som om jeg bare snoker. Jeg prøvde å se om noe av det betydde noe for ham.",
       "suggestion": "«Holde øye med ham» bommet på det du lette etter, og du følte deg dømt. Unnskyld. Du ønsket et tegn på at det betydde noe for ham også. Er det nærmere det du prøvde å fortelle meg?"
     },
     {
       "id": "dp_alliance-repair_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Etter en invitasjon til en oppgave, lavere og ser bort] Ja da. Vi kan gjøre det du synes. [Svarene hennes har blitt mye kortere.]",
+      "text": "[Etter en invitasjon til en oppgave; snakker lavere og ser bort] Ja da. Vi kan gjøre det du synes. [Svarene hennes har blitt mye kortere.]",
       "suggestion": "Du ble stillere nå, og jeg lurer på hvordan forslaget mitt var for deg. Vi trenger ikke begynne. Jeg vil gjerne høre hvordan du opplevde det."
     }
   ],
@@ -149,43 +149,43 @@
     {
       "id": "dp_alliance-repair_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Såret, men skarp] Da du sa at jeg hørtes såret ut, føltes det som om du kalte meg svak. Jeg vet at såret sikkert er et terapiord for deg, men i hodet mitt hørtes det ut som om du tok bort den delen av meg som klarer ting.",
-      "suggestion": "Ordet «såret» hørtes ut som om jeg kalte deg svak og tok fra deg styrken. Unnskyld. Jeg vil høre hvordan du selv ville beskrive det, uten å legge mine ord på deg."
+      "suggestion": "Ordet «såret» hørtes ut som om jeg kalte deg svak og tok fra deg styrken. Unnskyld. Jeg vil høre hvordan du selv ville beskrive det, med dine egne ord."
     },
     {
       "id": "dp_alliance-repair_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Skeptisk] Har du egentlig nok erfaring med sinne som mitt, eller følger du bare en manual? Jeg må vite om du tåler konsekvensene hvis dette går dårlig hjemme.",
+      "text": "[Skeptisk] Har du egentlig nok erfaring med sinne som mitt, eller følger du bare en manual? Jeg må vite om du kan håndtere konsekvensene hvis dette går dårlig hjemme.",
       "suggestion": "Du trenger å vite om jeg kan hjelpe med noe som får reelle følger hjemme. Det er et rimelig spørsmål. Jeg kan forklare hvilken opplæring og veiledning jeg har, og hvor grensene mine går. Så kan vi sammen vurdere om hjelpen jeg kan tilby, passer det du trenger."
     },
     {
       "id": "dp_alliance-repair_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Såret, men skarp] Da du pauset og så på meg etter at jeg ble sint, følte jeg meg dømt, som om du ventet på å se om jeg kom til å eksplodere. Jeg sluttet å høre på deg og begynte å bevise at jeg fortsatt hadde kontroll.",
+      "text": "[Såret, men skarp] Da du tok en pause og så på meg etter at jeg ble sint, følte jeg meg dømt, som om du ventet på å se om jeg kom til å eksplodere. Jeg fikk ikke lenger med meg det du sa og begynte å bevise at jeg fortsatt hadde kontroll.",
       "suggestion": "Pausen min og måten jeg så på deg, kjentes dømmende. Unnskyld. Jeg kan si hva jeg legger merke til, i stedet for å la deg lure på om jeg venter et utbrudd. Hvordan var den pausen for deg?"
     },
     {
       "id": "dp_alliance-repair_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -197,7 +197,7 @@
     {
       "id": "dp_alliance-repair_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -209,31 +209,31 @@
     {
       "id": "dp_alliance-repair_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Du utfordret meg ikke da jeg ble høylytt, og nå lurer jeg på om du er redd meg.",
-      "suggestion": "Jeg hører at stillheten min gjorde deg usikker på om jeg var redd for deg. Unnskyld for at jeg lot deg sitte og lure. Jeg kan si tydeligere hva jeg legger merke til, og når vi trenger en pause. Hvordan ville det være for deg?"
+      "suggestion": "Jeg utfordret deg ikke da du ble høylytt, og nå lurer du på om jeg er redd for deg. Unnskyld for at jeg lot deg sitte og lure. Hvordan var det for deg at jeg ikke utfordret deg? Jeg kan si ærlig hva som skjer for meg, og så kan vi bli enige om hvordan jeg kan svare tydeligere."
     },
     {
       "id": "dp_alliance-repair_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Da jeg nevnte drikking, forandret ansiktet ditt seg et øyeblikk. Kanskje jeg overtolker, men jeg følte meg dømt, som om du nettopp hadde plassert meg i kategorien dårlig ektemann.",
-      "suggestion": "Du så at ansiktet mitt endret seg og kjente deg dømt som ektemann. Jeg beklager at uttrykket mitt ga deg den opplevelsen. Jeg vil forstå drikkingen og hvordan den påvirker livet ditt, uten å sette en merkelapp på deg. Hva ble vanskeligere å fortelle meg da?"
+      "suggestion": "Du så at ansiktet mitt endret seg og kjente deg dømt som ektemann. Jeg beklager at uttrykket mitt ga deg den opplevelsen. Jeg vil forstå drikkingen og hvordan den påvirker livet ditt, uten å sette en merkelapp på deg. Er det mer om det øyeblikket du vil at jeg skal forstå før vi snakker videre om drikkingen?"
     },
     {
       "id": "dp_alliance-repair_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -245,31 +245,31 @@
     {
       "id": "dp_alliance-repair_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Såret, men skarp] Etter at jeg bannet, ble du stille, og jeg følte at du var ferdig med meg. Det var ikke ordet som betydde mest, men følelsen av at du trakk deg unna så snart jeg viste litt sinne.",
+      "text": "[Såret, men skarp] Etter at jeg bannet, ble du stille, og jeg følte at du var ferdig med meg. Det var ikke ordet som betydde mest, men følelsen av at én skarp reaksjon fra meg var nok til at du skulle forsvinne.",
       "suggestion": "Jeg ble stille etter at du bannet, og du kjente at jeg trakk meg unna. Unnskyld. Jeg kan si hva som skjer for meg, fremfor å la deg sitte og lure. Hva trengte du at jeg hørte da du brukte de ordene?"
     },
     {
       "id": "dp_alliance-repair_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent] Når du sier «ta et pust», føles det som om du prøver å kontrollere meg, som om jeg er en unge som snart blir sendt ut av klasserommet. Det får meg til å ville nekte bare for å beholde fotfestet.",
+      "text": "[Anspent] Når du sier «ta et pust», føles det som om du prøver å kontrollere meg, som om jeg er en unge som snart blir sendt ut av klasserommet. Det får meg til å ville nekte bare for å stå på mitt.",
       "suggestion": "Da jeg ba deg ta et pust, kjente du deg kontrollert og behandlet som et barn. Unnskyld. Jeg kan spørre om en pause ville hjelpe, i stedet for å fortelle deg hva du skal gjøre. Du kan si nei."
     },
     {
       "id": "dp_alliance-repair_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -281,33 +281,33 @@
     {
       "id": "dp_alliance-repair_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
       "text": "[Skuffet] Du husket krangelen, men ikke at jeg ba sønnen min om unnskyldning. Det føles som du allerede har bestemt deg for hva slags far jeg er.",
-      "suggestion": "Da jeg ikke fikk med unnskyldningen, følte du at jeg reduserte deg til krangelen. Jeg er lei meg for at jeg utelot den. Jeg vil forstå både det som gjorde vondt, og forsøket ditt på å reparere. Kan vi gå tilbake til det som skjedde da du ba om unnskyldning?"
+      "suggestion": "Da jeg ikke fikk med unnskyldningen, følte du at jeg reduserte deg til krangelen. Jeg er lei meg for at jeg utelot den. Jeg vil forstå både skaden som ble gjort, og forsøket ditt på å gjøre det godt igjen. Kan vi gå tilbake til det som skjedde da du ba om unnskyldning?"
     }
   ],
   "case-jason": [
     {
       "id": "dp_alliance-repair_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Stille] Når jeg fryser og sier at jeg ikke vet, blir jeg redd for at jeg gjør terapi feil og kaster bort timen.",
+      "text": "[Stille] Når jeg låser meg og sier at jeg ikke vet, blir jeg redd for at jeg gjør noe feil i terapien og kaster bort timen.",
       "suggestion": "Takk for at du sier fra. Når du ikke finner ordene, blir du usikker på om du gjør dette feil her. Hva forestiller du deg at jeg forventer av deg i de pausene? Du trenger ikke finne et svar med en gang."
     },
     {
       "id": "dp_alliance-repair_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -319,31 +319,31 @@
     {
       "id": "dp_alliance-repair_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Redd] En tidligere terapeut presset meg til å snakke om følelser til jeg fikk panikk og endte på legevakten; da du spurte om kroppen med en gang, ble jeg redd for at dette skulle bli likt.",
+      "text": "[Redd] En tidligere terapeut presset meg til å snakke om følelser til jeg fikk panikk og endte på akuttmottaket; da du spurte om kroppen med en gang, ble jeg redd for at dette skulle bli likt.",
       "suggestion": "Spørsmålet mitt kjentes som starten på det presset du opplevde tidligere. Jeg beklager at jeg gikk for raskt frem. Vi kan stoppe spørsmålene om kroppen nå. Jeg vil spørre før vi går tilbake til dem, og du kan si nei eller stoppe når som helst."
     },
     {
       "id": "dp_alliance-repair_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Stille] Du sier at det er greit å ta pause, men når jeg tar pause, føler jeg meg sett på. Ansiktet ditt er vennlig, men det kjennes likevel som en spotlight, og så skynder jeg meg å si noe for at pausen skal ta slutt.",
+      "text": "[Stille] Du sier at det er greit å ta pause, men når jeg tar pause, føler jeg meg sett på. Ansiktet ditt er vennlig, men det kjennes likevel som en lyskaster rettet mot meg, og så skynder jeg meg å si noe for at pausen skal ta slutt.",
       "suggestion": "Blikket mitt legger press på deg, selv når jeg sier at det er greit å ta en pause. Det beklager jeg. Jeg kan la blikket hvile andre steder, så du får mer rom. Ville det gjøre det lettere å ta en pause?"
     },
     {
       "id": "dp_alliance-repair_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -355,19 +355,19 @@
     {
       "id": "dp_alliance-repair_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Da jeg ble stille, sa du at jeg virket rolig, men jeg hadde panikk. Jeg telte sekundene, prøvde å ikke se rar ut, og så føltes det som om du ikke kunne se hva som faktisk skjedde.",
-      "suggestion": "Jeg kalte deg rolig mens du hadde panikk, og du følte deg oversett. Unnskyld. Jeg vil spørre deg fremfor å anta hva stillheten betyr. Hva trenger du at jeg forstår om det øyeblikket?"
+      "suggestion": "Jeg sa at du virket rolig mens du hadde panikk, og du følte deg oversett. Unnskyld. Jeg vil spørre deg fremfor å anta hva stillheten betyr. Hva trenger du at jeg forstår om det øyeblikket?"
     },
     {
       "id": "dp_alliance-repair_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -379,7 +379,7 @@
     {
       "id": "dp_alliance-repair_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -391,7 +391,7 @@
     {
       "id": "dp_alliance-repair_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -403,19 +403,19 @@
     {
       "id": "dp_alliance-repair_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Stille] Da du spurte hvorfor jeg ikke dro på festen, hørte jeg dom i det. Jeg vet at det sikkert bare var et spørsmål, men det hørtes ut som: Forklar deg, og da følte jeg meg liten.",
+      "text": "[Stille] Da du spurte hvorfor jeg ikke dro på festen, hørtes det dømmende ut. Jeg vet at det antakelig bare var et spørsmål, men det hørtes ut som: Forklar deg, og da følte jeg meg liten.",
       "suggestion": "Spørsmålet mitt hørtes ut som et krav om å forklare deg, og du kjente deg liten. Unnskyld. Vi kan la festen ligge et øyeblikk. Jeg vil forstå hvordan det var å høre det spørsmålet fra meg."
     },
     {
       "id": "dp_alliance-repair_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -427,57 +427,57 @@
     {
       "id": "dp_alliance-repair_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
       "text": "[Ser ned] Jeg sa at det gikk fint fordi du så fornøyd ut med svaret mitt. Det gikk ikke fint. Nå vet jeg ikke hvordan jeg skal ta det tilbake uten å skuffe deg.",
-      "suggestion": "Reaksjonen min gjorde det vanskeligere for deg å si at det ikke gikk fint. Unnskyld; du skal ikke måtte beskytte meg mot å bli skuffet over et svar. Du kan rette på meg, også nå. Hva ville gjøre det lettere å gå tilbake til hvordan du faktisk hadde det?"
+      "suggestion": "Reaksjonen min gjorde det vanskeligere for deg å si at det ikke gikk fint. Unnskyld; du trenger ikke svare slik at jeg skal være fornøyd. Du kan rette på meg, også nå. Hva ville gjøre det lettere å gå tilbake til hvordan du faktisk hadde det?"
     }
   ],
   "case-laura": [
     {
       "id": "dp_alliance-repair_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Flatt og på vakt] Da du spurte om barndommen så raskt, følte jeg meg eksponert og ville gå. Jeg hadde bare nevnt én bit, og plutselig kjentes det som om hele døren ble åpnet.",
+      "text": "[Flatt og på vakt] Da du spurte om barndommen så raskt, følte jeg meg blottlagt og ville gå. Jeg hadde bare nevnt litt av det, og plutselig kjentes det som om døren ble åpnet på vidt gap.",
       "suggestion": "Jeg gikk for raskt frem med spørsmålet om barndommen din. Du følte deg blottlagt, og det beklager jeg. Vi kan stoppe det temaet nå. Jeg vil spørre før vi går tilbake til det, og du kan si nei."
     },
     {
       "id": "dp_alliance-repair_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Fjern] Da jeg fortalte om moren min ved oppvaskbenken og du smilte et øyeblikk, trodde jeg at du lo av meg.",
+      "text": "[Fjernt] Da jeg fortalte om moren min ved oppvaskbenken og du smilte et øyeblikk, trodde jeg at du lo av meg.",
       "suggestion": "Du så at jeg smilte mens du fortalte noe vondt, og tenkte at jeg lo av deg. Jeg beklager at uttrykket mitt ga det inntrykket. Jeg vil høre hvordan det øyeblikket var for deg, uten å be deg se bort fra det du så."
     },
     {
       "id": "dp_alliance-repair_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Langsomt og flatt] Du er yngre enn meg, og noen ganger lurer jeg på om du virkelig kan forstå et liv som har vært avstengt så lenge.",
-      "suggestion": "Du lurer på om en som er yngre, kan forstå hvor lenge du har levd slik. Det er viktig å snakke om. Jeg kan ikke ta for gitt at jeg kjenner livet ditt. Jeg kan lytte nøye og la deg korrigere meg når jeg misforstår. Hva kjennes vanskeligst for meg å forstå?"
+      "text": "[Langsomt og flatt] Du er yngre enn meg, og noen ganger lurer jeg på om du virkelig kan forstå hvordan det er å ha vært så avstengt så lenge.",
+      "suggestion": "Du lurer på om en som er yngre, kan forstå hvor lenge du har levd slik. Det er viktig å snakke om. Jeg kan ikke ta for gitt at jeg kjenner livet ditt. Jeg kan lytte nøye og la deg korrigere meg når jeg misforstår. Er det noe ved livet ditt du er usikker på om jeg kan forstå?"
     },
     {
       "id": "dp_alliance-repair_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -489,7 +489,7 @@
     {
       "id": "dp_alliance-repair_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -501,55 +501,55 @@
     {
       "id": "dp_alliance-repair_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent] Da du sa at jeg er trygg nå, kjentes det i kroppen som om du ikke trodde på faren. Jeg vet at jeg sitter på kontoret ditt, men ordene fikk det til å høres ut som om jeg burde være over det kroppen fortsatt reagerer på.",
+      "text": "[Anspent] Da du sa at jeg er trygg nå, kjentes det i kroppen som om du ikke trodde på faren. Jeg vet at jeg sitter på kontoret ditt, men ordene fikk det til å høres ut som om kroppen min burde ha sluttet å reagere sånn.",
       "suggestion": "Da jeg sa «trygg nå», hørtes det ut som om du burde være ferdig med reaksjonen. Unnskyld. Jeg kan legge den forsikringen bort og spørre hva du faktisk merker, fremfor å fortelle deg hva kroppen burde kjenne. Ville det hjelpe, eller er det noe annet ved de ordene som du trenger at jeg forstår?"
     },
     {
       "id": "dp_alliance-repair_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Fjern] Da du foreslo å forestille meg moren min her, følte jeg meg dyttet mot noe altfor stort. Jeg vet at det kanskje kan være nyttig en dag, men i det øyeblikket kjentes det som å bli dratt ut på dypt vann før jeg hadde sagt ja.",
-      "suggestion": "Forslaget mitt kjentes som å bli dratt inn i noe før du hadde sagt ja. Unnskyld. Vi kan la stoløvelsen ligge. Jeg vil at vi blir enige om hvorvidt vi skal prøve noe og hvor mye, før vi begynner. Hva trenger du at jeg forstår om hvordan forslaget var for deg?"
+      "text": "[Fjernt] Da du foreslo å forestille meg moren min her, følte jeg meg dyttet mot noe altfor stort. Jeg vet at det kanskje kan være nyttig en dag, men i det øyeblikket kjentes det som å bli dratt ut på dypt vann før jeg hadde sagt ja.",
+      "suggestion": "Forslaget mitt kjentes som å bli dratt inn i noe før du hadde sagt ja. Unnskyld. Vi kan la det forslaget ligge. Jeg vil at vi blir enige om hvorvidt vi skal prøve noe og hvor mye, før vi begynner. Hva trenger du at jeg forstår om hvordan forslaget var for deg?"
     },
     {
       "id": "dp_alliance-repair_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Flatt] Du gikk så fort fra eksen min til barndommen at det føltes som om du fulgte en sjekkliste. Jeg hadde knapt sagt hva som skjedde denne uken før det handlet om fortiden.",
-      "suggestion": "Jeg gikk til barndommen før jeg hadde hørt hva som skjedde denne uka. Unnskyld. Vi kan gå tilbake til det du fortalte om eksen, uten å lete etter en forbindelse til fortiden. Hva gikk jeg forbi?"
+      "suggestion": "Jeg gikk over til å snakke om barndommen før jeg hadde hørt hva som skjedde denne uka. Unnskyld. Vi kan gå tilbake til det du fortalte om eksen, uten å lete etter en forbindelse til fortiden. Hva overså jeg?"
     },
     {
       "id": "dp_alliance-repair_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Da du spurte hvor mye vin jeg drikker, hørte jeg den stemmen folk bruker når de allerede vet svaret og er skuffet. Jeg stengte ned fordi jeg trodde du så meg som enda et problem som må håndteres.",
-      "suggestion": "Tonen min fikk deg til å kjenne at jeg allerede hadde dømt drikkingen, og du stengte av. Unnskyld. Jeg vil forstå hvordan den er for deg, før jeg antar noe. Kan vi begynne med det som gjorde spørsmålet vanskelig å høre?"
+      "suggestion": "Tonen min fikk deg til å kjenne at jeg allerede hadde dømt drikkingen, og du stengte av. Unnskyld. Jeg vil forstå hvordan spørsmålet mitt virket på deg før jeg spør mer om drikkingen. Kan vi begynne med det som gjorde spørsmålet vanskelig å høre?"
     },
     {
       "id": "dp_alliance-repair_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -561,19 +561,19 @@
     {
       "id": "dp_alliance-repair_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
-      "text": "[Flatt, avventende] Du sier stadig at det ligger mye under. Kanskje det gjør det. Men det føles som det jeg forteller, ikke er det virkelige svaret du venter på.",
+      "text": "[Flatt og på vakt] Du sier stadig at det ligger mye under. Kanskje det gjør det. Men det føles som det jeg forteller, ikke er det virkelige svaret du venter på.",
       "suggestion": "Jeg har fått det du forteller til å virke utilstrekkelig, som om jeg venter på et annet svar. Unnskyld. Jeg vil ta opplevelsen din slik du beskriver den, på alvor. Kan vi legge bort letingen etter noe under og undersøke hva du trenger at jeg forstår nå?"
     },
     {
       "id": "dp_alliance-repair_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -587,7 +587,7 @@
     {
       "id": "dp_alliance-repair_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -599,43 +599,43 @@
     {
       "id": "dp_alliance-repair_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent] Da du fortsatte å si «brems», hørtes det ut som om du ville at jeg skulle være myk. Jeg vet at du sikkert mente regulering, men i hodet mitt ble det: Bli mindre, bli lettere å håndtere.",
+      "text": "[Anspent] Da du fortsatte å si «brems», hørtes det ut som om du ville at jeg skulle være myk. Jeg vet at du antakelig mente regulering, men i hodet mitt ble det: Bli mindre, bli lettere å håndtere.",
       "suggestion": "Da jeg gjentok «brems», hørte du «gjør deg mindre». Unnskyld. Jeg kan spørre hva som skjer for deg, og om en pause ville hjelpe, uten å be deg skjule sinnet eller være enig med meg."
     },
     {
       "id": "dp_alliance-repair_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Sint] Da jeg snakket om at ungen min skvatt av meg, så du bort et øyeblikk. Jeg vet at det kanskje ikke var noe, men det føltes som om selv du ikke ville se på det jeg hadde gjort.",
-      "suggestion": "Jeg så bort mens du fortalte at barnet ditt skvatt unna, og du kjente at jeg ikke klarte å møte det sammen med deg. Unnskyld. Jeg vil høre hva som skjedde og ta barnets frykt på alvor, uten å la deg være alene med det."
+      "suggestion": "Jeg så bort mens du fortalte at barnet ditt skvatt til, og du fikk følelsen av at jeg ikke ville ta inn det som hadde skjedd. Unnskyld. Hvordan var det for deg da jeg så bort? Jeg vil høre hvordan det påvirket deg og avtale hvordan jeg kan svare tydeligere, samtidig som vi tar barnets opplevelse på alvor."
     },
     {
       "id": "dp_alliance-repair_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Sint] Da jeg ble høylytt, skvatt du, og da følte jeg meg som den farlige fyren i rommet. Jeg skammet meg allerede over å skremme folk; da jeg så deg reagere sånn, fikk jeg lyst til å slutte å snakke.",
-      "suggestion": "Du så at jeg skvatt og kjente deg redusert til den farlige personen i rommet. Jeg beklager at det la mer skam på deg. Jeg må ta ansvar for reaksjonen min og være tydelig på eventuelle grenser, fremfor å la deg prøve å lese dem i ansiktet mitt."
+      "suggestion": "Du så at jeg skvatt og kjente deg redusert til den farlige personen i rommet. Jeg beklager at reaksjonen min forsterket skammen din. Jeg må ta ansvar for reaksjonen min og være tydelig på eventuelle grenser, fremfor å la deg prøve å lese dem i ansiktet mitt."
     },
     {
       "id": "dp_alliance-repair_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -647,43 +647,43 @@
     {
       "id": "dp_alliance-repair_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent] Når du snakker om reparasjon med sønnen min, hører jeg at du sier at jeg er en dårlig far. Jeg vet at jeg må møte ting, men hvis det begynner med at jeg er skurken, stenger jeg ned.",
+      "text": "[Anspent] Når du snakker om å gjøre det godt igjen overfor sønnen min, hører jeg at du sier at jeg er en dårlig far. Jeg vet at jeg må ta tak i det som har skjedd, men hvis det begynner med at jeg er skurken, stenger jeg ned.",
       "suggestion": "Jeg hører at praten om å gjøre det godt igjen hørtes ut som en dom om at du er en dårlig far. Unnskyld. Å ta ansvar for det som skjedde skal ikke bety å redusere deg til den merkelappen. Hva trenger du at jeg forstår før vi fortsetter?"
     },
     {
       "id": "dp_alliance-repair_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Såret, men skarp] Du kikket mot døra etter at jeg ble sint, og jeg følte at du sjekket en fluktvei.",
-      "suggestion": "Du så at jeg kikket mot døra og kjente at jeg ville komme meg bort fra deg. Jeg beklager at blikket mitt ga deg den opplevelsen. Jeg kan si direkte hva jeg merker, og om jeg er bekymret for sikkerheten, fremfor å la deg gjette."
+      "suggestion": "Du så at jeg kikket mot døra, og det kjentes som om jeg ville komme meg bort fra deg. Jeg beklager at blikket mitt ga deg den opplevelsen. Jeg kan si direkte hva jeg merker, og om jeg er bekymret for sikkerheten, fremfor å la deg gjette."
     },
     {
       "id": "dp_alliance-repair_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Defensiv] Da du tok opp drikking, hørtes du akkurat ut som kona mi, som om saken allerede var bygget opp mot meg. Jeg kom inn klar til å være ærlig, og så følte jeg at jeg stod tiltalt.",
-      "suggestion": "Spørsmålet mitt om drikking hørtes ut som en anklage, og du kjente at du satt på tiltalebenken. Unnskyld. Jeg vil ikke fortsette med de spørsmålene mens du kjenner at jeg allerede har bestemt meg. Kan vi først se på hva jeg sa, eller hvordan jeg sa det, som ga deg den opplevelsen?"
+      "text": "[Defensiv] Da du tok opp drikking, hørtes du akkurat ut som kona mi, som om du allerede hadde samlet argumentene mot meg. Jeg kom inn klar til å være ærlig, og så følte jeg at jeg stod tiltalt.",
+      "suggestion": "Det jeg sa om drikking, hørtes ut som en anklage, og du kjente at du satt på tiltalebenken. Unnskyld. Jeg vil ikke gå videre før jeg har hørt hvordan det var for deg. Kan vi først se på hva jeg sa, eller hvordan jeg sa det, som ga deg den opplevelsen?"
     },
     {
       "id": "dp_alliance-repair_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -695,19 +695,19 @@
     {
       "id": "dp_alliance-repair_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Defensiv] Når du spør om familien min, føles det som om du klandrer stedet jeg kommer fra. Det finnes ting der som skadet meg, men det finnes stolthet der også, og jeg vil ikke at du skal se på det som en patologi.",
+      "text": "[Defensiv] Når du spør om familien min, føles det som om du legger skylden på bakgrunnen min. Det finnes ting der som skadet meg, men det finnes stolthet der også, og jeg vil ikke at du skal sykeliggjøre det.",
       "suggestion": "Spørsmålene mine fikk deg til å kjenne at jeg så på bakgrunnen din som noe galt, uten å høre stoltheten også. Unnskyld. Jeg vil forstå hva ved spørsmålene mine som ga deg det inntrykket, og så bli enig med deg om hva som er nyttig å utforske. Vi kan gi plass til både det som betyr noe for deg, og det som såret deg der."
     },
     {
       "id": "dp_alliance-repair_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -719,21 +719,21 @@
     {
       "id": "dp_alliance-repair_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
       "text": "[Lavt, anspent] Du sa at du så hvor hardt jeg prøvde, og så gikk du videre. Datteren min er fortsatt redd for temperamentet mitt. Det føltes som du lot meg slippe fordi du ikke ville ha bråk.",
-      "suggestion": "Da jeg gikk videre etter å ha sagt det, følte du at jeg unngikk noe alvorlig. Unnskyld. Frykten hennes trenger oppmerksomheten vår; å anerkjenne innsatsen din løser ikke det. Kan vi gå tilbake til hva som skjer med temperamentet ditt, og avtale hvordan vi skal holde tryggheten hennes sentral i arbeidet vårt?"
+      "suggestion": "Jeg gikk videre etter å ha anerkjent innsatsen din, og det kjentes som om jeg lot deg slippe unna. Unnskyld. Vi må fortsatt ta frykten til datteren din på alvor; innsats alene løser ikke det. Hva trenger du at jeg forstår om måten jeg svarte på, før vi avtaler hvordan vi skal ivareta sikkerheten hennes?"
     }
   ],
   "case-nina": [
     {
       "id": "dp_alliance-repair_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -745,31 +745,31 @@
     {
       "id": "dp_alliance-repair_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Unnskyldende] Da du spurte om hans side av husarbeidet, kjentes det som om du tok eksens side. Jeg vet at det finnes to perspektiver, men jeg kom hit fordi mitt stadig forsvinner.",
+      "text": "[Unnskyldende] Da du spurte hvordan han så på husarbeidet, kjentes det som om du tok eksens side. Jeg vet at det finnes to perspektiver, men jeg kom hit fordi mitt stadig forsvinner.",
       "suggestion": "Da jeg spurte etter hans perspektiv, kjente du at ditt ble borte igjen. Unnskyld. Jeg kan la det spørsmålet ligge og gi opplevelsen din mer plass. Hva trengte du at jeg hørte da jeg gikk over til hans side?"
     },
     {
       "id": "dp_alliance-repair_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Splittet] Noen ganger når jeg snakker om husarbeid og barna, ser jeg at du virker trøtt, og da lurer jeg på om selv du er lei av dette.",
-      "suggestion": "Du ser trøtthet i ansiktet mitt og lurer på om jeg er lei av å høre om livet ditt. Jeg beklager at uttrykket mitt gjør deg usikker. Jeg kan si hva jeg legger merke til, fremfor å la deg gjette. Hva har vært vanskeligst å si når det skjer?"
+      "text": "[Ambivalent] Noen ganger når jeg snakker om husarbeid og barna, ser jeg at du virker trøtt, og da lurer jeg på om selv du er lei av dette.",
+      "suggestion": "Du ser trøtthet i ansiktet mitt og lurer på om jeg er lei av å høre om livet ditt. Jeg beklager at uttrykket mitt gjør deg usikker. Jeg kan si hva jeg legger merke til, fremfor å la deg gjette. Hvordan er det for deg når jeg ser trøtt ut?"
     },
     {
       "id": "dp_alliance-repair_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -781,7 +781,7 @@
     {
       "id": "dp_alliance-repair_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -793,79 +793,79 @@
     {
       "id": "dp_alliance-repair_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Fortapt] Når du spør hva jeg vil, føler jeg meg forlatt, som om jeg skal vite det alene. Jeg har brukt år på å gjette hva alle andre vil, så spørsmålet slipper meg ned i et blankt sted.",
+      "text": "[Fortapt] Når du spør hva jeg vil, føler jeg meg forlatt, som om jeg skal vite det alene. Jeg har brukt år på å gjette hva alle andre vil, så når du spør, blir det helt blankt for meg.",
       "suggestion": "Spørsmålet mitt fikk deg til å kjenne deg alene med noe du ennå ikke vet. Unnskyld. Vi kan ta det langsommere og utforske det sammen. Du trenger ikke ha et svar klart."
     },
     {
       "id": "dp_alliance-repair_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Sliten] Da du foreslo hvile, hørtes det ut som om du ikke forstår livet mitt i praksis. Jeg gikk hjem og tenkte: Hun aner ikke hvordan kjøkkenet, guttene, moren min og meldingene ser ut klokka ni om kvelden.",
-      "suggestion": "Jeg foreslo hvile uten å forstå hva kvelden din faktisk innebærer. Unnskyld. Vi kan legge det forslaget bort og se på kravene du møter, før vi bestemmer hva som er mulig. Hva hadde jeg ikke forstått om den kvelden?"
+      "text": "[Sliten] Da du foreslo hvile, hørtes det ut som om du ikke forstår livet mitt i praksis. Jeg gikk hjem og tenkte: Hun aner ikke hvordan det er med kjøkkenet, guttene, moren min og meldingene når klokka blir ni om kvelden.",
+      "suggestion": "Jeg foreslo hvile uten å forstå hva kvelden din faktisk innebærer. Unnskyld. Vi kan legge det forslaget bort og se på kravene du møter, før vi bestemmer hva som er mulig. Hva hadde jeg ikke forstått om hvordan kveldene dine er?"
     },
     {
       "id": "dp_alliance-repair_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Skamfull] Da du kalte det bitterhet, følte jeg at du hadde funnet noe stygt i meg. Jeg vet at jeg klager over å gjøre alt, men jeg vil ikke bli sett som bitter eller slem.",
-      "suggestion": "Ordet «bitterhet» fikk deg til å kjenne at jeg hadde funnet noe stygt i deg. Unnskyld. Vi kan legge det bort og høre hvordan det er å gjøre så mye. Du trenger ikke godta navnet jeg ga følelsen din."
+      "suggestion": "Ordet «bitterhet» fikk deg til å kjenne at jeg hadde funnet noe stygt i deg. Unnskyld. Du trenger ikke godta mitt ord for det du kjenner. Ville det hjelpe å legge det ordet til side, eller er det mer om hvordan det var å høre det fra meg som du vil at jeg skal forstå først?"
     },
     {
       "id": "dp_alliance-repair_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Unnskyldende] Jeg sa unnskyld fem ganger og du la ikke merke til det, så jeg følte meg usynlig igjen. Det er flaut å si, for jeg vet at du ikke kan få med deg alt, men det kjentes som om hele mønsteret skjedde rett foran oss.",
-      "suggestion": "Jeg overså de gjentatte unnskyldningene, og du kjente deg usynlig igjen. Unnskyld, og takk for at du sier fra. Jeg vil stoppe ved hvordan det var for deg at jeg ikke la merke til det, før vi gjør det til enda et mønster å jobbe med. Hva trengte du at jeg hørte da?"
+      "suggestion": "Jeg overså de gjentatte unnskyldningene, og du kjente deg usynlig igjen. Unnskyld, og takk for at du sier fra. Jeg vil høre hvordan det var for deg at jeg ikke la merke til det, før vi gjør det til enda et mønster å jobbe med. Hva trengte du at jeg hørte da?"
     },
     {
       "id": "dp_alliance-repair_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Splittet] Da du fokuserte på eksen min, føltes det som om barna forsvant ut av rommet. Jeg vet at han betyr noe, men hvert valg jeg tar går først gjennom dem, og jeg følte at du overså det.",
+      "text": "[Ambivalent] Da du fokuserte på eksen min, føltes det som om barna forsvant ut av rommet. Jeg vet at han betyr noe, men i alle valg jeg tar, kommer hensynet til barna først, og jeg følte at du overså det.",
       "suggestion": "Jeg var opptatt av eksen din og overså hvor mye hvert valg handler om barna. Unnskyld. Vi kan gi dem plass i samtalen nå. Hva trenger du at jeg forstår om hvordan de inngår i valgene du står overfor?"
     },
     {
       "id": "dp_alliance-repair_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
       "text": "[Unnskyldende, opprørt] Du kalte meg «en som naturlig tar vare på andre». Jeg vet du mente det godt, men det er det alle sier før de ber om noe. Jeg ble sliten bare av å høre det.",
-      "suggestion": "Den formuleringen satte deg tilbake i rollen som alle støtter seg på, fremfor å se hvor sliten du er. Unnskyld. Jeg vil høre hvem du er utover det du gir andre. Kan vi begynne med hva du trengte at jeg skulle se i det øyeblikket?"
+      "suggestion": "Med den formuleringen satte jeg deg tilbake i rollen alle støtter seg på, i stedet for å se hvor sliten du er. Unnskyld. Jeg vil høre hvem du er utover det du gir andre. Kan vi begynne med hva du trengte at jeg skulle se i det øyeblikket?"
     },
     {
       "id": "dp_alliance-repair_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -879,31 +879,31 @@
     {
       "id": "dp_alliance-repair_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Desperat] Da du ikke svarte raskt på meldingen min, fikk jeg panikk og følte meg forlatt. Jeg vet at du har andre klienter og et liv, men i kroppen min var det bare: Hun er borte, jeg ble for mye.",
+      "text": "[Desperat] Da du ikke svarte raskt på meldingen min, fikk jeg panikk og følte meg forlatt. Jeg vet at du har andre klienter og et liv, men i kroppen min var det bare: Hun er borte, jeg gjorde for mye.",
       "suggestion": "Takk for at du sier fra. Å vente på svaret mitt kjentes som å bli forlatt, og du tenkte at du hadde bedt om for mye. La oss være tydelige på når jeg kan svare, og hvilken støtte som er tilgjengelig når jeg ikke kan, fremfor å la deg sitte og lure."
     },
     {
       "id": "dp_alliance-repair_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Desperat] Da timen sluttet helt presis, føltes det som at du slapp meg. Jeg vet at det må finnes en klokke, men måten det skjedde på fikk det til å kjennes som om kontakten forsvant i samme sekund som timen var over.",
+      "text": "[Desperat] Da timen sluttet presis, føltes det som om du plutselig lot meg stå alene. Jeg vet at vi må passe tiden, men måten det skjedde på fikk det til å kjennes som om kontakten forsvant i samme sekund som timen var over.",
       "suggestion": "Da vi avsluttet, kjente du at kontakten forsvant. Jeg beklager at avslutningen kjentes så brå. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen tidligere, så det ikke bare er klokka som stopper oss. Kan vi sette av tid til å høre hvordan du har det, og bli enige om hvilken støtte som er tilgjengelig frem til vi møtes igjen?"
     },
     {
       "id": "dp_alliance-repair_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -915,19 +915,19 @@
     {
       "id": "dp_alliance-repair_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Desperat] Jeg sendte deg en e-post og hørte ikke noe, og jeg ble mer og mer fortvilet utover natten. Jeg sjekket telefonen om og om igjen og sa til meg selv at jeg hadde ødelagt terapien også, selv om en del av meg visste at du sikkert har regler for e-post.",
+      "text": "[Desperat] Jeg sendte deg en e-post og hørte ikke noe, og jeg ble mer og mer fortvilet utover natten. Jeg sjekket telefonen om og om igjen og sa til meg selv at jeg hadde ødelagt terapien også, selv om en del av meg visste at du antakelig har regler for e-post.",
       "suggestion": "Du ventet på et svar og var redd hele natten for at du hadde ødelagt terapien. Jeg beklager at ventingen var så vond. Vi trenger å være tydelige på når jeg kan svare på e-post, og hvilken støtte som er tilgjengelig når jeg ikke kan. Hva betydde stillheten for deg den natten?"
     },
     {
       "id": "dp_alliance-repair_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -939,43 +939,43 @@
     {
       "id": "dp_alliance-repair_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Skamfull] Da jeg nevnte at jeg hadde kuttet meg denne uken, ble øynene dine store, og jeg følte at jeg skremte deg. Så fikk jeg lyst til å ta vare på deg i stedet for å fortelle hvor vondt jeg har hatt det.",
+      "text": "[Skamfull] Da jeg nevnte at jeg hadde kuttet meg denne uken, sperret du opp øynene, og jeg følte at jeg skremte deg. Så fikk jeg lyst til å ta vare på deg i stedet for å fortelle hvor vondt jeg har hatt det.",
       "suggestion": "Reaksjonen min fikk deg til å kjenne at du måtte ta vare på meg. Unnskyld; det er mitt ansvar å håndtere reaksjonen min. Jeg vil høre hvor vondt du har hatt det. Før vi fortsetter, er det en skade eller en trang til å kutte deg som trenger oppmerksomhet nå?"
     },
     {
       "id": "dp_alliance-repair_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Mistenksom] Da du sa at du skriver notater, lurte jeg på hvilken versjon av meg du legger der. Jeg begynte å se for meg en fil der jeg høres ustabil, dramatisk eller verre ut enn jeg mener å være.",
+      "text": "[Mistenksom] Da du sa at du skriver notater, lurte jeg på hvordan du beskriver meg der. Jeg begynte å se for meg en journal der jeg fremstår som ustabil, dramatisk eller verre enn jeg mener å være.",
       "suggestion": "Du er redd for at notatene mine skal beskrive en du ikke kjenner igjen som deg selv. Takk for at du sier fra. Jeg kan forklare hva jeg noterer og hvorfor, og høre hvor min forståelse ikke passer med din, fremfor å la deg gjette."
     },
     {
       "id": "dp_alliance-repair_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Desperat] Da du sa at vi ikke kunne legge inn en ekstra time denne uken, føltes det som avvisning. Jeg hørte at det handlet om timeplanen, men under det hørte jeg: Behovet ditt er for mye for meg.",
-      "suggestion": "Du hørte nei-et mitt som avvisning, som om behovet ditt var for mye. Unnskyld. Jeg kan ikke legge til en time denne uka. Vi kan fortsatt snakke om det som er vanskeligst, og lage en plan for støtte frem til vi møtes igjen."
+      "suggestion": "Jeg kan ikke sette opp en ekstra time denne uka, og nei-et mitt fikk deg til å kjenne deg avvist, som om behovet ditt var for mye. Unnskyld. Hvordan var det å få det svaret fra meg? Vi kan bruke tid på det og bli enige om støtte frem til vi møtes igjen."
     },
     {
       "id": "dp_alliance-repair_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -987,7 +987,7 @@
     {
       "id": "dp_alliance-repair_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -999,7 +999,7 @@
     {
       "id": "dp_alliance-repair_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1011,21 +1011,21 @@
     {
       "id": "dp_alliance-repair_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
       "text": "[På gråten, anklagende] Du sa at vi skulle snakke om ferien din i dag. Så måtte jeg ta det opp. Hvis jeg ikke passer på, glemmer du bare det som betyr noe for meg.",
-      "suggestion": "Vi hadde avtalt å snakke om ferien min i dag, og jeg ga det ikke plass før du tok det opp. Unnskyld. Du satt igjen med følelsen av at du måtte passe på det som betyr noe. La oss gi det tid nå og bli enige om avtalene for pausen. Hvordan var det å måtte ta det opp med meg?"
+      "suggestion": "Vi hadde avtalt å snakke om ferien min i dag, og jeg ga det ikke plass før du tok det opp. Unnskyld. Du satt igjen med følelsen av at du måtte passe på det som betyr noe. La oss bruke tid på det nå og avtale hvordan vi skal håndtere feriepausen. Hvordan var det å måtte ta det opp med meg?"
     }
   ],
   "case-david": [
     {
       "id": "dp_alliance-repair_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1037,7 +1037,7 @@
     {
       "id": "dp_alliance-repair_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1049,7 +1049,7 @@
     {
       "id": "dp_alliance-repair_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1061,7 +1061,7 @@
     {
       "id": "dp_alliance-repair_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1073,7 +1073,7 @@
     {
       "id": "dp_alliance-repair_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1085,7 +1085,7 @@
     {
       "id": "dp_alliance-repair_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1097,19 +1097,19 @@
     {
       "id": "dp_alliance-repair_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Kontrollert] Da du spurte om detaljer rundt affæren, følte jeg meg dømt og blottlagt. Jeg klarte ikke å vite om spørsmålene hjalp arbeidet, eller om jeg ble presset til å tilstå.",
+      "text": "[Kontrollert] Da du spurte om detaljer rundt affæren, følte jeg meg dømt og blottlagt. Jeg skjønte ikke om spørsmålene var til hjelp, eller om jeg ble presset til å tilstå.",
       "suggestion": "Spørsmålene mine fikk deg til å kjenne deg dømt og usikker på hvorfor jeg trengte de detaljene. Unnskyld. Vi kan stoppe dem nå. Jeg kan forklare hva jeg prøvde å forstå, og vi kan bli enige om hva som er relevant før jeg spør om mer."
     },
     {
       "id": "dp_alliance-repair_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1121,19 +1121,19 @@
     {
       "id": "dp_alliance-repair_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Avvisende] Du virket imponert over karrieren min, og da følte jeg at du overså rotet hjemme. Jeg får nok av folk som beundrer den polerte versjonen; jeg trenger at du ikke lar deg lure av den.",
+      "text": "[Avvisende] Du virket imponert over karrieren min, og da følte jeg at du overså kaoset hjemme. Jeg får nok av folk som beundrer den polerte versjonen; jeg trenger at du ikke lar deg lure av den.",
       "suggestion": "Oppmerksomheten min på karrieren fikk deg til å kjenne at jeg hadde oversett det som skjedde hjemme. Unnskyld. Vi kan la karrieren ligge og snakke om det den polerte versjonen skjuler. Hva trenger du mest at jeg forstår?"
     },
     {
       "id": "dp_alliance-repair_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1145,25 +1145,25 @@
     {
       "id": "dp_alliance-repair_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
-      "text": "[Behersket, strengt] Du kalte forklaringen min «intellektualisering». Det er en bekvem måte å avvise alt jeg sier som ikke passer teorien din. Hvorfor skal jeg fortsette?",
-      "suggestion": "Den merkelappen avviste forklaringen du prøvde å gi, og nå tviler du på om jeg vil ta deg på alvor. Unnskyld. Jeg vil høre forklaringen din uten å sette en merkelapp på den, hvis du vil. Hva trenger jeg å forstå for at det skal kjennes verdt å fortsette her?"
+      "text": "[Behersket, med streng stemme] Du kalte forklaringen min «intellektualisering». Det er en bekvem måte å avvise alt jeg sier som ikke passer teorien din. Hvorfor skal jeg fortsette?",
+      "suggestion": "Da jeg brukte den merkelappen, avviste jeg forklaringen du prøvde å gi, og nå tviler du på om jeg vil ta deg på alvor. Unnskyld. Jeg vil høre forklaringen din uten å sette en merkelapp på den, hvis du vil. Hva trenger jeg å forstå for at det skal kjennes verdt å fortsette her?"
     },
     {
       "id": "dp_alliance-repair_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
-      "text": "[Kjølig, urolig] Du sa at jeg berørte deg. Det høres personlig ut. Betaler jeg for å være en du føler deg nær? Jeg liker ikke å være usikker på vilkårene.",
+      "text": "[Kjølig, urolig] Du sa at du ble rørt av meg. Det høres personlig ut. Betaler jeg for å være en du føler deg nær? Jeg liker ikke å være usikker på vilkårene.",
       "suggestion": "Ordene mine gjorde den profesjonelle rammen uklar for deg og skapte uro om hva jeg ber deg om. Unnskyld. Du er ikke her for å dekke mine følelsesmessige behov; det er mitt ansvar å holde de grensene. Kan vi snakke om hva som ble uklart eller ubehagelig, så rammene for arbeidet vårt er tydelige for deg?"
     }
   ],
@@ -1171,31 +1171,31 @@
     {
       "id": "dp_alliance-repair_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Langsomt og flatt] Da jeg sa at jeg ikke følte noe, fortsatte du å spørre hva som lå under, og jeg stengte ned. Ingenting var allerede kanten; det føltes som om du ville at jeg skulle produsere noe annet.",
+      "text": "[Langsomt og flatt] Da jeg sa at jeg ikke følte noe, fortsatte du å spørre hva som lå under, og jeg stengte ned. Det å ikke kjenne noe var allerede grensen for det jeg klarte; det føltes som om du ville at jeg skulle få fram noe annet.",
       "suggestion": "Du fortalte at du ikke kjente noe, og jeg fortsatte å be deg finne noe annet. Unnskyld. Vi kan slutte å lete etter det nå. Jeg vil ta det du faktisk opplever på alvor, også at du ikke kjenner noe."
     },
     {
       "id": "dp_alliance-repair_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Lav stemme] Da du flyttet stolen nærmere, følte jeg meg fanget og urolig. Jeg skjønte at du sikkert mente det som varme, men kroppen min leste det som at noen tok mer plass enn jeg hadde sagt ja til.",
+      "text": "[Lav stemme] Da du flyttet stolen nærmere, følte jeg meg fanget og urolig. Jeg skjønte at du antakelig mente det som varme, men kroppen min leste det som at noen tok mer plass enn jeg hadde sagt ja til.",
       "suggestion": "Jeg flyttet meg nærmere uten å spørre, og du kjente deg fanget. Unnskyld. Jeg kan flytte meg tilbake nå. Hvor vil du at jeg skal sitte? Jeg vil spørre før jeg endrer avstanden igjen."
     },
     {
       "id": "dp_alliance-repair_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1207,19 +1207,19 @@
     {
       "id": "dp_alliance-repair_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Anspent] Da du ba meg lukke øynene, gikk kroppen min i alarm. Jeg vet det skulle hjelpe meg å fokusere, men for meg kjentes det som å gi fra meg rommet.",
-      "suggestion": "Å lukke øynene betydde å miste oversikten over rommet, og det hadde jeg ikke forstått. Unnskyld. Du kan holde dem åpne. Vi kan finne en måte å rette oppmerksomheten på som lar deg beholde oversikten over hvor vi er."
+      "text": "[Anspent] Da du ba meg lukke øynene, gikk kroppen min i alarm. Jeg vet det skulle hjelpe meg å fokusere, men for meg kjentes det som å gi fra meg oversikten over rommet.",
+      "suggestion": "Da jeg ba deg lukke øynene, gikk kroppen din i alarm. Jeg beklager at jeg ikke forsto hvordan det kjentes for deg. Du kan holde øynene åpne, og vi kan stoppe øvelsen. Hvis du vil prøve å fokusere, kan vi finne en måte som lar deg beholde oversikten over rommet."
     },
     {
       "id": "dp_alliance-repair_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -1231,86 +1231,86 @@
     {
       "id": "dp_alliance-repair_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Lav stemme] Da jeg nevnte volden hjemme, forandret ansiktet ditt seg. Kanskje jeg leste det feil, men det så ukomfortabelt ut, og da følte jeg at jeg måtte gjøre det mindre så du kunne tåle det.",
+      "text": "[Lav stemme] Da jeg nevnte volden hjemme, forandret ansiktet ditt seg. Kanskje jeg tolket det feil, men du så utilpass ut, og da føltes det som om jeg måtte få det til å høres mindre alvorlig ut, så du kunne tåle å høre det.",
       "suggestion": "Du så at ansiktet mitt endret seg og følte at du måtte få volden til å høres mindre alvorlig ut. Unnskyld. Jeg må ta ansvar for reaksjonene mine. Det er ikke din jobb. Hvordan påvirket det øyeblikket tilliten din til meg?"
     },
     {
       "id": "dp_alliance-repair_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[På vakt] Jeg sa at jeg ikke ville snakke om marerittene, og du stilte likevel ett spørsmål til. Det var bare ett spørsmål, men det gjorde at nei-et mitt kjentes svakt her inne.",
-      "suggestion": "Du sa nei, og jeg stilte enda et spørsmål likevel. Unnskyld. Jeg stopper det temaet nå. Du trenger ikke si nei tydeligere for at jeg skal respektere det."
+      "suggestion": "Du sa nei, og jeg stilte enda et spørsmål likevel. Unnskyld. Jeg stopper det temaet nå. Du trenger ikke si nei kraftigere for at jeg skal respektere det."
     },
     {
       "id": "dp_alliance-repair_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Hyperårvåken] Du satt mellom meg og døra, og jeg klarte ikke å høre noe annet. Jeg nikket, men hele tiden fulgte jeg med på veien ut.",
-      "suggestion": "Jeg satt mellom deg og døra, og du klarte ikke rette oppmerksomheten mot noe annet. Jeg beklager at jeg ikke spurte om hvor vi skulle sitte. Vi kan endre det nå. Hvor vil du at jeg skal sitte, så veien ut er fri?"
+      "suggestion": "Jeg satt mellom deg og døra, og du klarte ikke rette oppmerksomheten mot noe annet. Jeg beklager at det gjorde det så vanskelig å følge samtalen. Vi kan endre det nå. Hvor vil du at jeg skal sitte, så veien ut er fri?"
     },
     {
       "id": "dp_alliance-repair_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Streng] Når du sier «du er trygg her», føles det som om du ikke vet hva trygg betyr. Det høres for rent ut, som en frase fra et rom der ingenting vondt noen gang har skjedd.",
+      "text": "[Streng] Når du sier «du er trygg her», føles det som om du ikke vet hva trygg betyr. Det høres for pent og enkelt ut, som noe man sier i et rom der det aldri har skjedd noe vondt.",
       "suggestion": "Jeg sa «trygg her» som om jeg kunne bestemme hvordan rommet kjennes for deg. Unnskyld. Jeg kan spørre hva som hjelper deg å være mindre på vakt, i stedet for å fortelle deg at du er trygg. Hva trenger jeg å forstå om dette rommet akkurat nå?"
     },
     {
       "id": "dp_alliance-repair_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Flatt] Du spør om fosterhjem nesten hver time, og etter hvert kjennes det som graving. Jeg begynner å lure på om du hører på meg nå, eller bare leter etter den gamle historien under alt.",
-      "suggestion": "Jeg fortsatte å vende tilbake til fosterhjemmene mens du ville at jeg skulle høre livet ditt nå. Unnskyld. Vi kan la den historien ligge. Jeg vil spørre før vi går tilbake til den, og jeg vil høre hva som betyr noe for deg i dag."
+      "suggestion": "Jeg har stadig vendt tilbake til tiden i fosterhjem, mens du ville snakke om livet ditt nå. Unnskyld. Vi kan la den historien ligge. Jeg vil spørre før vi går tilbake til den, og jeg vil høre hva som betyr noe for deg i dag."
     },
     {
       "id": "dp_alliance-repair_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
       "text": "[Flatt, sint] Jeg sa at jeg ikke hadde sovet etter sist. Du spurte om minnet var tydeligere. Du hørte meg ikke. Jeg gjør ikke det igjen.",
-      "suggestion": "Du fortalte at arbeidet hadde kostet deg søvn, og jeg svarte som om flere detaljer var viktigere. Unnskyld. Vi gjentar ikke det arbeidet nå. Jeg vil forstå hvordan du ble påvirket, og bli enig med deg om hva som er håndterlig før vi bestemmer hvordan vi går videre."
+      "suggestion": "Du fortalte at du ikke hadde sovet etter forrige time, og jeg spurte om minnet var tydeligere i stedet for å høre hvordan det hadde påvirket deg. Unnskyld. Vi gjentar ikke det arbeidet nå. Jeg vil forstå virkningen og bli enig med deg om hva som er håndterlig før vi bestemmer hvordan vi går videre."
     },
     {
       "id": "dp_alliance-repair_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "case_matrix_expansion"
       ],
-      "text": "[Avventende, lav stemme] Du sa «du kom i det minste hjem». Det sier alle. Jeg trodde jeg skulle slippe å høre det her.",
-      "suggestion": "Jeg brukte en formulering du har hørt fra andre, og den kjentes avvisende her også. Unnskyld. Jeg vil høre hvordan det faktisk har vært å komme hjem, uten å be deg sette et positivt fortegn på det. Hvordan var det å høre de ordene fra meg?"
+      "text": "[På vakt, lav stemme] Du sa «du kom i det minste hjem». Det sier alle. Jeg trodde jeg skulle slippe å høre det her.",
+      "suggestion": "Jeg brukte en formulering du har hørt fra andre, og den kjentes avvisende her også. Unnskyld. Jeg vil høre hvordan det faktisk har vært å komme hjem, uten at du skal måtte se positivt på det. Hvordan var det å høre de ordene fra meg?"
     }
   ]
 }

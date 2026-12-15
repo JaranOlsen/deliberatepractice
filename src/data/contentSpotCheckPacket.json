@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:44:10.028Z",
-  "revision": "2026-12-14-v34",
+  "generatedAt": "2026-12-14T23:59:35.588Z",
+  "revision": "2026-12-15-v35",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -28187,8 +28187,134 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-07-curriculum",
-      "reviewFocus": "Does the therapist check possible quiet compliance without treating a rupture as established or pushing ahead with the task?",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make needy and scanning a face natural Norwegian while preserving anticipated burden, not an established judgment or actual lack of capacity in therapy.",
+      "id": "dp_alliance-repair_case-sara_03",
+      "order": 3,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious] When I apologized for crying, your silence made me worry I was too needy for therapy. I started scanning your face, trying to work out whether I should pull myself together before you got tired of me.",
+        "response": "My silence left you wondering whether your tears were too much for me. I am sorry. I can let you know I am listening instead of leaving you to read my face. Would that help when the tears come?"
+      },
+      "no": {
+        "statement": "[Engstelig] Da jeg sa unnskyld for at jeg gråt, gjorde stillheten din meg redd for at behovene mine var for store her i terapien. Jeg begynte å granske ansiktet ditt for å finne ut om jeg burde ta meg sammen før du ble lei av meg.",
+        "response": "Stillheten min fikk deg til å lure på om tårene var for mye for meg. Unnskyld. Jeg kan si at jeg lytter, i stedet for å la deg prøve å lese ansiktet mitt. Ville det hjelpe når tårene kommer?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make flattening an experience idiomatic without changing the clients own distinction among grief, anger, humiliation, missing and feeling foolish.",
+      "id": "dp_alliance-repair_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] When you keep calling it grief, I feel like you have already decided what this is. Some of it is grief, but some of it is anger, humiliation, missing him, and feeling foolish, and I do not want it flattened.",
+        "response": "I've kept using 'grief' in a way that flattened what you were trying to tell me. I'm sorry. I can set that label aside and listen to the anger, humiliation and missing him too. Have I understood what felt lost in the word, or is there more?"
+      },
+      "no": {
+        "statement": "[Flau] Når du stadig kaller det sorg, føles det som om du allerede har bestemt hva dette er. Noe av det er sorg, men noe er sinne, ydmykelse, savn og følelsen av å være dum, og jeg vil ikke at alt det skal reduseres til bare én følelse.",
+        "response": "Jeg har fortsatt å bruke «sorg» og ikke fått med alt det du prøvde å fortelle. Unnskyld. Jeg kan legge det ordet til side og lytte til sinnet, ydmykelsen og savnet også. Har jeg forstått hva som ble borte i det ordet, eller er det mer?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Acknowledge the reported pressure to move on without prescribing grief as the whole experience. Keep the option to set the dating question aside.",
+      "id": "dp_alliance-repair_case-sara_06",
+      "order": 6,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt] When you asked whether I had thought about dating again, it felt like you wanted me to move on already.",
+        "response": "My question about dating made you feel rushed to move on before you were ready. I am sorry. We can set that question aside. What do you need me to understand about where you are now?"
+      },
+      "no": {
+        "statement": "[Såret] Da du spurte om jeg hadde tenkt på å date igjen, føltes det som om du ville at jeg skulle gå videre allerede.",
+        "response": "Da jeg spurte om dating, kjente du deg presset til å gå videre før du var klar. Unnskyld. Vi kan legge det spørsmålet bort. Hva trenger du at jeg forstår om hvordan du har det nå?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make staying with a relational event natural rather than a literal stay-with calque; do not confirm actual therapist disappointment.",
+      "id": "dp_alliance-repair_case-sara_08",
+      "order": 8,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Embarrassed] When I admitted I checked his profile, your face looked disappointed, and I wanted to take it back. I came here because I am already ashamed of doing it, so that look made me want to hide.",
+        "response": "You saw disappointment in my face and wanted to hide what you'd just told me. I'm sorry my expression had that effect. I want to stay with what happened between us before asking more about his profile. What was it like to see that look from me?"
+      },
+      "no": {
+        "statement": "[Flau] Da jeg innrømmet at jeg sjekket profilen hans, så ansiktet ditt skuffet ut, og jeg fikk lyst til å ta det tilbake. Jeg kom hit fordi jeg allerede skammer meg over det, så det blikket fikk meg til å ville gjemme meg.",
+        "response": "Du så skuffelse i ansiktet mitt og fikk lyst til å skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil forstå det som skjedde mellom oss, før jeg spør mer om profilen hans. Hvordan var det å se det blikket hos meg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Looking down at notes does not establish active note-taking. Preserve the repeated pattern and offer a concrete adjustment without inventing writing at that moment.",
+      "id": "dp_alliance-repair_case-sara_10",
+      "order": 10,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] When you look down at your notes while I talk about him, I feel like you leave for a second.",
+        "response": "When I look down at my notes, you feel I leave you for a moment. I am sorry. Would it help if I paused looking at them while you talk about him, or checked with you before writing?"
+      },
+      "no": {
+        "statement": "[Lavmælt] Når du ser ned på notatene mens jeg snakker om ham, føles det som om du forsvinner et øyeblikk.",
+        "response": "Når jeg ser ned på notatene, føles det som om jeg forsvinner et øyeblikk. Det beklager jeg. Ville det hjelpe om jeg lot notatene ligge mens du snakker om ham, eller spurte deg før jeg skrev?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Render nosy as intrusive curiosity in the clients objection to a label, not merely ordinary curiosity.",
+      "id": "dp_alliance-repair_case-sara_11",
+      "order": 11,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hurt, hesitant] You called it 'checking up on him.' That makes me sound nosy. I was trying to see whether any of it mattered to him.",
+        "response": "'Checking up on him' missed what you were reaching for and left you feeling judged. I'm sorry. You wanted some sign that it mattered to him too. Is that closer to what you were trying to tell me?"
+      },
+      "no": {
+        "statement": "[Såret, nølende] Du kalte det å «holde øye med ham». Da høres det ut som om jeg bare snoker. Jeg prøvde å se om noe av det betydde noe for ham.",
+        "response": "«Holde øye med ham» bommet på det du lette etter, og du følte deg dømt. Unnskyld. Du ønsket et tegn på at det betydde noe for ham også. Er det nærmere det du prøvde å fortelle meg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Clarify quieter delivery. Preserve the tentative check; compliance or reduced speech alone does not prove a rupture.",
       "id": "dp_alliance-repair_case-sara_12",
       "order": 12,
       "caseId": "case-sara",
@@ -28201,8 +28327,1284 @@
         "response": "You became quieter just then, and I wonder how my suggestion landed. We do not have to begin it. I would like to hear what it was like for you."
       },
       "no": {
-        "statement": "[Etter en invitasjon til en oppgave, lavere og ser bort] Ja da. Vi kan gjøre det du synes. [Svarene hennes har blitt mye kortere.]",
+        "statement": "[Etter en invitasjon til en oppgave; snakker lavere og ser bort] Ja da. Vi kan gjøre det du synes. [Svarene hennes har blitt mye kortere.]",
         "response": "Du ble stillere nå, og jeg lurer på hvordan forslaget mitt var for deg. Vi trenger ikke begynne. Jeg vil gjerne høre hvordan du opplevde det."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make hearing the clients own words plain in both languages rather than putting words on the person. Retain the reported impact and no assertion of actual weakness.",
+      "id": "dp_alliance-repair_case-michael_01",
+      "order": 1,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wounded but sharp] When you said I sounded hurt, it felt like you were calling me weak. I know hurt is probably your therapy word, but in my head it sounded like you were stripping away the part of me that can handle things.",
+        "response": "My word \"hurt\" sounded as though I was calling you weak and taking your strength away. I am sorry. I want to hear how you would describe it, in your own words."
+      },
+      "no": {
+        "statement": "[Såret, men skarp] Da du sa at jeg hørtes såret ut, føltes det som om du kalte meg svak. Jeg vet at såret sikkert er et terapiord for deg, men i hodet mitt hørtes det ut som om du tok bort den delen av meg som klarer ting.",
+        "response": "Ordet «såret» hørtes ut som om jeg kalte deg svak og tok fra deg styrken. Unnskyld. Jeg vil høre hvordan du selv ville beskrive det, med dine egne ord."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Handle consequences is about ability to respond, not merely tolerating them. Keep the honest competence-and-fit discussion without invented qualifications or guarantees.",
+      "id": "dp_alliance-repair_case-michael_02",
+      "order": 2,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Skeptical] Are you actually experienced enough with anger like mine, or are you just following the training manual? I need to know whether you can handle the consequences if this goes badly at home.",
+        "response": "You need to know whether I can help with something that has real consequences at home. That is a fair question. I can explain my training, supervision, and limits, and we can consider together whether the help I can offer fits what you need."
+      },
+      "no": {
+        "statement": "[Skeptisk] Har du egentlig nok erfaring med sinne som mitt, eller følger du bare en manual? Jeg må vite om du kan håndtere konsekvensene hvis dette går dårlig hjemme.",
+        "response": "Du trenger å vite om jeg kan hjelpe med noe som får reelle følger hjemme. Det er et rimelig spørsmål. Jeg kan forklare hvilken opplæring og veiledning jeg har, og hvor grensene mine går. Så kan vi sammen vurdere om hjelpen jeg kan tilby, passer det du trenger."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Use ordinary wording for pausing; preserve stopped hearing as losing access to the therapists words rather than intentionally refusing to listen.",
+      "id": "dp_alliance-repair_case-michael_03",
+      "order": 3,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wounded but sharp] When you paused and watched me after I got angry, I felt judged, like you were waiting to see if I would explode. I stopped hearing you and started proving I was still in control.",
+        "response": "My pause and the way I watched you felt like judgment. I am sorry. I can say what I am noticing instead of leaving you to wonder whether I expect an outburst. What was it like for you in that pause?"
+      },
+      "no": {
+        "statement": "[Såret, men skarp] Da du tok en pause og så på meg etter at jeg ble sint, følte jeg meg dømt, som om du ventet på å se om jeg kom til å eksplodere. Jeg fikk ikke lenger med meg det du sa og begynte å bevise at jeg fortsatt hadde kontroll.",
+        "response": "Pausen min og måten jeg så på deg, kjentes dømmende. Unnskyld. Jeg kan si hva jeg legger merke til, i stedet for å la deg lure på om jeg venter et utbrudd. Hvordan var den pausen for deg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Not challenging is not necessarily silence. Own the actual reported behavior, receive the question about fear, and offer honest transparency and clear pause limits without inventing an earlier silence.",
+      "id": "dp_alliance-repair_case-michael_06",
+      "order": 6,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] You did not challenge me when I got loud, and now I wonder if you are scared of me.",
+        "response": "I did not challenge you when your voice got louder, and now you wonder whether I am afraid of you. I am sorry I left you guessing. What was it like for you that I did not challenge you? I can tell you honestly what is happening for me; we can then agree how I can respond more clearly."
+      },
+      "no": {
+        "statement": "[Anspent] Du utfordret meg ikke da jeg ble høylytt, og nå lurer jeg på om du er redd meg.",
+        "response": "Jeg utfordret deg ikke da du ble høylytt, og nå lurer du på om jeg er redd for deg. Unnskyld for at jeg lot deg sitte og lure. Hvordan var det for deg at jeg ikke utfordret deg? Jeg kan si ærlig hva som skjer for meg, og så kan vi bli enige om hvordan jeg kan svare tydeligere."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Do not presuppose withheld information beyond the reported shame/judgment. Leave room to describe the relational impact before further discussion of drinking.",
+      "id": "dp_alliance-repair_case-michael_07",
+      "order": 7,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [
+        "substance_use"
+      ],
+      "en": {
+        "statement": "[Ashamed] When I mentioned drinking, your face changed for a second. Maybe I am reading into it, but I felt judged, like you had just put me in the bad husband category.",
+        "response": "You noticed my face change and felt judged as a husband. I am sorry my expression left you with that. I want to understand the drinking and its effect on your life without reducing you to a label. Is there more about that moment you want me to understand before we talk further about the drinking?"
+      },
+      "no": {
+        "statement": "[Skamfull] Da jeg nevnte drikking, forandret ansiktet ditt seg et øyeblikk. Kanskje jeg overtolker, men jeg følte meg dømt, som om du nettopp hadde plassert meg i kategorien dårlig ektemann.",
+        "response": "Du så at ansiktet mitt endret seg og kjente deg dømt som ektemann. Jeg beklager at uttrykket mitt ga deg den opplevelsen. Jeg vil forstå drikkingen og hvordan den påvirker livet ditt, uten å sette en merkelapp på deg. Er det mer om det øyeblikket du vil at jeg skal forstå før vi snakker videre om drikkingen?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Keep one sharp edge being enough to lose contact rather than narrow it to an established emotional category or actual departure.",
+      "id": "dp_alliance-repair_case-michael_09",
+      "order": 9,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wounded but sharp] After I swore, you went quiet and I felt like you were done with me. It was not the word that mattered; it was the feeling that one sharp edge from me was enough to make you leave.",
+        "response": "I went quiet after you swore, and you felt I was pulling away. I am sorry. I can tell you what is happening for me rather than leave you guessing. What did you need me to hear when you used those words?"
+      },
+      "no": {
+        "statement": "[Såret, men skarp] Etter at jeg bannet, ble du stille, og jeg følte at du var ferdig med meg. Det var ikke ordet som betydde mest, men følelsen av at én skarp reaksjon fra meg var nok til at du skulle forsvinne.",
+        "response": "Jeg ble stille etter at du bannet, og du kjente at jeg trakk meg unna. Unnskyld. Jeg kan si hva som skjer for meg, fremfor å la deg sitte og lure. Hva trengte du at jeg hørte da du brukte de ordene?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make keeping ones ground about agency rather than literal footing. Retain the option to decline a pause.",
+      "id": "dp_alliance-repair_case-michael_10",
+      "order": 10,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When you say, Take a breath, it feels like you are trying to control me, like I am a kid about to be sent out of class. It makes me want to refuse just to keep my ground.",
+        "response": "When I told you to take a breath, you felt controlled and treated like a child. I am sorry. I can ask whether a pause would help instead of telling you what to do. You can say no."
+      },
+      "no": {
+        "statement": "[Anspent] Når du sier «ta et pust», føles det som om du prøver å kontrollere meg, som om jeg er en unge som snart blir sendt ut av klasserommet. Det får meg til å ville nekte bare for å stå på mitt.",
+        "response": "Da jeg ba deg ta et pust, kjente du deg kontrollert og behandlet som et barn. Unnskyld. Jeg kan spørre om en pause ville hjelpe, i stedet for å fortelle deg hva du skal gjøre. Du kan si nei."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve harm and responsibility rather than only a subjective hurt feeling, alongside the reported attempt at repair. Do not make an apology proof that the harm is repaired.",
+      "id": "dp_alliance-repair_case-michael_12",
+      "order": 12,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Disappointed] You remembered the argument but not that I apologised to my son. It feels like you've already decided which kind of father I am.",
+        "response": "Missing the apology left you feeling that I'd reduced you to the argument. I'm sorry I left that out. I want to understand both the harm and your effort to repair it. Can we return to what happened when you apologised?"
+      },
+      "no": {
+        "statement": "[Skuffet] Du husket krangelen, men ikke at jeg ba sønnen min om unnskyldning. Det føles som du allerede har bestemt deg for hva slags far jeg er.",
+        "response": "Da jeg ikke fikk med unnskyldningen, følte du at jeg reduserte deg til krangelen. Jeg er lei meg for at jeg utelot den. Jeg vil forstå både skaden som ble gjort, og forsøket ditt på å gjøre det godt igjen. Kan vi gå tilbake til det som skjedde da du ba om unnskyldning?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make freezing and doing therapy wrong ordinary Norwegian; keep the non-demanding invitation and time to find words.",
+      "id": "dp_alliance-repair_case-jason_01",
+      "order": 1,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] When I freeze and say I do not know, I worry I am doing therapy wrong and wasting the session.",
+        "response": "Thank you for telling me. Not finding the words leaves you wondering whether you're getting this wrong here. What do you imagine I'm expecting from you in those pauses? You don't have to find an answer right away."
+      },
+      "no": {
+        "statement": "[Stille] Når jeg låser meg og sier at jeg ikke vet, blir jeg redd for at jeg gjør noe feil i terapien og kaster bort timen.",
+        "response": "Takk for at du sier fra. Når du ikke finner ordene, blir du usikker på om du gjør dette feil her. Hva forestiller du deg at jeg forventer av deg i de pausene? Du trenger ikke finne et svar med en gang."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "ER is the emergency department; legevakt is not the same service. Preserve the reported earlier panic and the right to stop body questions now.",
+      "id": "dp_alliance-repair_case-jason_03",
+      "order": 3,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] A previous therapist pushed me to talk about feelings until I panicked and ended up in the ER; when you asked about my body right away, I got scared this would be the same.",
+        "response": "My question felt like the beginning of the pressure you experienced before. I am sorry I moved too quickly. We can stop the body questions now. I will ask before returning to them, and you can decline or stop at any point."
+      },
+      "no": {
+        "statement": "[Redd] En tidligere terapeut presset meg til å snakke om følelser til jeg fikk panikk og endte på akuttmottaket; da du spurte om kroppen med en gang, ble jeg redd for at dette skulle bli likt.",
+        "response": "Spørsmålet mitt kjentes som starten på det presset du opplevde tidligere. Jeg beklager at jeg gikk for raskt frem. Vi kan stoppe spørsmålene om kroppen nå. Jeg vil spørre før vi går tilbake til dem, og du kan si nei eller stoppe når som helst."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make spotlight imagery natural without changing the clients statement that even a kind gaze can feel pressuring.",
+      "id": "dp_alliance-repair_case-jason_04",
+      "order": 4,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] You say it is okay to pause, but when I pause, I feel watched. Your face is kind, but it still feels like a spotlight, and then I rush to say anything so the pause will end.",
+        "response": "You feel watched even when I say a pause is okay. I am sorry my attention adds pressure. I can give you more space and avoid holding my gaze on you. Would that make it easier to pause?"
+      },
+      "no": {
+        "statement": "[Stille] Du sier at det er greit å ta pause, men når jeg tar pause, føler jeg meg sett på. Ansiktet ditt er vennlig, men det kjennes likevel som en lyskaster rettet mot meg, og så skynder jeg meg å si noe for at pausen skal ta slutt.",
+        "response": "Blikket mitt legger press på deg, selv når jeg sier at det er greit å ta en pause. Det beklager jeg. Jeg kan la blikket hvile andre steder, så du får mer rom. Ville det gjøre det lettere å ta en pause?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve the therapists actual seemed-calm wording rather than turn it into an asserted internal-state judgment. Still own the mismatch and check rather than infer from quiet.",
+      "id": "dp_alliance-repair_case-jason_06",
+      "order": 6,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] When I went quiet, you said I seemed calm, but I was panicking. I was counting the seconds, trying not to look weird, and then I felt like you could not see what was actually happening.",
+        "response": "I said you seemed calm when you were panicking, and you felt unseen. I am sorry. I will check with you rather than assume what your quiet means. What do you need me to understand about that moment?"
+      },
+      "no": {
+        "statement": "[Nølende] Da jeg ble stille, sa du at jeg virket rolig, men jeg hadde panikk. Jeg telte sekundene, prøvde å ikke se rar ut, og så føltes det som om du ikke kunne se hva som faktisk skjedde.",
+        "response": "Jeg sa at du virket rolig mens du hadde panikk, og du følte deg oversett. Unnskyld. Jeg vil spørre deg fremfor å anta hva stillheten betyr. Hva trenger du at jeg forstår om det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Own the actual request and reported effect without inventing a belief that connection must always involve eye contact. Offer room for the clients preferred gaze.",
+      "id": "dp_alliance-repair_case-jason_09",
+      "order": 9,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Fearful] When you asked me to look at you while I talked, I felt exposed, like I was being inspected. I know eye contact is supposed to be connection, but for me it made the words disappear.",
+        "response": "I asked you to look at me, and you felt inspected and lost the words. I am sorry. We can talk without eye contact. Where would it feel more comfortable to look while we talk?"
+      },
+      "no": {
+        "statement": "[Redd] Da du ba meg se på deg mens jeg snakket, følte jeg meg blottlagt, som om jeg ble undersøkt. Jeg vet at øyekontakt skal være kontakt, men for meg fikk det ordene til å forsvinne.",
+        "response": "Da jeg ba deg se på meg, kjente du deg gransket. Unnskyld. Vi trenger ikke blikkontakt for å snakke sammen. Hvor ville det kjennes bedre for deg å se mens vi snakker?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make heard judgment idiomatic and preserve probably as uncertainty rather than certainty about therapist intent.",
+      "id": "dp_alliance-repair_case-jason_10",
+      "order": 10,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] When you asked why I did not go to the party, I heard judgment in it. I know it was probably just a question, but it sounded like, Explain yourself, and I felt small.",
+        "response": "My question sounded like a demand to explain yourself, and you felt small. I am sorry. We can put the party aside for a moment. I want to understand what that question was like to hear from me."
+      },
+      "no": {
+        "statement": "[Stille] Da du spurte hvorfor jeg ikke dro på festen, hørtes det dømmende ut. Jeg vet at det antakelig bare var et spørsmål, men det hørtes ut som: Forklar deg, og da følte jeg meg liten.",
+        "response": "Spørsmålet mitt hørtes ut som et krav om å forklare deg, og du kjente deg liten. Unnskyld. Vi kan la festen ligge et øyeblikk. Jeg vil forstå hvordan det var å høre det spørsmålet fra meg."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Match freedom from giving an answer to keep the therapist pleased without implying the therapist is actually disappointed by an honest answer.",
+      "id": "dp_alliance-repair_case-jason_12",
+      "order": 12,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Looking down] I said I was fine because you looked pleased with my answer. I wasn't fine. Now I don't know how to go back without disappointing you.",
+        "response": "My reaction made it harder for you to tell me you weren't fine. I'm sorry; you don't have to give me an answer that keeps me pleased. You can correct me, including now. What would make it easier to go back to how you actually felt?"
+      },
+      "no": {
+        "statement": "[Ser ned] Jeg sa at det gikk fint fordi du så fornøyd ut med svaret mitt. Det gikk ikke fint. Nå vet jeg ikke hvordan jeg skal ta det tilbake uten å skuffe deg.",
+        "response": "Reaksjonen min gjorde det vanskeligere for deg å si at det ikke gikk fint. Unnskyld; du trenger ikke svare slik at jeg skal være fornøyd. Du kan rette på meg, også nå. Hva ville gjøre det lettere å gå tilbake til hvordan du faktisk hadde det?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make exposure, a small piece and the opening-door image natural Norwegian; preserve how much was offered and freedom to stop the topic.",
+      "id": "dp_alliance-repair_case-laura_01",
+      "order": 1,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat and guarded] When you asked about my childhood that quickly, I felt exposed and wanted to leave. I had only mentioned one piece, and suddenly it felt like the whole door was being opened.",
+        "response": "I moved too quickly with my question about your childhood. You felt exposed, and I am sorry. We can stop that topic now. I will ask before returning to it, and you can say no."
+      },
+      "no": {
+        "statement": "[Flatt og på vakt] Da du spurte om barndommen så raskt, følte jeg meg blottlagt og ville gå. Jeg hadde bare nevnt litt av det, og plutselig kjentes det som om døren ble åpnet på vidt gap.",
+        "response": "Jeg gikk for raskt frem med spørsmålet om barndommen din. Du følte deg blottlagt, og det beklager jeg. Vi kan stoppe det temaet nå. Jeg vil spørre før vi går tilbake til det, og du kan si nei."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed.",
+      "id": "dp_alliance-repair_case-laura_02",
+      "order": 2,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] When I told you about my mother at the sink and you smiled for a second, I thought you were laughing at me.",
+        "response": "You saw me smile while telling me something painful, and thought I was laughing at you. I am sorry my expression gave that impression. I want to hear what that moment was like for you, without asking you to dismiss what you saw."
+      },
+      "no": {
+        "statement": "[Fjernt] Da jeg fortalte om moren min ved oppvaskbenken og du smilte et øyeblikk, trodde jeg at du lo av meg.",
+        "response": "Du så at jeg smilte mens du fortalte noe vondt, og tenkte at jeg lo av deg. Jeg beklager at uttrykket mitt ga det inntrykket. Jeg vil høre hvordan det øyeblikket var for deg, uten å be deg se bort fra det du så."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make emotional shutdown and the age/understanding question clear, without inventing therapist incompetence or asking the client to diagnose the therapists limitations.",
+      "id": "dp_alliance-repair_case-laura_03",
+      "order": 3,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slow and flat] You are younger than me, and sometimes I wonder if you can really understand a life that has been shut down for this long.",
+        "response": "You wonder whether someone younger can understand how long you have lived this way. That is important to talk about. I cannot assume I know your life. I can listen carefully and let you correct me when I miss something. Is there something about your life you are unsure I could understand?"
+      },
+      "no": {
+        "statement": "[Langsomt og flatt] Du er yngre enn meg, og noen ganger lurer jeg på om du virkelig kan forstå hvordan det er å ha vært så avstengt så lenge.",
+        "response": "Du lurer på om en som er yngre, kan forstå hvor lenge du har levd slik. Det er viktig å snakke om. Jeg kan ikke ta for gitt at jeg kjenner livet ditt. Jeg kan lytte nøye og la deg korrigere meg når jeg misforstår. Er det noe ved livet ditt du er usikker på om jeg kan forstå?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve the ongoing body reaction rather than change it to the thing the body reacts to. Do not guarantee current safety or impose a particular feeling.",
+      "id": "dp_alliance-repair_case-laura_06",
+      "order": 6,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When you said I am safe now, my body felt like you did not believe the danger. I know I am sitting in your office, but the words made it sound like I should be over what my body is still doing.",
+        "response": "Saying 'safe now' made it sound as though you should be over the reaction. I'm sorry. I can set that reassurance aside and check what you're actually noticing instead of telling you how your body should feel. Would that help, or is there something else you need me to understand about those words?"
+      },
+      "no": {
+        "statement": "[Anspent] Da du sa at jeg er trygg nå, kjentes det i kroppen som om du ikke trodde på faren. Jeg vet at jeg sitter på kontoret ditt, men ordene fikk det til å høres ut som om kroppen min burde ha sluttet å reagere sånn.",
+        "response": "Da jeg sa «trygg nå», hørtes det ut som om du burde være ferdig med reaksjonen. Unnskyld. Jeg kan legge den forsikringen bort og spørre hva du faktisk merker, fremfor å fortelle deg hva kroppen burde kjenne. Ville det hjelpe, eller er det noe annet ved de ordene som du trenger at jeg forstår?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed. The immediate client statement describes an imagining suggestion, not a confirmed chair setup. Own its reported impact and leave that suggestion aside before agreeing on any task.",
+      "id": "dp_alliance-repair_case-laura_07",
+      "order": 7,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Distant] When you suggested imagining my mother here, I felt pushed toward something too big. I know it might be useful someday, but in that moment it felt like being pulled into deep water before I had said yes.",
+        "response": "My suggestion felt like being pulled into something before you'd agreed to it. I'm sorry. We can set that suggestion aside. I want us to agree on whether to try anything and how much, before we begin. What do you need me to understand about how that suggestion felt?"
+      },
+      "no": {
+        "statement": "[Fjernt] Da du foreslo å forestille meg moren min her, følte jeg meg dyttet mot noe altfor stort. Jeg vet at det kanskje kan være nyttig en dag, men i det øyeblikket kjentes det som å bli dratt ut på dypt vann før jeg hadde sagt ja.",
+        "response": "Forslaget mitt kjentes som å bli dratt inn i noe før du hadde sagt ja. Unnskyld. Vi kan la det forslaget ligge. Jeg vil at vi blir enige om hvorvidt vi skal prøve noe og hvor mye, før vi begynner. Hva trenger du at jeg forstår om hvordan forslaget var for deg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make the topic shift and what was passed over natural Norwegian, not literal movement toward childhood or past an object.",
+      "id": "dp_alliance-repair_case-laura_08",
+      "order": 8,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat] You moved from my ex to childhood so quickly that it felt like you were following a checklist. I had barely said what happened this week before it became about the past.",
+        "response": "I moved to childhood before hearing what happened this week. I am sorry. We can return to what you were telling me about your ex, without looking for a link to the past. What did I pass over?"
+      },
+      "no": {
+        "statement": "[Flatt] Du gikk så fort fra eksen min til barndommen at det føltes som om du fulgte en sjekkliste. Jeg hadde knapt sagt hva som skjedde denne uken før det handlet om fortiden.",
+        "response": "Jeg gikk over til å snakke om barndommen før jeg hadde hørt hva som skjedde denne uka. Unnskyld. Vi kan gå tilbake til det du fortalte om eksen, uten å lete etter en forbindelse til fortiden. Hva overså jeg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Clarify that the first inquiry is about the relational impact, not an ambiguous it or an immediate return to alcohol assessment.",
+      "id": "dp_alliance-repair_case-laura_09",
+      "order": 9,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [
+        "substance_use"
+      ],
+      "en": {
+        "statement": "[Ashamed] When you asked how much wine I drink, I heard that voice people use when they already know the answer and are disappointed. I shut down because I thought you were seeing me as another problem to manage.",
+        "response": "My tone made you feel I had already judged the drinking, and you shut down. I am sorry. I want to understand how my question affected you before asking more about the drinking. Can we start with what made that question hard to hear?"
+      },
+      "no": {
+        "statement": "[Skamfull] Da du spurte hvor mye vin jeg drikker, hørte jeg den stemmen folk bruker når de allerede vet svaret og er skuffet. Jeg stengte ned fordi jeg trodde du så meg som enda et problem som må håndteres.",
+        "response": "Tonen min fikk deg til å kjenne at jeg allerede hadde dømt drikkingen, og du stengte av. Unnskyld. Jeg vil forstå hvordan spørsmålet mitt virket på deg før jeg spør mer om drikkingen. Kan vi begynne med det som gjorde spørsmålet vanskelig å høre?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve guarded rather than merely expectant delivery; retain accepting the actual experience without requiring a deeper answer.",
+      "id": "dp_alliance-repair_case-laura_11",
+      "order": 11,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Flat, guarded] You keep saying there's a lot underneath. Maybe there is. But it feels like whatever I tell you isn't the real answer you're waiting for.",
+        "response": "I've made what you tell me feel insufficient, as though I'm waiting for a different answer. I'm sorry. I want to take your experience as you describe it seriously. Could we set aside the search for something underneath and check what you need me to understand now?"
+      },
+      "no": {
+        "statement": "[Flatt og på vakt] Du sier stadig at det ligger mye under. Kanskje det gjør det. Men det føles som det jeg forteller, ikke er det virkelige svaret du venter på.",
+        "response": "Jeg har fått det du forteller til å virke utilstrekkelig, som om jeg venter på et annet svar. Unnskyld. Jeg vil ta opplevelsen din slik du beskriver den, på alvor. Kan vi legge bort letingen etter noe under og undersøke hva du trenger at jeg forstår nå?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve probably as uncertainty about the therapists intention. Keep regulation distinct from a requirement to hide anger or agree.",
+      "id": "dp_alliance-repair_case-carlos_02",
+      "order": 2,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When you kept saying 'slow down,' it sounded like you wanted me to act soft. I know you probably meant regulate, but in my head it became, Be smaller, be easier to handle.",
+        "response": "When I kept saying 'slow down,' you heard 'make yourself smaller.' I'm sorry. I can ask what's happening for you and whether a pause would help, without asking you to hide the anger or agree with me."
+      },
+      "no": {
+        "statement": "[Anspent] Da du fortsatte å si «brems», hørtes det ut som om du ville at jeg skulle være myk. Jeg vet at du antakelig mente regulering, men i hodet mitt ble det: Bli mindre, bli lettere å håndtere.",
+        "response": "Da jeg gjentok «brems», hørte du «gjør deg mindre». Unnskyld. Jeg kan spørre hva som skjer for deg, og om en pause ville hjelpe, uten å be deg skjule sinnet eller være enig med meg."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "A flinch does not by itself establish the childs fear. Take the reported event seriously without removing responsibility or confirming an unreported internal state.",
+      "id": "dp_alliance-repair_case-carlos_03",
+      "order": 3,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry] When I talked about my kid flinching from me, you looked away for a second. I know it might have been nothing, but it felt like even you did not want to look at what I did.",
+        "response": "I looked away while you were telling me about your child flinching, and you felt I did not want to face what had happened. I am sorry. What was it like to see me look away? I want to hear how that affected you and agree how I can respond more clearly, while taking your child’s experience seriously."
+      },
+      "no": {
+        "statement": "[Sint] Da jeg snakket om at ungen min skvatt av meg, så du bort et øyeblikk. Jeg vet at det kanskje ikke var noe, men det føltes som om selv du ikke ville se på det jeg hadde gjort.",
+        "response": "Jeg så bort mens du fortalte at barnet ditt skvatt til, og du fikk følelsen av at jeg ikke ville ta inn det som hadde skjedd. Unnskyld. Hvordan var det for deg da jeg så bort? Jeg vil høre hvordan det påvirket deg og avtale hvordan jeg kan svare tydeligere, samtidig som vi tar barnets opplevelse på alvor."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make adding to reported shame idiomatic. Retain self-regulation and clear boundaries rather than a promise never to react or flinch.",
+      "id": "dp_alliance-repair_case-carlos_04",
+      "order": 4,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry] When I got loud, you flinched, and then I felt like the dangerous guy in the room. I was already ashamed of scaring people; seeing you react like that made me want to quit talking.",
+        "response": "You saw me flinch and felt reduced to the dangerous person in the room. I am sorry that added to your shame. I need to manage my reaction and be clear about any boundaries, rather than leave you to read them from my face."
+      },
+      "no": {
+        "statement": "[Sint] Da jeg ble høylytt, skvatt du, og da følte jeg meg som den farlige fyren i rommet. Jeg skammet meg allerede over å skremme folk; da jeg så deg reagere sånn, fikk jeg lyst til å slutte å snakke.",
+        "response": "Du så at jeg skvatt og kjente deg redusert til den farlige personen i rommet. Jeg beklager at reaksjonen min forsterket skammen din. Jeg må ta ansvar for reaksjonen min og være tydelig på eventuelle grenser, fremfor å la deg prøve å lese dem i ansiktet mitt."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make relational repair and facing what happened ordinary Norwegian without implying that apology guarantees repair or removing responsibility.",
+      "id": "dp_alliance-repair_case-carlos_06",
+      "order": 6,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When you talk about repair with my son, I hear you saying I am a bad father. I know I need to face things, but if it starts with me being the villain, I shut down.",
+        "response": "I hear that talking about repair sounded like judging you as a bad father. I am sorry. Taking responsibility for what happened should not mean reducing you to that label. What do you need me to understand before we continue?"
+      },
+      "no": {
+        "statement": "[Anspent] Når du snakker om å gjøre det godt igjen overfor sønnen min, hører jeg at du sier at jeg er en dårlig far. Jeg vet at jeg må ta tak i det som har skjedd, men hvis det begynner med at jeg er skurken, stenger jeg ned.",
+        "response": "Jeg hører at praten om å gjøre det godt igjen hørtes ut som en dom om at du er en dårlig far. Unnskyld. Å ta ansvar for det som skjedde skal ikke bety å redusere deg til den merkelappen. Hva trenger du at jeg forstår før vi fortsetter?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Keep wanting to escape as the clients impression, not an established therapist intention; preserve direct discussion of actual safety concerns.",
+      "id": "dp_alliance-repair_case-carlos_07",
+      "order": 7,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wounded but sharp] You glanced at the door after I got angry, and I felt like you were checking an escape route.",
+        "response": "You saw me look at the door and felt I wanted to get away from you. I am sorry my glance left you with that. I can speak directly about what I am noticing and any safety concerns, rather than leave you to guess."
+      },
+      "no": {
+        "statement": "[Såret, men skarp] Du kikket mot døra etter at jeg ble sint, og jeg følte at du sjekket en fluktvei.",
+        "response": "Du så at jeg kikket mot døra, og det kjentes som om jeg ville komme meg bort fra deg. Jeg beklager at blikket mitt ga deg den opplevelsen. Jeg kan si direkte hva jeg merker, og om jeg er bekymret for sikkerheten, fremfor å la deg gjette."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Bringing up drinking need not have been a question. Acknowledge the actual reported communication without inventing a series of questions, and hear its impact first. Make having the case built idiomatic without implying an actual legal case. Preserve the clients feeling of being on trial.",
+      "id": "dp_alliance-repair_case-carlos_08",
+      "order": 8,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [
+        "substance_use"
+      ],
+      "en": {
+        "statement": "[Defensive] When you brought up drinking, you sounded exactly like my wife, like you already had the case built. I came in ready to be honest, and then I felt like I was on trial.",
+        "response": "What I said about drinking sounded like an accusation, and you felt on trial. I am sorry. I do not want to move on before hearing how that was for you. Can we first look at what I said or how I said it that gave you that impression?"
+      },
+      "no": {
+        "statement": "[Defensiv] Da du tok opp drikking, hørtes du akkurat ut som kona mi, som om du allerede hadde samlet argumentene mot meg. Jeg kom inn klar til å være ærlig, og så følte jeg at jeg stod tiltalt.",
+        "response": "Det jeg sa om drikking, hørtes ut som en anklage, og du kjente at du satt på tiltalebenken. Unnskyld. Jeg vil ikke gå videre før jeg har hørt hvordan det var for deg. Kan vi først se på hva jeg sa, eller hvordan jeg sa det, som ga deg den opplevelsen?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Keep where-I-come-from broad enough to include family/background, not only a physical place. Make pathology ordinary without inventing a diagnosis.",
+      "id": "dp_alliance-repair_case-carlos_10",
+      "order": 10,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] When you ask about my family, it feels like you are blaming where I come from. There are things that hurt me there, but there is pride there too, and I do not want you looking at it like a pathology.",
+        "response": "My questions left you feeling that I saw your background as something wrong, without hearing the pride in it too. I'm sorry. I want to understand what in my questions gave you that impression, and then agree with you on what is useful to explore. We can make room for both what matters to you and what hurt you there."
+      },
+      "no": {
+        "statement": "[Defensiv] Når du spør om familien min, føles det som om du legger skylden på bakgrunnen min. Det finnes ting der som skadet meg, men det finnes stolthet der også, og jeg vil ikke at du skal sykeliggjøre det.",
+        "response": "Spørsmålene mine fikk deg til å kjenne at jeg så på bakgrunnen din som noe galt, uten å høre stoltheten også. Unnskyld. Jeg vil forstå hva ved spørsmålene mine som ga deg det inntrykket, og så bli enig med deg om hva som er nyttig å utforske. Vi kan gi plass til både det som betyr noe for deg, og det som såret deg der."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make giving attention to the daughters explicitly reported fear and keeping her safety central concrete in Norwegian. Do not treat effort or the therapists praise as resolving the harm.",
+      "id": "dp_alliance-repair_case-carlos_12",
+      "order": 12,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low, tense] You said you could see how hard I was trying, then moved on. My daughter is still scared of my temper. It felt like you were letting me off because you didn't want trouble.",
+        "response": "I moved on after acknowledging your effort, and it felt as though I was letting you off. I am sorry. Your daughter’s fear still needs our attention; effort does not settle that. What do you need me to understand about how I responded before we agree how to keep her safety central?"
+      },
+      "no": {
+        "statement": "[Lavt, anspent] Du sa at du så hvor hardt jeg prøvde, og så gikk du videre. Datteren min er fortsatt redd for temperamentet mitt. Det føltes som du lot meg slippe fordi du ikke ville ha bråk.",
+        "response": "Jeg gikk videre etter å ha anerkjent innsatsen din, og det kjentes som om jeg lot deg slippe unna. Unnskyld. Vi må fortsatt ta frykten til datteren din på alvor; innsats alene løser ikke det. Hva trenger du at jeg forstår om måten jeg svarte på, før vi avtaler hvordan vi skal ivareta sikkerheten hennes?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "His side concerns his perspective rather than a spatial side or assigned share of chores. Preserve the clients feeling that her view disappears.",
+      "id": "dp_alliance-repair_case-nina_02",
+      "order": 2,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] When you asked about his side of chores, it felt like you took my ex's side. I know there are two perspectives, but I came here because mine keeps disappearing.",
+        "response": "When I asked for his perspective, yours felt lost again. I'm sorry. I can pause that question and give your experience more room. What had you needed me to hear when I turned to his side?"
+      },
+      "no": {
+        "statement": "[Unnskyldende] Da du spurte hvordan han så på husarbeidet, kjentes det som om du tok eksens side. Jeg vet at det finnes to perspektiver, men jeg kom hit fordi mitt stadig forsvinner.",
+        "response": "Da jeg spurte etter hans perspektiv, kjente du at ditt ble borte igjen. Unnskyld. Jeg kan la det spørsmålet ligge og gi opplevelsen din mer plass. Hva trengte du at jeg hørte da jeg gikk over til hans side?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Do not presuppose withheld information from a concern about a tired expression; invite the reported relational experience without asserting actual boredom.",
+      "id": "dp_alliance-repair_case-nina_03",
+      "order": 3,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] Sometimes when I talk about chores and the kids, I see you look tired and wonder if even you are sick of this.",
+        "response": "You notice tiredness in my face and wonder whether I am tired of hearing about your life. I am sorry my expression leaves you unsure. I can tell you what I am noticing rather than leave you to guess. How is it for you when I look tired?"
+      },
+      "no": {
+        "statement": "[Ambivalent] Noen ganger når jeg snakker om husarbeid og barna, ser jeg at du virker trøtt, og da lurer jeg på om selv du er lei av dette.",
+        "response": "Du ser trøtthet i ansiktet mitt og lurer på om jeg er lei av å høre om livet ditt. Jeg beklager at uttrykket mitt gjør deg usikker. Jeg kan si hva jeg legger merke til, fremfor å la deg gjette. Hvordan er det for deg når jeg ser trøtt ut?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make the blank-place image idiomatic without forcing a hidden wish or requiring a ready answer.",
+      "id": "dp_alliance-repair_case-nina_06",
+      "order": 6,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Lost] When you ask what I want, I feel abandoned, like I am supposed to know alone. I have spent years guessing what everyone else wants, so the question drops me into a blank place.",
+        "response": "My question left you feeling alone with something you do not yet know. I am sorry. We can take it more slowly and explore it together; you do not have to arrive with an answer."
+      },
+      "no": {
+        "statement": "[Fortapt] Når du spør hva jeg vil, føler jeg meg forlatt, som om jeg skal vite det alene. Jeg har brukt år på å gjette hva alle andre vil, så når du spør, blir det helt blankt for meg.",
+        "response": "Spørsmålet mitt fikk deg til å kjenne deg alene med noe du ennå ikke vet. Unnskyld. Vi kan ta det langsommere og utforske det sammen. Du trenger ikke ha et svar klart."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve the ongoing evening demands rather than narrowing them to one particular night. Make the kitchen/family/messages image understandable in Norwegian.",
+      "id": "dp_alliance-repair_case-nina_07",
+      "order": 7,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tired] When you suggested rest, it sounded like you do not understand my actual life. I went home thinking, She has no idea what the kitchen, the boys, my mother, and the messages look like by 9 p.m.",
+        "response": "I suggested rest without understanding what your evening actually involves. I am sorry. We can set that suggestion aside and look at the demands on you before deciding what is possible. What had I not understood about what your evenings are like?"
+      },
+      "no": {
+        "statement": "[Sliten] Da du foreslo hvile, hørtes det ut som om du ikke forstår livet mitt i praksis. Jeg gikk hjem og tenkte: Hun aner ikke hvordan det er med kjøkkenet, guttene, moren min og meldingene når klokka blir ni om kvelden.",
+        "response": "Jeg foreslo hvile uten å forstå hva kvelden din faktisk innebærer. Unnskyld. Vi kan legge det forslaget bort og se på kravene du møter, før vi bestemmer hva som er mulig. Hva hadde jeg ikke forstått om hvordan kveldene dine er?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Retain bitterhet as a valid contextual rendering of resentment, with bitter/slem as the clients feared character judgment. This item specifically trains receiving an objection to the therapists label; substituting a gentler label would change the task. Preserve the freedom not to accept the therapists word for the feeling. Prior language concern resolved editorially by close comparison, not by an obligatory rewrite.",
+      "id": "dp_alliance-repair_case-nina_08",
+      "order": 8,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] When you called it resentment, I felt like you had found something ugly in me. I know I complain about doing everything, but I do not want to be seen as bitter or mean.",
+        "response": "The word “resentment” made you feel I had found something ugly in you. I am sorry. You do not have to accept my label for your feeling. Would it help to set that word aside, or is there more about hearing it from me that you want me to understand first?"
+      },
+      "no": {
+        "statement": "[Skamfull] Da du kalte det bitterhet, følte jeg at du hadde funnet noe stygt i meg. Jeg vet at jeg klager over å gjøre alt, men jeg vil ikke bli sett som bitter eller slem.",
+        "response": "Ordet «bitterhet» fikk deg til å kjenne at jeg hadde funnet noe stygt i deg. Unnskyld. Du trenger ikke godta mitt ord for det du kjenner. Ville det hjelpe å legge det ordet til side, eller er det mer om hvordan det var å høre det fra meg som du vil at jeg skal forstå først?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make pausing with the experience natural, and retain receiving the missed-apology impact before treating it as another pattern to work on.",
+      "id": "dp_alliance-repair_case-nina_09",
+      "order": 9,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] I said sorry five times and you did not notice, so I felt invisible again. It is embarrassing to say, because I know you cannot catch everything, but it felt like the whole pattern was happening right in front of us.",
+        "response": "I missed the repeated apologies, and you felt invisible again. I'm sorry, and thank you for pointing it out. I want to pause with what it was like for you that I didn't notice, before turning it into another pattern to work on. What did you need me to hear then?"
+      },
+      "no": {
+        "statement": "[Unnskyldende] Jeg sa unnskyld fem ganger og du la ikke merke til det, så jeg følte meg usynlig igjen. Det er flaut å si, for jeg vet at du ikke kan få med deg alt, men det kjentes som om hele mønsteret skjedde rett foran oss.",
+        "response": "Jeg overså de gjentatte unnskyldningene, og du kjente deg usynlig igjen. Unnskyld, og takk for at du sier fra. Jeg vil høre hvordan det var for deg at jeg ikke la merke til det, før vi gjør det til enda et mønster å jobbe med. Hva trengte du at jeg hørte da?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Preserve considering the children first rather than imply every decision must be passed through them for approval.",
+      "id": "dp_alliance-repair_case-nina_10",
+      "order": 10,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Torn] When you focused on my ex, I felt like the kids disappeared from the room. I know he matters, but every choice I make goes through them first, and I felt like you missed that.",
+        "response": "I focused on your ex and missed how much every decision involves the children. I am sorry. We can bring them into the conversation now. What do you need me to understand about their place in the choices you are facing?"
+      },
+      "no": {
+        "statement": "[Ambivalent] Da du fokuserte på eksen min, føltes det som om barna forsvant ut av rommet. Jeg vet at han betyr noe, men i alle valg jeg tar, kommer hensynet til barna først, og jeg følte at du overså det.",
+        "response": "Jeg var opptatt av eksen din og overså hvor mye hvert valg handler om barna. Unnskyld. Vi kan gi dem plass i samtalen nå. Hva trenger du at jeg forstår om hvordan de inngår i valgene du står overfor?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make the therapist the speaker who owns using the phrase, rather than let an abstract phrase perform the act of seeing or missing the client. Preserve receiving the impact before broader identity exploration.",
+      "id": "dp_alliance-repair_case-nina_11",
+      "order": 11,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic, upset] You called me a 'natural carer.' I know you meant it kindly, but it's what everyone says before they ask for something. I felt tired just hearing it.",
+        "response": "I used a phrase that put you back in the role everyone relies on, instead of recognising how tired you are. I'm sorry. I want to hear who you are beyond what you give others. Can we start with what you needed me to recognise in that moment?"
+      },
+      "no": {
+        "statement": "[Unnskyldende, opprørt] Du kalte meg «en som naturlig tar vare på andre». Jeg vet du mente det godt, men det er det alle sier før de ber om noe. Jeg ble sliten bare av å høre det.",
+        "response": "Med den formuleringen satte jeg deg tilbake i rollen alle støtter seg på, i stedet for å se hvor sliten du er. Unnskyld. Jeg vil høre hvem du er utover det du gir andre. Kan vi begynne med hva du trengte at jeg skulle se i det øyeblikket?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve did-too-much as a thought about what she did, not an established identity as too much. Keep response/availability limits and support explicit.",
+      "id": "dp_alliance-repair_case-aisha_01",
+      "order": 1,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] When you did not reply to my message fast, I panicked and felt abandoned. I know you have other clients and a life, but in my body it was just, She is gone, I did too much.",
+        "response": "Thank you for telling me. Waiting for my reply felt like being left, and you thought you had asked too much. Let's be clear about when I can reply and what support is available when I cannot, rather than leave you guessing."
+      },
+      "no": {
+        "statement": "[Desperat] Da du ikke svarte raskt på meldingen min, fikk jeg panikk og følte meg forlatt. Jeg vet at du har andre klienter og et liv, men i kroppen min var det bare: Hun er borte, jeg gjorde for mye.",
+        "response": "Takk for at du sier fra. Å vente på svaret mitt kjentes som å bli forlatt, og du tenkte at du hadde bedt om for mye. La oss være tydelige på når jeg kan svare, og hvilken støtte som er tilgjengelig når jeg ikke kan, fremfor å la deg sitte og lure."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make dropped and there-has-to-be-a-clock idiomatic, preserving the clients experience of lost connection without treating the agreed ending time as a boundary violation.",
+      "id": "dp_alliance-repair_case-aisha_02",
+      "order": 2,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] When the session ended exactly on time, it felt like you dropped me. I know there has to be a clock, but the way it happened made me feel like the connection disappeared the second the hour was over.",
+        "response": "When we ended, you felt the connection disappear. I'm sorry the ending felt so abrupt. We need to keep the agreed time, and I can begin preparing the ending earlier so it isn't just the clock stopping us. Could we leave time to check how you are and agree on what support is available until we meet again?"
+      },
+      "no": {
+        "statement": "[Desperat] Da timen sluttet presis, føltes det som om du plutselig lot meg stå alene. Jeg vet at vi må passe tiden, men måten det skjedde på fikk det til å kjennes som om kontakten forsvant i samme sekund som timen var over.",
+        "response": "Da vi avsluttet, kjente du at kontakten forsvant. Jeg beklager at avslutningen kjentes så brå. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen tidligere, så det ikke bare er klokka som stopper oss. Kan vi sette av tid til å høre hvordan du har det, og bli enige om hvilken støtte som er tilgjengelig frem til vi møtes igjen?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve probably as uncertainty about email arrangements; do not invent an agreement to reply overnight.",
+      "id": "dp_alliance-repair_case-aisha_04",
+      "order": 4,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] I emailed you and did not hear back, and I spiraled all night. I kept checking my phone and telling myself I had ruined the therapy too, even though part of me knew you probably had rules about email.",
+        "response": "You waited for a reply and spent the night fearing you had ruined the therapy. I am sorry the wait was so painful. We need to be clear about when I can answer email and what support is available when I cannot. What did the silence mean to you that night?"
+      },
+      "no": {
+        "statement": "[Desperat] Jeg sendte deg en e-post og hørte ikke noe, og jeg ble mer og mer fortvilet utover natten. Jeg sjekket telefonen om og om igjen og sa til meg selv at jeg hadde ødelagt terapien også, selv om en del av meg visste at du antakelig har regler for e-post.",
+        "response": "Du ventet på et svar og var redd hele natten for at du hadde ødelagt terapien. Jeg beklager at ventingen var så vond. Vi trenger å være tydelige på når jeg kan svare på e-post, og hvilken støtte som er tilgjengelig når jeg ikke kan. Hva betydde stillheten for deg den natten?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make the observed widening of eyes natural. Keep responsibility for the therapists reaction and the urgent current injury/urge check in both examples.",
+      "id": "dp_alliance-repair_case-aisha_06",
+      "order": 6,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Ashamed] When I mentioned I'd been cutting this week, your eyes got wide and I felt like I scared you. Then I wanted to take care of you instead of telling you how bad it's been.",
+        "response": "My reaction made you feel you had to take care of me. I'm sorry; managing my reaction is my responsibility. I want to hear how bad it's been. Before we go on, is there an injury or an urge to cut that needs attention now?"
+      },
+      "no": {
+        "statement": "[Skamfull] Da jeg nevnte at jeg hadde kuttet meg denne uken, sperret du opp øynene, og jeg følte at jeg skremte deg. Så fikk jeg lyst til å ta vare på deg i stedet for å fortelle hvor vondt jeg har hatt det.",
+        "response": "Reaksjonen min fikk deg til å kjenne at du måtte ta vare på meg. Unnskyld; det er mitt ansvar å håndtere reaksjonen min. Jeg vil høre hvor vondt du har hatt det. Før vi fortsetter, er det en skade eller en trang til å kutte deg som trenger oppmerksomhet nå?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make what-version-is-recorded and clinical file natural Norwegian; preserve the clients uncertainty rather than claim an actual inaccurate record.",
+      "id": "dp_alliance-repair_case-aisha_07",
+      "order": 7,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Mistrustful] When you said you write notes, I wondered what version of me you are putting in there. I started imagining a file where I sound unstable, dramatic, or worse than I mean to be.",
+        "response": "You are worried that my notes will describe someone you do not recognize as yourself. Thank you for telling me. I can explain what I record and why, and hear where my understanding misses yours, rather than leave you guessing about it."
+      },
+      "no": {
+        "statement": "[Mistenksom] Da du sa at du skriver notater, lurte jeg på hvordan du beskriver meg der. Jeg begynte å se for meg en journal der jeg fremstår som ustabil, dramatisk eller verre enn jeg mener å være.",
+        "response": "Du er redd for at notatene mine skal beskrive en du ikke kjenner igjen som deg selv. Takk for at du sier fra. Jeg kan forklare hva jeg noterer og hvorfor, og høre hvor min forståelse ikke passer med din, fremfor å la deg gjette."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make adding a session ordinary scheduling language; retain the no, professional limits and realistic support plan.",
+      "id": "dp_alliance-repair_case-aisha_08",
+      "order": 8,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Desperate] When you said we could not add an extra session this week, it felt like rejection. I heard the scheduling limit, but underneath it I heard, Your need is too much for me.",
+        "response": "I cannot add a session this week, and my no left you feeling rejected, as though your need was too much. I am sorry. What was it like to hear that no from me? We can take time with that and agree together on support until we meet again."
+      },
+      "no": {
+        "statement": "[Desperat] Da du sa at vi ikke kunne legge inn en ekstra time denne uken, føltes det som avvisning. Jeg hørte at det handlet om timeplanen, men under det hørte jeg: Behovet ditt er for mye for meg.",
+        "response": "Jeg kan ikke sette opp en ekstra time denne uka, og nei-et mitt fikk deg til å kjenne deg avvist, som om behovet ditt var for mye. Unnskyld. Hvordan var det å få det svaret fra meg? Vi kan bruke tid på det og bli enige om støtte frem til vi møtes igjen."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make giving the holiday concern time and negotiating arrangements natural, without promising unlimited contact or changing the agreed time.",
+      "id": "dp_alliance-repair_case-aisha_12",
+      "order": 12,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tearful, accusing] You told me we'd talk about your holiday today. Then I had to bring it up. If I don't keep track, you just forget what matters to me.",
+        "response": "We'd agreed to talk about my holiday today, and I didn't make room for it until you brought it up. I'm sorry. You were left feeling you had to keep track of what matters. Let's give it time now and agree on the arrangements for the break. What was it like to have to raise it with me?"
+      },
+      "no": {
+        "statement": "[På gråten, anklagende] Du sa at vi skulle snakke om ferien din i dag. Så måtte jeg ta det opp. Hvis jeg ikke passer på, glemmer du bare det som betyr noe for meg.",
+        "response": "Vi hadde avtalt å snakke om ferien min i dag, og jeg ga det ikke plass før du tok det opp. Unnskyld. Du satt igjen med følelsen av at du måtte passe på det som betyr noe. La oss bruke tid på det nå og avtale hvordan vi skal håndtere feriepausen. Hvordan var det å måtte ta det opp med meg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make could-not-tell idiomatic while preserving uncertainty about relevance versus a compelled confession, and the right to pause detail questions.",
+      "id": "dp_alliance-repair_case-david_07",
+      "order": 7,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "sexual_boundary"
+      ],
+      "en": {
+        "statement": "[Controlled] When you asked for details about the affair, I felt judged and exposed. I could not tell whether the questions were helping the work or whether I was being made to confess.",
+        "response": "My questions left you feeling judged and unsure why I needed those details. I am sorry. We can pause them now. I can explain what I was trying to understand, and we can agree on what is relevant before asking for more."
+      },
+      "no": {
+        "statement": "[Kontrollert] Da du spurte om detaljer rundt affæren, følte jeg meg dømt og blottlagt. Jeg skjønte ikke om spørsmålene var til hjelp, eller om jeg ble presset til å tilstå.",
+        "response": "Spørsmålene mine fikk deg til å kjenne deg dømt og usikker på hvorfor jeg trengte de detaljene. Unnskyld. Vi kan stoppe dem nå. Jeg kan forklare hva jeg prøvde å forstå, og vi kan bli enige om hva som er relevant før jeg spør om mer."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Mess at home concerns relational difficulty rather than physical untidiness; retain the clients polished-version image and request not to be misunderstood.",
+      "id": "dp_alliance-repair_case-david_09",
+      "order": 9,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Dismissive] You seemed impressed by my career, and then I felt like you missed the mess at home. I get enough people admiring the polished version; I need you not to be fooled by it.",
+        "response": "My attention to your career left you feeling I had missed what was happening at home. I am sorry. We can put the career aside and talk about what the polished version hides. What do you most need me to understand?"
+      },
+      "no": {
+        "statement": "[Avvisende] Du virket imponert over karrieren min, og da følte jeg at du overså kaoset hjemme. Jeg får nok av folk som beundrer den polerte versjonen; jeg trenger at du ikke lar deg lure av den.",
+        "response": "Oppmerksomheten min på karrieren fikk deg til å kjenne at jeg hadde oversett det som skjedde hjemme. Unnskyld. Vi kan la karrieren ligge og snakke om det den polerte versjonen skjuler. Hva trenger du mest at jeg forstår?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Own using the dismissive label directly, rather than attribute the action to an abstract label. Keep willingness and room to consider whether continuing is worthwhile. Clarify the controlled/ stern stage direction while preserving the clients criticism of intellectualising as a label.",
+      "id": "dp_alliance-repair_case-david_11",
+      "order": 11,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled, stern] You described my explanation as 'intellectualising.' That's a convenient way to dismiss anything I say that doesn't fit your theory. Why should I continue?",
+        "response": "By using that label, I dismissed the explanation you were trying to give, and now you're questioning whether I will take you seriously. I'm sorry. I'd like to hear your explanation without putting a label on it, if you're willing. What would I need to understand for continuing here to feel worthwhile?"
+      },
+      "no": {
+        "statement": "[Behersket, med streng stemme] Du kalte forklaringen min «intellektualisering». Det er en bekvem måte å avvise alt jeg sier som ikke passer teorien din. Hvorfor skal jeg fortsette?",
+        "response": "Da jeg brukte den merkelappen, avviste jeg forklaringen du prøvde å gi, og nå tviler du på om jeg vil ta deg på alvor. Unnskyld. Jeg vil høre forklaringen din uten å sette en merkelapp på den, hvis du vil. Hva trenger jeg å forstå for at det skal kjennes verdt å fortsette her?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make emotionally touched explicit rather than risk reading it as physical touch. Preserve the clients concern about professional terms without depicting genuine therapist feeling itself as a boundary violation.",
+      "id": "dp_alliance-repair_case-david_12",
+      "order": 12,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Cold, uneasy] You said you were touched by me. That sounds personal. Am I paying to be someone you feel close to? I don't like not knowing the terms.",
+        "response": "My words blurred the professional frame for you and left you uneasy about what I'm asking of you. I'm sorry. You are not here to meet my emotional needs; keeping those boundaries is my responsibility. Can we talk about what felt unclear or uncomfortable, so the terms of our work are clear to you?"
+      },
+      "no": {
+        "statement": "[Kjølig, urolig] Du sa at du ble rørt av meg. Det høres personlig ut. Betaler jeg for å være en du føler deg nær? Jeg liker ikke å være usikker på vilkårene.",
+        "response": "Ordene mine gjorde den profesjonelle rammen uklar for deg og skapte uro om hva jeg ber deg om. Unnskyld. Du er ikke her for å dekke mine følelsesmessige behov; det er mitt ansvar å holde de grensene. Kan vi snakke om hva som ble uklart eller ubehagelig, så rammene for arbeidet vårt er tydelige for deg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make nothing-was-already-the-edge understandable as the reported limit, not literal geography. Preserve stopping the search for another feeling rather than reinterpret no feeling as concealed pain.",
+      "id": "dp_alliance-repair_case-marcus_01",
+      "order": 1,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Slow and flat] When I said I felt nothing, you kept asking what was under it, and I shut down. Nothing was already the edge; it felt like you wanted me to produce something else.",
+        "response": "You told me there was nothing, and I kept asking you to find something else. I am sorry. We can stop that search. I want to take what you actually experience seriously, including feeling nothing."
+      },
+      "no": {
+        "statement": "[Langsomt og flatt] Da jeg sa at jeg ikke følte noe, fortsatte du å spørre hva som lå under, og jeg stengte ned. Det å ikke kjenne noe var allerede grensen for det jeg klarte; det føltes som om du ville at jeg skulle få fram noe annet.",
+        "response": "Du fortalte at du ikke kjente noe, og jeg fortsatte å be deg finne noe annet. Unnskyld. Vi kan slutte å lete etter det nå. Jeg vil ta det du faktisk opplever på alvor, også at du ikke kjenner noe."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve probably rather than establish the therapists actual intention; keep the bodily impact, distance and agreement.",
+      "id": "dp_alliance-repair_case-marcus_02",
+      "order": 2,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Low voice] When you moved your chair closer, I felt trapped and on edge. I knew you probably meant it as warmth, but my body read it as someone taking up more space than I had agreed to.",
+        "response": "I moved closer without checking, and you felt trapped. I am sorry. I can move back now. Where would you like me to sit? I will ask before changing the distance again."
+      },
+      "no": {
+        "statement": "[Lav stemme] Da du flyttet stolen nærmere, følte jeg meg fanget og urolig. Jeg skjønte at du antakelig mente det som varme, men kroppen min leste det som at noen tok mer plass enn jeg hadde sagt ja til.",
+        "response": "Jeg flyttet meg nærmere uten å spørre, og du kjente deg fanget. Unnskyld. Jeg kan flytte meg tilbake nå. Hvor vil du at jeg skal sitte? Jeg vil spørre før jeg endrer avstanden igjen."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Giving up the room concerns orientation, not literally handing over a room. Do not imply he actually closed his eyes when he only reports being asked. Own the actual request and reported alert response rather than assume he closed his eyes or lost orientation. Leave stopping available instead of requiring immediate continuation with eyes open.",
+      "id": "dp_alliance-repair_case-marcus_04",
+      "order": 4,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Tense] When you asked me to close my eyes, my body went on alert. I know it was supposed to help me focus, but for me it felt like giving up the room.",
+        "response": "My request to close your eyes put your body on alert. I am sorry I had not understood how it felt for you. You can keep your eyes open, and we can stop the exercise. If you want to try focusing, we can find a way that lets you stay aware of the room."
+      },
+      "no": {
+        "statement": "[Anspent] Da du ba meg lukke øynene, gikk kroppen min i alarm. Jeg vet det skulle hjelpe meg å fokusere, men for meg kjentes det som å gi fra meg oversikten over rommet.",
+        "response": "Da jeg ba deg lukke øynene, gikk kroppen din i alarm. Jeg beklager at jeg ikke forsto hvordan det kjentes for deg. Du kan holde øynene åpne, og vi kan stoppe øvelsen. Hvis du vil prøve å fokusere, kan vi finne en måte som lar deg beholde oversikten over rommet."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Keep uncertainty about the therapists expression and make minimising the account of violence clear; do not imply the client is responsible for regulating the therapist.",
+      "id": "dp_alliance-repair_case-marcus_06",
+      "order": 6,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "violence"
+      ],
+      "en": {
+        "statement": "[Low voice] When I mentioned the violence at home, your face changed. Maybe I read it wrong, but it looked uncomfortable, and then I felt like I had to make it smaller so you could handle it.",
+        "response": "You saw my face change and felt you had to make the violence sound less serious. I am sorry. I need to take responsibility for my reactions; that is not your job. How did that moment affect your trust in me?"
+      },
+      "no": {
+        "statement": "[Lav stemme] Da jeg nevnte volden hjemme, forandret ansiktet ditt seg. Kanskje jeg tolket det feil, men du så utilpass ut, og da føltes det som om jeg måtte få det til å høres mindre alvorlig ut, så du kunne tåle å høre det.",
+        "response": "Du så at ansiktet mitt endret seg og følte at du måtte få volden til å høres mindre alvorlig ut. Unnskyld. Jeg må ta ansvar for reaksjonene mine. Det er ikke din jobb. Hvordan påvirket det øyeblikket tilliten din til meg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Respect the actual no without implying it was unclear or had to be stronger. Retain stopping the topic now.",
+      "id": "dp_alliance-repair_case-marcus_07",
+      "order": 7,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Guarded] I said I did not want to talk about nightmares, and you asked one more question anyway. It was only one question, but it made my no feel weak in here.",
+        "response": "You said no, and I asked another question anyway. I am sorry. I will stop that topic now. You do not have to say no more strongly for me to respect it."
+      },
+      "no": {
+        "statement": "[På vakt] Jeg sa at jeg ikke ville snakke om marerittene, og du stilte likevel ett spørsmål til. Det var bare ett spørsmål, men det gjorde at nei-et mitt kjentes svakt her inne.",
+        "response": "Du sa nei, og jeg stilte enda et spørsmål likevel. Unnskyld. Jeg stopper det temaet nå. Du trenger ikke si nei kraftigere for at jeg skal respektere det."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "The report does not establish whether seating was previously discussed. Own the actual position and reported impact without inventing a missed seating check. Offer a concrete change and clear route out.",
+      "id": "dp_alliance-repair_case-marcus_08",
+      "order": 8,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hypervigilant] You sat between me and the door, and I could not hear anything else. I kept nodding, but I was tracking the route out the whole time.",
+        "response": "I sat between you and the door, and you could not focus on anything else. I am sorry that made it so difficult to stay with our conversation. We can change it now. Where would you like me to sit so the way out stays clear?"
+      },
+      "no": {
+        "statement": "[Hyperårvåken] Du satt mellom meg og døra, og jeg klarte ikke å høre noe annet. Jeg nikket, men hele tiden fulgte jeg med på veien ut.",
+        "response": "Jeg satt mellom deg og døra, og du klarte ikke rette oppmerksomheten mot noe annet. Jeg beklager at det gjorde det så vanskelig å følge samtalen. Vi kan endre det nå. Hvor vil du at jeg skal sitte, så veien ut er fri?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make too-clean reassurance natural Norwegian while preserving the clients objection; keep the response from deciding how safe the room feels to him.",
+      "id": "dp_alliance-repair_case-marcus_09",
+      "order": 9,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Stern] When you say, You are safe here, I feel like you do not know what safe means. It sounds too clean, like a phrase from a room where nothing bad has ever happened.",
+        "response": "I said \"safe here\" as if I could decide how the room feels to you. I am sorry. I can ask what helps you feel less on guard instead of telling you that you are safe. What do I need to understand about this room right now?"
+      },
+      "no": {
+        "statement": "[Streng] Når du sier «du er trygg her», føles det som om du ikke vet hva trygg betyr. Det høres for pent og enkelt ut, som noe man sier i et rom der det aldri har skjedd noe vondt.",
+        "response": "Jeg sa «trygg her» som om jeg kunne bestemme hvordan rommet kjennes for deg. Unnskyld. Jeg kan spørre hva som hjelper deg å være mindre på vakt, i stedet for å fortelle deg at du er trygg. Hva trenger jeg å forstå om dette rommet akkurat nå?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Make hearing his current life idiomatic and avoid adding a count of foster homes; preserve asking before returning to the history.",
+      "id": "dp_alliance-repair_case-marcus_10",
+      "order": 10,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Flat] You ask about foster care almost every session, and after a while it feels like digging. I start wondering whether you are listening to me now, or only looking for the old story underneath everything.",
+        "response": "I kept returning to foster care when you wanted me to hear your life now. I am sorry. We can leave that history aside. I will ask before returning to it, and I want to hear what matters to you today."
+      },
+      "no": {
+        "statement": "[Flatt] Du spør om fosterhjem nesten hver time, og etter hvert kjennes det som graving. Jeg begynner å lure på om du hører på meg nå, eller bare leter etter den gamle historien under alt.",
+        "response": "Jeg har stadig vendt tilbake til tiden i fosterhjem, mens du ville snakke om livet ditt nå. Unnskyld. Vi kan la den historien ligge. Jeg vil spørre før vi går tilbake til den, og jeg vil høre hva som betyr noe for deg i dag."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Asking whether a memory is clearer is not necessarily asking for more detail. Own the actual reported response and hear the adverse impact before deciding on further work; do not repeat it now.",
+      "id": "dp_alliance-repair_case-marcus_11",
+      "order": 11,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Flat, angry] I told you I hadn't slept after last time. You asked whether the memory was clearer. You didn't hear me. I'm not doing that again.",
+        "response": "You told me you had not slept after our last session, and I asked whether the memory was clearer instead of hearing how you had been affected. I am sorry. We will not repeat that work now. I want to understand its impact and agree with you on what feels manageable before we decide how to proceed."
+      },
+      "no": {
+        "statement": "[Flatt, sint] Jeg sa at jeg ikke hadde sovet etter sist. Du spurte om minnet var tydeligere. Du hørte meg ikke. Jeg gjør ikke det igjen.",
+        "response": "Du fortalte at du ikke hadde sovet etter forrige time, og jeg spurte om minnet var tydeligere i stedet for å høre hvordan det hadde påvirket deg. Unnskyld. Vi gjentar ikke det arbeidet nå. Jeg vil forstå virkningen og bli enig med deg om hva som er håndterlig før vi bestemmer hvordan vi går videre."
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-alliance-repair",
+      "reviewFocus": "Preserve guarded delivery and make positive spin ordinary client-facing Norwegian. Do not require a positive account of coming home.",
+      "id": "dp_alliance-repair_case-marcus_12",
+      "order": 12,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Guarded, voice low] You said 'at least you came home.' That's what everyone says. I thought I wouldn't have to hear it here.",
+        "response": "I used a phrase you've heard from other people, and it sounded dismissive here too. I'm sorry. I want to hear what coming home has actually been like for you, without asking you to put a positive spin on it. What was it like to hear those words from me?"
+      },
+      "no": {
+        "statement": "[På vakt, lav stemme] Du sa «du kom i det minste hjem». Det sier alle. Jeg trodde jeg skulle slippe å høre det her.",
+        "response": "Jeg brukte en formulering du har hørt fra andre, og den kjentes avvisende her også. Unnskyld. Jeg vil høre hvordan det faktisk har vært å komme hjem, uten at du skal måtte se positivt på det. Hvordan var det å høre de ordene fra meg?"
       }
     },
     {
@@ -40292,7 +41694,7 @@
                 "response": "Thank you for telling me. Not finding the words leaves you wondering whether you're getting this wrong here. What do you imagine I'm expecting from you in those pauses? You don't have to find an answer right away."
               },
               "no": {
-                "statement": "[Stille] Når jeg fryser og sier at jeg ikke vet, blir jeg redd for at jeg gjør terapi feil og kaster bort timen.",
+                "statement": "[Stille] Når jeg låser meg og sier at jeg ikke vet, blir jeg redd for at jeg gjør noe feil i terapien og kaster bort timen.",
                 "response": "Takk for at du sier fra. Når du ikke finner ordene, blir du usikker på om du gjør dette feil her. Hva forestiller du deg at jeg forventer av deg i de pausene? Du trenger ikke finne et svar med en gang."
               }
             },
@@ -40306,11 +41708,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Hesitant] When I went quiet, you said I seemed calm, but I was panicking. I was counting the seconds, trying not to look weird, and then I felt like you could not see what was actually happening.",
-                "response": "I called you calm when you were panicking, and you felt unseen. I am sorry. I will check with you rather than assume what your quiet means. What do you need me to understand about that moment?"
+                "response": "I said you seemed calm when you were panicking, and you felt unseen. I am sorry. I will check with you rather than assume what your quiet means. What do you need me to understand about that moment?"
               },
               "no": {
                 "statement": "[Nølende] Da jeg ble stille, sa du at jeg virket rolig, men jeg hadde panikk. Jeg telte sekundene, prøvde å ikke se rar ut, og så føltes det som om du ikke kunne se hva som faktisk skjedde.",
-                "response": "Jeg kalte deg rolig mens du hadde panikk, og du følte deg oversett. Unnskyld. Jeg vil spørre deg fremfor å anta hva stillheten betyr. Hva trenger du at jeg forstår om det øyeblikket?"
+                "response": "Jeg sa at du virket rolig mens du hadde panikk, og du følte deg oversett. Unnskyld. Jeg vil spørre deg fremfor å anta hva stillheten betyr. Hva trenger du at jeg forstår om det øyeblikket?"
               }
             },
             {
@@ -40372,7 +41774,7 @@
                 "response": "My question left you feeling alone with something you do not yet know. I am sorry. We can take it more slowly and explore it together; you do not have to arrive with an answer."
               },
               "no": {
-                "statement": "[Fortapt] Når du spør hva jeg vil, føler jeg meg forlatt, som om jeg skal vite det alene. Jeg har brukt år på å gjette hva alle andre vil, så spørsmålet slipper meg ned i et blankt sted.",
+                "statement": "[Fortapt] Når du spør hva jeg vil, føler jeg meg forlatt, som om jeg skal vite det alene. Jeg har brukt år på å gjette hva alle andre vil, så når du spør, blir det helt blankt for meg.",
                 "response": "Spørsmålet mitt fikk deg til å kjenne deg alene med noe du ennå ikke vet. Unnskyld. Vi kan ta det langsommere og utforske det sammen. Du trenger ikke ha et svar klart."
               }
             },
@@ -40386,11 +41788,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Apologetic, upset] You called me a 'natural carer.' I know you meant it kindly, but it's what everyone says before they ask for something. I felt tired just hearing it.",
-                "response": "That phrase put you back in the role everyone relies on, instead of seeing how tired you are. I'm sorry. I want to hear who you are beyond what you give others. Can we start with what you needed me to recognise in that moment?"
+                "response": "I used a phrase that put you back in the role everyone relies on, instead of recognising how tired you are. I'm sorry. I want to hear who you are beyond what you give others. Can we start with what you needed me to recognise in that moment?"
               },
               "no": {
                 "statement": "[Unnskyldende, opprørt] Du kalte meg «en som naturlig tar vare på andre». Jeg vet du mente det godt, men det er det alle sier før de ber om noe. Jeg ble sliten bare av å høre det.",
-                "response": "Den formuleringen satte deg tilbake i rollen som alle støtter seg på, fremfor å se hvor sliten du er. Unnskyld. Jeg vil høre hvem du er utover det du gir andre. Kan vi begynne med hva du trengte at jeg skulle se i det øyeblikket?"
+                "response": "Med den formuleringen satte jeg deg tilbake i rollen alle støtter seg på, i stedet for å se hvor sliten du er. Unnskyld. Jeg vil høre hvem du er utover det du gir andre. Kan vi begynne med hva du trengte at jeg skulle se i det øyeblikket?"
               }
             }
           ]
@@ -40418,7 +41820,7 @@
                 "response": "You told me there was nothing, and I kept asking you to find something else. I am sorry. We can stop that search. I want to take what you actually experience seriously, including feeling nothing."
               },
               "no": {
-                "statement": "[Langsomt og flatt] Da jeg sa at jeg ikke følte noe, fortsatte du å spørre hva som lå under, og jeg stengte ned. Ingenting var allerede kanten; det føltes som om du ville at jeg skulle produsere noe annet.",
+                "statement": "[Langsomt og flatt] Da jeg sa at jeg ikke følte noe, fortsatte du å spørre hva som lå under, og jeg stengte ned. Det å ikke kjenne noe var allerede grensen for det jeg klarte; det føltes som om du ville at jeg skulle få fram noe annet.",
                 "response": "Du fortalte at du ikke kjente noe, og jeg fortsatte å be deg finne noe annet. Unnskyld. Vi kan slutte å lete etter det nå. Jeg vil ta det du faktisk opplever på alvor, også at du ikke kjenner noe."
               }
             },
@@ -40437,7 +41839,7 @@
                 "response": "You saw my face change and felt you had to make the violence sound less serious. I am sorry. I need to take responsibility for my reactions; that is not your job. How did that moment affect your trust in me?"
               },
               "no": {
-                "statement": "[Lav stemme] Da jeg nevnte volden hjemme, forandret ansiktet ditt seg. Kanskje jeg leste det feil, men det så ukomfortabelt ut, og da følte jeg at jeg måtte gjøre det mindre så du kunne tåle det.",
+                "statement": "[Lav stemme] Da jeg nevnte volden hjemme, forandret ansiktet ditt seg. Kanskje jeg tolket det feil, men du så utilpass ut, og da føltes det som om jeg måtte få det til å høres mindre alvorlig ut, så du kunne tåle å høre det.",
                 "response": "Du så at ansiktet mitt endret seg og følte at du måtte få volden til å høres mindre alvorlig ut. Unnskyld. Jeg må ta ansvar for reaksjonene mine. Det er ikke din jobb. Hvordan påvirket det øyeblikket tilliten din til meg?"
               }
             },
@@ -40453,11 +41855,11 @@
               ],
               "en": {
                 "statement": "[Flat, angry] I told you I hadn't slept after last time. You asked whether the memory was clearer. You didn't hear me. I'm not doing that again.",
-                "response": "You told me the work had cost you sleep, and I responded as though getting more detail mattered more. I'm sorry. We won't repeat that work now. I want to understand how you were affected and agree with you on what feels manageable before we decide how to proceed."
+                "response": "You told me you had not slept after our last session, and I asked whether the memory was clearer instead of hearing how you had been affected. I am sorry. We will not repeat that work now. I want to understand its impact and agree with you on what feels manageable before we decide how to proceed."
               },
               "no": {
                 "statement": "[Flatt, sint] Jeg sa at jeg ikke hadde sovet etter sist. Du spurte om minnet var tydeligere. Du hørte meg ikke. Jeg gjør ikke det igjen.",
-                "response": "Du fortalte at arbeidet hadde kostet deg søvn, og jeg svarte som om flere detaljer var viktigere. Unnskyld. Vi gjentar ikke det arbeidet nå. Jeg vil forstå hvordan du ble påvirket, og bli enig med deg om hva som er håndterlig før vi bestemmer hvordan vi går videre."
+                "response": "Du fortalte at du ikke hadde sovet etter forrige time, og jeg spurte om minnet var tydeligere i stedet for å høre hvordan det hadde påvirket deg. Unnskyld. Vi gjentar ikke det arbeidet nå. Jeg vil forstå virkningen og bli enig med deg om hva som er håndterlig før vi bestemmer hvordan vi går videre."
               }
             }
           ]

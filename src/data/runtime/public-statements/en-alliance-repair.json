@@ -3,7 +3,7 @@
     {
       "id": "dp_alliance-repair_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -15,7 +15,7 @@
     {
       "id": "dp_alliance-repair_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -27,7 +27,7 @@
     {
       "id": "dp_alliance-repair_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -39,7 +39,7 @@
     {
       "id": "dp_alliance-repair_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -51,7 +51,7 @@
     {
       "id": "dp_alliance-repair_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -63,19 +63,19 @@
     {
       "id": "dp_alliance-repair_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Hurt] When you asked whether I had thought about dating again, it felt like you wanted me to move on already.",
-      "suggestion": "My question about dating made you feel rushed past the grief. I am sorry. We can set that question aside. What do you need me to understand about where you are now?"
+      "suggestion": "My question about dating made you feel rushed to move on before you were ready. I am sorry. We can set that question aside. What do you need me to understand about where you are now?"
     },
     {
       "id": "dp_alliance-repair_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -87,7 +87,7 @@
     {
       "id": "dp_alliance-repair_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -99,7 +99,7 @@
     {
       "id": "dp_alliance-repair_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -111,19 +111,19 @@
     {
       "id": "dp_alliance-repair_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Softly] When you look down at your notes while I talk about him, I feel like you leave for a second.",
-      "suggestion": "My note-taking pulled my eyes away at a tender moment, and I am sorry it felt like I left. Would it help if I asked before writing, or paused the writing when you are in the most painful parts?"
+      "suggestion": "When I look down at my notes, you feel I leave you for a moment. I am sorry. Would it help if I paused looking at them while you talk about him, or checked with you before writing?"
     },
     {
       "id": "dp_alliance-repair_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -135,7 +135,7 @@
     {
       "id": "dp_alliance-repair_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -149,19 +149,19 @@
     {
       "id": "dp_alliance-repair_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Wounded but sharp] When you said I sounded hurt, it felt like you were calling me weak. I know hurt is probably your therapy word, but in my head it sounded like you were stripping away the part of me that can handle things.",
-      "suggestion": "My word \"hurt\" sounded as though I was calling you weak and taking your strength away. I am sorry. I want to hear how you would describe it, without putting my words on you."
+      "suggestion": "My word \"hurt\" sounded as though I was calling you weak and taking your strength away. I am sorry. I want to hear how you would describe it, in your own words."
     },
     {
       "id": "dp_alliance-repair_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -173,7 +173,7 @@
     {
       "id": "dp_alliance-repair_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -185,7 +185,7 @@
     {
       "id": "dp_alliance-repair_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -197,7 +197,7 @@
     {
       "id": "dp_alliance-repair_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -209,31 +209,31 @@
     {
       "id": "dp_alliance-repair_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Tense] You did not challenge me when I got loud, and now I wonder if you are scared of me.",
-      "suggestion": "I hear that my silence left you unsure whether I was afraid of you. I am sorry I left you guessing. I can be more direct about what I am noticing and when we need a pause. How would that be for you?"
+      "suggestion": "I did not challenge you when your voice got louder, and now you wonder whether I am afraid of you. I am sorry I left you guessing. What was it like for you that I did not challenge you? I can tell you honestly what is happening for me; we can then agree how I can respond more clearly."
     },
     {
       "id": "dp_alliance-repair_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed] When I mentioned drinking, your face changed for a second. Maybe I am reading into it, but I felt judged, like you had just put me in the bad husband category.",
-      "suggestion": "You noticed my face change and felt judged as a husband. I am sorry my expression left you with that. I want to understand the drinking and its effect on your life without reducing you to a label. What did that moment make harder to tell me?"
+      "suggestion": "You noticed my face change and felt judged as a husband. I am sorry my expression left you with that. I want to understand the drinking and its effect on your life without reducing you to a label. Is there more about that moment you want me to understand before we talk further about the drinking?"
     },
     {
       "id": "dp_alliance-repair_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -245,7 +245,7 @@
     {
       "id": "dp_alliance-repair_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -257,7 +257,7 @@
     {
       "id": "dp_alliance-repair_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -269,7 +269,7 @@
     {
       "id": "dp_alliance-repair_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -281,7 +281,7 @@
     {
       "id": "dp_alliance-repair_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -295,7 +295,7 @@
     {
       "id": "dp_alliance-repair_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -307,7 +307,7 @@
     {
       "id": "dp_alliance-repair_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -319,7 +319,7 @@
     {
       "id": "dp_alliance-repair_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -331,7 +331,7 @@
     {
       "id": "dp_alliance-repair_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -343,7 +343,7 @@
     {
       "id": "dp_alliance-repair_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -355,19 +355,19 @@
     {
       "id": "dp_alliance-repair_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] When I went quiet, you said I seemed calm, but I was panicking. I was counting the seconds, trying not to look weird, and then I felt like you could not see what was actually happening.",
-      "suggestion": "I called you calm when you were panicking, and you felt unseen. I am sorry. I will check with you rather than assume what your quiet means. What do you need me to understand about that moment?"
+      "suggestion": "I said you seemed calm when you were panicking, and you felt unseen. I am sorry. I will check with you rather than assume what your quiet means. What do you need me to understand about that moment?"
     },
     {
       "id": "dp_alliance-repair_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -379,7 +379,7 @@
     {
       "id": "dp_alliance-repair_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -391,19 +391,19 @@
     {
       "id": "dp_alliance-repair_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Fearful] When you asked me to look at you while I talked, I felt exposed, like I was being inspected. I know eye contact is supposed to be connection, but for me it made the words disappear.",
-      "suggestion": "Asking for eye contact made the moment too exposing, and I am sorry I treated connection as if it had to look one way. Where would it feel safer for your eyes to rest while we talk?"
+      "suggestion": "I asked you to look at me, and you felt inspected and lost the words. I am sorry. We can talk without eye contact. Where would it feel more comfortable to look while we talk?"
     },
     {
       "id": "dp_alliance-repair_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -415,7 +415,7 @@
     {
       "id": "dp_alliance-repair_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -427,7 +427,7 @@
     {
       "id": "dp_alliance-repair_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-14-v34",
+      "revision": "2026-12-15-v35",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v34",
+  "revision": "2026-12-15-v35",
   "title": "David · An ordinary evening",
   "orientation": "Linked moments about being valued without an exceptional performance. Corrections and a practical direction can be legitimate choices. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -144,7 +144,7 @@
         "own_impact",
         "legacy_matrix_item"
       ],
-      "bridge": "David recalls a task mismatch in an earlier therapy conversation.",
+      "bridge": "David recalls that his request for practical help was missed.",
       "prompt": "Acknowledge missing his request and negotiate direction.",
       "text": "[Dismissive] When I asked for strategy, you kept returning to feelings, and I felt ignored. I came in asking for something I could actually do, and it felt like you kept taking the tool out of my hand.",
       "suggestion": "You asked for something practical, and I kept taking us back to feelings. I'm sorry I didn't respond to your request. Before choosing another task, I'd like us to agree on what you need from this work, including a concrete step you could try. Is there more about feeling ignored by me that you want me to hear first?"
