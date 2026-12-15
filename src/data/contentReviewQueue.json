@@ -81,6 +81,16 @@
   },
   {
     "priority": "critical",
+    "id": "dp_closing-after-emotional-work_case-aisha_10",
+    "skillId": "closing-after-emotional-work",
+    "caseId": "case-aisha",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "self_harm"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_consolidating-emotional-change_case-carlos_02",
     "skillId": "consolidating-emotional-change",
     "caseId": "case-carlos",

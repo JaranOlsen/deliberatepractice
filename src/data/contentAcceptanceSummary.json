@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T00:42:09.006Z",
-  "revision": "2026-12-15-v36",
+  "generatedAt": "2026-12-15T01:18:56.120Z",
+  "revision": "2026-12-15-v37",
   "status": {
     "totalItems": 2856,
     "translatedCount": 2856,
@@ -11,7 +11,7 @@
     "duplicateStatementCount": 0,
     "skillPurityWarningCount": 0,
     "editorialReviewHintCount": 120,
-    "reviewQueueCount": 59,
+    "reviewQueueCount": 60,
     "qaClean": false
   },
   "artifacts": {

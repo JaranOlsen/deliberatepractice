@@ -15,6 +15,12 @@ export function currentCoherenceContent({practice = BASE_PRACTICE, overrides = L
   formulations = CASE_FORMULATION_TRANSLATIONS, translations = STATEMENT_TRANSLATIONS,
   paths = MASTERY_EXERCISES, feedback = SKILL_FEEDBACK, anchors = AI_ANCHORS} = {}) {
   const current = new Map();
+  // Match runtime's shared case fallback when a skill has no own translation.
+  const sharedNoProfiles = {};
+  for (const id of Object.keys(practice)) for (const [caseId, profile] of Object.entries(overrides.no[id]?.cases ?? {})) {
+    sharedNoProfiles[caseId] ??= profile;
+  }
+  const noProfile = (id, caseId) => overrides.no[id]?.cases?.[caseId] ?? sharedNoProfiles[caseId];
   const add = (kind, id, payload) => {
     const key = `${kind}:${id}`;
     if (current.has(key)) throw Error(`Duplicate coherence unit: ${key}`);
@@ -27,7 +33,7 @@ export function currentCoherenceContent({practice = BASE_PRACTICE, overrides = L
       const levels = [...new Set(statements.map(row => row.difficultyTier))];
       for (const level of levels) add('bank', `${id}:${caseId}:${level}`, {
         guidance: current.get(`guidance:${id}`), profile,
-        noProfile: overrides.no[id]?.cases?.[caseId], noFormulation: formulations.no?.[caseId],
+        noProfile: noProfile(id, caseId), noFormulation: formulations.no?.[caseId],
         statements: statements.filter(row => row.difficultyTier === level).map(({revision, reviewStatus, ...row}) => ({
           ...row, no: translations.no[row.id]
         }))
@@ -38,7 +44,7 @@ export function currentCoherenceContent({practice = BASE_PRACTICE, overrides = L
     const skills = [...new Set(scenes.map(scene => scene.skillId))];
     const profiles = Object.fromEntries(skills.map(id => {
       const {statements, ...profile} = practice[id].cases[path.caseId];
-      return [id, {profile, noProfile: overrides.no[id]?.cases?.[path.caseId], noFormulation: formulations.no?.[path.caseId]}];
+      return [id, {profile, noProfile: noProfile(id, path.caseId), noFormulation: formulations.no?.[path.caseId]}];
     }));
     add('mastery', path.id, {path, scenes, profiles,
       guidance: Object.fromEntries(skills.map(id => [id, current.get(`guidance:${id}`)]))});

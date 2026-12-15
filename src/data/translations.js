@@ -5217,31 +5217,31 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Barna under ruinene vekker gru og en kald kvalme i deg. Jeg kan bli hos deg med den gruen, mens vi samtidig holder kontakt med rommet her og nå."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_03": {
-      "text": "[Langsomt og flatt] Jeg kjenner ingenting og alt på én gang, og det skremmer meg. Når minnet kommer nær, blir brystet hult og så plutselig altfor fullt, som om bryteren er ødelagt.",
-      "suggestion": "Å kjenne seg både nummen og overveldet er skremmende. Jeg er her med deg. Vi kan stoppe opp med det du kjenner nå, uten at du trenger å fortelle hele minnet."
+      "text": "[Langsomt og flatt] Nummen. Så altfor mye. Skjønner ikke hvordan begge deler kan skje. Det skremmer meg.",
+      "suggestion": "Å kjenne seg både nummen og overveldet er skremmende. Jeg er her med deg. Vi kan stoppe opp; du trenger ikke forklare alt."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_04": {
-      "text": "[Langsomt og flatt] Jeg vil lukke meg før rommet begynner å kjennes uvirkelig. Kantene på veggene er allerede i ferd med å bli uklare, og jeg er redd jeg ikke vet hvor jeg er hvis jeg fortsetter å snakke.",
+      "text": "[Langsomt og flatt] Rommet blir uvirkelig. Kantene på veggene er uklare. Jeg er redd jeg ikke vet hvor jeg er hvis jeg fortsetter å snakke.",
       "suggestion": "Rommet begynner å kjennes uvirkelig, og du er redd for å miste oversikten over hvor du er. Vi kan slutte å snakke om minnet. Jeg er her. Hvis du kan, se deg rundt sammen med meg og legg merke til noe i rommet."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_05": {
-      "text": "[Skjelvende] Hendene mine begynner å skjelve når jeg prøver å si bare én bit av det som skjedde. Historien ligger fortsatt bak tennene, men hendene mine forteller deg allerede at den er for nær.",
-      "suggestion": "Hendene dine forteller oss allerede at historien er for nær. Jeg kan bli hos deg mens du skjelver, uten at du trenger å si mer ennå."
+      "text": "[Skjelvende] Klarer ikke si hva som skjedde. Hendene begynner å skjelve før jeg får frem et ord.",
+      "suggestion": "Jeg ser at du skjelver. Vi kan stoppe fortellingen her; du trenger ikke få frem ordene."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_06": {
       "text": "[Lav stemme] Når jeg kommer hjem og det er stille, lander vekten på brystet som en dør som lukkes.",
       "suggestion": "Når du beskriver den stillheten, hører jeg hvor tung den kjennes. Jeg er her med deg nå. Vi kan bli her et øyeblikk uten å be deg si mer."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_07": {
-      "text": "[Flatt] Etter en folkemengde summer huden som om jeg fortsatt er på vakt. Jeg kan være hjemme med døren låst og fortsatt kjenne hver skulder fra toget stryke forbi meg.",
+      "text": "[Flatt] Etter toget kan jeg låse døren hjemme og fortsatt kjenne folk stryke forbi. Klarer ikke slå av.",
       "suggestion": "Folkemengden er borte, men huden kjennes fortsatt som om den er på vakt. Jeg kan bli hos deg med den summingen, uten å kreve at den skal stoppe."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_08": {
-      "text": "[Hyperårvåken] Jeg er redd for at hvis jeg lar meg kjenne det, så sluker hele greia meg. Jeg klarer fakta, men følelser gjør at rommet, fortiden og kroppen min virker som de faller sammen til ett sted.",
-      "suggestion": "Den muligheten kjennes skremmende. Vi trenger ikke hente minnene nærmere. Jeg er her med deg, og vi kan stoppe opp eller se oss rundt i rommet sammen."
+      "text": "[Hyperårvåken] Jeg klarer fakta. Når jeg kjenner på det, forsvinner rommet her. Da er jeg tilbake der.",
+      "suggestion": "Vi kan stoppe fortellingen. Jeg er her. Hvis det hjelper, kan du se deg rundt i rommet sammen med meg."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_09": {
-      "text": "[Langsomt og flatt] Jeg vil forsvinne når minnene presser seg på og rommet slutter å kjennes virkelig. Det er ikke at jeg vil dø i det sekundet; jeg vil bare ikke befinne meg noe sted minnene kan finne meg.",
+      "text": "[Langsomt og flatt] Rommet kjennes ikke virkelig. Vil forsvinne når minnene presser på. Ikke dø. Bare være et sted de ikke får tak i meg.",
       "suggestion": "Du trenger ikke fortelle mer om minnene. Jeg er her med deg. Hvis du kan, se deg rundt og legg merke til én ting i rommet. Vi kan undersøke om det hjelper."
     },
     "dp_staying-in-contact-intense-affect_case-marcus_10": {

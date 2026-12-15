@@ -4033,31 +4033,31 @@ export const STATEMENT_SETS = {
         "suggestion": "Those children under rubble bring horror and a sick coldness through you. I can bear looking at that horror with you, while the present stays close enough."
       },
       {
-        "text": "[Slow and flat] I feel nothing and everything at once, and it scares me. When the memory gets close, my chest goes hollow and then suddenly too full, like the switch is broken.",
-        "suggestion": "Feeling numb and flooded at once is frightening. I am here with you. We can pause with what you feel now, without your having to describe the whole memory."
+        "text": "[Slow and flat] Numb. Then too much. Don’t know how both can be happening. Scares me.",
+        "suggestion": "Feeling numb and flooded at once is frightening. I’m here with you. We can pause; you don’t have to explain it all."
       },
       {
-        "text": "[Slow and flat] I want to shut down before the room starts feeling unreal. The edges of the walls are already softening, and I am afraid that if I keep talking, I will not know where I am.",
+        "text": "[Slow and flat] The room’s going unreal. Edges of the walls are blurry. If I keep talking, I’m afraid I won’t know where I am.",
         "suggestion": "The room is starting to feel unreal, and you are afraid of losing track of where you are. We can stop talking about the memory. I am here; if you can, look around with me and notice something in this room."
       },
       {
-        "text": "[Trembling] My hands start trembling when I try to say even one piece of what happened. The story is still behind my teeth, but my hands are already telling you it is too close.",
-        "suggestion": "Your hands are already telling us the story is too near. I can keep company with the tremble itself, before any more words have to come."
+        "text": "[Trembling] Can’t say what happened. My hands start shaking before I get a word out.",
+        "suggestion": "I can see the shaking. We can stop the story here; you don’t need to get the words out."
       },
       {
         "text": "[Low voice] When I get home and it is silent, the weight lands on my chest like a door closing.",
         "suggestion": "As you describe that silence, I hear how heavy it feels. I am here with you now. We can sit with this for a moment without asking you to say more."
       },
       {
-        "text": "[Flat] After a crowd, my skin buzzes like I am still on watch. I can be home with the door locked and still feel every shoulder from the train brushing past me.",
+        "text": "[Flat] After the train, I can lock my door and still feel people brushing past. Can’t switch off.",
         "suggestion": "The crowd has passed, but your skin still feels on watch. I can stay with you in that buzzing feeling without demanding that it switch off."
       },
       {
-        "text": "[Hypervigilant] I am afraid that if I let myself feel it, the whole thing will swallow me. I can handle facts, but feelings make it seem like the room, the past, and my body all collapse into one place.",
-        "suggestion": "That possibility feels terrifying. We do not need to bring the memories closer. I am here with you, and we can pause or look around the room together."
+        "text": "[Hypervigilant] Facts I can say. When I feel it, this room goes. I’m back there.",
+        "suggestion": "We can stop the story. I’m here; if it helps, look around this room with me."
       },
       {
-        "text": "[Slow and flat] I want to disappear when the memories crowd in and the room stops feeling real. It is not that I want to die in that second; I want not to be located anywhere the memories can find me.",
+        "text": "[Slow and flat] Room doesn’t feel real. Want to vanish when the memories crowd in. Not die. Just be somewhere they can’t get me.",
         "suggestion": "You do not need to describe more of the memories. I am here with you. If you can, look around and notice one thing in this room. We can check whether that helps."
       },
       {

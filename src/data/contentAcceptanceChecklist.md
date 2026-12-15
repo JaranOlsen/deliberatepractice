@@ -1,7 +1,7 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-15-v36
-Generated: 2026-12-15T00:42:09.006Z
+Revision: 2026-12-15-v37
+Generated: 2026-12-15T01:18:56.120Z
 
 ## Gate
 - Approved items: 402/2856
@@ -1182,35 +1182,42 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_staying-in-contact-intense-affect_case-david_12 (pending): Use idiomatic emotional exposure and pull-yourself-together, not the unnatural blottstillende or a request to assemble oneself. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-marcus_01 (pending): Use natural Norwegian for a rising feeling and wanting to stop it, without the technical stenge ned calque. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-marcus_02 (pending): Another war zone is not necessarily a new one. Render present-stays-close as contact with the current room, not an abstract proximity to the present. Independent native-language and clinical approval remain pending.
-- dp_staying-in-contact-intense-affect_case-marcus_03 (pending): Replace the abstract signal becoming known with unhurried company with his current experience; no requirement to retrieve the whole memory or intensify it. Independent native-language and clinical approval remain pending.
-- dp_staying-in-contact-intense-affect_case-marcus_04 (pending): Respond to active loss of orientation with a pause and optional present-room contact, rather than staying close to the feeling. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.
-- dp_staying-in-contact-intense-affect_case-marcus_05 (pending): The therapist accompanies the person who trembles, rather than keeps a tremble company; remove a grammatical implication that more words must eventually come. Independent native-language and clinical approval remain pending.
-- dp_staying-in-contact-intense-affect_case-marcus_07 (pending): Replace the coined after-alarm/etteralarm with the clients actual buzzing skin and continuing alertness; no forced calming or claim that all danger has ended. Independent native-language and clinical approval remain pending.
-- dp_staying-in-contact-intense-affect_case-marcus_08 (pending): Do not introduce a fragment of traumatic memory when the client fears losing the distinction between past and present. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.
-- dp_staying-in-contact-intense-affect_case-marcus_09 (pending): Pause memory narration during unreality; replace guaranteed orientation and further verbalization with optional support and a check of its effect. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.
+- dp_staying-in-contact-intense-affect_case-marcus_03 (pending): Preserve fear of numbness/flooding in sparse speech rather than an elaborate broken-switch metaphor. Check both languages; independent clinical approval remains pending.
+- dp_staying-in-contact-intense-affect_case-marcus_04 (pending): Keep actionable loss-of-contact cues and the pause/orientation response in his established terse voice. Check both languages; independent clinical approval remains pending.
+- dp_staying-in-contact-intense-affect_case-marcus_05 (pending): Replace a polished metaphor and a definitive interpretation of the hands with observable shaking and a fitting stop. Check both languages; independent clinical approval remains pending.
+- dp_staying-in-contact-intense-affect_case-marcus_07 (pending): Retain post-crowd activation without relocating the current therapy scene to his home or requiring expansive speech. Check both languages; independent clinical approval remains pending.
+- dp_staying-in-contact-intense-affect_case-marcus_08 (pending): Make current disconnection concrete, distinguish it from strong present feeling, and offer a simple orientation step rather than further memory work. Check both languages; independent clinical approval remains pending.
+- dp_staying-in-contact-intense-affect_case-marcus_09 (pending): Keep the explicit distinction between escaping memory and wanting death; do not infer a complete safety assessment from that distinction. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-marcus_10 (pending): Clarify current suicidal thoughts when no prior assessment is established, rather than naming safety without a concrete first check. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.
 - dp_staying-in-contact-intense-affect_case-arne_easy_09 (pending): Use spoken pacing language instead of letting pace become slower together with sadness; retain his explicit presence and no automatic grounding. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-arne_moderate_04 (pending): Acknowledge the feared meaning of stopping before offering a pause; replace immediate reassurance about love with company in the pain and a shared check of present needs. This does not endorse actual failure or require further emotional endurance.
+- dp_staying-in-contact-intense-affect_case-arne_moderate_06 (pending): Give the mixed wish for talking and less questioning a concrete grief context without removing the explicit pace request. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-arne_moderate_10 (pending): Preserve feels useful as his appraisal, rather than certifying which support is useful; explicitly respect no breathing exercise. Independent native-language and clinical approval remain pending.
+- dp_staying-in-contact-intense-affect_case-arne_hard_03 (pending): Add a case-specific relational dilemma; a small amount of contact is offered provisionally rather than prescribed by the client. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-arne_hard_07 (pending): Replace calmed-out-of-anger calque with a spoken request to hear anger without using calming to remove it. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-arne_hard_09 (pending): Contact does not require eye contact; asking for your eyes is an opaque Norwegian calque. Independent native-language and clinical approval remain pending.
-- dp_staying-in-contact-intense-affect_case-arne_hard_12 (pending): Replace stay ordinary/holde det vanlig with the ordinary voice he actually requests, followed by simple company without adding a technique. Independent native-language and clinical approval remain pending.
+- dp_staying-in-contact-intense-affect_case-arne_hard_12 (pending): Replace a list of preferred techniques with a correction of therapeutic manner while preserving presence and an ordinary-voice response. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-mia_easy_01 (pending): While this is sad refers to her felt sadness, not the unnatural mens dette er trist; no forced cheering or deepening. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-mia_moderate_01 (pending): Complete the reflexive apology and use a pause rather than an ambiguous full stop; preserve no need to apologize for taking time. Independent native-language and clinical approval remain pending.
+- dp_staying-in-contact-intense-affect_case-mia_moderate_02 (pending): Situate anger and the wish to be heard in Mias lost drawing activity, without changing illness severity or assigning a hidden emotion. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-mia_moderate_07 (pending): Checking in gently need not require another question after she has said enough; retain continuing verbal contact rather than silence. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-mia_moderate_09 (pending): Stay close means emotional company, not physical proximity; let the tears remain without trying to remove them. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-mia_moderate_12 (pending): Use a temporary pause and complete bestemme deg; clarify everything coming as current emotional pressure rather than an opaque literal phrase. Independent native-language and clinical approval remain pending.
+- dp_staying-in-contact-intense-affect_case-mia_hard_08 (pending): Make the contact need less pre-specified; acknowledge presence and remove answer pressure without assuming the meaning of silence is settled. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-mia_hard_09 (pending): Use direct listening to her rather than listening for an abstract person; do not ask her to manage the therapists reassurance needs. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-mia_hard_10 (pending): Replace settling every judgment/avgjøre hver vurdering with explicit contact and hearing anger without agreement, matching her stated request. Independent native-language and clinical approval remain pending.
+- dp_staying-in-contact-intense-affect_case-mia_hard_11 (pending): Keep fatigue/emotion uncertainty clinically open in a specific activity context; pausing does not require a psychological explanation. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-nora_easy_06 (pending): Replace calmed-out-of-my-point and making-anger-wrong calques with ordinary speech; pace can slow without erasing her point or disallowing anger. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-nora_easy_08 (pending): Nearby company is conveyed naturally without the unidiomatic bli nær; retain the explicit no-touch boundary. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-nora_moderate_01 (pending): Restore the missing reflexives in unnskylder seg and ta deg tid; do not shift the meaning to merely consuming time. Independent native-language and clinical approval remain pending.
+- dp_staying-in-contact-intense-affect_case-nora_moderate_02 (pending): Use the established exclusion event without changing its facts, asking the client to educate the therapist or treating anger as dysregulation. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-nora_moderate_06 (pending): Alongside means accompanying without taking over her voice, not prescribing an actual seat beside her; keep the clients wish for an ally without therapist advocacy replacing her words. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-nora_moderate_12 (pending): Embarrassment is her feeling, not an objectively embarrassing thing; clarify room for both feeling and speech. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-nora_hard_01 (pending): Checking every tear means repeatedly checking whether to stop, not inspecting each tear; retain attentive listening and adjustable pace. Independent native-language and clinical approval remain pending.
 - dp_staying-in-contact-intense-affect_case-nora_hard_03 (pending): Replace settling each thought with explicit emotional company without total agreement; no thought-by-thought adjudication or physical closeness requirement. Independent native-language and clinical approval remain pending.
+- dp_staying-in-contact-intense-affect_case-nora_hard_04 (pending): Make the harder contact marker ambiguous and case-specific; respond without imposing an emotional meaning, question or grounding technique. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-nora_hard_05 (pending): Does the reply receive feeling studied without replacing it with loneliness, and offer a tentative adjustment whose effect is left for Nora to judge? Check the natural Norwegian wording against the English.
-- dp_staying-in-contact-intense-affect_case-nora_hard_09 (pending): Make the client softening her message for the therapist explicit; listen for you is listening to her, not searching for a person. Independent native-language and clinical approval remain pending.
+- dp_staying-in-contact-intense-affect_case-nora_hard_09 (pending): Hold laughter and anger without deciding that humor must be reassurance, avoidance or a protective maneuver. Check both languages; independent clinical approval remains pending.
 - dp_staying-in-contact-intense-affect_case-nora_hard_10 (pending): Stay with me is bli hos meg, not bli med meg which can imply leaving together. Independent native-language and clinical approval remain pending.
 - dp_self-disclosure_case-sara_02 (pending): Express present engagement without requiring the client to receive a prescribed protective feeling or find different material. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-sara_03 (pending): Hear the actual effect of silence instead of immediately shifting to a presumed part expecting abandonment. Check the actual background, client purpose, boundaries and room for a different client response.
@@ -1690,7 +1697,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-arne_easy_05 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_easy_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_easy_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-arne_easy_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-arne_easy_08 (pending): Add a clear, client-led post-task link between mixed caregiving experience and guilt, without asking him to let Eva go. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-arne_easy_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_easy_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_easy_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1703,7 +1710,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-arne_moderate_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_moderate_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_moderate_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-arne_moderate_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-arne_moderate_09 (pending): Offer a correctable shared-formulation link when explicitly invited, without a prescribed grief timetable or required resolution. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-arne_moderate_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_moderate_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_moderate_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1715,7 +1722,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-arne_hard_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_hard_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_hard_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-arne_hard_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-arne_hard_09 (pending): Increase complexity through ambivalence about a new rule, not a more severe history; invite meaning rather than require a summary. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-arne_hard_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_hard_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-arne_hard_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1725,7 +1732,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-mia_easy_04 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve ongoing emotional activation and unreadiness to leave without specifying an unexpressed emotion. Check both languages and the focused/mastery context.
 - dp_closing-after-emotional-work_case-mia_easy_05 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_easy_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-mia_easy_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Let the wanted positive moment stand without making continued difficult feeling a requirement; the old Norwegian phrasing could imply not allowing difficulty to disappear. Check both languages and the focused/mastery context.
+- dp_closing-after-emotional-work_case-mia_easy_07 (pending): Connect a specific positive experience to autonomy and receiving help, without treating practical limitations as resistance. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-mia_easy_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_easy_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_easy_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1739,7 +1746,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-mia_moderate_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_moderate_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_moderate_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-mia_moderate_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-mia_moderate_09 (pending): Invite meaning alongside real limitations without demanding a positive conclusion or symptom change. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-mia_moderate_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_moderate_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_moderate_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1750,7 +1757,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-mia_hard_05 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_hard_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_hard_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Clarify that the client made a distinction/correction, rather than claiming an achieved change. Check both languages and the focused/mastery context.
-- dp_closing-after-emotional-work_case-mia_hard_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-mia_hard_08 (pending): Make room for uncertain requested reflection without requiring a named insight or transfer plan. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-mia_hard_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Honor keeping the moment small without an unnecessary implication about whether the conversation is clinically recorded. Check both languages and the focused/mastery context.
 - dp_closing-after-emotional-work_case-mia_hard_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-mia_hard_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1762,7 +1769,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-nora_easy_05 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_easy_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Make the desired bid for company explicit in natural Norwegian. Check both languages and the focused/mastery context.
 - dp_closing-after-emotional-work_case-nora_easy_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-nora_easy_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-nora_easy_08 (pending): Offer a modest context link without inventing a colleague motive, requiring confrontation or casting exclusion as distorted thinking. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-nora_easy_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_easy_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Allow the client’s ordinary good evening its requested place without automatically adding a reminder of difficult material. Check both languages and the focused/mastery context.
 - dp_closing-after-emotional-work_case-nora_easy_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1777,7 +1784,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-nora_moderate_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_moderate_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_moderate_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-nora_moderate_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Do not assign a small magnitude to a change whose magnitude the client has not described. Check both languages and the focused/mastery context.
+- dp_closing-after-emotional-work_case-nora_moderate_11 (pending): Keep scale and uncertainty while allowing a client-requested shared understanding of autonomy. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-nora_moderate_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_hard_01 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_hard_02 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1786,7 +1793,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-nora_hard_05 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_hard_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_hard_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-nora_hard_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-nora_hard_08 (pending): Use an ambiguous relational change without making the client responsible for fixing exclusion or providing a required takeaway. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-nora_hard_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_hard_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nora_hard_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve a conceptual distinction, not a claim to have made a difference. Check both languages and the focused/mastery context.
@@ -1798,7 +1805,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-michael_05 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-michael_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-michael_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-michael_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-michael_08 (pending): Add client-requested reflection after a task and connect it to the presenting difficulty while time remains. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-michael_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-michael_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-michael_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1812,7 +1819,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-jason_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-jason_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-jason_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-jason_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-jason_10 (pending): Teach a tentative shared link between an in-session experience and meeting-related difficulty, without declaring improvement. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-jason_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-jason_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-laura_01 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1826,7 +1833,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-laura_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-laura_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-laura_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-laura_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-laura_12 (pending): Respect the memory boundary while allowing requested reflection on relational space and trust. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-carlos_01 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-carlos_02 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-carlos_03 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve responsibility without declaring that the client learned about hurt beneath the behavior. Check both languages and the focused/mastery context.
@@ -1838,7 +1845,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-carlos_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-carlos_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-carlos_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-carlos_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-carlos_12 (pending): Connect emotional meaning to the presenting pattern while preserving responsibility for behavior. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-nina_01 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nina_02 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Keep asking for rest as the client-owned request rather than a message or an instruction about rest. Check both languages and the focused/mastery context.
 - dp_closing-after-emotional-work_case-nina_03 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1847,7 +1854,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-nina_06 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nina_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nina_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-nina_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve ownership of what she asked for even while guilt remains. Check both languages and the focused/mastery context.
+- dp_closing-after-emotional-work_case-nina_09 (pending): Allow requested meaning-making about need and guilt without implying that an outside request has already been made. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-nina_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nina_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-nina_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1860,8 +1867,8 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-aisha_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-aisha_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-aisha_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-aisha_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-aisha_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-aisha_10 (pending): Add one explicitly new actionable concern near the boundary. This is an opening safety response, not a complete assessment, plan or assumption from chronic history. Check both languages; independent clinical approval remains pending.
+- dp_closing-after-emotional-work_case-aisha_11 (pending): Include positive relational meaning and uncertainty without converting company into independence homework or a permanence promise. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-aisha_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-david_01 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-david_02 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Keep the distinction between a client-owned request and a therapist prescription in ordinary Norwegian. Check both languages and the focused/mastery context.
@@ -1872,7 +1879,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-david_07 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-david_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-david_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Translate a distinction the client described, rather than the different claim that the client made a difference. Check both languages and the focused/mastery context.
-- dp_closing-after-emotional-work_case-david_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve uncertainty about meaning instead of changing it to uncertainty about what action to take. Check both languages and the focused/mastery context.
+- dp_closing-after-emotional-work_case-david_10 (pending): Link a requested reflection to relational pattern without requiring a grand insight, a good-outcome verdict or a plan. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-david_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Clarify whether the concern is about the therapist’s handling of information or the client’s own sharing, rather than assuming the latter. Check both languages and the focused/mastery context.
 - dp_closing-after-emotional-work_case-david_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-marcus_01 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
@@ -1885,7 +1892,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_closing-after-emotional-work_case-marcus_08 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-marcus_09 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_closing-after-emotional-work_case-marcus_10 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
-- dp_closing-after-emotional-work_case-marcus_11 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
+- dp_closing-after-emotional-work_case-marcus_11 (pending): Provide a sparse, client-requested reflection on proximity without reopening trauma detail or requiring trust. Check both languages; independent clinical approval remains pending.
 - dp_closing-after-emotional-work_case-marcus_12 (pending): Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.
 - dp_experiential-focusing_case-sara_01 (pending): Make the Norwegian uncertainty about sadness versus fear natural without changing the client’s unclear whole-situation experience. Independent clinical approval remains pending.
 - dp_experiential-focusing_case-sara_04 (pending): Preserve being left standing rather than merely standing; the client owns both the image and checking its fit. Independent clinical approval remains pending.

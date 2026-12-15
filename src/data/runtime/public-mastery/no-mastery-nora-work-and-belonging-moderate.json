@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-15-v36",
+  "revision": "2026-12-15-v37",
   "title": "Nora · Arbeid og tilhørighet",
   "orientation": "Tolv sammenhengende øyeblikk om utestenging, viktig arbeid og en egen stemme. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -124,7 +124,7 @@
       ],
       "bridge": "Et senere emosjonelt øyeblikk rommer sinne og det såre sammen.",
       "prompt": "Lytt etter begge og følg tempoet hennes.",
-      "text": "[Sint, skjelven] Jeg vil at du hører det såre også, ikke bare sinnet.",
+      "text": "[Sint, skjelven] Hver gang jeg gjentar det Ben sa om et «mer norsk ansikt», svikter stemmen. Jeg vil at du hører det såre også, ikke bare sinnet.",
       "suggestion": "Jeg lytter etter begge deler. Vi kan gå langsomt nok til å høre det du vil si."
     },
     {

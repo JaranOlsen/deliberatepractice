@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-15-v36",
+  "revision": "2026-12-15-v37",
   "title": "Nora · Work and belonging",
   "orientation": "Twelve linked moments about exclusion, valued work and having a voice. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -122,10 +122,10 @@
         "notice_therapist_response",
         "responsive_support"
       ],
-      "bridge": "A later shaken moment needs some contact without another question.",
-      "prompt": "Offer a few plain words of company.",
-      "text": "[Quiet, trembling] Silence is too far away. More questions are too much.",
-      "suggestion": "I’m here. I hear how much this hurts. No new question yet."
+      "bridge": "After describing the meeting with Ben, Nora wonders about your silence.",
+      "prompt": "Respond to the uncertainty while keeping the demands low.",
+      "text": "[Quiet, trembling] I got through Ben’s meeting without a tear. Now I can’t get a sentence out. When you wait like this, I start wondering what you’re waiting for.",
+      "suggestion": "I’m here and listening. You don’t have to find another sentence for me."
     },
     {
       "id": "mastery_nora_hard_10",

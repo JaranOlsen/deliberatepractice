@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-15-v36",
+  "revision": "2026-12-15-v37",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -122,10 +122,10 @@
         "notice_therapist_response",
         "responsive_support"
       ],
-      "bridge": "Senere er Mia rystet og trenger noe kontakt, men ikke et nytt spørsmål.",
-      "prompt": "Gi henne selskap med noen få, enkle ord.",
-      "text": "[Lavt, skjelver] Jeg er ikke klar for et spørsmål. Jeg er heller ikke klar for full stillhet.",
-      "suggestion": "Jeg er her, og hører hvor vanskelig dette er. Vi trenger ikke et spørsmål ennå."
+      "bridge": "Etter å ha snakket om tegningen er Mia usikker på stillheten din.",
+      "prompt": "Møt usikkerheten hennes uten å legge press på henne om å svare.",
+      "text": "[Lavt, skjelver] Etter at jeg sa at jeg savner å tegne, er du blitt veldig stille. Jeg skjønner ikke om du venter på et svar eller lar meg sitte alene med det.",
+      "suggestion": "Jeg er her og lytter. Du trenger ikke finne et nytt svar for min skyld."
     },
     {
       "id": "mastery_mia_hard_10",

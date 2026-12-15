@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-15-v36",
+  "revision": "2026-12-15-v37",
   "title": "Mia · Hjelp uten å ta over",
   "orientation": "Tolv sammenhengende øyeblikk om hjelp, valg og å bli hørt. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -122,9 +122,9 @@
         "notice_therapist_response",
         "responsive_support"
       ],
-      "bridge": "I et senere øyeblikk er Mia sint og på gråten, men fortsatt til stede.",
+      "bridge": "Stemmen til Mia skjelver mens hun forteller at hun måtte legge bort blyantene.",
       "prompt": "Lytt etter det hun vil ha hørt uten å øke tempoet.",
-      "text": "[Sint, skjelvende stemme] Jeg vil at du hører dette. Jeg er redd du bare hører sinnet.",
+      "text": "[Sint, skjelvende stemme] På museet måtte jeg legge bort blyantene. Jeg vil at du hører dette, men jeg er redd du bare hører sinnet.",
       "suggestion": "Jeg lytter etter det du vil ha hørt, ikke bare sinnet. Vi kan ta det langsomt."
     },
     {

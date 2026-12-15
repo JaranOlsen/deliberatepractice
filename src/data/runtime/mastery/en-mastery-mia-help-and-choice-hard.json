@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-15-v36",
+  "revision": "2026-12-15-v37",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -122,10 +122,10 @@
         "notice_therapist_response",
         "responsive_support"
       ],
-      "bridge": "A later shaken moment needs some contact, but no new question.",
-      "prompt": "Find a few plain words of company.",
-      "text": "[Quiet, trembling] I’m not ready for a question. I’m not ready for complete silence either.",
-      "suggestion": "I’m here, and I’m hearing how hard this is. We don’t need a question yet."
+      "bridge": "Mia is uncertain about your silence after speaking about drawing.",
+      "prompt": "Respond to her uncertainty without adding pressure to answer.",
+      "text": "[Quiet, trembling] Since I said I miss drawing, you’ve gone very quiet. I can’t work out whether you’re waiting for an answer or leaving me alone with it.",
+      "suggestion": "I’m here and listening. You don’t need to find another answer for me."
     },
     {
       "id": "mastery_mia_hard_10",
