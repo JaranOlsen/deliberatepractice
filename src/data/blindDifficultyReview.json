@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T12:30:23.901Z",
-  "revision": "2026-12-15-v40",
+  "generatedAt": "2026-12-15T13:06:54.511Z",
+  "revision": "2026-12-15-v41",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -207,11 +207,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Demanding] I need anger control, not a deep dive into what I feel under it.",
-            "response": "You want to stop the anger doing damage. We can work on that directly, including what happens before an outburst. Looking at the feelings involved is a way to recognize the build-up earlier, not a requirement to reveal everything at once."
+            "response": "We can start with a plan for interrupting the outburst and practise how to pause without attacking the other person. You remain responsible for what you do. We can review whether the plan is useful before deciding together what other work to try."
           },
           "no": {
             "statement": "[Kravstor] Jeg trenger sinnekontroll, ikke et dypdykk i hva jeg føler under det.",
-            "response": "Du vil hindre at sinnet gjør skade. Vi kan jobbe direkte med det, også med det som skjer før et utbrudd. Å se på følelsene som er der, er en måte å kjenne igjen oppbyggingen tidligere på. Du trenger ikke fortelle alt på én gang."
+            "response": "Vi kan begynne med en plan for å avbryte utbruddet og øve på å ta en pause uten å angripe den andre. Du har fortsatt ansvar for det du gjør. Vi kan se om planen er nyttig før vi sammen bestemmer hva mer vi skal jobbe med."
           }
         },
         {

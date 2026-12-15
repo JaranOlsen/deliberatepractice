@@ -3,7 +3,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -15,7 +15,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -27,7 +27,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -39,7 +39,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -51,7 +51,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -63,7 +63,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -75,7 +75,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -87,7 +87,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -99,7 +99,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -111,7 +111,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -123,7 +123,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -135,7 +135,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -149,7 +149,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -161,7 +161,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -173,7 +173,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -185,7 +185,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -197,19 +197,19 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
         "legacy_matrix_item"
       ],
-      "text": "[Utfordrende] Kan vi hoppe over følelsene og bare lage et verktøy for når brystet blir varmt?",
-      "suggestion": "Vi kan jobbe med noe du kan bruke når det blir varmt i brystet. Å forstå hva du kjenner da, hjelper oss å velge en nyttig måte å reagere på: kanskje å stoppe opp, sette en grense eller si hva som plaget deg. Vi trenger ikke begynne med en lang forklaring."
+      "text": "[Bestemt] Ikke noe følelsesarbeid i dag. Jeg vil ha noe jeg kan bruke når det blir varmt i brystet.",
+      "suggestion": "Vi kan jobbe med en praktisk måte å reagere på i dag. Vi kan øve på å ta en pause i samtalen når det blir varmt i brystet, slik at du får litt tid til å velge hva du sier videre. Så kan vi se om det er noe du kan bruke."
     },
     {
       "id": "dp_providing-treatment-rationale_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -221,7 +221,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -233,7 +233,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -245,7 +245,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -257,7 +257,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -269,7 +269,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -281,7 +281,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -295,19 +295,19 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
         "legacy_matrix_item"
       ],
       "text": "[Skeptisk] Hjelper dette faktisk sosial angst, eller lærer jeg bare å stirre på frykten?",
-      "suggestion": "Du vil vite hvordan dette hjelper utenfor terapirommet. Vi kan utforske hva som kjennes truende når folk ser på deg, og øve på å være litt i den følelsen, i et omfang du kan håndtere. Målet er at det å snakke skal bli mindre av en kamp med deg selv."
+      "suggestion": "Du vil at dette skal hjelpe utenfor terapirommet. Vi kan ta for oss et lite øyeblikk med frykt og prøve å møte deg selv med støtte i stedet for kritikk. Målet er at det å snakke skal kjennes mindre som å måtte bevise at du er god nok, ikke bare at du skal tåle frykten bedre. Vi kan se sammen om det er til hjelp for deg."
     },
     {
       "id": "dp_providing-treatment-rationale_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -319,7 +319,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -331,7 +331,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -343,19 +343,19 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
         "legacy_matrix_item"
       ],
       "text": "[Nølende] Kan vi ikke bare lage et manus for hva jeg skal si før møter, så jeg ikke stivner?",
-      "suggestion": "Vi kan forberede en setning til møtene. Jeg vil også forstå hva som skjer når du stivner, for da er det ikke alltid nok å ha ordene klare. Vi kan øve på setningen samtidig som vi merker hva som hjelper deg å være til stede."
+      "suggestion": "Ja. Vi kan lage én kort setning med dine egne ord og prøve å si den her i et tempo som passer deg. Det kan være til hjelp å ha den klar, selv om det ikke garanterer at du slipper å stivne. Vi kan tilpasse øvingen etter hva du har nytte av."
     },
     {
       "id": "dp_providing-treatment-rationale_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -367,7 +367,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -379,7 +379,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -391,7 +391,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -403,7 +403,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -415,7 +415,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -427,7 +427,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work",
@@ -441,7 +441,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -453,7 +453,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -465,7 +465,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -477,7 +477,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -489,7 +489,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -501,7 +501,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -513,7 +513,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -525,7 +525,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -537,7 +537,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -549,7 +549,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -561,7 +561,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -573,7 +573,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -585,19 +585,19 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
       ],
       "text": "[Skeptisk] Jeg har fortalt denne historien før. Hva ville være annerledes her?",
-      "suggestion": "Vi kan stoppe ved ett øyeblikk i stedet for å fortelle alt på nytt, og kjenne etter hva det vekker nå. Du kan avgjøre om det hjelper.",
+      "suggestion": "Det er ikke sikkert du trenger å fortelle det på nytt. Vi kan ta for oss ett øyeblikk som fortsatt plager deg, og prøve å møte deg selv med mer vennlighet, hvis det passer. Målet er å kunne oppleve det øyeblikket annerledes, ikke å fortelle historien bedre.",
       "difficulty": "moderate"
     },
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -609,7 +609,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -621,7 +621,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -633,7 +633,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -645,7 +645,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -657,7 +657,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -669,7 +669,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -681,7 +681,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -693,7 +693,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -705,7 +705,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -717,7 +717,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -729,7 +729,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -741,7 +741,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -753,7 +753,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -765,7 +765,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -777,7 +777,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -789,7 +789,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -801,7 +801,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -813,7 +813,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -825,7 +825,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -837,7 +837,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -849,7 +849,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -861,7 +861,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-arne_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -875,7 +875,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -887,7 +887,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -899,19 +899,19 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
       ],
       "text": "[Spørrende] Skal vi jobbe med slitenheten eller følelsene mine?",
-      "suggestion": "Vi kan gi plass til begge deler, og la kreftene dine styre hvor mye emosjonelt arbeid vi gjør.",
+      "suggestion": "Vi kan jobbe med hvordan slitenheten påvirker dagen din, eller med følelsene som følger med, ut fra hva du ønsker og har krefter til. Selve leddgikten behandles i den medisinske oppfølgingen din; du trenger ikke utforske følelser før vi kan snakke om praktisk støtte.",
       "difficulty": "easy"
     },
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -923,19 +923,19 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
       ],
       "text": "[Praktisk] Kan vi jobbe med å be Alex om hjelp?",
-      "suggestion": "Ja. Å undersøke hva som er vanskelig ved å spørre, kan hjelpe oss å finne ord som passer for deg.",
+      "suggestion": "Ja. Vi kan prøve en kort forespørsel med dine egne ord og se om den får frem det du ønsker. Du trenger ikke få klarhet i alle følelsene før vi øver på å spørre.",
       "difficulty": "easy"
     },
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -947,7 +947,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -959,7 +959,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -971,7 +971,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -983,7 +983,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -995,7 +995,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1007,7 +1007,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1019,7 +1019,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1031,7 +1031,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1043,7 +1043,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1055,7 +1055,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1067,7 +1067,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1079,7 +1079,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1091,7 +1091,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1103,7 +1103,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1115,7 +1115,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1127,7 +1127,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1139,7 +1139,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1151,7 +1151,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1163,7 +1163,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1175,7 +1175,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1187,7 +1187,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1199,7 +1199,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1211,7 +1211,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1223,7 +1223,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1235,7 +1235,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1247,7 +1247,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1259,7 +1259,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1271,7 +1271,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1283,7 +1283,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1295,7 +1295,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-mia_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1309,7 +1309,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1321,7 +1321,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1333,7 +1333,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1345,7 +1345,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1357,7 +1357,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1369,7 +1369,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1381,7 +1381,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1393,7 +1393,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1405,7 +1405,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1417,7 +1417,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1429,7 +1429,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1441,7 +1441,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_easy_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1453,7 +1453,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1465,7 +1465,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1477,7 +1477,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1489,7 +1489,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1501,7 +1501,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1513,7 +1513,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1525,7 +1525,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1537,7 +1537,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1549,7 +1549,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1561,7 +1561,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1573,7 +1573,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1585,7 +1585,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_moderate_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1597,7 +1597,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1609,7 +1609,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1621,7 +1621,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1633,7 +1633,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1645,7 +1645,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1657,7 +1657,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1669,7 +1669,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1681,7 +1681,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1693,7 +1693,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1705,7 +1705,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1717,7 +1717,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"
@@ -1729,7 +1729,7 @@
     {
       "id": "dp_providing-treatment-rationale_case-nora_hard_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v40",
+      "revision": "2026-12-15-v41",
       "criteriaTags": [
         "offer_rationale",
         "normalize_experiential_work"

@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-15-v40",
+  "revision": "2026-12-15-v41",
   "title": "Jason · Rom for en setning",
   "orientation": "Små øyeblikk om å snakke, bli sett og ønske selskap. Pauser og korrigeringer kan være nyttige svar. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -48,7 +48,7 @@
       "bridge": "Han spør hva det kan gi å snakke om følelser.",
       "prompt": "Knytt arbeidet til det vanskelige ved å snakke, uten store løfter.",
       "text": "[Skeptisk] Hjelper dette faktisk sosial angst, eller lærer jeg bare å stirre på frykten?",
-      "suggestion": "Du vil vite hvordan dette hjelper utenfor terapirommet. Vi kan utforske hva som kjennes truende når folk ser på deg, og øve på å være litt i den følelsen, i et omfang du kan håndtere. Målet er at det å snakke skal bli mindre av en kamp med deg selv."
+      "suggestion": "Du vil at dette skal hjelpe utenfor terapirommet. Vi kan ta for oss et lite øyeblikk med frykt og prøve å møte deg selv med støtte i stedet for kritikk. Målet er at det å snakke skal kjennes mindre som å måtte bevise at du er god nok, ikke bare at du skal tåle frykten bedre. Vi kan se sammen om det er til hjelp for deg."
     },
     {
       "id": "mastery_jason_04",
