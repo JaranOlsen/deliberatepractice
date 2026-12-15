@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-15-v40",
+  "revision": "2026-12-15-v41",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -31,9 +31,9 @@
         "normalize_experiential_work"
       ],
       "bridge": "She asks what working on a request could offer.",
-      "prompt": "Explain a small, practical use of exploration.",
+      "prompt": "Explain how a short rehearsal could help with her request.",
       "text": "[Practical] Could we work on asking Alex for help?",
-      "suggestion": "Yes. Exploring what feels difficult about asking may help us find words that fit you."
+      "suggestion": "Yes. We can try a short request in your own words and see whether it says what you want. You do not have to sort out all your feelings before we practise asking."
     },
     {
       "id": "mastery_mia_easy_03",

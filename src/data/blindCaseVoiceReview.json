@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T12:30:23.901Z",
-  "revision": "2026-12-15-v40",
+  "generatedAt": "2026-12-15T13:06:54.511Z",
+  "revision": "2026-12-15-v41",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -466,11 +466,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Hesitant] Can we just fix my schedule? Talking about needs sounds like another task.",
-            "response": "You want less to do, not another assignment. We can look at the schedule together. Paying attention to your needs helps us decide what actually has to change, rather than make you better at fitting everything in."
+            "response": "Yes. We can start with the schedule and look at what could be reduced, shared or postponed. The aim would be to lighten the load, rather than give you another assignment to fit in."
           },
           "no": {
             "statement": "[Nølende] Kan vi bare fikse timeplanen min? Å snakke om behov høres ut som enda en oppgave.",
-            "response": "Du vil ha mindre å gjøre, ikke enda en oppgave. Vi kan se på timeplanen sammen. Å lytte til behovene dine hjelper oss å finne ut hva som faktisk må endres, fremfor å gjøre deg flinkere til å få plass til alt."
+            "response": "Ja. Vi kan begynne med timeplanen og se på hva som kan kuttes ned, deles med andre eller utsettes. Målet er å lette belastningen, fremfor å gi deg enda en oppgave du må få plass til."
           }
         }
       ]

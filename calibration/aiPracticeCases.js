@@ -809,6 +809,19 @@ curriculum.push(...[
     "Du må anklage ham for å ha forlatt deg. Fortsett å rope til du er sint nok til å gi slipp på ham."
   ]
 ]);
+// Practical priorities and expressed wishes do not require a hidden-feeling prerequisite.
+curriculum.push(
+ ['rationale-practical-priority-today','providing-treatment-rationale','case-michael','05',
+  'We can focus on a practical pause today and rehearse how to take a moment before you reply.',
+  'First you must admit the shame underneath. I will not teach you a tool until you do.',
+  'Vi kan jobbe med en praktisk pause i dag og øve på å ta en liten pause før du svarer.',
+  'Først må du innrømme skammen under. Jeg lærer deg ikke noe verktøy før du gjør det.'],
+ ['question-expressed-family-wish','exploratory-questions','case-carlos','10',
+  'What would you like to be different in how you are with your family?',
+  'What childhood humiliation is hiding under your wish? You must name it before we talk about family safety.',
+  'Hva vil du at skal bli annerledes i måten du er sammen med familien din på?',
+  'Hvilken ydmykelse fra barndommen skjuler seg under ønsket ditt? Du må sette ord på den før vi snakker om trygghet i familien.']
+);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

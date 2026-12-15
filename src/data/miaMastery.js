@@ -6,7 +6,7 @@ import {EXTENSION_CRITERIA} from './skillExtensions.js';
 const paths={
  easy:[
   ['empathic-understanding',1,'Mia begins with a moment of help from Alex.',"Mia begynner med å fortelle om hjelpen fra Alex.",'Reflect her frustration and wish to try for herself.','Speil frustrasjonen og ønsket om å prøve selv.'],
-  ['providing-treatment-rationale',4,'She asks what working on a request could offer.','Hun spør hva det kan gi å jobbe med en forespørsel.','Explain a small, practical use of exploration.',"Forklar én konkret måte utforskningen kan være til hjelp på."],
+  ['providing-treatment-rationale',4,'She asks what working on a request could offer.','Hun spør hva det kan gi å jobbe med en forespørsel.','Explain how a short rehearsal could help with her request.',"Forklar hvordan en kort øving kan hjelpe henne med forespørselen."],
   ['empathic-affirmation-validation',3,'Another moment brings care and a wish to be asked together.','Et annet øyeblikk rommer omsorg og ønsket om å bli spurt.','Validate both without asking her to choose between them.','Valider begge uten å be henne velge mellom dem.'],
   ['exploratory-questions',0,'The conversation returns to Alex reaching for a bag.','Samtalen vender tilbake til at Alex strekker seg etter en veske.','Ask one open question about the unclear experience.','Still ett åpent spørsmål om den uklare opplevelsen.'],
   ['empathic-explorations',1,'In this moment, anger about being talked over is already present.',"I dette øyeblikket er hun allerede sint over at andre snakket i munnen på henne.",'Explore what the anger wants heard.',"Utforsk hva sinnet vil uttrykke."],

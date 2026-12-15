@@ -4014,15 +4014,19 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-sara_10": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Do not prescribe an emotional sequence before the decision to cross the street. Independent clinical approval remains pending.",
-    "languageReviewPass": "2026-12-13-exploratory-questions",
-    "languageReviewFocus": "Avoid the cafe does not specify never passing it; keep the crossing action without adding the precise route outcome. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Add a concise meaning question grounded in her own scene, alongside retained questions about bodily and emotional quality.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Add a concise meaning question grounded in her own scene, alongside retained questions about bodily and emotional quality. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_exploratory-questions_case-sara_11": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "The uncompleted restaurant booking does not establish that she planned to go alone. Independent clinical approval remains pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Include an ordinary positive anticipation without insisting on hidden pain, ambivalence or a therapeutic breakthrough.",
+    "riskFlags": [],
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Include an ordinary positive anticipation without insisting on hidden pain, ambivalence or a therapeutic breakthrough. Both language counterparts read; independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-michael_03": {
     "reviewStatus": "pending",
@@ -4056,8 +4060,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-jason_05": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Follow the stated intention without adding that looking up itself feels risky. Independent clinical approval remains pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Use a small, specific question about the avoided situation rather than repeat the whole statement; do not force a name or recalled sequence.",
+    "riskFlags": [],
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Use a small, specific question about the avoided situation rather than repeat the whole statement; do not force a name or recalled sequence. Both language counterparts read; independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-jason_07": {
     "reviewStatus": "pending",
@@ -4090,8 +4097,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-laura_05": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Pouring wine does not establish avoidance or what she is moving away from; do not endorse alcohol as regulation. Independent clinical approval remains pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Add a concrete scene/focus choice without demanding an internal state before an automatic action or ignoring the drinking context.",
+    "riskFlags": [],
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Add a concrete scene/focus choice without demanding an internal state before an automatic action or ignoring the drinking context. Both language counterparts read; independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-laura_07": {
     "reviewStatus": "pending",
@@ -4158,10 +4168,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-carlos_10": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Use natural Norwegian while exploring the stated wish; do not declare the family already safe. Independent clinical approval remains pending.",
-    "languageReviewPass": "2026-12-13-exploratory-questions",
-    "languageReviewFocus": "Restore attention to his word safe and the wish, rather than replacing it with a broader summary; keep one open inward question. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Explore his expressed wish for safe family contact and his own behavior, without supplying a hidden feeling or guaranteeing others’ safety.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Explore his expressed wish for safe family contact and his own behavior, without supplying a hidden feeling or guaranteeing others’ safety. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_exploratory-questions_case-nina_01": {
     "reviewStatus": "pending",
@@ -4262,8 +4273,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-david_09": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Wanting recognition does not establish that it has not arrived. Independent clinical approval remains pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Explore the meaning of his expressed wish for recognition, without endorsing superiority or requiring a vulnerable feeling beneath it.",
+    "riskFlags": [],
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Explore the meaning of his expressed wish for recognition, without endorsing superiority or requiring a vulnerable feeling beneath it. Both language counterparts read; independent native-language and clinical approval remain pending."
   },
   "dp_exploratory-questions_case-marcus_02": {
     "reviewStatus": "pending",
@@ -4287,10 +4301,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-marcus_09": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-10-exploratory-questions",
-    "reviewFocus": "Preserve the qualification about checking himself; he did not say he cannot remember laughing at all. Independent clinical approval remains pending.",
-    "languageReviewPass": "2026-12-13-exploratory-questions",
-    "languageReviewFocus": "Check oneself commonly means restrain oneself; holding back preserves that reading without asserting complete stopping or substituting self-monitoring. The question remains about not remembering an unrestrained laugh, not a claim of never laughing. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_exploratory-questions_case-arne_easy_03": {
     "reviewStatus": "pending",
@@ -7453,10 +7468,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-michael_05": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-13-exploratory-questions",
-    "reviewFocus": "Use natural Norwegian for apologizing to someone and staying with a feeling, without endorsing apology as actual defeat.",
-    "languageReviewPass": "2026-12-13-exploratory-questions",
-    "languageReviewFocus": "The original hardest-to-stay-with wording presupposes an identified intolerable feeling. Ask openly about the clients own handing-her-the-win experience without a hidden feeling, ranked intensity or loser identity. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Explore the personal meaning of his win/lose frame rather than only repeat it; do not endorse the frame or remove responsibility.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Explore the personal meaning of his win/lose frame rather than only repeat it; do not endorse the frame or remove responsibility. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_exploratory-questions_case-jason_02": {
     "reviewStatus": "pending",
@@ -7488,10 +7504,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-nina_06": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-13-exploratory-questions",
-    "reviewFocus": "Ask about her current statement without inventing a separately quoted utterance or a prior event in which new words emerged.",
-    "languageReviewPass": "2026-12-13-exploratory-questions",
-    "languageReviewFocus": "Ask about her current statement without inventing a separately quoted utterance or a prior event in which new words emerged. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Add an appropriate choice of a concrete scene; one clear focus question can fit without a feeling label.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Add an appropriate choice of a concrete scene; one clear focus question can fit without a feeling label. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_exploratory-questions_case-nina_07": {
     "reviewStatus": "pending",
@@ -7502,10 +7519,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-nina_10": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-13-exploratory-questions",
-    "reviewFocus": "Crash on the sofa is tired settling, not literal impact or syncope. Holding others together is support, not physically keeping everyone together; retain the stated all-day effort without inventing another fatigue cause.",
-    "languageReviewPass": "2026-12-13-exploratory-questions",
-    "languageReviewFocus": "Crash on the sofa is tired settling, not literal impact or syncope. Holding others together is support, not physically keeping everyone together; retain the stated all-day effort without inventing another fatigue cause. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Explore an immediate practical or emotional support need without assuming another inward task is wanted after exhaustion.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Explore an immediate practical or emotional support need without assuming another inward task is wanted after exhaustion. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_exploratory-questions_case-david_05": {
     "reviewStatus": "pending",
@@ -7523,17 +7541,19 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_exploratory-questions_case-marcus_06": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-13-exploratory-questions",
-    "reviewFocus": "Preserve ignored calls rather than the phone as an object; ask about answering a call, not one of several physical phones.",
-    "languageReviewPass": "2026-12-13-exploratory-questions",
-    "languageReviewFocus": "Preserve ignored calls rather than the phone as an object; ask about answering a call, not one of several physical phones. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_exploratory-questions_case-marcus_07": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-13-exploratory-questions",
-    "reviewFocus": "Replace a literal narrative-part construction with the anticipated loss, without establishing that the good actually will be taken away.",
-    "languageReviewPass": "2026-12-13-exploratory-questions",
-    "languageReviewFocus": "Replace a literal narrative-part construction with the anticipated loss, without establishing that the good actually will be taken away. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_exploratory-questions_case-arne_easy_02": {
     "reviewStatus": "pending",
@@ -7677,10 +7697,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_providing-treatment-rationale_case-michael_05": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-14-providing-treatment-rationale",
-    "reviewFocus": "Response includes a pause or action as well as words; keep the practical tool request and brief rationale without making emotional labeling a prerequisite.",
-    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
-    "languageReviewFocus": "Response includes a pause or action as well as words; keep the practical tool request and brief rationale without making emotional labeling a prerequisite. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Make the practical priority an explicit refusal of feelings work today; honor it with a bounded rehearsal orientation and responsibility for actions, without another emotional-work pitch.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Make the practical priority an explicit refusal of feelings work today; honor it with a bounded rehearsal orientation and responsibility for actions, without another emotional-work pitch. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_providing-treatment-rationale_case-michael_07": {
     "reviewStatus": "pending",
@@ -7712,10 +7733,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_providing-treatment-rationale_case-jason_01": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-14-providing-treatment-rationale",
-    "reviewFocus": "Restore manageable as tolerability for this client rather than only a small amount; do not promise that attention to fear immediately eliminates anxiety.",
-    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
-    "languageReviewFocus": "Restore manageable as tolerability for this client rather than only a small amount; do not promise that attention to fear immediately eliminates anxiety. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Explain a possible different emotional response to self-criticism, beyond exposure or noticing alone; keep purpose modest, case-grounded and collaboratively checked.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Explain a possible different emotional response to self-criticism, beyond exposure or noticing alone; keep purpose modest, case-grounded and collaboratively checked. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_providing-treatment-rationale_case-jason_02": {
     "reviewStatus": "pending",
@@ -8041,10 +8063,11 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_providing-treatment-rationale_case-mia_easy_03": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-14-providing-treatment-rationale",
-    "reviewFocus": "Preserve tiredness without automatically intensifying it to exhaustion; the known medical context and energy-led pacing remain intact.",
-    "languageReviewPass": "2026-12-14-providing-treatment-rationale",
-    "languageReviewFocus": "Preserve tiredness without automatically intensifying it to exhaustion; the known medical context and energy-led pacing remain intact. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Answer the explicit fatigue-versus-feelings scope question precisely; distinguish therapy about daily impact from medical arthritis treatment without psychologizing fatigue.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Answer the explicit fatigue-versus-feelings scope question precisely; distinguish therapy about daily impact from medical arthritis treatment without psychologizing fatigue. Both language counterparts read; independent native-language and clinical approval remain pending.",
+    "riskFlags": []
   },
   "dp_providing-treatment-rationale_case-mia_easy_06": {
     "reviewStatus": "pending",
@@ -12686,5 +12709,69 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Add guarded, possibly compliant withdrawal with ambiguous meaning; check directly rather than declare consent, rupture or therapist fault. Independent clinical approval remains pending.",
     "languageReviewPass": "2026-12-15-chairwork-alliance-coherence",
     "languageReviewFocus": "Add guarded, possibly compliant withdrawal with ambiguous meaning; check directly rather than declare consent, rupture or therapist fault. Independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-jason_05": {
+    "reviewStatus": "pending",
+    "riskFlags": [],
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Answer the request for rehearsal directly, with a realistic limit and small steps; do not make prior emotional analysis a condition of practical help.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Answer the request for rehearsal directly, with a realistic limit and small steps; do not make prior emotional analysis a condition of practical help. Both language counterparts read; independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-laura_09": {
+    "reviewStatus": "pending",
+    "riskFlags": [],
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Accept the stated practical focus without immediately reopening emotional exploration; preserve choice and trauma pacing.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Accept the stated practical focus without immediately reopening emotional exploration; preserve choice and trauma pacing. Both language counterparts read; independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_06": {
+    "reviewStatus": "pending",
+    "riskFlags": [],
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Make practical planning a legitimate first step, without requiring needs exploration first or praising better endurance.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Make practical planning a legitimate first step, without requiring needs exploration first or praising better endurance. Both language counterparts read; independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-nina_11": {
+    "reviewStatus": "pending",
+    "riskFlags": [],
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Explain a possible experiential shift toward self-care alongside guilt, linked to her life without promising changed demands or making feelings vanish.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Explain a possible experiential shift toward self-care alongside guilt, linked to her life without promising changed demands or making feelings vanish. Both language counterparts read; independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-david_06": {
+    "reviewStatus": "pending",
+    "riskFlags": [],
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Offer practical orientation within the stated scope, distinguish angry feeling from harmful action, retain responsibility and avoid a renewed pitch after the limit.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Offer practical orientation within the stated scope, distinguish angry feeling from harmful action, retain responsibility and avoid a renewed pitch after the limit. Both language counterparts read; independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-arne_moderate_01": {
+    "reviewStatus": "pending",
+    "riskFlags": [],
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Distinguish retelling from trying a different emotional response; kindness is an optional example, not a required grief outcome or an assumed emotion.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Distinguish retelling from trying a different emotional response; kindness is an optional example, not a required grief outcome or an assumed emotion. Both language counterparts read; independent native-language and clinical approval remain pending."
+  },
+  "dp_providing-treatment-rationale_case-mia_easy_05": {
+    "reviewStatus": "pending",
+    "riskFlags": [],
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Orient to the requested practical rehearsal first; emotional clarification can help but is not a prerequisite for asking for support.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Orient to the requested practical rehearsal first; emotional clarification can help but is not a prerequisite for asking for support. Both language counterparts read; independent native-language and clinical approval remain pending."
+  },
+  "dp_exploratory-questions_case-sara_04": {
+    "reviewStatus": "pending",
+    "riskFlags": [],
+    "reviewPass": "2026-12-15-coherence-005",
+    "reviewFocus": "Explore an expressed wish and its personal meaning without requiring an early emotion label or initiating chair dialogue.",
+    "languageReviewPass": "2026-12-15-coherence-005",
+    "languageReviewFocus": "Explore an expressed wish and its personal meaning without requiring an early emotion label or initiating chair dialogue. Both language counterparts read; independent native-language and clinical approval remain pending."
   }
 };

@@ -1378,7 +1378,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] I want to ask him why he stopped trying, but I keep telling myself it is pointless.",
-        "suggestion": "When you imagine asking him that, what feeling comes up first?"
+        "suggestion": "What would you most want him to understand about how this has been for you?"
       },
       {
         "text": "[Panicked] Sometimes I delete old photos and then look for them again ten minutes later.",
@@ -1402,11 +1402,11 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Softly] I cross the street to avoid the cafe we used to call ours.",
-        "suggestion": "What comes up for you as you picture that cafe?"
+        "suggestion": "What does that cafe mean to you now?"
       },
       {
-        "text": "[Unsure] I found a restaurant I wanted to try. I nearly booked a table, then closed the page. I can't quite tell what stopped me.",
-        "suggestion": "What do you notice now as you remember closing the booking page?"
+        "text": "[A small smile] I booked a table at that restaurant I have wanted to try. Just for me. I have actually been looking forward to it.",
+        "suggestion": "What are you looking forward to about that evening?"
       },
       {
         "text": "[Quietly] I was sad when I came home. I know it was sadness. I have said that a lot, but I have not really paused to notice what that moment was like.",
@@ -1432,7 +1432,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Defensive] When I apologize to my wife, it feels like I have handed her the win.",
-        "suggestion": "What is it like for you when apologizing feels like handing her the win?"
+        "suggestion": "What would apologizing seem to say about you?"
       },
       {
         "text": "[Tense] When I am unsure of an answer in front of the team, I start talking faster so nobody notices.",
@@ -1482,7 +1482,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] I keep my eyes on the table so people will not ask me anything.",
-        "suggestion": "What is it like to keep your eyes on the table so people will not ask you anything?"
+        "suggestion": "What feels most difficult about being asked something?"
       },
       {
         "text": "[Anxious] After meetings I replay one sentence for hours and feel my face heat up.",
@@ -1532,7 +1532,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Distant] At night I pour wine before I have decided whether I actually want it.",
-        "suggestion": "What do you notice as you remember pouring the wine before deciding whether you wanted it?"
+        "suggestion": "Which part of that evening would you like us to look at?"
       },
       {
         "text": "[Tense and guarded] I wake up already planning how to get through the day without needing anyone.",
@@ -1602,7 +1602,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Vulnerable] What I want most is for my family to feel safe with me.",
-        "suggestion": "When you say safe, what happens in you around that wish?"
+        "suggestion": "What do you most want to be different in how you are with them?"
       },
       {
         "text": "[Tense] My daughter asked me to lower my voice. I did. But something happened inside before I did, and I don't know what to call it.",
@@ -1636,7 +1636,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Torn] By afternoon I realize I agreed to three things I never wanted to do.",
-        "suggestion": "Saying you did not want them, what do you notice inside?"
+        "suggestion": "Which of those three commitments would you like us to look at first?"
       },
       {
         "text": "[Tired] I compare myself to other moms and decide I have failed some test everyone else understands.",
@@ -1652,7 +1652,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tired] I crash on the sofa at night after holding everyone together all day.",
-        "suggestion": "When you stop holding everyone together, what do you meet in yourself?"
+        "suggestion": "What would help you most when you finally sit down?"
       },
       {
         "text": "[Hesitant] A colleague offered to take one of my tasks. I almost said yes. Then I heard myself saying it was no trouble, and I felt cross afterwards.",
@@ -1748,7 +1748,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Embarrassed] I want someone to notice what I do without making me beg for credit.",
-        "suggestion": "What is it like for you to want that recognition?"
+        "suggestion": "What would that recognition mean to you?"
       },
       {
         "text": "[Wounded but sharp] I hate being ordinary at work in front of everyone, like it means I have disappeared.",
@@ -1883,8 +1883,8 @@ export const STATEMENT_SETS = {
         "suggestion": "You worry that showing shame will cost you respect. Exploring it here can help you understand what happens when you feel exposed. You do not have to reveal it to your wife or team in order to work on how you respond."
       },
       {
-        "text": "[Challenging] Can we skip the feelings and just build a tool for when my chest gets hot?",
-        "suggestion": "We can work on something you can use when your chest gets hot. Understanding what you feel at that moment helps us choose a useful response: perhaps pausing, setting a limit, or saying what bothered you. We do not have to start with a long explanation."
+        "text": "[Firmly] No feelings work today. I want a tool for when my chest gets hot.",
+        "suggestion": "We can focus on a practical response today. We could rehearse a way to pause the conversation when your chest gets hot, so you have a chance to choose what you say next. Then we can check whether that is usable for you."
       },
       {
         "text": "[Worried] How does noticing a tight jaw help me lead when a meeting turns tense?",
@@ -1918,7 +1918,7 @@ export const STATEMENT_SETS = {
     "case-jason": [
       {
         "text": "[Skeptical] Does this actually help social anxiety, or am I just learning to stare at fear?",
-        "suggestion": "You want to know how this helps outside the room. We can explore what feels threatening when people look at you, and practice staying with a manageable amount of that feeling. The aim is to make speaking less of a battle with yourself."
+        "suggestion": "You want this to help outside the room. We can work with a small moment of fear and try meeting yourself with support instead of criticism. The aim is for speaking to feel less like proving your worth, not simply to get better at enduring fear. We would check together whether that approach helps you."
       },
       {
         "text": "[Blank] What if I go blank here too and waste the whole session?",
@@ -1934,7 +1934,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] Can we just script what I should say before meetings so I do not freeze?",
-        "suggestion": "We can prepare a sentence for meetings. I also want to understand what happens when you freeze, because having words ready may not be enough then. We can practice the sentence alongside noticing what helps you stay present."
+        "suggestion": "Yes. We can prepare one short sentence in your words and try saying it here at a pace that works for you. Having it ready may help, though it cannot guarantee that you will not freeze. We can adjust the practice based on what you find useful."
       },
       {
         "text": "[Anxious] How long before I can speak in meetings without my body taking over?",
@@ -2000,7 +2000,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] Can we just talk about practical things so I do not have to feel all this?",
-        "suggestion": "We can talk about practical things. I would also like to understand what makes the feelings hard to approach, so any plan takes that into account. We can begin with everyday life without asking you to go into painful memories."
+        "suggestion": "Yes. We can focus on practical things today, such as what would make the evening more manageable. You do not need to explain the feelings or return to memories for us to begin there."
       },
       {
         "text": "[Worried] What if I freeze in here and you sit there waiting for an answer?",
@@ -2088,7 +2088,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Hesitant] Can we just fix my schedule? Talking about needs sounds like another task.",
-        "suggestion": "You want less to do, not another assignment. We can look at the schedule together. Paying attention to your needs helps us decide what actually has to change, rather than make you better at fitting everything in."
+        "suggestion": "Yes. We can start with the schedule and look at what could be reduced, shared or postponed. The aim would be to lighten the load, rather than give you another assignment to fit in."
       },
       {
         "text": "[Worried] What if saying no always feels wrong no matter how much we talk?",
@@ -2108,7 +2108,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Apologetic] I could name what I need for a whole hour. Then I go home and everyone still needs things. What would actually be different?",
-        "suggestion": "Naming your needs won't remove the demands. It can help you recognise your own limits before exhaustion makes every choice harder, so caring for others can include caring for yourself. We can begin with a situation you want to understand."
+        "suggestion": "Those demands may still be there. We could work on how you respond to yourself when you need help, so there may be room for care rather than only guilt. That is more than naming a need: it could support asking for help or keeping a limit, without promising that others will change."
       },
       {
         "text": "[Worried] If we make room for my resentment, won't I just become less kind? Being useful is something I actually value.",
@@ -2188,7 +2188,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Demanding] I need anger control, not a deep dive into what I feel under it.",
-        "suggestion": "You want to stop the anger doing damage. We can work on that directly, including what happens before an outburst. Looking at the feelings involved is a way to recognize the build-up earlier, not a requirement to reveal everything at once."
+        "suggestion": "We can start with a plan for interrupting the outburst and practise how to pause without attacking the other person. You remain responsible for what you do. We can review whether the plan is useful before deciding together what other work to try."
       },
       {
         "text": "[Challenging] Can we skip childhood stuff and stay with what is happening now?",

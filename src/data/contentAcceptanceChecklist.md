@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-15-v40
-Generated: 2026-12-15T12:30:23.901Z
+Revision: 2026-12-15-v41
+Generated: 2026-12-15T13:06:54.511Z
 
 ## Gate
-- Approved items: 386/2856
+- Approved items: 380/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 133 (signals to inspect, not skill-failure verdicts)
@@ -427,31 +427,32 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_empathic-affirmation-validation_case-nora_hard_12 (pending): Do not infer a need for more time or an announced preferred outcome; honor her actual request for support before celebration. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_02 (pending): Make closest feeling idiomatic without requiring the strongest emotion or supplying which feeling must be found.
 - dp_exploratory-questions_case-sara_03 (pending): Explore the stated anger/self-judgment sequence without requiring a hidden feeling underneath. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-sara_04 (pending): Explore an expressed wish and its personal meaning without requiring an early emotion label or initiating chair dialogue.
 - dp_exploratory-questions_case-sara_05 (pending): Looking for deleted pictures does not establish inability to leave them deleted or a strongest feeling. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_06 (pending): Keep the Norwegian uncertainty about what to do rather than decide that receiving kindness is the specific difficulty. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_07 (pending): Do not add an explanation phase or require a pre-explanation feeling. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_08 (pending): Allow sadness and embarrassment together without declaring a part of sadness is asking to be noticed. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-sara_09 (pending): Leaving before tears does not by itself establish an intention to conceal a particular feeling. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-sara_10 (pending): Do not prescribe an emotional sequence before the decision to cross the street. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-sara_11 (pending): The uncompleted restaurant booking does not establish that she planned to go alone. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-sara_10 (pending): Add a concise meaning question grounded in her own scene, alongside retained questions about bodily and emotional quality.
+- dp_exploratory-questions_case-sara_11 (pending): Include an ordinary positive anticipation without insisting on hidden pain, ambivalence or a therapeutic breakthrough.
 - dp_exploratory-questions_case-sara_12 (pending): Clarify pausing to notice experience rather than the unnatural stopped-with construction; the emotion is already named and can still be explored.
 - dp_exploratory-questions_case-michael_02 (pending): Keep the sigh as a felt judgment, not an actual verdict or a literal landing; retain the open sequence question.
 - dp_exploratory-questions_case-michael_03 (pending): Not being individually praised does not necessarily mean he was not named. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-michael_04 (pending): Explore the stated scanning without assigning a protective bracing function or anticipated feeling. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-michael_05 (pending): Use natural Norwegian for apologizing to someone and staying with a feeling, without endorsing apology as actual defeat.
+- dp_exploratory-questions_case-michael_05 (pending): Explore the personal meaning of his win/lose frame rather than only repeat it; do not endorse the frame or remove responsibility.
 - dp_exploratory-questions_case-michael_08 (pending): The hurt is available, but its exact timing before the slam is not. Follow the present saying without endorsing door slamming. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-michael_09 (pending): Do not require a distinct feeling before the explosion or assume the metaphor establishes current physical violence. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-michael_10 (pending): Keep weakness as his felt experience rather than establish that others actually see a failure. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-michael_11 (pending): Acceptance of the report does not prove there was nothing left to correct. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-jason_02 (pending): Preserve a self-heard voice judgment rather than a broad claim of how he appears to others; do not endorse pathetic as a fact.
-- dp_exploratory-questions_case-jason_05 (pending): Follow the stated intention without adding that looking up itself feels risky. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-jason_05 (pending): Use a small, specific question about the avoided situation rather than repeat the whole statement; do not force a name or recalled sequence.
 - dp_exploratory-questions_case-jason_07 (pending): Tracking an exit does not establish trying to escape a particular feeling. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-jason_09 (pending): About to expose him is an immediate anticipated experience; use natural Norwegian without assuming a particular hidden feeling.
 - dp_exploratory-questions_case-jason_10 (pending): Explore the heaviness without introducing belonging as a thought he has expressed. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_01 (pending): Keep muted experience open between sadness and numbness rather than replace it with the more clinical flattened label. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_02 (pending): Do not locate a hidden feeling beneath acting as if nothing happened. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_04 (pending): Explore the actual startle without demanding access to a precise pre-thought instant. Final checking keeps this as a reported pattern rather than implying a particular remembered touch. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-laura_05 (pending): Pouring wine does not establish avoidance or what she is moving away from; do not endorse alcohol as regulation. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-laura_05 (pending): Add a concrete scene/focus choice without demanding an internal state before an automatic action or ignoring the drinking context.
 - dp_exploratory-questions_case-laura_07 (pending): Use a natural Norwegian question about the actual flat experience, without diagnosing it or assigning its cause. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_08 (pending): She turns off the song, not necessarily her sadness; do not infer that the sadness is asking for a particular need. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-laura_09 (pending): Preserve the stated anticipated trouble/scolding rather than broaden it to actual danger. Independent clinical approval remains pending.
@@ -464,15 +465,15 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-carlos_07 (pending): The old rule may evoke many responses; do not restrict the answer to feeling toward himself. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-carlos_08 (pending): Keep uncertainty and possible mixed feeling open rather than require a first emotion or a forced choice. Clenched fists alone do not establish an imminent assault. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-carlos_09 (pending): Keep the actual lingering activation without the vague assertion that something is still running inside. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-carlos_10 (pending): Use natural Norwegian while exploring the stated wish; do not declare the family already safe. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-carlos_10 (pending): Explore his expressed wish for safe family contact and his own behavior, without supplying a hidden feeling or guaranteeing others’ safety.
 - dp_exploratory-questions_case-nina_01 (pending): Guilt does not necessarily contain a global message about herself; explore its actual quality. Use natural Norwegian for the guilt arriving. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nina_02 (pending): Redoing work does not establish an inability to direct the help or a controlling motive. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nina_04 (pending): Caught my breath is recovering breath after effort, not simply taking one breath; keep the critical voice as reported without a diagnostic claim.
-- dp_exploratory-questions_case-nina_06 (pending): Ask about her current statement without inventing a separately quoted utterance or a prior event in which new words emerged.
+- dp_exploratory-questions_case-nina_06 (pending): Add an appropriate choice of a concrete scene; one clear focus question can fit without a feeling label.
 - dp_exploratory-questions_case-nina_07 (pending): Deciding she failed is a conclusion, not deliberately choosing failure; keep the test as her self-evaluative metaphor and the answer unspecified.
 - dp_exploratory-questions_case-nina_08 (pending): Keep imagined care distinct from care actually received; allow self-judgment alongside the wish rather than bypassing it with a before phase. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-nina_09 (pending): Do not require a hidden feeling under the stated anger. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-nina_10 (pending): Crash on the sofa is tired settling, not literal impact or syncope. Holding others together is support, not physically keeping everyone together; retain the stated all-day effort without inventing another fatigue cause.
+- dp_exploratory-questions_case-nina_10 (pending): Explore an immediate practical or emotional support need without assuming another inward task is wanted after exhaustion.
 - dp_exploratory-questions_case-aisha_02 (pending): Do not supply an unbearable feeling or avoidance mechanism before the relational switch. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-aisha_03 (pending): Permit blankness and uncertainty rather than require a first identifiable feeling. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-aisha_05 (pending): Clarify the current scratching/urges before deeper exploration without promising no reaction, assuming injury, or treating this first question as a complete assessment. Correct casual versus random in the Norwegian marker. Independent clinical approval remains pending.
@@ -488,14 +489,14 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_exploratory-questions_case-david_06 (pending): Keep avoiding the appearance of exposure distinct from moving away from an inner feeling or reaching for a phone. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-david_07 (pending): Use native speech for hearing a vocal resemblance rather than the double hører meg selv høres ut construction; retain the remembered father without a causal diagnosis.
 - dp_exploratory-questions_case-david_08 (pending): Uncertainty between guilt and irritation does not establish that both are present and close together. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-david_09 (pending): Wanting recognition does not establish that it has not arrived. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-david_09 (pending): Explore the meaning of his expressed wish for recognition, without endorsing superiority or requiring a vulnerable feeling beneath it.
 - dp_exploratory-questions_case-marcus_02 (pending): He has not decided what to leave alone; follow the actual uncertainty without requiring nightmare disclosure. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-marcus_04 (pending): Do not turn uncertainty between peaceful and closing-in silence into an established temporal shift. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-marcus_05 (pending): Do not assert a feeling is waiting in the apartment or require him to already know it. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-marcus_06 (pending): Preserve ignored calls rather than the phone as an object; ask about answering a call, not one of several physical phones.
-- dp_exploratory-questions_case-marcus_07 (pending): Replace a literal narrative-part construction with the anticipated loss, without establishing that the good actually will be taken away.
+- dp_exploratory-questions_case-marcus_06 (pending): Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.
+- dp_exploratory-questions_case-marcus_07 (pending): Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.
 - dp_exploratory-questions_case-marcus_08 (pending): Remove the assumption that a distinct feeling takes over after the startle. Independent clinical approval remains pending.
-- dp_exploratory-questions_case-marcus_09 (pending): Preserve the qualification about checking himself; he did not say he cannot remember laughing at all. Independent clinical approval remains pending.
+- dp_exploratory-questions_case-marcus_09 (pending): Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.
 - dp_exploratory-questions_case-arne_easy_02 (pending): The established bilingual case history specifies repairing things at a physical local workshop. Clarify the English setting and use natural Norwegian about time there, rather than introducing a course or new activity.
 - dp_exploratory-questions_case-arne_easy_03 (pending): An automatic response does not imply access to a distinct moment just before it. Independent clinical approval remains pending.
 - dp_exploratory-questions_case-arne_easy_05 (pending): Repair the conditional construction while leaving open what, if anything, would have helped from him.
@@ -555,16 +556,18 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_providing-treatment-rationale_case-sara_12 (pending): Preserve sadness about losing him rather than narrowing it to missing him; keep a small optional trial rather than promise a particular outcome.
 - dp_providing-treatment-rationale_case-michael_02 (pending): Keep a different response broad enough for behavior, not only a verbal answer; retain responsibility and the distinction between explanation and excuse.
 - dp_providing-treatment-rationale_case-michael_04 (pending): Preserve feeling exposed rather than a generic being at risk, and response rather than only answering verbally; no disclosure to others is required.
-- dp_providing-treatment-rationale_case-michael_05 (pending): Response includes a pause or action as well as words; keep the practical tool request and brief rationale without making emotional labeling a prerequisite.
+- dp_providing-treatment-rationale_case-michael_05 (pending): Make the practical priority an explicit refusal of feelings work today; honor it with a bounded rehearsal orientation and responsibility for actions, without another emotional-work pitch.
 - dp_providing-treatment-rationale_case-michael_07 (pending): Preserve reviewing where a different response was possible, rather than limit the work to what he could have said; take the effects of another outburst seriously.
 - dp_providing-treatment-rationale_case-michael_08 (pending): Keep observable behavioral change and accountability rather than make different spoken replies the sole treatment outcome.
 - dp_providing-treatment-rationale_case-michael_09 (pending): Make changes with the team idiomatic as interaction, and preserve tone or response rather than require verbal analysis as evidence of success.
 - dp_providing-treatment-rationale_case-michael_11 (pending): Preserve practicing a response beyond verbal answers and checking real-world usefulness; do not prescribe a fixed embarrassment-to-anger sequence.
-- dp_providing-treatment-rationale_case-jason_01 (pending): Restore manageable as tolerability for this client rather than only a small amount; do not promise that attention to fear immediately eliminates anxiety.
+- dp_providing-treatment-rationale_case-jason_01 (pending): Explain a possible different emotional response to self-criticism, beyond exposure or noticing alone; keep purpose modest, case-grounded and collaboratively checked.
 - dp_providing-treatment-rationale_case-jason_02 (pending): Retain going blank and loss of words rather than introduce felt emptiness; preserve may-help tentativeness and no pressure to speak.
 - dp_providing-treatment-rationale_case-jason_04 (pending): Restore a manageable part and an actual pause; the rationale is understanding at a tolerable pace, not enduring more fear.
+- dp_providing-treatment-rationale_case-jason_05 (pending): Answer the request for rehearsal directly, with a realistic limit and small steps; do not make prior emotional analysis a condition of practical help.
 - dp_providing-treatment-rationale_case-jason_10 (pending): Preserve feeling exposed in being seen rather than generic discomfort; retain that eye contact is optional and chosen connection is the aim.
 - dp_providing-treatment-rationale_case-laura_08 (pending): Make less strain with someone close natural Norwegian without equating progress with more intense emotion or disappearance of numbness.
+- dp_providing-treatment-rationale_case-laura_09 (pending): Accept the stated practical focus without immediately reopening emotional exploration; preserve choice and trauma pacing.
 - dp_providing-treatment-rationale_case-laura_11 (pending): Give mestre/cope a natural object in Norwegian without adding a diagnosis, a new job, or dismissing practical coping.
 - dp_providing-treatment-rationale_case-carlos_01 (pending): Make not giving up boundaries natural Norwegian while retaining firm expression without intimidation.
 - dp_providing-treatment-rationale_case-carlos_03 (pending): Keep respond broader than speech at the opening, and lash out broad enough for verbal or physical aggression rather than specifically striking back.
@@ -574,9 +577,11 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_providing-treatment-rationale_case-nina_02 (pending): Make guilt an experienced feeling rather than actual blame or fault; retain already available bodily noticing without requiring a thought to come first.
 - dp_providing-treatment-rationale_case-nina_04 (pending): Restore saying no as the desired outcome, not a completed no that caused guilt; distinguish the feeling from fault and retain a limit that can stand while guilt remains.
 - dp_providing-treatment-rationale_case-nina_05 (pending): Make naming needs natural spoken Norwegian without promising that asking will make someone stay.
+- dp_providing-treatment-rationale_case-nina_06 (pending): Make practical planning a legitimate first step, without requiring needs exploration first or praising better endurance.
 - dp_providing-treatment-rationale_case-nina_08 (pending): Leave the difficulty of asking open instead of declaring shame as the feeling. The rationale can still connect experience, a realistic recipient and a small request without prescribing emotional content.
 - dp_providing-treatment-rationale_case-nina_09 (pending): Render needy as needing much from others in the clients self-critical fear, not trengende suggesting poverty or destitution, and not a therapist label of demanding behavior.
 - dp_providing-treatment-rationale_case-nina_10 (pending): Preserve self-focused without intensifying it into the more pejorative self-absorbed/selvopptatt judgment.
+- dp_providing-treatment-rationale_case-nina_11 (pending): Explain a possible experiential shift toward self-care alongside guilt, linked to her life without promising changed demands or making feelings vanish.
 - dp_providing-treatment-rationale_case-nina_12 (pending): Preserve resentment as situational bitter feeling, not merely irritation or a bitter personality; make sustainable giving about capacity over time rather than only endurance.
 - dp_providing-treatment-rationale_case-aisha_03 (pending): Make naming the alarm natural Norwegian while preserving the clients metaphor and the direct clarification of drastic in the unchanged response.
 - dp_providing-treatment-rationale_case-aisha_06 (pending): Preserve distressed neediness in the clients words and urgent reassurance rather than generic need or affirmation/bekreftelse; more sources of support do not remove the need for people.
@@ -586,6 +591,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_providing-treatment-rationale_case-david_02 (pending): Present situation need not mean an event today; preserve a broad response and earlier history as optional rather than required.
 - dp_providing-treatment-rationale_case-david_03 (pending): Keep responses broad enough for withdrawal and sharp speech rather than only verbal answers, without promising his individual work alone will fix the marriage.
 - dp_providing-treatment-rationale_case-david_04 (pending): Clarify the behavior he wants to change as the event being preceded, not an unspecified thing or a deadline; retain knowing theory versus noticing experience.
+- dp_providing-treatment-rationale_case-david_06 (pending): Offer practical orientation within the stated scope, distinguish angry feeling from harmful action, retain responsibility and avoid a renewed pitch after the limit.
 - dp_providing-treatment-rationale_case-david_09 (pending): Keep a different response broad enough for behavioral change, with usefulness checked rather than insight treated as the outcome.
 - dp_providing-treatment-rationale_case-david_10 (pending): Preserve choice in responding, including staying rather than withdrawing, not only a choice of spoken answer.
 - dp_providing-treatment-rationale_case-david_12 (pending): Preserve the hurt of criticism explicitly, and diminishing as feeling made small rather than necessarily humiliating; retain dignity and room to flag the therapists impact.
@@ -599,6 +605,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_providing-treatment-rationale_case-arne_easy_08 (pending): Make guilt explicitly the feeling arising, not fault; enjoyment and grief can both matter.
 - dp_providing-treatment-rationale_case-arne_easy_09 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
 - dp_providing-treatment-rationale_case-arne_easy_11 (pending): Render practical help in its own right idiomatically, without making emotional insight a requirement before a practical problem merits attention.
+- dp_providing-treatment-rationale_case-arne_moderate_01 (pending): Distinguish retelling from trying a different emotional response; kindness is an optional example, not a required grief outcome or an assumed emotion.
 - dp_providing-treatment-rationale_case-arne_moderate_03 (pending): Replace procedural constant checking with hearing along the way whether he wants to continue; preserve brief slowing and ongoing choice without keeping him in an unwanted feeling. Resolve the earlier clinical-007 language question editorially.
 - dp_providing-treatment-rationale_case-arne_moderate_04 (pending): Make hearing anger idiomatic as listening to it; keep possible information rather than blame of Eva as the required meaning.
 - dp_providing-treatment-rationale_case-arne_moderate_05 (pending): Make hearing the good day and grief together natural Norwegian, and retain guilt as a feeling rather than actual fault.
@@ -612,7 +619,8 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_providing-treatment-rationale_case-arne_hard_10 (pending): Clarify life at home rather than physically changing the home, and support for the client rather than support needed by an abstract gap; retain no immediate-change guarantee.
 - dp_providing-treatment-rationale_case-arne_hard_12 (pending): Make persuaded out of loving natural Norwegian and guilt explicitly a feeling rather than fault; keep love intact and meaning checked against his own experience.
 - dp_providing-treatment-rationale_case-mia_easy_02 (pending): Make the need for something to be respected natural Norwegian; anger can be useful to hear without having to intensify it.
-- dp_providing-treatment-rationale_case-mia_easy_03 (pending): Preserve tiredness without automatically intensifying it to exhaustion; the known medical context and energy-led pacing remain intact.
+- dp_providing-treatment-rationale_case-mia_easy_03 (pending): Answer the explicit fatigue-versus-feelings scope question precisely; distinguish therapy about daily impact from medical arthritis treatment without psychologizing fatigue.
+- dp_providing-treatment-rationale_case-mia_easy_05 (pending): Orient to the requested practical rehearsal first; emotional clarification can help but is not a prerequisite for asking for support.
 - dp_providing-treatment-rationale_case-mia_easy_06 (pending): Render being made grateful as an unwanted therapeutic aim, not the unnatural passive made-grateful construction; no gratitude-for-illness lesson is required.
 - dp_providing-treatment-rationale_case-mia_easy_09 (pending): Check the concern-specific purpose of emotion work alongside pacing, choice and respect for the external situation.
 - dp_providing-treatment-rationale_case-mia_easy_11 (pending): Use the everyday Norwegian term for her established rheumatoid arthritis; emotional work accompanies medical care and does not establish an emotional cause of the disease.

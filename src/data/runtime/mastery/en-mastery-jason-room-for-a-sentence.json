@@ -6,7 +6,7 @@
   "supportedLevels": [
     "easy"
   ],
-  "revision": "2026-12-15-v40",
+  "revision": "2026-12-15-v41",
   "title": "Jason · Room for a sentence",
   "orientation": "Small moments about speaking, being seen and wanting company. Pauses and corrections can be useful responses. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -48,7 +48,7 @@
       "bridge": "He asks what talking about feelings can offer.",
       "prompt": "Connect the work to his difficulty speaking, modestly.",
       "text": "[Skeptical] Does this actually help social anxiety, or am I just learning to stare at fear?",
-      "suggestion": "You want to know how this helps outside the room. We can explore what feels threatening when people look at you, and practice staying with a manageable amount of that feeling. The aim is to make speaking less of a battle with yourself."
+      "suggestion": "You want this to help outside the room. We can work with a small moment of fear and try meeting yourself with support instead of criticism. The aim is for speaking to feel less like proving your worth, not simply to get better at enduring fear. We would check together whether that approach helps you."
     },
     {
       "id": "mastery_jason_04",

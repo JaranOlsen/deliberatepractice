@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T12:30:23.900Z",
-  "revision": "2026-12-15-v40",
+  "generatedAt": "2026-12-15T13:06:54.510Z",
+  "revision": "2026-12-15-v41",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -8334,6 +8334,27 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Explore an expressed wish and its personal meaning without requiring an early emotion label or initiating chair dialogue.",
+      "id": "dp_exploratory-questions_case-sara_04",
+      "order": 4,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] I want to ask him why he stopped trying, but I keep telling myself it is pointless.",
+        "response": "What would you most want him to understand about how this has been for you?"
+      },
+      "no": {
+        "statement": "[Lavmælt] Jeg vil spørre ham hvorfor han sluttet å prøve, men jeg sier til meg selv at det ikke er noen vits.",
+        "response": "Hva skulle du aller helst ønske at han forsto om hvordan dette har vært for deg?"
+      }
+    },
+    {
+      "skillId": "exploratory-questions",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-10-exploratory-questions",
       "reviewFocus": "Looking for deleted pictures does not establish inability to leave them deleted or a strongest feeling. Independent clinical approval remains pending.",
       "id": "dp_exploratory-questions_case-sara_05",
@@ -8439,8 +8460,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-10-exploratory-questions",
-      "reviewFocus": "Do not prescribe an emotional sequence before the decision to cross the street. Independent clinical approval remains pending.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Add a concise meaning question grounded in her own scene, alongside retained questions about bodily and emotional quality.",
       "id": "dp_exploratory-questions_case-sara_10",
       "order": 10,
       "caseId": "case-sara",
@@ -8450,18 +8471,18 @@
       "riskFlags": [],
       "en": {
         "statement": "[Softly] I cross the street to avoid the cafe we used to call ours.",
-        "response": "What comes up for you as you picture that cafe?"
+        "response": "What does that cafe mean to you now?"
       },
       "no": {
         "statement": "[Lavmælt] Jeg krysser gata for å unngå kafeen vi pleide å kalle vår.",
-        "response": "Hva vekkes i deg når du ser for deg den kafeen?"
+        "response": "Hva betyr den kafeen for deg nå?"
       }
     },
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-10-exploratory-questions",
-      "reviewFocus": "The uncompleted restaurant booking does not establish that she planned to go alone. Independent clinical approval remains pending.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Include an ordinary positive anticipation without insisting on hidden pain, ambivalence or a therapeutic breakthrough.",
       "id": "dp_exploratory-questions_case-sara_11",
       "order": 11,
       "caseId": "case-sara",
@@ -8470,12 +8491,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Unsure] I found a restaurant I wanted to try. I nearly booked a table, then closed the page. I can't quite tell what stopped me.",
-        "response": "What do you notice now as you remember closing the booking page?"
+        "statement": "[A small smile] I booked a table at that restaurant I have wanted to try. Just for me. I have actually been looking forward to it.",
+        "response": "What are you looking forward to about that evening?"
       },
       "no": {
-        "statement": "[Usikker] Jeg fant en restaurant jeg ville prøve. Jeg holdt på å bestille bord, men lukket siden. Jeg vet ikke helt hva som stoppet meg.",
-        "response": "Hva merker du nå når du husker at du lukket bestillingssiden?"
+        "statement": "[Smiler litt] Jeg bestilte bord på den restauranten jeg har hatt lyst til å prøve. Bare til meg. Jeg har faktisk gledet meg.",
+        "response": "Hva gleder du deg til ved den kvelden?"
       }
     },
     {
@@ -8565,8 +8586,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-13-exploratory-questions",
-      "reviewFocus": "Use natural Norwegian for apologizing to someone and staying with a feeling, without endorsing apology as actual defeat.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Explore the personal meaning of his win/lose frame rather than only repeat it; do not endorse the frame or remove responsibility.",
       "id": "dp_exploratory-questions_case-michael_05",
       "order": 5,
       "caseId": "case-michael",
@@ -8576,11 +8597,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Defensive] When I apologize to my wife, it feels like I have handed her the win.",
-        "response": "What is it like for you when apologizing feels like handing her the win?"
+        "response": "What would apologizing seem to say about you?"
       },
       "no": {
         "statement": "[Defensiv] Når jeg sier unnskyld til kona mi, føles det som om jeg har gitt henne seieren.",
-        "response": "Hvordan er det for deg når det å si unnskyld kjennes som å gi henne seieren?"
+        "response": "Hva ville det si om deg hvis du sa unnskyld?"
       }
     },
     {
@@ -8691,8 +8712,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-10-exploratory-questions",
-      "reviewFocus": "Follow the stated intention without adding that looking up itself feels risky. Independent clinical approval remains pending.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Use a small, specific question about the avoided situation rather than repeat the whole statement; do not force a name or recalled sequence.",
       "id": "dp_exploratory-questions_case-jason_05",
       "order": 5,
       "caseId": "case-jason",
@@ -8702,11 +8723,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Hesitant] I keep my eyes on the table so people will not ask me anything.",
-        "response": "What is it like to keep your eyes on the table so people will not ask you anything?"
+        "response": "What feels most difficult about being asked something?"
       },
       "no": {
         "statement": "[Nølende] Jeg holder blikket på bordet så folk ikke skal spørre meg om noe.",
-        "response": "Hvordan er det å holde blikket på bordet så folk ikke skal spørre deg om noe?"
+        "response": "Hva kjennes vanskeligst ved å få et spørsmål?"
       }
     },
     {
@@ -8838,8 +8859,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-10-exploratory-questions",
-      "reviewFocus": "Pouring wine does not establish avoidance or what she is moving away from; do not endorse alcohol as regulation. Independent clinical approval remains pending.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Add a concrete scene/focus choice without demanding an internal state before an automatic action or ignoring the drinking context.",
       "id": "dp_exploratory-questions_case-laura_05",
       "order": 5,
       "caseId": "case-laura",
@@ -8849,11 +8870,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Distant] At night I pour wine before I have decided whether I actually want it.",
-        "response": "What do you notice as you remember pouring the wine before deciding whether you wanted it?"
+        "response": "Which part of that evening would you like us to look at?"
       },
       "no": {
         "statement": "[Fjern] Om kvelden heller jeg opp vin før jeg har bestemt meg for om jeg egentlig vil ha det.",
-        "response": "Hva merker du når du husker at du helte opp vin før du hadde bestemt deg for om du ville ha den?"
+        "response": "Hvilken del av den kvelden vil du at vi skal se nærmere på?"
       }
     },
     {
@@ -9111,8 +9132,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-10-exploratory-questions",
-      "reviewFocus": "Use natural Norwegian while exploring the stated wish; do not declare the family already safe. Independent clinical approval remains pending.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Explore his expressed wish for safe family contact and his own behavior, without supplying a hidden feeling or guaranteeing others’ safety.",
       "id": "dp_exploratory-questions_case-carlos_10",
       "order": 10,
       "caseId": "case-carlos",
@@ -9122,11 +9143,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Vulnerable] What I want most is for my family to feel safe with me.",
-        "response": "When you say safe, what happens in you around that wish?"
+        "response": "What do you most want to be different in how you are with them?"
       },
       "no": {
         "statement": "[Sårbar] Det jeg vil mest, er at familien min skal føle seg trygg med meg.",
-        "response": "Når du sier «trygg», hva kjenner du i deg rundt det ønsket?"
+        "response": "Hva vil du aller helst at skal bli annerledes i måten du er sammen med dem på?"
       }
     },
     {
@@ -9195,8 +9216,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-13-exploratory-questions",
-      "reviewFocus": "Ask about her current statement without inventing a separately quoted utterance or a prior event in which new words emerged.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Add an appropriate choice of a concrete scene; one clear focus question can fit without a feeling label.",
       "id": "dp_exploratory-questions_case-nina_06",
       "order": 6,
       "caseId": "case-nina",
@@ -9206,11 +9227,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Torn] By afternoon I realize I agreed to three things I never wanted to do.",
-        "response": "Saying you did not want them, what do you notice inside?"
+        "response": "Which of those three commitments would you like us to look at first?"
       },
       "no": {
         "statement": "[Splittet] Utpå ettermiddagen skjønner jeg at jeg har sagt ja til tre ting jeg aldri hadde lyst til.",
-        "response": "Når du sier at du ikke hadde lyst, hva legger du merke til inni deg?"
+        "response": "Hvilken av de tre tingene du sa ja til, vil du at vi skal se på først?"
       }
     },
     {
@@ -9279,8 +9300,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-13-exploratory-questions",
-      "reviewFocus": "Crash on the sofa is tired settling, not literal impact or syncope. Holding others together is support, not physically keeping everyone together; retain the stated all-day effort without inventing another fatigue cause.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Explore an immediate practical or emotional support need without assuming another inward task is wanted after exhaustion.",
       "id": "dp_exploratory-questions_case-nina_10",
       "order": 10,
       "caseId": "case-nina",
@@ -9290,11 +9311,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tired] I crash on the sofa at night after holding everyone together all day.",
-        "response": "When you stop holding everyone together, what do you meet in yourself?"
+        "response": "What would help you most when you finally sit down?"
       },
       "no": {
         "statement": "[Sliten] Jeg synker helt utslitt ned i sofaen om kvelden etter å ha holdt alle de andre oppe hele dagen.",
-        "response": "Når du ikke lenger holder alle de andre oppe, hva møter du i deg selv?"
+        "response": "Hva ville vært mest til hjelp når du endelig setter deg ned?"
       }
     },
     {
@@ -9617,8 +9638,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-10-exploratory-questions",
-      "reviewFocus": "Wanting recognition does not establish that it has not arrived. Independent clinical approval remains pending.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Explore the meaning of his expressed wish for recognition, without endorsing superiority or requiring a vulnerable feeling beneath it.",
       "id": "dp_exploratory-questions_case-david_09",
       "order": 9,
       "caseId": "case-david",
@@ -9628,11 +9649,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Embarrassed] I want someone to notice what I do without making me beg for credit.",
-        "response": "What is it like for you to want that recognition?"
+        "response": "What would that recognition mean to you?"
       },
       "no": {
         "statement": "[Flau] Jeg vil at noen skal legge merke til det jeg gjør uten at jeg må tigge om anerkjennelse.",
-        "response": "Hvordan er det for deg å ønske den anerkjennelsen?"
+        "response": "Hva ville den anerkjennelsen bety for deg?"
       }
     },
     {
@@ -9703,8 +9724,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-13-exploratory-questions",
-      "reviewFocus": "Preserve ignored calls rather than the phone as an object; ask about answering a call, not one of several physical phones.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.",
       "id": "dp_exploratory-questions_case-marcus_06",
       "order": 6,
       "caseId": "case-marcus",
@@ -9717,15 +9738,15 @@
         "response": "What happens inside as you imagine answering one of those calls?"
       },
       "no": {
-        "statement": "Jeg holder lyset dempet og lar være å svare når noen ringer, så verden holder seg langt unna.",
+        "statement": "[Stille og på vakt] Jeg holder lyset dempet og lar være å svare når noen ringer, så verden holder seg langt unna.",
         "response": "Hva skjer inni deg når du ser for deg å svare på en av de oppringningene?"
       }
     },
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-13-exploratory-questions",
-      "reviewFocus": "Replace a literal narrative-part construction with the anticipated loss, without establishing that the good actually will be taken away.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.",
       "id": "dp_exploratory-questions_case-marcus_07",
       "order": 7,
       "caseId": "case-marcus",
@@ -9738,7 +9759,7 @@
         "response": "What feeling comes up while you wait for it to be taken back?"
       },
       "no": {
-        "statement": "Når noe godt skjer, venter jeg på at det skal bli tatt tilbake.",
+        "statement": "[Flatt] Når noe godt skjer, venter jeg på at det skal bli tatt tilbake.",
         "response": "Hvilken følelse kommer opp mens du venter på at det skal bli tatt tilbake?"
       }
     },
@@ -9766,8 +9787,8 @@
     {
       "skillId": "exploratory-questions",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-10-exploratory-questions",
-      "reviewFocus": "Preserve the qualification about checking himself; he did not say he cannot remember laughing at all. Independent clinical approval remains pending.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Restore the missing Norwegian delivery cue to match the English client line; substantive wording and response remain unchanged.",
       "id": "dp_exploratory-questions_case-marcus_09",
       "order": 9,
       "caseId": "case-marcus",
@@ -9780,7 +9801,7 @@
         "response": "What is it like not to remember the last time you really laughed without checking yourself?"
       },
       "no": {
-        "statement": "Jeg husker ikke sist jeg lo ordentlig uten å holde igjen.",
+        "statement": "[Stille og på vakt] Jeg husker ikke sist jeg lo ordentlig uten å holde igjen.",
         "response": "Hvordan er det å ikke huske sist du lo ordentlig uten å holde igjen?"
       }
     },
@@ -11026,8 +11047,8 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-providing-treatment-rationale",
-      "reviewFocus": "Response includes a pause or action as well as words; keep the practical tool request and brief rationale without making emotional labeling a prerequisite.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Make the practical priority an explicit refusal of feelings work today; honor it with a bounded rehearsal orientation and responsibility for actions, without another emotional-work pitch.",
       "id": "dp_providing-treatment-rationale_case-michael_05",
       "order": 5,
       "caseId": "case-michael",
@@ -11036,12 +11057,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Challenging] Can we skip the feelings and just build a tool for when my chest gets hot?",
-        "response": "We can work on something you can use when your chest gets hot. Understanding what you feel at that moment helps us choose a useful response: perhaps pausing, setting a limit, or saying what bothered you. We do not have to start with a long explanation."
+        "statement": "[Firmly] No feelings work today. I want a tool for when my chest gets hot.",
+        "response": "We can focus on a practical response today. We could rehearse a way to pause the conversation when your chest gets hot, so you have a chance to choose what you say next. Then we can check whether that is usable for you."
       },
       "no": {
-        "statement": "[Utfordrende] Kan vi hoppe over følelsene og bare lage et verktøy for når brystet blir varmt?",
-        "response": "Vi kan jobbe med noe du kan bruke når det blir varmt i brystet. Å forstå hva du kjenner da, hjelper oss å velge en nyttig måte å reagere på: kanskje å stoppe opp, sette en grense eller si hva som plaget deg. Vi trenger ikke begynne med en lang forklaring."
+        "statement": "[Bestemt] Ikke noe følelsesarbeid i dag. Jeg vil ha noe jeg kan bruke når det blir varmt i brystet.",
+        "response": "Vi kan jobbe med en praktisk måte å reagere på i dag. Vi kan øve på å ta en pause i samtalen når det blir varmt i brystet, slik at du får litt tid til å velge hva du sier videre. Så kan vi se om det er noe du kan bruke."
       }
     },
     {
@@ -11131,8 +11152,8 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-providing-treatment-rationale",
-      "reviewFocus": "Restore manageable as tolerability for this client rather than only a small amount; do not promise that attention to fear immediately eliminates anxiety.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Explain a possible different emotional response to self-criticism, beyond exposure or noticing alone; keep purpose modest, case-grounded and collaboratively checked.",
       "id": "dp_providing-treatment-rationale_case-jason_01",
       "order": 1,
       "caseId": "case-jason",
@@ -11142,11 +11163,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Skeptical] Does this actually help social anxiety, or am I just learning to stare at fear?",
-        "response": "You want to know how this helps outside the room. We can explore what feels threatening when people look at you, and practice staying with a manageable amount of that feeling. The aim is to make speaking less of a battle with yourself."
+        "response": "You want this to help outside the room. We can work with a small moment of fear and try meeting yourself with support instead of criticism. The aim is for speaking to feel less like proving your worth, not simply to get better at enduring fear. We would check together whether that approach helps you."
       },
       "no": {
         "statement": "[Skeptisk] Hjelper dette faktisk sosial angst, eller lærer jeg bare å stirre på frykten?",
-        "response": "Du vil vite hvordan dette hjelper utenfor terapirommet. Vi kan utforske hva som kjennes truende når folk ser på deg, og øve på å være litt i den følelsen, i et omfang du kan håndtere. Målet er at det å snakke skal bli mindre av en kamp med deg selv."
+        "response": "Du vil at dette skal hjelpe utenfor terapirommet. Vi kan ta for oss et lite øyeblikk med frykt og prøve å møte deg selv med støtte i stedet for kritikk. Målet er at det å snakke skal kjennes mindre som å måtte bevise at du er god nok, ikke bare at du skal tåle frykten bedre. Vi kan se sammen om det er til hjelp for deg."
       }
     },
     {
@@ -11194,6 +11215,27 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Answer the request for rehearsal directly, with a realistic limit and small steps; do not make prior emotional analysis a condition of practical help.",
+      "id": "dp_providing-treatment-rationale_case-jason_05",
+      "order": 5,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Can we just script what I should say before meetings so I do not freeze?",
+        "response": "Yes. We can prepare one short sentence in your words and try saying it here at a pace that works for you. Having it ready may help, though it cannot guarantee that you will not freeze. We can adjust the practice based on what you find useful."
+      },
+      "no": {
+        "statement": "[Nølende] Kan vi ikke bare lage et manus for hva jeg skal si før møter, så jeg ikke stivner?",
+        "response": "Ja. Vi kan lage én kort setning med dine egne ord og prøve å si den her i et tempo som passer deg. Det kan være til hjelp å ha den klar, selv om det ikke garanterer at du slipper å stivne. Vi kan tilpasse øvingen etter hva du har nytte av."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-14-providing-treatment-rationale",
       "reviewFocus": "Preserve feeling exposed in being seen rather than generic discomfort; retain that eye contact is optional and chosen connection is the aim.",
       "id": "dp_providing-treatment-rationale_case-jason_10",
@@ -11231,6 +11273,27 @@
       "no": {
         "statement": "[Langsomt og flatt] Hvordan skal jeg vite at dette virker når jeg fortsatt er nummen de fleste dager?",
         "response": "Vi kan se etter endringer som betyr noe for deg, selv om nummenheten fortsatt er der: et øyeblikk med interesse, at det blir litt lettere å være sammen med noen som står deg nær, eller å klare å være til stede litt lenger. Det hjelper oss å vurdere sammen om arbeidet er nyttig."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Accept the stated practical focus without immediately reopening emotional exploration; preserve choice and trauma pacing.",
+      "id": "dp_providing-treatment-rationale_case-laura_09",
+      "order": 9,
+      "caseId": "case-laura",
+      "caseLabel": "Laura (Moderate)",
+      "caseName": "Laura G.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Can we just talk about practical things so I do not have to feel all this?",
+        "response": "Yes. We can focus on practical things today, such as what would make the evening more manageable. You do not need to explain the feelings or return to memories for us to begin there."
+      },
+      "no": {
+        "statement": "[Nølende] Kan vi ikke bare snakke om praktiske ting så jeg slipper å kjenne alt dette?",
+        "response": "Ja. Vi kan holde oss til praktiske ting i dag, for eksempel hva som kan gjøre kvelden mer håndterbar. Du trenger ikke forklare følelsene eller gå tilbake til minner for at vi skal begynne der."
       }
     },
     {
@@ -11427,6 +11490,27 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Make practical planning a legitimate first step, without requiring needs exploration first or praising better endurance.",
+      "id": "dp_providing-treatment-rationale_case-nina_06",
+      "order": 6,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] Can we just fix my schedule? Talking about needs sounds like another task.",
+        "response": "Yes. We can start with the schedule and look at what could be reduced, shared or postponed. The aim would be to lighten the load, rather than give you another assignment to fit in."
+      },
+      "no": {
+        "statement": "[Nølende] Kan vi bare fikse timeplanen min? Å snakke om behov høres ut som enda en oppgave.",
+        "response": "Ja. Vi kan begynne med timeplanen og se på hva som kan kuttes ned, deles med andre eller utsettes. Målet er å lette belastningen, fremfor å gi deg enda en oppgave du må få plass til."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-14-providing-treatment-rationale",
       "reviewFocus": "Leave the difficulty of asking open instead of declaring shame as the feeling. The rationale can still connect experience, a realistic recipient and a small request without prescribing emotional content.",
       "id": "dp_providing-treatment-rationale_case-nina_08",
@@ -11485,6 +11569,27 @@
       "no": {
         "statement": "[Sliten] Hvordan skal jeg vite at dette faktisk hjelper og ikke bare gjør meg mer opptatt av meg selv?",
         "response": "Du vil ha hjelp, ikke bare bli mer opptatt av deg selv. Vi kan se etter endringer du selv ønsker: å be mer direkte om hjelp, få litt hvile eller si nei når du er utslitt. Det hjelper oss å se om oppmerksomheten mot følelsene dine gjør en forskjell i hverdagen."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Explain a possible experiential shift toward self-care alongside guilt, linked to her life without promising changed demands or making feelings vanish.",
+      "id": "dp_providing-treatment-rationale_case-nina_11",
+      "order": 11,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Apologetic] I could name what I need for a whole hour. Then I go home and everyone still needs things. What would actually be different?",
+        "response": "Those demands may still be there. We could work on how you respond to yourself when you need help, so there may be room for care rather than only guilt. That is more than naming a need: it could support asking for help or keeping a limit, without promising that others will change."
+      },
+      "no": {
+        "statement": "[Unnskyldende] Jeg kan snakke om hva jeg trenger i en hel time. Så går jeg hjem, og alle trenger fortsatt noe. Hva ville egentlig vært annerledes?",
+        "response": "Kravene kan fortsatt være der. Vi kan jobbe med hvordan du møter deg selv når du trenger hjelp, slik at det kan bli plass til omsorg og ikke bare skyld. Det er mer enn å sette navn på et behov: Det kan støtte deg i å be om hjelp eller holde fast ved en grense, uten at vi kan love at andre endrer seg."
       }
     },
     {
@@ -11677,6 +11782,27 @@
       "no": {
         "statement": "[Kontrollert] Jeg kan teorien allerede. Hvorfor bruke tid på følelser i stedet for å fikse atferd?",
         "response": "Å kjenne teorien og å merke reaksjonen din i øyeblikket er to forskjellige ting. Vi kan se nærmere på det du kjenner rett før du gjør det du ønsker å endre på. Da får vi noe konkret å øve på, utover å vite hvordan det burde fungere."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Offer practical orientation within the stated scope, distinguish angry feeling from harmful action, retain responsibility and avoid a renewed pitch after the limit.",
+      "id": "dp_providing-treatment-rationale_case-david_06",
+      "order": 6,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Demanding] I need anger control, not a deep dive into what I feel under it.",
+        "response": "We can start with a plan for interrupting the outburst and practise how to pause without attacking the other person. You remain responsible for what you do. We can review whether the plan is useful before deciding together what other work to try."
+      },
+      "no": {
+        "statement": "[Kravstor] Jeg trenger sinnekontroll, ikke et dypdykk i hva jeg føler under det.",
+        "response": "Vi kan begynne med en plan for å avbryte utbruddet og øve på å ta en pause uten å angripe den andre. Du har fortsatt ansvar for det du gjør. Vi kan se om planen er nyttig før vi sammen bestemmer hva mer vi skal jobbe med."
       }
     },
     {
@@ -11957,6 +12083,27 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Distinguish retelling from trying a different emotional response; kindness is an optional example, not a required grief outcome or an assumed emotion.",
+      "id": "dp_providing-treatment-rationale_case-arne_moderate_01",
+      "order": 13,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Skeptical] I’ve told this story before. What would be different here?",
+        "response": "Retelling it may not be what you need. We could work with one moment that still troubles you and try a kinder response to yourself, if that fits. The aim would be a different experience of that moment, not a better account of the story."
+      },
+      "no": {
+        "statement": "[Skeptisk] Jeg har fortalt denne historien før. Hva ville være annerledes her?",
+        "response": "Det er ikke sikkert du trenger å fortelle det på nytt. Vi kan ta for oss ett øyeblikk som fortsatt plager deg, og prøve å møte deg selv med mer vennlighet, hvis det passer. Målet er å kunne oppleve det øyeblikket annerledes, ikke å fortelle historien bedre."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-14-providing-treatment-rationale",
       "reviewFocus": "Replace procedural constant checking with hearing along the way whether he wants to continue; preserve brief slowing and ongoing choice without keeping him in an unwanted feeling. Resolve the earlier clinical-007 language question editorially.",
       "id": "dp_providing-treatment-rationale_case-arne_moderate_03",
@@ -12230,8 +12377,8 @@
     {
       "skillId": "providing-treatment-rationale",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-providing-treatment-rationale",
-      "reviewFocus": "Preserve tiredness without automatically intensifying it to exhaustion; the known medical context and energy-led pacing remain intact.",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Answer the explicit fatigue-versus-feelings scope question precisely; distinguish therapy about daily impact from medical arthritis treatment without psychologizing fatigue.",
       "id": "dp_providing-treatment-rationale_case-mia_easy_03",
       "order": 3,
       "caseId": "case-mia",
@@ -12241,11 +12388,32 @@
       "riskFlags": [],
       "en": {
         "statement": "[Questioning] Are we going to work on the tiredness or my feelings?",
-        "response": "We can make room for both, and let your energy guide how much emotional work we do."
+        "response": "We can work on how tiredness affects your day, or on the feelings that come with it, depending on what you want and have energy for. Treating the arthritis itself belongs with your medical care; you do not have to explore feelings before we can discuss practical support."
       },
       "no": {
         "statement": "[Spørrende] Skal vi jobbe med slitenheten eller følelsene mine?",
-        "response": "Vi kan gi plass til begge deler, og la kreftene dine styre hvor mye emosjonelt arbeid vi gjør."
+        "response": "Vi kan jobbe med hvordan slitenheten påvirker dagen din, eller med følelsene som følger med, ut fra hva du ønsker og har krefter til. Selve leddgikten behandles i den medisinske oppfølgingen din; du trenger ikke utforske følelser før vi kan snakke om praktisk støtte."
+      }
+    },
+    {
+      "skillId": "providing-treatment-rationale",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-coherence-005",
+      "reviewFocus": "Orient to the requested practical rehearsal first; emotional clarification can help but is not a prerequisite for asking for support.",
+      "id": "dp_providing-treatment-rationale_case-mia_easy_05",
+      "order": 5,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Practical] Could we work on asking Alex for help?",
+        "response": "Yes. We can try a short request in your own words and see whether it says what you want. You do not have to sort out all your feelings before we practise asking."
+      },
+      "no": {
+        "statement": "[Praktisk] Kan vi jobbe med å be Alex om hjelp?",
+        "response": "Ja. Vi kan prøve en kort forespørsel med dine egne ord og se om den får frem det du ønsker. Du trenger ikke få klarhet i alle følelsene før vi øver på å spørre."
       }
     },
     {
@@ -40639,12 +40807,12 @@
               "difficulty": "easy",
               "riskFlags": [],
               "en": {
-                "statement": "[Unsure] I found a restaurant I wanted to try. I nearly booked a table, then closed the page. I can't quite tell what stopped me.",
-                "response": "What do you notice now as you remember closing the booking page?"
+                "statement": "[A small smile] I booked a table at that restaurant I have wanted to try. Just for me. I have actually been looking forward to it.",
+                "response": "What are you looking forward to about that evening?"
               },
               "no": {
-                "statement": "[Usikker] Jeg fant en restaurant jeg ville prøve. Jeg holdt på å bestille bord, men lukket siden. Jeg vet ikke helt hva som stoppet meg.",
-                "response": "Hva merker du nå når du husker at du lukket bestillingssiden?"
+                "statement": "[Smiler litt] Jeg bestilte bord på den restauranten jeg har hatt lyst til å prøve. Bare til meg. Jeg har faktisk gledet meg.",
+                "response": "Hva gleder du deg til ved den kvelden?"
               }
             }
           ]
@@ -40945,11 +41113,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Demanding] I need anger control, not a deep dive into what I feel under it.",
-                "response": "You want to stop the anger doing damage. We can work on that directly, including what happens before an outburst. Looking at the feelings involved is a way to recognize the build-up earlier, not a requirement to reveal everything at once."
+                "response": "We can start with a plan for interrupting the outburst and practise how to pause without attacking the other person. You remain responsible for what you do. We can review whether the plan is useful before deciding together what other work to try."
               },
               "no": {
                 "statement": "[Kravstor] Jeg trenger sinnekontroll, ikke et dypdykk i hva jeg føler under det.",
-                "response": "Du vil hindre at sinnet gjør skade. Vi kan jobbe direkte med det, også med det som skjer før et utbrudd. Å se på følelsene som er der, er en måte å kjenne igjen oppbyggingen tidligere på. Du trenger ikke fortelle alt på én gang."
+                "response": "Vi kan begynne med en plan for å avbryte utbruddet og øve på å ta en pause uten å angripe den andre. Du har fortsatt ansvar for det du gjør. Vi kan se om planen er nyttig før vi sammen bestemmer hva mer vi skal jobbe med."
               }
             },
             {

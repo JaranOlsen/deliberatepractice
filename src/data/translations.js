@@ -3102,7 +3102,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-sara_04": {
       "text": "[Lavmælt] Jeg vil spørre ham hvorfor han sluttet å prøve, men jeg sier til meg selv at det ikke er noen vits.",
-      "suggestion": "Når du ser for deg å spørre ham om det, hvilken følelse kommer først?"
+      "suggestion": "Hva skulle du aller helst ønske at han forsto om hvordan dette har vært for deg?"
     },
     "dp_exploratory-questions_case-sara_05": {
       "text": "[Panisk] Noen ganger sletter jeg gamle bilder og leter etter dem igjen ti minutter senere.",
@@ -3126,7 +3126,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-sara_10": {
       "text": "[Lavmælt] Jeg krysser gata for å unngå kafeen vi pleide å kalle vår.",
-      "suggestion": "Hva vekkes i deg når du ser for deg den kafeen?"
+      "suggestion": "Hva betyr den kafeen for deg nå?"
     },
     "dp_exploratory-questions_case-michael_01": {
       "text": "[Anspent og sint] Når noen retter på én detalj, blir jeg sint og flau samtidig.",
@@ -3146,7 +3146,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-michael_05": {
       "text": "[Defensiv] Når jeg sier unnskyld til kona mi, føles det som om jeg har gitt henne seieren.",
-      "suggestion": "Hvordan er det for deg når det å si unnskyld kjennes som å gi henne seieren?"
+      "suggestion": "Hva ville det si om deg hvis du sa unnskyld?"
     },
     "dp_exploratory-questions_case-michael_06": {
       "text": "[Anspent] Når jeg er usikker på et svar foran teamet, begynner jeg å snakke fortere så ingen skal merke det.",
@@ -3186,7 +3186,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-jason_05": {
       "text": "[Nølende] Jeg holder blikket på bordet så folk ikke skal spørre meg om noe.",
-      "suggestion": "Hvordan er det å holde blikket på bordet så folk ikke skal spørre deg om noe?"
+      "suggestion": "Hva kjennes vanskeligst ved å få et spørsmål?"
     },
     "dp_exploratory-questions_case-jason_06": {
       "text": "[Engstelig] Etter møter spiller jeg av én setning i timevis og kjenner ansiktet bli varmt.",
@@ -3226,7 +3226,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-laura_05": {
       "text": "[Fjern] Om kvelden heller jeg opp vin før jeg har bestemt meg for om jeg egentlig vil ha det.",
-      "suggestion": "Hva merker du når du husker at du helte opp vin før du hadde bestemt deg for om du ville ha den?"
+      "suggestion": "Hvilken del av den kvelden vil du at vi skal se nærmere på?"
     },
     "dp_exploratory-questions_case-laura_06": {
       "text": "[Anspent og på vakt] Jeg våkner og planlegger allerede hvordan jeg skal komme gjennom dagen uten å trenge noen.",
@@ -3286,7 +3286,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-carlos_10": {
       "text": "[Sårbar] Det jeg vil mest, er at familien min skal føle seg trygg med meg.",
-      "suggestion": "Når du sier «trygg», hva kjenner du i deg rundt det ønsket?"
+      "suggestion": "Hva vil du aller helst at skal bli annerledes i måten du er sammen med dem på?"
     },
     "dp_exploratory-questions_case-nina_01": {
       "text": "[Sliten] Når jeg ber om hjelp, kommer skyldfølelsen skyllende, og jeg vil ta det tilbake.",
@@ -3310,7 +3310,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-nina_06": {
       "text": "[Splittet] Utpå ettermiddagen skjønner jeg at jeg har sagt ja til tre ting jeg aldri hadde lyst til.",
-      "suggestion": "Når du sier at du ikke hadde lyst, hva legger du merke til inni deg?"
+      "suggestion": "Hvilken av de tre tingene du sa ja til, vil du at vi skal se på først?"
     },
     "dp_exploratory-questions_case-nina_07": {
       "text": "[Sliten] Jeg sammenligner meg med andre mødre og konkluderer med at jeg har strøket på en prøve alle andre forstår.",
@@ -3326,7 +3326,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-nina_10": {
       "text": "[Sliten] Jeg synker helt utslitt ned i sofaen om kvelden etter å ha holdt alle de andre oppe hele dagen.",
-      "suggestion": "Når du ikke lenger holder alle de andre oppe, hva møter du i deg selv?"
+      "suggestion": "Hva ville vært mest til hjelp når du endelig setter deg ned?"
     },
     "dp_exploratory-questions_case-aisha_01": {
       "text": "[Panisk] Hvis et svar ikke kommer etter at jeg har åpnet meg, begynner jeg å tenke at jeg var dum som stolte på dem.",
@@ -3402,7 +3402,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_exploratory-questions_case-david_09": {
       "text": "[Flau] Jeg vil at noen skal legge merke til det jeg gjør uten at jeg må tigge om anerkjennelse.",
-      "suggestion": "Hvordan er det for deg å ønske den anerkjennelsen?"
+      "suggestion": "Hva ville den anerkjennelsen bety for deg?"
     },
     "dp_exploratory-questions_case-david_10": {
       "text": "[Såret, men skarp] Jeg hater å være helt vanlig på jobb foran alle, som om det betyr at jeg har forsvunnet.",
@@ -3429,11 +3429,11 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hva vekkes i deg når du ser for deg å gå opp?"
     },
     "dp_exploratory-questions_case-marcus_06": {
-      "text": "Jeg holder lyset dempet og lar være å svare når noen ringer, så verden holder seg langt unna.",
+      "text": "[Stille og på vakt] Jeg holder lyset dempet og lar være å svare når noen ringer, så verden holder seg langt unna.",
       "suggestion": "Hva skjer inni deg når du ser for deg å svare på en av de oppringningene?"
     },
     "dp_exploratory-questions_case-marcus_07": {
-      "text": "Når noe godt skjer, venter jeg på at det skal bli tatt tilbake.",
+      "text": "[Flatt] Når noe godt skjer, venter jeg på at det skal bli tatt tilbake.",
       "suggestion": "Hvilken følelse kommer opp mens du venter på at det skal bli tatt tilbake?"
     },
     "dp_exploratory-questions_case-marcus_08": {
@@ -3441,7 +3441,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Hva merker du nå når du husker den plutselige lyden og at du skvatt?"
     },
     "dp_exploratory-questions_case-marcus_09": {
-      "text": "Jeg husker ikke sist jeg lo ordentlig uten å holde igjen.",
+      "text": "[Stille og på vakt] Jeg husker ikke sist jeg lo ordentlig uten å holde igjen.",
       "suggestion": "Hvordan er det å ikke huske sist du lo ordentlig uten å holde igjen?"
     },
     "dp_exploratory-questions_case-marcus_10": {
@@ -3505,8 +3505,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du er redd for å miste respekt hvis du viser skam. Å utforske den her kan hjelpe deg å forstå hva som skjer når du kjenner deg blottlagt. Du trenger ikke fortelle kona eller teamet om den for å jobbe med hvordan du reagerer."
     },
     "dp_providing-treatment-rationale_case-michael_05": {
-      "text": "[Utfordrende] Kan vi hoppe over følelsene og bare lage et verktøy for når brystet blir varmt?",
-      "suggestion": "Vi kan jobbe med noe du kan bruke når det blir varmt i brystet. Å forstå hva du kjenner da, hjelper oss å velge en nyttig måte å reagere på: kanskje å stoppe opp, sette en grense eller si hva som plaget deg. Vi trenger ikke begynne med en lang forklaring."
+      "text": "[Bestemt] Ikke noe følelsesarbeid i dag. Jeg vil ha noe jeg kan bruke når det blir varmt i brystet.",
+      "suggestion": "Vi kan jobbe med en praktisk måte å reagere på i dag. Vi kan øve på å ta en pause i samtalen når det blir varmt i brystet, slik at du får litt tid til å velge hva du sier videre. Så kan vi se om det er noe du kan bruke."
     },
     "dp_providing-treatment-rationale_case-michael_06": {
       "text": "[Bekymret] Hvordan hjelper det meg å lede at jeg merker stram kjeve når et møte blir spent?",
@@ -3530,7 +3530,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-jason_01": {
       "text": "[Skeptisk] Hjelper dette faktisk sosial angst, eller lærer jeg bare å stirre på frykten?",
-      "suggestion": "Du vil vite hvordan dette hjelper utenfor terapirommet. Vi kan utforske hva som kjennes truende når folk ser på deg, og øve på å være litt i den følelsen, i et omfang du kan håndtere. Målet er at det å snakke skal bli mindre av en kamp med deg selv."
+      "suggestion": "Du vil at dette skal hjelpe utenfor terapirommet. Vi kan ta for oss et lite øyeblikk med frykt og prøve å møte deg selv med støtte i stedet for kritikk. Målet er at det å snakke skal kjennes mindre som å måtte bevise at du er god nok, ikke bare at du skal tåle frykten bedre. Vi kan se sammen om det er til hjelp for deg."
     },
     "dp_providing-treatment-rationale_case-jason_02": {
       "text": "[Blank] Hva om jeg blir blank her også og kaster bort hele timen?",
@@ -3546,7 +3546,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-jason_05": {
       "text": "[Nølende] Kan vi ikke bare lage et manus for hva jeg skal si før møter, så jeg ikke stivner?",
-      "suggestion": "Vi kan forberede en setning til møtene. Jeg vil også forstå hva som skjer når du stivner, for da er det ikke alltid nok å ha ordene klare. Vi kan øve på setningen samtidig som vi merker hva som hjelper deg å være til stede."
+      "suggestion": "Ja. Vi kan lage én kort setning med dine egne ord og prøve å si den her i et tempo som passer deg. Det kan være til hjelp å ha den klar, selv om det ikke garanterer at du slipper å stivne. Vi kan tilpasse øvingen etter hva du har nytte av."
     },
     "dp_providing-treatment-rationale_case-jason_06": {
       "text": "[Engstelig] Hvor lenge tar det før jeg kan snakke i møter uten at kroppen tar over?",
@@ -3602,7 +3602,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-laura_09": {
       "text": "[Nølende] Kan vi ikke bare snakke om praktiske ting så jeg slipper å kjenne alt dette?",
-      "suggestion": "Vi kan snakke om praktiske ting. Jeg vil også forstå hva som gjør det vanskelig å nærme seg følelsene, så en plan tar hensyn til det. Vi kan begynne med hverdagen uten å be deg gå inn i vonde minner."
+      "suggestion": "Ja. Vi kan holde oss til praktiske ting i dag, for eksempel hva som kan gjøre kvelden mer håndterbar. Du trenger ikke forklare følelsene eller gå tilbake til minner for at vi skal begynne der."
     },
     "dp_providing-treatment-rationale_case-laura_10": {
       "text": "[Bekymret] Hva om jeg stivner her inne og du bare sitter og venter på et svar?",
@@ -3670,7 +3670,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-nina_06": {
       "text": "[Nølende] Kan vi bare fikse timeplanen min? Å snakke om behov høres ut som enda en oppgave.",
-      "suggestion": "Du vil ha mindre å gjøre, ikke enda en oppgave. Vi kan se på timeplanen sammen. Å lytte til behovene dine hjelper oss å finne ut hva som faktisk må endres, fremfor å gjøre deg flinkere til å få plass til alt."
+      "suggestion": "Ja. Vi kan begynne med timeplanen og se på hva som kan kuttes ned, deles med andre eller utsettes. Målet er å lette belastningen, fremfor å gi deg enda en oppgave du må få plass til."
     },
     "dp_providing-treatment-rationale_case-nina_07": {
       "text": "[Bekymret] Hva om det alltid føles feil å si nei, uansett hvor mye vi snakker?",
@@ -3750,7 +3750,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-david_06": {
       "text": "[Kravstor] Jeg trenger sinnekontroll, ikke et dypdykk i hva jeg føler under det.",
-      "suggestion": "Du vil hindre at sinnet gjør skade. Vi kan jobbe direkte med det, også med det som skjer før et utbrudd. Å se på følelsene som er der, er en måte å kjenne igjen oppbyggingen tidligere på. Du trenger ikke fortelle alt på én gang."
+      "suggestion": "Vi kan begynne med en plan for å avbryte utbruddet og øve på å ta en pause uten å angripe den andre. Du har fortsatt ansvar for det du gjør. Vi kan se om planen er nyttig før vi sammen bestemmer hva mer vi skal jobbe med."
     },
     "dp_providing-treatment-rationale_case-david_07": {
       "text": "[Utfordrende] Kan vi hoppe over barndomsprat og holde oss til det som skjer nå?",
@@ -6545,8 +6545,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Med tapene du bærer på, er det forståelig at et øyeblikk av glede også kan vekke skyldfølelse. Den gode stunden betyr ikke at du har glemt dem eller at livene deres betydde mindre."
     },
     "dp_exploratory-questions_case-sara_11": {
-      "text": "[Usikker] Jeg fant en restaurant jeg ville prøve. Jeg holdt på å bestille bord, men lukket siden. Jeg vet ikke helt hva som stoppet meg.",
-      "suggestion": "Hva merker du nå når du husker at du lukket bestillingssiden?"
+      "text": "[Smiler litt] Jeg bestilte bord på den restauranten jeg har hatt lyst til å prøve. Bare til meg. Jeg har faktisk gledet meg.",
+      "suggestion": "Hva gleder du deg til ved den kvelden?"
     },
     "dp_exploratory-questions_case-sara_12": {
       "text": "[Lavt] Jeg var trist da jeg kom hjem. Jeg vet at det var tristhet. Jeg har sagt det mange ganger, men har ikke egentlig stanset opp ved hvordan jeg hadde det akkurat da.",
@@ -6658,7 +6658,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_providing-treatment-rationale_case-nina_11": {
       "text": "[Unnskyldende] Jeg kan snakke om hva jeg trenger i en hel time. Så går jeg hjem, og alle trenger fortsatt noe. Hva ville egentlig vært annerledes?",
-      "suggestion": "Å sette ord på behovene fjerner ikke kravene. Det kan hjelpe deg å kjenne egne grenser før utmattelsen gjør alle valg vanskeligere, slik at omsorg for andre også kan romme omsorg for deg selv. Vi kan begynne med en situasjon du ønsker å forstå."
+      "suggestion": "Kravene kan fortsatt være der. Vi kan jobbe med hvordan du møter deg selv når du trenger hjelp, slik at det kan bli plass til omsorg og ikke bare skyld. Det er mer enn å sette navn på et behov: Det kan støtte deg i å be om hjelp eller holde fast ved en grense, uten at vi kan love at andre endrer seg."
     },
     "dp_providing-treatment-rationale_case-nina_12": {
       "text": "[Bekymret] Hvis vi gir plass til bitterheten min, blir jeg ikke bare mindre omsorgsfull? Det å være til nytte er noe jeg faktisk verdsetter.",
