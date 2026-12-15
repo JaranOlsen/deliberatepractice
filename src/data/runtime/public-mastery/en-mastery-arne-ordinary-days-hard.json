@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-15-v36",
+  "revision": "2026-12-15-v37",
   "title": "Leo · Living the ordinary days",
   "orientation": "Twelve linked moments about daily life after Eva’s death. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -124,8 +124,8 @@
       ],
       "bridge": "A later emotional moment needs neither silence nor many words.",
       "prompt": "Find a small amount of contact he can adjust.",
-      "text": "[Voice shaking] Quiet feels lonely. Too much talking feels crowded.",
-      "suggestion": "I can offer a little contact, then pause. Tell me if that amount doesn’t fit."
+      "text": "[Voice shaking] It’s the kitchen with no radio on. Quiet here feels like being there alone, but I lose track when you say too much.",
+      "suggestion": "The quiet feels like being alone in that kitchen. I’m here with you."
     },
     {
       "id": "mastery_arne_hard_10",

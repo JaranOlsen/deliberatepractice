@@ -6,7 +6,7 @@
   "supportedLevels": [
     "moderate"
   ],
-  "revision": "2026-12-15-v36",
+  "revision": "2026-12-15-v37",
   "title": "Mia · Help without taking over",
   "orientation": "Twelve linked moments about help, choice and being heard. Use the prompted skill, give feedback and retry. Each next scene is a new moment, not a response to your exact words.",
   "scenes": [
@@ -122,9 +122,9 @@
         "notice_therapist_response",
         "responsive_support"
       ],
-      "bridge": "A later moment is angry and tearful, with Mia still present.",
+      "bridge": "Mia’s voice shakes as she describes having to put the pencils away.",
       "prompt": "Listen for what she wants heard without speeding up.",
-      "text": "[Angry, voice shaking] I want you to hear this. I’m worried you’ll hear only the anger.",
+      "text": "[Angry, voice shaking] At the museum I had to put the pencils away. I want you to hear this, but I’m worried you’ll hear only the anger.",
       "suggestion": "I’m listening for what you want heard, not just the anger. We can take it slowly."
     },
     {

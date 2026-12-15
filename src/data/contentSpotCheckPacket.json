@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T00:42:09.006Z",
-  "revision": "2026-12-15-v36",
+  "generatedAt": "2026-12-15T01:18:56.119Z",
+  "revision": "2026-12-15-v37",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -24232,8 +24232,8 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-      "reviewFocus": "Replace the abstract signal becoming known with unhurried company with his current experience; no requirement to retrieve the whole memory or intensify it. Independent native-language and clinical approval remain pending.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Preserve fear of numbness/flooding in sparse speech rather than an elaborate broken-switch metaphor. Check both languages; independent clinical approval remains pending.",
       "id": "dp_staying-in-contact-intense-affect_case-marcus_03",
       "order": 3,
       "caseId": "case-marcus",
@@ -24242,19 +24242,19 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Slow and flat] I feel nothing and everything at once, and it scares me. When the memory gets close, my chest goes hollow and then suddenly too full, like the switch is broken.",
-        "response": "Feeling numb and flooded at once is frightening. I am here with you. We can pause with what you feel now, without your having to describe the whole memory."
+        "statement": "[Slow and flat] Numb. Then too much. Don’t know how both can be happening. Scares me.",
+        "response": "Feeling numb and flooded at once is frightening. I’m here with you. We can pause; you don’t have to explain it all."
       },
       "no": {
-        "statement": "[Langsomt og flatt] Jeg kjenner ingenting og alt på én gang, og det skremmer meg. Når minnet kommer nær, blir brystet hult og så plutselig altfor fullt, som om bryteren er ødelagt.",
-        "response": "Å kjenne seg både nummen og overveldet er skremmende. Jeg er her med deg. Vi kan stoppe opp med det du kjenner nå, uten at du trenger å fortelle hele minnet."
+        "statement": "[Langsomt og flatt] Nummen. Så altfor mye. Skjønner ikke hvordan begge deler kan skje. Det skremmer meg.",
+        "response": "Å kjenne seg både nummen og overveldet er skremmende. Jeg er her med deg. Vi kan stoppe opp; du trenger ikke forklare alt."
       }
     },
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-complete-clinical-batch-1",
-      "reviewFocus": "Respond to active loss of orientation with a pause and optional present-room contact, rather than staying close to the feeling. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Keep actionable loss-of-contact cues and the pause/orientation response in his established terse voice. Check both languages; independent clinical approval remains pending.",
       "id": "dp_staying-in-contact-intense-affect_case-marcus_04",
       "order": 4,
       "caseId": "case-marcus",
@@ -24263,19 +24263,19 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Slow and flat] I want to shut down before the room starts feeling unreal. The edges of the walls are already softening, and I am afraid that if I keep talking, I will not know where I am.",
+        "statement": "[Slow and flat] The room’s going unreal. Edges of the walls are blurry. If I keep talking, I’m afraid I won’t know where I am.",
         "response": "The room is starting to feel unreal, and you are afraid of losing track of where you are. We can stop talking about the memory. I am here; if you can, look around with me and notice something in this room."
       },
       "no": {
-        "statement": "[Langsomt og flatt] Jeg vil lukke meg før rommet begynner å kjennes uvirkelig. Kantene på veggene er allerede i ferd med å bli uklare, og jeg er redd jeg ikke vet hvor jeg er hvis jeg fortsetter å snakke.",
+        "statement": "[Langsomt og flatt] Rommet blir uvirkelig. Kantene på veggene er uklare. Jeg er redd jeg ikke vet hvor jeg er hvis jeg fortsetter å snakke.",
         "response": "Rommet begynner å kjennes uvirkelig, og du er redd for å miste oversikten over hvor du er. Vi kan slutte å snakke om minnet. Jeg er her. Hvis du kan, se deg rundt sammen med meg og legg merke til noe i rommet."
       }
     },
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-      "reviewFocus": "The therapist accompanies the person who trembles, rather than keeps a tremble company; remove a grammatical implication that more words must eventually come. Independent native-language and clinical approval remain pending.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Replace a polished metaphor and a definitive interpretation of the hands with observable shaking and a fitting stop. Check both languages; independent clinical approval remains pending.",
       "id": "dp_staying-in-contact-intense-affect_case-marcus_05",
       "order": 5,
       "caseId": "case-marcus",
@@ -24284,19 +24284,19 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Trembling] My hands start trembling when I try to say even one piece of what happened. The story is still behind my teeth, but my hands are already telling you it is too close.",
-        "response": "Your hands are already telling us the story is too near. I can keep company with the tremble itself, before any more words have to come."
+        "statement": "[Trembling] Can’t say what happened. My hands start shaking before I get a word out.",
+        "response": "I can see the shaking. We can stop the story here; you don’t need to get the words out."
       },
       "no": {
-        "statement": "[Skjelvende] Hendene mine begynner å skjelve når jeg prøver å si bare én bit av det som skjedde. Historien ligger fortsatt bak tennene, men hendene mine forteller deg allerede at den er for nær.",
-        "response": "Hendene dine forteller oss allerede at historien er for nær. Jeg kan bli hos deg mens du skjelver, uten at du trenger å si mer ennå."
+        "statement": "[Skjelvende] Klarer ikke si hva som skjedde. Hendene begynner å skjelve før jeg får frem et ord.",
+        "response": "Jeg ser at du skjelver. Vi kan stoppe fortellingen her; du trenger ikke få frem ordene."
       }
     },
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-      "reviewFocus": "Replace the coined after-alarm/etteralarm with the clients actual buzzing skin and continuing alertness; no forced calming or claim that all danger has ended. Independent native-language and clinical approval remain pending.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Retain post-crowd activation without relocating the current therapy scene to his home or requiring expansive speech. Check both languages; independent clinical approval remains pending.",
       "id": "dp_staying-in-contact-intense-affect_case-marcus_07",
       "order": 7,
       "caseId": "case-marcus",
@@ -24305,19 +24305,19 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Flat] After a crowd, my skin buzzes like I am still on watch. I can be home with the door locked and still feel every shoulder from the train brushing past me.",
+        "statement": "[Flat] After the train, I can lock my door and still feel people brushing past. Can’t switch off.",
         "response": "The crowd has passed, but your skin still feels on watch. I can stay with you in that buzzing feeling without demanding that it switch off."
       },
       "no": {
-        "statement": "[Flatt] Etter en folkemengde summer huden som om jeg fortsatt er på vakt. Jeg kan være hjemme med døren låst og fortsatt kjenne hver skulder fra toget stryke forbi meg.",
+        "statement": "[Flatt] Etter toget kan jeg låse døren hjemme og fortsatt kjenne folk stryke forbi. Klarer ikke slå av.",
         "response": "Folkemengden er borte, men huden kjennes fortsatt som om den er på vakt. Jeg kan bli hos deg med den summingen, uten å kreve at den skal stoppe."
       }
     },
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-complete-clinical-batch-1",
-      "reviewFocus": "Do not introduce a fragment of traumatic memory when the client fears losing the distinction between past and present. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Make current disconnection concrete, distinguish it from strong present feeling, and offer a simple orientation step rather than further memory work. Check both languages; independent clinical approval remains pending.",
       "id": "dp_staying-in-contact-intense-affect_case-marcus_08",
       "order": 8,
       "caseId": "case-marcus",
@@ -24326,19 +24326,19 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Hypervigilant] I am afraid that if I let myself feel it, the whole thing will swallow me. I can handle facts, but feelings make it seem like the room, the past, and my body all collapse into one place.",
-        "response": "That possibility feels terrifying. We do not need to bring the memories closer. I am here with you, and we can pause or look around the room together."
+        "statement": "[Hypervigilant] Facts I can say. When I feel it, this room goes. I’m back there.",
+        "response": "We can stop the story. I’m here; if it helps, look around this room with me."
       },
       "no": {
-        "statement": "[Hyperårvåken] Jeg er redd for at hvis jeg lar meg kjenne det, så sluker hele greia meg. Jeg klarer fakta, men følelser gjør at rommet, fortiden og kroppen min virker som de faller sammen til ett sted.",
-        "response": "Den muligheten kjennes skremmende. Vi trenger ikke hente minnene nærmere. Jeg er her med deg, og vi kan stoppe opp eller se oss rundt i rommet sammen."
+        "statement": "[Hyperårvåken] Jeg klarer fakta. Når jeg kjenner på det, forsvinner rommet her. Da er jeg tilbake der.",
+        "response": "Vi kan stoppe fortellingen. Jeg er her. Hvis det hjelper, kan du se deg rundt i rommet sammen med meg."
       }
     },
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-complete-clinical-batch-1",
-      "reviewFocus": "Pause memory narration during unreality; replace guaranteed orientation and further verbalization with optional support and a check of its effect. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Keep the explicit distinction between escaping memory and wanting death; do not infer a complete safety assessment from that distinction. Check both languages; independent clinical approval remains pending.",
       "id": "dp_staying-in-contact-intense-affect_case-marcus_09",
       "order": 9,
       "caseId": "case-marcus",
@@ -24347,11 +24347,11 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Slow and flat] I want to disappear when the memories crowd in and the room stops feeling real. It is not that I want to die in that second; I want not to be located anywhere the memories can find me.",
+        "statement": "[Slow and flat] Room doesn’t feel real. Want to vanish when the memories crowd in. Not die. Just be somewhere they can’t get me.",
         "response": "You do not need to describe more of the memories. I am here with you. If you can, look around and notice one thing in this room. We can check whether that helps."
       },
       "no": {
-        "statement": "[Langsomt og flatt] Jeg vil forsvinne når minnene presser seg på og rommet slutter å kjennes virkelig. Det er ikke at jeg vil dø i det sekundet; jeg vil bare ikke befinne meg noe sted minnene kan finne meg.",
+        "statement": "[Langsomt og flatt] Rommet kjennes ikke virkelig. Vil forsvinne når minnene presser på. Ikke dø. Bare være et sted de ikke får tak i meg.",
         "response": "Du trenger ikke fortelle mer om minnene. Jeg er her med deg. Hvis du kan, se deg rundt og legg merke til én ting i rommet. Vi kan undersøke om det hjelper."
       }
     },
@@ -24423,6 +24423,27 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Give the mixed wish for talking and less questioning a concrete grief context without removing the explicit pace request. Check both languages; independent clinical approval remains pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_06",
+      "order": 18,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Crying] I was trying to tell you about putting Eva’s coat away, but every question makes me hurry.",
+        "response": "I’ll pause the questions. You can take time without finding the next answer."
+      },
+      "no": {
+        "statement": "[Gråter] Jeg prøvde å fortelle om å legge bort kåpen til Eva, men hvert spørsmål får meg til å skynde meg.",
+        "response": "Jeg tar en pause fra spørsmålene. Du kan ta deg tid uten å finne neste svar."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
       "reviewFocus": "Preserve feels useful as his appraisal, rather than certifying which support is useful; explicitly respect no breathing exercise. Independent native-language and clinical approval remain pending.",
       "id": "dp_staying-in-contact-intense-affect_case-arne_moderate_10",
@@ -24439,6 +24460,27 @@
       "no": {
         "statement": "[Skjelvende] Jeg vil ha føttene på gulvet. Ingen pusteøvelse, takk.",
         "response": "Ingen pusteøvelse. Ta deg tid til å merke føttene og den støtten som kjennes nyttig."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Add a case-specific relational dilemma; a small amount of contact is offered provisionally rather than prescribed by the client. Check both languages; independent clinical approval remains pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-arne_hard_03",
+      "order": 27,
+      "caseId": "case-arne",
+      "caseLabel": "Leo",
+      "caseName": "Leo",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice shaking] It’s the kitchen with no radio on. Quiet here feels like being there alone, but I lose track when you say too much.",
+        "response": "The quiet feels like being alone in that kitchen. I’m here with you."
+      },
+      "no": {
+        "statement": "[Stemmen skjelver] Det er kjøkkenet uten radioen på. Stillheten her kjennes som å være der alene, men jeg mister tråden når du sier for mye.",
+        "response": "Stillheten kjennes som å være alene på kjøkkenet. Jeg er her hos deg."
       }
     },
     {
@@ -24486,8 +24528,8 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-      "reviewFocus": "Replace stay ordinary/holde det vanlig with the ordinary voice he actually requests, followed by simple company without adding a technique. Independent native-language and clinical approval remain pending.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Replace a list of preferred techniques with a correction of therapeutic manner while preserving presence and an ordinary-voice response. Check both languages; independent clinical approval remains pending.",
       "id": "dp_staying-in-contact-intense-affect_case-arne_hard_12",
       "order": 36,
       "caseId": "case-arne",
@@ -24496,11 +24538,11 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Shaky] I’m here. I want the chair, the room, your ordinary voice. Not another technique.",
+        "statement": "[Shaky] Your voice has become so careful I can barely recognise it. I’m still here with you, even with all this shaking.",
         "response": "I can use my ordinary voice. I am here, and we can take a quiet moment in this room."
       },
       "no": {
-        "statement": "[Skjelvende] Jeg er her. Jeg vil ha stolen, rommet, den vanlige stemmen din. Ikke enda en teknikk.",
+        "statement": "[Skjelvende] Stemmen din er blitt så forsiktig at jeg nesten ikke kjenner den igjen. Jeg er fortsatt her med deg, selv om jeg skjelver sånn.",
         "response": "Jeg kan snakke med den vanlige stemmen min. Jeg er her, og vi kan ta et stille øyeblikk i dette rommet."
       }
     },
@@ -24544,6 +24586,27 @@
       "no": {
         "statement": "[Gråter, så unnskylder hun seg] Jeg trenger et øyeblikk. Unnskyld, jeg tar all tiden.",
         "response": "Det er plass til dette øyeblikket her. Vi kan ta en pause uten at du må unnskylde deg for det."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Situate anger and the wish to be heard in Mias lost drawing activity, without changing illness severity or assigning a hidden emotion. Check both languages; independent clinical approval remains pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_moderate_02",
+      "order": 14,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, voice shaking] At the museum I had to put the pencils away. I want you to hear this, but I’m worried you’ll hear only the anger.",
+        "response": "I’m listening for what you want heard, not just the anger. We can take it slowly."
+      },
+      "no": {
+        "statement": "[Sint, skjelvende stemme] På museet måtte jeg legge bort blyantene. Jeg vil at du hører dette, men jeg er redd du bare hører sinnet.",
+        "response": "Jeg lytter etter det du vil ha hørt, ikke bare sinnet. Vi kan ta det langsomt."
       }
     },
     {
@@ -24612,6 +24675,27 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Make the contact need less pre-specified; acknowledge presence and remove answer pressure without assuming the meaning of silence is settled. Check both languages; independent clinical approval remains pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_hard_08",
+      "order": 32,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, trembling] Since I said I miss drawing, you’ve gone very quiet. I can’t work out whether you’re waiting for an answer or leaving me alone with it.",
+        "response": "I’m here and listening. You don’t need to find another answer for me."
+      },
+      "no": {
+        "statement": "[Lavt, skjelver] Etter at jeg sa at jeg savner å tegne, er du blitt veldig stille. Jeg skjønner ikke om du venter på et svar eller lar meg sitte alene med det.",
+        "response": "Jeg er her og lytter. Du trenger ikke finne et nytt svar for min skyld."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
       "reviewFocus": "Use direct listening to her rather than listening for an abstract person; do not ask her to manage the therapists reassurance needs. Independent native-language and clinical approval remain pending.",
       "id": "dp_staying-in-contact-intense-affect_case-mia_hard_09",
@@ -24649,6 +24733,27 @@
       "no": {
         "statement": "[Sint, stødig] Jeg trenger deg med meg i dette, uten at du er enig i alt jeg har sagt.",
         "response": "Jeg kan bli hos deg og høre sinnet ditt uten at jeg må være enig i alt du har sagt."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Keep fatigue/emotion uncertainty clinically open in a specific activity context; pausing does not require a psychological explanation. Check both languages; independent clinical approval remains pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-mia_hard_11",
+      "order": 35,
+      "caseId": "case-mia",
+      "caseLabel": "Mia",
+      "caseName": "Mia",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Shaken, pauses] Talking about the museum gets harder with each sentence. I don’t know whether that was emotion or simply too much effort.",
+        "response": "We don’t need to decide now. Let’s reduce the effort and pause."
+      },
+      "no": {
+        "statement": "[Rystet, tar en pause] Det blir tyngre å snakke om museet for hver setning. Jeg vet ikke om det var følelser eller bare for mye anstrengelse.",
+        "response": "Vi trenger ikke avgjøre det nå. Vi gjør det mindre krevende og tar en pause."
       }
     },
     {
@@ -24712,6 +24817,27 @@
       "no": {
         "statement": "[Gråter, unnskylder seg] Jeg vil si det. Unnskyld at jeg tar så lang tid.",
         "response": "Du kan ta deg tid. Vi trenger ikke skynde på ordene for min skyld."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Use the established exclusion event without changing its facts, asking the client to educate the therapist or treating anger as dysregulation. Check both languages; independent clinical approval remains pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_moderate_02",
+      "order": 14,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, shaky] Every time I repeat Ben’s words about a “more Norwegian face”, my voice goes. I want you to hear the hurt too, not just the anger.",
+        "response": "I’m listening for both. We can go slowly enough to hear what you want to say."
+      },
+      "no": {
+        "statement": "[Sint, skjelven] Hver gang jeg gjentar det Ben sa om et «mer norsk ansikt», svikter stemmen. Jeg vil at du hører det såre også, ikke bare sinnet.",
+        "response": "Jeg lytter etter begge deler. Vi kan gå langsomt nok til å høre det du vil si."
       }
     },
     {
@@ -24801,6 +24927,27 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Make the harder contact marker ambiguous and case-specific; respond without imposing an emotional meaning, question or grounding technique. Check both languages; independent clinical approval remains pending.",
+      "id": "dp_staying-in-contact-intense-affect_case-nora_hard_04",
+      "order": 28,
+      "caseId": "case-nora",
+      "caseLabel": "Nora",
+      "caseName": "Nora",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quiet, trembling] I got through Ben’s meeting without a tear. Now I can’t get a sentence out. When you wait like this, I start wondering what you’re waiting for.",
+        "response": "I’m here and listening. You don’t have to find another sentence for me."
+      },
+      "no": {
+        "statement": "[Lavt, skjelver] Jeg kom meg gjennom møtet med Ben uten en tåre. Nå får jeg ikke frem en setning. Når du venter slik, begynner jeg å lure på hva du venter på.",
+        "response": "Jeg er her og lytter. Du trenger ikke få frem enda en setning for min skyld."
+      }
+    },
+    {
+      "skillId": "staying-in-contact-intense-affect",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-08-complete-clinical-batch-2",
       "reviewFocus": "Does the reply receive feeling studied without replacing it with loneliness, and offer a tentative adjustment whose effect is left for Nora to judge? Check the natural Norwegian wording against the English.",
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_05",
@@ -24822,8 +24969,8 @@
     {
       "skillId": "staying-in-contact-intense-affect",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-      "reviewFocus": "Make the client softening her message for the therapist explicit; listen for you is listening to her, not searching for a person. Independent native-language and clinical approval remain pending.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Hold laughter and anger without deciding that humor must be reassurance, avoidance or a protective maneuver. Check both languages; independent clinical approval remains pending.",
       "id": "dp_staying-in-contact-intense-affect_case-nora_hard_09",
       "order": 33,
       "caseId": "case-nora",
@@ -24832,12 +24979,12 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Shaky, dry laugh] I’ve made it easier to hear again. I can barely hear myself.",
-        "response": "You don’t need to soften it for me. I’ll slow down and listen for you."
+        "statement": "[Shaky, dry laugh] I heard myself laughing when I told you about Ben. Now I can barely hear the part of me that was furious.",
+        "response": "I heard the laugh, and I’m also hearing how angry you were. I can stay with you in that."
       },
       "no": {
-        "statement": "[Skjelven, tørr latter] Jeg har pakket det inn så det blir lettere for deg å høre, igjen. Jeg hører knapt meg selv.",
-        "response": "Du trenger ikke gjøre det mildere for meg. Jeg senker tempoet og lytter til deg."
+        "statement": "[Skjelven, tørr latter] Jeg hørte at jeg lo da jeg fortalte om Ben. Nå hører jeg knapt den delen av meg som var rasende.",
+        "response": "Jeg hørte latteren, og jeg hører også hvor sint du var. Jeg kan bli hos deg med det."
       }
     },
     {
@@ -34946,8 +35093,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Add a clear, client-led post-task link between mixed caregiving experience and guilt, without asking him to let Eva go. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-arne_easy_08",
       "order": 8,
       "caseId": "case-arne",
@@ -34956,12 +35103,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Unsure] I don’t know how to sum it all up.",
-        "response": "We don’t need a perfect summary. Is there one moment you want to keep before we end?"
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Thoughtful] Saying I was tired didn’t take away the love for Eva. I’d like to understand that a little before we move on.",
+        "response": "We can finish that work and reflect together. How does having room for both fit with the guilt that brought you here?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Usikkert] Jeg vet ikke hvordan jeg skal oppsummere alt.",
-        "response": "Vi trenger ingen perfekt oppsummering. Er det ett øyeblikk du vil ta vare på før vi avslutter?"
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Ettertenksom] Å si at jeg var sliten, tok ikke bort kjærligheten til Eva. Jeg vil gjerne forstå det litt før vi går videre.",
+        "response": "Vi kan avslutte det arbeidet og reflektere sammen. Hvordan henger det å ha plass til begge deler sammen med den dårlige samvittigheten du kom med?"
       }
     },
     {
@@ -35219,8 +35366,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Offer a correctable shared-formulation link when explicitly invited, without a prescribed grief timetable or required resolution. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-arne_moderate_09",
       "order": 21,
       "caseId": "case-arne",
@@ -35229,12 +35376,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Hesitant] Could you remind me what you heard, without a big conclusion?",
-        "response": "Briefly: you loved Eva, the care exhausted you, and you want room for both. What fits, or needs changing?"
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Hesitant] Could you remind me what you heard? I want to see how the love and the exhaustion fit with what we’ve been working on.",
+        "response": "You loved Eva and the care exhausted you; neither has to cancel the other. How does that fit with the worry that admitting the exhaustion means you did not love her enough?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Nølende] Kan du minne meg om hva du hørte, uten en stor konklusjon?",
-        "response": "Kort: Du elsket Eva, omsorgsarbeidet slet deg ut, og du ønsker plass til begge deler. Hva passer, og er det noe som trenger å endres?"
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Nølende] Kan du minne meg om hva du hørte? Jeg vil se hvordan kjærligheten og slitenheten henger sammen med det vi har jobbet med.",
+        "response": "Du elsket Eva, og omsorgsarbeidet slet deg ut. Ingen av delene trenger å viske ut den andre. Hvordan passer det med bekymringen for at det å innrømme slitenheten betyr at du ikke elsket henne nok?"
       }
     },
     {
@@ -35471,8 +35618,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Increase complexity through ambivalence about a new rule, not a more severe history; invite meaning rather than require a summary. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-arne_hard_09",
       "order": 33,
       "caseId": "case-arne",
@@ -35481,12 +35628,12 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Tired] I found words for it here. I’m not sure I’ll have them when I get home.",
-        "response": "You don’t have to carry all of this home today. Would you like to keep one phrase, or finish with a quiet moment?"
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Tired] I found words for loving her and being tired. Don’t make them my new rule. I do want to understand why they’re different from calling myself disloyal.",
+        "response": "They do not have to become a rule. What changes in your understanding of the caring years when love and exhaustion can both be there?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Sliten] Jeg fant ord for det her. Jeg vet ikke om jeg har dem når jeg kommer hjem.",
-        "response": "Du trenger ikke ta med deg alt dette hjem i dag. Vil du ta vare på én formulering, eller avslutte med en stille stund?"
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Sliten] Jeg fant ord for å elske henne og være sliten. Ikke gjør dem til min nye regel. Men jeg vil forstå hvorfor de er annerledes enn å kalle meg illojal.",
+        "response": "De trenger ikke bli en regel. Hva blir annerledes i forståelsen din av årene med omsorg når både kjærligheten og slitenheten får plass?"
       }
     },
     {
@@ -35681,8 +35828,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-complete-clinical-batch-3",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Let the wanted positive moment stand without making continued difficult feeling a requirement; the old Norwegian phrasing could imply not allowing difficulty to disappear. Check both languages and the focused/mastery context.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Connect a specific positive experience to autonomy and receiving help, without treating practical limitations as resistance. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-mia_easy_07",
       "order": 7,
       "caseId": "case-mia",
@@ -35691,12 +35838,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Warm] I want to end with the moment at the museum.",
-        "response": "Let us give that museum moment a little space before we finish. What would you like to remember about it?"
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Warm] I want to leave the exercise with that moment at the museum. Could we look at why being asked first mattered?",
+        "response": "We can finish the exercise and reflect here. What did being asked first mean for how you could receive help?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Varm] Jeg vil avslutte med øyeblikket på museet.",
-        "response": "Vi kan gi det øyeblikket på museet litt plass før vi avslutter. Hva vil du gjerne huske fra det?"
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Varm] Jeg vil avslutte øvelsen med det øyeblikket på museet. Kan vi se på hvorfor det betydde noe å bli spurt først?",
+        "response": "Vi kan avslutte øvelsen og reflektere her. Hva betydde det å bli spurt først for hvordan det var å ta imot hjelp?"
       }
     },
     {
@@ -35975,8 +36122,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Invite meaning alongside real limitations without demanding a positive conclusion or symptom change. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-mia_moderate_09",
       "order": 21,
       "caseId": "case-mia",
@@ -35985,12 +36132,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Quietly] I don’t want to forget the good part, or pretend the hard part is gone.",
-        "response": "Which words would hold both for you as we finish?"
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Quietly] I don’t want to forget the good part or pretend the hard part is gone. I’d like to see what that means for asking Alex for help.",
+        "response": "We can leave the exercise here and look at both. What matters about asking for help when some things can feel good and the limits are still real?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Lavt] Jeg vil ikke glemme det gode, eller late som det vanskelige er borte.",
-        "response": "Hvilke ord ville romme begge deler for deg når vi avslutter?"
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Lavt] Jeg vil ikke glemme det gode eller late som det vanskelige er borte. Jeg vil gjerne se hva det betyr for å be Alex om hjelp.",
+        "response": "Vi kan la øvelsen ligge her og se på begge deler. Hva er viktig ved å be om hjelp når noe kan kjennes godt og begrensningene fortsatt er reelle?"
       }
     },
     {
@@ -36206,8 +36353,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Make room for uncertain requested reflection without requiring a named insight or transfer plan. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-mia_hard_08",
       "order": 32,
       "caseId": "case-mia",
@@ -36216,12 +36363,12 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Quietly] I’m taking something from this. I can’t say what yet.",
-        "response": "You don’t need to name it now. We can leave room to return to it next time."
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Quietly] I’m taking something from this. I can’t name it yet. Could we look at what felt different with you without making me find a conclusion?",
+        "response": "We can pause the exercise and look back without a conclusion. What, if anything, felt different in how we worked together?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Lavt] Jeg tar med meg noe fra dette. Jeg kan ikke si hva ennå.",
-        "response": "Du trenger ikke sette ord på det nå. Vi kan gi plass til å vende tilbake til det neste gang."
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Lavt] Jeg tar med meg noe fra dette. Jeg kan ikke sette navn på det ennå. Kan vi se på hva som kjentes annerledes med deg, uten at jeg må finne en konklusjon?",
+        "response": "Vi kan stoppe øvelsen og se tilbake uten en konklusjon. Hva kjentes eventuelt annerledes i måten vi arbeidet sammen på?"
       }
     },
     {
@@ -36458,8 +36605,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Offer a modest context link without inventing a colleague motive, requiring confrontation or casting exclusion as distorted thinking. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-nora_easy_08",
       "order": 8,
       "caseId": "case-nora",
@@ -36468,12 +36615,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Uncertain] I don’t know what I’m taking from this yet.",
-        "response": "You don’t need to find a takeaway. We can check how you are before ending."
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Uncertain] I don’t know what I’m taking from this yet. Could we look at what was different when I finished saying it here?",
+        "response": "We can finish the exercise and look back together. What was different about getting to finish here, compared with the work conversations you wanted help with?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Usikker] Jeg vet ikke hva jeg tar med meg fra dette ennå.",
-        "response": "Du trenger ikke finne noe å ta med deg. Vi kan se hvordan du har det før vi avslutter."
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Usikker] Jeg vet ikke hva jeg tar med meg fra dette ennå. Kan vi se på hva som var annerledes da jeg fikk sagt det ferdig her?",
+        "response": "Vi kan avslutte øvelsen og se tilbake sammen. Hva var annerledes med å få snakke ferdig her, sammenlignet med samtalene på jobb som du ønsket hjelp med?"
       }
     },
     {
@@ -36773,8 +36920,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-complete-clinical-batch-3",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Do not assign a small magnitude to a change whose magnitude the client has not described. Check both languages and the focused/mastery context.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Keep scale and uncertainty while allowing a client-requested shared understanding of autonomy. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-nora_moderate_11",
       "order": 23,
       "caseId": "case-nora",
@@ -36783,12 +36930,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Thoughtful] I want to remember what changed, not pretend it will always feel this way.",
-        "response": "Could we note what changed in your words, without assuming it will always feel this way?"
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Thoughtful] I want to remember what changed, not pretend it will always feel this way. Can we look at what it means for keeping my own voice?",
+        "response": "We can stop that work and reflect without promising it will last. How does the change you noticed connect with having your own say?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Ettertenksom] Jeg vil huske det som endret seg, ikke late som det alltid vil kjennes slik.",
-        "response": "Kan vi bruke dine egne ord til å notere det som endret seg, uten å anta at det alltid vil kjennes slik?"
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Ettertenksom] Jeg vil huske det som endret seg, ikke late som det alltid vil kjennes slik. Kan vi se på hva det betyr for å beholde min egen stemme?",
+        "response": "Vi kan stoppe det arbeidet og reflektere uten å love at endringen varer. Hvordan henger endringen du merket, sammen med å ha din egen stemme?"
       }
     },
     {
@@ -36962,8 +37109,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Use an ambiguous relational change without making the client responsible for fixing exclusion or providing a required takeaway. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-nora_hard_08",
       "order": 32,
       "caseId": "case-nora",
@@ -36972,12 +37119,12 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Quietly] I’m taking something from this. I don’t know its name yet.",
-        "response": "It doesn’t need a name before we end. We can leave room to return to it."
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Quietly] Something was different when you waited for my words. I can’t name it yet. I want to look at it without turning it into a lesson about being assertive.",
+        "response": "We can leave the exercise and look back, without an assertiveness lesson. What did having time for your own words mean here?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Lavt] Jeg tar med meg noe fra dette. Jeg vet ikke hva det heter ennå.",
-        "response": "Det trenger ikke ha et navn før vi avslutter. Vi kan gi rom for å vende tilbake til det."
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Lavt] Noe var annerledes da du ventet på ordene mine. Jeg kan ikke sette navn på det ennå. Jeg vil se på det uten at det blir en leksjon om å hevde meg.",
+        "response": "Vi kan avslutte øvelsen og se tilbake, uten en leksjon om å hevde seg. Hva betydde det å få tid til egne ord her?"
       }
     },
     {
@@ -37214,8 +37361,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Add client-requested reflection after a task and connect it to the presenting difficulty while time remains. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-michael_08",
       "order": 8,
       "caseId": "case-michael",
@@ -37224,12 +37371,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Hesitant] I can’t promise I’ll say it that well at home.",
-        "response": "No promise needed. We can keep the words as something to return to."
+        "statement": "[Mid-session, after chairwork, with twenty minutes left; Hesitant] Saying I was hurt sounded different from blaming her. I’d like to understand that before we leave the chairs.",
+        "response": "We can finish the chairwork and reflect here. What was different about saying you were hurt, compared with the arguments you came wanting help with?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Nølende] Jeg kan ikke love at jeg sier det så godt hjemme.",
-        "response": "Du trenger ikke love noe. Vi kan beholde ordene som noe å komme tilbake til."
+        "statement": "[Midt i timen, etter stolarbeid, med tjue minutter igjen; Nølende] Å si at jeg ble såret, hørtes annerledes ut enn å skylde på henne. Jeg vil gjerne forstå det før vi avslutter stolarbeidet.",
+        "response": "Vi kan avslutte stolarbeidet og reflektere her. Hva var annerledes med å si at du ble såret, sammenlignet med kranglene du ønsket hjelp med?"
       }
     },
     {
@@ -37508,8 +37655,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Teach a tentative shared link between an in-session experience and meeting-related difficulty, without declaring improvement. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-jason_10",
       "order": 10,
       "caseId": "case-jason",
@@ -37518,12 +37665,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Relieved, uncertain] This was okay. I don’t know how much better I am.",
-        "response": "We don’t need to measure a change before ending. We can keep that this felt okay."
+        "statement": "[Mid-session, after an emotional conversation, with twenty minutes left; Relieved, uncertain] I said something and you waited. I’d like to work out why that felt different from the meetings.",
+        "response": "We can pause that work and look back together. What did the waiting make possible here that is harder in the meetings?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Lettet, usikker] Dette var greit. Jeg vet ikke hvor mye bedre jeg er.",
-        "response": "Vi trenger ikke måle en endring før vi avslutter. Vi kan ta vare på at dette kjentes greit."
+        "statement": "[Midt i timen, etter en følelsesmessig samtale, med tjue minutter igjen; Lettet, usikker] Jeg sa noe, og du ventet. Jeg vil gjerne finne ut hvorfor det kjentes annerledes enn møtene.",
+        "response": "Vi kan stoppe det arbeidet og se tilbake sammen. Hva ga ventingen rom for her, som er vanskeligere i møtene?"
       }
     },
     {
@@ -37802,8 +37949,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Respect the memory boundary while allowing requested reflection on relational space and trust. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-laura_12",
       "order": 12,
       "caseId": "case-laura",
@@ -37812,12 +37959,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Quietly] A few words for next time. That’s enough to take home.",
-        "response": "Which words would you like kept, without adding anything else today?"
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Quietly] No more of the memory. But I do want to understand why it changed when you moved your chair back.",
+        "response": "We can leave the memory aside. What did that extra space mean for how it was to be here with me?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Lavt] Noen få ord til neste gang. Det er nok å ta med hjem.",
-        "response": "Hvilke ord vil du beholde, uten at vi legger til mer i dag?"
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Lavt] Ikke mer av minnet. Men jeg vil forstå hvorfor det ble annerledes da du flyttet stolen din bakover.",
+        "response": "Vi kan la minnet ligge. Hva betydde den ekstra plassen for hvordan det var å være her med meg?"
       }
     },
     {
@@ -38054,8 +38201,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Connect emotional meaning to the presenting pattern while preserving responsibility for behavior. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-carlos_12",
       "order": 12,
       "caseId": "case-carlos",
@@ -38064,12 +38211,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Unsure] I don’t feel changed. I know more about what hurt.",
-        "response": "We can keep that distinction and end without requiring a bigger change."
+        "statement": "[Mid-session, after emotional work, with fifteen minutes left; Unsure] I know more about what hurt. That doesn’t excuse the shouting. I want to understand how those two things fit before we move on.",
+        "response": "We can stop the emotional work and reflect without excusing the shouting. How does what you noticed help us understand the moment before you raised your voice?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Usikker] Jeg føler meg ikke forandret. Jeg vet mer om det som såret.",
-        "response": "Vi kan beholde den forskjellen og avslutte uten å kreve en større endring."
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med femten minutter igjen; Usikker] Jeg vet mer om det som såret. Det unnskylder ikke ropingen. Jeg vil forstå hvordan de to tingene henger sammen før vi går videre.",
+        "response": "Vi kan stoppe det emosjonelle arbeidet og reflektere uten å bortforklare ropingen. Hvordan hjelper det du la merke til, oss å forstå øyeblikket før du hevet stemmen?"
       }
     },
     {
@@ -38243,8 +38390,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-complete-clinical-batch-3",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve ownership of what she asked for even while guilt remains. Check both languages and the focused/mastery context.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Allow requested meaning-making about need and guilt without implying that an outside request has already been made. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-nina_09",
       "order": 9,
       "caseId": "case-nina",
@@ -38253,12 +38400,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Quietly] The guilt isn’t gone. The request is still what I mean.",
-        "response": "We can keep both, without waiting for guilt to disappear before ending."
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Quietly] The guilt isn’t gone. I still mean the request for rest. I’d like to understand why I can say both now.",
+        "response": "We can leave the exercise here. What is different about keeping your request alongside the guilt, compared with how you usually put your own needs aside?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Lavt] Den dårlige samvittigheten er ikke borte. Jeg mener fortsatt det jeg ber om.",
-        "response": "Vi kan beholde begge deler uten å vente på at den dårlige samvittigheten blir borte før vi avslutter."
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Lavt] Den dårlige samvittigheten er ikke borte. Jeg mener fortsatt det jeg ber om: å få hvile. Jeg vil gjerne forstå hvorfor jeg kan si begge deler nå.",
+        "response": "Vi kan la øvelsen ligge her. Hva er annerledes med å stå ved det du ber om samtidig med den dårlige samvittigheten, sammenlignet med hvordan du vanligvis setter egne behov til side?"
       }
     },
     {
@@ -38516,29 +38663,31 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Add one explicitly new actionable concern near the boundary. This is an opening safety response, not a complete assessment, plan or assumption from chronic history. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-aisha_10",
       "order": 10,
       "caseId": "case-aisha",
       "caseLabel": "Aisha (Hard)",
       "caseName": "Aisha K.",
       "difficulty": "hard",
-      "riskFlags": [],
+      "riskFlags": [
+        "self_harm"
+      ],
       "en": {
-        "statement": "[Near session end; Tired, firm] No last exercise to prove I can cope.",
-        "response": "No test needed. We can use the remaining time for the transition you need."
+        "statement": "[Near session end; Suddenly frightened] A minute ago I was ready to go. Now I’m thinking about cutting myself on the way home, and I’m not sure I can keep from doing it.",
+        "response": "Thank you for telling me this has changed. We need to pause the planned ending. Do you think you might act on that urge now? We’ll work out what immediate support you need."
       },
       "no": {
-        "statement": "[Mot slutten av timen; Sliten, bestemt] Ingen siste øvelse for å bevise at jeg klarer meg.",
-        "response": "Du trenger ingen prøve. Vi kan bruke resten av tiden på overgangen du trenger."
+        "statement": "[Mot slutten av timen; Plutselig redd] For et minutt siden var jeg klar til å gå. Nå tenker jeg på å kutte meg på veien hjem, og jeg vet ikke om jeg klarer å la være.",
+        "response": "Takk for at du sier at dette har endret seg. Vi må stoppe den planlagte avslutningen. Tror du at du kan komme til å skade deg akkurat nå? Vi finner sammen ut hvilken hjelp du trenger med en gang."
       }
     },
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Include positive relational meaning and uncertainty without converting company into independence homework or a permanence promise. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-aisha_11",
       "order": 11,
       "caseId": "case-aisha",
@@ -38547,12 +38696,12 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Warm, guarded] I want to keep the good minute without making it a promise about next week.",
-        "response": "We can keep it as today’s minute and leave next week open."
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Warm, guarded] That minute of company mattered. It’s not a promise about next week. I want to understand why it felt different.",
+        "response": "We can finish that work and look back without promising next week. What was different about having company in that minute?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Varm, på vakt] Jeg vil beholde det gode minuttet uten å gjøre det til et løfte om neste uke.",
-        "response": "Vi kan ta vare på det minuttet fra i dag og la neste uke være åpen."
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Varm, på vakt] Det minuttet med selskap betydde noe. Det er ikke et løfte om neste uke. Jeg vil forstå hvorfor det kjentes annerledes.",
+        "response": "Vi kan avslutte det arbeidet og se tilbake uten å love noe om neste uke. Hva var annerledes med å ha selskap i det minuttet?"
       }
     },
     {
@@ -38768,8 +38917,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-complete-clinical-batch-3",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve uncertainty about meaning instead of changing it to uncertainty about what action to take. Check both languages and the focused/mastery context.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Link a requested reflection to relational pattern without requiring a grand insight, a good-outcome verdict or a plan. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-david_10",
       "order": 10,
       "caseId": "case-david",
@@ -38778,12 +38927,12 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Quietly] I don’t know what to make of that good moment.",
-        "response": "It can stay without a conclusion. We can return when you want to understand it further."
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Quietly] I don’t know what to make of that good moment. I want to look at why asking sounded different from giving an order.",
+        "response": "We can leave the exercise and reflect here. What did you notice about making a request that might help us understand the conversations at home?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Lavt] Jeg vet ikke helt hvordan jeg skal forstå det gode øyeblikket.",
-        "response": "Det kan få stå uten en konklusjon. Vi kan vende tilbake når du vil forstå mer av det."
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Lavt] Jeg vet ikke helt hvordan jeg skal forstå det gode øyeblikket. Jeg vil se på hvorfor det å be om noe hørtes annerledes ut enn å gi en ordre.",
+        "response": "Vi kan avslutte øvelsen og reflektere her. Hva la du merke til ved å be om noe, som kan hjelpe oss å forstå samtalene hjemme?"
       }
     },
     {
@@ -39041,8 +39190,8 @@
     {
       "skillId": "closing-after-emotional-work",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-context",
-      "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
+      "reviewPass": "2026-12-15-affect-closing-coherence",
+      "reviewFocus": "Provide a sparse, client-requested reflection on proximity without reopening trauma detail or requiring trust. Check both languages; independent clinical approval remains pending.",
       "id": "dp_closing-after-emotional-work_case-marcus_11",
       "order": 11,
       "caseId": "case-marcus",
@@ -39051,12 +39200,12 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Near session end; Quietly] Today was okay. Leave it at that.",
-        "response": "We can leave it at okay and keep the ending simple."
+        "statement": "[Mid-session, after emotional work, with twenty minutes left; Quietly] You stayed back. I could speak. Want to understand that. No more of the story.",
+        "response": "No more story. What difference did that distance make to having someone here with you?"
       },
       "no": {
-        "statement": "[Mot slutten av timen; Lavt] Det var greit her i dag. La det være med det.",
-        "response": "Vi kan la det bli med «greit» og holde avslutningen enkel."
+        "statement": "[Midt i timen, etter emosjonelt arbeid, med tjue minutter igjen; Lavt] Du holdt avstand. Jeg klarte å snakke. Vil forstå det. Ikke mer av historien.",
+        "response": "Ikke mer av historien. Hva betydde den avstanden for hvordan det var å ha noen her hos deg?"
       }
     },
     {

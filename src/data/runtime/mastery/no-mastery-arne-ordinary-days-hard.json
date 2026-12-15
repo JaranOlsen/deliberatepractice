@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-15-v36",
+  "revision": "2026-12-15-v37",
   "title": "Leo · Å leve de vanlige dagene",
   "orientation": "Tolv sammenhengende øyeblikk om hverdagen etter at Eva døde. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver neste scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -124,8 +124,8 @@
       ],
       "bridge": "I et senere øyeblikk med sterke følelser blir stillhet for lite kontakt og mange ord for mye.",
       "prompt": "Tilby noen få ord og undersøk om han vil ha mer eller mindre kontakt.",
-      "text": "[Stemmen skjelver] Stillhet kjennes ensomt. For mye prat kjennes trangt.",
-      "suggestion": "Jeg kan si noen få ord og så være stille litt. Si fra hvis det blir for mye eller for lite."
+      "text": "[Stemmen skjelver] Det er kjøkkenet uten radioen på. Stillheten her kjennes som å være der alene, men jeg mister tråden når du sier for mye.",
+      "suggestion": "Stillheten kjennes som å være alene på kjøkkenet. Jeg er her hos deg."
     },
     {
       "id": "mastery_arne_hard_10",

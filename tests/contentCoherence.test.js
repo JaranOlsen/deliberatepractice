@@ -47,3 +47,15 @@ test('path order changes invalidate only path review; revision labels do not', (
   assert.deepEqual(result.stale, ['mastery:path']);
   assert.equal(result.reviewed, 2);
 });
+
+test('a shared Norwegian case edit invalidates a dependent skill with no own case override', () => {
+  const input = sample();
+  input.practice = {first: {name: 'First', cases: {}}, ...input.practice};
+  input.overrides.no.first = {name: 'Første', cases: {client: {history: 'Felles historie'}}};
+  delete input.overrides.no.skill.cases;
+  const current = currentCoherenceContent(input), ledger = ledgerFor(current, 'reviewed');
+  input.overrides.no.first.cases.client.history = 'Endret felles historie';
+  const result = checkCoherenceCoverage(ledger, currentCoherenceContent(input));
+  assert.deepEqual(result.stale, ['bank:skill:client:easy', 'mastery:path']);
+  assert.equal(result.byKind.guidance.reviewed, 2);
+});

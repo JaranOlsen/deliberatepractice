@@ -119,8 +119,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-michael_08": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Add client-requested reflection after a task and connect it to the presenting difficulty while time remains. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Add client-requested reflection after a task and connect it to the presenting difficulty while time remains. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-michael_09": {
     "reviewStatus": "pending",
@@ -207,8 +209,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-jason_10": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Teach a tentative shared link between an in-session experience and meeting-related difficulty, without declaring improvement. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Teach a tentative shared link between an in-session experience and meeting-related difficulty, without declaring improvement. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-jason_11": {
     "reviewStatus": "pending",
@@ -289,8 +293,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-laura_12": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Respect the memory boundary while allowing requested reflection on relational space and trust. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Respect the memory boundary while allowing requested reflection on relational space and trust. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-carlos_01": {
     "reviewStatus": "pending",
@@ -359,8 +365,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-carlos_12": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Connect emotional meaning to the presenting pattern while preserving responsibility for behavior. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Connect emotional meaning to the presenting pattern while preserving responsibility for behavior. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_01": {
     "reviewStatus": "pending",
@@ -414,10 +422,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-nina_09": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve ownership of what she asked for even while guilt remains. Check both languages and the focused/mastery context.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "The request still expresses what she means; do not imply an outside request has already been made. Preserve guilt disappearing, not merely easing, as an unnecessary condition for ending. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Allow requested meaning-making about need and guilt without implying that an outside request has already been made. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Allow requested meaning-making about need and guilt without implying that an outside request has already been made. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nina_10": {
     "reviewStatus": "pending",
@@ -497,15 +505,20 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-aisha_10": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Add one explicitly new actionable concern near the boundary. This is an opening safety response, not a complete assessment, plan or assumption from chronic history. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Add one explicitly new actionable concern near the boundary. This is an opening safety response, not a complete assessment, plan or assumption from chronic history. Independent native-language and clinical approval remain pending.",
+    "riskFlags": [
+      "self_harm"
+    ]
   },
   "dp_closing-after-emotional-work_case-aisha_11": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "Today’s minute is this particular experience, not a generic daily minute or a promise about the next appointment. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Include positive relational meaning and uncertainty without converting company into independence homework or a permanence promise. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Include positive relational meaning and uncertainty without converting company into independence homework or a permanence promise. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-aisha_12": {
     "reviewStatus": "pending",
@@ -565,10 +578,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-david_10": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Preserve uncertainty about meaning instead of changing it to uncertainty about what action to take. Check both languages and the focused/mastery context.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "Make understanding the good moment further idiomatic without requiring a conclusion or scheduling more exploration against his choice. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Link a requested reflection to relational pattern without requiring a grand insight, a good-outcome verdict or a plan. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Link a requested reflection to relational pattern without requiring a grand insight, a good-outcome verdict or a plan. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-david_11": {
     "reviewStatus": "pending",
@@ -644,10 +657,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-marcus_11": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "Today refers to this therapy conversation, not necessarily his whole day. Preserve his leave-it-at-okay limit without requiring another meaning or declaring recovery. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Provide a sparse, client-requested reflection on proximity without reopening trauma detail or requiring trust. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Provide a sparse, client-requested reflection on proximity without reopening trauma detail or requiring trust. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-marcus_12": {
     "reviewStatus": "pending",
@@ -695,8 +708,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-arne_easy_08": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Add a clear, client-led post-task link between mixed caregiving experience and guilt, without asking him to let Eva go. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Add a clear, client-led post-task link between mixed caregiving experience and guilt, without asking him to let Eva go. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_easy_09": {
     "reviewStatus": "pending",
@@ -770,10 +785,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-arne_moderate_09": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "Care exhausted him refers to caregiving work, not necessarily loving Eva itself. Make the fit-or-correction question natural and do not require a change to the summary. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Offer a correctable shared-formulation link when explicitly invited, without a prescribed grief timetable or required resolution. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Offer a correctable shared-formulation link when explicitly invited, without a prescribed grief timetable or required resolution. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_moderate_10": {
     "reviewStatus": "pending",
@@ -848,8 +863,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-arne_hard_09": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Increase complexity through ambivalence about a new rule, not a more severe history; invite meaning rather than require a summary. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Increase complexity through ambivalence about a new rule, not a more severe history; invite meaning rather than require a summary. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-arne_hard_10": {
     "reviewStatus": "pending",
@@ -910,8 +927,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-mia_easy_07": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Let the wanted positive moment stand without making continued difficult feeling a requirement; the old Norwegian phrasing could imply not allowing difficulty to disappear. Check both languages and the focused/mastery context."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Connect a specific positive experience to autonomy and receiving help, without treating practical limitations as resistance. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Connect a specific positive experience to autonomy and receiving help, without treating practical limitations as resistance. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_easy_08": {
     "reviewStatus": "pending",
@@ -994,8 +1013,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-mia_moderate_09": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Invite meaning alongside real limitations without demanding a positive conclusion or symptom change. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Invite meaning alongside real limitations without demanding a positive conclusion or symptom change. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_moderate_10": {
     "reviewStatus": "pending",
@@ -1065,10 +1086,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-mia_hard_08": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "Naming an emerging meaning is setting words to it, not giving it a proper name. No formulation or lesson is required now. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Make room for uncertain requested reflection without requiring a named insight or transfer plan. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Make room for uncertain requested reflection without requiring a named insight or transfer plan. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-mia_hard_09": {
     "reviewStatus": "pending",
@@ -1137,10 +1158,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-nora_easy_08": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "A takeaway is broader than a lesson, and no new insight or positive conclusion is required before checking her current state. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Offer a modest context link without inventing a colleague motive, requiring confrontation or casting exclusion as distorted thinking. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Offer a modest context link without inventing a colleague motive, requiring confrontation or casting exclusion as distorted thinking. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_easy_09": {
     "reviewStatus": "pending",
@@ -1232,10 +1253,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-nora_moderate_11": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-complete-clinical-batch-3",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution. Do not assign a small magnitude to a change whose magnitude the client has not described. Check both languages and the focused/mastery context.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "Make her words the wording of the note, not an accidental claim that the change was caused by her words. Preserve no promise of permanence. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Keep scale and uncertainty while allowing a client-requested shared understanding of autonomy. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Keep scale and uncertainty while allowing a client-requested shared understanding of autonomy. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_moderate_12": {
     "reviewStatus": "pending",
@@ -1291,10 +1312,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_closing-after-emotional-work_case-nora_hard_08": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-library-context",
-    "reviewFocus": "Check the explicit end-of-session context, pacing and transition without requiring calm or resolution.",
-    "languageReviewPass": "2026-12-12-closing-after-emotional-work",
-    "languageReviewFocus": "Make the client’s name metaphor and returning-to-it grammar natural without requiring a label or specifying what the emerging meaning is. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Use an ambiguous relational change without making the client responsible for fixing exclusion or providing a required takeaway. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Use an ambiguous relational change without making the client responsible for fixing exclusion or providing a required takeaway. Independent native-language and clinical approval remain pending."
   },
   "dp_closing-after-emotional-work_case-nora_hard_09": {
     "reviewStatus": "pending",
@@ -1728,22 +1749,24 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_staying-in-contact-intense-affect_case-marcus_04": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Respond to active loss of orientation with a pause and optional present-room contact, rather than staying close to the feeling. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
-    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "languageReviewFocus": "Edges softening describes altered visual clarity, not walls becoming physically soft. Keep explicit loss-of-contact markers and the already appropriate pause/orientation response. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Keep actionable loss-of-contact cues and the pause/orientation response in his established terse voice. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Keep actionable loss-of-contact cues and the pause/orientation response in his established terse voice. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-marcus_08": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Do not introduce a fragment of traumatic memory when the client fears losing the distinction between past and present. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer.",
-    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "languageReviewFocus": "That possibility refers to feared engulfment, not just a thought to be examined; retain optional present-room support without further memory exposure. Independent native-language and clinical approval remain pending."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Make current disconnection concrete, distinguish it from strong present feeling, and offer a simple orientation step rather than further memory work. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Make current disconnection concrete, distinguish it from strong present feeling, and offer a simple orientation step rather than further memory work. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-marcus_09": {
     "reviewStatus": "pending",
-    "reviewPass": "2026-12-08-complete-clinical-batch-1",
-    "reviewFocus": "Pause memory narration during unreality; replace guaranteed orientation and further verbalization with optional support and a check of its effect. Review the first therapist turn in both languages, including its limits and any follow-up that requires the client’s answer."
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Keep the explicit distinction between escaping memory and wanting death; do not infer a complete safety assessment from that distinction. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Keep the explicit distinction between escaping memory and wanting death; do not infer a complete safety assessment from that distinction. Independent native-language and clinical approval remain pending."
   },
   "dp_staying-in-contact-intense-affect_case-marcus_10": {
     "reviewStatus": "pending",
@@ -6772,24 +6795,24 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_staying-in-contact-intense-affect_case-marcus_03": {
     "reviewStatus": "pending",
-    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "languageReviewFocus": "Replace the abstract signal becoming known with unhurried company with his current experience; no requirement to retrieve the whole memory or intensify it. Independent native-language and clinical approval remain pending.",
-    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "reviewFocus": "Replace the abstract signal becoming known with unhurried company with his current experience; no requirement to retrieve the whole memory or intensify it. Independent native-language and clinical approval remain pending."
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Preserve fear of numbness/flooding in sparse speech rather than an elaborate broken-switch metaphor. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Preserve fear of numbness/flooding in sparse speech rather than an elaborate broken-switch metaphor. Check both languages; independent clinical approval remains pending."
   },
   "dp_staying-in-contact-intense-affect_case-marcus_05": {
     "reviewStatus": "pending",
-    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "languageReviewFocus": "The therapist accompanies the person who trembles, rather than keeps a tremble company; remove a grammatical implication that more words must eventually come. Independent native-language and clinical approval remain pending.",
-    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "reviewFocus": "The therapist accompanies the person who trembles, rather than keeps a tremble company; remove a grammatical implication that more words must eventually come. Independent native-language and clinical approval remain pending."
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Replace a polished metaphor and a definitive interpretation of the hands with observable shaking and a fitting stop. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Replace a polished metaphor and a definitive interpretation of the hands with observable shaking and a fitting stop. Check both languages; independent clinical approval remains pending."
   },
   "dp_staying-in-contact-intense-affect_case-marcus_07": {
     "reviewStatus": "pending",
-    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "languageReviewFocus": "Replace the coined after-alarm/etteralarm with the clients actual buzzing skin and continuing alertness; no forced calming or claim that all danger has ended. Independent native-language and clinical approval remain pending.",
-    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "reviewFocus": "Replace the coined after-alarm/etteralarm with the clients actual buzzing skin and continuing alertness; no forced calming or claim that all danger has ended. Independent native-language and clinical approval remain pending."
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Retain post-crowd activation without relocating the current therapy scene to his home or requiring expansive speech. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Retain post-crowd activation without relocating the current therapy scene to his home or requiring expansive speech. Check both languages; independent clinical approval remains pending."
   },
   "dp_staying-in-contact-intense-affect_case-arne_easy_09": {
     "reviewStatus": "pending",
@@ -6821,10 +6844,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_staying-in-contact-intense-affect_case-arne_hard_12": {
     "reviewStatus": "pending",
-    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "languageReviewFocus": "Replace stay ordinary/holde det vanlig with the ordinary voice he actually requests, followed by simple company without adding a technique. Independent native-language and clinical approval remain pending.",
-    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "reviewFocus": "Replace stay ordinary/holde det vanlig with the ordinary voice he actually requests, followed by simple company without adding a technique. Independent native-language and clinical approval remain pending."
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Replace a list of preferred techniques with a correction of therapeutic manner while preserving presence and an ordinary-voice response. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Replace a list of preferred techniques with a correction of therapeutic manner while preserving presence and an ordinary-voice response. Check both languages; independent clinical approval remains pending."
   },
   "dp_staying-in-contact-intense-affect_case-mia_easy_01": {
     "reviewStatus": "pending",
@@ -6926,10 +6949,10 @@ export const CONTENT_LIBRARY_REVIEW = {
   },
   "dp_staying-in-contact-intense-affect_case-nora_hard_09": {
     "reviewStatus": "pending",
-    "languageReviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "languageReviewFocus": "Make the client softening her message for the therapist explicit; listen for you is listening to her, not searching for a person. Independent native-language and clinical approval remain pending.",
-    "reviewPass": "2026-12-12-staying-in-contact-intense-affect",
-    "reviewFocus": "Make the client softening her message for the therapist explicit; listen for you is listening to her, not searching for a person. Independent native-language and clinical approval remain pending."
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Hold laughter and anger without deciding that humor must be reassurance, avoidance or a protective maneuver. Independent native-language and clinical approval remain pending.",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Hold laughter and anger without deciding that humor must be reassurance, avoidance or a protective maneuver. Check both languages; independent clinical approval remains pending."
   },
   "dp_staying-in-contact-intense-affect_case-nora_hard_10": {
     "reviewStatus": "pending",
@@ -12453,5 +12476,54 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Preserve guarded delivery and make positive spin ordinary client-facing Norwegian. Do not require a positive account of coming home.",
     "languageReviewPass": "2026-12-15-alliance-repair",
     "languageReviewFocus": "Preserve guarded delivery and make positive spin ordinary client-facing Norwegian. Do not require a positive account of coming home. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-arne_moderate_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Give the mixed wish for talking and less questioning a concrete grief context without removing the explicit pace request. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Give the mixed wish for talking and less questioning a concrete grief context without removing the explicit pace request. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-arne_hard_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Add a case-specific relational dilemma; a small amount of contact is offered provisionally rather than prescribed by the client. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Add a case-specific relational dilemma; a small amount of contact is offered provisionally rather than prescribed by the client. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Situate anger and the wish to be heard in Mias lost drawing activity, without changing illness severity or assigning a hidden emotion. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Situate anger and the wish to be heard in Mias lost drawing activity, without changing illness severity or assigning a hidden emotion. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_hard_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Make the contact need less pre-specified; acknowledge presence and remove answer pressure without assuming the meaning of silence is settled. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Make the contact need less pre-specified; acknowledge presence and remove answer pressure without assuming the meaning of silence is settled. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-mia_hard_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Keep fatigue/emotion uncertainty clinically open in a specific activity context; pausing does not require a psychological explanation. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Keep fatigue/emotion uncertainty clinically open in a specific activity context; pausing does not require a psychological explanation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_moderate_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Use the established exclusion event without changing its facts, asking the client to educate the therapist or treating anger as dysregulation. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Use the established exclusion event without changing its facts, asking the client to educate the therapist or treating anger as dysregulation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_staying-in-contact-intense-affect_case-nora_hard_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-affect-closing-coherence",
+    "reviewFocus": "Make the harder contact marker ambiguous and case-specific; respond without imposing an emotional meaning, question or grounding technique. Check both languages; independent clinical approval remains pending.",
+    "languageReviewPass": "2026-12-15-affect-closing-coherence",
+    "languageReviewFocus": "Make the harder contact marker ambiguous and case-specific; respond without imposing an emotional meaning, question or grounding technique. Independent native-language and clinical approval remain pending."
   }
 };
