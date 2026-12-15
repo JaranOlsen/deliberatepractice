@@ -2038,7 +2038,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-sara_08": {
       "text": "[Flau] Jeg kjenner at jeg er nær ved å gråte, og jeg hater at det skjer så tidlig i timen. Jeg er redd du vil se meg som dramatisk eller patetisk, selv om jeg vet at det sikkert ikke er rettferdig. Jeg svelger det unna, for når jeg først begynner, er jeg redd jeg kommer til å se ut som en som ikke takler et normalt liv.",
-      "suggestion": "[Selvbevissthet] Jeg merker en trang til å forsikre henne om at det er lov å gråte. Først ville jeg lagt merke til at ansiktsuttrykket mitt mykner, og til impulsen til å beskytte henne mot skam."
+      "suggestion": "[Selvbevissthet] Jeg merker at ansiktsuttrykket mitt mykner, og at jeg får lyst til å berolige henne raskt. Jeg kan legge merke til den trangen uten å skynde meg å stoppe tårene hennes."
     },
     "dp_therapist-self-awareness_case-sara_09": {
       "text": "[Engstelig] Jeg følger med på ansiktet ditt mens jeg snakker, og hvis du ser alvorlig ut, begynner jeg å lure på om jeg har sagt for mye. Jeg vet at du sikkert bare lytter, men jeg blir opptatt av å ikke gjøre deg utilpass. Da mister jeg tråden, fordi jeg sjekker om du fortsatt tåler meg.",
@@ -2106,7 +2106,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-jason_05": {
       "text": "[Bekymret] Jeg vet egentlig ikke hvordan terapi skal fungere. Jeg har lest at det hjelper å snakke, men jeg har også opplevd at det å tenke på noe har fått meg inn i en vond tankespiral resten av dagen. Hva om jeg åpner ting her og så drar tilbake til leiligheten alene og får det verre? Jeg vet ikke hvordan folk skal vite at dette er trygt.",
-      "suggestion": "[Selvbevissthet] Jeg merker en trang til å forklare terapiprosessen og roe ham raskt. Først ville jeg lagt merke til angsten som kommer i meg når jeg hører frykten hans."
+      "suggestion": "[Selvbevissthet] Jeg merker uro og en trang til å forklare terapi raskt. Jeg kan kjenne igjen hastverket mens jeg lytter til bekymringen hans for å være alene etterpå, uten å bruke en forklaring til å dempe min egen uro."
     },
     "dp_therapist-self-awareness_case-jason_06": {
       "text": "[Stille og skamfull] Jeg hoppet over øvelsene igjen. Jeg hadde arbeidsarket åpent på laptopen og satt bare og leste instruksjonene om igjen, så lukket jeg det og så på videoer i stedet. Nå føler jeg at jeg har ødelagt terapileksen, som høres barnslig ut. Jeg holdt nesten på å lyve og si at jeg glemte det, men det føltes på en måte enda verre.",
@@ -2122,7 +2122,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-jason_09": {
       "text": "[Håpefull, så flau] En del av meg tror at terapi faktisk kan hjelpe. Jeg la merke til at etter forrige time gikk jeg ikke gjennom et møte i hodet like lenge som vanlig. Så følte jeg meg dum for å få håp etter én liten ting. Jeg sier det fordi jeg vil tro at det betyr noe, men jeg vil heller ikke at du skal synes jeg gjør for mye ut av det.",
-      "suggestion": "[Selvbevissthet] Jeg merker varme og et ønske om å beskytte det skjøre håpet hans; jeg ville lagt merke til varmen i brystet uten å gjøre den til beroligelse."
+      "suggestion": "[Selvbevissthet] Jeg merker varme i brystet og blir interessert i den lille endringen han beskriver. Jeg kan være nysgjerrig uten å trenge at han kjenner mer håp enn han gjør."
     },
     "dp_therapist-self-awareness_case-jason_10": {
       "text": "[Blank] Jeg sier hele tiden at det går fint, fordi det er den raskeste måten å komme forbi et øyeblikk der jeg føler meg flau. Hvis jeg sier mer, ser jeg for meg at du legger merke til hvor klein jeg er, og så kommer jeg til å høre meg selv snakke og ville forsvinne. Så jeg sier fint, og etterpå hater jeg at jeg høres ut som jeg ikke bryr meg.",
@@ -2142,7 +2142,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-laura_04": {
       "text": "[Flatt og på vakt] Jeg drakk to glass vin før jeg kom hit, for ellers visste jeg at jeg kom til å sitte på parkeringsplassen og kjøre hjem. Det er ikke sånn at jeg er full. Jeg fungerer, og jeg jobber med medisiner og akutte situasjoner hele dagen, så jeg vet forskjellen. Jeg sier det fordi jeg ikke vil lyve, men jeg vil heller ikke ha en forelesning.",
-      "suggestion": "[Selvbevissthet] Jeg merker bekymring og en liten trang til å ta kontroll. Jeg ville satt ord på bekymringen for meg selv, uten å la uroen bli til en bebreidelse mot henne."
+      "suggestion": "[Selvbevissthet] Jeg merker bekymring og en trang til å ta kontroll. Jeg kan følge med på den uroen samtidig som jeg tar opp tryggheten hennes nå og hvordan hun skal komme seg hjem, uten å vente på at jeg blir rolig eller la bekymringen bli til en belæring."
     },
     "dp_therapist-self-awareness_case-laura_05": {
       "text": "[Fjernt] Når du høres vennlig ut, leter en del av meg etter haken. Jeg vet at det høres urettferdig ut overfor deg, men vennlighet har som regel betydd at noen ville ha noe, eller at den forandret seg når jeg faktisk trengte dem. Så når stemmen din blir myk, lytter jeg etter den delen der jeg må betale for det. Jeg skulle ønske jeg ikke gjorde det.",
@@ -2194,7 +2194,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-carlos_07": {
       "text": "[Sint, med knyttede never] Etter at jeg ikke fikk forfremmelsen, så jeg for meg at jeg gikk inn i brakka og slo sjefen så hardt at han endelig holdt kjeft. Jeg sier ikke at jeg skulle gjøre det, men bildet var der, helt klart. Han fortsatte å snakke til meg som om jeg var ingenting, som om alle ekstratimene ikke betydde noe. Jeg kjørte rundt i en time før jeg dro hjem.",
-      "suggestion": "[Selvbevissthet] Jeg merker alarm i magen og en trang til å ta kontroll raskt. Jeg stopper opp for å legge merke til hastverket i meg selv, så det ikke styrer neste svar for meg."
+      "suggestion": "[Selvbevissthet] Jeg merker alarm i magen og en trang til å ta styringen. Jeg kan kjenne igjen hastverket samtidig som jeg undersøker hvilken fare som finnes nå, uten å vente på at jeg blir rolig eller ta min egen alarm som bevis på at han vil handle."
     },
     "dp_therapist-self-awareness_case-carlos_08": {
       "text": "[Bekymret] Jeg drakk noen øl før jeg kom sist, fordi jeg ikke ville sitte her og føle meg blottstilt. Det gjorde det lettere å snakke, og jeg vil ikke at du skal gjøre en stor sak ut av det. Jeg jobber hardt, jeg drikker ikke om morgenen, og jeg er ikke som folk som ikke fungerer. Men jeg vet også at jeg ikke ville være helt her.",
@@ -2202,7 +2202,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-carlos_09": {
       "text": "[Anspent og sint] Hvis noen ser feil på meg, reagerer jeg før jeg rekker å tenke. Det er det som skremmer meg. Det er ikke sånn at jeg sitter og planlegger å eksplodere. Kroppen beveger seg først, munnen beveger seg først, og så ser alle på meg som om jeg valgte det. Noen ganger føles det som om jeg allerede er i kampen før jeg vet at jeg er sint.",
-      "suggestion": "[Selvbevissthet] Jeg merker økt beredskap i min egen kropp og et ønske om å bremse ham. Jeg ville lagt merke til den aktiveringen som en del av øvelsen."
+      "suggestion": "[Selvbevissthet] Jeg merker at skuldrene strammes og oppmerksomheten snevres inn. Jeg kan følge med på den aktiveringen mens jeg lytter, fremfor å la ønsket mitt om å bremse ham ta over."
     },
     "dp_therapist-self-awareness_case-carlos_10": {
       "text": "[Defensiv] Jeg er her bare fordi kona mi vil det, så ikke forvent en stor tale om følelser. Jeg sa at jeg skulle prøve, men jeg lover ikke at jeg kjøper alt dette. Hvis du begynner å oppføre deg som om alt er min feil, sier jeg det rett ut. Jeg kan respektere ærlighet, men jeg er ikke her for å bli snakket ned til.",
@@ -2214,14 +2214,14 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-nina_02": {
       "text": "[Unnskyldende] Jeg får dårlig samvittighet av å sitte her når familien min sikkert trenger noe. Moren min ringte to ganger før jeg kom inn, og jeg ignorerte det fordi jeg visste at hvis jeg svarte, ville jeg bli forsinket. Nå sitter jeg her og tenker på om hun er opprørt, om guttene husket matpakkene, og om jeg er egoistisk som betaler noen for å høre på meg snakke.",
-      "suggestion": "[Selvbevissthet] Jeg merker en trang til å forsikre henne om at hun fortjener denne tiden. Jeg ville lagt merke til impulsen til å redde henne fra skyldfølelsen og fortsatt å puste ned i magen."
+      "suggestion": "[Selvbevissthet] Jeg merker bekymring, men lite reaksjon i kroppen akkurat nå. Jeg kan være oppmerksom på det uten å måtte finne en sterkere reaksjon hos meg selv."
     },
     "dp_therapist-self-awareness_case-nina_03": {
       "text": "[Skyldpreget] I kirken lærte jeg at bitterhet betyr at jeg svikter som et godt menneske. Jeg vet at ikke alle ser det sånn, og jeg ber deg ikke være enig i troen min. Men hvis du ikke forstår den delen av meg, er jeg redd du bare vil be meg være egoistisk og kalle det grenser. Jeg vil ikke at terapi skal gjøre meg til en familien min ikke kjenner igjen.",
       "suggestion": "[Selvbevissthet] Jeg merker mine egne antakelser om tro og et press om å vise at jeg forstår. Jeg kan beholde antakelsene for meg selv og legge merke til det jeg ennå ikke vet om opplevelsen hennes."
     },
     "dp_therapist-self-awareness_case-nina_04": {
-      "text": "[Skyldpreget] Hvis jeg hviler mens noen trenger meg, føler jeg meg lat og egoistisk. Selv når jeg setter meg ned, lytter jeg etter klesvask, oppvask, noen som spør hvor noe er. Mannen min sier at jeg skal slappe av, men hvis jeg faktisk slapper av, hoper ting seg opp og så føler jeg meg verre. Jeg vet jeg høres ut som jeg kommer med unnskyldninger, men hvile føles aldri nøytralt.",
+      "text": "[Før separasjonen; Skyldpreget] Hvis jeg hviler mens noen trenger meg, føler jeg meg lat og egoistisk. Selv når jeg setter meg ned, lytter jeg etter klesvask, oppvask, noen som spør hvor noe er. Mannen min sier at jeg skal slappe av, men hvis jeg faktisk slapper av, hoper ting seg opp og så føler jeg meg verre. Jeg vet jeg høres ut som jeg kommer med unnskyldninger, men hvile føles aldri nøytralt.",
       "suggestion": "[Selvbevissthet] Jeg merker en personlig reaksjon som jeg velger å ikke beskrive for øvingsgruppen. Jeg kan kjenne den igjen som min og være oppmerksom, uten å be henne ta vare på den."
     },
     "dp_therapist-self-awareness_case-nina_05": {
@@ -2237,8 +2237,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "[Selvbevissthet] Jeg merker et sterkt ønske om å anerkjenne lidelsen hennes og argumentere mot sammenligningen. Jeg ville vært oppmerksom på både ønsket og presset om å overbevise."
     },
     "dp_therapist-self-awareness_case-nina_08": {
-      "text": "[Skamfull] Jeg hater å trenge hjelp med skjemaer og penger. Jeg kan håndtere et klasserom fullt av barn, huske alles allergier, sende bursdagsgaver, og likevel stirre på ett offentlig skjema til jeg føler meg som et barn. Når jeg ber mannen min om hjelp, møter han meg på en vennlig måte, og det gjør det nesten verre. Jeg føler at han ser hvor lite jeg egentlig klarer.",
-      "suggestion": "[Selvbevissthet] Jeg merker en trang til å hjelpe praktisk og et ønske om å gjenreise verdigheten hennes. Jeg legger merke til hvor raskt jeg vil løse problemet med skjemaet i stedet for å være oppmerksom på det jeg selv kjenner."
+      "text": "[Før separasjonen; Skamfull] Jeg hater å trenge hjelp med skjemaer og penger. Jeg kan håndtere et klasserom fullt av barn, huske alles allergier, sende bursdagsgaver, og likevel stirre på ett offentlig skjema til jeg føler meg som et barn. Når jeg ber mannen min om hjelp, møter han meg på en vennlig måte, og det gjør det nesten verre. Jeg føler at han ser hvor lite jeg egentlig klarer.",
+      "suggestion": "[Selvbevissthet] Jeg merker en trang til å overta skjemaet og få skammen til å forsvinne. Jeg kan kjenne igjen den trangen mens jeg lytter, og gi plass til å finne ut hva slags hjelp hun faktisk ønsker."
     },
     "dp_therapist-self-awareness_case-nina_09": {
       "text": "[Splittet] Jeg føler at jeg stjeler tid fra folk som trenger hjelp mer. Selv på venterommet så jeg på noen og tenkte: Den personen har sikkert en ordentlig grunn til å være her. Jeg vet at du kommer til å si at jeg har lov til å komme, men jeg føler ikke at jeg har lov. Det føles som om jeg har sneket meg inn i en kø for folk som virkelig har det vondt.",
@@ -2246,7 +2246,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-nina_10": {
       "text": "[Lavmælt] Etter separasjonen setter jeg fortsatt frem en kopp til ham noen morgener. Det skjer før jeg tenker, som om hendene mine husker den gamle rutinen før hodet henger med. Så oppdager jeg det og føler meg dum, og setter den raskt tilbake før guttene ser det. Jeg vet ikke engang om jeg savner ham eller bare savner at livet ga mening.",
-      "suggestion": "[Selvbevissthet] Jeg merker tristhet og et ønske om å beskytte henne mot flauheten. Jeg kan beholde begge deler for meg selv mens jeg lytter, uten at ubehaget mitt får meg til å skynde henne forbi det hun forteller."
+      "suggestion": "[Selvbevissthet] Jeg merker tristhet og usikkerhet hos meg selv. Jeg kan gi plass til begge deler mens jeg lytter, uten å måtte avgjøre om hun savner ham eller den gamle rutinen."
     },
     "dp_therapist-self-awareness_case-aisha_01": {
       "text": "[Desperat] Du svarte ikke raskt da jeg sendte meldingen om å flytte timen, og jeg vet at du sikkert har regler for meldinger, men jeg følte meg forlatt. Så følte jeg meg dum for at det betydde så mye. Jeg sjekket telefonen hele tiden og sa til meg selv at jeg var patetisk. Da du svarte, ville jeg late som om jeg ikke brydde meg, men det gjorde jeg.",
@@ -2337,7 +2337,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "[Selvbevissthet] Jeg merker at det synker i meg, og får lyst til å forsvare terapien. Jeg ville ikke solgt håp for å lette min egen hjelpeløshet."
     },
     "dp_therapist-self-awareness_case-marcus_03": {
-      "text": "[Hyperårvåken] Mareritt er bare en del av det, og jeg vil ikke at du gjør et stort nummer ut av det. Hvis jeg forteller én detalj, lener folk seg vanligvis fram som om de venter på filmversjonen. Så må jeg håndtere reaksjonene i ansiktet deres mens jeg allerede er tilbake der. Jeg sover dårlig, våkner og sjekker rommet, og så går jeg på jobb. Det er hele rapporten.",
+      "text": "[Hyperårvåken] Mareritt. Våkner og sjekker rommet, så på jobb. Gir jeg én detalj, lener folk seg frem for å få filmversjonen. Så må jeg håndtere ansiktsuttrykket deres. Det gjør jeg ikke her.",
       "suggestion": "[Selvbevissthet] Jeg merker bekymring og nysgjerrighet, og at jeg lener meg frem. Jeg kan merke trangen til å spørre etter detaljer og respektere det han ikke vil beskrive."
     },
     "dp_therapist-self-awareness_case-marcus_04": {
@@ -2345,7 +2345,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "[Selvbevissthet] Jeg merker ensomhet i meg og et ønske om å minske avstanden mellom oss. Jeg ville respektert avstanden, fremfor å søke mer nærhet for å lindre min egen smerte."
     },
     "dp_therapist-self-awareness_case-marcus_05": {
-      "text": "[Lav stemme] Følelser gjør ting verre. Når de først starter, mister jeg resten av natten. Folk sier at man må kjenne på følelsene for å få det bedre, men de slipper å sitte i leiligheten min klokka tre om natten med alle lyder skrudd opp og hjernen min som spiller av ting jeg ikke ba om. Hvis jeg åpner noe her og det følger meg hjem, er det jeg som må håndtere det mens alle andre sover.",
+      "text": "[Lav stemme] Følelser gjør det verre. Hele natten går tapt. Klokka tre er hver lyd for høy, og alt spilles av igjen. Åpner vi det her, tar jeg det med hjem. Det gjør ikke du.",
       "suggestion": "[Selvbevissthet] Jeg merker varsomhet og en trang til å beskytte ham, samtidig som jeg får lyst til å forsvare det å arbeide med følelser. Jeg ville beholdt den argumentasjonen for meg selv og tatt bekymringen for trygghet på alvor."
     },
     "dp_therapist-self-awareness_case-marcus_06": {
@@ -2365,7 +2365,7 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "[Selvbevissthet] Jeg merker frykt, hastverk og en trang til å ta over. Jeg kan være oppmerksom på aktiveringen min mens jeg følger opp risikoen. Jeg må ikke bruke refleksjon til å utsette nødvendig vurdering eller handling for sikkerheten."
     },
     "dp_therapist-self-awareness_case-marcus_10": {
-      "text": "[Defensiv] Jeg klarer meg alene; det er sånn jeg har kommet meg så langt. Folk sier det som om det er et problem, men det å kunne stenge av og fortsette er grunnen til at jeg lever. Hvis terapi betyr å ta det fra hverandre, er jeg ikke interessert. Kanskje det koster meg noe, men det å være avhengig av folk har kostet meg mer. Jeg trenger ikke enda en person som ser trist ut fordi jeg lærte å overleve.",
+      "text": "[Defensiv] Jeg klarer meg alene. Å stenge av holdt meg i live. Skal terapi ta det fra meg, så nei. Kanskje det koster meg. Å være avhengig av folk kostet mer. Trenger ikke at du ser trist ut over det.",
       "suggestion": "[Selvbevissthet] Jeg merker respekt for uavhengigheten hans, tristhet over prisen og et ønske om å vise at jeg ikke er enda en som trenger noe av ham. Jeg ville lagt merke til det ønsket uten å presse på for kontakt."
     },
     "dp_empathic-understanding_case-sara_01": {
@@ -5266,7 +5266,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-sara_05": {
       "text": "[Flau] Jeg synes det er flaut at du ser alt dette kaoset og hvor mye jeg trenger andre.",
-      "suggestion": "Jeg dømmer verken kaoset eller behovet. Jeg kjenner respekt for motet det krever å la meg se dette. Jeg lurer på om du ventet en hardere reaksjon fra meg."
+      "suggestion": "Jeg kjenner nærhet til deg når du forteller dette. Du trenger ikke rydde opp i det for min skyld. Hvordan er det å høre det?"
     },
     "dp_self-disclosure_case-sara_06": {
       "text": "[Nølende] Tror du faktisk at jeg ikke fortsatt er alene om et år, eller prøver du bare å trøste meg?",
@@ -5282,7 +5282,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-sara_09": {
       "text": "[Skamfull, ser ned] Jeg ba søsteren min bli. Hun sa ja. Jeg føler meg fortsatt som en byrde fordi jeg trenger henne.",
-      "suggestion": "Når jeg hører at du ba om selskap, blir jeg berørt av hvor mye mot det krevde å la noen få vite at du trengte dem. Jeg er glad for at du kan ta med det behovet hit også."
+      "suggestion": "Jeg blir glad for at du hadde selskap, og er interessert i hvordan det var for deg. Du trenger ikke være fornøyd med at du spurte bare fordi jeg blir glad."
     },
     "dp_self-disclosure_case-sara_10": {
       "text": "[Nølende] Bryr du deg egentlig om meg, eller er omsorg bare en del av jobben din?",
@@ -5306,7 +5306,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-michael_05": {
       "text": "[Utfordrende] Blir terapeuter lei av å høre den samme historien om utbrudd igjen?",
-      "suggestion": "Jeg blir ikke lei av å høre det. Jeg kjenner meg fokusert når vi kommer tilbake til splitsekundet der det snur, fordi det er der du kan få mer kontroll."
+      "suggestion": "Jeg er fortsatt interessert, og jeg lurer på om måten vi vender tilbake til det på, hjelper deg. Jeg vil ikke at vi bare skal gjenta en historie fordi det er det jeg fortsetter å spørre etter."
     },
     "dp_self-disclosure_case-michael_06": {
       "text": "[Utfordrende] Er du sterk nok til å tåle meg når jeg er sint?",
@@ -5354,7 +5354,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-jason_07": {
       "text": "[Lavmælt] Når jeg blir stille, dømmer du meg eller blir irritert inni deg?",
-      "suggestion": "Jeg dømmer ikke stillheten din, og jeg blir ikke irritert. Jeg respekterer innsatsen det tar å bli her. Stillheten kan være en del av arbeidet, ikke noe du må beklage."
+      "suggestion": "Jeg er ikke irritert på deg. Noen ganger merker jeg en utålmodighet i meg etter å finne et nyttig neste spørsmål. Den må jeg håndtere selv; du trenger ikke fylle stillheten for min skyld."
     },
     "dp_self-disclosure_case-jason_08": {
       "text": "[Nølende] Hvis jeg sier noe kleint her, ville du sagt fra, eller bare sittet og dømt det inni deg?",
@@ -5378,7 +5378,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-laura_03": {
       "text": "[Anspent og på vakt] Du virker rolig—skjønner du egentlig hvordan dette er?",
-      "suggestion": "Jeg kjenner tyngden i det, og jeg holder meg rolig med vilje i håp om at dette kan kjennes tryggere. Roen min er ment å gi stødighet, ikke avstand."
+      "suggestion": "Det du forteller, berører meg. Jeg prøver å være stødig mens jeg lytter, men det kan kjennes som avstand for deg. Jeg vil gjerne høre hvordan det er fra din side."
     },
     "dp_self-disclosure_case-laura_04": {
       "text": "[Langsomt og flatt] Har du jobbet med traumer som mine før, eller er jeg for avstengt for dette?",
@@ -5418,7 +5418,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-carlos_03": {
       "text": "[Anspent og sint] Når jeg beskriver varmen i meg, skremmer noe av det deg?",
-      "suggestion": "Jeg kjenner meg skjerpet og stødig sammen med deg, ikke redd for deg. Jeg vil at vi er oppmerksomme på tryggheten mens vi undersøker varmen sammen."
+      "suggestion": "Jeg kjenner litt spenning mens jeg lytter. Jeg kan merke den og fortsette å lytte; du trenger ikke få meg til å føle meg bedre. Hvis vi må ta en pause av hensyn til tryggheten, sier jeg fra."
     },
     "dp_self-disclosure_case-carlos_04": {
       "text": "[Skamfull] Du ser sikkert på meg og ser bare enda en sint fyr.",
@@ -5462,7 +5462,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-nina_04": {
       "text": "[Nølende] Får du noen gang skyldfølelse når du hviler, eller er det bare mitt problem?",
-      "suggestion": "Jeg har selv kjent skyldfølelse når jeg har hvilt, og det hjelper meg å ta din på alvor. Jeg ser ikke på den som noe dumt eller som et problem bare du har."
+      "suggestion": "Jeg har også hatt dårlig samvittighet for å hvile. Det forteller meg ikke hvordan det er i din familie. Jeg vil gjerne forstå hvordan det er for deg."
     },
     "dp_self-disclosure_case-nina_05": {
       "text": "[På gråten] Når jeg gråter sånn, blir du utilpass med meg?",
@@ -5554,11 +5554,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-david_07": {
       "text": "[Såret, med lavere stemme] Jeg gjorde én feil i et møte og brukte ettermiddagen på å prøve å få den til å forsvinne. Jeg hater at jeg skammer meg så mye over én feil.",
-      "suggestion": "Jeg kjenner også skam over å ta feil i mitt eget liv. Det hjelper meg å ta på alvor hvor vondt det er for deg, uten å avfeie det som svakhet. Jeg står ikke over deg i den kampen."
+      "suggestion": "Jeg har også skammet meg over å gjøre feil. Jeg går ikke ut fra at det er likt for deg, men jeg tar smerten du beskriver på alvor."
     },
     "dp_self-disclosure_case-david_08": {
       "text": "[Avvisende] Dette er kleint, men synes du jeg er attraktiv, eller ser du bare enda en vanskelig klient?",
-      "suggestion": "Jeg vil svare varsomt: Jeg kan se deg som en attraktiv person, og jeg forholder meg ikke til deg romantisk eller seksuelt. Dette er en terapirelasjon. Jeg ser deg heller ikke som bare en vanskelig klient."
+      "suggestion": "Jeg ser deg ikke som bare en vanskelig klient. Jeg vil holde mine personlige reaksjoner rundt tiltrekning for meg selv; dette er en terapirelasjon. Jeg er interessert i hva de to mulige svarene ville bety for deg."
     },
     "dp_self-disclosure_case-david_09": {
       "text": "[Nysgjerrig] Er du gift, og ville det få deg til å dømme affæren min?",
@@ -5574,7 +5574,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_self-disclosure_case-marcus_02": {
       "text": "[Langsomt og flatt] Når jeg sitter her nummen, blir du frustrert over at jeg ikke klarer å gi deg mer?",
-      "suggestion": "Frustrasjon er ikke det jeg kjenner. Jeg har tålmodighet og vil være varsom med tempoet du trenger. Du trenger ikke få frem følelser for min skyld."
+      "suggestion": "Akkurat nå er jeg mer usikker på hvordan jeg best kan hjelpe, enn frustrert over deg. Jeg kan fortsette å lytte uten å trenge at du frembringer en følelse for min skyld."
     },
     "dp_self-disclosure_case-marcus_03": {
       "text": "[Nølende] Går dette inn på deg, eller holder du deg utenfor det?",
@@ -6330,7 +6330,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-sara_11": {
       "text": "[Stille tilfreds] Jeg gikk på kafé alene i helgen. Jeg sjekket ikke mobilen hele tiden. Jeg hadde lyst til å fortelle deg det, selv om det ikke er så mye.",
-      "suggestion": "[Selvbevissthet] Jeg merker varme og en trang til å rose henne med en gang. Jeg kan være i den varmen uten å bestemme for henne hvor mye dette betyr."
+      "suggestion": "[Selvbevissthet] Jeg merker varme og at jeg selv smiler litt. Jeg kan glede meg over å høre dette og fortsette å lytte etter hva kafébesøket betydde for henne."
     },
     "dp_therapist-self-awareness_case-sara_12": {
       "text": "[Unnskyldende] Du ser sliten ut i dag. Vi kan snakke om noe lettere. Jeg vil ikke at du skal ta med deg min tristhet hjem i tillegg til alle andres.",
@@ -6338,7 +6338,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-michael_11": {
       "text": "[Fornøyd, men litt utilpass] Sønnen min ba meg hjelpe med sykkelen. Vi fikk det til uten at jeg glefset en eneste gang. Etterpå ble han stående ved siden av meg. Jeg visste ikke helt hva jeg skulle gjøre med det.",
-      "suggestion": "[Selvbevissthet] Jeg blir rørt og får lyst til å gjøre dette til en suksesshistorie. Jeg merker den iveren og gir plass til at hans opplevelse ikke er like entydig."
+      "suggestion": "[Selvbevissthet] Jeg merker glede og nysgjerrighet hos meg selv. Jeg kan gi plass til begge deler uten å bestemme hva det betydde at sønnen ble stående ved siden av ham."
     },
     "dp_therapist-self-awareness_case-michael_12": {
       "text": "[Saklig] Jeg har laget et regneark over alle kranglene denne måneden. Jeg tenkte du kunne finne mønsteret og fortelle meg nøyaktig hva jeg skal endre.",
@@ -6374,11 +6374,11 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-nina_12": {
       "text": "[Smiler gjennom tårene] En kollega tok over klassen min så jeg kunne komme hit. Jeg slapp å forklare hvorfor. Jeg tror ikke jeg visste hvor sterkt jeg ønsket at noen skulle gjøre det.",
-      "suggestion": "[Selvbevissthet] Jeg blir rørt og vil være den som endelig tar vare på henne. Jeg kan merke det ønsket om å redde, uten å gjøre det til sentrum i arbeidet vårt."
+      "suggestion": "[Selvbevissthet] Jeg kjenner varme og merker at skuldrene senker seg. Jeg kan gi plass til den reaksjonen og samtidig holde oppmerksomheten på hennes opplevelse av å få hjelp."
     },
     "dp_therapist-self-awareness_case-aisha_11": {
       "text": "[Med myk stemme, så brått] Jeg kjøpte en notatbok til ting jeg vil si til deg. Så rev jeg ut den første siden. Jeg vil ikke at du skal ha en liste over hvor mye jeg trenger deg.",
-      "suggestion": "[Selvbevissthet] Jeg merker ømhet og en trang til å love at jeg aldri vil dømme henne. Jeg kan sette ord på den trangen inni meg og være oppmerksom på løfter jeg ikke kan gi."
+      "suggestion": "[Selvbevissthet] Jeg merker ømhet og usikkerhet om hva notatboken betyr for henne. Jeg kan være i den usikkerheten fremfor å fylle den med et løfte om hvordan jeg alltid vil reagere."
     },
     "dp_therapist-self-awareness_case-aisha_12": {
       "text": "[Utprøvende] Du sier jeg velger hva jeg deler. Greit. Jeg forteller ingenting i dag. Vi får se om du fortsatt er interessert når jeg ikke kommer med en krise.",
@@ -6386,7 +6386,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-david_11": {
       "text": "[Behersket] Jeg ble bedt om å veilede en kollega. Jeg virker visst betryggende. Merkelig å høre det når kona mi sier at det føles som en eksamen å være sammen med meg.",
-      "suggestion": "[Selvbevissthet] Jeg merker at jeg vil påpeke motsetningen og få fram en innsikt. Jeg kan stoppe opp ved den trangen og merke mitt eget ønske om å være skarpsindig."
+      "suggestion": "[Selvbevissthet] Jeg merker nysgjerrighet og at jeg sitter litt rettere. Jeg kan kjenne igjen interessen min uten å gjøre kontrasten til en forklaring før jeg har hørt mer fra ham."
     },
     "dp_therapist-self-awareness_case-david_12": {
       "text": "[Kjølig] Jeg sjekket kvalifikasjonene dine igjen. Det er ikke personlig. Hvis noen skal se meg på mitt verste, må jeg vite at de ikke bruker meg til å lære.",
@@ -6394,7 +6394,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_therapist-self-awareness_case-marcus_11": {
       "text": "[Lavmælt] Nabogutten vinket til meg. Jeg vinket tilbake. Ble stående ved vinduet etterpå. Vet ikke hvorfor jeg forteller deg det.",
-      "suggestion": "[Selvbevissthet] Jeg merker varme og en trang til å gjøre dette til et gjennombrudd. Jeg kan være i det lille øyeblikket uten å be ham gjøre mer ut av det."
+      "suggestion": "[Selvbevissthet] Jeg merker varme og at det letter litt i brystet. Jeg kan være interessert i dette øyeblikket uten å trenge at det skal stå for en større endring."
     },
     "dp_therapist-self-awareness_case-marcus_12": {
       "text": "[Flatt, følger med på terapeuten] Folk blir som regel stille når jeg sier hvor jeg tjenestegjorde. Så takker de meg. Jeg vil helst at du ikke gjør noen av delene.",

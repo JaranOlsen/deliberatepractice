@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-15-v37
-Generated: 2026-12-15T01:18:56.120Z
+Revision: 2026-12-15-v38
+Generated: 2026-12-15T08:32:29.702Z
 
 ## Gate
-- Approved items: 402/2856
+- Approved items: 395/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
@@ -35,8 +35,9 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_therapist-self-awareness_case-sara_03 (pending): Make out-of-place and settling into the new setting native, rather than a literal spatial position or only becoming calm.
 - dp_therapist-self-awareness_case-sara_06 (pending): Make owning an urge ordinary Norwegian without a literal mine-to-hold instruction or required enactment.
 - dp_therapist-self-awareness_case-sara_07 (pending): Make needy and attached relationally specific without implying material poverty; noticing a wish is distinct from following it into extra contact.
-- dp_therapist-self-awareness_case-sara_08 (pending): A softened face is a softer expression, not a physical change in facial texture.
+- dp_therapist-self-awareness_case-sara_08 (pending): Make the bounded choice explicit while retaining a private reflection, without requiring the therapist to become calm first. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-sara_10 (pending): Clarify quietly as delivery while preserving the actual twenty-minute pause and her own self-judgment.
+- dp_therapist-self-awareness_case-sara_11 (pending): Ordinary positive resonance can be noticed without inventing a problematic urge to praise. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-michael_01 (pending): Getting louder concerns voice volume, not physical height. Translate the wish to be useful and tracking shoulder pressure naturally.
 - dp_therapist-self-awareness_case-michael_03 (pending): Preserve all night rather than only the evening; make snapped/read-the-room/careful-face natural without adding physical violence. Make awareness of a rescuing urge explicit rather than a literal visible impulse.
 - dp_therapist-self-awareness_case-michael_04 (pending): Own the therapist reading of possible shame instead of treating the internal reaction as evidence of his emotion.
@@ -44,18 +45,19 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_therapist-self-awareness_case-michael_08 (pending): Make whose assumptions are noticed explicit, while preserving awareness of values without imposing them as a correction.
 - dp_therapist-self-awareness_case-michael_09 (pending): Feeling tested is the therapists experience, not proof that the client intends a test; name defensiveness privately in ordinary language.
 - dp_therapist-self-awareness_case-michael_10 (pending): Make walk-over and lost-position idiomatic while keeping them his experienced meaning, not established intentions.
+- dp_therapist-self-awareness_case-michael_11 (pending): Add ordinary pleasure and curiosity while leaving the client and son’s meaning open. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-jason_01 (pending): Track an urge means notice it, not follow it; noticing does not make filling the silence inevitable.
 - dp_therapist-self-awareness_case-jason_03 (pending): Make whose state worsens clear; respect the request for open eyes while recognizing the therapists own reaction.
 - dp_therapist-self-awareness_case-jason_04 (pending): Make internally naming a reaction and letting a pause exist ordinary spoken Norwegian.
-- dp_therapist-self-awareness_case-jason_05 (pending): Spiraling is distressing mental escalation, not literal physical spinning; track the therapists rising anxiety rather than follow it.
+- dp_therapist-self-awareness_case-jason_05 (pending): Connect owned urgency to a bounded listening choice; do not answer a legitimate safety concern merely to relieve therapist anxiety. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-jason_06 (pending): Translate act from an impulse as allowing it to guide action, retaining noticing rather than a prescribed teaching intervention.
 - dp_therapist-self-awareness_case-jason_07 (pending): A softened voice is a noticed change in delivery; it is not an instruction to follow the voice.
-- dp_therapist-self-awareness_case-jason_09 (pending): Replaying a meeting is mental review, not necessarily replaying a recording.
+- dp_therapist-self-awareness_case-jason_09 (pending): Model positive interest without treating hope as fragile or requiring a stronger reaction. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-jason_10 (pending): Make curiosity alongside privacy explicit rather than an instruction to pry under a cover; noticing does not require more disclosure.
 - dp_therapist-self-awareness_case-jason_11 (pending): Uncertainty need not establish failure; make the distinction natural without treating it as an actual mistake.
 - dp_therapist-self-awareness_case-jason_12 (pending): Own the pressure to reassure without claiming control over his next feeling or requiring approval to determine it.
 - dp_therapist-self-awareness_case-laura_02 (pending): Make comfort-her-out-of-an-image natural while keeping the therapists inner heaviness and wish distinct from an intervention to move her on.
-- dp_therapist-self-awareness_case-laura_04 (pending): Working around medication is working with it, not a physical location; make privately naming concern and avoiding shaming clear. Awareness does not replace timely safety steps.
+- dp_therapist-self-awareness_case-laura_04 (pending): Private awareness must accompany timely attention to possible impairment and travel safety; the example is not a complete assessment. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-laura_05 (pending): Sounds unfair is not a settled moral verdict that it is unfair; preserve emotionally distant delivery and notice rather than follow a wish.
 - dp_therapist-self-awareness_case-laura_06 (pending): Make colluding with distance and bracketing reactions comprehensible without implying that medical treatment or practical information is illegitimate.
 - dp_therapist-self-awareness_case-laura_07 (pending): Make differentiating from a prior therapist and avoiding overpromising safety natural.
@@ -67,16 +69,19 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_therapist-self-awareness_case-carlos_04 (pending): Clarify competence and his impulse to punch something rather than an unspecified blow; retain both therapist reactions without acting them out.
 - dp_therapist-self-awareness_case-carlos_05 (pending): Make gets-under-my-skin native while preserving his blame as his view; hardening concerns the therapists facial expression, not a judgment physically stiffening in a face.
 - dp_therapist-self-awareness_case-carlos_06 (pending): Clarify the wish to soften his impact while preserving his responsibility rather than implying the therapist can manage it for him.
-- dp_therapist-self-awareness_case-carlos_09 (pending): More alert refers to activation, not necessarily waking up; retain noticing as the exercise task.
+- dp_therapist-self-awareness_case-carlos_07 (pending): Do not delay current violence-risk assessment for private regulation or equate therapist alarm with evidence of intent. Independent clinical approval remains pending.
+- dp_therapist-self-awareness_case-carlos_09 (pending): Make the bounded attention choice explicit without prescribing a client response or assuming dangerousness. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-carlos_10 (pending): Make seeking cooperation and privately naming a wish natural, without turning anticipated attack into an established event.
 - dp_therapist-self-awareness_case-carlos_12 (pending): A tightening chest need not be an intentional act of tightening it; keep pressure distinct from the pace chosen.
-- dp_therapist-self-awareness_case-nina_02 (pending): Upset can include more than sadness; keep the practical family uncertainties and low breathing as abdominal breathing, not low-volume breathing.
+- dp_therapist-self-awareness_case-nina_02 (pending): Add a legitimate low-intensity response; neither a strong bodily signal nor a breathing technique is obligatory. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-nina_03 (pending): Clarify whose assumptions are noticed without assigning faith-based beliefs or motives to the client.
+- dp_therapist-self-awareness_case-nina_04 (pending): Make the earlier marital context explicit alongside the later separation vignette; retain the legitimate choice of privacy in the practice group. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-nina_06 (pending): Make birthdays happening and minimizing family belonging idiomatic while preserving her family context rather than a rule about all women.
 - dp_therapist-self-awareness_case-nina_07 (pending): Make holding a wish a private awareness task, without a literal held object or a mandatory argument against her comparison.
-- dp_therapist-self-awareness_case-nina_08 (pending): Make kind-about-it and felt incapacity natural without presenting incapacity or the husbands judgment as an objective finding.
+- dp_therapist-self-awareness_case-nina_08 (pending): Resolve the implicit bounded-choice finding. Practical help remains legitimate when wanted; specify the earlier marital context without inventing new history. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-nina_09 (pending): Remove the unprovided gender of someone in the waiting room; preserve her felt lack of permission and make a little ache idiomatic.
-- dp_therapist-self-awareness_case-nina_12 (pending): Covered the class is taking over it; no required explanation is distinct from a categorical claim that no question was asked.
+- dp_therapist-self-awareness_case-nina_10 (pending): Model owned uncertainty without interpreting her grief or automatically adding a rescuing impulse. Independent clinical approval remains pending.
+- dp_therapist-self-awareness_case-nina_12 (pending): Allow ordinary warmth and bodily easing without turning every caring reaction into a rescue problem. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-aisha_01 (pending): Make alarm, felt guilt and over-reassurance natural without a literal alarm shock or repair wish becoming reassurance as an object.
 - dp_therapist-self-awareness_case-aisha_02 (pending): Make cancellation scheduling natural. Own the therapists fear and pressure without requiring calm or promising never to cancel.
 - dp_therapist-self-awareness_case-aisha_03 (pending): Tracking a bind means noticing the competing pressures, not remaining stuck in them before choosing words.
@@ -86,7 +91,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_therapist-self-awareness_case-aisha_08 (pending): Blur a professional boundary does not necessarily mean erase it entirely; preserve private awareness and optional supervision rather than reciprocal disclosure.
 - dp_therapist-self-awareness_case-aisha_09 (pending): Disgusting need not mean specifically dirty or contaminated. Preserve felt self-disgust, uncertainty about the therapists response and no requirement for trauma details.
 - dp_therapist-self-awareness_case-aisha_10 (pending): Make reduced panic and truthful limits natural rather than panic physically falling or boundaries themselves being honest.
-- dp_therapist-self-awareness_case-aisha_11 (pending): Soft is vocal delivery here, with the abrupt shift retained.
+- dp_therapist-self-awareness_case-aisha_11 (pending): Broaden owned uncertainty while preserving truthful limits on promises. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-aisha_12 (pending): Pulling for disclosure is an urge/pressure, not proof the therapist can make her disclose; privacy remains valid.
 - dp_therapist-self-awareness_case-david_01 (pending): For a living refers to his work, not merely frequent evaluation; make private reaction ownership natural.
 - dp_therapist-self-awareness_case-david_02 (pending): Own reactions is recognizing them as ones own, not evidence of the clients character.
@@ -97,16 +102,18 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_therapist-self-awareness_case-david_08 (pending): Performative concerns showing oneself, not only artificial wording; make private awareness clear without literally handing fear over.
 - dp_therapist-self-awareness_case-david_09 (pending): Notice the comparison sting without making an attempt to impress an inevitable next action.
 - dp_therapist-self-awareness_case-david_10 (pending): Judgment means critical thoughts here, not generic assessment; choosing a boundary or challenge is compatible with awareness rather than a ban on action.
+- dp_therapist-self-awareness_case-david_11 (pending): Curiosity itself is legitimate; retain humility about the meaning of different relational experiences. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-marcus_01 (pending): Retain the greit/bra distinction and few words as valid; the sparse-room image concerns verbal/emotional space, not furniture.
 - dp_therapist-self-awareness_case-marcus_02 (pending): Hopeless is a felt state rather than a verdict on the person; make the sinking reaction and defending therapy native.
-- dp_therapist-self-awareness_case-marcus_03 (pending): Managing others faces means managing their visible reactions, not physically managing faces; preserve no demand for trauma details.
+- dp_therapist-self-awareness_case-marcus_03 (pending): Shorten an unusually elaborate client line while retaining the nightmare, unwanted detail-seeking and ordinary work transition. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-marcus_04 (pending): Keep distance relational and the therapists ache distinct from generalized anxiety; no physical movement toward the client is prescribed.
-- dp_therapist-self-awareness_case-marcus_05 (pending): Make the reported feel-to-heal slogan understandable without endorsing it; take the safety concern seriously rather than an abstract compound merely mattering.
+- dp_therapist-self-awareness_case-marcus_05 (pending): Give Marcus a terser voice while preserving the concrete concern about activation following him home at night. Independent clinical approval remains pending.
 - dp_therapist-self-awareness_case-marcus_06 (pending): Quiet specifies delivery; the sting of distrust is felt by the therapist rather than something located in distrust itself.
 - dp_therapist-self-awareness_case-marcus_07 (pending): Make bodily readiness to lean forward clear without personifying shoulders as independently leaning; respect the clients limit on details.
 - dp_therapist-self-awareness_case-marcus_08 (pending): Stay here refers to capacity to remain present, not a future choice of residence; practical structure is legitimate.
 - dp_therapist-self-awareness_case-marcus_09 (pending): Preserve the suicidal thought and continued driving without equating still-here with resolved risk; active follow-up accompanies self-awareness.
-- dp_therapist-self-awareness_case-marcus_10 (pending): Made it this far concerns getting through life, not only arrival here; notice the wish for contact rather than follow it.
+- dp_therapist-self-awareness_case-marcus_10 (pending): Retain survival, choice and the cost of dependence in a less polished client voice. Independent clinical approval remains pending.
+- dp_therapist-self-awareness_case-marcus_11 (pending): Positive resonance need not be paired with a problematic urge or a breakthrough narrative. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-sara_04 (pending): Preserve at night as om natten rather than silently shifting to evening; retain self-directed frustration and waiting without confirming his intention.
 - dp_empathic-understanding_case-sara_05 (pending): Preserve the brief forgetting before the heavy remembering instead of making the morning start with remembering. Independent clinical approval remains pending.
 - dp_empathic-understanding_case-sara_07 (pending): Keep the stated purpose and limit of distraction without declaring loneliness as the unreported night-time feeling. Keep a tentative sense of the emotional weight without assigning loneliness or a new hidden cause. Independent clinical approval remains pending.
@@ -1222,15 +1229,15 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_self-disclosure_case-sara_02 (pending): Express present engagement without requiring the client to receive a prescribed protective feeling or find different material. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-sara_03 (pending): Hear the actual effect of silence instead of immediately shifting to a presumed part expecting abandonment. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-sara_04 (pending): Make performance of therapy correctly ordinary Norwegian while preserving a bounded offer to help find a beginning.
-- dp_self-disclosure_case-sara_05 (pending): Messy/needy describes exposed personal distress and needs, not literal tidiness or material poverty. Keep the possible expected harshness tentative.
+- dp_self-disclosure_case-sara_05 (pending): Offer a brief present reaction without implying that respect depends on brave disclosure; leave room for the actual impact. Independent clinical approval remains pending.
 - dp_self-disclosure_case-sara_07 (pending): Make the therapists present response natural without claiming the client already experiences contact or must believe quickly.
 - dp_self-disclosure_case-sara_08 (pending): Keep a legitimate privacy choice without inadvertently implying a current relationship. Check the actual background, client purpose, boundaries and room for a different client response.
-- dp_self-disclosure_case-sara_09 (pending): Is the therapist-initiated disclosure brief, bounded and useful here, with room for impact and no requirement that a trainee copy an untrue feeling?
+- dp_self-disclosure_case-sara_09 (pending): Own a positive reaction without attributing courage or requiring the client to share the therapist’s pleasure. Independent clinical approval remains pending.
 - dp_self-disclosure_case-sara_10 (pending): Caring responsibly means responsible care within boundaries, not merely taking responsibility for care as an abstract object.
 - dp_self-disclosure_case-sara_12 (pending): Do not infer an enjoyed evening from going to the cinema; keep therapist pleasure distinct from the client’s experience. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-michael_02 (pending): Make not-above-the-feeling idiomatic; acknowledge anger without equating it with harmful behavior.
 - dp_self-disclosure_case-michael_03 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
-- dp_self-disclosure_case-michael_05 (pending): Make feeling focused and possible greater control natural without turning the disclosure into a guaranteed technique outcome.
+- dp_self-disclosure_case-michael_05 (pending): Keep therapist engagement while owning uncertainty about repetition’s usefulness; remove an assured mechanism of increased control. Independent clinical approval remains pending.
 - dp_self-disclosure_case-michael_07 (pending): Share the intended steadiness without defining it as contact rather than distance for the client. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-michael_08 (pending): Clarify that the question concerns respect for the person, not respect for working; leave reception of respect open. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-michael_09 (pending): Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance. Keep privacy about relationship status separate from relevant personal experience, without claiming the disclosure itself proves closeness. Check the actual background, client purpose, boundaries and room for a different client response.
@@ -1240,14 +1247,14 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_self-disclosure_case-jason_04 (pending): Make not-knowing/failure clear without the awkward fail-this-with-me construction or a demand for the right answer.
 - dp_self-disclosure_case-jason_05 (pending): Do not claim to know what the whole system experienced at a party the client did not attend. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-jason_06 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
-- dp_self-disclosure_case-jason_07 (pending): Preserve low-volume delivery and the clients direct concern rather than a literal silent utterance.
+- dp_self-disclosure_case-jason_07 (pending): Add a bounded mixed process reaction rather than an always-untroubled therapist; own it without requiring client care. Independent clinical approval remains pending.
 - dp_self-disclosure_case-jason_08 (pending): Make protective feeling and expecting ridicule natural; part language is experiential, not a claim about separate entities.
 - dp_self-disclosure_case-jason_09 (pending): Replace menneskelig register with ordinary language about human experience, without claiming identical experience or understanding.
 - dp_self-disclosure_case-jason_10 (pending): Preserve softly spoken concern and make hope in the work and effort toward contact natural, not literal hard stretching.
 - dp_self-disclosure_case-jason_11 (pending): A question not making sense is the clients experience of the question, not necessarily a deficit in understanding.
 - dp_self-disclosure_case-laura_01 (pending): Unreachable means unable to reach her emotionally rather than merely unavailable; no feeling must be produced.
 - dp_self-disclosure_case-laura_02 (pending): Protecting yourself is the clients action, not an unstated history of the therapist protecting her.
-- dp_self-disclosure_case-laura_03 (pending): Keep the possible purpose of calm distinct from an established client experience of safety.
+- dp_self-disclosure_case-laura_03 (pending): Distinguish intent from impact; steadiness cannot be assumed to feel safe to this client. Independent clinical approval remains pending.
 - dp_self-disclosure_case-laura_04 (pending): Check that the local adaptation note prevents copying professional experience or support arrangements that are untrue for the trainee.
 - dp_self-disclosure_case-laura_05 (pending): Share the present response without inventing how carefully the client survived or making survival a virtue to perform. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-laura_06 (pending): Make pressure to disclose details natural while preserving the clients choice of pace.
@@ -1258,7 +1265,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_self-disclosure_case-laura_11 (pending): Guarded is wary rather than merely waiting; preserve the observed pen gesture and an open impact check.
 - dp_self-disclosure_case-laura_12 (pending): Work at a manageable distance, not necessarily work on distance as the target; closeness is not demanded.
 - dp_self-disclosure_case-carlos_02 (pending): Make responsible use of strength clear rather than strength becoming safe by itself; respect does not excuse harm.
-- dp_self-disclosure_case-carlos_03 (pending): Own alertness and steadiness without treating them as proof that exploration is safe.
+- dp_self-disclosure_case-carlos_03 (pending): Allow an owned bounded uneasy reaction without inventing a current violent intent or making the client soothe the therapist. Independent clinical approval remains pending.
 - dp_self-disclosure_case-carlos_04 (pending): Do not supply hidden pride, hurt and loyalty as facts when answering how the therapist sees the client. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-carlos_05 (pending): Offer bounded willingness without an invulnerability contest or an assumption that anger must protect another feeling. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-carlos_07 (pending): Replace technical activation and literal keeping-choice wording with a personal account of choosing actions; no universal breathing benefit is claimed.
@@ -1269,7 +1276,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_self-disclosure_case-carlos_12 (pending): Restore the English distinction between moments of connection and moments that go wrong. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-nina_02 (pending): Keep resentment as an expressed feeling, not an unnecessarily harsh character description. Make meeting the burden natural rather than literally meeting an overloaded place.
 - dp_self-disclosure_case-nina_03 (pending): Make the intended meeting of anticipated criticism a natural invitation to receive the disclosure rather than compassion acting on an assumed part.
-- dp_self-disclosure_case-nina_04 (pending): Guilt about rest is a feeling, not established moral fault. Keep relevant personal experience legitimate without an assumed identical experience.
+- dp_self-disclosure_case-nina_04 (pending): Preserve legitimate brief true personal disclosure while making clear that similarity does not confer knowledge of her experience. Independent clinical approval remains pending.
 - dp_self-disclosure_case-nina_05 (pending): Respond to the caretaking concern without making greater emotion seem the way to earn greater closeness; this does not prohibit genuine disclosures of closeness. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-nina_06 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
 - dp_self-disclosure_case-nina_07 (pending): Make gladness meeting an expectation speakable; the possible feared response and actual effect are not asserted as facts.
@@ -1289,12 +1296,12 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_self-disclosure_case-david_03 (pending): Receive the wish to impress without replacing one performance standard with a requirement to be more revealing or honest. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_04 (pending): State the therapist’s view without presenting an interpretation of the client’s rapid shame/defense as the therapist’s own feeling. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_05 (pending): Translate empathic concern here as care rather than necessarily worry. Check the actual background, client purpose, boundaries and room for a different client response.
-- dp_self-disclosure_case-david_07 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.
-- dp_self-disclosure_case-david_08 (pending): Keep the clinically reviewed attractiveness answer and explicit professional relationship, without romantic/sexual relating. Remove the ambiguous both-boundaries closing; each distinction is already stated plainly. Use only a true response; privacy remains an alternative.
+- dp_self-disclosure_case-david_07 (pending): Retain true personal disclosure without implying that shared experience is necessary for respect or that the struggles are identical. Independent clinical approval remains pending.
+- dp_self-disclosure_case-david_08 (pending): Model legitimate privacy and a clear professional boundary without an obligatory statement about attractiveness or shame-inducing rejection. Independent clinical approval remains pending.
 - dp_self-disclosure_case-david_09 (pending): Read the Norwegian aloud and check the English meaning alongside it: a natural, client-facing response without an added assumption, unearned promise or demand for performance. An honest privacy boundary need not imply that the therapist currently has a partner or establish how the client experiences the boundary. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_10 (pending): Do not make respect strongest when the client exposes difficult private material. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-david_11 (pending): Do not invent loneliness in the client’s unstated account; keep the therapist’s response distinct from the client’s experience. Check the actual background, client purpose, boundaries and room for a different client response.
-- dp_self-disclosure_case-marcus_02 (pending): Make patience and attention to pace natural without requiring a feeling performance.
+- dp_self-disclosure_case-marcus_02 (pending): Add bounded honest uncertainty without treating numbness as a failure or demanding feeling for the therapist. Independent clinical approval remains pending.
 - dp_self-disclosure_case-marcus_03 (pending): A therapist’s intended steadiness does not establish that the client experiences contact rather than distance. Check the actual background, client purpose, boundaries and room for a different client response.
 - dp_self-disclosure_case-marcus_04 (pending): Presence counts is personal valuing, not a literal tally or earned value through explanation.
 - dp_self-disclosure_case-marcus_05 (pending): Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.

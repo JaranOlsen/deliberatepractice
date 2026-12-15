@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T01:18:56.119Z",
-  "revision": "2026-12-15-v37",
+  "generatedAt": "2026-12-15T08:32:29.701Z",
+  "revision": "2026-12-15-v38",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -106,11 +106,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Quietly] The neighbour's boy waved at me. I waved back. Stood at the window afterwards. Don't know why I'm telling you that.",
-            "response": "[Self-awareness] I notice warmth and an urge to make this into a breakthrough. I can stay with the small moment without asking him to make more of it."
+            "response": "[Self-awareness] I notice warmth and a small easing in my chest. I can stay interested in this moment without needing it to stand for a larger change."
           },
           "no": {
             "statement": "[Lavmælt] Nabogutten vinket til meg. Jeg vinket tilbake. Ble stående ved vinduet etterpå. Vet ikke hvorfor jeg forteller deg det.",
-            "response": "[Selvbevissthet] Jeg merker varme og en trang til å gjøre dette til et gjennombrudd. Jeg kan være i det lille øyeblikket uten å be ham gjøre mer ut av det."
+            "response": "[Selvbevissthet] Jeg merker varme og at det letter litt i brystet. Jeg kan være interessert i dette øyeblikket uten å trenge at det skal stå for en større endring."
           }
         }
       ]

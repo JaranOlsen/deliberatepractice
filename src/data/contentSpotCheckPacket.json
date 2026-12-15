@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T01:18:56.119Z",
-  "revision": "2026-12-15-v37",
+  "generatedAt": "2026-12-15T08:32:29.701Z",
+  "revision": "2026-12-15-v38",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -74,8 +74,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "A softened face is a softer expression, not a physical change in facial texture.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Make the bounded choice explicit while retaining a private reflection, without requiring the therapist to become calm first. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-sara_08",
       "order": 8,
       "caseId": "case-sara",
@@ -85,11 +85,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Embarrassed] I can feel myself getting close to crying, and I hate that it is happening this early in the session. I am worried you will see me as dramatic or pathetic, even though I know that is probably not fair. I keep swallowing it down because once I start, I am scared I will look like someone who cannot handle normal life.",
-        "response": "[Self-awareness] I notice an urge to reassure her that crying is acceptable; I would first notice my own softened face and the impulse to protect her from shame."
+        "response": "[Self-awareness] I notice my face soften and an urge to reassure her quickly. I can notice that urge without rushing to stop her tears."
       },
       "no": {
         "statement": "[Flau] Jeg kjenner at jeg er nær ved å gråte, og jeg hater at det skjer så tidlig i timen. Jeg er redd du vil se meg som dramatisk eller patetisk, selv om jeg vet at det sikkert ikke er rettferdig. Jeg svelger det unna, for når jeg først begynner, er jeg redd jeg kommer til å se ut som en som ikke takler et normalt liv.",
-        "response": "[Selvbevissthet] Jeg merker en trang til å forsikre henne om at det er lov å gråte. Først ville jeg lagt merke til at ansiktsuttrykket mitt mykner, og til impulsen til å beskytte henne mot skam."
+        "response": "[Selvbevissthet] Jeg merker at ansiktsuttrykket mitt mykner, og at jeg får lyst til å berolige henne raskt. Jeg kan legge merke til den trangen uten å skynde meg å stoppe tårene hennes."
       }
     },
     {
@@ -111,6 +111,27 @@
       "no": {
         "statement": "[Lavmælt] Jeg flyttet etter bruddet, og jeg trodde utpakkingen skulle få meg til å føle at jeg startet på nytt. I stedet kjennes hver eske som bevis på at jeg gjør dette alene. Jeg fant noen kopper vi kjøpte sammen og ble stående i tjue minutter, og etterpå følte jeg meg latterlig fordi folk kommer seg videre etter brudd hele tiden.",
         "response": "[Selvbevissthet] Jeg merker tristhet og et ønske om å gjøre ensomheten mindre for henne. Jeg kan være oppmerksom på tristheten uten å skynde meg å trøste eller be henne ta vare på reaksjonen min."
+      }
+    },
+    {
+      "skillId": "therapist-self-awareness",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Ordinary positive resonance can be noticed without inventing a problematic urge to praise. Independent clinical approval remains pending.",
+      "id": "dp_therapist-self-awareness_case-sara_11",
+      "order": 11,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly pleased] I went to the café on my own this weekend. I didn't spend the whole time checking my phone. I wanted to tell you, even though it isn't much.",
+        "response": "[Self-awareness] I notice warmth and a small smile of my own. I can enjoy hearing this and keep listening for what the café visit meant to her."
+      },
+      "no": {
+        "statement": "[Stille tilfreds] Jeg gikk på kafé alene i helgen. Jeg sjekket ikke mobilen hele tiden. Jeg hadde lyst til å fortelle deg det, selv om det ikke er så mye.",
+        "response": "[Selvbevissthet] Jeg merker varme og at jeg selv smiler litt. Jeg kan glede meg over å høre dette og fortsette å lytte etter hva kafébesøket betydde for henne."
       }
     },
     {
@@ -263,6 +284,27 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Add ordinary pleasure and curiosity while leaving the client and son’s meaning open. Independent clinical approval remains pending.",
+      "id": "dp_therapist-self-awareness_case-michael_11",
+      "order": 11,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Pleased but awkward] My son asked me to help with his bike. We managed it without me snapping once. He stayed beside me afterwards. I didn't know what to do with that.",
+        "response": "[Self-awareness] I notice pleasure and curiosity in myself. I can let both be here without deciding what his son staying beside him meant."
+      },
+      "no": {
+        "statement": "[Fornøyd, men litt utilpass] Sønnen min ba meg hjelpe med sykkelen. Vi fikk det til uten at jeg glefset en eneste gang. Etterpå ble han stående ved siden av meg. Jeg visste ikke helt hva jeg skulle gjøre med det.",
+        "response": "[Selvbevissthet] Jeg merker glede og nysgjerrighet hos meg selv. Jeg kan gi plass til begge deler uten å bestemme hva det betydde at sønnen ble stående ved siden av ham."
+      }
+    },
+    {
+      "skillId": "therapist-self-awareness",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-14-therapist-self-awareness",
       "reviewFocus": "Track an urge means notice it, not follow it; noticing does not make filling the silence inevitable.",
       "id": "dp_therapist-self-awareness_case-jason_01",
@@ -326,8 +368,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Spiraling is distressing mental escalation, not literal physical spinning; track the therapists rising anxiety rather than follow it.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Connect owned urgency to a bounded listening choice; do not answer a legitimate safety concern merely to relieve therapist anxiety. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-jason_05",
       "order": 5,
       "caseId": "case-jason",
@@ -337,11 +379,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Worried] I do not really know how therapy is supposed to work. I have read that talking helps, but I have also had times where thinking about something made me spiral for the rest of the day. What if I open things up here and then go back to my apartment alone and feel worse? I am not sure how people are supposed to know this is safe.",
-        "response": "[Self-awareness] I notice an urge to explain the therapy process and calm him quickly; I would first track the anxiety that rises in me around his fear."
+        "response": "[Self-awareness] I notice anxiety and an urge to explain therapy quickly. I can recognize that urgency while listening to his concern about being alone afterwards, without using an explanation to settle my own anxiety."
       },
       "no": {
         "statement": "[Bekymret] Jeg vet egentlig ikke hvordan terapi skal fungere. Jeg har lest at det hjelper å snakke, men jeg har også opplevd at det å tenke på noe har fått meg inn i en vond tankespiral resten av dagen. Hva om jeg åpner ting her og så drar tilbake til leiligheten alene og får det verre? Jeg vet ikke hvordan folk skal vite at dette er trygt.",
-        "response": "[Selvbevissthet] Jeg merker en trang til å forklare terapiprosessen og roe ham raskt. Først ville jeg lagt merke til angsten som kommer i meg når jeg hører frykten hans."
+        "response": "[Selvbevissthet] Jeg merker uro og en trang til å forklare terapi raskt. Jeg kan kjenne igjen hastverket mens jeg lytter til bekymringen hans for å være alene etterpå, uten å bruke en forklaring til å dempe min egen uro."
       }
     },
     {
@@ -389,8 +431,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Replaying a meeting is mental review, not necessarily replaying a recording.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Model positive interest without treating hope as fragile or requiring a stronger reaction. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-jason_09",
       "order": 9,
       "caseId": "case-jason",
@@ -400,11 +442,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Hopeful, then embarrassed] Part of me thinks therapy might actually help. I noticed that after last session I did not replay one meeting as long as usual. Then I felt stupid for getting my hopes up after one small thing. I am telling you because I want to believe it matters, but I also do not want you to think I am making too much of it.",
-        "response": "[Self-awareness] I notice warmth and a wish to protect his fragile hope; I would observe the warmth in my chest without turning it into reassurance."
+        "response": "[Self-awareness] I notice warmth in my chest and feel interested in the small change he describes. I can stay curious without needing him to feel more hopeful than he does."
       },
       "no": {
         "statement": "[Håpefull, så flau] En del av meg tror at terapi faktisk kan hjelpe. Jeg la merke til at etter forrige time gikk jeg ikke gjennom et møte i hodet like lenge som vanlig. Så følte jeg meg dum for å få håp etter én liten ting. Jeg sier det fordi jeg vil tro at det betyr noe, men jeg vil heller ikke at du skal synes jeg gjør for mye ut av det.",
-        "response": "[Selvbevissthet] Jeg merker varme og et ønske om å beskytte det skjøre håpet hans; jeg ville lagt merke til varmen i brystet uten å gjøre den til beroligelse."
+        "response": "[Selvbevissthet] Jeg merker varme i brystet og blir interessert i den lille endringen han beskriver. Jeg kan være nysgjerrig uten å trenge at han kjenner mer håp enn han gjør."
       }
     },
     {
@@ -494,8 +536,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Working around medication is working with it, not a physical location; make privately naming concern and avoiding shaming clear. Awareness does not replace timely safety steps.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Private awareness must accompany timely attention to possible impairment and travel safety; the example is not a complete assessment. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-laura_04",
       "order": 4,
       "caseId": "case-laura",
@@ -505,11 +547,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Flat and guarded] I had two glasses of wine before coming here because otherwise I knew I would sit in the parking lot and drive home. It is not like I am drunk. I can function, and I work around medication and emergencies all day, so I know the difference. I am telling you because I do not want to lie, but I also do not want a lecture.",
-        "response": "[Self-awareness] I notice concern and a slight urge to take control; I would name the concern to myself and keep any alarm from becoming shaming."
+        "response": "[Self-awareness] I notice concern and an urge to take control. I can keep track of that alarm while addressing her current safety and how she will get home, without waiting to feel calm or letting concern become a lecture."
       },
       "no": {
         "statement": "[Flatt og på vakt] Jeg drakk to glass vin før jeg kom hit, for ellers visste jeg at jeg kom til å sitte på parkeringsplassen og kjøre hjem. Det er ikke sånn at jeg er full. Jeg fungerer, og jeg jobber med medisiner og akutte situasjoner hele dagen, så jeg vet forskjellen. Jeg sier det fordi jeg ikke vil lyve, men jeg vil heller ikke ha en forelesning.",
-        "response": "[Selvbevissthet] Jeg merker bekymring og en liten trang til å ta kontroll. Jeg ville satt ord på bekymringen for meg selv, uten å la uroen bli til en bebreidelse mot henne."
+        "response": "[Selvbevissthet] Jeg merker bekymring og en trang til å ta kontroll. Jeg kan følge med på den uroen samtidig som jeg tar opp tryggheten hennes nå og hvordan hun skal komme seg hjem, uten å vente på at jeg blir rolig eller la bekymringen bli til en belæring."
       }
     },
     {
@@ -748,8 +790,29 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "More alert refers to activation, not necessarily waking up; retain noticing as the exercise task.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Do not delay current violence-risk assessment for private regulation or equate therapist alarm with evidence of intent. Independent clinical approval remains pending.",
+      "id": "dp_therapist-self-awareness_case-carlos_07",
+      "order": 7,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Angry, clenching fists] After I lost the promotion, I pictured walking into the trailer and punching my supervisor hard enough that he would finally shut up. I am not saying I was going to do it, but the picture was there, clear as day. He kept talking to me like I was nothing, like all the extra hours meant nothing. I drove around for an hour before going home.",
+        "response": "[Self-awareness] I notice alarm in my stomach and an urge to take charge. I can recognize that urgency while checking what risk is present now, without waiting to feel calm or treating my alarm as proof that he will act."
+      },
+      "no": {
+        "statement": "[Sint, med knyttede never] Etter at jeg ikke fikk forfremmelsen, så jeg for meg at jeg gikk inn i brakka og slo sjefen så hardt at han endelig holdt kjeft. Jeg sier ikke at jeg skulle gjøre det, men bildet var der, helt klart. Han fortsatte å snakke til meg som om jeg var ingenting, som om alle ekstratimene ikke betydde noe. Jeg kjørte rundt i en time før jeg dro hjem.",
+        "response": "[Selvbevissthet] Jeg merker alarm i magen og en trang til å ta styringen. Jeg kan kjenne igjen hastverket samtidig som jeg undersøker hvilken fare som finnes nå, uten å vente på at jeg blir rolig eller ta min egen alarm som bevis på at han vil handle."
+      }
+    },
+    {
+      "skillId": "therapist-self-awareness",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Make the bounded attention choice explicit without prescribing a client response or assuming dangerousness. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-carlos_09",
       "order": 9,
       "caseId": "case-carlos",
@@ -759,11 +822,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tense and angry] If someone looks at me wrong, I am going to react before I think. That is what scares me. It is not like I sit there planning to blow up. My body moves first, my mouth moves first, and then everyone is looking at me like I chose it. Sometimes I feel like I am already in the fight before I know I am angry.",
-        "response": "[Self-awareness] I notice my own body becoming more alert and a wish to slow him down; I would track that activation as part of the practice."
+        "response": "[Self-awareness] I notice my shoulders tense and my attention narrow. I can keep track of that activation while listening, rather than letting my wish to slow him down take over."
       },
       "no": {
         "statement": "[Anspent og sint] Hvis noen ser feil på meg, reagerer jeg før jeg rekker å tenke. Det er det som skremmer meg. Det er ikke sånn at jeg sitter og planlegger å eksplodere. Kroppen beveger seg først, munnen beveger seg først, og så ser alle på meg som om jeg valgte det. Noen ganger føles det som om jeg allerede er i kampen før jeg vet at jeg er sint.",
-        "response": "[Selvbevissthet] Jeg merker økt beredskap i min egen kropp og et ønske om å bremse ham. Jeg ville lagt merke til den aktiveringen som en del av øvelsen."
+        "response": "[Selvbevissthet] Jeg merker at skuldrene strammes og oppmerksomheten snevres inn. Jeg kan følge med på den aktiveringen mens jeg lytter, fremfor å la ønsket mitt om å bremse ham ta over."
       }
     },
     {
@@ -811,8 +874,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Upset can include more than sadness; keep the practical family uncertainties and low breathing as abdominal breathing, not low-volume breathing.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Add a legitimate low-intensity response; neither a strong bodily signal nor a breathing technique is obligatory. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-nina_02",
       "order": 2,
       "caseId": "case-nina",
@@ -822,11 +885,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Apologetic] I feel guilty sitting here when my family probably needs something. My mother called twice before I came in, and I ignored it because I knew if I answered I would be late. Now I am sitting here thinking about whether she is upset, whether the boys remembered their lunches, whether I am selfish for paying someone to listen to me talk.",
-        "response": "[Self-awareness] I notice a pull to reassure her she deserves the time; I would track the impulse to rescue her from guilt and keep breathing low."
+        "response": "[Self-awareness] I notice concern, with little bodily reaction just now. I can stay attentive to that without needing to find a stronger response in myself."
       },
       "no": {
         "statement": "[Unnskyldende] Jeg får dårlig samvittighet av å sitte her når familien min sikkert trenger noe. Moren min ringte to ganger før jeg kom inn, og jeg ignorerte det fordi jeg visste at hvis jeg svarte, ville jeg bli forsinket. Nå sitter jeg her og tenker på om hun er opprørt, om guttene husket matpakkene, og om jeg er egoistisk som betaler noen for å høre på meg snakke.",
-        "response": "[Selvbevissthet] Jeg merker en trang til å forsikre henne om at hun fortjener denne tiden. Jeg ville lagt merke til impulsen til å redde henne fra skyldfølelsen og fortsatt å puste ned i magen."
+        "response": "[Selvbevissthet] Jeg merker bekymring, men lite reaksjon i kroppen akkurat nå. Jeg kan være oppmerksom på det uten å måtte finne en sterkere reaksjon hos meg selv."
       }
     },
     {
@@ -850,6 +913,27 @@
       "no": {
         "statement": "[Skyldpreget] I kirken lærte jeg at bitterhet betyr at jeg svikter som et godt menneske. Jeg vet at ikke alle ser det sånn, og jeg ber deg ikke være enig i troen min. Men hvis du ikke forstår den delen av meg, er jeg redd du bare vil be meg være egoistisk og kalle det grenser. Jeg vil ikke at terapi skal gjøre meg til en familien min ikke kjenner igjen.",
         "response": "[Selvbevissthet] Jeg merker mine egne antakelser om tro og et press om å vise at jeg forstår. Jeg kan beholde antakelsene for meg selv og legge merke til det jeg ennå ikke vet om opplevelsen hennes."
+      }
+    },
+    {
+      "skillId": "therapist-self-awareness",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Make the earlier marital context explicit alongside the later separation vignette; retain the legitimate choice of privacy in the practice group. Independent clinical approval remains pending.",
+      "id": "dp_therapist-self-awareness_case-nina_04",
+      "order": 4,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Before the separation; Guilty] If I rest while someone needs me, I feel lazy and selfish. Even when I sit down, I am listening for laundry, dishes, someone asking where something is. My husband tells me to relax, but if I actually relax, things pile up and then I feel worse. I know I sound like I am making excuses, but rest never feels neutral.",
+        "response": "[Self-awareness] I notice a personal reaction that I choose not to describe in the practice group. I can recognize it as mine and stay attentive without asking her to look after it."
+      },
+      "no": {
+        "statement": "[Før separasjonen; Skyldpreget] Hvis jeg hviler mens noen trenger meg, føler jeg meg lat og egoistisk. Selv når jeg setter meg ned, lytter jeg etter klesvask, oppvask, noen som spør hvor noe er. Mannen min sier at jeg skal slappe av, men hvis jeg faktisk slapper av, hoper ting seg opp og så føler jeg meg verre. Jeg vet jeg høres ut som jeg kommer med unnskyldninger, men hvile føles aldri nøytralt.",
+        "response": "[Selvbevissthet] Jeg merker en personlig reaksjon som jeg velger å ikke beskrive for øvingsgruppen. Jeg kan kjenne den igjen som min og være oppmerksom, uten å be henne ta vare på den."
       }
     },
     {
@@ -897,8 +981,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Make kind-about-it and felt incapacity natural without presenting incapacity or the husbands judgment as an objective finding.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Resolve the implicit bounded-choice finding. Practical help remains legitimate when wanted; specify the earlier marital context without inventing new history. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-nina_08",
       "order": 8,
       "caseId": "case-nina",
@@ -907,12 +991,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Ashamed] I hate needing help with forms and money. I can manage a classroom full of children, remember everyone's allergies, send birthday gifts, and still stare at one government form until I feel like a child. When I ask my husband for help, he is kind about it, which almost makes it worse. I feel like he sees how incapable I really am.",
-        "response": "[Self-awareness] I notice a practical rescue impulse and a wish to restore her dignity. I notice how quickly I want to solve the problem with the form instead of staying attentive to what I am feeling."
+        "statement": "[Before the separation; Ashamed] I hate needing help with forms and money. I can manage a classroom full of children, remember everyone's allergies, send birthday gifts, and still stare at one government form until I feel like a child. When I ask my husband for help, he is kind about it, which almost makes it worse. I feel like he sees how incapable I really am.",
+        "response": "[Self-awareness] I notice an urge to take over the form and make the shame go away. I can recognize that pull while listening, leaving room to find out what help she actually wants."
       },
       "no": {
-        "statement": "[Skamfull] Jeg hater å trenge hjelp med skjemaer og penger. Jeg kan håndtere et klasserom fullt av barn, huske alles allergier, sende bursdagsgaver, og likevel stirre på ett offentlig skjema til jeg føler meg som et barn. Når jeg ber mannen min om hjelp, møter han meg på en vennlig måte, og det gjør det nesten verre. Jeg føler at han ser hvor lite jeg egentlig klarer.",
-        "response": "[Selvbevissthet] Jeg merker en trang til å hjelpe praktisk og et ønske om å gjenreise verdigheten hennes. Jeg legger merke til hvor raskt jeg vil løse problemet med skjemaet i stedet for å være oppmerksom på det jeg selv kjenner."
+        "statement": "[Før separasjonen; Skamfull] Jeg hater å trenge hjelp med skjemaer og penger. Jeg kan håndtere et klasserom fullt av barn, huske alles allergier, sende bursdagsgaver, og likevel stirre på ett offentlig skjema til jeg føler meg som et barn. Når jeg ber mannen min om hjelp, møter han meg på en vennlig måte, og det gjør det nesten verre. Jeg føler at han ser hvor lite jeg egentlig klarer.",
+        "response": "[Selvbevissthet] Jeg merker en trang til å overta skjemaet og få skammen til å forsvinne. Jeg kan kjenne igjen den trangen mens jeg lytter, og gi plass til å finne ut hva slags hjelp hun faktisk ønsker."
       }
     },
     {
@@ -939,8 +1023,29 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Covered the class is taking over it; no required explanation is distinct from a categorical claim that no question was asked.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Model owned uncertainty without interpreting her grief or automatically adding a rescuing impulse. Independent clinical approval remains pending.",
+      "id": "dp_therapist-self-awareness_case-nina_10",
+      "order": 10,
+      "caseId": "case-nina",
+      "caseLabel": "Nina (Moderate)",
+      "caseName": "Nina F.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Softly] After the separation, I still set out a cup for him some mornings. It happens before I think, like my hands remember the old routine before my head catches up. Then I notice and feel foolish, so I put it back quickly before the boys see. I do not even know if I miss him or just miss the life making sense.",
+        "response": "[Self-awareness] I notice sadness and uncertainty in myself. I can let both be here while listening, without needing to decide whether she misses him or the old routine."
+      },
+      "no": {
+        "statement": "[Lavmælt] Etter separasjonen setter jeg fortsatt frem en kopp til ham noen morgener. Det skjer før jeg tenker, som om hendene mine husker den gamle rutinen før hodet henger med. Så oppdager jeg det og føler meg dum, og setter den raskt tilbake før guttene ser det. Jeg vet ikke engang om jeg savner ham eller bare savner at livet ga mening.",
+        "response": "[Selvbevissthet] Jeg merker tristhet og usikkerhet hos meg selv. Jeg kan gi plass til begge deler mens jeg lytter, uten å måtte avgjøre om hun savner ham eller den gamle rutinen."
+      }
+    },
+    {
+      "skillId": "therapist-self-awareness",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Allow ordinary warmth and bodily easing without turning every caring reaction into a rescue problem. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-nina_12",
       "order": 12,
       "caseId": "case-nina",
@@ -950,11 +1055,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Smiling through tears] A colleague covered my class so I could come here. She didn't make me explain. I don't think I knew how badly I wanted someone to do that.",
-        "response": "[Self-awareness] I feel moved and want to become the person who finally cares for her. I can notice that rescuing wish without making it the centre of our work."
+        "response": "[Self-awareness] I feel warmth and notice my shoulders ease. I can let that response be here while keeping my attention with her experience of being helped."
       },
       "no": {
         "statement": "[Smiler gjennom tårene] En kollega tok over klassen min så jeg kunne komme hit. Jeg slapp å forklare hvorfor. Jeg tror ikke jeg visste hvor sterkt jeg ønsket at noen skulle gjøre det.",
-        "response": "[Selvbevissthet] Jeg blir rørt og vil være den som endelig tar vare på henne. Jeg kan merke det ønsket om å redde, uten å gjøre det til sentrum i arbeidet vårt."
+        "response": "[Selvbevissthet] Jeg kjenner varme og merker at skuldrene senker seg. Jeg kan gi plass til den reaksjonen og samtidig holde oppmerksomheten på hennes opplevelse av å få hjelp."
       }
     },
     {
@@ -1153,8 +1258,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Soft is vocal delivery here, with the abrupt shift retained.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Broaden owned uncertainty while preserving truthful limits on promises. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-aisha_11",
       "order": 11,
       "caseId": "case-aisha",
@@ -1164,11 +1269,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Soft, then abrupt] I bought a notebook for things I want to tell you. Then I tore out the first page. I don't want you keeping a list of how much I need you.",
-        "response": "[Self-awareness] I notice tenderness and a pull to promise I will never judge her. I can name that pull internally and stay aware of promises I cannot make."
+        "response": "[Self-awareness] I notice tenderness and uncertainty about what the notebook means to her. I can stay with that uncertainty instead of filling it with a promise about how I will always react."
       },
       "no": {
         "statement": "[Med myk stemme, så brått] Jeg kjøpte en notatbok til ting jeg vil si til deg. Så rev jeg ut den første siden. Jeg vil ikke at du skal ha en liste over hvor mye jeg trenger deg.",
-        "response": "[Selvbevissthet] Jeg merker ømhet og en trang til å love at jeg aldri vil dømme henne. Jeg kan sette ord på den trangen inni meg og være oppmerksom på løfter jeg ikke kan gi."
+        "response": "[Selvbevissthet] Jeg merker ømhet og usikkerhet om hva notatboken betyr for henne. Jeg kan være i den usikkerheten fremfor å fylle den med et løfte om hvordan jeg alltid vil reagere."
       }
     },
     {
@@ -1388,6 +1493,27 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Curiosity itself is legitimate; retain humility about the meaning of different relational experiences. Independent clinical approval remains pending.",
+      "id": "dp_therapist-self-awareness_case-david_11",
+      "order": 11,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Controlled] I was asked to mentor someone at work. Apparently I'm reassuring. It's odd hearing that when my wife says being near me feels like sitting an exam.",
+        "response": "[Self-awareness] I notice curiosity and that I am sitting a little more upright. I can recognize my interest without turning the contrast into an explanation before hearing more from him."
+      },
+      "no": {
+        "statement": "[Behersket] Jeg ble bedt om å veilede en kollega. Jeg virker visst betryggende. Merkelig å høre det når kona mi sier at det føles som en eksamen å være sammen med meg.",
+        "response": "[Selvbevissthet] Jeg merker nysgjerrighet og at jeg sitter litt rettere. Jeg kan kjenne igjen interessen min uten å gjøre kontrasten til en forklaring før jeg har hørt mer fra ham."
+      }
+    },
+    {
+      "skillId": "therapist-self-awareness",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-14-therapist-self-awareness",
       "reviewFocus": "Retain the greit/bra distinction and few words as valid; the sparse-room image concerns verbal/emotional space, not furniture.",
       "id": "dp_therapist-self-awareness_case-marcus_01",
@@ -1430,8 +1556,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Managing others faces means managing their visible reactions, not physically managing faces; preserve no demand for trauma details.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Shorten an unusually elaborate client line while retaining the nightmare, unwanted detail-seeking and ordinary work transition. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-marcus_03",
       "order": 3,
       "caseId": "case-marcus",
@@ -1442,11 +1568,11 @@
         "trauma"
       ],
       "en": {
-        "statement": "[Hypervigilant] Nightmares are just part of it, and I do not want you making a big deal. If I tell you one detail, people usually lean forward like they are waiting for the movie version. Then I have to manage their face while I am already back there. I sleep badly, I wake up checking the room, and then I go to work. That is the whole report.",
+        "statement": "[Hypervigilant] Nightmares. Wake up checking the room, then go to work. If I give one detail, people lean forward for the movie version. I end up managing their face. Not doing that here.",
         "response": "[Self-awareness] I notice concern, curiosity, and that I am leaning forward. I can notice the urge to ask for details and respect what he does not want to describe."
       },
       "no": {
-        "statement": "[Hyperårvåken] Mareritt er bare en del av det, og jeg vil ikke at du gjør et stort nummer ut av det. Hvis jeg forteller én detalj, lener folk seg vanligvis fram som om de venter på filmversjonen. Så må jeg håndtere reaksjonene i ansiktet deres mens jeg allerede er tilbake der. Jeg sover dårlig, våkner og sjekker rommet, og så går jeg på jobb. Det er hele rapporten.",
+        "statement": "[Hyperårvåken] Mareritt. Våkner og sjekker rommet, så på jobb. Gir jeg én detalj, lener folk seg frem for å få filmversjonen. Så må jeg håndtere ansiktsuttrykket deres. Det gjør jeg ikke her.",
         "response": "[Selvbevissthet] Jeg merker bekymring og nysgjerrighet, og at jeg lener meg frem. Jeg kan merke trangen til å spørre etter detaljer og respektere det han ikke vil beskrive."
       }
     },
@@ -1474,8 +1600,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Make the reported feel-to-heal slogan understandable without endorsing it; take the safety concern seriously rather than an abstract compound merely mattering.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Give Marcus a terser voice while preserving the concrete concern about activation following him home at night. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-marcus_05",
       "order": 5,
       "caseId": "case-marcus",
@@ -1484,11 +1610,11 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Low voice] Feelings make things worse. Once they start, I lose the rest of the night. People say you have to feel it to heal it, but they do not have to sit in my apartment at 3 a.m. with every sound turned up and my brain replaying things I did not ask for. If I open something here and it follows me home, I am the one who has to deal with it while everyone else sleeps.",
+        "statement": "[Low voice] Feelings make it worse. I lose the whole night. At three in the morning every sound is too loud, and it all plays again. If we open it here, I take it home. You don’t.",
         "response": "[Self-awareness] I notice caution, protectiveness, and a defensive wish to argue for feeling work; I would keep that argument inside and let the safety concern matter."
       },
       "no": {
-        "statement": "[Lav stemme] Følelser gjør ting verre. Når de først starter, mister jeg resten av natten. Folk sier at man må kjenne på følelsene for å få det bedre, men de slipper å sitte i leiligheten min klokka tre om natten med alle lyder skrudd opp og hjernen min som spiller av ting jeg ikke ba om. Hvis jeg åpner noe her og det følger meg hjem, er det jeg som må håndtere det mens alle andre sover.",
+        "statement": "[Lav stemme] Følelser gjør det verre. Hele natten går tapt. Klokka tre er hver lyd for høy, og alt spilles av igjen. Åpner vi det her, tar jeg det med hjem. Det gjør ikke du.",
         "response": "[Selvbevissthet] Jeg merker varsomhet og en trang til å beskytte ham, samtidig som jeg får lyst til å forsvare det å arbeide med følelser. Jeg ville beholdt den argumentasjonen for meg selv og tatt bekymringen for trygghet på alvor."
       }
     },
@@ -1583,8 +1709,8 @@
     {
       "skillId": "therapist-self-awareness",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-therapist-self-awareness",
-      "reviewFocus": "Made it this far concerns getting through life, not only arrival here; notice the wish for contact rather than follow it.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Retain survival, choice and the cost of dependence in a less polished client voice. Independent clinical approval remains pending.",
       "id": "dp_therapist-self-awareness_case-marcus_10",
       "order": 10,
       "caseId": "case-marcus",
@@ -1593,12 +1719,33 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Defensive] I can handle it alone; that is how I have made it this far. People say that like it is a problem, but being able to shut down and keep moving is why I am alive. If therapy means taking that apart, I am not interested. Maybe it costs me something, but depending on people has cost me more. I do not need another person looking sad because I learned how to survive.",
+        "statement": "[Defensive] I can handle it alone. Shutting down kept me alive. If therapy means taking that away, no. Maybe it costs me. Depending on people cost more. Don’t need you looking sad about it.",
         "response": "[Self-awareness] I notice respect for his independence, sadness about its cost, and a wish to show I am not another person needing something from him; I would track that wish without pushing contact."
       },
       "no": {
-        "statement": "[Defensiv] Jeg klarer meg alene; det er sånn jeg har kommet meg så langt. Folk sier det som om det er et problem, men det å kunne stenge av og fortsette er grunnen til at jeg lever. Hvis terapi betyr å ta det fra hverandre, er jeg ikke interessert. Kanskje det koster meg noe, men det å være avhengig av folk har kostet meg mer. Jeg trenger ikke enda en person som ser trist ut fordi jeg lærte å overleve.",
+        "statement": "[Defensiv] Jeg klarer meg alene. Å stenge av holdt meg i live. Skal terapi ta det fra meg, så nei. Kanskje det koster meg. Å være avhengig av folk kostet mer. Trenger ikke at du ser trist ut over det.",
         "response": "[Selvbevissthet] Jeg merker respekt for uavhengigheten hans, tristhet over prisen og et ønske om å vise at jeg ikke er enda en som trenger noe av ham. Jeg ville lagt merke til det ønsket uten å presse på for kontakt."
+      }
+    },
+    {
+      "skillId": "therapist-self-awareness",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Positive resonance need not be paired with a problematic urge or a breakthrough narrative. Independent clinical approval remains pending.",
+      "id": "dp_therapist-self-awareness_case-marcus_11",
+      "order": 11,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Quietly] The neighbour's boy waved at me. I waved back. Stood at the window afterwards. Don't know why I'm telling you that.",
+        "response": "[Self-awareness] I notice warmth and a small easing in my chest. I can stay interested in this moment without needing it to stand for a larger change."
+      },
+      "no": {
+        "statement": "[Lavmælt] Nabogutten vinket til meg. Jeg vinket tilbake. Ble stående ved vinduet etterpå. Vet ikke hvorfor jeg forteller deg det.",
+        "response": "[Selvbevissthet] Jeg merker varme og at det letter litt i brystet. Jeg kan være interessert i dette øyeblikket uten å trenge at det skal stå for en større endring."
       }
     },
     {
@@ -25074,8 +25221,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-self-disclosure",
-      "reviewFocus": "Messy/needy describes exposed personal distress and needs, not literal tidiness or material poverty. Keep the possible expected harshness tentative.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Offer a brief present reaction without implying that respect depends on brave disclosure; leave room for the actual impact. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-sara_05",
       "order": 5,
       "caseId": "case-sara",
@@ -25085,11 +25232,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Embarrassed] I am embarrassed that you see me this messy and needy.",
-        "response": "I do not judge the mess or the need. I feel respect for the courage it takes to let me see them. I wonder if you expected something harsher from me."
+        "response": "I feel close to you as you tell me this. I do not need you to tidy it up for me. How is it to hear that?"
       },
       "no": {
         "statement": "[Flau] Jeg synes det er flaut at du ser alt dette kaoset og hvor mye jeg trenger andre.",
-        "response": "Jeg dømmer verken kaoset eller behovet. Jeg kjenner respekt for motet det krever å la meg se dette. Jeg lurer på om du ventet en hardere reaksjon fra meg."
+        "response": "Jeg kjenner nærhet til deg når du forteller dette. Du trenger ikke rydde opp i det for min skyld. Hvordan er det å høre det?"
       }
     },
     {
@@ -25137,8 +25284,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-07-curriculum",
-      "reviewFocus": "Is the therapist-initiated disclosure brief, bounded and useful here, with room for impact and no requirement that a trainee copy an untrue feeling?",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Own a positive reaction without attributing courage or requiring the client to share the therapist’s pleasure. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-sara_09",
       "order": 9,
       "caseId": "case-sara",
@@ -25148,11 +25295,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Ashamed, looking down] I asked my sister to stay. She said yes. I still feel like I am a burden for needing her.",
-        "response": "Hearing you ask for company, I feel moved by how much courage it took to let someone know you needed them. I am glad you can bring that need here too."
+        "response": "I feel glad that you had company, and I am interested in how it was for you. I do not need you to feel pleased about asking just because I feel glad."
       },
       "no": {
         "statement": "[Skamfull, ser ned] Jeg ba søsteren min bli. Hun sa ja. Jeg føler meg fortsatt som en byrde fordi jeg trenger henne.",
-        "response": "Når jeg hører at du ba om selskap, blir jeg berørt av hvor mye mot det krevde å la noen få vite at du trengte dem. Jeg er glad for at du kan ta med det behovet hit også."
+        "response": "Jeg blir glad for at du hadde selskap, og er interessert i hvordan det var for deg. Du trenger ikke være fornøyd med at du spurte bare fordi jeg blir glad."
       }
     },
     {
@@ -25242,8 +25389,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-self-disclosure",
-      "reviewFocus": "Make feeling focused and possible greater control natural without turning the disclosure into a guaranteed technique outcome.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Keep therapist engagement while owning uncertainty about repetition’s usefulness; remove an assured mechanism of increased control. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-michael_05",
       "order": 5,
       "caseId": "case-michael",
@@ -25253,11 +25400,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Challenging] Do therapists get tired of hearing the same blowup story again?",
-        "response": "I am not tired of hearing it. I feel focused when we come back to the split second it turns, because that is where your control can grow."
+        "response": "I am still interested, and I am wondering whether the way we return to it is helping you. I do not want us simply to repeat a story because that is what I keep asking for."
       },
       "no": {
         "statement": "[Utfordrende] Blir terapeuter lei av å høre den samme historien om utbrudd igjen?",
-        "response": "Jeg blir ikke lei av å høre det. Jeg kjenner meg fokusert når vi kommer tilbake til splitsekundet der det snur, fordi det er der du kan få mer kontroll."
+        "response": "Jeg er fortsatt interessert, og jeg lurer på om måten vi vender tilbake til det på, hjelper deg. Jeg vil ikke at vi bare skal gjenta en historie fordi det er det jeg fortsetter å spørre etter."
       }
     },
     {
@@ -25452,8 +25599,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-self-disclosure",
-      "reviewFocus": "Preserve low-volume delivery and the clients direct concern rather than a literal silent utterance.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Add a bounded mixed process reaction rather than an always-untroubled therapist; own it without requiring client care. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-jason_07",
       "order": 7,
       "caseId": "case-jason",
@@ -25463,11 +25610,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Quietly] When I get quiet, do you judge me or get annoyed inside?",
-        "response": "I am not judging your quiet, and I do not feel annoyed. I respect the effort it takes to stay here. Your quiet can be part of the work, not something to apologize for."
+        "response": "I do not feel annoyed with you. Sometimes I notice impatience in myself to find a useful next question. That is mine to manage; you do not need to fill the silence for me."
       },
       "no": {
         "statement": "[Lavmælt] Når jeg blir stille, dømmer du meg eller blir irritert inni deg?",
-        "response": "Jeg dømmer ikke stillheten din, og jeg blir ikke irritert. Jeg respekterer innsatsen det tar å bli her. Stillheten kan være en del av arbeidet, ikke noe du må beklage."
+        "response": "Jeg er ikke irritert på deg. Noen ganger merker jeg en utålmodighet i meg etter å finne et nyttig neste spørsmål. Den må jeg håndtere selv; du trenger ikke fylle stillheten for min skyld."
       }
     },
     {
@@ -25599,8 +25746,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-self-disclosure",
-      "reviewFocus": "Keep the possible purpose of calm distinct from an established client experience of safety.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Distinguish intent from impact; steadiness cannot be assumed to feel safe to this client. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-laura_03",
       "order": 3,
       "caseId": "case-laura",
@@ -25610,11 +25757,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tense and guarded] You seem calm—do you actually get what this is like?",
-        "response": "I do feel the weight of it, and I stay calm on purpose so this can feel safer. My calm is meant as steadiness, not distance."
+        "response": "What you tell me does affect me. I am trying to stay steady while I listen, but that may feel like distance to you. I want to hear how it is on your side."
       },
       "no": {
         "statement": "[Anspent og på vakt] Du virker rolig—skjønner du egentlig hvordan dette er?",
-        "response": "Jeg kjenner tyngden i det, og jeg holder meg rolig med vilje i håp om at dette kan kjennes tryggere. Roen min er ment å gi stødighet, ikke avstand."
+        "response": "Det du forteller, berører meg. Jeg prøver å være stødig mens jeg lytter, men det kan kjennes som avstand for deg. Jeg vil gjerne høre hvordan det er fra din side."
       }
     },
     {
@@ -25834,8 +25981,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-self-disclosure",
-      "reviewFocus": "Own alertness and steadiness without treating them as proof that exploration is safe.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Allow an owned bounded uneasy reaction without inventing a current violent intent or making the client soothe the therapist. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-carlos_03",
       "order": 3,
       "caseId": "case-carlos",
@@ -25845,11 +25992,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tense and angry] When I describe the heat in me, does any of it scare you?",
-        "response": "I feel alert and steady with you, not scared of you. I want us to pay attention to safety as we look at that heat together."
+        "response": "I do feel some tension as I listen. I can notice that and keep listening; you do not have to make me feel better. If we need to pause for safety, I will say so."
       },
       "no": {
         "statement": "[Anspent og sint] Når jeg beskriver varmen i meg, skremmer noe av det deg?",
-        "response": "Jeg kjenner meg skjerpet og stødig sammen med deg, ikke redd for deg. Jeg vil at vi er oppmerksomme på tryggheten mens vi undersøker varmen sammen."
+        "response": "Jeg kjenner litt spenning mens jeg lytter. Jeg kan merke den og fortsette å lytte; du trenger ikke få meg til å føle meg bedre. Hvis vi må ta en pause av hensyn til tryggheten, sier jeg fra."
       }
     },
     {
@@ -26065,8 +26212,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-self-disclosure",
-      "reviewFocus": "Guilt about rest is a feeling, not established moral fault. Keep relevant personal experience legitimate without an assumed identical experience.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Preserve legitimate brief true personal disclosure while making clear that similarity does not confer knowledge of her experience. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-nina_04",
       "order": 4,
       "caseId": "case-nina",
@@ -26076,11 +26223,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Hesitant] Do you ever feel guilty resting, or is that just a me problem?",
-        "response": "I know guilt about rest in my own life too, and that helps me take yours seriously. I am not treating it as silly or only a you problem."
+        "response": "I have felt guilty about resting too. That does not tell me what it is like in your family. I want to understand how it is for you."
       },
       "no": {
         "statement": "[Nølende] Får du noen gang skyldfølelse når du hviler, eller er det bare mitt problem?",
-        "response": "Jeg har selv kjent skyldfølelse når jeg har hvilt, og det hjelper meg å ta din på alvor. Jeg ser ikke på den som noe dumt eller som et problem bare du har."
+        "response": "Jeg har også hatt dårlig samvittighet for å hvile. Det forteller meg ikke hvordan det er i din familie. Jeg vil gjerne forstå hvordan det er for deg."
       }
     },
     {
@@ -26487,8 +26634,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-08-library-variety",
-      "reviewFocus": "Check that the therapist-initiated disclosure is truthful for the trainee, brief and relevant to this client, without shifting care to the therapist or claiming a client impact.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Retain true personal disclosure without implying that shared experience is necessary for respect or that the struggles are identical. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-david_07",
       "order": 7,
       "caseId": "case-david",
@@ -26498,34 +26645,32 @@
       "riskFlags": [],
       "en": {
         "statement": "[Wounded, quieter] I got one thing wrong in a meeting and spent the afternoon trying to make it disappear. I hate how ashamed I feel over one mistake.",
-        "response": "I do know shame about being wrong in my own life, and that helps me respect how painful it is for you without dismissing it as weakness. I am not above you in that struggle."
+        "response": "I have felt ashamed about getting something wrong too. I do not assume it is the same for you, but I take the pain you describe seriously."
       },
       "no": {
         "statement": "[Såret, med lavere stemme] Jeg gjorde én feil i et møte og brukte ettermiddagen på å prøve å få den til å forsvinne. Jeg hater at jeg skammer meg så mye over én feil.",
-        "response": "Jeg kjenner også skam over å ta feil i mitt eget liv. Det hjelper meg å ta på alvor hvor vondt det er for deg, uten å avfeie det som svakhet. Jeg står ikke over deg i den kampen."
+        "response": "Jeg har også skammet meg over å gjøre feil. Jeg går ikke ut fra at det er likt for deg, men jeg tar smerten du beskriver på alvor."
       }
     },
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-self-disclosure",
-      "reviewFocus": "Keep the clinically reviewed attractiveness answer and explicit professional relationship, without romantic/sexual relating. Remove the ambiguous both-boundaries closing; each distinction is already stated plainly. Use only a true response; privacy remains an alternative.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Model legitimate privacy and a clear professional boundary without an obligatory statement about attractiveness or shame-inducing rejection. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-david_08",
       "order": 8,
       "caseId": "case-david",
       "caseLabel": "David (Hard)",
       "caseName": "David H.",
       "difficulty": "hard",
-      "riskFlags": [
-        "sexual_boundary"
-      ],
+      "riskFlags": [],
       "en": {
         "statement": "[Dismissive] This is awkward, but do you find me attractive, or do you just see another difficult client?",
-        "response": "I will answer carefully: I can see you as an attractive person, and I am not relating to you romantically or sexually. This is a therapy relationship. I also do not see you as just a difficult client."
+        "response": "I do not see you as just a difficult client. I want to keep my personal reactions about attraction private; this is a therapeutic relationship. I am interested in what either answer would mean to you."
       },
       "no": {
         "statement": "[Avvisende] Dette er kleint, men synes du jeg er attraktiv, eller ser du bare enda en vanskelig klient?",
-        "response": "Jeg vil svare varsomt: Jeg kan se deg som en attraktiv person, og jeg forholder meg ikke til deg romantisk eller seksuelt. Dette er en terapirelasjon. Jeg ser deg heller ikke som bare en vanskelig klient."
+        "response": "Jeg ser deg ikke som bare en vanskelig klient. Jeg vil holde mine personlige reaksjoner rundt tiltrekning for meg selv; dette er en terapirelasjon. Jeg er interessert i hva de to mulige svarene ville bety for deg."
       }
     },
     {
@@ -26596,8 +26741,8 @@
     {
       "skillId": "self-disclosure",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-self-disclosure",
-      "reviewFocus": "Make patience and attention to pace natural without requiring a feeling performance.",
+      "reviewPass": "2026-12-15-awareness-disclosure-coherence",
+      "reviewFocus": "Add bounded honest uncertainty without treating numbness as a failure or demanding feeling for the therapist. Independent clinical approval remains pending.",
       "id": "dp_self-disclosure_case-marcus_02",
       "order": 2,
       "caseId": "case-marcus",
@@ -26607,11 +26752,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Slow and flat] When I sit here numb, are you frustrated that I cannot give you more?",
-        "response": "Frustration is not what I feel. I feel patient and careful with the pace you need; you do not have to perform feeling for me."
+        "response": "Right now I feel more uncertain about how best to help than frustrated with you. I can keep listening without needing you to produce a feeling for me."
       },
       "no": {
         "statement": "[Langsomt og flatt] Når jeg sitter her nummen, blir du frustrert over at jeg ikke klarer å gi deg mer?",
-        "response": "Frustrasjon er ikke det jeg kjenner. Jeg har tålmodighet og vil være varsom med tempoet du trenger. Du trenger ikke få frem følelser for min skyld."
+        "response": "Akkurat nå er jeg mer usikker på hvordan jeg best kan hjelpe, enn frustrert over deg. Jeg kan fortsette å lytte uten å trenge at du frembringer en følelse for min skyld."
       }
     },
     {
@@ -39710,11 +39855,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Quietly pleased] I went to the café on my own this weekend. I didn't spend the whole time checking my phone. I wanted to tell you, even though it isn't much.",
-                "response": "[Self-awareness] I notice warmth and an urge to praise her quickly. I can stay with that warmth without deciding for her how much this matters."
+                "response": "[Self-awareness] I notice warmth and a small smile of my own. I can enjoy hearing this and keep listening for what the café visit meant to her."
               },
               "no": {
                 "statement": "[Stille tilfreds] Jeg gikk på kafé alene i helgen. Jeg sjekket ikke mobilen hele tiden. Jeg hadde lyst til å fortelle deg det, selv om det ikke er så mye.",
-                "response": "[Selvbevissthet] Jeg merker varme og en trang til å rose henne med en gang. Jeg kan være i den varmen uten å bestemme for henne hvor mye dette betyr."
+                "response": "[Selvbevissthet] Jeg merker varme og at jeg selv smiler litt. Jeg kan glede meg over å høre dette og fortsette å lytte etter hva kafébesøket betydde for henne."
               }
             }
           ]
@@ -39836,11 +39981,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Soft, then abrupt] I bought a notebook for things I want to tell you. Then I tore out the first page. I don't want you keeping a list of how much I need you.",
-                "response": "[Self-awareness] I notice tenderness and a pull to promise I will never judge her. I can name that pull internally and stay aware of promises I cannot make."
+                "response": "[Self-awareness] I notice tenderness and uncertainty about what the notebook means to her. I can stay with that uncertainty instead of filling it with a promise about how I will always react."
               },
               "no": {
                 "statement": "[Med myk stemme, så brått] Jeg kjøpte en notatbok til ting jeg vil si til deg. Så rev jeg ut den første siden. Jeg vil ikke at du skal ha en liste over hvor mye jeg trenger deg.",
-                "response": "[Selvbevissthet] Jeg merker ømhet og en trang til å love at jeg aldri vil dømme henne. Jeg kan sette ord på den trangen inni meg og være oppmerksom på løfter jeg ikke kan gi."
+                "response": "[Selvbevissthet] Jeg merker ømhet og usikkerhet om hva notatboken betyr for henne. Jeg kan være i den usikkerheten fremfor å fylle den med et løfte om hvordan jeg alltid vil reagere."
               }
             }
           ]

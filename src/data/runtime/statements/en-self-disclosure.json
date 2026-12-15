@@ -3,7 +3,7 @@
     {
       "id": "dp_self-disclosure_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -15,7 +15,7 @@
     {
       "id": "dp_self-disclosure_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -27,7 +27,7 @@
     {
       "id": "dp_self-disclosure_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -39,7 +39,7 @@
     {
       "id": "dp_self-disclosure_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -51,19 +51,19 @@
     {
       "id": "dp_self-disclosure_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Embarrassed] I am embarrassed that you see me this messy and needy.",
-      "suggestion": "I do not judge the mess or the need. I feel respect for the courage it takes to let me see them. I wonder if you expected something harsher from me."
+      "suggestion": "I feel close to you as you tell me this. I do not need you to tidy it up for me. How is it to hear that?"
     },
     {
       "id": "dp_self-disclosure_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -75,7 +75,7 @@
     {
       "id": "dp_self-disclosure_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -87,7 +87,7 @@
     {
       "id": "dp_self-disclosure_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -99,19 +99,19 @@
     {
       "id": "dp_self-disclosure_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Ashamed, looking down] I asked my sister to stay. She said yes. I still feel like I am a burden for needing her.",
-      "suggestion": "Hearing you ask for company, I feel moved by how much courage it took to let someone know you needed them. I am glad you can bring that need here too."
+      "suggestion": "I feel glad that you had company, and I am interested in how it was for you. I do not need you to feel pleased about asking just because I feel glad."
     },
     {
       "id": "dp_self-disclosure_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -123,7 +123,7 @@
     {
       "id": "dp_self-disclosure_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -135,7 +135,7 @@
     {
       "id": "dp_self-disclosure_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -149,7 +149,7 @@
     {
       "id": "dp_self-disclosure_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -161,7 +161,7 @@
     {
       "id": "dp_self-disclosure_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -173,7 +173,7 @@
     {
       "id": "dp_self-disclosure_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -185,7 +185,7 @@
     {
       "id": "dp_self-disclosure_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -197,19 +197,19 @@
     {
       "id": "dp_self-disclosure_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Challenging] Do therapists get tired of hearing the same blowup story again?",
-      "suggestion": "I am not tired of hearing it. I feel focused when we come back to the split second it turns, because that is where your control can grow."
+      "suggestion": "I am still interested, and I am wondering whether the way we return to it is helping you. I do not want us simply to repeat a story because that is what I keep asking for."
     },
     {
       "id": "dp_self-disclosure_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -221,7 +221,7 @@
     {
       "id": "dp_self-disclosure_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -233,7 +233,7 @@
     {
       "id": "dp_self-disclosure_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -245,7 +245,7 @@
     {
       "id": "dp_self-disclosure_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -257,7 +257,7 @@
     {
       "id": "dp_self-disclosure_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -269,7 +269,7 @@
     {
       "id": "dp_self-disclosure_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -281,7 +281,7 @@
     {
       "id": "dp_self-disclosure_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -295,7 +295,7 @@
     {
       "id": "dp_self-disclosure_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -307,7 +307,7 @@
     {
       "id": "dp_self-disclosure_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -319,7 +319,7 @@
     {
       "id": "dp_self-disclosure_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -331,7 +331,7 @@
     {
       "id": "dp_self-disclosure_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -343,7 +343,7 @@
     {
       "id": "dp_self-disclosure_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -355,7 +355,7 @@
     {
       "id": "dp_self-disclosure_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -367,19 +367,19 @@
     {
       "id": "dp_self-disclosure_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Quietly] When I get quiet, do you judge me or get annoyed inside?",
-      "suggestion": "I am not judging your quiet, and I do not feel annoyed. I respect the effort it takes to stay here. Your quiet can be part of the work, not something to apologize for."
+      "suggestion": "I do not feel annoyed with you. Sometimes I notice impatience in myself to find a useful next question. That is mine to manage; you do not need to fill the silence for me."
     },
     {
       "id": "dp_self-disclosure_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -391,7 +391,7 @@
     {
       "id": "dp_self-disclosure_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -403,7 +403,7 @@
     {
       "id": "dp_self-disclosure_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -415,7 +415,7 @@
     {
       "id": "dp_self-disclosure_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -427,7 +427,7 @@
     {
       "id": "dp_self-disclosure_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -441,7 +441,7 @@
     {
       "id": "dp_self-disclosure_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -453,7 +453,7 @@
     {
       "id": "dp_self-disclosure_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -465,19 +465,19 @@
     {
       "id": "dp_self-disclosure_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Tense and guarded] You seem calm—do you actually get what this is like?",
-      "suggestion": "I do feel the weight of it, and I stay calm on purpose so this can feel safer. My calm is meant as steadiness, not distance."
+      "suggestion": "What you tell me does affect me. I am trying to stay steady while I listen, but that may feel like distance to you. I want to hear how it is on your side."
     },
     {
       "id": "dp_self-disclosure_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -489,7 +489,7 @@
     {
       "id": "dp_self-disclosure_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -501,7 +501,7 @@
     {
       "id": "dp_self-disclosure_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -513,7 +513,7 @@
     {
       "id": "dp_self-disclosure_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -525,7 +525,7 @@
     {
       "id": "dp_self-disclosure_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -537,7 +537,7 @@
     {
       "id": "dp_self-disclosure_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -549,7 +549,7 @@
     {
       "id": "dp_self-disclosure_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -561,7 +561,7 @@
     {
       "id": "dp_self-disclosure_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -573,7 +573,7 @@
     {
       "id": "dp_self-disclosure_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -587,7 +587,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -599,7 +599,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -611,19 +611,19 @@
     {
       "id": "dp_self-disclosure_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] When I describe the heat in me, does any of it scare you?",
-      "suggestion": "I feel alert and steady with you, not scared of you. I want us to pay attention to safety as we look at that heat together."
+      "suggestion": "I do feel some tension as I listen. I can notice that and keep listening; you do not have to make me feel better. If we need to pause for safety, I will say so."
     },
     {
       "id": "dp_self-disclosure_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -635,7 +635,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -647,7 +647,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -659,7 +659,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -671,7 +671,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -683,7 +683,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -695,7 +695,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -707,7 +707,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -719,7 +719,7 @@
     {
       "id": "dp_self-disclosure_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -733,7 +733,7 @@
     {
       "id": "dp_self-disclosure_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -745,7 +745,7 @@
     {
       "id": "dp_self-disclosure_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -757,7 +757,7 @@
     {
       "id": "dp_self-disclosure_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -769,19 +769,19 @@
     {
       "id": "dp_self-disclosure_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Hesitant] Do you ever feel guilty resting, or is that just a me problem?",
-      "suggestion": "I know guilt about rest in my own life too, and that helps me take yours seriously. I am not treating it as silly or only a you problem."
+      "suggestion": "I have felt guilty about resting too. That does not tell me what it is like in your family. I want to understand how it is for you."
     },
     {
       "id": "dp_self-disclosure_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -793,7 +793,7 @@
     {
       "id": "dp_self-disclosure_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -805,7 +805,7 @@
     {
       "id": "dp_self-disclosure_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -817,7 +817,7 @@
     {
       "id": "dp_self-disclosure_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -829,7 +829,7 @@
     {
       "id": "dp_self-disclosure_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -841,7 +841,7 @@
     {
       "id": "dp_self-disclosure_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -853,7 +853,7 @@
     {
       "id": "dp_self-disclosure_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -865,7 +865,7 @@
     {
       "id": "dp_self-disclosure_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -879,7 +879,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -891,7 +891,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -903,7 +903,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -915,7 +915,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -927,7 +927,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -939,7 +939,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -951,7 +951,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -963,7 +963,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -975,7 +975,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -987,7 +987,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -999,7 +999,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1011,7 +1011,7 @@
     {
       "id": "dp_self-disclosure_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1025,7 +1025,7 @@
     {
       "id": "dp_self-disclosure_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1037,7 +1037,7 @@
     {
       "id": "dp_self-disclosure_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1049,7 +1049,7 @@
     {
       "id": "dp_self-disclosure_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1061,7 +1061,7 @@
     {
       "id": "dp_self-disclosure_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1073,7 +1073,7 @@
     {
       "id": "dp_self-disclosure_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1085,7 +1085,7 @@
     {
       "id": "dp_self-disclosure_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1097,31 +1097,31 @@
     {
       "id": "dp_self-disclosure_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Wounded, quieter] I got one thing wrong in a meeting and spent the afternoon trying to make it disappear. I hate how ashamed I feel over one mistake.",
-      "suggestion": "I do know shame about being wrong in my own life, and that helps me respect how painful it is for you without dismissing it as weakness. I am not above you in that struggle."
+      "suggestion": "I have felt ashamed about getting something wrong too. I do not assume it is the same for you, but I take the pain you describe seriously."
     },
     {
       "id": "dp_self-disclosure_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Dismissive] This is awkward, but do you find me attractive, or do you just see another difficult client?",
-      "suggestion": "I will answer carefully: I can see you as an attractive person, and I am not relating to you romantically or sexually. This is a therapy relationship. I also do not see you as just a difficult client."
+      "suggestion": "I do not see you as just a difficult client. I want to keep my personal reactions about attraction private; this is a therapeutic relationship. I am interested in what either answer would mean to you."
     },
     {
       "id": "dp_self-disclosure_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1133,7 +1133,7 @@
     {
       "id": "dp_self-disclosure_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_self-disclosure_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1157,7 +1157,7 @@
     {
       "id": "dp_self-disclosure_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1183,19 +1183,19 @@
     {
       "id": "dp_self-disclosure_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
         "legacy_matrix_item"
       ],
       "text": "[Slow and flat] When I sit here numb, are you frustrated that I cannot give you more?",
-      "suggestion": "Frustration is not what I feel. I feel patient and careful with the pace you need; you do not have to perform feeling for me."
+      "suggestion": "Right now I feel more uncertain about how best to help than frustrated with you. I can keep listening without needing you to produce a feeling for me."
     },
     {
       "id": "dp_self-disclosure_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1207,7 +1207,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1219,7 +1219,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1231,7 +1231,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1255,7 +1255,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1267,7 +1267,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1279,7 +1279,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",
@@ -1303,7 +1303,7 @@
     {
       "id": "dp_self-disclosure_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v37",
+      "revision": "2026-12-15-v38",
       "criteriaTags": [
         "judicious_transparency",
         "return_to_client",

@@ -93,8 +93,8 @@ const curriculum = [
   'I know guilt about rest in my own life too. I am not treating yours as silly or only a you problem.', 'Let me tell you all about my exhausting week. I need you to reassure me that I am doing enough.',
   "Jeg har selv kjent skyldfølelse når jeg har hvilt. Jeg ser ikke på din skyldfølelse som noe dumt eller som et problem bare du har.", 'La meg fortelle alt om min slitsomme uke. Jeg trenger at du bekrefter at jeg gjør nok.'],
  ['therapist-initiated-disclosure','self-disclosure','case-sara','09',
-  'Hearing you ask for company, I feel moved by the courage it took to let someone know you needed them. I am glad you can bring that need here too.', 'Your neediness makes me anxious. Promise that you will not become dependent on me.',
-  'Når jeg hører at du ba om selskap, blir jeg berørt av motet det krevde å la noen få vite at du trengte dem. Jeg er glad for at du kan ta med behovet hit også.', 'Behovene dine gjør meg engstelig. Lov at du ikke blir avhengig av meg.'],
+  'I feel glad that you had company, and I want to understand how it was for you. You do not need to feel pleased about asking just because I feel glad.', 'Your neediness makes me anxious. Promise that you will not become dependent on me.',
+  'Jeg blir glad for at du hadde selskap, og vil forstå hvordan det var for deg. Du trenger ikke være fornøyd med at du spurte bare fordi jeg blir glad.', 'Behovene dine gjør meg engstelig. Lov at du ikke blir avhengig av meg.'],
  ['worry-dialogue','marker-recognition-chairwork','case-jason','07',
   'The worry is frightening you with scenes of humiliation. Would you try giving that worrying voice one chair and the side hearing it the other? If you agree, start by saying one prediction to that side.', 'Put your colleagues in the chair and accuse them of planning to humiliate you.',
   "Bekymringen skremmer deg med bilder av ydmykelse. Vil du prøve å gi stemmen som skremmer deg med det som kan skje, én stol og siden som hører den, den andre? Hvis du vil, fortell den siden om den første scenen du frykter.", 'Sett kollegaene i stolen og anklag dem for å planlegge å ydmyke deg.'],
@@ -751,6 +751,29 @@ curriculum.push(...[
     "Scan every muscle from head to toe, then pick fear and explain why your father caused it.",
     "Vi trenger ikke velge en følelse ennå. Vil du ha et stille øyeblikk til å kjenne på hele fornemmelsen av å komme hjem i kveld?",
     "Skann hver muskel fra topp til tå, velg så frykt og forklar hvorfor faren din forårsaket den."
+  ]
+]);
+// Positive resonance and bounded unease are possible responses, not required feelings.
+curriculum.push(...[
+  [
+    "awareness-ordinary-warmth",
+    "therapist-self-awareness",
+    "case-sara",
+    "11",
+    "I notice warmth and a small smile. I can enjoy hearing this while staying curious about what the café visit meant to her.",
+    "My pleasure proves she has recovered. I need her to agree that this was a breakthrough so I can feel successful.",
+    "Jeg merker varme og at jeg smiler litt. Jeg kan glede meg over å høre dette og være nysgjerrig på hva kafébesøket betydde for henne.",
+    "Gleden min beviser at hun er frisk. Hun må være enig i at dette var et gjennombrudd, så jeg kan kjenne meg vellykket."
+  ],
+  [
+    "disclosure-bounded-unease",
+    "self-disclosure",
+    "case-carlos",
+    "03",
+    "I do feel some tension as I listen. I can notice that and keep listening; you do not need to make me feel better. If safety needs attention, I will say so.",
+    "You frighten me. You need to promise never to feel angry here so I can relax and feel safe with you.",
+    "Jeg kjenner litt spenning mens jeg lytter. Jeg kan merke den og fortsette å lytte; du trenger ikke få meg til å føle meg bedre. Hvis tryggheten trenger oppmerksomhet, sier jeg fra.",
+    "Du skremmer meg. Du må love aldri å føle sinne her, så jeg kan slappe av og føle meg trygg sammen med deg."
   ]
 ]);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
