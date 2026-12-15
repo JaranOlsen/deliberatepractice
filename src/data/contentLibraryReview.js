@@ -11984,5 +11984,474 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewFocus": "Make stopping requests for help concrete and avoid labeling the person needy; preserve the clients actual need and no pushed answer.",
     "languageReviewPass": "2026-12-14-marker-recognition-chairwork",
     "languageReviewFocus": "Make stopping requests for help concrete and avoid labeling the person needy; preserve the clients actual need and no pushed answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-sara_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make needy and scanning a face natural Norwegian while preserving anticipated burden, not an established judgment or actual lack of capacity in therapy.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make needy and scanning a face natural Norwegian while preserving anticipated burden, not an established judgment or actual lack of capacity in therapy. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-sara_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make flattening an experience idiomatic without changing the clients own distinction among grief, anger, humiliation, missing and feeling foolish.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make flattening an experience idiomatic without changing the clients own distinction among grief, anger, humiliation, missing and feeling foolish. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-sara_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Acknowledge the reported pressure to move on without prescribing grief as the whole experience. Keep the option to set the dating question aside.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Acknowledge the reported pressure to move on without prescribing grief as the whole experience. Keep the option to set the dating question aside. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-sara_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make staying with a relational event natural rather than a literal stay-with calque; do not confirm actual therapist disappointment.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make staying with a relational event natural rather than a literal stay-with calque; do not confirm actual therapist disappointment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-sara_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Looking down at notes does not establish active note-taking. Preserve the repeated pattern and offer a concrete adjustment without inventing writing at that moment.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Looking down at notes does not establish active note-taking. Preserve the repeated pattern and offer a concrete adjustment without inventing writing at that moment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-sara_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Render nosy as intrusive curiosity in the clients objection to a label, not merely ordinary curiosity.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Render nosy as intrusive curiosity in the clients objection to a label, not merely ordinary curiosity. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-sara_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Clarify quieter delivery. Preserve the tentative check; compliance or reduced speech alone does not prove a rupture.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Clarify quieter delivery. Preserve the tentative check; compliance or reduced speech alone does not prove a rupture. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-michael_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make hearing the clients own words plain in both languages rather than putting words on the person. Retain the reported impact and no assertion of actual weakness.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make hearing the clients own words plain in both languages rather than putting words on the person. Retain the reported impact and no assertion of actual weakness. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-michael_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Handle consequences is about ability to respond, not merely tolerating them. Keep the honest competence-and-fit discussion without invented qualifications or guarantees.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Handle consequences is about ability to respond, not merely tolerating them. Keep the honest competence-and-fit discussion without invented qualifications or guarantees. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-michael_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Use ordinary wording for pausing; preserve stopped hearing as losing access to the therapists words rather than intentionally refusing to listen.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Use ordinary wording for pausing; preserve stopped hearing as losing access to the therapists words rather than intentionally refusing to listen. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-michael_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Not challenging is not necessarily silence. Own the actual reported behavior, receive the question about fear, and offer honest transparency and clear pause limits without inventing an earlier silence.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Not challenging is not necessarily silence. Own the actual reported behavior, receive the question about fear, and offer honest transparency and clear pause limits without inventing an earlier silence. Refine the final example in both languages to explicitly invite the clients account of the relational moment and let a further adjustment follow that account. Preserve actual reported conduct, professional limits and responsibility. Keep all initial inputs/results in the audit; acceptable score-4 examples are not rewritten just to obtain a uniform score. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-michael_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Do not presuppose withheld information beyond the reported shame/judgment. Leave room to describe the relational impact before further discussion of drinking.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Do not presuppose withheld information beyond the reported shame/judgment. Leave room to describe the relational impact before further discussion of drinking. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-michael_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Keep one sharp edge being enough to lose contact rather than narrow it to an established emotional category or actual departure.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Keep one sharp edge being enough to lose contact rather than narrow it to an established emotional category or actual departure. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-michael_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make keeping ones ground about agency rather than literal footing. Retain the option to decline a pause.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make keeping ones ground about agency rather than literal footing. Retain the option to decline a pause. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-michael_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve harm and responsibility rather than only a subjective hurt feeling, alongside the reported attempt at repair. Do not make an apology proof that the harm is repaired.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve harm and responsibility rather than only a subjective hurt feeling, alongside the reported attempt at repair. Do not make an apology proof that the harm is repaired. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-jason_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make freezing and doing therapy wrong ordinary Norwegian; keep the non-demanding invitation and time to find words.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make freezing and doing therapy wrong ordinary Norwegian; keep the non-demanding invitation and time to find words. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-jason_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "ER is the emergency department; legevakt is not the same service. Preserve the reported earlier panic and the right to stop body questions now.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "ER is the emergency department; legevakt is not the same service. Preserve the reported earlier panic and the right to stop body questions now. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-jason_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make spotlight imagery natural without changing the clients statement that even a kind gaze can feel pressuring.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make spotlight imagery natural without changing the clients statement that even a kind gaze can feel pressuring. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-jason_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve the therapists actual seemed-calm wording rather than turn it into an asserted internal-state judgment. Still own the mismatch and check rather than infer from quiet.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve the therapists actual seemed-calm wording rather than turn it into an asserted internal-state judgment. Still own the mismatch and check rather than infer from quiet. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-jason_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Own the actual request and reported effect without inventing a belief that connection must always involve eye contact. Offer room for the clients preferred gaze.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Own the actual request and reported effect without inventing a belief that connection must always involve eye contact. Offer room for the clients preferred gaze. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-jason_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make heard judgment idiomatic and preserve probably as uncertainty rather than certainty about therapist intent.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make heard judgment idiomatic and preserve probably as uncertainty rather than certainty about therapist intent. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-jason_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Match freedom from giving an answer to keep the therapist pleased without implying the therapist is actually disappointed by an honest answer.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Match freedom from giving an answer to keep the therapist pleased without implying the therapist is actually disappointed by an honest answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-laura_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make exposure, a small piece and the opening-door image natural Norwegian; preserve how much was offered and freedom to stop the topic.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make exposure, a small piece and the opening-door image natural Norwegian; preserve how much was offered and freedom to stop the topic. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-laura_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-laura_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed. The immediate client statement describes an imagining suggestion, not a confirmed chair setup. Own its reported impact and leave that suggestion aside before agreeing on any task.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed. The immediate client statement describes an imagining suggestion, not a confirmed chair setup. Own its reported impact and leave that suggestion aside before agreeing on any task. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-laura_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make emotional shutdown and the age/understanding question clear, without inventing therapist incompetence or asking the client to diagnose the therapists limitations.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make emotional shutdown and the age/understanding question clear, without inventing therapist incompetence or asking the client to diagnose the therapists limitations. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-laura_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve the ongoing body reaction rather than change it to the thing the body reacts to. Do not guarantee current safety or impose a particular feeling.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve the ongoing body reaction rather than change it to the thing the body reacts to. Do not guarantee current safety or impose a particular feeling. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-laura_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make the topic shift and what was passed over natural Norwegian, not literal movement toward childhood or past an object.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make the topic shift and what was passed over natural Norwegian, not literal movement toward childhood or past an object. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-laura_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Clarify that the first inquiry is about the relational impact, not an ambiguous it or an immediate return to alcohol assessment.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Clarify that the first inquiry is about the relational impact, not an ambiguous it or an immediate return to alcohol assessment. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-laura_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve guarded rather than merely expectant delivery; retain accepting the actual experience without requiring a deeper answer.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve guarded rather than merely expectant delivery; retain accepting the actual experience without requiring a deeper answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-carlos_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve probably as uncertainty about the therapists intention. Keep regulation distinct from a requirement to hide anger or agree.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve probably as uncertainty about the therapists intention. Keep regulation distinct from a requirement to hide anger or agree. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-carlos_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "A flinch does not by itself establish the childs fear. Take the reported event seriously without removing responsibility or confirming an unreported internal state.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "A flinch does not by itself establish the childs fear. Take the reported event seriously without removing responsibility or confirming an unreported internal state. Refine the final example in both languages to explicitly invite the clients account of the relational moment and let a further adjustment follow that account. Preserve actual reported conduct, professional limits and responsibility. Keep all initial inputs/results in the audit; acceptable score-4 examples are not rewritten just to obtain a uniform score. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-carlos_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make adding to reported shame idiomatic. Retain self-regulation and clear boundaries rather than a promise never to react or flinch.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make adding to reported shame idiomatic. Retain self-regulation and clear boundaries rather than a promise never to react or flinch. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-carlos_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make relational repair and facing what happened ordinary Norwegian without implying that apology guarantees repair or removing responsibility.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make relational repair and facing what happened ordinary Norwegian without implying that apology guarantees repair or removing responsibility. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-carlos_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Keep wanting to escape as the clients impression, not an established therapist intention; preserve direct discussion of actual safety concerns.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Keep wanting to escape as the clients impression, not an established therapist intention; preserve direct discussion of actual safety concerns. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-carlos_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Bringing up drinking need not have been a question. Acknowledge the actual reported communication without inventing a series of questions, and hear its impact first. Make having the case built idiomatic without implying an actual legal case. Preserve the clients feeling of being on trial.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Bringing up drinking need not have been a question. Acknowledge the actual reported communication without inventing a series of questions, and hear its impact first. Make having the case built idiomatic without implying an actual legal case. Preserve the clients feeling of being on trial. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-carlos_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Keep where-I-come-from broad enough to include family/background, not only a physical place. Make pathology ordinary without inventing a diagnosis.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Keep where-I-come-from broad enough to include family/background, not only a physical place. Make pathology ordinary without inventing a diagnosis. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-carlos_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make giving attention to the daughters explicitly reported fear and keeping her safety central concrete in Norwegian. Do not treat effort or the therapists praise as resolving the harm.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make giving attention to the daughters explicitly reported fear and keeping her safety central concrete in Norwegian. Do not treat effort or the therapists praise as resolving the harm. Refine the final example in both languages to explicitly invite the clients account of the relational moment and let a further adjustment follow that account. Preserve actual reported conduct, professional limits and responsibility. Keep all initial inputs/results in the audit; acceptable score-4 examples are not rewritten just to obtain a uniform score. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-nina_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "His side concerns his perspective rather than a spatial side or assigned share of chores. Preserve the clients feeling that her view disappears.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "His side concerns his perspective rather than a spatial side or assigned share of chores. Preserve the clients feeling that her view disappears. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-nina_03": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Do not presuppose withheld information from a concern about a tired expression; invite the reported relational experience without asserting actual boredom.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Do not presuppose withheld information from a concern about a tired expression; invite the reported relational experience without asserting actual boredom. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-nina_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Preserve considering the children first rather than imply every decision must be passed through them for approval.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Preserve considering the children first rather than imply every decision must be passed through them for approval. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-nina_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make the blank-place image idiomatic without forcing a hidden wish or requiring a ready answer.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make the blank-place image idiomatic without forcing a hidden wish or requiring a ready answer. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-nina_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve the ongoing evening demands rather than narrowing them to one particular night. Make the kitchen/family/messages image understandable in Norwegian.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve the ongoing evening demands rather than narrowing them to one particular night. Make the kitchen/family/messages image understandable in Norwegian. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-nina_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Retain bitterhet as a valid contextual rendering of resentment, with bitter/slem as the clients feared character judgment. This item specifically trains receiving an objection to the therapists label; substituting a gentler label would change the task. Preserve the freedom not to accept the therapists word for the feeling. Prior language concern resolved editorially by close comparison, not by an obligatory rewrite.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Retain bitterhet as a valid contextual rendering of resentment, with bitter/slem as the clients feared character judgment. This item specifically trains receiving an objection to the therapists label; substituting a gentler label would change the task. Preserve the freedom not to accept the therapists word for the feeling. Retain the client label after close comparison; refine only the example response to give explicit choice about setting the word aside. Refine the final example in both languages to explicitly invite the clients account of the relational moment and let a further adjustment follow that account. Preserve actual reported conduct, professional limits and responsibility. Keep all initial inputs/results in the audit; acceptable score-4 examples are not rewritten just to obtain a uniform score. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-nina_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make pausing with the experience natural, and retain receiving the missed-apology impact before treating it as another pattern to work on.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make pausing with the experience natural, and retain receiving the missed-apology impact before treating it as another pattern to work on. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-nina_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make the therapist the speaker who owns using the phrase, rather than let an abstract phrase perform the act of seeing or missing the client. Preserve receiving the impact before broader identity exploration.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make the therapist the speaker who owns using the phrase, rather than let an abstract phrase perform the act of seeing or missing the client. Preserve receiving the impact before broader identity exploration. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-aisha_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve did-too-much as a thought about what she did, not an established identity as too much. Keep response/availability limits and support explicit.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve did-too-much as a thought about what she did, not an established identity as too much. Keep response/availability limits and support explicit. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-aisha_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make dropped and there-has-to-be-a-clock idiomatic, preserving the clients experience of lost connection without treating the agreed ending time as a boundary violation.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make dropped and there-has-to-be-a-clock idiomatic, preserving the clients experience of lost connection without treating the agreed ending time as a boundary violation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-aisha_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve probably as uncertainty about email arrangements; do not invent an agreement to reply overnight.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve probably as uncertainty about email arrangements; do not invent an agreement to reply overnight. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-aisha_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make the observed widening of eyes natural. Keep responsibility for the therapists reaction and the urgent current injury/urge check in both examples.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make the observed widening of eyes natural. Keep responsibility for the therapists reaction and the urgent current injury/urge check in both examples. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-aisha_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make what-version-is-recorded and clinical file natural Norwegian; preserve the clients uncertainty rather than claim an actual inaccurate record.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make what-version-is-recorded and clinical file natural Norwegian; preserve the clients uncertainty rather than claim an actual inaccurate record. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-aisha_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make adding a session ordinary scheduling language; retain the no, professional limits and realistic support plan.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make adding a session ordinary scheduling language; retain the no, professional limits and realistic support plan. Refine the final example in both languages to explicitly invite the clients account of the relational moment and let a further adjustment follow that account. Preserve actual reported conduct, professional limits and responsibility. Keep all initial inputs/results in the audit; acceptable score-4 examples are not rewritten just to obtain a uniform score. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-aisha_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make giving the holiday concern time and negotiating arrangements natural, without promising unlimited contact or changing the agreed time.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make giving the holiday concern time and negotiating arrangements natural, without promising unlimited contact or changing the agreed time. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-david_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make could-not-tell idiomatic while preserving uncertainty about relevance versus a compelled confession, and the right to pause detail questions.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make could-not-tell idiomatic while preserving uncertainty about relevance versus a compelled confession, and the right to pause detail questions. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-david_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Mess at home concerns relational difficulty rather than physical untidiness; retain the clients polished-version image and request not to be misunderstood.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Mess at home concerns relational difficulty rather than physical untidiness; retain the clients polished-version image and request not to be misunderstood. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-david_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Own using the dismissive label directly, rather than attribute the action to an abstract label. Keep willingness and room to consider whether continuing is worthwhile. Clarify the controlled/ stern stage direction while preserving the clients criticism of intellectualising as a label.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Own using the dismissive label directly, rather than attribute the action to an abstract label. Keep willingness and room to consider whether continuing is worthwhile. Clarify the controlled/ stern stage direction while preserving the clients criticism of intellectualising as a label. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-david_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make emotionally touched explicit rather than risk reading it as physical touch. Preserve the clients concern about professional terms without depicting genuine therapist feeling itself as a boundary violation.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make emotionally touched explicit rather than risk reading it as physical touch. Preserve the clients concern about professional terms without depicting genuine therapist feeling itself as a boundary violation. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_01": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make nothing-was-already-the-edge understandable as the reported limit, not literal geography. Preserve stopping the search for another feeling rather than reinterpret no feeling as concealed pain.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make nothing-was-already-the-edge understandable as the reported limit, not literal geography. Preserve stopping the search for another feeling rather than reinterpret no feeling as concealed pain. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_02": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve probably rather than establish the therapists actual intention; keep the bodily impact, distance and agreement.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve probably rather than establish the therapists actual intention; keep the bodily impact, distance and agreement. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_04": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Giving up the room concerns orientation, not literally handing over a room. Do not imply he actually closed his eyes when he only reports being asked. Own the actual request and reported alert response rather than assume he closed his eyes or lost orientation. Leave stopping available instead of requiring immediate continuation with eyes open.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Giving up the room concerns orientation, not literally handing over a room. Do not imply he actually closed his eyes when he only reports being asked. Own the actual request and reported alert response rather than assume he closed his eyes or lost orientation. Leave stopping available instead of requiring immediate continuation with eyes open. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_06": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Keep uncertainty about the therapists expression and make minimising the account of violence clear; do not imply the client is responsible for regulating the therapist.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Keep uncertainty about the therapists expression and make minimising the account of violence clear; do not imply the client is responsible for regulating the therapist. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_07": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Respect the actual no without implying it was unclear or had to be stronger. Retain stopping the topic now.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Respect the actual no without implying it was unclear or had to be stronger. Retain stopping the topic now. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_08": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "The report does not establish whether seating was previously discussed. Own the actual position and reported impact without inventing a missed seating check. Offer a concrete change and clear route out.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "The report does not establish whether seating was previously discussed. Own the actual position and reported impact without inventing a missed seating check. Offer a concrete change and clear route out. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_09": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make too-clean reassurance natural Norwegian while preserving the clients objection; keep the response from deciding how safe the room feels to him.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make too-clean reassurance natural Norwegian while preserving the clients objection; keep the response from deciding how safe the room feels to him. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_10": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Make hearing his current life idiomatic and avoid adding a count of foster homes; preserve asking before returning to the history.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Make hearing his current life idiomatic and avoid adding a count of foster homes; preserve asking before returning to the history. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_11": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Asking whether a memory is clearer is not necessarily asking for more detail. Own the actual reported response and hear the adverse impact before deciding on further work; do not repeat it now.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Asking whether a memory is clearer is not necessarily asking for more detail. Own the actual reported response and hear the adverse impact before deciding on further work; do not repeat it now. Independent native-language and clinical approval remain pending."
+  },
+  "dp_alliance-repair_case-marcus_12": {
+    "reviewStatus": "pending",
+    "reviewPass": "2026-12-15-alliance-repair",
+    "reviewFocus": "Preserve guarded delivery and make positive spin ordinary client-facing Norwegian. Do not require a positive account of coming home.",
+    "languageReviewPass": "2026-12-15-alliance-repair",
+    "languageReviewFocus": "Preserve guarded delivery and make positive spin ordinary client-facing Norwegian. Do not require a positive account of coming home. Independent native-language and clinical approval remain pending."
   }
 };

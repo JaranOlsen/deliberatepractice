@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-14-v34",
+  "revision": "2026-12-15-v35",
   "title": "Marcus · Selskap med rom for å stoppe",
   "orientation": "Små øyeblikk uten akutt fare om avstand, ensomhet og å velge kontakt. Ingen detaljer fra traumer eller sterkere følelser kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -131,8 +131,8 @@
         "legacy_matrix_item"
       ],
       "bridge": "Han husker press i en tidligere terapisamtale.",
-      "prompt": "Anerkjenn at nummenheten allerede var grensen for det han klarte.",
-      "text": "[Langsomt og flatt] Da jeg sa at jeg ikke følte noe, fortsatte du å spørre hva som lå under, og jeg stengte ned. Ingenting var allerede kanten; det føltes som om du ville at jeg skulle produsere noe annet.",
+      "prompt": "Anerkjenn presset og grensen han beskriver, uten å be om en annen følelse.",
+      "text": "[Langsomt og flatt] Da jeg sa at jeg ikke følte noe, fortsatte du å spørre hva som lå under, og jeg stengte ned. Det å ikke kjenne noe var allerede grensen for det jeg klarte; det føltes som om du ville at jeg skulle få fram noe annet.",
       "suggestion": "Du fortalte at du ikke kjente noe, og jeg fortsatte å be deg finne noe annet. Unnskyld. Vi kan slutte å lete etter det nå. Jeg vil ta det du faktisk opplever på alvor, også at du ikke kjenner noe."
     },
     {

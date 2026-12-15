@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:44:10.029Z",
-  "revision": "2026-12-14-v34",
+  "generatedAt": "2026-12-14T23:59:35.588Z",
+  "revision": "2026-12-15-v35",
   "instructions": [
     "Rank or label each sample as easy, moderate, or hard before checking the answer key.",
     "Base the judgment on the item alone, not on assumed case identity.",
@@ -542,11 +542,11 @@
           ],
           "en": {
             "statement": "[Flat, angry] I told you I hadn't slept after last time. You asked whether the memory was clearer. You didn't hear me. I'm not doing that again.",
-            "response": "You told me the work had cost you sleep, and I responded as though getting more detail mattered more. I'm sorry. We won't repeat that work now. I want to understand how you were affected and agree with you on what feels manageable before we decide how to proceed."
+            "response": "You told me you had not slept after our last session, and I asked whether the memory was clearer instead of hearing how you had been affected. I am sorry. We will not repeat that work now. I want to understand its impact and agree with you on what feels manageable before we decide how to proceed."
           },
           "no": {
             "statement": "[Flatt, sint] Jeg sa at jeg ikke hadde sovet etter sist. Du spurte om minnet var tydeligere. Du hørte meg ikke. Jeg gjør ikke det igjen.",
-            "response": "Du fortalte at arbeidet hadde kostet deg søvn, og jeg svarte som om flere detaljer var viktigere. Unnskyld. Vi gjentar ikke det arbeidet nå. Jeg vil forstå hvordan du ble påvirket, og bli enig med deg om hva som er håndterlig før vi bestemmer hvordan vi går videre."
+            "response": "Du fortalte at du ikke hadde sovet etter forrige time, og jeg spurte om minnet var tydeligere i stedet for å høre hvordan det hadde påvirket deg. Unnskyld. Vi gjentar ikke det arbeidet nå. Jeg vil forstå virkningen og bli enig med deg om hva som er håndterlig før vi bestemmer hvordan vi går videre."
           }
         },
         {
@@ -555,11 +555,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Apologetic, upset] You called me a 'natural carer.' I know you meant it kindly, but it's what everyone says before they ask for something. I felt tired just hearing it.",
-            "response": "That phrase put you back in the role everyone relies on, instead of seeing how tired you are. I'm sorry. I want to hear who you are beyond what you give others. Can we start with what you needed me to recognise in that moment?"
+            "response": "I used a phrase that put you back in the role everyone relies on, instead of recognising how tired you are. I'm sorry. I want to hear who you are beyond what you give others. Can we start with what you needed me to recognise in that moment?"
           },
           "no": {
             "statement": "[Unnskyldende, opprørt] Du kalte meg «en som naturlig tar vare på andre». Jeg vet du mente det godt, men det er det alle sier før de ber om noe. Jeg ble sliten bare av å høre det.",
-            "response": "Den formuleringen satte deg tilbake i rollen som alle støtter seg på, fremfor å se hvor sliten du er. Unnskyld. Jeg vil høre hvem du er utover det du gir andre. Kan vi begynne med hva du trengte at jeg skulle se i det øyeblikket?"
+            "response": "Med den formuleringen satte jeg deg tilbake i rollen alle støtter seg på, i stedet for å se hvor sliten du er. Unnskyld. Jeg vil høre hvem du er utover det du gir andre. Kan vi begynne med hva du trengte at jeg skulle se i det øyeblikket?"
           }
         },
         {

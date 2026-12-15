@@ -1,10 +1,10 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-14-v34
-Generated: 2026-12-14T16:44:10.029Z
+Revision: 2026-12-15-v35
+Generated: 2026-12-14T23:59:35.588Z
 
 ## Gate
-- Approved items: 468/2856
+- Approved items: 402/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
 - Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
@@ -1369,7 +1369,73 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_marker-recognition-chairwork_case-marcus_06 (pending): Keep the inner hand as the clients image, not a literal action or inferred motive. Do not require the shaking side to speak next.
 - dp_marker-recognition-chairwork_case-marcus_08 (pending): Replace grounded shorthand with present-room orientation, choice and explicit imagination. Keep the clients wish rather than impose a need to confront.
 - dp_marker-recognition-chairwork_case-marcus_09 (pending): Make stopping requests for help concrete and avoid labeling the person needy; preserve the clients actual need and no pushed answer.
-- dp_alliance-repair_case-sara_12 (pending): Does the therapist check possible quiet compliance without treating a rupture as established or pushing ahead with the task?
+- dp_alliance-repair_case-sara_03 (pending): Make needy and scanning a face natural Norwegian while preserving anticipated burden, not an established judgment or actual lack of capacity in therapy.
+- dp_alliance-repair_case-sara_04 (pending): Make flattening an experience idiomatic without changing the clients own distinction among grief, anger, humiliation, missing and feeling foolish.
+- dp_alliance-repair_case-sara_06 (pending): Acknowledge the reported pressure to move on without prescribing grief as the whole experience. Keep the option to set the dating question aside.
+- dp_alliance-repair_case-sara_08 (pending): Make staying with a relational event natural rather than a literal stay-with calque; do not confirm actual therapist disappointment.
+- dp_alliance-repair_case-sara_10 (pending): Looking down at notes does not establish active note-taking. Preserve the repeated pattern and offer a concrete adjustment without inventing writing at that moment.
+- dp_alliance-repair_case-sara_11 (pending): Render nosy as intrusive curiosity in the clients objection to a label, not merely ordinary curiosity.
+- dp_alliance-repair_case-sara_12 (pending): Clarify quieter delivery. Preserve the tentative check; compliance or reduced speech alone does not prove a rupture.
+- dp_alliance-repair_case-michael_01 (pending): Make hearing the clients own words plain in both languages rather than putting words on the person. Retain the reported impact and no assertion of actual weakness.
+- dp_alliance-repair_case-michael_02 (pending): Handle consequences is about ability to respond, not merely tolerating them. Keep the honest competence-and-fit discussion without invented qualifications or guarantees.
+- dp_alliance-repair_case-michael_03 (pending): Use ordinary wording for pausing; preserve stopped hearing as losing access to the therapists words rather than intentionally refusing to listen.
+- dp_alliance-repair_case-michael_06 (pending): Not challenging is not necessarily silence. Own the actual reported behavior, receive the question about fear, and offer honest transparency and clear pause limits without inventing an earlier silence.
+- dp_alliance-repair_case-michael_07 (pending): Do not presuppose withheld information beyond the reported shame/judgment. Leave room to describe the relational impact before further discussion of drinking.
+- dp_alliance-repair_case-michael_09 (pending): Keep one sharp edge being enough to lose contact rather than narrow it to an established emotional category or actual departure.
+- dp_alliance-repair_case-michael_10 (pending): Make keeping ones ground about agency rather than literal footing. Retain the option to decline a pause.
+- dp_alliance-repair_case-michael_12 (pending): Preserve harm and responsibility rather than only a subjective hurt feeling, alongside the reported attempt at repair. Do not make an apology proof that the harm is repaired.
+- dp_alliance-repair_case-jason_01 (pending): Make freezing and doing therapy wrong ordinary Norwegian; keep the non-demanding invitation and time to find words.
+- dp_alliance-repair_case-jason_03 (pending): ER is the emergency department; legevakt is not the same service. Preserve the reported earlier panic and the right to stop body questions now.
+- dp_alliance-repair_case-jason_04 (pending): Make spotlight imagery natural without changing the clients statement that even a kind gaze can feel pressuring.
+- dp_alliance-repair_case-jason_06 (pending): Preserve the therapists actual seemed-calm wording rather than turn it into an asserted internal-state judgment. Still own the mismatch and check rather than infer from quiet.
+- dp_alliance-repair_case-jason_09 (pending): Own the actual request and reported effect without inventing a belief that connection must always involve eye contact. Offer room for the clients preferred gaze.
+- dp_alliance-repair_case-jason_10 (pending): Make heard judgment idiomatic and preserve probably as uncertainty rather than certainty about therapist intent.
+- dp_alliance-repair_case-jason_12 (pending): Match freedom from giving an answer to keep the therapist pleased without implying the therapist is actually disappointed by an honest answer.
+- dp_alliance-repair_case-laura_01 (pending): Make exposure, a small piece and the opening-door image natural Norwegian; preserve how much was offered and freedom to stop the topic.
+- dp_alliance-repair_case-laura_02 (pending): Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed.
+- dp_alliance-repair_case-laura_03 (pending): Make emotional shutdown and the age/understanding question clear, without inventing therapist incompetence or asking the client to diagnose the therapists limitations.
+- dp_alliance-repair_case-laura_06 (pending): Preserve the ongoing body reaction rather than change it to the thing the body reacts to. Do not guarantee current safety or impose a particular feeling.
+- dp_alliance-repair_case-laura_07 (pending): Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed. The immediate client statement describes an imagining suggestion, not a confirmed chair setup. Own its reported impact and leave that suggestion aside before agreeing on any task.
+- dp_alliance-repair_case-laura_08 (pending): Make the topic shift and what was passed over natural Norwegian, not literal movement toward childhood or past an object.
+- dp_alliance-repair_case-laura_09 (pending): Clarify that the first inquiry is about the relational impact, not an ambiguous it or an immediate return to alcohol assessment.
+- dp_alliance-repair_case-laura_11 (pending): Preserve guarded rather than merely expectant delivery; retain accepting the actual experience without requiring a deeper answer.
+- dp_alliance-repair_case-carlos_02 (pending): Preserve probably as uncertainty about the therapists intention. Keep regulation distinct from a requirement to hide anger or agree.
+- dp_alliance-repair_case-carlos_03 (pending): A flinch does not by itself establish the childs fear. Take the reported event seriously without removing responsibility or confirming an unreported internal state.
+- dp_alliance-repair_case-carlos_04 (pending): Make adding to reported shame idiomatic. Retain self-regulation and clear boundaries rather than a promise never to react or flinch.
+- dp_alliance-repair_case-carlos_06 (pending): Make relational repair and facing what happened ordinary Norwegian without implying that apology guarantees repair or removing responsibility.
+- dp_alliance-repair_case-carlos_07 (pending): Keep wanting to escape as the clients impression, not an established therapist intention; preserve direct discussion of actual safety concerns.
+- dp_alliance-repair_case-carlos_08 (pending): Bringing up drinking need not have been a question. Acknowledge the actual reported communication without inventing a series of questions, and hear its impact first. Make having the case built idiomatic without implying an actual legal case. Preserve the clients feeling of being on trial.
+- dp_alliance-repair_case-carlos_10 (pending): Keep where-I-come-from broad enough to include family/background, not only a physical place. Make pathology ordinary without inventing a diagnosis.
+- dp_alliance-repair_case-carlos_12 (pending): Make giving attention to the daughters explicitly reported fear and keeping her safety central concrete in Norwegian. Do not treat effort or the therapists praise as resolving the harm.
+- dp_alliance-repair_case-nina_02 (pending): His side concerns his perspective rather than a spatial side or assigned share of chores. Preserve the clients feeling that her view disappears.
+- dp_alliance-repair_case-nina_03 (pending): Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Do not presuppose withheld information from a concern about a tired expression; invite the reported relational experience without asserting actual boredom.
+- dp_alliance-repair_case-nina_06 (pending): Make the blank-place image idiomatic without forcing a hidden wish or requiring a ready answer.
+- dp_alliance-repair_case-nina_07 (pending): Preserve the ongoing evening demands rather than narrowing them to one particular night. Make the kitchen/family/messages image understandable in Norwegian.
+- dp_alliance-repair_case-nina_08 (pending): Retain bitterhet as a valid contextual rendering of resentment, with bitter/slem as the clients feared character judgment. This item specifically trains receiving an objection to the therapists label; substituting a gentler label would change the task. Preserve the freedom not to accept the therapists word for the feeling. Prior language concern resolved editorially by close comparison, not by an obligatory rewrite.
+- dp_alliance-repair_case-nina_09 (pending): Make pausing with the experience natural, and retain receiving the missed-apology impact before treating it as another pattern to work on.
+- dp_alliance-repair_case-nina_10 (pending): Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Preserve considering the children first rather than imply every decision must be passed through them for approval.
+- dp_alliance-repair_case-nina_11 (pending): Make the therapist the speaker who owns using the phrase, rather than let an abstract phrase perform the act of seeing or missing the client. Preserve receiving the impact before broader identity exploration.
+- dp_alliance-repair_case-aisha_01 (pending): Preserve did-too-much as a thought about what she did, not an established identity as too much. Keep response/availability limits and support explicit.
+- dp_alliance-repair_case-aisha_02 (pending): Make dropped and there-has-to-be-a-clock idiomatic, preserving the clients experience of lost connection without treating the agreed ending time as a boundary violation.
+- dp_alliance-repair_case-aisha_04 (pending): Preserve probably as uncertainty about email arrangements; do not invent an agreement to reply overnight.
+- dp_alliance-repair_case-aisha_06 (pending): Make the observed widening of eyes natural. Keep responsibility for the therapists reaction and the urgent current injury/urge check in both examples.
+- dp_alliance-repair_case-aisha_07 (pending): Make what-version-is-recorded and clinical file natural Norwegian; preserve the clients uncertainty rather than claim an actual inaccurate record.
+- dp_alliance-repair_case-aisha_08 (pending): Make adding a session ordinary scheduling language; retain the no, professional limits and realistic support plan.
+- dp_alliance-repair_case-aisha_12 (pending): Make giving the holiday concern time and negotiating arrangements natural, without promising unlimited contact or changing the agreed time.
+- dp_alliance-repair_case-david_07 (pending): Make could-not-tell idiomatic while preserving uncertainty about relevance versus a compelled confession, and the right to pause detail questions.
+- dp_alliance-repair_case-david_09 (pending): Mess at home concerns relational difficulty rather than physical untidiness; retain the clients polished-version image and request not to be misunderstood.
+- dp_alliance-repair_case-david_11 (pending): Own using the dismissive label directly, rather than attribute the action to an abstract label. Keep willingness and room to consider whether continuing is worthwhile. Clarify the controlled/ stern stage direction while preserving the clients criticism of intellectualising as a label.
+- dp_alliance-repair_case-david_12 (pending): Make emotionally touched explicit rather than risk reading it as physical touch. Preserve the clients concern about professional terms without depicting genuine therapist feeling itself as a boundary violation.
+- dp_alliance-repair_case-marcus_01 (pending): Make nothing-was-already-the-edge understandable as the reported limit, not literal geography. Preserve stopping the search for another feeling rather than reinterpret no feeling as concealed pain.
+- dp_alliance-repair_case-marcus_02 (pending): Preserve probably rather than establish the therapists actual intention; keep the bodily impact, distance and agreement.
+- dp_alliance-repair_case-marcus_04 (pending): Giving up the room concerns orientation, not literally handing over a room. Do not imply he actually closed his eyes when he only reports being asked. Own the actual request and reported alert response rather than assume he closed his eyes or lost orientation. Leave stopping available instead of requiring immediate continuation with eyes open.
+- dp_alliance-repair_case-marcus_06 (pending): Keep uncertainty about the therapists expression and make minimising the account of violence clear; do not imply the client is responsible for regulating the therapist.
+- dp_alliance-repair_case-marcus_07 (pending): Respect the actual no without implying it was unclear or had to be stronger. Retain stopping the topic now.
+- dp_alliance-repair_case-marcus_08 (pending): The report does not establish whether seating was previously discussed. Own the actual position and reported impact without inventing a missed seating check. Offer a concrete change and clear route out.
+- dp_alliance-repair_case-marcus_09 (pending): Make too-clean reassurance natural Norwegian while preserving the clients objection; keep the response from deciding how safe the room feels to him.
+- dp_alliance-repair_case-marcus_10 (pending): Make hearing his current life idiomatic and avoid adding a count of foster homes; preserve asking before returning to the history.
+- dp_alliance-repair_case-marcus_11 (pending): Asking whether a memory is clearer is not necessarily asking for more detail. Own the actual reported response and hear the adverse impact before deciding on further work; do not repeat it now.
+- dp_alliance-repair_case-marcus_12 (pending): Preserve guarded delivery and make positive spin ordinary client-facing Norwegian. Do not require a positive account of coming home.
 - dp_empathic-refocusing_case-sara_03 (pending): Do not amplify how much she wanted it or prescribe a later shared explanation of his reasons. Independent clinical approval remains pending.
 - dp_empathic-refocusing_case-sara_05 (pending): Do not endorse just a date as objective minimization, equate a forgotten date with forgetting her, or require comparison to stop first. Independent clinical approval remains pending.
 - dp_empathic-refocusing_case-sara_07 (pending): The delivery cue does not establish the exact word where the voice softened; preserve a real choice of topic without an unqualified expertise promise. Independent clinical approval remains pending.

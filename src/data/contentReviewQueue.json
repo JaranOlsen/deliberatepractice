@@ -1,6 +1,86 @@
 [
   {
     "priority": "critical",
+    "id": "dp_alliance-repair_case-carlos_08",
+    "skillId": "alliance-repair",
+    "caseId": "case-carlos",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_alliance-repair_case-david_07",
+    "skillId": "alliance-repair",
+    "caseId": "case-david",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "sexual_boundary"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_alliance-repair_case-laura_09",
+    "skillId": "alliance-repair",
+    "caseId": "case-laura",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_alliance-repair_case-marcus_06",
+    "skillId": "alliance-repair",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "violence"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_alliance-repair_case-marcus_07",
+    "skillId": "alliance-repair",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_alliance-repair_case-marcus_10",
+    "skillId": "alliance-repair",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_alliance-repair_case-marcus_11",
+    "skillId": "alliance-repair",
+    "caseId": "case-marcus",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "trauma"
+    ]
+  },
+  {
+    "priority": "critical",
+    "id": "dp_alliance-repair_case-michael_07",
+    "skillId": "alliance-repair",
+    "caseId": "case-michael",
+    "reason": "high_risk_review_required",
+    "riskFlags": [
+      "substance_use"
+    ]
+  },
+  {
+    "priority": "critical",
     "id": "dp_consolidating-emotional-change_case-carlos_02",
     "skillId": "consolidating-emotional-change",
     "caseId": "case-carlos",
