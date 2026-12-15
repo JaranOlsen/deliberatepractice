@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-15-v39",
+  "revision": "2026-12-15-v40",
   "title": "Aisha · Kontakt og en avslutning",
   "orientation": "Øyeblikk uten akutt fare om å ønske kontakt og møte en avgrenset avslutning. Ingen løfter om konstant tilgjengelighet eller mer deling kreves. Bruk ferdigheten som vises, gi tilbakemelding og prøv igjen. Hver scene er et nytt øyeblikk, ikke et svar på akkurat dine ord.",
   "scenes": [
@@ -116,9 +116,9 @@
         "legacy_matrix_item"
       ],
       "bridge": "Aisha husker hvordan det kjentes å avslutte en tidligere time.",
-      "prompt": "Anerkjenn virkningen og planlegg sammen en avslutning innenfor den avtalte tiden.",
+      "prompt": "Ta imot hvordan avslutningen kjentes, og tilby én mulig justering innenfor den avtalte tiden.",
       "text": "[Desperat] Da timen sluttet presis, føltes det som om du plutselig lot meg stå alene. Jeg vet at vi må passe tiden, men måten det skjedde på fikk det til å kjennes som om kontakten forsvant i samme sekund som timen var over.",
-      "suggestion": "Da vi avsluttet, kjente du at kontakten forsvant. Jeg beklager at avslutningen kjentes så brå. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen tidligere, så det ikke bare er klokka som stopper oss. Kan vi sette av tid til å høre hvordan du har det, og bli enige om hvilken støtte som er tilgjengelig frem til vi møtes igjen?"
+      "suggestion": "Da vi avsluttet, kjente du at kontakten mellom oss forsvant. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen sammen med deg tidligere. Jeg vil høre hva som var vanskeligst ved måten vi avsluttet på."
     },
     {
       "id": "mastery_aisha_09",

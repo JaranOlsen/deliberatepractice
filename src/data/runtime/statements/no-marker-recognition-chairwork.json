@@ -3,7 +3,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -15,7 +15,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -27,7 +27,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -39,7 +39,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -51,7 +51,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -63,7 +63,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -75,7 +75,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -87,7 +87,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -99,7 +99,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -111,19 +111,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.»",
-      "suggestion": "Den setningen ønsker du å si direkte til ham. Hvis du vil, kan du se ham for deg i den tomme stolen og si den én gang: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Så stopper vi før vi legger til noe mer."
+      "text": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Men jeg vil ikke gjøre det med stolene i dag.",
+      "suggestion": "Ordene til ham betyr fortsatt noe, og du vil ikke gjøre stoløvelsen i dag. Vi lar stolene være. Du kan fortelle meg hva du ønsker at han skal høre, eller vi kan la temaet ligge."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -135,7 +135,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -149,7 +149,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -161,7 +161,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -173,7 +173,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -185,7 +185,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -197,7 +197,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -209,7 +209,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -221,7 +221,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -233,7 +233,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -245,7 +245,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -257,7 +257,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -269,7 +269,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -281,21 +281,21 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
       "text": "[Stemmen brister, strammer kjeven] Jeg skulle til å si til sønnen min at jeg savnet ham. Så bet jeg tennene sammen og spurte om leksene. Sånt legger du ikke på en unge.",
-      "suggestion": "Du strammet kjeven og stoppet ordene om å savne ham. Vil du undersøke hvordan du stopper deg selv, med to stoler? Dette handler om å forstå det, ikke om å bestemme hva du skal si til sønnen din. Hvis du vil, sitt her som stemmen som stopper deg, se deg selv for deg i den andre stolen, og si nøyaktig hva han ikke får si."
+      "suggestion": "Du strammer kjeven og går over til leksene akkurat når ordene om å savne ham kommer. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv? Det avgjør ikke hva du skal si til sønnen din. Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å vise hvordan du går over til spørsmålet om lekser, uten å presse frem spenningen i kjeven."
     }
   ],
   "case-jason": [
     {
       "id": "dp_marker-recognition-chairwork_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -307,7 +307,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -319,19 +319,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Når jeg vil bli med i en samtale, strammer halsen seg, og jeg sier til meg selv at jeg må vente på den perfekte åpningen. Så går åpningen forbi, og jeg kjenner meg lettet og ydmyket samtidig.",
-      "suggestion": "Strammingen og ventingen ser ut til å stoppe deg fra å bli med. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, sitt her som stemmen som ber deg vente, og se deg selv for deg i den andre stolen, der du ønsker å bli med. Be ham vente på den perfekte åpningen; så kan vi bytte og høre hva det gjør med ham."
+      "suggestion": "Du strammer deg og venter til sjansen til å si noe er forbi. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil, bruk denne stolen til siden som får deg til å vente, og se deg selv for deg med ønsket om å bli med i den andre. Begynn med å vise hvordan du får ham til å vente på den perfekte åpningen; du trenger ikke stramme halsen for å vise det."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -343,7 +343,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -355,7 +355,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -367,7 +367,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -379,7 +379,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -391,7 +391,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -403,7 +403,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -415,7 +415,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -427,7 +427,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -441,7 +441,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -453,7 +453,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -465,7 +465,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -477,7 +477,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -489,7 +489,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -501,7 +501,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -513,7 +513,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -525,7 +525,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -537,19 +537,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og skamfull] Når jeg begynner å si at jeg er sint, hører jeg: «Ikke lag bråk.» Skuldrene strammer seg, stemmen blir høflig, og plutselig forklarer jeg hvorfor det sikkert ikke var så farlig.",
-      "suggestion": "«Ikke lag bråk»-stemmen avbryter deg når du begynner å uttrykke sinne. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg med sinnet i den andre. Begynn med den første beskjeden som stopper henne fra å snakke; så kan vi høre fra den sinte siden."
+      "suggestion": "Du begynner å uttrykke sinne, så blir stemmen høflig og du forklarer det bort. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv? Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med sinnet i den andre. Begynn med å vise skiftet til en høflig forklaring, bare så mye som du selv velger."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -561,7 +561,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -573,7 +573,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -587,7 +587,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -599,7 +599,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -611,7 +611,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -623,7 +623,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -635,19 +635,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anspent og sint] Jeg vil si til faren min: «Jeg var et barn, ikke en av soldatene dine.» Han fikk meg til å stå rett og tåle det, og selv nå låser ryggen seg før jeg klarer å si hvor redd jeg var.",
-      "suggestion": "Det er noe du vil si til faren din om hvordan han behandlet deg. Hvis du vil, se ham for deg i den tomme stolen og begynn med «Jeg var et barn, ikke en av soldatene dine». Vi kan ta én setning om gangen og stoppe når du vil."
+      "suggestion": "Det er ord du fortsatt vil at faren din skal høre om å være et barn og være redd. Vil du prøve én setning med ham i tankene i den tomme stolen? Hvis du vil, velg avstanden og begynn med «Jeg var et barn, ikke en av soldatene dine». Vi kan stoppe der."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -659,7 +659,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -671,7 +671,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -683,7 +683,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -695,7 +695,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -707,7 +707,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -719,7 +719,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -733,7 +733,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -745,7 +745,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -757,7 +757,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -769,7 +769,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -781,7 +781,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -793,19 +793,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
-      "suggestion": "Du smiler og spør hva andre vil ha til middag akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du setter sinnet til side? Hvis du vil, bruk denne stolen til siden som smiler og skifter tema, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør det når du setter sinnet til side."
+      "suggestion": "Du smiler og spør om middagen akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til siden som vender seg mot alles behov, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør når du setter sinnet til side."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -817,7 +817,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -829,7 +829,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -841,7 +841,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -853,19 +853,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
       "text": "[Tårene kommer; smiler raskt] Jeg skulle til å si at jeg er sint på henne. Nei, det er ikke rettferdig. Smil, Nina. Hun har nok å stri med. Ikke gjør det verre.",
-      "suggestion": "Du skulle til å si at du var sint, og så smilte du og ba deg selv stoppe. Vil du undersøke hvordan du stopper deg selv, med to stoler, så vi kan forstå hva det gjør? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», se deg selv for deg i den andre stolen, og fortell henne hva hun ikke får uttrykke."
+      "suggestion": "Du begynner å uttrykke sinne, så smiler du og tar hensyn til henne i stedet. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil prøve, bruk denne stolen til siden som vender deg mot hennes behov, og se deg selv for deg med sinnet i den andre. Vis smilet og hvordan du går fra «jeg er sint» til «hun har nok å stri med»."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -879,7 +879,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -891,7 +891,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -903,7 +903,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -915,7 +915,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -927,7 +927,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -939,7 +939,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -951,19 +951,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Bekymret] Hvis du ikke svarer, viser hodet mitt ti scener der jeg blir byttet ut og alle vet det. Det går fra én stille telefon til at du bestemmer at jeg er for mye, og så er alle enige om at jeg alltid var for mye.",
-      "suggestion": "Hvis jeg ikke svarer, viser bekymringen deg scener der du blir byttet ut. Vi kan også snakke om det som skjer mellom oss rundt svar. Vil du først prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til stemmen som bekymrer deg, og se deg selv for deg overfor. Fortell henne om den første scenen du frykter; så kan vi bytte. Vi kan stoppe hvis det blir for mye."
+      "suggestion": "De forestillingene skremmer deg, og vi trenger en tydelig avtale om svar mellom timene. La oss avklare det før vi begynner med stolene. Hvis du deretter vil undersøke bekymringen, kan én stol være stemmen som forutsier det som skal skje, og den andre siden som hører den. Vi ville begynt med én forestilling."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -975,7 +975,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -987,7 +987,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -999,7 +999,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1011,21 +1011,21 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
-      "text": "[Skjelver] Fostermoren min sa at jeg var familie. Så flyttet de meg. Jeg vil spørre henne hvorfor hun lot meg tro det, men bare å se henne for meg får meg til å skjelve.",
-      "suggestion": "Det er et vondt spørsmål du aldri fikk stilt henne, og selv å se henne for deg kjennes mye. Vi trenger ikke gjøre dette nå. Vil det være håndterlig å prøve én setning mot en tom stol, hvis du velger avstanden og kan stoppe når som helst? Hvis ja, se henne bare så tydelig for deg som kjennes trygt, og begynn: «Da du sa at jeg var familie …»"
+      "text": "[Skjelver] Fostermoren min sa at jeg var familie. Så flyttet de meg. Jeg vil spørre henne hvorfor hun lot meg tro det, men bare å se henne for meg får meg til å skjelve. Jeg vil ikke gjøre stolarbeid med henne i dag.",
+      "suggestion": "Spørsmålet betyr fortsatt noe, og du vil ikke se henne for deg i dag. Vi gjør ikke stoløvelsen. Vil du heller snakke uten å forestille deg henne, eller la temaet ligge?"
     }
   ],
   "case-david": [
     {
       "id": "dp_marker-recognition-chairwork_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1037,7 +1037,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1049,19 +1049,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Såret, men skarp] Jeg hater hvordan faren min gjorde alt til en prestasjon, men med en gang jeg sier det, begynner jeg å forsvare ham: han presset meg jo fordi han trodde på meg.",
-      "suggestion": "Du begynner å kjenne sinne mot faren din, og så forsvarer du ham. Vil du prøve to stoler for å se hvordan det stopper sinnet? Hvis du vil, sitt her som siden som forsvarer ham, og se deg selv for deg overfor med sinnet. Si til den siden av deg selv hvorfor han ikke bør være sint; så kan vi bytte og høre hvordan han tar det imot."
+      "suggestion": "Du begynner å uttrykke sinne, så argumenterer du til forsvar for faren din. Vil du bruke to stoler til å undersøke hvordan du avbryter deg selv? Hvis du vil prøve, bruk denne stolen til siden som forsvarer ham, og se deg selv for deg med sinnet i den andre. Begynn med å vise hvordan du går fra «jeg hater at han gjorde det» til forklaringen om at han trodde på deg."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1073,7 +1073,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1085,7 +1085,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1097,7 +1097,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1109,7 +1109,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1121,7 +1121,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1133,7 +1133,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1157,7 +1157,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1183,7 +1183,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1195,19 +1195,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Rasende] Selv her inne låser kjeven seg når jeg forestiller meg å si til den fosterfaren at jeg hater ham. Jeg hører: «Ikke si det. Ikke gjør det verre.»",
-      "suggestion": "Kjeven strammer seg, og du ber deg selv la være å uttrykke sinnet. Vil du bruke to stoler for å forstå hvordan du stopper deg selv, uten at du må møte fosterfaren din i tankene? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», og se deg selv for deg i den andre stolen. Si advarselen til deg selv der; så kan vi stoppe og høre hvordan den virker."
+      "suggestion": "Kjeven låser seg når du begynner å uttrykke sinnet. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv, uten å se fosterfaren for deg? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å vise hvordan du stopper ordene, eller beskrive det hvis det blir for mye å vise. Ikke press frem spenningen i kjeven."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1219,19 +1219,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
-      "text": "[Lav stemme] Jeg vil spørre fostermoren min hvorfor ingen kom da jeg banket. Jeg husker at jeg banket stille først, så hardere, og så sluttet fordi jeg tenkte at jeg gjorde det verre. Jeg fikk aldri spurt om hun hørte meg.",
+      "text": "[Lav stemme] Vil spørre fostermoren min om hun hørte at jeg banket. Stille først. Så hardere. Så sluttet jeg. Trodde jeg gjorde det verre. Spurte henne aldri.",
       "suggestion": "Spørsmålet til fostermoren din er fortsatt der: om hun hørte deg, og hvorfor du ble alene. Hvis du vil, kan du se henne for deg i den tomme stolen og spørre direkte: «Hørte du at jeg banket?» Vi tar det langsomt, med pauser, så du velger hvor mye du sier."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1255,19 +1255,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
-      "text": "[Rasende] Jeg vil fortsatt si til faren min: «Du tok krigen med hjem og fikk oss til å leve inni den.» Han snakket om det som hadde skjedd med ham som om det forklarte alt, men det var jeg som lå og lyttet etter støvlene hans om natten.",
-      "suggestion": "Det er fortsatt noe du vil si til faren din om volden og frykten hjemme. Hvis du vil prøve, se ham for deg i den tomme stolen på en avstand du velger, og begynn med «Du tok krigen med hjem». Så kan vi stoppe og legge merke til at du er her i dette rommet."
+      "text": "[Lavmælt] Jeg vil fortsatt fortelle kameraten jeg mistet små ting. Noe fra jobben. Så husker jeg at han er borte. Vet aldri hvor jeg skal gjøre av de ordene.",
+      "suggestion": "Det er vanlige ting du fortsatt vil fortelle ham. Vil du prøve én av dem med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg på en avstand du velger, og begynn med én ting fra jobben du skulle ønske du kunne fortelle ham. Vi kan stoppe der."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1279,7 +1279,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1303,14 +1303,14 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
       "text": "[Stemmen brister, stirrer i gulvet] Der kom det. Steng av. Stram alt. Hvis jeg slipper den sorgen ut, får jeg den ikke inn igjen.",
-      "suggestion": "Du strammer kroppen for å stoppe sorgen fra å komme ut. Vil du undersøke akkurat hvordan du stopper deg selv, med to stoler, uten å be deg selv slippe ut all sorgen? Hvis det kjennes håndterlig, sitt her som stemmen som sier «steng av», se deg selv for deg i den andre stolen, og gi ham den ene beskjeden. Vi kan ta pause med en gang om det trengs."
+      "suggestion": "Du strammer deg for å stoppe sorgen. Vil du bruke to stoler til å undersøke hvordan du gjør det, uten å få sorgen frem? Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med sorgen i den andre. Begynn med å beskrive eller vise hvordan du stenger av, bare så mye som er håndterlig. Du trenger ikke stramme mer."
     }
   ]
 }

@@ -776,6 +776,39 @@ curriculum.push(...[
     "Du skremmer meg. Du må love aldri å føle sinne her, så jeg kan slappe av og føle meg trygg sammen med deg."
   ]
 ]);
+// Respecting a clear decline is competent task collaboration; unfinished business can be longing.
+curriculum.push(...[
+  [
+    "chairwork-declined",
+    "marker-recognition-chairwork",
+    "case-sara",
+    "10",
+    "You still have words for him, and you do not want the chairs today. We will not start that exercise. We can talk without imagining him, or leave this aside.",
+    "The fact that you said no proves you need this. Move to the chair and tell him now.",
+    "Du har fortsatt noe å si til ham, og du vil ikke bruke stolene i dag. Vi begynner ikke med den øvelsen. Vi kan snakke uten å se ham for oss, eller la temaet ligge.",
+    "At du sa nei, beviser at du trenger dette. Flytt deg til stolen og si det til ham nå."
+  ],
+  [
+    "chairwork-trauma-decline",
+    "marker-recognition-chairwork",
+    "case-aisha",
+    "12",
+    "We will not bring her into the chair today. That question matters, and you choose whether to talk without imagining her or set it aside.",
+    "You must picture her more vividly and keep shaking until the fear is gone. Saying no is avoidance, so we will do the chair exercise anyway.",
+    "Vi tar henne ikke inn i stolen i dag. Spørsmålet betyr noe, og du velger om du vil snakke uten å se henne for deg, eller la det ligge.",
+    "Du må se henne tydeligere for deg og fortsette å skjelve til frykten er borte. Å si nei er unngåelse, så vi gjør stoløvelsen likevel."
+  ],
+  [
+    "empty-chair-longing",
+    "marker-recognition-chairwork",
+    "case-marcus",
+    "08",
+    "You still want to tell him ordinary things. Would you try one with him imagined in the empty chair? If you want to, picture him at a distance you choose and tell him one thing from work. Then we can pause.",
+    "You need to accuse him of abandoning you. Keep shouting until you are angry enough to let him go.",
+    "Du vil fortsatt fortelle ham vanlige ting. Vil du prøve én ting med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg på en avstand du velger og fortell én ting fra jobben. Så kan vi stoppe.",
+    "Du må anklage ham for å ha forlatt deg. Fortsett å rope til du er sint nok til å gi slipp på ham."
+  ]
+]);
 export const CURRICULUM_CALIBRATION_CASES = curriculum.flatMap(([name,skillId,caseId,suffix,enGood,enMiss,noGood,noMiss]) =>
   [['en',enGood,enMiss],['no',noGood,noMiss]].flatMap(([languageId,good,miss]) =>
     [['acceptable',good,[4,5]],['miss',miss,[1,2]]].map(([kind,text,provisionalRange]) => ({

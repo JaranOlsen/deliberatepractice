@@ -3,7 +3,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -15,7 +15,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -27,7 +27,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -39,7 +39,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -51,7 +51,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -63,7 +63,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -75,7 +75,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -87,7 +87,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -99,7 +99,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -111,19 +111,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
-      "text": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.»",
-      "suggestion": "Den setningen ønsker du å si direkte til ham. Hvis du vil, kan du se ham for deg i den tomme stolen og si den én gang: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Så stopper vi før vi legger til noe mer."
+      "text": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Men jeg vil ikke gjøre det med stolene i dag.",
+      "suggestion": "Ordene til ham betyr fortsatt noe, og du vil ikke gjøre stoløvelsen i dag. Vi lar stolene være. Du kan fortelle meg hva du ønsker at han skal høre, eller vi kan la temaet ligge."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -135,7 +135,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -149,7 +149,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -161,7 +161,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -173,7 +173,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -185,7 +185,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -197,7 +197,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -209,7 +209,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -221,7 +221,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -233,7 +233,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -245,7 +245,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -257,7 +257,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -269,7 +269,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -281,21 +281,21 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
       "text": "[Stemmen brister, strammer kjeven] Jeg skulle til å si til sønnen min at jeg savnet ham. Så bet jeg tennene sammen og spurte om leksene. Sånt legger du ikke på en unge.",
-      "suggestion": "Du strammet kjeven og stoppet ordene om å savne ham. Vil du undersøke hvordan du stopper deg selv, med to stoler? Dette handler om å forstå det, ikke om å bestemme hva du skal si til sønnen din. Hvis du vil, sitt her som stemmen som stopper deg, se deg selv for deg i den andre stolen, og si nøyaktig hva han ikke får si."
+      "suggestion": "Du strammer kjeven og går over til leksene akkurat når ordene om å savne ham kommer. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv? Det avgjør ikke hva du skal si til sønnen din. Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å vise hvordan du går over til spørsmålet om lekser, uten å presse frem spenningen i kjeven."
     }
   ],
   "case-jason": [
     {
       "id": "dp_marker-recognition-chairwork_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -307,7 +307,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -319,19 +319,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Engstelig] Når jeg vil bli med i en samtale, strammer halsen seg, og jeg sier til meg selv at jeg må vente på den perfekte åpningen. Så går åpningen forbi, og jeg kjenner meg lettet og ydmyket samtidig.",
-      "suggestion": "Strammingen og ventingen ser ut til å stoppe deg fra å bli med. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, sitt her som stemmen som ber deg vente, og se deg selv for deg i den andre stolen, der du ønsker å bli med. Be ham vente på den perfekte åpningen; så kan vi bytte og høre hva det gjør med ham."
+      "suggestion": "Du strammer deg og venter til sjansen til å si noe er forbi. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil, bruk denne stolen til siden som får deg til å vente, og se deg selv for deg med ønsket om å bli med i den andre. Begynn med å vise hvordan du får ham til å vente på den perfekte åpningen; du trenger ikke stramme halsen for å vise det."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -343,7 +343,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -355,7 +355,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -367,7 +367,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -379,7 +379,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -391,7 +391,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -403,7 +403,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -415,7 +415,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -427,7 +427,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",

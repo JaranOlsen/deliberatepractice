@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:42:22.464Z",
-  "revision": "2026-12-15-v39",
+  "generatedAt": "2026-12-15T12:30:23.901Z",
+  "revision": "2026-12-15-v40",
   "instructions": [
     "Use the blind labels only; do not consult the answer key until the reviewer has committed a guess.",
     "Judge case identity from voice, pacing, defensive style, symptom language, and relational stance.",
@@ -1116,11 +1116,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Torn] When anger rises, I smile and ask what everyone wants for dinner. It happens so fast that I barely notice the anger until later, when I am wiping the counter too hard and imagining what I wish I had said.",
-            "response": "You smile and turn to dinner just as anger appears. Would you try two chairs to see how that stops the anger? If you want to, use this chair for the side turning to everyone's needs and picture yourself with the anger opposite. Show the smile and the dinner question, or tell her to put her anger aside. Then we can hear how she receives that."
+            "response": "You smile and ask about dinner just as anger appears. Would you try two chairs to explore that stopping? If you want to, use this chair for the side turning to everyone’s needs and picture yourself with the anger in the other. Begin by showing the smile and asking the dinner question as you do when you put the anger aside."
           },
           "no": {
             "statement": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
-            "response": "Du smiler og spør hva andre vil ha til middag akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du setter sinnet til side? Hvis du vil, bruk denne stolen til siden som smiler og skifter tema, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør det når du setter sinnet til side."
+            "response": "Du smiler og spør om middagen akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til siden som vender seg mot alles behov, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør når du setter sinnet til side."
           }
         }
       ]
@@ -1262,11 +1262,11 @@
           "riskFlags": [],
           "en": {
             "statement": "[Defensive] Sometimes it feels like you hear respect as just ego, like you do not get what it meant where I grew up.",
-            "response": "I hear that I have made your need for respect sound as though you only care about yourself. I am sorry. I want to understand what respect meant where you grew up before we decide what needs to change. What have I missed?"
+            "response": "You want me to take seriously what respect meant where you grew up. I want to understand that rather than reduce it to ego. What have I missed in how I have listened to you?"
           },
           "no": {
             "statement": "[Defensiv] Noen ganger kjennes det som om du hører «respekt» som bare ego, som om du ikke skjønner hva det betydde der jeg vokste opp.",
-            "response": "Jeg hører at jeg har fått behovet ditt for respekt til å høres ut som om du bare er opptatt av deg selv. Unnskyld. Jeg vil forstå hva respekt betydde der du vokste opp, før vi bestemmer hva som trenger å endres. Hva har jeg oversett?"
+            "response": "Du vil at jeg skal ta på alvor hva respekt betydde der du vokste opp. Jeg vil forstå det fremfor å redusere det til ego. Hva har jeg oversett i måten jeg har lyttet til deg på?"
           }
         }
       ]
