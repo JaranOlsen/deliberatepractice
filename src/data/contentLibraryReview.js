@@ -11502,7 +11502,10 @@ export const CONTENT_LIBRARY_REVIEW = {
     "reviewPass": "2026-12-15-awareness-disclosure-coherence",
     "reviewFocus": "Model legitimate privacy and a clear professional boundary without an obligatory statement about attractiveness or shame-inducing rejection. Independent clinical approval remains pending.",
     "languageReviewPass": "2026-12-15-awareness-disclosure-coherence",
-    "languageReviewFocus": "Model legitimate privacy and a clear professional boundary without an obligatory statement about attractiveness or shame-inducing rejection. Independent native-language and clinical approval remain pending."
+    "languageReviewFocus": "Model legitimate privacy and a clear professional boundary without an obligatory statement about attractiveness or shame-inducing rejection. Independent native-language and clinical approval remain pending.",
+    "riskFlags": [
+      "sexual_boundary"
+    ]
   },
   "dp_marker-recognition-chairwork_case-sara_01": {
     "reviewStatus": "pending",
