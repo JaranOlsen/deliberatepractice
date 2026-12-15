@@ -6,7 +6,7 @@
   "supportedLevels": [
     "hard"
   ],
-  "revision": "2026-12-15-v39",
+  "revision": "2026-12-15-v40",
   "title": "Aisha · Contact and an ending",
   "orientation": "Non-acute moments about wanting contact and facing a bounded ending. No promise of constant availability or deeper disclosure is required. Use the prompted skill, give feedback and retry. Each scene is another moment, not a response to your exact words.",
   "scenes": [
@@ -116,9 +116,9 @@
         "legacy_matrix_item"
       ],
       "bridge": "Aisha recalls how the ending of an earlier session felt.",
-      "prompt": "Acknowledge the impact and plan a bounded ending together.",
+      "prompt": "Receive how the ending felt and offer one feasible adjustment within the agreed time.",
       "text": "[Desperate] When the session ended exactly on time, it felt like you dropped me. I know there has to be a clock, but the way it happened made me feel like the connection disappeared the second the hour was over.",
-      "suggestion": "When we ended, you felt the connection disappear. I'm sorry the ending felt so abrupt. We need to keep the agreed time, and I can begin preparing the ending earlier so it isn't just the clock stopping us. Could we leave time to check how you are and agree on what support is available until we meet again?"
+      "suggestion": "When we ended, you felt our connection disappear. We need to keep the agreed time, and I can begin preparing the ending with you earlier. I want to hear what was hardest about how we ended."
     },
     {
       "id": "mastery_aisha_09",

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T08:42:22.463Z",
-  "revision": "2026-12-15-v39",
+  "generatedAt": "2026-12-15T12:30:23.899Z",
+  "revision": "2026-12-15-v40",
   "duplicateStatementCount": 0,
   "skillPurityWarningCount": 0,
-  "editorialReviewHintCount": 120,
-  "reviewQueueCount": 60,
+  "editorialReviewHintCount": 133,
+  "reviewQueueCount": 63,
   "duplicateStatements": [],
   "skillPurityWarnings": [],
   "editorialReviewHintNote": "Wording signals only; review the clinical intention and context before deciding whether an edit is needed.",
@@ -843,11 +843,102 @@
       "suggestion": "Not necessarily. We could explore its personal impact if wanted, or use the time for a practical need."
     },
     {
+      "id": "dp_alliance-repair_case-sara_09",
+      "skillId": "alliance-repair",
+      "caseId": "case-sara",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "You are worried that saying this is not helping would make me give up on you. I want us to be able to review what is and is not useful, including changing the approach. What feels least helpful so far?"
+    },
+    {
       "id": "dp_alliance-repair_case-sara_12",
       "skillId": "alliance-repair",
       "caseId": "case-sara",
       "rule": "alliance_repair_missing_ownership_or_receiving_language",
       "suggestion": "You became quieter just then, and I wonder how my suggestion landed. We do not have to begin it. I would like to hear what it was like for you."
+    },
+    {
+      "id": "dp_alliance-repair_case-michael_06",
+      "skillId": "alliance-repair",
+      "caseId": "case-michael",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "My silence left you unsure whether I was afraid of you. I want to hear what you needed from me then, and be clearer about my own response rather than leave you guessing."
+    },
+    {
+      "id": "dp_alliance-repair_case-jason_10",
+      "skillId": "alliance-repair",
+      "caseId": "case-jason",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "Your answers became shorter after my question about your body. I would like to check how that question was for you. We do not have to keep going with it."
+    },
+    {
+      "id": "dp_alliance-repair_case-laura_08",
+      "skillId": "alliance-repair",
+      "caseId": "case-laura",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "You want help getting through your shifts, and you are unsure whether going into childhood or feeling more is what you want here. Let’s agree on what you need from the work before choosing another exercise."
+    },
+    {
+      "id": "dp_alliance-repair_case-carlos_01",
+      "skillId": "alliance-repair",
+      "caseId": "case-carlos",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "You want me to take seriously what respect meant where you grew up. I want to understand that rather than reduce it to ego. What have I missed in how I have listened to you?"
+    },
+    {
+      "id": "dp_alliance-repair_case-carlos_07",
+      "skillId": "alliance-repair",
+      "caseId": "case-carlos",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "Being angry with me does not by itself mean therapy ends. We can talk about it. If there are threats or unsafe actions, I will address them directly. Let’s make those limits clear before you decide what to say."
+    },
+    {
+      "id": "dp_alliance-repair_case-nina_03",
+      "skillId": "alliance-repair",
+      "caseId": "case-nina",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "You value this hour and feel guilty about the cost, and you worry I will think you are not trying. I want us to review whether continuing, pausing or ending fits your situation, without you having to prove your effort to me."
+    },
+    {
+      "id": "dp_alliance-repair_case-nina_06",
+      "skillId": "alliance-repair",
+      "caseId": "case-nina",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "When I ask what you want, it feels as if you have to find the answer alone. We can stay with not knowing and explore it together; you do not need an answer ready for me."
+    },
+    {
+      "id": "dp_alliance-repair_case-aisha_02",
+      "skillId": "alliance-repair",
+      "caseId": "case-aisha",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "When we ended, you felt our connection disappear. We need to keep the agreed time, and I can begin preparing the ending with you earlier. I want to hear what was hardest about how we ended."
+    },
+    {
+      "id": "dp_alliance-repair_case-aisha_04",
+      "skillId": "alliance-repair",
+      "caseId": "case-aisha",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "It is hard to tell me you might want someone else because you are afraid of my reaction. You can question whether we should keep working together. I want to understand what is making you consider a change, without asking you to take care of me."
+    },
+    {
+      "id": "dp_alliance-repair_case-aisha_08",
+      "skillId": "alliance-repair",
+      "caseId": "case-aisha",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "I cannot add a session this week. My no left you feeling rejected, as if your need was too much for me. I want to hear about that before we decide what support might help until we meet again."
+    },
+    {
+      "id": "dp_alliance-repair_case-david_06",
+      "skillId": "alliance-repair",
+      "caseId": "case-david",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "You say I should carry on, and your answers became shorter after my challenge. I would like to check how it landed before going further. You can disagree with me or ask us to pause it."
+    },
+    {
+      "id": "dp_alliance-repair_case-marcus_10",
+      "skillId": "alliance-repair",
+      "caseId": "case-marcus",
+      "rule": "alliance_repair_missing_ownership_or_receiving_language",
+      "suggestion": "You are unsure whether coming back is worth the effort. I want to hear that without trying to talk you out of it. We can review what you need and whether to continue, pause or stop."
     }
   ]
 }

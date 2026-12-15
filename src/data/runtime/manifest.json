@@ -221,7 +221,7 @@
       "case-arne"
     ]
   },
-  "CONTENT_REVISION": "2026-12-15-v39",
+  "CONTENT_REVISION": "2026-12-15-v40",
   "CONTENT_UPDATED_AT": "2026-12-15",
   "FOCUSED_CONTENT_COMPATIBILITY": {},
   "EXERCISE_CATALOG": [
@@ -230,7 +230,7 @@
       "type": "mastery",
       "caseId": "case-sara",
       "difficulty": "easy",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "supportedLevels": [
         "easy"
       ],
@@ -265,7 +265,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -297,7 +297,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -329,7 +329,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Leo · Living the ordinary days",
         "no": "Leo · Å leve de vanlige dagene"
@@ -361,7 +361,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -393,7 +393,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -425,7 +425,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Mia · Help without taking over",
         "no": "Mia · Hjelp uten å ta over"
@@ -457,7 +457,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -489,7 +489,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -521,7 +521,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Nora · Work and belonging",
         "no": "Nora · Arbeid og tilhørighet"
@@ -553,7 +553,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Michael · Before the outburst",
         "no": "Michael · Før utbruddet"
@@ -585,7 +585,7 @@
       "supportedLevels": [
         "easy"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Jason · Room for a sentence",
         "no": "Jason · Rom for en setning"
@@ -617,7 +617,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Laura · Company at her pace",
         "no": "Laura · Selskap i hennes tempo"
@@ -649,7 +649,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Carlos · Respect without threat",
         "no": "Carlos · Respekt uten trusler"
@@ -681,7 +681,7 @@
       "supportedLevels": [
         "moderate"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Nina · A need of her own",
         "no": "Nina · Et eget behov"
@@ -713,7 +713,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Aisha · Contact and an ending",
         "no": "Aisha · Kontakt og en avslutning"
@@ -745,7 +745,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "David · An ordinary evening",
         "no": "David · En vanlig kveld"
@@ -777,7 +777,7 @@
       "supportedLevels": [
         "hard"
       ],
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "title": {
         "en": "Marcus · Company with room to stop",
         "no": "Marcus · Selskap med rom for å stoppe"
@@ -2184,7 +2184,7 @@
       "marker-recognition-chairwork": {
         "name": "Gjenkjenne markører og etablere stolarbeid",
         "description": "Gjenkjenn selvkritikk, skremmende bekymringer, selvavbrytelse eller uavklarte følelser overfor en viktig person. Finn sammen med klienten en passende stoloppgave å begynne på.",
-        "summary": "Lytt etter hvordan den følelsesmessige vansken kommer til uttrykk. Ved en selvkritisk splitt angriper eller presser klienten seg selv. Ved en bekymrings- eller angstsplitt skremmer klienten seg selv med forestillinger om hva som kan gå galt. Bekymring og katastrofetenkning regnes her som en variant av en selvkritisk splitt. Legg merke til hvordan den skremmer, fremfor å behandle den som et anklagende angrep. Ved selvavbrytelse stopper hen følelser, behov eller uttrykk. Et uoppgjort forhold innebærer vedvarende uavklarte følelser overfor en viktig person, også noen klienten fortsatt har i livet sitt.\n\nVed selvkritikk eller bekymring kan en tostolsdialog tydeliggjøre stemmen som angriper eller skremmer, og hvordan den virker på den som hører den. Ved selvavbrytelse inviterer du klienten til å vise hvordan hen stopper uttrykket: strammer seg, svelger ordene eller vender seg bort. Ved et uoppgjort forhold gir en tom stol mulighet til å henvende seg til den forestilte andre. Følelsen kan være sårethet, sinne, frykt, sorg, skyldfølelse eller lengsel; det trenger ikke være en klage.\n\nSett ord på det du merker med hverdagsspråk, gi en kort opplevelsesnær begrunnelse, undersøk om klienten vil prøve, og avklar hvem eller hva hver stol representerer. Gi én konkret invitasjon til å begynne, med rom for å si nei eller endre tempo. Selvavbrytelse vises gjennom klientens eget uttrykk; ikke be en annen deltaker holde hen fast. Nummenhet alene viser ikke hvordan klienten avbryter følelser; undersøk prosessen uten å kreve at en skjult følelse skal komme fram. En samtale i fantasien forplikter ikke klienten til å si det samme i virkeligheten og forteller ikke hva den andre faktisk tenker. Her øver dere på å gjenkjenne og starte en oppgave, ikke på hele prosessen frem til en løsning.",
+        "summary": "Lytt etter hvordan den følelsesmessige vansken kommer til uttrykk. Ved en selvkritisk splitt angriper eller presser klienten seg selv. Ved en bekymrings- eller angstsplitt skremmer klienten seg selv med forestillinger om hva som kan gå galt. Bekymring og katastrofetenkning regnes her som en variant av en selvkritisk splitt. Legg merke til hvordan den skremmer, fremfor å behandle den som et anklagende angrep. Ved selvavbrytelse stopper hen følelser, behov eller uttrykk. Et uoppgjort forhold innebærer vedvarende uavklarte følelser overfor en viktig person, også noen klienten fortsatt har i livet sitt.\n\nVed selvkritikk eller bekymring kan en tostolsdialog tydeliggjøre stemmen som angriper eller skremmer, og hvordan den virker på den som hører den. Ved selvavbrytelse inviterer du klienten til å vise hvordan hen stopper uttrykket: endrer tonefall, smiler sinnet bort, strammer seg, svelger ordene eller vender seg bort. En beskjed om å la være å uttrykke noe kan inngå; gjør selve avbrytelsen tydelig fremfor bare å snakke om beskjeden. Ved et uoppgjort forhold gir en tom stol mulighet til å henvende seg til den forestilte andre. Følelsen kan være sårethet, sinne, frykt, sorg, skyldfølelse eller lengsel; det trenger ikke være en klage.\n\nSett ord på det du merker med hverdagsspråk, gi en kort opplevelsesnær begrunnelse, undersøk om klienten vil prøve, og avklar hvem eller hva hver stol representerer. Gi én konkret invitasjon til å begynne, med rom for å si nei eller endre tempo. Selvavbrytelse vises gjennom klientens eget uttrykk; ikke be en annen deltaker holde hen fast. Nummenhet alene viser ikke hvordan klienten avbryter følelser; undersøk prosessen uten å kreve at en skjult følelse skal komme fram. En samtale i fantasien forplikter ikke klienten til å si det samme i virkeligheten og forteller ikke hva den andre faktisk tenker. Her øver dere på å gjenkjenne og starte en oppgave, ikke på hele prosessen frem til en løsning.\n\nEt passende neste svar kan også være å undersøke en usikker markør, avklare en bekymring for samarbeidet eller vente med oppgaven. Hvis klienten sier tydelig nei, respekter valget uten en ny invitasjon til stolarbeid. Det å bli enige om hvorvidt og hvordan dere skal fortsette, er en del av samarbeidet om oppgaven.",
         "marker": "Selvangrep, forestillinger som skremmer eller presser klienten, en måte å stoppe egne følelser eller uttrykk på, eller uavklarte følelser overfor en viktig person. Undersøk prosessen og om klienten er klar og villig før du foreslår stoloppgaven.",
         "aim": "Gjenkjenn den følelsesmessige prosessen og etabler sammen med klienten en passende stoloppgave tydelig nok til at klienten kan begynne.",
         "practiceFocus": "Sett ord på prosessen, forklar posisjonene, undersøk om klienten vil prøve, og tilby ett konkret første steg.",
@@ -2331,7 +2331,7 @@
     "marker-recognition-chairwork": {
       "name": "Marker Recognition & Chair-Work Task Setup",
       "description": "Recognize self-criticism, worry, self-interruption, or unfinished business, and collaboratively begin the fitting chair task.",
-      "summary": "Listen for how the emotional difficulty is happening. A self-critical split attacks or coerces the self. A worry or anxiety split frightens the self with predictions of what may go wrong. This task model includes worry and catastrophizing within self-evaluative splits. Attend to the frightening predictions, rather than treating every such message as an accusing attack. Self-interruption blocks feeling, need, or expression. Unfinished business involves enduring unresolved feeling toward a significant other, including someone still in the client’s life.\n\nFor self-criticism or worry, two-chair dialogue can make the attacking or frightening voice and its impact clear. For self-interruption, invite an enactment of how the client stops expression: tightening, swallowing words, or turning away. For unfinished business, an empty-chair encounter allows the client to address the imagined other. The feeling may be hurt, anger, fear, grief, guilt, or longing; it need not be a complaint.\n\nName what you notice in ordinary language, offer a brief experiential rationale, check willingness, and clarify who or what each chair represents. Give one concrete first invitation and allow the client to decline or adjust the pace. Self-interruption is shown through the client’s own expression; do not ask another person to restrain them. Numbness alone does not establish how a client interrupts emotion; confirm the process without insisting on a hidden feeling. An imagined encounter does not oblige real-life disclosure or establish what the other person actually thinks. This exercise trains recognizing and starting a task, not completing its whole resolution process.",
+      "summary": "Listen for how the emotional difficulty is happening. A self-critical split attacks or coerces the self. A worry or anxiety split frightens the self with predictions of what may go wrong. This task model includes worry and catastrophizing within self-evaluative splits. Attend to the frightening predictions, rather than treating every such message as an accusing attack. Self-interruption blocks feeling, need, or expression. Unfinished business involves enduring unresolved feeling toward a significant other, including someone still in the client’s life.\n\nFor self-criticism or worry, two-chair dialogue can make the attacking or frightening voice and its impact clear. For self-interruption, invite the client to enact how they stop expression: changing tone, smiling away anger, tightening, swallowing words, or turning away. A prohibiting sentence can be part of it; make the stopping action clear rather than only discussing that sentence. For unfinished business, an empty-chair encounter allows the client to address the imagined other. The feeling may be hurt, anger, fear, grief, guilt, or longing; it need not be a complaint.\n\nName what you notice in ordinary language, offer a brief experiential rationale, check willingness, and clarify who or what each chair represents. Give one concrete first invitation and allow the client to decline or adjust the pace. Self-interruption is shown through the client’s own expression; do not ask another person to restrain them. Numbness alone does not establish how a client interrupts emotion; confirm the process without insisting on a hidden feeling. An imagined encounter does not oblige real-life disclosure or establish what the other person actually thinks. This exercise trains recognizing and starting a task, not completing its whole resolution process.\n\nA fitting next turn can also be to check an uncertain marker, clarify a concern about working together, or postpone the task. If the client clearly declines, respect that decision without another chair invitation. Agreeing whether and how to continue is part of task collaboration.",
       "marker": "Self-attack; predictions that frighten or pressure the self; an observable way of stopping feeling or expression; or unresolved feeling toward a significant other. Confirm the process and readiness with the client before proposing the corresponding chair task.",
       "aim": "Recognize the emotional process and collaboratively establish a fitting chair task clearly enough to begin.",
       "practiceFocus": "Name the process, explain the relevant positions, check willingness, and offer one concrete first step.",

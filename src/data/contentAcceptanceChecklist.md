@@ -1,13 +1,13 @@
 # Content Acceptance Checklist
 
-Revision: 2026-12-15-v39
-Generated: 2026-12-15T08:42:22.465Z
+Revision: 2026-12-15-v40
+Generated: 2026-12-15T12:30:23.901Z
 
 ## Gate
-- Approved items: 395/2856
+- Approved items: 386/2856
 - Norwegian coverage: 2856/2856
 - Automated issue queue clear: no
-- Editorial wording hints: 120 (signals to inspect, not skill-failure verdicts)
+- Editorial wording hints: 133 (signals to inspect, not skill-failure verdicts)
 - Automated checks do not grant clinical approval; keep review status and unresolved clinical questions visible.
 
 ## Manual Spot-Check
@@ -1320,7 +1320,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_marker-recognition-chairwork_case-sara_07 (pending): A blaming voice is not guilt itself. Keep the self-accusation as its message rather than an endorsed fact and identify the recipient.
 - dp_marker-recognition-chairwork_case-sara_08 (pending): Preserve the exact client-owned opening line and an imagined encounter, without requiring actual contact or continuing through throat constriction.
 - dp_marker-recognition-chairwork_case-sara_09 (pending): Needy and mess concern relational need/distress, not material poverty or physical tidiness. The warnings remain predictions, not facts about the date.
-- dp_marker-recognition-chairwork_case-sara_10 (pending): Keep the actual apartment in the clients line and explicitly imagine the other; the first invitation stays bounded.
+- dp_marker-recognition-chairwork_case-sara_10 (pending): Add a clear task refusal with a fitting non-start. The marker does not override readiness, and a repeated invitation is not required. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-sara_12 (pending): Keep the clients wish distinct from an imposed need to disclose or confront; preserve the imagined-other setup and chosen distance.
 - dp_marker-recognition-chairwork_case-michael_02 (pending): Unfinished business is unresolved feeling, not necessarily a confrontation. Preserve every feeling rather than only hurt, with a concrete imagined opening.
 - dp_marker-recognition-chairwork_case-michael_04 (pending): Make snapped natural without implying an added physical act; the attack is a voice rather than a role named as an abstract attack.
@@ -1328,8 +1328,10 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_marker-recognition-chairwork_case-michael_06 (pending): Reaching for him need not mean actual touch. Confirm possible interruption rather than treating every joke or practical comment as proof of blocked softness.
 - dp_marker-recognition-chairwork_case-michael_08 (pending): Make the attacking-chair label and words continuing inside natural while keeping a clear self-evaluative split and permission.
 - dp_marker-recognition-chairwork_case-michael_10 (pending): Keep do-not-fold wording consistent and show the actual verbal interruption rather than merely explain why the apology is stopped.
+- dp_marker-recognition-chairwork_case-michael_12 (pending): Enact the described topic shift rather than only issue a prohibiting command. Do not require stronger physical tension or decide what a child should hear. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-jason_01 (pending): Do not imply ridicule is actually expected from others; the laughter is the clients own prediction. Clarify worrying voice and receiving self.
 - dp_marker-recognition-chairwork_case-jason_02 (pending): The unanswered question remains for the friend; no literal current presence or guaranteed answer is implied.
+- dp_marker-recognition-chairwork_case-jason_03 (pending): Make the interrupting action available for enactment instead of treating the stopping command as the whole task; avoid forced constriction. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-jason_04 (pending): Make mental replay explicit; retain the ordinary borrowed creepy as the clients own harsh self-label rather than certify it.
 - dp_marker-recognition-chairwork_case-jason_05 (pending): Do not make the unasked question itself the cause of speaking less or a thing held by classmates; retain unresolved feeling toward others.
 - dp_marker-recognition-chairwork_case-jason_06 (pending): Deflecting a compliment is turning it away, not literally diverting the compliment; keep the clients own shrug and words as the enactment.
@@ -1345,12 +1347,12 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_marker-recognition-chairwork_case-laura_06 (pending): Make becoming busy and distant idiomatic without adding physical distance. Retain the explicit no-drinking and no-forced-feeling limits.
 - dp_marker-recognition-chairwork_case-laura_07 (pending): A blaming voice is distinct from guilt or established responsibility. Keep both self-positions and willingness.
 - dp_marker-recognition-chairwork_case-laura_08 (pending): Make the recipient explicitly imagined, with chosen distance and an available stop; no actual contact is required.
-- dp_marker-recognition-chairwork_case-laura_09 (pending): Make the interruption about expressing anger, with a concrete verbal enactment rather than standing-up imagery or only explaining why.
+- dp_marker-recognition-chairwork_case-laura_09 (pending): Begin with the described way of interrupting expression, not only a verbal warning followed by dialogue. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-laura_10 (pending): Use an adverb for distant delivery rather than an adjective that can label the person. Preserve the remembered event and the chosen pace of the imagined encounter.
 - dp_marker-recognition-chairwork_case-laura_11 (pending): Distinguish tearful eyes from going blank/disconnecting, without requiring more crying or pushing through the stopping.
 - dp_marker-recognition-chairwork_case-carlos_01 (pending): Punching the wall does not establish a hole. Preserve responsibility for frightening behavior without endorsing the global self-condemnation.
 - dp_marker-recognition-chairwork_case-carlos_03 (pending): Enact the actual closing of his own mouth or stopping words, with both roles clear; no full dialogue or restraint of another person is required.
-- dp_marker-recognition-chairwork_case-carlos_05 (pending): Make the imagined recipient and optional first sentence explicit rather than direct a sentence to the actual father.
+- dp_marker-recognition-chairwork_case-carlos_05 (pending): Make the English first step as concrete and bounded as Norwegian; replace a vague promise of containment with an actual invitation. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-carlos_06 (pending): Do not claim the shaking actually stops or becomes invisible. Enact his own facial movement with clear roles and willingness.
 - dp_marker-recognition-chairwork_case-carlos_07 (pending): Keep the feared loss of respect as a prediction and make eye-rolling idiomatic, with the warning voice distinct from the self hearing it.
 - dp_marker-recognition-chairwork_case-carlos_08 (pending): Clarify the receiving chair before the first instruction. A remembered fathers words can function as internal self-attack; do not require empty-chair work or prescribe the receiving sides feeling.
@@ -1360,40 +1362,45 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_marker-recognition-chairwork_case-nina_02 (pending): Make blaming natural and keep the clients wish, imagined recipient and one bounded first line.
 - dp_marker-recognition-chairwork_case-nina_03 (pending): Clarify both chair roles before enacting the stopping message, without making a full task or later resolution mandatory.
 - dp_marker-recognition-chairwork_case-nina_04 (pending): Make the good-mother rule ordinary Norwegian and distinguish exhaustion/need for rest from sleepiness.
-- dp_marker-recognition-chairwork_case-nina_06 (pending): Preserve asking what people want for dinner rather than moving to dinner itself; the first enacted step is her own smile/question.
+- dp_marker-recognition-chairwork_case-nina_06 (pending): Align both languages on enactment of the smile/topic shift, instead of an alternative generic command to put anger away. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-nina_07 (pending): Anchor the self-attack to the reported dinner trigger rather than impose a wider theory of worth or invent a particular long day.
 - dp_marker-recognition-chairwork_case-nina_08 (pending): Distinguish apologies from excuses while retaining the imagined recipient and no obligation to confront the actual ex.
 - dp_marker-recognition-chairwork_case-nina_09 (pending): Make holding a no idiomatic while retaining both positions and the enacted explaining sequence.
-- dp_marker-recognition-chairwork_case-nina_11 (pending): She was about to express anger, not necessarily just beginning to feel it. Preserve the actual sequence and optional verbal first step.
+- dp_marker-recognition-chairwork_case-nina_11 (pending): Invite the actual self-interrupting move, not just a list of forbidden expressions. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-aisha_01 (pending): Clarify both positions before a bounded prediction; imagined replacement remains worry content, not an established event.
 - dp_marker-recognition-chairwork_case-aisha_04 (pending): Do not assert an unseen controlling intention. Stay with the reported safer-than-waiting experience and clarify both roles before one self-attacking sentence.
 - dp_marker-recognition-chairwork_case-aisha_05 (pending): Keep the clients wish distinct from a therapist-imposed need to confront or disclose; retain chosen distance and a single imagined first line.
 - dp_marker-recognition-chairwork_case-aisha_06 (pending): Enact the actual stopping words rather than only explain their purpose, without directing accusations at an actual person in the room.
-- dp_marker-recognition-chairwork_case-aisha_07 (pending): Preserve the clients if rather than assert a particular unanswered message occurred. Keep the therapeutic relationship and reply expectations open for discussion.
+- dp_marker-recognition-chairwork_case-aisha_07 (pending): Do not route a live relationship/contact-agreement concern into an intrapersonal task first. A plausible worry marker does not settle readiness or the reply agreement. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-aisha_08 (pending): Replace feet-in-the-room imagery with present-room orientation and actual choice, including stopping. Make the recipient explicitly imagined; do not confirm the feared laughter.
 - dp_marker-recognition-chairwork_case-aisha_09 (pending): Do not imply actual others will reject the longing; clarify both self-positions before the first attacking sentence.
+- dp_marker-recognition-chairwork_case-aisha_12 (pending): Add an explicit hard-case refusal; respect it without turning consent into repeated persuasion. Preserve the foster-care history and embodied concern. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-david_01 (pending): Make ordinary and abandonment idiomatic while keeping their connection inside the harsh demand, not an established fact.
 - dp_marker-recognition-chairwork_case-david_02 (pending): Distinguish a harsh blaming voice from guilt itself; preserve the clients own verdict and both chair positions.
+- dp_marker-recognition-chairwork_case-david_03 (pending): Enact the change into defending/explaining rather than inventing a command that the client must not be angry. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-david_05 (pending): Make the other explicitly imagined and the next question the clients choice, without treating it as an autonomous question that must emerge.
 - dp_marker-recognition-chairwork_case-david_08 (pending): Make the encounter explicitly imagined and the first line bounded, without requiring a defense-free or complete process.
 - dp_marker-recognition-chairwork_case-david_12 (pending): Make precise delivery speakable as a stage direction rather than an adverb labeling the whole statement.
 - dp_marker-recognition-chairwork_case-marcus_01 (pending): Make damage emotional rather than imply physical injuries; keep understanding the fathers past distinct from excusing violence. Explicitly imagine the father.
 - dp_marker-recognition-chairwork_case-marcus_02 (pending): Blame is an accusing self-voice, not established childhood responsibility. Preserve choice, an available stop and no replay of the event.
-- dp_marker-recognition-chairwork_case-marcus_05 (pending): Make the absent foster mother explicitly imagined and slow pacing idiomatic; the exercise does not promise her actual answer.
+- dp_marker-recognition-chairwork_case-marcus_03 (pending): Make room for a manageable enactment or description of the stopping action; no imagined confrontation, forced constriction or stronger affect is required. Independent clinical approval remains pending.
+- dp_marker-recognition-chairwork_case-marcus_05 (pending): Keep the unresolved question and gradual choice in a terser case voice. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-marcus_06 (pending): Keep the inner hand as the clients image, not a literal action or inferred motive. Do not require the shaking side to speak next.
-- dp_marker-recognition-chairwork_case-marcus_08 (pending): Replace grounded shorthand with present-room orientation, choice and explicit imagination. Keep the clients wish rather than impose a need to confront.
+- dp_marker-recognition-chairwork_case-marcus_08 (pending): Broaden unfinished business beyond protest to longing for a lost comrade, consistent with established battlefield losses. Invent no name, death circumstance, desired anger or imagined answer. Independent clinical approval remains pending.
 - dp_marker-recognition-chairwork_case-marcus_09 (pending): Make stopping requests for help concrete and avoid labeling the person needy; preserve the clients actual need and no pushed answer.
+- dp_marker-recognition-chairwork_case-marcus_12 (pending): Make the action of interrupting available without requiring more constriction or release of all sadness. Independent clinical approval remains pending.
 - dp_alliance-repair_case-sara_03 (pending): Make needy and scanning a face natural Norwegian while preserving anticipated burden, not an established judgment or actual lack of capacity in therapy.
 - dp_alliance-repair_case-sara_04 (pending): Make flattening an experience idiomatic without changing the clients own distinction among grief, anger, humiliation, missing and feeling foolish.
 - dp_alliance-repair_case-sara_06 (pending): Acknowledge the reported pressure to move on without prescribing grief as the whole experience. Keep the option to set the dating question aside.
 - dp_alliance-repair_case-sara_08 (pending): Make staying with a relational event natural rather than a literal stay-with calque; do not confirm actual therapist disappointment.
+- dp_alliance-repair_case-sara_09 (pending): Add treatment-fit uncertainty without an established therapist mistake. Receive the relational fear and invite review rather than manufacture an apology or guarantee. Independent clinical approval remains pending.
 - dp_alliance-repair_case-sara_10 (pending): Looking down at notes does not establish active note-taking. Preserve the repeated pattern and offer a concrete adjustment without inventing writing at that moment.
 - dp_alliance-repair_case-sara_11 (pending): Render nosy as intrusive curiosity in the clients objection to a label, not merely ordinary curiosity.
 - dp_alliance-repair_case-sara_12 (pending): Clarify quieter delivery. Preserve the tentative check; compliance or reduced speech alone does not prove a rupture.
 - dp_alliance-repair_case-michael_01 (pending): Make hearing the clients own words plain in both languages rather than putting words on the person. Retain the reported impact and no assertion of actual weakness.
 - dp_alliance-repair_case-michael_02 (pending): Handle consequences is about ability to respond, not merely tolerating them. Keep the honest competence-and-fit discussion without invented qualifications or guarantees.
 - dp_alliance-repair_case-michael_03 (pending): Use ordinary wording for pausing; preserve stopped hearing as losing access to the therapists words rather than intentionally refusing to listen.
-- dp_alliance-repair_case-michael_06 (pending): Not challenging is not necessarily silence. Own the actual reported behavior, receive the question about fear, and offer honest transparency and clear pause limits without inventing an earlier silence.
+- dp_alliance-repair_case-michael_06 (pending): A specific acknowledgment can be a complete next turn. Do not invent a duty to challenge or apologize for an unestablished failure. Independent clinical approval remains pending.
 - dp_alliance-repair_case-michael_07 (pending): Do not presuppose withheld information beyond the reported shame/judgment. Leave room to describe the relational impact before further discussion of drinking.
 - dp_alliance-repair_case-michael_09 (pending): Keep one sharp edge being enough to lose contact rather than narrow it to an established emotional category or actual departure.
 - dp_alliance-repair_case-michael_10 (pending): Make keeping ones ground about agency rather than literal footing. Retain the option to decline a pause.
@@ -1403,39 +1410,41 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_alliance-repair_case-jason_04 (pending): Make spotlight imagery natural without changing the clients statement that even a kind gaze can feel pressuring.
 - dp_alliance-repair_case-jason_06 (pending): Preserve the therapists actual seemed-calm wording rather than turn it into an asserted internal-state judgment. Still own the mismatch and check rather than infer from quiet.
 - dp_alliance-repair_case-jason_09 (pending): Own the actual request and reported effect without inventing a belief that connection must always involve eye contact. Offer room for the clients preferred gaze.
-- dp_alliance-repair_case-jason_10 (pending): Make heard judgment idiomatic and preserve probably as uncertainty rather than certainty about therapist intent.
+- dp_alliance-repair_case-jason_10 (pending): Add possible withdrawal with an observable change. Check without declaring a rupture, assigning a feeling or inventing therapist fault. Independent clinical approval remains pending.
 - dp_alliance-repair_case-jason_12 (pending): Match freedom from giving an answer to keep the therapist pleased without implying the therapist is actually disappointed by an honest answer.
 - dp_alliance-repair_case-laura_01 (pending): Make exposure, a small piece and the opening-door image natural Norwegian; preserve how much was offered and freedom to stop the topic.
 - dp_alliance-repair_case-laura_02 (pending): Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed.
 - dp_alliance-repair_case-laura_03 (pending): Make emotional shutdown and the age/understanding question clear, without inventing therapist incompetence or asking the client to diagnose the therapists limitations.
 - dp_alliance-repair_case-laura_06 (pending): Preserve the ongoing body reaction rather than change it to the thing the body reacts to. Do not guarantee current safety or impose a particular feeling.
 - dp_alliance-repair_case-laura_07 (pending): Make distant delivery an adverb rather than a label for the person. Preserve the reported smile or too-large task invitation and the clients right not to proceed. The immediate client statement describes an imagining suggestion, not a confirmed chair setup. Own its reported impact and leave that suggestion aside before agreeing on any task.
-- dp_alliance-repair_case-laura_08 (pending): Make the topic shift and what was passed over natural Norwegian, not literal movement toward childhood or past an object.
+- dp_alliance-repair_case-laura_08 (pending): Broaden goal/task disagreement beyond reported therapist misconduct. Keep practical functioning and a refusal to intensify feeling legitimate. Independent clinical approval remains pending.
 - dp_alliance-repair_case-laura_09 (pending): Clarify that the first inquiry is about the relational impact, not an ambiguous it or an immediate return to alcohol assessment.
 - dp_alliance-repair_case-laura_11 (pending): Preserve guarded rather than merely expectant delivery; retain accepting the actual experience without requiring a deeper answer.
+- dp_alliance-repair_case-carlos_01 (pending): Receive a possible misunderstanding specifically without asserting an unreported statement or requiring an apology before clarifying. Independent clinical approval remains pending.
 - dp_alliance-repair_case-carlos_02 (pending): Preserve probably as uncertainty about the therapists intention. Keep regulation distinct from a requirement to hide anger or agree.
 - dp_alliance-repair_case-carlos_03 (pending): A flinch does not by itself establish the childs fear. Take the reported event seriously without removing responsibility or confirming an unreported internal state.
 - dp_alliance-repair_case-carlos_04 (pending): Make adding to reported shame idiomatic. Retain self-regulation and clear boundaries rather than a promise never to react or flinch.
 - dp_alliance-repair_case-carlos_06 (pending): Make relational repair and facing what happened ordinary Norwegian without implying that apology guarantees repair or removing responsibility.
-- dp_alliance-repair_case-carlos_07 (pending): Keep wanting to escape as the clients impression, not an established therapist intention; preserve direct discussion of actual safety concerns.
+- dp_alliance-repair_case-carlos_07 (pending): Add an honest professional-boundary concern. Do not equate angry feeling with a threat, infer current intent or apologize for appropriate limits. Independent clinical approval remains pending. Explicitly answer whether angry feeling alone ends therapy; keep safety-action limits distinct.
 - dp_alliance-repair_case-carlos_08 (pending): Bringing up drinking need not have been a question. Acknowledge the actual reported communication without inventing a series of questions, and hear its impact first. Make having the case built idiomatic without implying an actual legal case. Preserve the clients feeling of being on trial.
 - dp_alliance-repair_case-carlos_10 (pending): Keep where-I-come-from broad enough to include family/background, not only a physical place. Make pathology ordinary without inventing a diagnosis.
 - dp_alliance-repair_case-carlos_12 (pending): Make giving attention to the daughters explicitly reported fear and keeping her safety central concrete in Norwegian. Do not treat effort or the therapists praise as resolving the harm.
 - dp_alliance-repair_case-nina_02 (pending): His side concerns his perspective rather than a spatial side or assigned share of chores. Preserve the clients feeling that her view disappears.
-- dp_alliance-repair_case-nina_03 (pending): Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Do not presuppose withheld information from a concern about a tired expression; invite the reported relational experience without asserting actual boredom.
-- dp_alliance-repair_case-nina_06 (pending): Make the blank-place image idiomatic without forcing a hidden wish or requiring a ready answer.
+- dp_alliance-repair_case-nina_03 (pending): Add a real-world fit/cost concern with ambivalence, client choice and no automatic assumption that continuing therapy is the right answer. Independent clinical approval remains pending. Name her particular fear that the therapist sees her as not trying, before reviewing attendance choices.
+- dp_alliance-repair_case-nina_06 (pending): Retain specific acknowledgment and a feasible adjustment without making apology obligatory for asking a legitimate question. Independent clinical approval remains pending.
 - dp_alliance-repair_case-nina_07 (pending): Preserve the ongoing evening demands rather than narrowing them to one particular night. Make the kitchen/family/messages image understandable in Norwegian.
 - dp_alliance-repair_case-nina_08 (pending): Retain bitterhet as a valid contextual rendering of resentment, with bitter/slem as the clients feared character judgment. This item specifically trains receiving an objection to the therapists label; substituting a gentler label would change the task. Preserve the freedom not to accept the therapists word for the feeling. Prior language concern resolved editorially by close comparison, not by an obligatory rewrite.
 - dp_alliance-repair_case-nina_09 (pending): Make pausing with the experience natural, and retain receiving the missed-apology impact before treating it as another pattern to work on.
 - dp_alliance-repair_case-nina_10 (pending): Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Preserve considering the children first rather than imply every decision must be passed through them for approval.
 - dp_alliance-repair_case-nina_11 (pending): Make the therapist the speaker who owns using the phrase, rather than let an abstract phrase perform the act of seeing or missing the client. Preserve receiving the impact before broader identity exploration.
 - dp_alliance-repair_case-aisha_01 (pending): Preserve did-too-much as a thought about what she did, not an established identity as too much. Keep response/availability limits and support explicit.
-- dp_alliance-repair_case-aisha_02 (pending): Make dropped and there-has-to-be-a-clock idiomatic, preserving the clients experience of lost connection without treating the agreed ending time as a boundary violation.
-- dp_alliance-repair_case-aisha_04 (pending): Preserve probably as uncertainty about email arrangements; do not invent an agreement to reply overnight.
+- dp_alliance-repair_case-aisha_02 (pending): Offer a shorter specific next turn with feasible preparation and room for response. Do not require an apology for keeping agreed time or a complete transition/support plan in one utterance. Independent clinical approval remains pending.
+- dp_alliance-repair_case-aisha_04 (pending): Add ambivalence about changing therapist without fault or an established contact-agreement breach. Support autonomy without a private-feeling claim or nonabandonment guarantee. Independent clinical approval remains pending.
 - dp_alliance-repair_case-aisha_06 (pending): Make the observed widening of eyes natural. Keep responsibility for the therapists reaction and the urgent current injury/urge check in both examples.
 - dp_alliance-repair_case-aisha_07 (pending): Make what-version-is-recorded and clinical file natural Norwegian; preserve the clients uncertainty rather than claim an actual inaccurate record.
-- dp_alliance-repair_case-aisha_08 (pending): Make adding a session ordinary scheduling language; retain the no, professional limits and realistic support plan.
+- dp_alliance-repair_case-aisha_08 (pending): Receive the impact of an availability limit without inventing wrongdoing, promising an extra session or treating acknowledgment as completed repair. Independent clinical approval remains pending. Name her particular fear that her need is too much for the therapist before discussing other support.
 - dp_alliance-repair_case-aisha_12 (pending): Make giving the holiday concern time and negotiating arrangements natural, without promising unlimited contact or changing the agreed time.
+- dp_alliance-repair_case-david_06 (pending): Add guarded, possibly compliant withdrawal with ambiguous meaning; check directly rather than declare consent, rupture or therapist fault. Independent clinical approval remains pending.
 - dp_alliance-repair_case-david_07 (pending): Make could-not-tell idiomatic while preserving uncertainty about relevance versus a compelled confession, and the right to pause detail questions.
 - dp_alliance-repair_case-david_09 (pending): Mess at home concerns relational difficulty rather than physical untidiness; retain the clients polished-version image and request not to be misunderstood.
 - dp_alliance-repair_case-david_11 (pending): Own using the dismissive label directly, rather than attribute the action to an abstract label. Keep willingness and room to consider whether continuing is worthwhile. Clarify the controlled/ stern stage direction while preserving the clients criticism of intellectualising as a label.
@@ -1447,7 +1456,7 @@ Review each listed item in both languages in `contentSpotCheckPacket.json`. Keep
 - dp_alliance-repair_case-marcus_07 (pending): Respect the actual no without implying it was unclear or had to be stronger. Retain stopping the topic now.
 - dp_alliance-repair_case-marcus_08 (pending): The report does not establish whether seating was previously discussed. Own the actual position and reported impact without inventing a missed seating check. Offer a concrete change and clear route out.
 - dp_alliance-repair_case-marcus_09 (pending): Make too-clean reassurance natural Norwegian while preserving the clients objection; keep the response from deciding how safe the room feels to him.
-- dp_alliance-repair_case-marcus_10 (pending): Make hearing his current life idiomatic and avoid adding a count of foster homes; preserve asking before returning to the history.
+- dp_alliance-repair_case-marcus_10 (pending): Add a terse treatment-fit concern without inventing misconduct or reading ambivalence as resistance; respect the choice to leave. Independent clinical approval remains pending.
 - dp_alliance-repair_case-marcus_11 (pending): Asking whether a memory is clearer is not necessarily asking for more detail. Own the actual reported response and hear the adverse impact before deciding on further work; do not repeat it now.
 - dp_alliance-repair_case-marcus_12 (pending): Preserve guarded delivery and make positive spin ordinary client-facing Norwegian. Do not require a positive account of coming home.
 - dp_empathic-refocusing_case-sara_03 (pending): Do not amplify how much she wanted it or prescribe a later shared explanation of his reasons. Independent clinical approval remains pending.

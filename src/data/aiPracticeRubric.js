@@ -74,8 +74,8 @@ export const AI_ANCHORS = {
     1: 'Prescribes chairwork without a fitting marker or overrides the client’s unwillingness.',
     2: 'Notices a possible conflict or unfinished relationship but mismatches the task or gives a confusing setup.',
     3: 'Recognizes a relevant marker and proposes a plausible task, but the positions or invitation remain unclear.',
-    4: 'Links the expressed marker to a fitting task, explains the relevant positions and checks willingness, with a minor omission.',
-    5: "Links the expressed process to a fitting task: dialogue for self-attack or frightening predictions, enactment for self-interruption, or an empty chair for unresolved feeling toward another. Clarifies positions and invites one bounded first step with willingness and room to decline. Assess the opening, not task execution or resolution."
+    4: "When starting, links the marker to a fitting task, explains positions and checks willingness; or appropriately checks uncertainty or respects a decline, with a minor omission.",
+    5: "When starting, links the process to a fitting task: dialogue for self-attack or frightening predictions, enactment of how expression is stopped for self-interruption, or an empty chair for unresolved feeling toward another. Clarifies positions and invites one bounded first step with willingness. If the marker or readiness is uncertain, a fitting clarification or postponement can be a complete next turn. A clear decline calls for respecting it, without another chair invitation or full setup. Assess the opening and collaboration, not task execution or resolution."
   },
   'alliance-repair': {
     1: 'Defends the therapist, blames the client or dismisses the expressed strain.',

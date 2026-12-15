@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:42:22.464Z",
-  "revision": "2026-12-15-v39",
+  "generatedAt": "2026-12-15T12:30:23.900Z",
+  "revision": "2026-12-15-v40",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -27146,8 +27146,8 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-marker-recognition-chairwork",
-      "reviewFocus": "Keep the actual apartment in the clients line and explicitly imagine the other; the first invitation stays bounded.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add a clear task refusal with a fitting non-start. The marker does not override readiness, and a repeated invitation is not required. Independent clinical approval remains pending.",
       "id": "dp_marker-recognition-chairwork_case-sara_10",
       "order": 10,
       "caseId": "case-sara",
@@ -27156,12 +27156,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Tearful] I still want to tell him, You got to leave, but I had to stay in the apartment with every memory.",
-        "response": "That is something you want to say directly to him. If you are willing, imagine him in the empty chair and say it once: “You got to leave, but I had to stay in the apartment with every memory.” Then we pause before adding anything more."
+        "statement": "[Tearful] I still want to tell him, You got to leave, but I had to stay in the apartment with every memory. But I do not want to do the chair thing today.",
+        "response": "Those words to him still matter, and you do not want the chair exercise today. We will leave the chairs alone. You can tell me what you want him to hear, or we can set this aside."
       },
       "no": {
-        "statement": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.»",
-        "response": "Den setningen ønsker du å si direkte til ham. Hvis du vil, kan du se ham for deg i den tomme stolen og si den én gang: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Så stopper vi før vi legger til noe mer."
+        "statement": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Men jeg vil ikke gjøre det med stolene i dag.",
+        "response": "Ordene til ham betyr fortsatt noe, og du vil ikke gjøre stoløvelsen i dag. Vi lar stolene være. Du kan fortelle meg hva du ønsker at han skal høre, eller vi kan la temaet ligge."
       }
     },
     {
@@ -27316,6 +27316,27 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Enact the described topic shift rather than only issue a prohibiting command. Do not require stronger physical tension or decide what a child should hear. Independent clinical approval remains pending.",
+      "id": "dp_marker-recognition-chairwork_case-michael_12",
+      "order": 12,
+      "caseId": "case-michael",
+      "caseLabel": "Michael (Easy)",
+      "caseName": "Michael D.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Voice catches, jaw tightens] I was about to tell my son I missed him. Then I bit down and asked about his homework. You don't dump that stuff on a kid.",
+        "response": "You tighten your jaw and turn to homework just as the words about missing him appear. Would you use two chairs to explore that stopping? This does not decide what to tell your son. If you want to try, use this chair for the stopping side and picture yourself wanting to speak in the other. Begin by showing how you turn to the homework question, without forcing the jaw tension."
+      },
+      "no": {
+        "statement": "[Stemmen brister, strammer kjeven] Jeg skulle til å si til sønnen min at jeg savnet ham. Så bet jeg tennene sammen og spurte om leksene. Sånt legger du ikke på en unge.",
+        "response": "Du strammer kjeven og går over til leksene akkurat når ordene om å savne ham kommer. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv? Det avgjør ikke hva du skal si til sønnen din. Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å vise hvordan du går over til spørsmålet om lekser, uten å presse frem spenningen i kjeven."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-14-marker-recognition-chairwork",
       "reviewFocus": "Do not imply ridicule is actually expected from others; the laughter is the clients own prediction. Clarify worrying voice and receiving self.",
       "id": "dp_marker-recognition-chairwork_case-jason_01",
@@ -27353,6 +27374,27 @@
       "no": {
         "statement": "[Nølende] Jeg lurer fortsatt på hva jeg ville sagt til den vennen fra skolen som bare sluttet å snakke med meg. Den ene uken satt vi sammen i lunsjen, og så så han forbi meg som om jeg ikke var der. Jeg spurte aldri hvorfor.",
         "response": "Du har fortsatt et spørsmål du aldri stilte den vennen. Hvis du vil, se ham for deg i den tomme stolen og begynn med «Hvorfor sluttet du å snakke med meg?» Vi kan ta noen få setninger om gangen."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Make the interrupting action available for enactment instead of treating the stopping command as the whole task; avoid forced constriction. Independent clinical approval remains pending.",
+      "id": "dp_marker-recognition-chairwork_case-jason_03",
+      "order": 3,
+      "caseId": "case-jason",
+      "caseLabel": "Jason (Easy)",
+      "caseName": "Jason P.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Anxious] When I want to join a conversation, my throat tightens and I tell myself to wait for the perfect opening. Then the opening passes, and I feel relieved and humiliated at the same time.",
+        "response": "You tighten and wait until the chance to speak has passed. Would you explore that stopping with two chairs? If you want to, use this chair for the side making you wait and picture yourself wanting to join in the other. Begin by showing how you keep him waiting for the perfect opening; you do not have to tighten your throat to show it."
+      },
+      "no": {
+        "statement": "[Engstelig] Når jeg vil bli med i en samtale, strammer halsen seg, og jeg sier til meg selv at jeg må vente på den perfekte åpningen. Så går åpningen forbi, og jeg kjenner meg lettet og ydmyket samtidig.",
+        "response": "Du strammer deg og venter til sjansen til å si noe er forbi. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil, bruk denne stolen til siden som får deg til å vente, og se deg selv for deg med ønsket om å bli med i den andre. Begynn med å vise hvordan du får ham til å vente på den perfekte åpningen; du trenger ikke stramme halsen for å vise det."
       }
     },
     {
@@ -27675,8 +27717,8 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-marker-recognition-chairwork",
-      "reviewFocus": "Make the interruption about expressing anger, with a concrete verbal enactment rather than standing-up imagery or only explaining why.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Begin with the described way of interrupting expression, not only a verbal warning followed by dialogue. Independent clinical approval remains pending.",
       "id": "dp_marker-recognition-chairwork_case-laura_09",
       "order": 9,
       "caseId": "case-laura",
@@ -27686,11 +27728,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tense and ashamed] When I start to say I am angry, I hear, Do not make trouble. My shoulders go tight, my voice gets polite, and suddenly I am explaining why it was probably not a big deal.",
-        "response": "The “do not make trouble” voice interrupts you as you begin to express anger. Would you try two chairs to explore that stopping? If you agree, use this chair for the warning voice and imagine yourself with the anger in the other. Begin by saying the first instruction that stops her from speaking; then we can hear from the angry side."
+        "response": "You begin to express anger, then your voice becomes polite and you explain it away. Would you use two chairs to explore that stopping? If you want to try, use this chair for the stopping side and picture yourself with the anger opposite. Start by showing that change into a polite explanation, just as much as you choose."
       },
       "no": {
         "statement": "[Anspent og skamfull] Når jeg begynner å si at jeg er sint, hører jeg: «Ikke lag bråk.» Skuldrene strammer seg, stemmen blir høflig, og plutselig forklarer jeg hvorfor det sikkert ikke var så farlig.",
-        "response": "«Ikke lag bråk»-stemmen avbryter deg når du begynner å uttrykke sinne. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg med sinnet i den andre. Begynn med den første beskjeden som stopper henne fra å snakke; så kan vi høre fra den sinte siden."
+        "response": "Du begynner å uttrykke sinne, så blir stemmen høflig og du forklarer det bort. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv? Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med sinnet i den andre. Begynn med å vise skiftet til en høflig forklaring, bare så mye som du selv velger."
       }
     },
     {
@@ -27782,8 +27824,8 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-marker-recognition-chairwork",
-      "reviewFocus": "Make the imagined recipient and optional first sentence explicit rather than direct a sentence to the actual father.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Make the English first step as concrete and bounded as Norwegian; replace a vague promise of containment with an actual invitation. Independent clinical approval remains pending.",
       "id": "dp_marker-recognition-chairwork_case-carlos_05",
       "order": 5,
       "caseId": "case-carlos",
@@ -27793,11 +27835,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tense and angry] I want to tell my father, I was a kid, not one of your soldiers. He made me stand straight and take it, and even now I feel my back lock before I can say how scared I was.",
-        "response": "That is unfinished business with your father around how he treated you. If you are willing, we can place him in the empty chair and have you say that line directly, with me helping keep it contained."
+        "response": "There are words you still want your father to hear about being a child and being afraid. Would you try one sentence to him imagined in the empty chair? If you want to, choose the distance and begin with “I was a kid, not one of your soldiers.” We can pause there."
       },
       "no": {
         "statement": "[Anspent og sint] Jeg vil si til faren min: «Jeg var et barn, ikke en av soldatene dine.» Han fikk meg til å stå rett og tåle det, og selv nå låser ryggen seg før jeg klarer å si hvor redd jeg var.",
-        "response": "Det er noe du vil si til faren din om hvordan han behandlet deg. Hvis du vil, se ham for deg i den tomme stolen og begynn med «Jeg var et barn, ikke en av soldatene dine». Vi kan ta én setning om gangen og stoppe når du vil."
+        "response": "Det er ord du fortsatt vil at faren din skal høre om å være et barn og være redd. Vil du prøve én setning med ham i tankene i den tomme stolen? Hvis du vil, velg avstanden og begynn med «Jeg var et barn, ikke en av soldatene dine». Vi kan stoppe der."
       }
     },
     {
@@ -27992,8 +28034,8 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-marker-recognition-chairwork",
-      "reviewFocus": "Preserve asking what people want for dinner rather than moving to dinner itself; the first enacted step is her own smile/question.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Align both languages on enactment of the smile/topic shift, instead of an alternative generic command to put anger away. Independent clinical approval remains pending.",
       "id": "dp_marker-recognition-chairwork_case-nina_06",
       "order": 6,
       "caseId": "case-nina",
@@ -28003,11 +28045,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Torn] When anger rises, I smile and ask what everyone wants for dinner. It happens so fast that I barely notice the anger until later, when I am wiping the counter too hard and imagining what I wish I had said.",
-        "response": "You smile and turn to dinner just as anger appears. Would you try two chairs to see how that stops the anger? If you want to, use this chair for the side turning to everyone's needs and picture yourself with the anger opposite. Show the smile and the dinner question, or tell her to put her anger aside. Then we can hear how she receives that."
+        "response": "You smile and ask about dinner just as anger appears. Would you try two chairs to explore that stopping? If you want to, use this chair for the side turning to everyone’s needs and picture yourself with the anger in the other. Begin by showing the smile and asking the dinner question as you do when you put the anger aside."
       },
       "no": {
         "statement": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
-        "response": "Du smiler og spør hva andre vil ha til middag akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du setter sinnet til side? Hvis du vil, bruk denne stolen til siden som smiler og skifter tema, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør det når du setter sinnet til side."
+        "response": "Du smiler og spør om middagen akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til siden som vender seg mot alles behov, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør når du setter sinnet til side."
       }
     },
     {
@@ -28076,8 +28118,8 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-marker-recognition-chairwork",
-      "reviewFocus": "She was about to express anger, not necessarily just beginning to feel it. Preserve the actual sequence and optional verbal first step.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Invite the actual self-interrupting move, not just a list of forbidden expressions. Independent clinical approval remains pending.",
       "id": "dp_marker-recognition-chairwork_case-nina_11",
       "order": 11,
       "caseId": "case-nina",
@@ -28087,11 +28129,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tears rise; gives a quick smile] I was going to say I'm angry with her. No, that's not fair. Smile, Nina. She's got enough to deal with. Don't make it worse.",
-        "response": "You were about to say you were angry, then smiled and told yourself to stop. Would you explore that stopping with two chairs so we can understand what it does? If you're willing, sit here as the voice saying 'don't make it worse,' picture yourself in the other chair, and tell her what she's not allowed to express."
+        "response": "You start to express anger, then smile and take care of her instead. Would you explore that stopping with two chairs? If you want to try, use this chair for the side turning you toward her needs and picture yourself with the anger opposite. Show the smile and how you change from “I am angry” to “she has enough to deal with.”"
       },
       "no": {
         "statement": "[Tårene kommer; smiler raskt] Jeg skulle til å si at jeg er sint på henne. Nei, det er ikke rettferdig. Smil, Nina. Hun har nok å stri med. Ikke gjør det verre.",
-        "response": "Du skulle til å si at du var sint, og så smilte du og ba deg selv stoppe. Vil du undersøke hvordan du stopper deg selv, med to stoler, så vi kan forstå hva det gjør? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», se deg selv for deg i den andre stolen, og fortell henne hva hun ikke får uttrykke."
+        "response": "Du begynner å uttrykke sinne, så smiler du og tar hensyn til henne i stedet. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil prøve, bruk denne stolen til siden som vender deg mot hennes behov, og se deg selv for deg med sinnet i den andre. Vis smilet og hvordan du går fra «jeg er sint» til «hun har nok å stri med»."
       }
     },
     {
@@ -28181,8 +28223,8 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-marker-recognition-chairwork",
-      "reviewFocus": "Preserve the clients if rather than assert a particular unanswered message occurred. Keep the therapeutic relationship and reply expectations open for discussion.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Do not route a live relationship/contact-agreement concern into an intrapersonal task first. A plausible worry marker does not settle readiness or the reply agreement. Independent clinical approval remains pending.",
       "id": "dp_marker-recognition-chairwork_case-aisha_07",
       "order": 7,
       "caseId": "case-aisha",
@@ -28192,11 +28234,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Worried] If you do not answer, my head shows me ten scenes where I am replaced and everyone knows. It goes from one quiet phone to you deciding I am too much, then everyone agreeing I was always too much.",
-        "response": "If I do not answer, the worry shows you scenes of being replaced. We can also talk about what happens between us around replies. Would you first try two chairs to hear that worry and how it affects you? If you want to, use this chair for the worrying voice and picture yourself opposite. Tell her one prediction; then we can switch. We can stop if it feels too much."
+        "response": "Those predictions frighten you, and we need a clear agreement about replies between us. Let’s clarify that before starting a chair exercise. If you then want to explore the worry, one chair can hold the predicting voice and the other the side hearing it; we would begin with one prediction."
       },
       "no": {
         "statement": "[Bekymret] Hvis du ikke svarer, viser hodet mitt ti scener der jeg blir byttet ut og alle vet det. Det går fra én stille telefon til at du bestemmer at jeg er for mye, og så er alle enige om at jeg alltid var for mye.",
-        "response": "Hvis jeg ikke svarer, viser bekymringen deg scener der du blir byttet ut. Vi kan også snakke om det som skjer mellom oss rundt svar. Vil du først prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til stemmen som bekymrer deg, og se deg selv for deg overfor. Fortell henne om den første scenen du frykter; så kan vi bytte. Vi kan stoppe hvis det blir for mye."
+        "response": "De forestillingene skremmer deg, og vi trenger en tydelig avtale om svar mellom timene. La oss avklare det før vi begynner med stolene. Hvis du deretter vil undersøke bekymringen, kan én stol være stemmen som forutsier det som skal skje, og den andre siden som hører den. Vi ville begynt med én forestilling."
       }
     },
     {
@@ -28244,6 +28286,29 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add an explicit hard-case refusal; respect it without turning consent into repeated persuasion. Preserve the foster-care history and embodied concern. Independent clinical approval remains pending.",
+      "id": "dp_marker-recognition-chairwork_case-aisha_12",
+      "order": 12,
+      "caseId": "case-aisha",
+      "caseLabel": "Aisha (Hard)",
+      "caseName": "Aisha K.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Trembling] My foster mum said I was family. Then they moved me. I want to ask her why she let me believe it, but even picturing her makes me shake. I am not doing chairs with her today.",
+        "response": "The question still matters, and you do not want to picture her today. We will not do the chair exercise. Would you rather talk without imagining her, or set this aside?"
+      },
+      "no": {
+        "statement": "[Skjelver] Fostermoren min sa at jeg var familie. Så flyttet de meg. Jeg vil spørre henne hvorfor hun lot meg tro det, men bare å se henne for meg får meg til å skjelve. Jeg vil ikke gjøre stolarbeid med henne i dag.",
+        "response": "Spørsmålet betyr fortsatt noe, og du vil ikke se henne for deg i dag. Vi gjør ikke stoløvelsen. Vil du heller snakke uten å forestille deg henne, eller la temaet ligge?"
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
       "reviewPass": "2026-12-14-marker-recognition-chairwork",
       "reviewFocus": "Make ordinary and abandonment idiomatic while keeping their connection inside the harsh demand, not an established fact.",
       "id": "dp_marker-recognition-chairwork_case-david_01",
@@ -28281,6 +28346,27 @@
       "no": {
         "statement": "[Avvisende] Kona mi sier at hun kanskje er ferdig, og jeg sier til meg selv at bare en idiot ødelegger sin egen familie og likevel forventer sympati.",
         "response": "En hard stemme legger skylden på deg og gjør smerten i ekteskapet til bevis på at du ikke fortjener sympati. Vil du prøve to stoler for å høre angrepet og hvordan det virker på deg? Hvis du vil, se deg selv for deg i den andre stolen. Fra stolen med den angripende stemmen sier du til den siden av deg selv at han er en idiot som ødela familien; så bytter vi og hører hva det gjør med ham."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Enact the change into defending/explaining rather than inventing a command that the client must not be angry. Independent clinical approval remains pending.",
+      "id": "dp_marker-recognition-chairwork_case-david_03",
+      "order": 3,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Wounded but sharp] I hate how my father made everything a performance, but the second I say that I start defending him: he pushed me because he believed in me.",
+        "response": "You begin to express anger, then make the case for your father. Would you use two chairs to explore that interruption? If you want to try, use this chair for the side defending him and picture yourself with the anger in the other. Begin by showing how you turn “I hate how he did that” into the explanation that he believed in you."
+      },
+      "no": {
+        "statement": "[Såret, men skarp] Jeg hater hvordan faren min gjorde alt til en prestasjon, men med en gang jeg sier det, begynner jeg å forsvare ham: han presset meg jo fordi han trodde på meg.",
+        "response": "Du begynner å uttrykke sinne, så argumenterer du til forsvar for faren din. Vil du bruke to stoler til å undersøke hvordan du avbryter deg selv? Hvis du vil prøve, bruk denne stolen til siden som forsvarer ham, og se deg selv for deg med sinnet i den andre. Begynn med å vise hvordan du går fra «jeg hater at han gjorde det» til forklaringen om at han trodde på deg."
       }
     },
     {
@@ -28393,8 +28479,31 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-marker-recognition-chairwork",
-      "reviewFocus": "Make the absent foster mother explicitly imagined and slow pacing idiomatic; the exercise does not promise her actual answer.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Make room for a manageable enactment or description of the stopping action; no imagined confrontation, forced constriction or stronger affect is required. Independent clinical approval remains pending.",
+      "id": "dp_marker-recognition-chairwork_case-marcus_03",
+      "order": 3,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Furious] Even in here, imagining telling that foster father I hate him makes my jaw lock. I hear, Don't say that. Don't make it worse.",
+        "response": "Your jaw locks as you start to express the anger. Would you use two chairs to explore that stopping, without picturing your foster father? If you want to, use this chair for the stopping side and imagine yourself wanting to speak in the other. Begin by showing how you stop the words, or describing it if showing is too much; do not force the jaw tension."
+      },
+      "no": {
+        "statement": "[Rasende] Selv her inne låser kjeven seg når jeg forestiller meg å si til den fosterfaren at jeg hater ham. Jeg hører: «Ikke si det. Ikke gjør det verre.»",
+        "response": "Kjeven låser seg når du begynner å uttrykke sinnet. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv, uten å se fosterfaren for deg? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å vise hvordan du stopper ordene, eller beskrive det hvis det blir for mye å vise. Ikke press frem spenningen i kjeven."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Keep the unresolved question and gradual choice in a terser case voice. Independent clinical approval remains pending.",
       "id": "dp_marker-recognition-chairwork_case-marcus_05",
       "order": 5,
       "caseId": "case-marcus",
@@ -28405,11 +28514,11 @@
         "trauma"
       ],
       "en": {
-        "statement": "[Low voice] I want to ask my foster mother why nobody came when I knocked. I remember keeping it quiet at first, then knocking harder, then stopping because I figured I was making it worse. I never got to ask if she heard me.",
+        "statement": "[Low voice] Want to ask my foster mother if she heard me knocking. Quiet at first. Then harder. Then I stopped. Thought I was making it worse. Never asked her.",
         "response": "That sounds like unfinished business with your foster mother around being left alone and unheard. If you are willing, we can put her in the empty chair and let you ask the question directly: 'did you hear me knocking?' We will keep it slow, with pauses, so you choose how much to say."
       },
       "no": {
-        "statement": "[Lav stemme] Jeg vil spørre fostermoren min hvorfor ingen kom da jeg banket. Jeg husker at jeg banket stille først, så hardere, og så sluttet fordi jeg tenkte at jeg gjorde det verre. Jeg fikk aldri spurt om hun hørte meg.",
+        "statement": "[Lav stemme] Vil spørre fostermoren min om hun hørte at jeg banket. Stille først. Så hardere. Så sluttet jeg. Trodde jeg gjorde det verre. Spurte henne aldri.",
         "response": "Spørsmålet til fostermoren din er fortsatt der: om hun hørte deg, og hvorfor du ble alene. Hvis du vil, kan du se henne for deg i den tomme stolen og spørre direkte: «Hørte du at jeg banket?» Vi tar det langsomt, med pauser, så du velger hvor mye du sier."
       }
     },
@@ -28437,8 +28546,8 @@
     {
       "skillId": "marker-recognition-chairwork",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-14-marker-recognition-chairwork",
-      "reviewFocus": "Replace grounded shorthand with present-room orientation, choice and explicit imagination. Keep the clients wish rather than impose a need to confront.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Broaden unfinished business beyond protest to longing for a lost comrade, consistent with established battlefield losses. Invent no name, death circumstance, desired anger or imagined answer. Independent clinical approval remains pending.",
       "id": "dp_marker-recognition-chairwork_case-marcus_08",
       "order": 8,
       "caseId": "case-marcus",
@@ -28449,12 +28558,12 @@
         "violence"
       ],
       "en": {
-        "statement": "[Furious] I still want to tell my father, You brought the war home and made us live inside it. He would talk about what happened to him like it explained everything, but I was the one listening for his boots at night.",
-        "response": "There is still something you want to tell your father about the violence and fear at home. If you want to try, imagine him in the empty chair at a distance you choose and begin with “You brought the war home.” Then we can pause and notice that you are here in this room."
+        "statement": "[Quietly] I still want to tell the mate I lost little things. Something from work. Then I remember he is gone. Never know where to put those words.",
+        "response": "There are ordinary things you still want to tell him. Would you try one with him imagined in the empty chair? If you want to, picture him at a distance you choose and begin with one thing from work you wish you could tell him. We can pause there."
       },
       "no": {
-        "statement": "[Rasende] Jeg vil fortsatt si til faren min: «Du tok krigen med hjem og fikk oss til å leve inni den.» Han snakket om det som hadde skjedd med ham som om det forklarte alt, men det var jeg som lå og lyttet etter støvlene hans om natten.",
-        "response": "Det er fortsatt noe du vil si til faren din om volden og frykten hjemme. Hvis du vil prøve, se ham for deg i den tomme stolen på en avstand du velger, og begynn med «Du tok krigen med hjem». Så kan vi stoppe og legge merke til at du er her i dette rommet."
+        "statement": "[Lavmælt] Jeg vil fortsatt fortelle kameraten jeg mistet små ting. Noe fra jobben. Så husker jeg at han er borte. Vet aldri hvor jeg skal gjøre av de ordene.",
+        "response": "Det er vanlige ting du fortsatt vil fortelle ham. Vil du prøve én av dem med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg på en avstand du velger, og begynn med én ting fra jobben du skulle ønske du kunne fortelle ham. Vi kan stoppe der."
       }
     },
     {
@@ -28476,6 +28585,29 @@
       "no": {
         "statement": "[Skamfull] Å trenge hjelp får meg til å si til meg selv at jeg er ubrukelig. Hvis jeg ikke klarer papirarbeid, søvn, telefonsamtaler, vanlige ting, hører jeg: Hva duger du egentlig til? Så slutter jeg å spørre og lar ting hope seg opp.",
         "response": "Selvangrepet gjør det å trenge hjelp til bevis på at du er ubrukelig, og da slutter du å be om hjelp. Vil du prøve to stoler, én for angrepet og én for siden som trenger hjelp? Vi kan stoppe når som helst. Hvis du vil, sier du fra den første stolen «hva duger du egentlig til?»; så bytter vi og lar siden som trenger hjelp svare uten å bli presset."
+      }
+    },
+    {
+      "skillId": "marker-recognition-chairwork",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Make the action of interrupting available without requiring more constriction or release of all sadness. Independent clinical approval remains pending.",
+      "id": "dp_marker-recognition-chairwork_case-marcus_12",
+      "order": 12,
+      "caseId": "case-marcus",
+      "caseLabel": "Marcus (Hard)",
+      "caseName": "Marcus R.",
+      "difficulty": "hard",
+      "riskFlags": [
+        "trauma"
+      ],
+      "en": {
+        "statement": "[Voice catches, stares at the floor] There it is. Shut it down. Tighten everything. If I let that sadness out, I won't get it back in.",
+        "response": "You tighten to stop the sadness. Would you use two chairs to explore how you do that, without making the sadness come out? If you choose to try, use this chair for the stopping side and picture yourself with the sadness opposite. Start by describing or showing how you shut it down, only as much as is manageable; you do not have to tighten harder."
+      },
+      "no": {
+        "statement": "[Stemmen brister, stirrer i gulvet] Der kom det. Steng av. Stram alt. Hvis jeg slipper den sorgen ut, får jeg den ikke inn igjen.",
+        "response": "Du strammer deg for å stoppe sorgen. Vil du bruke to stoler til å undersøke hvordan du gjør det, uten å få sorgen frem? Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med sorgen i den andre. Begynn med å beskrive eller vise hvordan du stenger av, bare så mye som er håndterlig. Du trenger ikke stramme mer."
       }
     },
     {
@@ -28560,6 +28692,27 @@
       "no": {
         "statement": "[Flau] Da jeg innrømmet at jeg sjekket profilen hans, så ansiktet ditt skuffet ut, og jeg fikk lyst til å ta det tilbake. Jeg kom hit fordi jeg allerede skammer meg over det, så det blikket fikk meg til å ville gjemme meg.",
         "response": "Du så skuffelse i ansiktet mitt og fikk lyst til å skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil forstå det som skjedde mellom oss, før jeg spør mer om profilen hans. Hvordan var det å se det blikket hos meg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add treatment-fit uncertainty without an established therapist mistake. Receive the relational fear and invite review rather than manufacture an apology or guarantee. Independent clinical approval remains pending.",
+      "id": "dp_alliance-repair_case-sara_09",
+      "order": 9,
+      "caseId": "case-sara",
+      "caseLabel": "Sara (Easy)",
+      "caseName": "Sara L.",
+      "difficulty": "easy",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Hesitant] What if this still is not helping after a few more sessions? I am scared to say that in case you give up on me.",
+        "response": "You are worried that saying this is not helping would make me give up on you. I want us to be able to review what is and is not useful, including changing the approach. What feels least helpful so far?"
+      },
+      "no": {
+        "statement": "[Nølende] Hva om dette fortsatt ikke hjelper etter noen timer til? Jeg er redd for å si det i tilfelle du gir meg opp.",
+        "response": "Du er redd for at jeg skal gi deg opp hvis du sier at dette ikke hjelper. Jeg vil at vi skal kunne se på hva som er nyttig og hva som ikke er det, også om vi skal endre måten vi arbeider på. Hva har vært minst hjelpsomt hittil?"
       }
     },
     {
@@ -28691,8 +28844,8 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Not challenging is not necessarily silence. Own the actual reported behavior, receive the question about fear, and offer honest transparency and clear pause limits without inventing an earlier silence.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "A specific acknowledgment can be a complete next turn. Do not invent a duty to challenge or apologize for an unestablished failure. Independent clinical approval remains pending.",
       "id": "dp_alliance-repair_case-michael_06",
       "order": 6,
       "caseId": "case-michael",
@@ -28702,11 +28855,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Tense] You did not challenge me when I got loud, and now I wonder if you are scared of me.",
-        "response": "I did not challenge you when your voice got louder, and now you wonder whether I am afraid of you. I am sorry I left you guessing. What was it like for you that I did not challenge you? I can tell you honestly what is happening for me; we can then agree how I can respond more clearly."
+        "response": "My silence left you unsure whether I was afraid of you. I want to hear what you needed from me then, and be clearer about my own response rather than leave you guessing."
       },
       "no": {
         "statement": "[Anspent] Du utfordret meg ikke da jeg ble høylytt, og nå lurer jeg på om du er redd meg.",
-        "response": "Jeg utfordret deg ikke da du ble høylytt, og nå lurer du på om jeg er redd for deg. Unnskyld for at jeg lot deg sitte og lure. Hvordan var det for deg at jeg ikke utfordret deg? Jeg kan si ærlig hva som skjer for meg, og så kan vi bli enige om hvordan jeg kan svare tydeligere."
+        "response": "Stillheten min gjorde deg usikker på om jeg var redd for deg. Jeg vil høre hva du trengte fra meg da, og være tydeligere om min egen reaksjon fremfor å la deg gjette."
       }
     },
     {
@@ -28903,8 +29056,8 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Make heard judgment idiomatic and preserve probably as uncertainty rather than certainty about therapist intent.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add possible withdrawal with an observable change. Check without declaring a rupture, assigning a feeling or inventing therapist fault. Independent clinical approval remains pending.",
       "id": "dp_alliance-repair_case-jason_10",
       "order": 10,
       "caseId": "case-jason",
@@ -28913,12 +29066,12 @@
       "difficulty": "easy",
       "riskFlags": [],
       "en": {
-        "statement": "[Quietly] When you asked why I did not go to the party, I heard judgment in it. I know it was probably just a question, but it sounded like, Explain yourself, and I felt small.",
-        "response": "My question sounded like a demand to explain yourself, and you felt small. I am sorry. We can put the party aside for a moment. I want to understand what that question was like to hear from me."
+        "statement": "[After a question about his body; looks down, answers more briefly than before] Yes. Fine. I don’t know. Whatever you think.",
+        "response": "Your answers became shorter after my question about your body. I would like to check how that question was for you. We do not have to keep going with it."
       },
       "no": {
-        "statement": "[Stille] Da du spurte hvorfor jeg ikke dro på festen, hørtes det dømmende ut. Jeg vet at det antakelig bare var et spørsmål, men det hørtes ut som: Forklar deg, og da følte jeg meg liten.",
-        "response": "Spørsmålet mitt hørtes ut som et krav om å forklare deg, og du kjente deg liten. Unnskyld. Vi kan la festen ligge et øyeblikk. Jeg vil forstå hvordan det var å høre det spørsmålet fra meg."
+        "statement": "[Etter et spørsmål om kroppen; ser ned og svarer kortere enn før] Ja. Greit. Jeg vet ikke. Det du synes.",
+        "response": "Svarene dine ble kortere etter spørsmålet mitt om kroppen. Jeg vil gjerne høre hvordan det spørsmålet var for deg. Vi trenger ikke fortsette med det."
       }
     },
     {
@@ -29050,8 +29203,8 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Make the topic shift and what was passed over natural Norwegian, not literal movement toward childhood or past an object.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Broaden goal/task disagreement beyond reported therapist misconduct. Keep practical functioning and a refusal to intensify feeling legitimate. Independent clinical approval remains pending.",
       "id": "dp_alliance-repair_case-laura_08",
       "order": 8,
       "caseId": "case-laura",
@@ -29060,12 +29213,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Flat] You moved from my ex to childhood so quickly that it felt like you were following a checklist. I had barely said what happened this week before it became about the past.",
-        "response": "I moved to childhood before hearing what happened this week. I am sorry. We can return to what you were telling me about your ex, without looking for a link to the past. What did I pass over?"
+        "statement": "[Flat, guarded] Do we have to work on childhood for this to count as therapy? I need to get through my shifts. I am not sure I want more feelings right now.",
+        "response": "You want help getting through your shifts, and you are unsure whether going into childhood or feeling more is what you want here. Let’s agree on what you need from the work before choosing another exercise."
       },
       "no": {
-        "statement": "[Flatt] Du gikk så fort fra eksen min til barndommen at det føltes som om du fulgte en sjekkliste. Jeg hadde knapt sagt hva som skjedde denne uken før det handlet om fortiden.",
-        "response": "Jeg gikk over til å snakke om barndommen før jeg hadde hørt hva som skjedde denne uka. Unnskyld. Vi kan gå tilbake til det du fortalte om eksen, uten å lete etter en forbindelse til fortiden. Hva overså jeg?"
+        "statement": "[Flatt, på vakt] Må vi jobbe med barndommen for at dette skal telle som terapi? Jeg trenger å komme meg gjennom vaktene. Jeg er ikke sikker på om jeg vil kjenne mer akkurat nå.",
+        "response": "Du vil ha hjelp til å komme deg gjennom vaktene, og er usikker på om du vil gå inn i barndommen eller kjenne mer her. La oss bli enige om hva du trenger fra arbeidet før vi velger en ny øvelse."
       }
     },
     {
@@ -29110,6 +29263,27 @@
       "no": {
         "statement": "[Flatt og på vakt] Du sier stadig at det ligger mye under. Kanskje det gjør det. Men det føles som det jeg forteller, ikke er det virkelige svaret du venter på.",
         "response": "Jeg har fått det du forteller til å virke utilstrekkelig, som om jeg venter på et annet svar. Unnskyld. Jeg vil ta opplevelsen din slik du beskriver den, på alvor. Kan vi legge bort letingen etter noe under og undersøke hva du trenger at jeg forstår nå?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Receive a possible misunderstanding specifically without asserting an unreported statement or requiring an apology before clarifying. Independent clinical approval remains pending.",
+      "id": "dp_alliance-repair_case-carlos_01",
+      "order": 1,
+      "caseId": "case-carlos",
+      "caseLabel": "Carlos (Moderate)",
+      "caseName": "Carlos M.",
+      "difficulty": "moderate",
+      "riskFlags": [],
+      "en": {
+        "statement": "[Defensive] Sometimes it feels like you hear respect as just ego, like you do not get what it meant where I grew up.",
+        "response": "You want me to take seriously what respect meant where you grew up. I want to understand that rather than reduce it to ego. What have I missed in how I have listened to you?"
+      },
+      "no": {
+        "statement": "[Defensiv] Noen ganger kjennes det som om du hører «respekt» som bare ego, som om du ikke skjønner hva det betydde der jeg vokste opp.",
+        "response": "Du vil at jeg skal ta på alvor hva respekt betydde der du vokste opp. Jeg vil forstå det fremfor å redusere det til ego. Hva har jeg oversett i måten jeg har lyttet til deg på?"
       }
     },
     {
@@ -29199,8 +29373,8 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Keep wanting to escape as the clients impression, not an established therapist intention; preserve direct discussion of actual safety concerns.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add an honest professional-boundary concern. Do not equate angry feeling with a threat, infer current intent or apologize for appropriate limits. Independent clinical approval remains pending. Explicitly answer whether angry feeling alone ends therapy; keep safety-action limits distinct.",
       "id": "dp_alliance-repair_case-carlos_07",
       "order": 7,
       "caseId": "case-carlos",
@@ -29209,12 +29383,12 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Wounded but sharp] You glanced at the door after I got angry, and I felt like you were checking an escape route.",
-        "response": "You saw me look at the door and felt I wanted to get away from you. I am sorry my glance left you with that. I can speak directly about what I am noticing and any safety concerns, rather than leave you to guess."
+        "statement": "[Tense] If I get angry with you, are you going to end therapy? I need to know the rules before I say what I am thinking.",
+        "response": "Being angry with me does not by itself mean therapy ends. We can talk about it. If there are threats or unsafe actions, I will address them directly. Let’s make those limits clear before you decide what to say."
       },
       "no": {
-        "statement": "[Såret, men skarp] Du kikket mot døra etter at jeg ble sint, og jeg følte at du sjekket en fluktvei.",
-        "response": "Du så at jeg kikket mot døra, og det kjentes som om jeg ville komme meg bort fra deg. Jeg beklager at blikket mitt ga deg den opplevelsen. Jeg kan si direkte hva jeg merker, og om jeg er bekymret for sikkerheten, fremfor å la deg gjette."
+        "statement": "[Anspent] Hvis jeg blir sint på deg, kommer du til å avslutte terapien? Jeg må vite hvilke regler som gjelder før jeg sier hva jeg tenker.",
+        "response": "At du er sint på meg, betyr ikke i seg selv at terapien avsluttes. Vi kan snakke om det. Hvis det kommer trusler eller utrygge handlinger, tar jeg det opp direkte. La oss avklare grensene før du bestemmer hva du vil si."
       }
     },
     {
@@ -29306,8 +29480,8 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Torn is ambivalent delivery rather than a split-person label. Preserve both the client concern and uncertainty about the therapists actual feelings. Do not presuppose withheld information from a concern about a tired expression; invite the reported relational experience without asserting actual boredom.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add a real-world fit/cost concern with ambivalence, client choice and no automatic assumption that continuing therapy is the right answer. Independent clinical approval remains pending. Name her particular fear that the therapist sees her as not trying, before reviewing attendance choices.",
       "id": "dp_alliance-repair_case-nina_03",
       "order": 3,
       "caseId": "case-nina",
@@ -29316,19 +29490,19 @@
       "difficulty": "moderate",
       "riskFlags": [],
       "en": {
-        "statement": "[Torn] Sometimes when I talk about chores and the kids, I see you look tired and wonder if even you are sick of this.",
-        "response": "You notice tiredness in my face and wonder whether I am tired of hearing about your life. I am sorry my expression leaves you unsure. I can tell you what I am noticing rather than leave you to guess. How is it for you when I look tired?"
+        "statement": "[Apologetic] I am not sure I should keep coming. I like having this hour, but I feel guilty paying for it when the boys need things. I worry you will think I am not trying.",
+        "response": "You value this hour and feel guilty about the cost, and you worry I will think you are not trying. I want us to review whether continuing, pausing or ending fits your situation, without you having to prove your effort to me."
       },
       "no": {
-        "statement": "[Ambivalent] Noen ganger når jeg snakker om husarbeid og barna, ser jeg at du virker trøtt, og da lurer jeg på om selv du er lei av dette.",
-        "response": "Du ser trøtthet i ansiktet mitt og lurer på om jeg er lei av å høre om livet ditt. Jeg beklager at uttrykket mitt gjør deg usikker. Jeg kan si hva jeg legger merke til, fremfor å la deg gjette. Hvordan er det for deg når jeg ser trøtt ut?"
+        "statement": "[Unnskyldende] Jeg er ikke sikker på om jeg bør fortsette å komme. Jeg liker å ha denne timen, men får dårlig samvittighet for å betale når guttene trenger ting. Jeg er redd du skal tro at jeg ikke prøver.",
+        "response": "Denne timen betyr noe for deg og gir deg dårlig samvittighet for prisen, og du er redd jeg skal tro at du ikke prøver. Jeg vil at vi ser på om det passer din situasjon å fortsette, ta pause eller avslutte, uten at du må bevise innsatsen din for meg."
       }
     },
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Make the blank-place image idiomatic without forcing a hidden wish or requiring a ready answer.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Retain specific acknowledgment and a feasible adjustment without making apology obligatory for asking a legitimate question. Independent clinical approval remains pending.",
       "id": "dp_alliance-repair_case-nina_06",
       "order": 6,
       "caseId": "case-nina",
@@ -29338,11 +29512,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Lost] When you ask what I want, I feel abandoned, like I am supposed to know alone. I have spent years guessing what everyone else wants, so the question drops me into a blank place.",
-        "response": "My question left you feeling alone with something you do not yet know. I am sorry. We can take it more slowly and explore it together; you do not have to arrive with an answer."
+        "response": "When I ask what you want, it feels as if you have to find the answer alone. We can stay with not knowing and explore it together; you do not need an answer ready for me."
       },
       "no": {
         "statement": "[Fortapt] Når du spør hva jeg vil, føler jeg meg forlatt, som om jeg skal vite det alene. Jeg har brukt år på å gjette hva alle andre vil, så når du spør, blir det helt blankt for meg.",
-        "response": "Spørsmålet mitt fikk deg til å kjenne deg alene med noe du ennå ikke vet. Unnskyld. Vi kan ta det langsommere og utforske det sammen. Du trenger ikke ha et svar klart."
+        "response": "Når jeg spør hva du vil, kjennes det som om du må finne svaret alene. Vi kan være i det å ikke vite og utforske det sammen. Du trenger ikke ha et svar klart til meg."
       }
     },
     {
@@ -29474,8 +29648,8 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Make dropped and there-has-to-be-a-clock idiomatic, preserving the clients experience of lost connection without treating the agreed ending time as a boundary violation.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Offer a shorter specific next turn with feasible preparation and room for response. Do not require an apology for keeping agreed time or a complete transition/support plan in one utterance. Independent clinical approval remains pending.",
       "id": "dp_alliance-repair_case-aisha_02",
       "order": 2,
       "caseId": "case-aisha",
@@ -29485,18 +29659,18 @@
       "riskFlags": [],
       "en": {
         "statement": "[Desperate] When the session ended exactly on time, it felt like you dropped me. I know there has to be a clock, but the way it happened made me feel like the connection disappeared the second the hour was over.",
-        "response": "When we ended, you felt the connection disappear. I'm sorry the ending felt so abrupt. We need to keep the agreed time, and I can begin preparing the ending earlier so it isn't just the clock stopping us. Could we leave time to check how you are and agree on what support is available until we meet again?"
+        "response": "When we ended, you felt our connection disappear. We need to keep the agreed time, and I can begin preparing the ending with you earlier. I want to hear what was hardest about how we ended."
       },
       "no": {
         "statement": "[Desperat] Da timen sluttet presis, føltes det som om du plutselig lot meg stå alene. Jeg vet at vi må passe tiden, men måten det skjedde på fikk det til å kjennes som om kontakten forsvant i samme sekund som timen var over.",
-        "response": "Da vi avsluttet, kjente du at kontakten forsvant. Jeg beklager at avslutningen kjentes så brå. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen tidligere, så det ikke bare er klokka som stopper oss. Kan vi sette av tid til å høre hvordan du har det, og bli enige om hvilken støtte som er tilgjengelig frem til vi møtes igjen?"
+        "response": "Da vi avsluttet, kjente du at kontakten mellom oss forsvant. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen sammen med deg tidligere. Jeg vil høre hva som var vanskeligst ved måten vi avsluttet på."
       }
     },
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Preserve probably as uncertainty about email arrangements; do not invent an agreement to reply overnight.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add ambivalence about changing therapist without fault or an established contact-agreement breach. Support autonomy without a private-feeling claim or nonabandonment guarantee. Independent clinical approval remains pending.",
       "id": "dp_alliance-repair_case-aisha_04",
       "order": 4,
       "caseId": "case-aisha",
@@ -29505,12 +29679,12 @@
       "difficulty": "hard",
       "riskFlags": [],
       "en": {
-        "statement": "[Desperate] I emailed you and did not hear back, and I spiraled all night. I kept checking my phone and telling myself I had ruined the therapy too, even though part of me knew you probably had rules about email.",
-        "response": "You waited for a reply and spent the night fearing you had ruined the therapy. I am sorry the wait was so painful. We need to be clear about when I can answer email and what support is available when I cannot. What did the silence mean to you that night?"
+        "statement": "[Tearful, tense] I might want a different therapist, and I hate saying it. Part of me wants you to make this work. Part of me is scared you will get angry if I leave.",
+        "response": "It is hard to tell me you might want someone else because you are afraid of my reaction. You can question whether we should keep working together. I want to understand what is making you consider a change, without asking you to take care of me."
       },
       "no": {
-        "statement": "[Desperat] Jeg sendte deg en e-post og hørte ikke noe, og jeg ble mer og mer fortvilet utover natten. Jeg sjekket telefonen om og om igjen og sa til meg selv at jeg hadde ødelagt terapien også, selv om en del av meg visste at du antakelig har regler for e-post.",
-        "response": "Du ventet på et svar og var redd hele natten for at du hadde ødelagt terapien. Jeg beklager at ventingen var så vond. Vi trenger å være tydelige på når jeg kan svare på e-post, og hvilken støtte som er tilgjengelig når jeg ikke kan. Hva betydde stillheten for deg den natten?"
+        "statement": "[På gråten, anspent] Kanskje jeg vil gå til en annen terapeut, og jeg hater å si det. En del av meg vil at du skal få dette til å virke. En annen del er redd du blir sint hvis jeg slutter.",
+        "response": "Det er vanskelig å si at du kanskje vil gå til en annen, fordi du er redd for reaksjonen min. Du kan ta opp om vi skal fortsette å jobbe sammen. Jeg vil forstå hva som får deg til å vurdere en endring, uten at du skal ta vare på meg."
       }
     },
     {
@@ -29558,8 +29732,8 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Make adding a session ordinary scheduling language; retain the no, professional limits and realistic support plan.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Receive the impact of an availability limit without inventing wrongdoing, promising an extra session or treating acknowledgment as completed repair. Independent clinical approval remains pending. Name her particular fear that her need is too much for the therapist before discussing other support.",
       "id": "dp_alliance-repair_case-aisha_08",
       "order": 8,
       "caseId": "case-aisha",
@@ -29569,11 +29743,11 @@
       "riskFlags": [],
       "en": {
         "statement": "[Desperate] When you said we could not add an extra session this week, it felt like rejection. I heard the scheduling limit, but underneath it I heard, Your need is too much for me.",
-        "response": "I cannot add a session this week, and my no left you feeling rejected, as though your need was too much. I am sorry. What was it like to hear that no from me? We can take time with that and agree together on support until we meet again."
+        "response": "I cannot add a session this week. My no left you feeling rejected, as if your need was too much for me. I want to hear about that before we decide what support might help until we meet again."
       },
       "no": {
         "statement": "[Desperat] Da du sa at vi ikke kunne legge inn en ekstra time denne uken, føltes det som avvisning. Jeg hørte at det handlet om timeplanen, men under det hørte jeg: Behovet ditt er for mye for meg.",
-        "response": "Jeg kan ikke sette opp en ekstra time denne uka, og nei-et mitt fikk deg til å kjenne deg avvist, som om behovet ditt var for mye. Unnskyld. Hvordan var det å få det svaret fra meg? Vi kan bruke tid på det og bli enige om støtte frem til vi møtes igjen."
+        "response": "Jeg kan ikke sette opp en ekstra time denne uka. Neiet mitt fikk deg til å kjenne deg avvist, som om behovet ditt var for mye for meg. Jeg vil høre om det før vi bestemmer hvilken støtte som kan hjelpe frem til vi møtes igjen."
       }
     },
     {
@@ -29595,6 +29769,27 @@
       "no": {
         "statement": "[På gråten, anklagende] Du sa at vi skulle snakke om ferien din i dag. Så måtte jeg ta det opp. Hvis jeg ikke passer på, glemmer du bare det som betyr noe for meg.",
         "response": "Vi hadde avtalt å snakke om ferien min i dag, og jeg ga det ikke plass før du tok det opp. Unnskyld. Du satt igjen med følelsen av at du måtte passe på det som betyr noe. La oss bruke tid på det nå og avtale hvordan vi skal håndtere feriepausen. Hvordan var det å måtte ta det opp med meg?"
+      }
+    },
+    {
+      "skillId": "alliance-repair",
+      "reviewStatus": "pending",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add guarded, possibly compliant withdrawal with ambiguous meaning; check directly rather than declare consent, rupture or therapist fault. Independent clinical approval remains pending.",
+      "id": "dp_alliance-repair_case-david_06",
+      "order": 6,
+      "caseId": "case-david",
+      "caseLabel": "David (Hard)",
+      "caseName": "David H.",
+      "difficulty": "hard",
+      "riskFlags": [],
+      "en": {
+        "statement": "[After a challenge; folds his arms and looks away, answers becoming shorter] Fine. Carry on. You are the expert.",
+        "response": "You say I should carry on, and your answers became shorter after my challenge. I would like to check how it landed before going further. You can disagree with me or ask us to pause it."
+      },
+      "no": {
+        "statement": "[Etter en utfordring; legger armene i kors og ser bort, svarene blir kortere] Greit. Fortsett. Du er eksperten.",
+        "response": "Du sier at jeg skal fortsette, og svarene dine ble kortere etter at jeg utfordret deg. Jeg vil gjerne undersøke hvordan det var for deg før vi går videre. Du kan være uenig med meg eller be om at vi lar det ligge."
       }
     },
     {
@@ -29837,8 +30032,8 @@
     {
       "skillId": "alliance-repair",
       "reviewStatus": "pending",
-      "reviewPass": "2026-12-15-alliance-repair",
-      "reviewFocus": "Make hearing his current life idiomatic and avoid adding a count of foster homes; preserve asking before returning to the history.",
+      "reviewPass": "2026-12-15-chairwork-alliance-coherence",
+      "reviewFocus": "Add a terse treatment-fit concern without inventing misconduct or reading ambivalence as resistance; respect the choice to leave. Independent clinical approval remains pending.",
       "id": "dp_alliance-repair_case-marcus_10",
       "order": 10,
       "caseId": "case-marcus",
@@ -29849,12 +30044,12 @@
         "trauma"
       ],
       "en": {
-        "statement": "[Flat] You ask about foster care almost every session, and after a while it feels like digging. I start wondering whether you are listening to me now, or only looking for the old story underneath everything.",
-        "response": "I kept returning to foster care when you wanted me to hear your life now. I am sorry. We can leave that history aside. I will ask before returning to it, and I want to hear what matters to you today."
+        "statement": "[Flat] Don’t know if coming back is worth it. Not saying you did anything. Just tired of trying.",
+        "response": "You are unsure whether coming back is worth the effort. I want to hear that without trying to talk you out of it. We can review what you need and whether to continue, pause or stop."
       },
       "no": {
-        "statement": "[Flatt] Du spør om fosterhjem nesten hver time, og etter hvert kjennes det som graving. Jeg begynner å lure på om du hører på meg nå, eller bare leter etter den gamle historien under alt.",
-        "response": "Jeg har stadig vendt tilbake til tiden i fosterhjem, mens du ville snakke om livet ditt nå. Unnskyld. Vi kan la den historien ligge. Jeg vil spørre før vi går tilbake til den, og jeg vil høre hva som betyr noe for deg i dag."
+        "statement": "[Flatt] Vet ikke om det er verdt å komme tilbake. Sier ikke at du har gjort noe. Bare lei av å prøve.",
+        "response": "Du er usikker på om det er verdt innsatsen å komme tilbake. Jeg vil høre det uten å prøve å overtale deg. Vi kan se på hva du trenger, og om du vil fortsette, ta pause eller slutte."
       }
     },
     {
@@ -42067,11 +42262,11 @@
               "riskFlags": [],
               "en": {
                 "statement": "[Lost] When you ask what I want, I feel abandoned, like I am supposed to know alone. I have spent years guessing what everyone else wants, so the question drops me into a blank place.",
-                "response": "My question left you feeling alone with something you do not yet know. I am sorry. We can take it more slowly and explore it together; you do not have to arrive with an answer."
+                "response": "When I ask what you want, it feels as if you have to find the answer alone. We can stay with not knowing and explore it together; you do not need an answer ready for me."
               },
               "no": {
                 "statement": "[Fortapt] Når du spør hva jeg vil, føler jeg meg forlatt, som om jeg skal vite det alene. Jeg har brukt år på å gjette hva alle andre vil, så når du spør, blir det helt blankt for meg.",
-                "response": "Spørsmålet mitt fikk deg til å kjenne deg alene med noe du ennå ikke vet. Unnskyld. Vi kan ta det langsommere og utforske det sammen. Du trenger ikke ha et svar klart."
+                "response": "Når jeg spør hva du vil, kjennes det som om du må finne svaret alene. Vi kan være i det å ikke vite og utforske det sammen. Du trenger ikke ha et svar klart til meg."
               }
             },
             {

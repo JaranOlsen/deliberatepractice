@@ -4565,8 +4565,8 @@ export const STATEMENT_SETS = {
         "suggestion": "The rules and predictions frighten you before the date happens. Would you try two chairs to hear how that happens? If you want to, sit here as the voice giving the warnings and picture yourself in the other chair. Tell her the first rule or prediction; then we can hear how it affects her."
       },
       {
-        "text": "[Tearful] I still want to tell him, You got to leave, but I had to stay in the apartment with every memory.",
-        "suggestion": "That is something you want to say directly to him. If you are willing, imagine him in the empty chair and say it once: “You got to leave, but I had to stay in the apartment with every memory.” Then we pause before adding anything more."
+        "text": "[Tearful] I still want to tell him, You got to leave, but I had to stay in the apartment with every memory. But I do not want to do the chair thing today.",
+        "suggestion": "Those words to him still matter, and you do not want the chair exercise today. We will leave the chairs alone. You can tell me what you want him to hear, or we can set this aside."
       },
       {
         "text": "[Tearful, then sharp with herself] I was doing okay until I found his scarf. Honestly, Sara, get a grip. It's a scarf. Stop being so pathetic.",
@@ -4624,7 +4624,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Voice catches, jaw tightens] I was about to tell my son I missed him. Then I bit down and asked about his homework. You don't dump that stuff on a kid.",
-        "suggestion": "You tightened your jaw and stopped the words about missing him. Would you explore that stopping with two chairs? This is about understanding it, not deciding what to say to your son. If you're willing, sit here as the voice that stops you, picture yourself in the other chair, and tell him exactly what he must not say."
+        "suggestion": "You tighten your jaw and turn to homework just as the words about missing him appear. Would you use two chairs to explore that stopping? This does not decide what to tell your son. If you want to try, use this chair for the stopping side and picture yourself wanting to speak in the other. Begin by showing how you turn to the homework question, without forcing the jaw tension."
       }
     ],
     "case-jason": [
@@ -4638,7 +4638,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Anxious] When I want to join a conversation, my throat tightens and I tell myself to wait for the perfect opening. Then the opening passes, and I feel relieved and humiliated at the same time.",
-        "suggestion": "The tightening and waiting seem to stop you from joining in. Would you try two chairs to explore how you do that? If you want to, sit here as the voice telling you to wait and picture yourself wanting to join in the other chair. Tell him to wait for the perfect opening; then we can switch and hear what that does to him."
+        "suggestion": "You tighten and wait until the chance to speak has passed. Would you explore that stopping with two chairs? If you want to, use this chair for the side making you wait and picture yourself wanting to join in the other. Begin by showing how you keep him waiting for the perfect opening; you do not have to tighten your throat to show it."
       },
       {
         "text": "[Ashamed] After I say hello awkwardly, I replay it for hours and call myself creepy. It is not just, That was awkward. It becomes, People can tell there is something off about you, and now they know to stay away.",
@@ -4712,7 +4712,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense and ashamed] When I start to say I am angry, I hear, Do not make trouble. My shoulders go tight, my voice gets polite, and suddenly I am explaining why it was probably not a big deal.",
-        "suggestion": "The “do not make trouble” voice interrupts you as you begin to express anger. Would you try two chairs to explore that stopping? If you agree, use this chair for the warning voice and imagine yourself with the anger in the other. Begin by saying the first instruction that stops her from speaking; then we can hear from the angry side."
+        "suggestion": "You begin to express anger, then your voice becomes polite and you explain it away. Would you use two chairs to explore that stopping? If you want to try, use this chair for the stopping side and picture yourself with the anger opposite. Start by showing that change into a polite explanation, just as much as you choose."
       },
       {
         "text": "[Distant] I still picture my bedroom door after it happened, waiting to hear my mother come down the hall. She never did. I want to ask her, Why did you never come to my room afterward?",
@@ -4746,7 +4746,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense and angry] I want to tell my father, I was a kid, not one of your soldiers. He made me stand straight and take it, and even now I feel my back lock before I can say how scared I was.",
-        "suggestion": "That is unfinished business with your father around how he treated you. If you are willing, we can place him in the empty chair and have you say that line directly, with me helping keep it contained."
+        "suggestion": "There are words you still want your father to hear about being a child and being afraid. Would you try one sentence to him imagined in the empty chair? If you want to, choose the distance and begin with “I was a kid, not one of your soldiers.” We can pause there."
       },
       {
         "text": "[Tense] When my voice shakes, I cough, sit up straighter, and make my face hard. I can almost hear my father saying, Do not let them see you like that, so I turn it into a stare.",
@@ -4800,7 +4800,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Torn] When anger rises, I smile and ask what everyone wants for dinner. It happens so fast that I barely notice the anger until later, when I am wiping the counter too hard and imagining what I wish I had said.",
-        "suggestion": "You smile and turn to dinner just as anger appears. Would you try two chairs to see how that stops the anger? If you want to, use this chair for the side turning to everyone's needs and picture yourself with the anger opposite. Show the smile and the dinner question, or tell her to put her anger aside. Then we can hear how she receives that."
+        "suggestion": "You smile and ask about dinner just as anger appears. Would you try two chairs to explore that stopping? If you want to, use this chair for the side turning to everyone’s needs and picture yourself with the anger in the other. Begin by showing the smile and asking the dinner question as you do when you put the anger aside."
       },
       {
         "text": "[Guilty] If dinner is not ready, I call myself useless. I can have worked all day, answered everyone's messages, helped the boys, and still one missed thing becomes proof that I am failing at the only job that matters.",
@@ -4820,7 +4820,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tears rise; gives a quick smile] I was going to say I'm angry with her. No, that's not fair. Smile, Nina. She's got enough to deal with. Don't make it worse.",
-        "suggestion": "You were about to say you were angry, then smiled and told yourself to stop. Would you explore that stopping with two chairs so we can understand what it does? If you're willing, sit here as the voice saying 'don't make it worse,' picture yourself in the other chair, and tell her what she's not allowed to express."
+        "suggestion": "You start to express anger, then smile and take care of her instead. Would you explore that stopping with two chairs? If you want to try, use this chair for the side turning you toward her needs and picture yourself with the anger opposite. Show the smile and how you change from “I am angry” to “she has enough to deal with.”"
       },
       {
         "text": "[Quietly resentful] The headteacher thanked me for 'never saying no.' I wanted to tell her it wasn't a compliment. I'd been asking for help all term. I still go over what I should have said.",
@@ -4854,7 +4854,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Worried] If you do not answer, my head shows me ten scenes where I am replaced and everyone knows. It goes from one quiet phone to you deciding I am too much, then everyone agreeing I was always too much.",
-        "suggestion": "If I do not answer, the worry shows you scenes of being replaced. We can also talk about what happens between us around replies. Would you first try two chairs to hear that worry and how it affects you? If you want to, use this chair for the worrying voice and picture yourself opposite. Tell her one prediction; then we can switch. We can stop if it feels too much."
+        "suggestion": "Those predictions frighten you, and we need a clear agreement about replies between us. Let’s clarify that before starting a chair exercise. If you then want to explore the worry, one chair can hold the predicting voice and the other the side hearing it; we would begin with one prediction."
       },
       {
         "text": "[Low voice] I never got to tell the person who hurt me, You do not get to make me dirty. The words catch because part of me imagines him laughing, but another part still wants to say them to his face.",
@@ -4873,8 +4873,8 @@ export const STATEMENT_SETS = {
         "suggestion": "You're hurting, and you're attacking yourself as someone nobody can stand. Would you try two chairs to hear that attack and its impact, one sentence at a time? We can stop if it becomes too much. If you're willing, sit here as the voice saying 'you ruin everything,' picture yourself opposite, and say that one sentence directly to her."
       },
       {
-        "text": "[Trembling] My foster mum said I was family. Then they moved me. I want to ask her why she let me believe it, but even picturing her makes me shake.",
-        "suggestion": "There is a painful question you never got to ask her, and even imagining her feels like a lot. We don't have to do this now. Would trying one sentence toward an empty chair feel manageable, if you choose the distance and can stop at any point? If yes, picture her only as clearly as feels safe and begin, 'When you told me I was family…'"
+        "text": "[Trembling] My foster mum said I was family. Then they moved me. I want to ask her why she let me believe it, but even picturing her makes me shake. I am not doing chairs with her today.",
+        "suggestion": "The question still matters, and you do not want to picture her today. We will not do the chair exercise. Would you rather talk without imagining her, or set this aside?"
       }
     ],
     "case-david": [
@@ -4888,7 +4888,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Wounded but sharp] I hate how my father made everything a performance, but the second I say that I start defending him: he pushed me because he believed in me.",
-        "suggestion": "You begin to feel anger toward your father, then defend him. Would you try two chairs to see how that stops the anger? If you want to, sit here as the side defending him and picture yourself with the anger opposite. Tell that side of yourself why he should not be angry; then we can switch and hear how he receives it."
+        "suggestion": "You begin to express anger, then make the case for your father. Would you use two chairs to explore that interruption? If you want to try, use this chair for the side defending him and picture yourself with the anger in the other. Begin by showing how you turn “I hate how he did that” into the explanation that he believed in you."
       },
       {
         "text": "[Dismissive] I tell myself mediocre men lose their families and deserve it. The word mediocre is worse than cruel; it means I became ordinary, replaceable, the kind of man nobody has a reason to choose.",
@@ -4938,14 +4938,14 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Furious] Even in here, imagining telling that foster father I hate him makes my jaw lock. I hear, Don't say that. Don't make it worse.",
-        "suggestion": "Your jaw tightens and you tell yourself not to express the anger. Would you use two chairs to understand that stopping, without making yourself face your foster father? If you want to, sit here as the voice saying 'don't make it worse' and picture yourself in the other chair. Say that warning to yourself there; then we can pause and hear its effect."
+        "suggestion": "Your jaw locks as you start to express the anger. Would you use two chairs to explore that stopping, without picturing your foster father? If you want to, use this chair for the stopping side and imagine yourself wanting to speak in the other. Begin by showing how you stop the words, or describing it if showing is too much; do not force the jaw tension."
       },
       {
         "text": "[Flat] I tell myself I should be over it by now; other people had it worse and still function. When I cannot sleep or fill out paperwork, the voice says I am using the past as an excuse.",
         "suggestion": "The dismissing voice uses comparison to make the impact of trauma sound like an excuse. Would you give that dismissing voice one chair and the side living with the trauma the other? You can stop. If you choose to try, start as the dismissing voice: tell him he should be over it by now and that others function better."
       },
       {
-        "text": "[Low voice] I want to ask my foster mother why nobody came when I knocked. I remember keeping it quiet at first, then knocking harder, then stopping because I figured I was making it worse. I never got to ask if she heard me.",
+        "text": "[Low voice] Want to ask my foster mother if she heard me knocking. Quiet at first. Then harder. Then I stopped. Thought I was making it worse. Never asked her.",
         "suggestion": "That sounds like unfinished business with your foster mother around being left alone and unheard. If you are willing, we can put her in the empty chair and let you ask the question directly: 'did you hear me knocking?' We will keep it slow, with pauses, so you choose how much to say."
       },
       {
@@ -4957,8 +4957,8 @@ export const STATEMENT_SETS = {
         "suggestion": "You fear waking disoriented, and the warnings keep you half-alert. Would you try two chairs to explore those warnings? We do not have to decide that all the sleep difficulty comes from worry. If you want to, use this chair for the warning voice and picture yourself trying to sleep opposite. Tell him the first thing you fear will happen; then we can hear its effect and pause."
       },
       {
-        "text": "[Furious] I still want to tell my father, You brought the war home and made us live inside it. He would talk about what happened to him like it explained everything, but I was the one listening for his boots at night.",
-        "suggestion": "There is still something you want to tell your father about the violence and fear at home. If you want to try, imagine him in the empty chair at a distance you choose and begin with “You brought the war home.” Then we can pause and notice that you are here in this room."
+        "text": "[Quietly] I still want to tell the mate I lost little things. Something from work. Then I remember he is gone. Never know where to put those words.",
+        "suggestion": "There are ordinary things you still want to tell him. Would you try one with him imagined in the empty chair? If you want to, picture him at a distance you choose and begin with one thing from work you wish you could tell him. We can pause there."
       },
       {
         "text": "[Ashamed] Needing help makes me tell myself I am useless. If I cannot handle paperwork, sleep, phone calls, normal things, then I hear, What are you even good for? So I stop asking and let things pile up.",
@@ -4974,7 +4974,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Voice catches, stares at the floor] There it is. Shut it down. Tighten everything. If I let that sadness out, I won't get it back in.",
-        "suggestion": "You tighten your body to stop the sadness from coming out. Would you explore just that stopping with two chairs, without asking yourself to release all the sadness? If it feels manageable, sit here as the voice saying 'shut it down,' picture yourself in the other chair, and give him that one instruction. We can pause immediately if needed."
+        "suggestion": "You tighten to stop the sadness. Would you use two chairs to explore how you do that, without making the sadness come out? If you choose to try, use this chair for the stopping side and picture yourself with the sadness opposite. Start by describing or showing how you shut it down, only as much as is manageable; you do not have to tighten harder."
       }
     ]
   },
@@ -5013,8 +5013,8 @@ export const STATEMENT_SETS = {
         "suggestion": "You saw disappointment in my face and wanted to hide what you'd just told me. I'm sorry my expression had that effect. I want to stay with what happened between us before asking more about his profile. What was it like to see that look from me?"
       },
       {
-        "text": "[Anxious] When you asked who else supports me, it sounded like you were trying to pass me off to someone else.",
-        "suggestion": "My question about support sounded like I wanted to send you elsewhere. I am sorry. I was asking who you can turn to between sessions. I want us to discuss that together, with room for what you need from me too."
+        "text": "[Hesitant] What if this still is not helping after a few more sessions? I am scared to say that in case you give up on me.",
+        "suggestion": "You are worried that saying this is not helping would make me give up on you. I want us to be able to review what is and is not useful, including changing the approach. What feels least helpful so far?"
       },
       {
         "text": "[Softly] When you look down at your notes while I talk about him, I feel like you leave for a second.",
@@ -5052,7 +5052,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Tense] You did not challenge me when I got loud, and now I wonder if you are scared of me.",
-        "suggestion": "I did not challenge you when your voice got louder, and now you wonder whether I am afraid of you. I am sorry I left you guessing. What was it like for you that I did not challenge you? I can tell you honestly what is happening for me; we can then agree how I can respond more clearly."
+        "suggestion": "My silence left you unsure whether I was afraid of you. I want to hear what you needed from me then, and be clearer about my own response rather than leave you guessing."
       },
       {
         "text": "[Ashamed] When I mentioned drinking, your face changed for a second. Maybe I am reading into it, but I felt judged, like you had just put me in the bad husband category.",
@@ -5117,8 +5117,8 @@ export const STATEMENT_SETS = {
         "suggestion": "I asked you to look at me, and you felt inspected and lost the words. I am sorry. We can talk without eye contact. Where would it feel more comfortable to look while we talk?"
       },
       {
-        "text": "[Quietly] When you asked why I did not go to the party, I heard judgment in it. I know it was probably just a question, but it sounded like, Explain yourself, and I felt small.",
-        "suggestion": "My question sounded like a demand to explain yourself, and you felt small. I am sorry. We can put the party aside for a moment. I want to understand what that question was like to hear from me."
+        "text": "[After a question about his body; looks down, answers more briefly than before] Yes. Fine. I don’t know. Whatever you think.",
+        "suggestion": "Your answers became shorter after my question about your body. I would like to check how that question was for you. We do not have to keep going with it."
       },
       {
         "text": "[Very quiet] You said 'just tell them what you need.' If it was just that, I wouldn't be here. I felt a bit stupid after that.",
@@ -5159,8 +5159,8 @@ export const STATEMENT_SETS = {
         "suggestion": "My suggestion felt like being pulled into something before you'd agreed to it. I'm sorry. We can set that suggestion aside. I want us to agree on whether to try anything and how much, before we begin. What do you need me to understand about how that suggestion felt?"
       },
       {
-        "text": "[Flat] You moved from my ex to childhood so quickly that it felt like you were following a checklist. I had barely said what happened this week before it became about the past.",
-        "suggestion": "I moved to childhood before hearing what happened this week. I am sorry. We can return to what you were telling me about your ex, without looking for a link to the past. What did I pass over?"
+        "text": "[Flat, guarded] Do we have to work on childhood for this to count as therapy? I need to get through my shifts. I am not sure I want more feelings right now.",
+        "suggestion": "You want help getting through your shifts, and you are unsure whether going into childhood or feeling more is what you want here. Let’s agree on what you need from the work before choosing another exercise."
       },
       {
         "text": "[Ashamed] When you asked how much wine I drink, I heard that voice people use when they already know the answer and are disappointed. I shut down because I thought you were seeing me as another problem to manage.",
@@ -5182,7 +5182,7 @@ export const STATEMENT_SETS = {
     "case-carlos": [
       {
         "text": "[Defensive] Sometimes it feels like you hear respect as just ego, like you do not get what it meant where I grew up.",
-        "suggestion": "I hear that I have made your need for respect sound as though you only care about yourself. I am sorry. I want to understand what respect meant where you grew up before we decide what needs to change. What have I missed?"
+        "suggestion": "You want me to take seriously what respect meant where you grew up. I want to understand that rather than reduce it to ego. What have I missed in how I have listened to you?"
       },
       {
         "text": "[Tense] When you kept saying 'slow down,' it sounded like you wanted me to act soft. I know you probably meant regulate, but in my head it became, Be smaller, be easier to handle.",
@@ -5205,8 +5205,8 @@ export const STATEMENT_SETS = {
         "suggestion": "I hear that talking about repair sounded like judging you as a bad father. I am sorry. Taking responsibility for what happened should not mean reducing you to that label. What do you need me to understand before we continue?"
       },
       {
-        "text": "[Wounded but sharp] You glanced at the door after I got angry, and I felt like you were checking an escape route.",
-        "suggestion": "You saw me look at the door and felt I wanted to get away from you. I am sorry my glance left you with that. I can speak directly about what I am noticing and any safety concerns, rather than leave you to guess."
+        "text": "[Tense] If I get angry with you, are you going to end therapy? I need to know the rules before I say what I am thinking.",
+        "suggestion": "Being angry with me does not by itself mean therapy ends. We can talk about it. If there are threats or unsafe actions, I will address them directly. Let’s make those limits clear before you decide what to say."
       },
       {
         "text": "[Defensive] When you brought up drinking, you sounded exactly like my wife, like you already had the case built. I came in ready to be honest, and then I felt like I was on trial.",
@@ -5239,8 +5239,8 @@ export const STATEMENT_SETS = {
         "suggestion": "When I asked for his perspective, yours felt lost again. I'm sorry. I can pause that question and give your experience more room. What had you needed me to hear when I turned to his side?"
       },
       {
-        "text": "[Torn] Sometimes when I talk about chores and the kids, I see you look tired and wonder if even you are sick of this.",
-        "suggestion": "You notice tiredness in my face and wonder whether I am tired of hearing about your life. I am sorry my expression leaves you unsure. I can tell you what I am noticing rather than leave you to guess. How is it for you when I look tired?"
+        "text": "[Apologetic] I am not sure I should keep coming. I like having this hour, but I feel guilty paying for it when the boys need things. I worry you will think I am not trying.",
+        "suggestion": "You value this hour and feel guilty about the cost, and you worry I will think you are not trying. I want us to review whether continuing, pausing or ending fits your situation, without you having to prove your effort to me."
       },
       {
         "text": "[Apologetic] When you say boundaries, I hear it like you are saying I should already know how to do basic life. I sit here nodding, but inside I feel like a failing adult and mother.",
@@ -5252,7 +5252,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Lost] When you ask what I want, I feel abandoned, like I am supposed to know alone. I have spent years guessing what everyone else wants, so the question drops me into a blank place.",
-        "suggestion": "My question left you feeling alone with something you do not yet know. I am sorry. We can take it more slowly and explore it together; you do not have to arrive with an answer."
+        "suggestion": "When I ask what you want, it feels as if you have to find the answer alone. We can stay with not knowing and explore it together; you do not need an answer ready for me."
       },
       {
         "text": "[Tired] When you suggested rest, it sounded like you do not understand my actual life. I went home thinking, She has no idea what the kitchen, the boys, my mother, and the messages look like by 9 p.m.",
@@ -5286,15 +5286,15 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] When the session ended exactly on time, it felt like you dropped me. I know there has to be a clock, but the way it happened made me feel like the connection disappeared the second the hour was over.",
-        "suggestion": "When we ended, you felt the connection disappear. I'm sorry the ending felt so abrupt. We need to keep the agreed time, and I can begin preparing the ending earlier so it isn't just the clock stopping us. Could we leave time to check how you are and agree on what support is available until we meet again?"
+        "suggestion": "When we ended, you felt our connection disappear. We need to keep the agreed time, and I can begin preparing the ending with you earlier. I want to hear what was hardest about how we ended."
       },
       {
         "text": "[Mistrustful] This is awkward, but after you asked so much about who I sleep with, I wondered if you were interested in me like that.",
         "suggestion": "Thank you for telling me. My questions left you wondering whether this was personal interest. I am sorry. This relationship is professional and will not become sexual or romantic. I can explain why I asked, and we can leave those questions aside while we talk about your concern."
       },
       {
-        "text": "[Desperate] I emailed you and did not hear back, and I spiraled all night. I kept checking my phone and telling myself I had ruined the therapy too, even though part of me knew you probably had rules about email.",
-        "suggestion": "You waited for a reply and spent the night fearing you had ruined the therapy. I am sorry the wait was so painful. We need to be clear about when I can answer email and what support is available when I cannot. What did the silence mean to you that night?"
+        "text": "[Tearful, tense] I might want a different therapist, and I hate saying it. Part of me wants you to make this work. Part of me is scared you will get angry if I leave.",
+        "suggestion": "It is hard to tell me you might want someone else because you are afraid of my reaction. You can question whether we should keep working together. I want to understand what is making you consider a change, without asking you to take care of me."
       },
       {
         "text": "[Hurt] When you said boundaries, I heard, Here is the rule for keeping you away. It felt less like care and more like punishment for needing too much.",
@@ -5310,7 +5310,7 @@ export const STATEMENT_SETS = {
       },
       {
         "text": "[Desperate] When you said we could not add an extra session this week, it felt like rejection. I heard the scheduling limit, but underneath it I heard, Your need is too much for me.",
-        "suggestion": "I cannot add a session this week, and my no left you feeling rejected, as though your need was too much. I am sorry. What was it like to hear that no from me? We can take time with that and agree together on support until we meet again."
+        "suggestion": "I cannot add a session this week. My no left you feeling rejected, as if your need was too much for me. I want to hear about that before we decide what support might help until we meet again."
       },
       {
         "text": "[Panicked] You sounded so calm when I was falling apart that I thought you did not care. I know calm can be grounding, but it felt like you were on the other side of glass watching me lose it.",
@@ -5351,8 +5351,8 @@ export const STATEMENT_SETS = {
         "suggestion": "\"Self-protection\" sounded like a diagnosis hidden in softer words. I am sorry. We can leave that term aside and look at what actually happens in a difficult conversation, without deciding beforehand what it says about you."
       },
       {
-        "text": "[Wounded but sharp] When I told you my wife cried, you seemed to take her pain more seriously than mine. When I speak sharply here, it seems like you hear arrogance. When I describe her tears, you hear pain.",
-        "suggestion": "When you described her tears, I focused on her pain, while you felt I heard arrogance in your sharp words. I'm sorry I left your pain unheard. I want to listen for it without making the two of you compete for whose hurt matters. What had you needed me to understand then?"
+        "text": "[After a challenge; folds his arms and looks away, answers becoming shorter] Fine. Carry on. You are the expert.",
+        "suggestion": "You say I should carry on, and your answers became shorter after my challenge. I would like to check how it landed before going further. You can disagree with me or ask us to pause it."
       },
       {
         "text": "[Controlled] When you asked for details about the affair, I felt judged and exposed. I could not tell whether the questions were helping the work or whether I was being made to confess.",
@@ -5417,8 +5417,8 @@ export const STATEMENT_SETS = {
         "suggestion": "I said \"safe here\" as if I could decide how the room feels to you. I am sorry. I can ask what helps you feel less on guard instead of telling you that you are safe. What do I need to understand about this room right now?"
       },
       {
-        "text": "[Flat] You ask about foster care almost every session, and after a while it feels like digging. I start wondering whether you are listening to me now, or only looking for the old story underneath everything.",
-        "suggestion": "I kept returning to foster care when you wanted me to hear your life now. I am sorry. We can leave that history aside. I will ask before returning to it, and I want to hear what matters to you today."
+        "text": "[Flat] Don’t know if coming back is worth it. Not saying you did anything. Just tired of trying.",
+        "suggestion": "You are unsure whether coming back is worth the effort. I want to hear that without trying to talk you out of it. We can review what you need and whether to continue, pause or stop."
       },
       {
         "text": "[Flat, angry] I told you I hadn't slept after last time. You asked whether the memory was clearer. You didn't hear me. I'm not doing that again.",

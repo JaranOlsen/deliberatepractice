@@ -1730,7 +1730,7 @@ export const LANGUAGE_OVERRIDES = {
     "marker-recognition-chairwork": {
       "name": "Gjenkjenne markører og etablere stolarbeid",
       "description": "Gjenkjenn selvkritikk, skremmende bekymringer, selvavbrytelse eller uavklarte følelser overfor en viktig person. Finn sammen med klienten en passende stoloppgave å begynne på.",
-      "summary": "Lytt etter hvordan den følelsesmessige vansken kommer til uttrykk. Ved en selvkritisk splitt angriper eller presser klienten seg selv. Ved en bekymrings- eller angstsplitt skremmer klienten seg selv med forestillinger om hva som kan gå galt. Bekymring og katastrofetenkning regnes her som en variant av en selvkritisk splitt. Legg merke til hvordan den skremmer, fremfor å behandle den som et anklagende angrep. Ved selvavbrytelse stopper hen følelser, behov eller uttrykk. Et uoppgjort forhold innebærer vedvarende uavklarte følelser overfor en viktig person, også noen klienten fortsatt har i livet sitt.\n\nVed selvkritikk eller bekymring kan en tostolsdialog tydeliggjøre stemmen som angriper eller skremmer, og hvordan den virker på den som hører den. Ved selvavbrytelse inviterer du klienten til å vise hvordan hen stopper uttrykket: strammer seg, svelger ordene eller vender seg bort. Ved et uoppgjort forhold gir en tom stol mulighet til å henvende seg til den forestilte andre. Følelsen kan være sårethet, sinne, frykt, sorg, skyldfølelse eller lengsel; det trenger ikke være en klage.\n\nSett ord på det du merker med hverdagsspråk, gi en kort opplevelsesnær begrunnelse, undersøk om klienten vil prøve, og avklar hvem eller hva hver stol representerer. Gi én konkret invitasjon til å begynne, med rom for å si nei eller endre tempo. Selvavbrytelse vises gjennom klientens eget uttrykk; ikke be en annen deltaker holde hen fast. Nummenhet alene viser ikke hvordan klienten avbryter følelser; undersøk prosessen uten å kreve at en skjult følelse skal komme fram. En samtale i fantasien forplikter ikke klienten til å si det samme i virkeligheten og forteller ikke hva den andre faktisk tenker. Her øver dere på å gjenkjenne og starte en oppgave, ikke på hele prosessen frem til en løsning.",
+      "summary": "Lytt etter hvordan den følelsesmessige vansken kommer til uttrykk. Ved en selvkritisk splitt angriper eller presser klienten seg selv. Ved en bekymrings- eller angstsplitt skremmer klienten seg selv med forestillinger om hva som kan gå galt. Bekymring og katastrofetenkning regnes her som en variant av en selvkritisk splitt. Legg merke til hvordan den skremmer, fremfor å behandle den som et anklagende angrep. Ved selvavbrytelse stopper hen følelser, behov eller uttrykk. Et uoppgjort forhold innebærer vedvarende uavklarte følelser overfor en viktig person, også noen klienten fortsatt har i livet sitt.\n\nVed selvkritikk eller bekymring kan en tostolsdialog tydeliggjøre stemmen som angriper eller skremmer, og hvordan den virker på den som hører den. Ved selvavbrytelse inviterer du klienten til å vise hvordan hen stopper uttrykket: endrer tonefall, smiler sinnet bort, strammer seg, svelger ordene eller vender seg bort. En beskjed om å la være å uttrykke noe kan inngå; gjør selve avbrytelsen tydelig fremfor bare å snakke om beskjeden. Ved et uoppgjort forhold gir en tom stol mulighet til å henvende seg til den forestilte andre. Følelsen kan være sårethet, sinne, frykt, sorg, skyldfølelse eller lengsel; det trenger ikke være en klage.\n\nSett ord på det du merker med hverdagsspråk, gi en kort opplevelsesnær begrunnelse, undersøk om klienten vil prøve, og avklar hvem eller hva hver stol representerer. Gi én konkret invitasjon til å begynne, med rom for å si nei eller endre tempo. Selvavbrytelse vises gjennom klientens eget uttrykk; ikke be en annen deltaker holde hen fast. Nummenhet alene viser ikke hvordan klienten avbryter følelser; undersøk prosessen uten å kreve at en skjult følelse skal komme fram. En samtale i fantasien forplikter ikke klienten til å si det samme i virkeligheten og forteller ikke hva den andre faktisk tenker. Her øver dere på å gjenkjenne og starte en oppgave, ikke på hele prosessen frem til en løsning.\n\nEt passende neste svar kan også være å undersøke en usikker markør, avklare en bekymring for samarbeidet eller vente med oppgaven. Hvis klienten sier tydelig nei, respekter valget uten en ny invitasjon til stolarbeid. Det å bli enige om hvorvidt og hvordan dere skal fortsette, er en del av samarbeidet om oppgaven.",
       "marker": "Selvangrep, forestillinger som skremmer eller presser klienten, en måte å stoppe egne følelser eller uttrykk på, eller uavklarte følelser overfor en viktig person. Undersøk prosessen og om klienten er klar og villig før du foreslår stoloppgaven.",
       "aim": "Gjenkjenn den følelsesmessige prosessen og etabler sammen med klienten en passende stoloppgave tydelig nok til at klienten kan begynne.",
       "practiceFocus": "Sett ord på prosessen, forklar posisjonene, undersøk om klienten vil prøve, og tilby ett konkret første steg.",
@@ -5645,8 +5645,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Reglene og spådommene skremmer deg før daten skjer. Vil du prøve to stoler for å høre hvordan det skjer? Hvis du vil, sitt her som stemmen som advarer, og se deg selv for deg i den andre stolen. Si den første regelen eller spådommen til henne; så kan vi høre hvordan den virker på henne."
     },
     "dp_marker-recognition-chairwork_case-sara_10": {
-      "text": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.»",
-      "suggestion": "Den setningen ønsker du å si direkte til ham. Hvis du vil, kan du se ham for deg i den tomme stolen og si den én gang: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Så stopper vi før vi legger til noe mer."
+      "text": "[På gråten] Jeg har fortsatt lyst til å si til ham: «Du fikk gå, men jeg måtte bli igjen i leiligheten med alle minnene.» Men jeg vil ikke gjøre det med stolene i dag.",
+      "suggestion": "Ordene til ham betyr fortsatt noe, og du vil ikke gjøre stoløvelsen i dag. Vi lar stolene være. Du kan fortelle meg hva du ønsker at han skal høre, eller vi kan la temaet ligge."
     },
     "dp_marker-recognition-chairwork_case-michael_01": {
       "text": "[Anspent og skamfull] Hver gang jeg kjenner meg såret, særlig når kona mi sier at jeg virker såret, kommer ordene til faren min tilbake: Slutt å være svak og få kontroll. Da retter jeg meg opp og begynner å snakke som om ingenting traff.",
@@ -5698,7 +5698,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-jason_03": {
       "text": "[Engstelig] Når jeg vil bli med i en samtale, strammer halsen seg, og jeg sier til meg selv at jeg må vente på den perfekte åpningen. Så går åpningen forbi, og jeg kjenner meg lettet og ydmyket samtidig.",
-      "suggestion": "Strammingen og ventingen ser ut til å stoppe deg fra å bli med. Vil du prøve to stoler for å undersøke hvordan du gjør det? Hvis du vil, sitt her som stemmen som ber deg vente, og se deg selv for deg i den andre stolen, der du ønsker å bli med. Be ham vente på den perfekte åpningen; så kan vi bytte og høre hva det gjør med ham."
+      "suggestion": "Du strammer deg og venter til sjansen til å si noe er forbi. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil, bruk denne stolen til siden som får deg til å vente, og se deg selv for deg med ønsket om å bli med i den andre. Begynn med å vise hvordan du får ham til å vente på den perfekte åpningen; du trenger ikke stramme halsen for å vise det."
     },
     "dp_marker-recognition-chairwork_case-jason_04": {
       "text": "[Skamfull] Etter at jeg sier hei på en klein måte, går jeg gjennom det i hodet i timevis og kaller meg creepy. Det er ikke bare: Det var kleint. Det blir til: Folk merker at det er noe rart med deg, og nå vet de at de bør holde avstand.",
@@ -5762,7 +5762,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-laura_09": {
       "text": "[Anspent og skamfull] Når jeg begynner å si at jeg er sint, hører jeg: «Ikke lag bråk.» Skuldrene strammer seg, stemmen blir høflig, og plutselig forklarer jeg hvorfor det sikkert ikke var så farlig.",
-      "suggestion": "«Ikke lag bråk»-stemmen avbryter deg når du begynner å uttrykke sinne. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg med sinnet i den andre. Begynn med den første beskjeden som stopper henne fra å snakke; så kan vi høre fra den sinte siden."
+      "suggestion": "Du begynner å uttrykke sinne, så blir stemmen høflig og du forklarer det bort. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv? Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med sinnet i den andre. Begynn med å vise skiftet til en høflig forklaring, bare så mye som du selv velger."
     },
     "dp_marker-recognition-chairwork_case-laura_10": {
       "text": "[Fjernt] Jeg ser fortsatt for meg døren til rommet mitt etter at det skjedde, mens jeg ventet på å høre moren min komme ned gangen. Hun kom aldri. Jeg vil spørre henne: Hvorfor kom du aldri inn på rommet mitt etterpå?",
@@ -5786,7 +5786,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-carlos_05": {
       "text": "[Anspent og sint] Jeg vil si til faren min: «Jeg var et barn, ikke en av soldatene dine.» Han fikk meg til å stå rett og tåle det, og selv nå låser ryggen seg før jeg klarer å si hvor redd jeg var.",
-      "suggestion": "Det er noe du vil si til faren din om hvordan han behandlet deg. Hvis du vil, se ham for deg i den tomme stolen og begynn med «Jeg var et barn, ikke en av soldatene dine». Vi kan ta én setning om gangen og stoppe når du vil."
+      "suggestion": "Det er ord du fortsatt vil at faren din skal høre om å være et barn og være redd. Vil du prøve én setning med ham i tankene i den tomme stolen? Hvis du vil, velg avstanden og begynn med «Jeg var et barn, ikke en av soldatene dine». Vi kan stoppe der."
     },
     "dp_marker-recognition-chairwork_case-carlos_06": {
       "text": "[Anspent] Når stemmen min skjelver, hoster jeg, retter meg opp og gjør ansiktet hardt. Jeg kan nesten høre faren min si: Ikke la dem se deg sånn, så jeg erstatter det med et stirrende blikk.",
@@ -5830,7 +5830,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-nina_06": {
       "text": "[Splittet] Når sinnet stiger, smiler jeg og spør hva alle vil ha til middag. Det skjer så fort at jeg nesten ikke merker sinnet før senere, når jeg står og vasker benken altfor hardt og ser for meg hva jeg skulle ønske jeg hadde sagt.",
-      "suggestion": "Du smiler og spør hva andre vil ha til middag akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du setter sinnet til side? Hvis du vil, bruk denne stolen til siden som smiler og skifter tema, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør det når du setter sinnet til side."
+      "suggestion": "Du smiler og spør om middagen akkurat når sinnet kommer. Vil du prøve to stoler for å undersøke hvordan du stopper deg selv? Hvis du vil, bruk denne stolen til siden som vender seg mot alles behov, og se deg selv for deg med sinnet i den andre. Begynn med å vise smilet og stille middagsspørsmålet, slik du gjør når du setter sinnet til side."
     },
     "dp_marker-recognition-chairwork_case-nina_07": {
       "text": "[Skyldpreget] Hvis middagen ikke er klar, kaller jeg meg ubrukelig. Jeg kan ha jobbet hele dagen, svart på alles meldinger, hjulpet guttene, og likevel blir én ting jeg ikke rakk til bevis på at jeg svikter i den eneste jobben som betyr noe.",
@@ -5874,7 +5874,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-aisha_07": {
       "text": "[Bekymret] Hvis du ikke svarer, viser hodet mitt ti scener der jeg blir byttet ut og alle vet det. Det går fra én stille telefon til at du bestemmer at jeg er for mye, og så er alle enige om at jeg alltid var for mye.",
-      "suggestion": "Hvis jeg ikke svarer, viser bekymringen deg scener der du blir byttet ut. Vi kan også snakke om det som skjer mellom oss rundt svar. Vil du først prøve to stoler for å høre bekymringen og hvordan den virker på deg? Hvis du vil, bruk denne stolen til stemmen som bekymrer deg, og se deg selv for deg overfor. Fortell henne om den første scenen du frykter; så kan vi bytte. Vi kan stoppe hvis det blir for mye."
+      "suggestion": "De forestillingene skremmer deg, og vi trenger en tydelig avtale om svar mellom timene. La oss avklare det før vi begynner med stolene. Hvis du deretter vil undersøke bekymringen, kan én stol være stemmen som forutsier det som skal skje, og den andre siden som hører den. Vi ville begynt med én forestilling."
     },
     "dp_marker-recognition-chairwork_case-aisha_08": {
       "text": "[Lav stemme] Jeg fikk aldri sagt til personen som skadet meg: «Du får ikke gjøre meg skitten.» Ordene setter seg fast fordi en del av meg ser for seg at han ler, men en annen del vil fortsatt si dem rett til ham.",
@@ -5898,7 +5898,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-david_03": {
       "text": "[Såret, men skarp] Jeg hater hvordan faren min gjorde alt til en prestasjon, men med en gang jeg sier det, begynner jeg å forsvare ham: han presset meg jo fordi han trodde på meg.",
-      "suggestion": "Du begynner å kjenne sinne mot faren din, og så forsvarer du ham. Vil du prøve to stoler for å se hvordan det stopper sinnet? Hvis du vil, sitt her som siden som forsvarer ham, og se deg selv for deg overfor med sinnet. Si til den siden av deg selv hvorfor han ikke bør være sint; så kan vi bytte og høre hvordan han tar det imot."
+      "suggestion": "Du begynner å uttrykke sinne, så argumenterer du til forsvar for faren din. Vil du bruke to stoler til å undersøke hvordan du avbryter deg selv? Hvis du vil prøve, bruk denne stolen til siden som forsvarer ham, og se deg selv for deg med sinnet i den andre. Begynn med å vise hvordan du går fra «jeg hater at han gjorde det» til forklaringen om at han trodde på deg."
     },
     "dp_marker-recognition-chairwork_case-david_04": {
       "text": "[Avvisende] Jeg sier til meg selv at middelmådige menn mister familien sin og fortjener det. Ordet middelmådig er verre enn grusomt; det betyr at jeg ble vanlig, utskiftbar, en mann ingen har noen grunn til å velge.",
@@ -5938,14 +5938,14 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-marcus_03": {
       "text": "[Rasende] Selv her inne låser kjeven seg når jeg forestiller meg å si til den fosterfaren at jeg hater ham. Jeg hører: «Ikke si det. Ikke gjør det verre.»",
-      "suggestion": "Kjeven strammer seg, og du ber deg selv la være å uttrykke sinnet. Vil du bruke to stoler for å forstå hvordan du stopper deg selv, uten at du må møte fosterfaren din i tankene? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», og se deg selv for deg i den andre stolen. Si advarselen til deg selv der; så kan vi stoppe og høre hvordan den virker."
+      "suggestion": "Kjeven låser seg når du begynner å uttrykke sinnet. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv, uten å se fosterfaren for deg? Hvis du vil, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å vise hvordan du stopper ordene, eller beskrive det hvis det blir for mye å vise. Ikke press frem spenningen i kjeven."
     },
     "dp_marker-recognition-chairwork_case-marcus_04": {
       "text": "[Flatt] Jeg sier til meg selv at jeg burde vært over det nå; andre har hatt det verre og fungerer likevel. Når jeg ikke får sove eller fylt ut papirer, sier stemmen at jeg bruker fortiden som unnskyldning.",
       "suggestion": "Den avvisende stemmen bruker sammenligning for å få traumereaksjonene til å høres ut som unnskyldninger. Vil du gi den avvisende stemmen én stol og siden som lever med traumereaksjonene den andre? Du kan stoppe. Hvis du vil prøve, begynn som den avvisende stemmen: si til ham at han burde vært over det nå, og at andre fungerer bedre."
     },
     "dp_marker-recognition-chairwork_case-marcus_05": {
-      "text": "[Lav stemme] Jeg vil spørre fostermoren min hvorfor ingen kom da jeg banket. Jeg husker at jeg banket stille først, så hardere, og så sluttet fordi jeg tenkte at jeg gjorde det verre. Jeg fikk aldri spurt om hun hørte meg.",
+      "text": "[Lav stemme] Vil spørre fostermoren min om hun hørte at jeg banket. Stille først. Så hardere. Så sluttet jeg. Trodde jeg gjorde det verre. Spurte henne aldri.",
       "suggestion": "Spørsmålet til fostermoren din er fortsatt der: om hun hørte deg, og hvorfor du ble alene. Hvis du vil, kan du se henne for deg i den tomme stolen og spørre direkte: «Hørte du at jeg banket?» Vi tar det langsomt, med pauser, så du velger hvor mye du sier."
     },
     "dp_marker-recognition-chairwork_case-marcus_06": {
@@ -5957,8 +5957,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du er redd for å våkne uten å vite hvor du er, og advarslene holder deg halvvåken. Vil du prøve to stoler for å undersøke advarslene? Vi trenger ikke anta at alle søvnvanskene kommer av bekymring. Hvis du vil, bruk denne stolen til stemmen som advarer, og se deg selv for deg overfor, der du prøver å sove. Fortell ham det første du frykter vil skje; så kan vi høre hvordan det virker og ta en pause."
     },
     "dp_marker-recognition-chairwork_case-marcus_08": {
-      "text": "[Rasende] Jeg vil fortsatt si til faren min: «Du tok krigen med hjem og fikk oss til å leve inni den.» Han snakket om det som hadde skjedd med ham som om det forklarte alt, men det var jeg som lå og lyttet etter støvlene hans om natten.",
-      "suggestion": "Det er fortsatt noe du vil si til faren din om volden og frykten hjemme. Hvis du vil prøve, se ham for deg i den tomme stolen på en avstand du velger, og begynn med «Du tok krigen med hjem». Så kan vi stoppe og legge merke til at du er her i dette rommet."
+      "text": "[Lavmælt] Jeg vil fortsatt fortelle kameraten jeg mistet små ting. Noe fra jobben. Så husker jeg at han er borte. Vet aldri hvor jeg skal gjøre av de ordene.",
+      "suggestion": "Det er vanlige ting du fortsatt vil fortelle ham. Vil du prøve én av dem med ham i tankene i den tomme stolen? Hvis du vil, se ham for deg på en avstand du velger, og begynn med én ting fra jobben du skulle ønske du kunne fortelle ham. Vi kan stoppe der."
     },
     "dp_marker-recognition-chairwork_case-marcus_09": {
       "text": "[Skamfull] Å trenge hjelp får meg til å si til meg selv at jeg er ubrukelig. Hvis jeg ikke klarer papirarbeid, søvn, telefonsamtaler, vanlige ting, hører jeg: Hva duger du egentlig til? Så slutter jeg å spørre og lar ting hope seg opp.",
@@ -6001,8 +6001,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du så skuffelse i ansiktet mitt og fikk lyst til å skjule det du nettopp hadde fortalt. Jeg beklager at uttrykket mitt virket slik på deg. Jeg vil forstå det som skjedde mellom oss, før jeg spør mer om profilen hans. Hvordan var det å se det blikket hos meg?"
     },
     "dp_alliance-repair_case-sara_09": {
-      "text": "[Engstelig] Da du spurte hvem andre som støtter meg, hørtes det ut som om du prøvde å sende meg videre til noen andre.",
-      "suggestion": "Spørsmålet mitt om støtte hørtes ut som om jeg ville sende deg videre. Unnskyld. Jeg spurte om hvem du kan vende deg til mellom timene. Jeg vil at vi snakker om det sammen, med plass til det du trenger fra meg også."
+      "text": "[Nølende] Hva om dette fortsatt ikke hjelper etter noen timer til? Jeg er redd for å si det i tilfelle du gir meg opp.",
+      "suggestion": "Du er redd for at jeg skal gi deg opp hvis du sier at dette ikke hjelper. Jeg vil at vi skal kunne se på hva som er nyttig og hva som ikke er det, også om vi skal endre måten vi arbeider på. Hva har vært minst hjelpsomt hittil?"
     },
     "dp_alliance-repair_case-sara_10": {
       "text": "[Lavmælt] Når du ser ned på notatene mens jeg snakker om ham, føles det som om du forsvinner et øyeblikk.",
@@ -6030,7 +6030,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-michael_06": {
       "text": "[Anspent] Du utfordret meg ikke da jeg ble høylytt, og nå lurer jeg på om du er redd meg.",
-      "suggestion": "Jeg utfordret deg ikke da du ble høylytt, og nå lurer du på om jeg er redd for deg. Unnskyld for at jeg lot deg sitte og lure. Hvordan var det for deg at jeg ikke utfordret deg? Jeg kan si ærlig hva som skjer for meg, og så kan vi bli enige om hvordan jeg kan svare tydeligere."
+      "suggestion": "Stillheten min gjorde deg usikker på om jeg var redd for deg. Jeg vil høre hva du trengte fra meg da, og være tydeligere om min egen reaksjon fremfor å la deg gjette."
     },
     "dp_alliance-repair_case-michael_07": {
       "text": "[Skamfull] Da jeg nevnte drikking, forandret ansiktet ditt seg et øyeblikk. Kanskje jeg overtolker, men jeg følte meg dømt, som om du nettopp hadde plassert meg i kategorien dårlig ektemann.",
@@ -6085,8 +6085,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Da jeg ba deg se på meg, kjente du deg gransket. Unnskyld. Vi trenger ikke blikkontakt for å snakke sammen. Hvor ville det kjennes bedre for deg å se mens vi snakker?"
     },
     "dp_alliance-repair_case-jason_10": {
-      "text": "[Stille] Da du spurte hvorfor jeg ikke dro på festen, hørtes det dømmende ut. Jeg vet at det antakelig bare var et spørsmål, men det hørtes ut som: Forklar deg, og da følte jeg meg liten.",
-      "suggestion": "Spørsmålet mitt hørtes ut som et krav om å forklare deg, og du kjente deg liten. Unnskyld. Vi kan la festen ligge et øyeblikk. Jeg vil forstå hvordan det var å høre det spørsmålet fra meg."
+      "text": "[Etter et spørsmål om kroppen; ser ned og svarer kortere enn før] Ja. Greit. Jeg vet ikke. Det du synes.",
+      "suggestion": "Svarene dine ble kortere etter spørsmålet mitt om kroppen. Jeg vil gjerne høre hvordan det spørsmålet var for deg. Vi trenger ikke fortsette med det."
     },
     "dp_alliance-repair_case-laura_01": {
       "text": "[Flatt og på vakt] Da du spurte om barndommen så raskt, følte jeg meg blottlagt og ville gå. Jeg hadde bare nevnt litt av det, og plutselig kjentes det som om døren ble åpnet på vidt gap.",
@@ -6117,8 +6117,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Forslaget mitt kjentes som å bli dratt inn i noe før du hadde sagt ja. Unnskyld. Vi kan la det forslaget ligge. Jeg vil at vi blir enige om hvorvidt vi skal prøve noe og hvor mye, før vi begynner. Hva trenger du at jeg forstår om hvordan forslaget var for deg?"
     },
     "dp_alliance-repair_case-laura_08": {
-      "text": "[Flatt] Du gikk så fort fra eksen min til barndommen at det føltes som om du fulgte en sjekkliste. Jeg hadde knapt sagt hva som skjedde denne uken før det handlet om fortiden.",
-      "suggestion": "Jeg gikk over til å snakke om barndommen før jeg hadde hørt hva som skjedde denne uka. Unnskyld. Vi kan gå tilbake til det du fortalte om eksen, uten å lete etter en forbindelse til fortiden. Hva overså jeg?"
+      "text": "[Flatt, på vakt] Må vi jobbe med barndommen for at dette skal telle som terapi? Jeg trenger å komme meg gjennom vaktene. Jeg er ikke sikker på om jeg vil kjenne mer akkurat nå.",
+      "suggestion": "Du vil ha hjelp til å komme deg gjennom vaktene, og er usikker på om du vil gå inn i barndommen eller kjenne mer her. La oss bli enige om hva du trenger fra arbeidet før vi velger en ny øvelse."
     },
     "dp_alliance-repair_case-laura_09": {
       "text": "[Skamfull] Da du spurte hvor mye vin jeg drikker, hørte jeg den stemmen folk bruker når de allerede vet svaret og er skuffet. Jeg stengte ned fordi jeg trodde du så meg som enda et problem som må håndteres.",
@@ -6130,7 +6130,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-carlos_01": {
       "text": "[Defensiv] Noen ganger kjennes det som om du hører «respekt» som bare ego, som om du ikke skjønner hva det betydde der jeg vokste opp.",
-      "suggestion": "Jeg hører at jeg har fått behovet ditt for respekt til å høres ut som om du bare er opptatt av deg selv. Unnskyld. Jeg vil forstå hva respekt betydde der du vokste opp, før vi bestemmer hva som trenger å endres. Hva har jeg oversett?"
+      "suggestion": "Du vil at jeg skal ta på alvor hva respekt betydde der du vokste opp. Jeg vil forstå det fremfor å redusere det til ego. Hva har jeg oversett i måten jeg har lyttet til deg på?"
     },
     "dp_alliance-repair_case-carlos_02": {
       "text": "[Anspent] Da du fortsatte å si «brems», hørtes det ut som om du ville at jeg skulle være myk. Jeg vet at du antakelig mente regulering, men i hodet mitt ble det: Bli mindre, bli lettere å håndtere.",
@@ -6153,8 +6153,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg hører at praten om å gjøre det godt igjen hørtes ut som en dom om at du er en dårlig far. Unnskyld. Å ta ansvar for det som skjedde skal ikke bety å redusere deg til den merkelappen. Hva trenger du at jeg forstår før vi fortsetter?"
     },
     "dp_alliance-repair_case-carlos_07": {
-      "text": "[Såret, men skarp] Du kikket mot døra etter at jeg ble sint, og jeg følte at du sjekket en fluktvei.",
-      "suggestion": "Du så at jeg kikket mot døra, og det kjentes som om jeg ville komme meg bort fra deg. Jeg beklager at blikket mitt ga deg den opplevelsen. Jeg kan si direkte hva jeg merker, og om jeg er bekymret for sikkerheten, fremfor å la deg gjette."
+      "text": "[Anspent] Hvis jeg blir sint på deg, kommer du til å avslutte terapien? Jeg må vite hvilke regler som gjelder før jeg sier hva jeg tenker.",
+      "suggestion": "At du er sint på meg, betyr ikke i seg selv at terapien avsluttes. Vi kan snakke om det. Hvis det kommer trusler eller utrygge handlinger, tar jeg det opp direkte. La oss avklare grensene før du bestemmer hva du vil si."
     },
     "dp_alliance-repair_case-carlos_08": {
       "text": "[Defensiv] Da du tok opp drikking, hørtes du akkurat ut som kona mi, som om du allerede hadde samlet argumentene mot meg. Jeg kom inn klar til å være ærlig, og så følte jeg at jeg stod tiltalt.",
@@ -6177,8 +6177,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Da jeg spurte etter hans perspektiv, kjente du at ditt ble borte igjen. Unnskyld. Jeg kan la det spørsmålet ligge og gi opplevelsen din mer plass. Hva trengte du at jeg hørte da jeg gikk over til hans side?"
     },
     "dp_alliance-repair_case-nina_03": {
-      "text": "[Ambivalent] Noen ganger når jeg snakker om husarbeid og barna, ser jeg at du virker trøtt, og da lurer jeg på om selv du er lei av dette.",
-      "suggestion": "Du ser trøtthet i ansiktet mitt og lurer på om jeg er lei av å høre om livet ditt. Jeg beklager at uttrykket mitt gjør deg usikker. Jeg kan si hva jeg legger merke til, fremfor å la deg gjette. Hvordan er det for deg når jeg ser trøtt ut?"
+      "text": "[Unnskyldende] Jeg er ikke sikker på om jeg bør fortsette å komme. Jeg liker å ha denne timen, men får dårlig samvittighet for å betale når guttene trenger ting. Jeg er redd du skal tro at jeg ikke prøver.",
+      "suggestion": "Denne timen betyr noe for deg og gir deg dårlig samvittighet for prisen, og du er redd jeg skal tro at du ikke prøver. Jeg vil at vi ser på om det passer din situasjon å fortsette, ta pause eller avslutte, uten at du må bevise innsatsen din for meg."
     },
     "dp_alliance-repair_case-nina_04": {
       "text": "[Unnskyldende] Når du sier grenser, hører jeg det som om du sier at jeg allerede burde kunne helt vanlig voksenliv. Jeg sitter her og nikker, men inni meg føler jeg meg som en mislykket voksen og mor.",
@@ -6190,7 +6190,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-nina_06": {
       "text": "[Fortapt] Når du spør hva jeg vil, føler jeg meg forlatt, som om jeg skal vite det alene. Jeg har brukt år på å gjette hva alle andre vil, så når du spør, blir det helt blankt for meg.",
-      "suggestion": "Spørsmålet mitt fikk deg til å kjenne deg alene med noe du ennå ikke vet. Unnskyld. Vi kan ta det langsommere og utforske det sammen. Du trenger ikke ha et svar klart."
+      "suggestion": "Når jeg spør hva du vil, kjennes det som om du må finne svaret alene. Vi kan være i det å ikke vite og utforske det sammen. Du trenger ikke ha et svar klart til meg."
     },
     "dp_alliance-repair_case-nina_07": {
       "text": "[Sliten] Da du foreslo hvile, hørtes det ut som om du ikke forstår livet mitt i praksis. Jeg gikk hjem og tenkte: Hun aner ikke hvordan det er med kjøkkenet, guttene, moren min og meldingene når klokka blir ni om kvelden.",
@@ -6214,15 +6214,15 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-aisha_02": {
       "text": "[Desperat] Da timen sluttet presis, føltes det som om du plutselig lot meg stå alene. Jeg vet at vi må passe tiden, men måten det skjedde på fikk det til å kjennes som om kontakten forsvant i samme sekund som timen var over.",
-      "suggestion": "Da vi avsluttet, kjente du at kontakten forsvant. Jeg beklager at avslutningen kjentes så brå. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen tidligere, så det ikke bare er klokka som stopper oss. Kan vi sette av tid til å høre hvordan du har det, og bli enige om hvilken støtte som er tilgjengelig frem til vi møtes igjen?"
+      "suggestion": "Da vi avsluttet, kjente du at kontakten mellom oss forsvant. Vi må holde den avtalte tiden, og jeg kan begynne å forberede avslutningen sammen med deg tidligere. Jeg vil høre hva som var vanskeligst ved måten vi avsluttet på."
     },
     "dp_alliance-repair_case-aisha_03": {
       "text": "[Mistenksom] Dette er kleint å spørre om, men etter at du spurte så mye om hvem jeg ligger med, lurte jeg på om du er interessert i meg på den måten.",
       "suggestion": "Takk for at du sier fra. Spørsmålene mine fikk deg til å lure på om dette var personlig interesse. Unnskyld. Forholdet vårt er profesjonelt og blir ikke seksuelt eller romantisk. Jeg kan forklare hvorfor jeg spurte, og vi kan la de spørsmålene ligge mens vi snakker om bekymringen din."
     },
     "dp_alliance-repair_case-aisha_04": {
-      "text": "[Desperat] Jeg sendte deg en e-post og hørte ikke noe, og jeg ble mer og mer fortvilet utover natten. Jeg sjekket telefonen om og om igjen og sa til meg selv at jeg hadde ødelagt terapien også, selv om en del av meg visste at du antakelig har regler for e-post.",
-      "suggestion": "Du ventet på et svar og var redd hele natten for at du hadde ødelagt terapien. Jeg beklager at ventingen var så vond. Vi trenger å være tydelige på når jeg kan svare på e-post, og hvilken støtte som er tilgjengelig når jeg ikke kan. Hva betydde stillheten for deg den natten?"
+      "text": "[På gråten, anspent] Kanskje jeg vil gå til en annen terapeut, og jeg hater å si det. En del av meg vil at du skal få dette til å virke. En annen del er redd du blir sint hvis jeg slutter.",
+      "suggestion": "Det er vanskelig å si at du kanskje vil gå til en annen, fordi du er redd for reaksjonen min. Du kan ta opp om vi skal fortsette å jobbe sammen. Jeg vil forstå hva som får deg til å vurdere en endring, uten at du skal ta vare på meg."
     },
     "dp_alliance-repair_case-aisha_05": {
       "text": "[Såret] Da du sa grenser, hørte jeg: Her er regelen for å holde deg unna. Det kjentes mindre som omsorg og mer som straff for å trenge for mye.",
@@ -6238,7 +6238,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_alliance-repair_case-aisha_08": {
       "text": "[Desperat] Da du sa at vi ikke kunne legge inn en ekstra time denne uken, føltes det som avvisning. Jeg hørte at det handlet om timeplanen, men under det hørte jeg: Behovet ditt er for mye for meg.",
-      "suggestion": "Jeg kan ikke sette opp en ekstra time denne uka, og nei-et mitt fikk deg til å kjenne deg avvist, som om behovet ditt var for mye. Unnskyld. Hvordan var det å få det svaret fra meg? Vi kan bruke tid på det og bli enige om støtte frem til vi møtes igjen."
+      "suggestion": "Jeg kan ikke sette opp en ekstra time denne uka. Neiet mitt fikk deg til å kjenne deg avvist, som om behovet ditt var for mye for meg. Jeg vil høre om det før vi bestemmer hvilken støtte som kan hjelpe frem til vi møtes igjen."
     },
     "dp_alliance-repair_case-aisha_09": {
       "text": "[Panisk] Du hørtes så rolig ut da jeg falt fra hverandre at jeg trodde du ikke brydde deg. Jeg vet at ro kan gi fotfeste, men det føltes som om du sto på andre siden av glasset og så på at jeg gikk i oppløsning.",
@@ -6269,8 +6269,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "«Selvbeskyttelse» hørtes ut som en diagnose gjemt i mildere ord. Unnskyld. Vi kan legge det uttrykket bort og se på hva som faktisk skjer i en vanskelig samtale, uten å bestemme på forhånd hva det sier om deg."
     },
     "dp_alliance-repair_case-david_06": {
-      "text": "[Såret, men skarp] Da jeg fortalte at kona mi gråt, virket det som om du tok smerten hennes mer alvorlig enn min. Når jeg snakker skarpt her, virker det som om du hører arroganse. Når jeg forteller om tårene hennes, hører du smerte.",
-      "suggestion": "Da du fortalte om tårene hennes, var jeg opptatt av smerten hennes, mens du kjente at jeg hørte arroganse i de skarpe ordene dine. Jeg beklager at smerten din ikke ble hørt. Jeg vil lytte etter den uten at dere må konkurrere om hvem sin smerte som teller. Hva trengte du at jeg forsto da?"
+      "text": "[Etter en utfordring; legger armene i kors og ser bort, svarene blir kortere] Greit. Fortsett. Du er eksperten.",
+      "suggestion": "Du sier at jeg skal fortsette, og svarene dine ble kortere etter at jeg utfordret deg. Jeg vil gjerne undersøke hvordan det var for deg før vi går videre. Du kan være uenig med meg eller be om at vi lar det ligge."
     },
     "dp_alliance-repair_case-david_07": {
       "text": "[Kontrollert] Da du spurte om detaljer rundt affæren, følte jeg meg dømt og blottlagt. Jeg skjønte ikke om spørsmålene var til hjelp, eller om jeg ble presset til å tilstå.",
@@ -6325,8 +6325,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Jeg sa «trygg her» som om jeg kunne bestemme hvordan rommet kjennes for deg. Unnskyld. Jeg kan spørre hva som hjelper deg å være mindre på vakt, i stedet for å fortelle deg at du er trygg. Hva trenger jeg å forstå om dette rommet akkurat nå?"
     },
     "dp_alliance-repair_case-marcus_10": {
-      "text": "[Flatt] Du spør om fosterhjem nesten hver time, og etter hvert kjennes det som graving. Jeg begynner å lure på om du hører på meg nå, eller bare leter etter den gamle historien under alt.",
-      "suggestion": "Jeg har stadig vendt tilbake til tiden i fosterhjem, mens du ville snakke om livet ditt nå. Unnskyld. Vi kan la den historien ligge. Jeg vil spørre før vi går tilbake til den, og jeg vil høre hva som betyr noe for deg i dag."
+      "text": "[Flatt] Vet ikke om det er verdt å komme tilbake. Sier ikke at du har gjort noe. Bare lei av å prøve.",
+      "suggestion": "Du er usikker på om det er verdt innsatsen å komme tilbake. Jeg vil høre det uten å prøve å overtale deg. Vi kan se på hva du trenger, og om du vil fortsette, ta pause eller slutte."
     },
     "dp_therapist-self-awareness_case-sara_11": {
       "text": "[Stille tilfreds] Jeg gikk på kafé alene i helgen. Jeg sjekket ikke mobilen hele tiden. Jeg hadde lyst til å fortelle deg det, selv om det ikke er så mye.",
@@ -7062,7 +7062,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-michael_12": {
       "text": "[Stemmen brister, strammer kjeven] Jeg skulle til å si til sønnen min at jeg savnet ham. Så bet jeg tennene sammen og spurte om leksene. Sånt legger du ikke på en unge.",
-      "suggestion": "Du strammet kjeven og stoppet ordene om å savne ham. Vil du undersøke hvordan du stopper deg selv, med to stoler? Dette handler om å forstå det, ikke om å bestemme hva du skal si til sønnen din. Hvis du vil, sitt her som stemmen som stopper deg, se deg selv for deg i den andre stolen, og si nøyaktig hva han ikke får si."
+      "suggestion": "Du strammer kjeven og går over til leksene akkurat når ordene om å savne ham kommer. Vil du bruke to stoler til å undersøke hvordan du stopper deg selv? Det avgjør ikke hva du skal si til sønnen din. Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med ønsket om å snakke i den andre. Begynn med å vise hvordan du går over til spørsmålet om lekser, uten å presse frem spenningen i kjeven."
     },
     "dp_marker-recognition-chairwork_case-jason_11": {
       "text": "[Ser ned] Jeg svarte på ett spørsmål i lunsjen og snublet i et ord. Hele veien hjem var det: «Du hørtes dum ut. Hvorfor kan du ikke bare snakke normalt?»",
@@ -7090,7 +7090,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-nina_11": {
       "text": "[Tårene kommer; smiler raskt] Jeg skulle til å si at jeg er sint på henne. Nei, det er ikke rettferdig. Smil, Nina. Hun har nok å stri med. Ikke gjør det verre.",
-      "suggestion": "Du skulle til å si at du var sint, og så smilte du og ba deg selv stoppe. Vil du undersøke hvordan du stopper deg selv, med to stoler, så vi kan forstå hva det gjør? Hvis du vil, sitt her som stemmen som sier «ikke gjør det verre», se deg selv for deg i den andre stolen, og fortell henne hva hun ikke får uttrykke."
+      "suggestion": "Du begynner å uttrykke sinne, så smiler du og tar hensyn til henne i stedet. Vil du undersøke hvordan du stopper deg selv, med to stoler? Hvis du vil prøve, bruk denne stolen til siden som vender deg mot hennes behov, og se deg selv for deg med sinnet i den andre. Vis smilet og hvordan du går fra «jeg er sint» til «hun har nok å stri med»."
     },
     "dp_marker-recognition-chairwork_case-nina_12": {
       "text": "[Stille bitter] Rektor takket meg for at jeg «aldri sier nei». Jeg ville si at det ikke var et kompliment. Jeg hadde bedt om hjelp hele semesteret. Jeg går fortsatt gjennom det jeg burde ha sagt.",
@@ -7101,8 +7101,8 @@ export const STATEMENT_TRANSLATIONS = {
       "suggestion": "Du har det vondt, og du angriper deg selv som en ingen holder ut med. Vil du prøve to stoler for å høre angrepet og hvordan det treffer, én setning om gangen? Vi kan stoppe hvis det blir for mye. Hvis du vil, sitt her som stemmen som sier «du ødelegger alt», se deg selv for deg overfor, og si den ene setningen direkte til henne."
     },
     "dp_marker-recognition-chairwork_case-aisha_12": {
-      "text": "[Skjelver] Fostermoren min sa at jeg var familie. Så flyttet de meg. Jeg vil spørre henne hvorfor hun lot meg tro det, men bare å se henne for meg får meg til å skjelve.",
-      "suggestion": "Det er et vondt spørsmål du aldri fikk stilt henne, og selv å se henne for deg kjennes mye. Vi trenger ikke gjøre dette nå. Vil det være håndterlig å prøve én setning mot en tom stol, hvis du velger avstanden og kan stoppe når som helst? Hvis ja, se henne bare så tydelig for deg som kjennes trygt, og begynn: «Da du sa at jeg var familie …»"
+      "text": "[Skjelver] Fostermoren min sa at jeg var familie. Så flyttet de meg. Jeg vil spørre henne hvorfor hun lot meg tro det, men bare å se henne for meg får meg til å skjelve. Jeg vil ikke gjøre stolarbeid med henne i dag.",
+      "suggestion": "Spørsmålet betyr fortsatt noe, og du vil ikke se henne for deg i dag. Vi gjør ikke stoløvelsen. Vil du heller snakke uten å forestille deg henne, eller la temaet ligge?"
     },
     "dp_marker-recognition-chairwork_case-david_11": {
       "text": "[Kjølig, ser bort] Jeg gråt nesten da hun sa at hun savnet den jeg var før. Så: Nok. Få kontroll på ansiktet. Ikke gjør deg liten foran henne.",
@@ -7118,7 +7118,7 @@ export const STATEMENT_TRANSLATIONS = {
     },
     "dp_marker-recognition-chairwork_case-marcus_12": {
       "text": "[Stemmen brister, stirrer i gulvet] Der kom det. Steng av. Stram alt. Hvis jeg slipper den sorgen ut, får jeg den ikke inn igjen.",
-      "suggestion": "Du strammer kroppen for å stoppe sorgen fra å komme ut. Vil du undersøke akkurat hvordan du stopper deg selv, med to stoler, uten å be deg selv slippe ut all sorgen? Hvis det kjennes håndterlig, sitt her som stemmen som sier «steng av», se deg selv for deg i den andre stolen, og gi ham den ene beskjeden. Vi kan ta pause med en gang om det trengs."
+      "suggestion": "Du strammer deg for å stoppe sorgen. Vil du bruke to stoler til å undersøke hvordan du gjør det, uten å få sorgen frem? Hvis du vil prøve, bruk denne stolen til siden som stopper, og se deg selv for deg med sorgen i den andre. Begynn med å beskrive eller vise hvordan du stenger av, bare så mye som er håndterlig. Du trenger ikke stramme mer."
     },
     "dp_alliance-repair_case-sara_11": {
       "text": "[Såret, nølende] Du kalte det å «holde øye med ham». Da høres det ut som om jeg bare snoker. Jeg prøvde å se om noe av det betydde noe for ham.",

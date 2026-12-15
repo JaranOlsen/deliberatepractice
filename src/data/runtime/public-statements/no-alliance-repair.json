@@ -3,7 +3,7 @@
     {
       "id": "dp_alliance-repair_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -15,7 +15,7 @@
     {
       "id": "dp_alliance-repair_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -27,7 +27,7 @@
     {
       "id": "dp_alliance-repair_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -39,7 +39,7 @@
     {
       "id": "dp_alliance-repair_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -51,7 +51,7 @@
     {
       "id": "dp_alliance-repair_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -63,7 +63,7 @@
     {
       "id": "dp_alliance-repair_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -75,7 +75,7 @@
     {
       "id": "dp_alliance-repair_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -87,7 +87,7 @@
     {
       "id": "dp_alliance-repair_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -99,19 +99,19 @@
     {
       "id": "dp_alliance-repair_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Engstelig] Da du spurte hvem andre som støtter meg, hørtes det ut som om du prøvde å sende meg videre til noen andre.",
-      "suggestion": "Spørsmålet mitt om støtte hørtes ut som om jeg ville sende deg videre. Unnskyld. Jeg spurte om hvem du kan vende deg til mellom timene. Jeg vil at vi snakker om det sammen, med plass til det du trenger fra meg også."
+      "text": "[Nølende] Hva om dette fortsatt ikke hjelper etter noen timer til? Jeg er redd for å si det i tilfelle du gir meg opp.",
+      "suggestion": "Du er redd for at jeg skal gi deg opp hvis du sier at dette ikke hjelper. Jeg vil at vi skal kunne se på hva som er nyttig og hva som ikke er det, også om vi skal endre måten vi arbeider på. Hva har vært minst hjelpsomt hittil?"
     },
     {
       "id": "dp_alliance-repair_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -123,7 +123,7 @@
     {
       "id": "dp_alliance-repair_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -135,7 +135,7 @@
     {
       "id": "dp_alliance-repair_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -149,7 +149,7 @@
     {
       "id": "dp_alliance-repair_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -161,7 +161,7 @@
     {
       "id": "dp_alliance-repair_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -173,7 +173,7 @@
     {
       "id": "dp_alliance-repair_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -185,7 +185,7 @@
     {
       "id": "dp_alliance-repair_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -197,7 +197,7 @@
     {
       "id": "dp_alliance-repair_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -209,19 +209,19 @@
     {
       "id": "dp_alliance-repair_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
       "text": "[Anspent] Du utfordret meg ikke da jeg ble høylytt, og nå lurer jeg på om du er redd meg.",
-      "suggestion": "Jeg utfordret deg ikke da du ble høylytt, og nå lurer du på om jeg er redd for deg. Unnskyld for at jeg lot deg sitte og lure. Hvordan var det for deg at jeg ikke utfordret deg? Jeg kan si ærlig hva som skjer for meg, og så kan vi bli enige om hvordan jeg kan svare tydeligere."
+      "suggestion": "Stillheten min gjorde deg usikker på om jeg var redd for deg. Jeg vil høre hva du trengte fra meg da, og være tydeligere om min egen reaksjon fremfor å la deg gjette."
     },
     {
       "id": "dp_alliance-repair_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -233,7 +233,7 @@
     {
       "id": "dp_alliance-repair_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -245,7 +245,7 @@
     {
       "id": "dp_alliance-repair_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -257,7 +257,7 @@
     {
       "id": "dp_alliance-repair_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -269,7 +269,7 @@
     {
       "id": "dp_alliance-repair_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -281,7 +281,7 @@
     {
       "id": "dp_alliance-repair_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -295,7 +295,7 @@
     {
       "id": "dp_alliance-repair_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -307,7 +307,7 @@
     {
       "id": "dp_alliance-repair_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -319,7 +319,7 @@
     {
       "id": "dp_alliance-repair_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -331,7 +331,7 @@
     {
       "id": "dp_alliance-repair_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -343,7 +343,7 @@
     {
       "id": "dp_alliance-repair_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -355,7 +355,7 @@
     {
       "id": "dp_alliance-repair_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -367,7 +367,7 @@
     {
       "id": "dp_alliance-repair_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -379,7 +379,7 @@
     {
       "id": "dp_alliance-repair_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -391,7 +391,7 @@
     {
       "id": "dp_alliance-repair_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -403,19 +403,19 @@
     {
       "id": "dp_alliance-repair_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
         "legacy_matrix_item"
       ],
-      "text": "[Stille] Da du spurte hvorfor jeg ikke dro på festen, hørtes det dømmende ut. Jeg vet at det antakelig bare var et spørsmål, men det hørtes ut som: Forklar deg, og da følte jeg meg liten.",
-      "suggestion": "Spørsmålet mitt hørtes ut som et krav om å forklare deg, og du kjente deg liten. Unnskyld. Vi kan la festen ligge et øyeblikk. Jeg vil forstå hvordan det var å høre det spørsmålet fra meg."
+      "text": "[Etter et spørsmål om kroppen; ser ned og svarer kortere enn før] Ja. Greit. Jeg vet ikke. Det du synes.",
+      "suggestion": "Svarene dine ble kortere etter spørsmålet mitt om kroppen. Jeg vil gjerne høre hvordan det spørsmålet var for deg. Vi trenger ikke fortsette med det."
     },
     {
       "id": "dp_alliance-repair_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",
@@ -427,7 +427,7 @@
     {
       "id": "dp_alliance-repair_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "repair_rupture",
         "own_impact",

@@ -3,7 +3,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -15,7 +15,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -27,7 +27,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -39,7 +39,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -51,7 +51,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -63,7 +63,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -75,7 +75,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -87,7 +87,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -99,7 +99,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -111,19 +111,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
-      "text": "[Tearful] I still want to tell him, You got to leave, but I had to stay in the apartment with every memory.",
-      "suggestion": "That is something you want to say directly to him. If you are willing, imagine him in the empty chair and say it once: “You got to leave, but I had to stay in the apartment with every memory.” Then we pause before adding anything more."
+      "text": "[Tearful] I still want to tell him, You got to leave, but I had to stay in the apartment with every memory. But I do not want to do the chair thing today.",
+      "suggestion": "Those words to him still matter, and you do not want the chair exercise today. We will leave the chairs alone. You can tell me what you want him to hear, or we can set this aside."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-sara_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -135,7 +135,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-sara_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -149,7 +149,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -161,7 +161,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -173,7 +173,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -185,7 +185,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -197,7 +197,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -209,7 +209,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -221,7 +221,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -233,7 +233,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -245,7 +245,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -257,7 +257,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -269,7 +269,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -281,21 +281,21 @@
     {
       "id": "dp_marker-recognition-chairwork_case-michael_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
       "text": "[Voice catches, jaw tightens] I was about to tell my son I missed him. Then I bit down and asked about his homework. You don't dump that stuff on a kid.",
-      "suggestion": "You tightened your jaw and stopped the words about missing him. Would you explore that stopping with two chairs? This is about understanding it, not deciding what to say to your son. If you're willing, sit here as the voice that stops you, picture yourself in the other chair, and tell him exactly what he must not say."
+      "suggestion": "You tighten your jaw and turn to homework just as the words about missing him appear. Would you use two chairs to explore that stopping? This does not decide what to tell your son. If you want to try, use this chair for the stopping side and picture yourself wanting to speak in the other. Begin by showing how you turn to the homework question, without forcing the jaw tension."
     }
   ],
   "case-jason": [
     {
       "id": "dp_marker-recognition-chairwork_case-jason_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -307,7 +307,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -319,19 +319,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Anxious] When I want to join a conversation, my throat tightens and I tell myself to wait for the perfect opening. Then the opening passes, and I feel relieved and humiliated at the same time.",
-      "suggestion": "The tightening and waiting seem to stop you from joining in. Would you try two chairs to explore how you do that? If you want to, sit here as the voice telling you to wait and picture yourself wanting to join in the other chair. Tell him to wait for the perfect opening; then we can switch and hear what that does to him."
+      "suggestion": "You tighten and wait until the chance to speak has passed. Would you explore that stopping with two chairs? If you want to, use this chair for the side making you wait and picture yourself wanting to join in the other. Begin by showing how you keep him waiting for the perfect opening; you do not have to tighten your throat to show it."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-jason_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -343,7 +343,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -355,7 +355,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -367,7 +367,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -379,7 +379,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -391,7 +391,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -403,7 +403,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -415,7 +415,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -427,7 +427,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-jason_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -441,7 +441,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -453,7 +453,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -465,7 +465,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -477,7 +477,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -489,7 +489,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -501,7 +501,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -513,7 +513,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -525,7 +525,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -537,19 +537,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Tense and ashamed] When I start to say I am angry, I hear, Do not make trouble. My shoulders go tight, my voice gets polite, and suddenly I am explaining why it was probably not a big deal.",
-      "suggestion": "The “do not make trouble” voice interrupts you as you begin to express anger. Would you try two chairs to explore that stopping? If you agree, use this chair for the warning voice and imagine yourself with the anger in the other. Begin by saying the first instruction that stops her from speaking; then we can hear from the angry side."
+      "suggestion": "You begin to express anger, then your voice becomes polite and you explain it away. Would you use two chairs to explore that stopping? If you want to try, use this chair for the stopping side and picture yourself with the anger opposite. Start by showing that change into a polite explanation, just as much as you choose."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-laura_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -561,7 +561,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -573,7 +573,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-laura_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -587,7 +587,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -599,7 +599,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -611,7 +611,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -623,7 +623,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -635,19 +635,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Tense and angry] I want to tell my father, I was a kid, not one of your soldiers. He made me stand straight and take it, and even now I feel my back lock before I can say how scared I was.",
-      "suggestion": "That is unfinished business with your father around how he treated you. If you are willing, we can place him in the empty chair and have you say that line directly, with me helping keep it contained."
+      "suggestion": "There are words you still want your father to hear about being a child and being afraid. Would you try one sentence to him imagined in the empty chair? If you want to, choose the distance and begin with “I was a kid, not one of your soldiers.” We can pause there."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -659,7 +659,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -671,7 +671,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -683,7 +683,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -695,7 +695,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -707,7 +707,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -719,7 +719,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-carlos_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -733,7 +733,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -745,7 +745,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -757,7 +757,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -769,7 +769,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -781,7 +781,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -793,19 +793,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Torn] When anger rises, I smile and ask what everyone wants for dinner. It happens so fast that I barely notice the anger until later, when I am wiping the counter too hard and imagining what I wish I had said.",
-      "suggestion": "You smile and turn to dinner just as anger appears. Would you try two chairs to see how that stops the anger? If you want to, use this chair for the side turning to everyone's needs and picture yourself with the anger opposite. Show the smile and the dinner question, or tell her to put her anger aside. Then we can hear how she receives that."
+      "suggestion": "You smile and ask about dinner just as anger appears. Would you try two chairs to explore that stopping? If you want to, use this chair for the side turning to everyone’s needs and picture yourself with the anger in the other. Begin by showing the smile and asking the dinner question as you do when you put the anger aside."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-nina_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -817,7 +817,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -829,7 +829,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -841,7 +841,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -853,19 +853,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-nina_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
       "text": "[Tears rise; gives a quick smile] I was going to say I'm angry with her. No, that's not fair. Smile, Nina. She's got enough to deal with. Don't make it worse.",
-      "suggestion": "You were about to say you were angry, then smiled and told yourself to stop. Would you explore that stopping with two chairs so we can understand what it does? If you're willing, sit here as the voice saying 'don't make it worse,' picture yourself in the other chair, and tell her what she's not allowed to express."
+      "suggestion": "You start to express anger, then smile and take care of her instead. Would you explore that stopping with two chairs? If you want to try, use this chair for the side turning you toward her needs and picture yourself with the anger opposite. Show the smile and how you change from “I am angry” to “she has enough to deal with.”"
     },
     {
       "id": "dp_marker-recognition-chairwork_case-nina_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -879,7 +879,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -891,7 +891,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -903,7 +903,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -915,7 +915,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -927,7 +927,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -939,7 +939,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -951,19 +951,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Worried] If you do not answer, my head shows me ten scenes where I am replaced and everyone knows. It goes from one quiet phone to you deciding I am too much, then everyone agreeing I was always too much.",
-      "suggestion": "If I do not answer, the worry shows you scenes of being replaced. We can also talk about what happens between us around replies. Would you first try two chairs to hear that worry and how it affects you? If you want to, use this chair for the worrying voice and picture yourself opposite. Tell her one prediction; then we can switch. We can stop if it feels too much."
+      "suggestion": "Those predictions frighten you, and we need a clear agreement about replies between us. Let’s clarify that before starting a chair exercise. If you then want to explore the worry, one chair can hold the predicting voice and the other the side hearing it; we would begin with one prediction."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -975,7 +975,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -987,7 +987,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -999,7 +999,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1011,21 +1011,21 @@
     {
       "id": "dp_marker-recognition-chairwork_case-aisha_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
-      "text": "[Trembling] My foster mum said I was family. Then they moved me. I want to ask her why she let me believe it, but even picturing her makes me shake.",
-      "suggestion": "There is a painful question you never got to ask her, and even imagining her feels like a lot. We don't have to do this now. Would trying one sentence toward an empty chair feel manageable, if you choose the distance and can stop at any point? If yes, picture her only as clearly as feels safe and begin, 'When you told me I was family…'"
+      "text": "[Trembling] My foster mum said I was family. Then they moved me. I want to ask her why she let me believe it, but even picturing her makes me shake. I am not doing chairs with her today.",
+      "suggestion": "The question still matters, and you do not want to picture her today. We will not do the chair exercise. Would you rather talk without imagining her, or set this aside?"
     }
   ],
   "case-david": [
     {
       "id": "dp_marker-recognition-chairwork_case-david_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1037,7 +1037,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1049,19 +1049,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Wounded but sharp] I hate how my father made everything a performance, but the second I say that I start defending him: he pushed me because he believed in me.",
-      "suggestion": "You begin to feel anger toward your father, then defend him. Would you try two chairs to see how that stops the anger? If you want to, sit here as the side defending him and picture yourself with the anger opposite. Tell that side of yourself why he should not be angry; then we can switch and hear how he receives it."
+      "suggestion": "You begin to express anger, then make the case for your father. Would you use two chairs to explore that interruption? If you want to try, use this chair for the side defending him and picture yourself with the anger in the other. Begin by showing how you turn “I hate how he did that” into the explanation that he believed in you."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-david_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1073,7 +1073,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1085,7 +1085,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1097,7 +1097,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1109,7 +1109,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1121,7 +1121,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1133,7 +1133,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1145,7 +1145,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1157,7 +1157,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-david_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1171,7 +1171,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_01",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1183,7 +1183,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_02",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1195,19 +1195,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_03",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
       "text": "[Furious] Even in here, imagining telling that foster father I hate him makes my jaw lock. I hear, Don't say that. Don't make it worse.",
-      "suggestion": "Your jaw tightens and you tell yourself not to express the anger. Would you use two chairs to understand that stopping, without making yourself face your foster father? If you want to, sit here as the voice saying 'don't make it worse' and picture yourself in the other chair. Say that warning to yourself there; then we can pause and hear its effect."
+      "suggestion": "Your jaw locks as you start to express the anger. Would you use two chairs to explore that stopping, without picturing your foster father? If you want to, use this chair for the stopping side and imagine yourself wanting to speak in the other. Begin by showing how you stop the words, or describing it if showing is too much; do not force the jaw tension."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_04",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1219,19 +1219,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_05",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
-      "text": "[Low voice] I want to ask my foster mother why nobody came when I knocked. I remember keeping it quiet at first, then knocking harder, then stopping because I figured I was making it worse. I never got to ask if she heard me.",
+      "text": "[Low voice] Want to ask my foster mother if she heard me knocking. Quiet at first. Then harder. Then I stopped. Thought I was making it worse. Never asked her.",
       "suggestion": "That sounds like unfinished business with your foster mother around being left alone and unheard. If you are willing, we can put her in the empty chair and let you ask the question directly: 'did you hear me knocking?' We will keep it slow, with pauses, so you choose how much to say."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_06",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1243,7 +1243,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_07",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1255,19 +1255,19 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_08",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "legacy_matrix_item"
       ],
-      "text": "[Furious] I still want to tell my father, You brought the war home and made us live inside it. He would talk about what happened to him like it explained everything, but I was the one listening for his boots at night.",
-      "suggestion": "There is still something you want to tell your father about the violence and fear at home. If you want to try, imagine him in the empty chair at a distance you choose and begin with “You brought the war home.” Then we can pause and notice that you are here in this room."
+      "text": "[Quietly] I still want to tell the mate I lost little things. Something from work. Then I remember he is gone. Never know where to put those words.",
+      "suggestion": "There are ordinary things you still want to tell him. Would you try one with him imagined in the empty chair? If you want to, picture him at a distance you choose and begin with one thing from work you wish you could tell him. We can pause there."
     },
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_09",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1279,7 +1279,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_10",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1291,7 +1291,7 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_11",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
@@ -1303,14 +1303,14 @@
     {
       "id": "dp_marker-recognition-chairwork_case-marcus_12",
       "track": "case_matrix",
-      "revision": "2026-12-15-v39",
+      "revision": "2026-12-15-v40",
       "criteriaTags": [
         "recognize_marker",
         "offer_task_setup",
         "case_matrix_expansion"
       ],
       "text": "[Voice catches, stares at the floor] There it is. Shut it down. Tighten everything. If I let that sadness out, I won't get it back in.",
-      "suggestion": "You tighten your body to stop the sadness from coming out. Would you explore just that stopping with two chairs, without asking yourself to release all the sadness? If it feels manageable, sit here as the voice saying 'shut it down,' picture yourself in the other chair, and give him that one instruction. We can pause immediately if needed."
+      "suggestion": "You tighten to stop the sadness. Would you use two chairs to explore how you do that, without making the sadness come out? If you choose to try, use this chair for the stopping side and picture yourself with the sadness opposite. Start by describing or showing how you shut it down, only as much as is manageable; you do not have to tighten harder."
     }
   ]
 }
