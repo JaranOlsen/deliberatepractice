@@ -46,6 +46,8 @@ Items with a `reviewFocus` in the metadata overrides appear in the spot-check pa
 
 The exhaustive review is tracked separately in `output/audits/eft-complete-library-review-2026-12-08.json`. It includes previously approved material and records per-item decisions without changing approval automatically. Run `node scripts/check-content-review.mjs` to check coverage and detect wording changes since review. Clinical, language and whole-path reviews are separate rounds; an item read for clinical fit is not automatically credited as having completed all three.
 
+Run `node scripts/check-content-coherence.mjs` for the separate coherence inventory: 16 bilingual guide/feedback/anchor bundles, 238 ordered skill/case/level banks, and 18 ordered mastery paths. Only manually reviewed units receive credit. Guidance and case context are included in dependent bank/path fingerprints; changing them or scene order invalidates those signoffs even if individual bilingual wording stays unchanged. A complete inventory or passing automated check does not mean the coherence review is complete.
+
 ## Removed Snapshot Files
 
 - `statements copy.js`

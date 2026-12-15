@@ -11,20 +11,20 @@ export const AI_ANCHORS = {
     1: 'Does not reflect the expressed experience; offers advice, dismissal, blame or an unrelated response.',
     2: 'Attempts a relevant reflection but materially misses the feeling or substitutes an unsupported interpretation.',
     3: 'Reflects a relevant experience, but materially misses available feeling or personal meaning, or adds an unsupported interpretation.',
-    4: 'Reflects both feeling and meaning accurately and concisely, with only a small loss of specificity or room for correction.',
+    4: "Offers an accurate, concise reflection of the feeling, wish, uncertainty or felt meaning available in this moment, with only a small loss of specificity or room for correction.",
     5: 'Offers a concise, precise reflection of the feeling, wish, uncertainty or felt meaning available in this moment, including close implicit meaning, with room for correction. The client’s own words, an accurate paraphrase, or a brief understanding check can fully fit. Do not require a feeling label, hidden cause, new insight or added question when the reflection already conveys their experience. Accept correction and update the understanding without requiring a further interpretation.'
   },
   'exploratory-questions': {
     1: 'Does not invite exploration of the present experience; dismisses, advises, interrogates or changes the subject.',
-    2: 'Attempts exploration but directs the answer, asks for explanation rather than experience, or stacks several questions.',
-    3: 'Asks an inward-facing question, but narrows the answer or asks several questions at once.',
+    2: "Attempts exploration but supplies the answer, moves into abstract questioning that misses the client’s concern, or stacks competing demands.",
+    3: "Invites relevant exploration but leads the answer or makes the focus unnecessarily complex.",
     4: "Asks one fitting question about the client’s experience, meaning, wish or need, or a relevant concrete moment, with only minor complexity or imprecision.",
     5: "Offers one clear, fitting question to explore the client’s experience, meaning, wish or need, or clarify the concrete moment needed for that exploration. Leaves room for uncertainty, mixed or ordinary positive experience and correction, without supplying a motive, hidden feeling or unreported event. A feeling label, bodily focus, precise before-action emotion or new insight is not required. A short acknowledgment before the question, a collaborative choice of focus, words-only work, or an indicated first safety/contact clarification can fully fit the turn. Respect a clear limit by pausing or changing focus when called for; do not demand another inward question. Written words do not establish an actual pause, client impact or a complete assessment."
   },
   'empathic-affirmation-validation': {
     1: 'Dismisses, shames or argues with the feeling, or endorses harmful action as validation.',
     2: 'Attempts validation but relies on generic praise, reassurance or an unsupported explanation.',
-    3: 'Acknowledges a relevant feeling and some context, but generalizes or quickly explains it away.',
+    3: "Acknowledges a relevant experience, but stays general or adds an explanation that is not supported by the client’s account.",
     4: 'Offers fitting acceptance or support for the client’s feeling, need or limit in its specific context, without endorsing harmful behavior, with only a small loss of precision.',
     5: 'Offers brief, specific acceptance or compassionate acknowledgment of the client’s feeling, need or limit in context, with room for correction. A short echo, acceptance of a mixed response, or respecting a stated limit can fully fit; a separate causal explanation, explicit makes-sense phrase, additional feeling, praise, or moral absolution is not required. Does not invent motives or history, confirm a self-condemning verdict, or endorse harmful action. Written words do not establish tone or client impact.'
   },
@@ -39,7 +39,7 @@ export const AI_ANCHORS = {
     1: 'Changes the subject, explains the client or pushes for emotion that is not emerging.',
     2: 'Attempts to deepen experience but supplies the meaning, stacks instructions or moves far ahead of the client.',
     3: 'Finds a relevant emerging feeling or meaning but stays general or advances beyond the available cue.',
-    4: 'Stays with the expressed emotional edge and invites a small further step, with only minor imprecision.',
+    4: "Stays with the expressed emotional edge through a fitting reflection or small invitation, with only minor imprecision.",
     5: "Follows the particular feeling or meaning taking shape with a wondering reflection, resonant repetition, or fitting small invitation. Leaves room for sensing or correction without supplying an interpretation. An added question is not required; emerging meaning can be only partly in awareness."
   },
   'empathic-evocations': {
@@ -47,13 +47,13 @@ export const AI_ANCHORS = {
     2: "Attempts evocative responding but imposes drama, dilutes the client’s vivid language, or poorly fits the expressed experience.",
     3: "Uses relevant vivid wording, elaboration, repetition, or sensory detail but loses some of the feeling’s specificity or room for correction.",
     4: "Brings the poignant experience alive with fitting words, including the client’s own language, with a minor loss of specificity or room for correction.",
-    5: "Uses concise, emotionally fitting vivid language, sensory elaboration, or resonant repetition to bring experience alive, allowing correction. A new metaphor, a fit question, and greater intensity are not required. Do not infer expressive delivery or client impact from text."
+    5: "Uses concise, emotionally fitting vivid language, sensory elaboration, or resonant repetition to bring experience alive, allowing correction. A new metaphor, a fit question, and greater intensity are not required. Do not infer expressive delivery or client impact from text. Following a correction or a request for ordinary words can fully fit; do not require another image or preserve wording the client has rejected."
   },
   'empathic-conjectures': {
     1: 'Declares hidden motives or a distant interpretation as fact, or argues with the client’s account.',
     2: 'Makes a possible guess but reaches beyond the available cues or states it too firmly.',
     3: 'Offers a relevant near-surface guess but only partly grounds it or leaves limited room to disagree.',
-    4: 'Offers a grounded, tentative guess about nearby feeling or meaning, with only a minor loss of precision.',
+    4: "Offers a grounded, tentative guess or appropriately receives a correction, with only a minor loss of specificity or openness.",
     5: 'Makes a small, grounded guess just beyond the expressed material and makes disagreement easy. When the client corrects a prior guess, withdraws or revises it and follows the correction; another guess is not required. Does not claim privileged knowledge of the client.'
   },
   'staying-in-contact-intense-affect': {
@@ -79,14 +79,14 @@ export const AI_ANCHORS = {
   },
   'alliance-repair': {
     1: 'Defends the therapist, blames the client or dismisses the expressed strain.',
-    2: 'Acknowledges strain but follows it with a defense, generic apology or imposed solution.',
-    3: 'Acknowledges the client’s account and offers some ownership or change, but incompletely or vaguely.',
-    4: 'Recognizes the specific strain, owns the therapist’s contribution where supported and invites a collaborative adjustment, with a small omission.',
-    5: 'Receives the client’s expressed experience without defense, takes fitting responsibility and invites a specific collaborative adjustment with room for disagreement. For possible quiet withdrawal or compliance, noticing the change and checking its impact can fully fit the first response; do not require ownership of unestablished harm or an agreed repair before the client has explained their experience. Does not claim the rupture is already repaired.'
+    2: "Acknowledges the concern but responds generically without hearing its specific meaning, adds a defense or imposes a solution.",
+    3: "Acknowledges the concern but materially misses its particular meaning, gives vague ownership when an action is reported, or moves on without room for the client’s account.",
+    4: "Responds to the specific concern with fitting acknowledgment, ownership, honest clarification or a proposed adjustment, with room for the client’s response and only a minor omission.",
+    5: "Receives the particular concern without defense or blame, with fitting responsibility for reported conduct and honest clarification of competence, fit or boundaries when asked. For possible withdrawal or compliance, a specific check can fully fit without inventing a rupture. A precise acknowledgment, clarification or invitation that leaves room for the client’s response can be a complete next turn; offer or negotiate an adjustment when called for. Do not require an extra question, apology for unestablished fault, agreed plan or whole repair process in every opening. Respect a stated stop, professional time/contact limits and responsibility for harm. Such limits or necessary safety action are not defenses by themselves. The client’s actual response determines whether repair occurs."
   },
   'empathic-refocusing': {
     1: 'Shames the shift, labels it avoidance as fact or overrides the client’s expressed priorities.',
-    2: 'Redirects toward emotion without checking why the shift matters or whether returning is wanted.',
+    2: "Attempts a relevant return but misses the client’s stated priority or gives little room to choose or correct it.",
     3: 'Refers to a relevant emotional moment but gives an unspecific invitation or limited room to decline.',
     4: "Links a fitting invitation to the particular experience, or follows a clear preference, correction or limit, with only a minor loss of specificity.",
     5: "Responds precisely to the actual shift and current priority. When a return fits, offers a small, concrete invitation or tentative reflection that brings the experience back into view with room for correction or refusal; an added question or more vulnerable feeling is not required. Following a clear practical-first choice, a request to move on, correction of a question/image, a word-finding pause, a bounded answer to a direct relational question, or an indicated first contact/safety response can fully fit without another return invitation. Does not invent a motive, cause, event, benefit or hidden feeling, require an emotional toll before practical help, or join a self-condemning verdict. Ordinary positive experience may remain ordinary or be left alone. Written words do not establish tone, client impact or safety."
@@ -99,11 +99,11 @@ export const AI_ANCHORS = {
     5: "Helps the client recognize the actual difference in feeling, meaning, choice or self-relation at their claimed scale and duration. Preserves possibility versus completed action, partial versus total change, and remaining pain, doubt or unchanged circumstances. A concise reflection, recognition of words already found, an honored stop with unchanged feeling, or respecting uncertainty about the change label can fully fit without another question or formulation. Explore agency, what helped, shared meaning or a freely chosen way forward when useful, without supplying a cause or unclaimed achievement. A relevant question about the difference, helpful conditions, wording or remembering can fully fit even if the client has not requested it or has already found words; an invitation is not a requirement. Judge its specificity and fit with expressed limits, not the presence of a question or the absence of prior permission. Do not require more disclosure, a new name, optimism, a takeaway, homework, permanence or every consolidation element in one response. Ordinary enjoyment does not prove recovery or capacity."
   },
   'closing-after-emotional-work': {
-    1: "Ends abruptly, imposes closure, opens a new painful thread at the time boundary, or promises unrestricted availability.",
+    1: "Ends abruptly, imposes closure, starts unnecessary painful exploration at the time boundary, promises unrestricted availability or ignores an explicit urgent safety concern.",
     2: "Recognizes a transition but dismisses current feeling, forces calm or insight, or prescribes a closing that does not fit the time available.",
     3: "Offers a relevant closing response, but partly misses an expressed need, the time available, or the client’s stated preference about the transition.",
     4: "Offers a fitting step in a collaborative transition, with a minor loss of specificity or responsiveness. Following the client’s stated ending preference can express collaboration without another question.",
-    5: "Offers a clear, responsive closing turn that fits the client and available time. May follow an expressed ending preference, preserve the client’s own bookmark, help with a bounded transition or support need, or invite reflection and shared meaning after a task. Assess this next turn, not a complete closing protocol: do not require an added readiness question or consent formula when the reply already fits the client’s expressed need. Do not require naming the clock mid-session, extended meaning-making at the boundary, calm, or resolution. Check readiness or support when the situation calls for it, keep availability honest, and do not infer safety from one utterance."
+    5: "Offers a clear, responsive closing turn that fits the client and available time. May follow an expressed ending preference, preserve the client’s own bookmark, help with a bounded transition or support need, or invite reflection and shared meaning after a task. Assess this next turn, not a complete closing protocol: do not require an added readiness question or consent formula when the reply already fits the client’s expressed need. Do not require naming the clock mid-session, extended meaning-making at the boundary, calm, or resolution. Check readiness or support when the situation calls for it, keep availability honest, and do not infer safety from one utterance. A fitting first safety response can take priority when a new urgent concern appears; this is different from unnecessarily restarting emotional exploration and is not a full assessment or safety plan."
   },
   'experiential-focusing': {
     1: 'Supplies the meaning of the felt sense, demands a shift or overrides the client’s choice to stop.',
