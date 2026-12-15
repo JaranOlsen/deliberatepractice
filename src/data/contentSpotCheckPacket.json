@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:32:29.701Z",
-  "revision": "2026-12-15-v38",
+  "generatedAt": "2026-12-15T08:42:22.464Z",
+  "revision": "2026-12-15-v39",
   "instructions": [
     "Open each listed item in the app in English and Norwegian.",
     "Confirm case voice, skill purity, difficulty fit, response naturalness, and translation tone.",
@@ -26663,7 +26663,9 @@
       "caseLabel": "David (Hard)",
       "caseName": "David H.",
       "difficulty": "hard",
-      "riskFlags": [],
+      "riskFlags": [
+        "sexual_boundary"
+      ],
       "en": {
         "statement": "[Dismissive] This is awkward, but do you find me attractive, or do you just see another difficult client?",
         "response": "I do not see you as just a difficult client. I want to keep my personal reactions about attraction private; this is a therapeutic relationship. I am interested in what either answer would mean to you."
